@@ -1,0 +1,93 @@
+---
+// The three workshop formats with lengths, group sizes, and "from" prices, for the
+// corporate service pages. Data: src/lib/workshops.ts.
+import { WORKSHOP_TERMS, type WorkshopFormat } from '@/lib/workshops';
+
+interface Props {
+  formats: WorkshopFormat[];
+  title?: string;
+  cta: string;
+}
+
+const { formats, title = 'Formats and prices', cta } = Astro.props;
+---
+
+<section class="section wf" aria-labelledby="wf-title">
+  <div class="container">
+    <h2 id="wf-title">{title}</h2>
+    <ul class="wf__list">
+      {
+        formats.map((f) => (
+          <li class="wf__card">
+            <h3>{f.name}</h3>
+            <p class="wf__meta">
+              {f.length} &middot; {f.group}
+            </p>
+            <p class="wf__what">{f.what}</p>
+            <p class="wf__price">{f.price}</p>
+          </li>
+        ))
+      }
+    </ul>
+    <p class="wf__terms">{WORKSHOP_TERMS}</p>
+    <a class="button" href="#inquire">{cta}</a>
+  </div>
+</section>
+
+<style>
+  .wf {
+    padding-top: var(--space-6);
+  }
+
+  .wf h2 {
+    margin-top: 0;
+    font-size: var(--text-2xl);
+  }
+
+  .wf__list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+    gap: var(--space-5);
+    list-style: none;
+    margin: 0 0 var(--space-4);
+    padding: 0;
+  }
+
+  .wf__card {
+    display: flex;
+    flex-direction: column;
+    padding: var(--space-5);
+    border-radius: var(--radius-card);
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+  }
+
+  .wf__card h3 {
+    margin: 0 0 var(--space-1);
+    font-size: var(--text-lg);
+  }
+
+  .wf__meta {
+    margin: 0 0 var(--space-3);
+    font-size: var(--text-sm);
+    color: var(--color-text-muted);
+  }
+
+  .wf__what {
+    margin: 0 0 var(--space-4);
+    color: var(--color-text-muted);
+  }
+
+  .wf__price {
+    margin: auto 0 0;
+    font-family: var(--font-display);
+    font-size: var(--text-xl);
+    font-weight: 600;
+  }
+
+  .wf__terms {
+    margin: 0 0 var(--space-5);
+    font-size: var(--text-sm);
+    color: var(--color-text-muted);
+  }
+</style>
