@@ -5,6 +5,8 @@ import BaseLayout from '@/layouts/BaseLayout.astro';
 import InquiryForm from '@/components/InquiryForm.astro';
 import PreviewNote from '@/components/PreviewNote.astro';
 import TableScene from '@/components/TableScene.astro';
+import WorkshopFormats from '@/components/WorkshopFormats.astro';
+import { TEAM_WORKSHOP_FORMATS } from '@/lib/workshops';
 ---
 
 <BaseLayout
@@ -28,6 +30,8 @@ import TableScene from '@/components/TableScene.astro';
       </div>
     </div>
   </section>
+
+  <WorkshopFormats formats={TEAM_WORKSHOP_FORMATS} cta="Plan your team's workshop" />
 
   <section class="section ce-points" aria-labelledby="ce-points-title">
     <div class="container">
@@ -55,8 +59,8 @@ import TableScene from '@/components/TableScene.astro';
         <h2 id="inquire-title">Tell us about your team.</h2>
         <p>Two short steps. We will reply by email with ideas for a session that fits your goals.</p>
         <PreviewNote>
-          Levi: confirm the workshop formats, typical length, and how you price them, and send any
-          testimonials once you have them. The objections above assume you bring all materials.
+          Levi: prices are the middle level you chose on 2026-11-28 (src/lib/workshops.ts). The travel
+          line is a suggestion; change it in WORKSHOP_TERMS. Send testimonials once you have them.
         </PreviewNote>
       </div>
       <InquiryForm />

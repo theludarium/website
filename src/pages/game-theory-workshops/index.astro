@@ -6,6 +6,8 @@
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import InquiryForm from '@/components/InquiryForm.astro';
 import PreviewNote from '@/components/PreviewNote.astro';
+import WorkshopFormats from '@/components/WorkshopFormats.astro';
+import { GAME_THEORY_WORKSHOP_FORMATS } from '@/lib/workshops';
 ---
 
 <BaseLayout
@@ -58,6 +60,8 @@ import PreviewNote from '@/components/PreviewNote.astro';
     </div>
   </section>
 
+  <WorkshopFormats formats={GAME_THEORY_WORKSHOP_FORMATS} cta="Plan your strategy workshop" />
+
   <section class="section gt-points" aria-labelledby="gt-points-title">
     <div class="container">
       <h2 id="gt-points-title" class="visually-hidden">Common questions</h2>
@@ -84,9 +88,8 @@ import PreviewNote from '@/components/PreviewNote.astro';
         <h2 id="inquire-title">Tell us about your team.</h2>
         <p>Two short steps. We will reply by email with ideas for a session built around the decisions your team faces.</p>
         <PreviewNote>
-          Levi: confirm the formats, length, and pricing for game theory workshops (the draft plan in
-          docs/corporate/GAME-THEORY-WORKSHOPS.md uses the same three formats as the team workshops). No
-          prices or testimonials are on the page yet.
+          Levi: prices are the middle level you chose on 2026-11-28, the same as the team workshops
+          (src/lib/workshops.ts). The travel line is a suggestion. No testimonials yet.
         </PreviewNote>
       </div>
       <InquiryForm

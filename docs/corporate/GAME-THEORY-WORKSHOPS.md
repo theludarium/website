@@ -2,7 +2,7 @@
 
 Levi asked (2026-11-27) for a second corporate service next to the team and leadership workshops: game theory workshops for companies, built on the free Academy course Read the Table (`/academy/game-theory/`). The sales page is `/game-theory-workshops/`; its inquiry form posts to `/api/inquiry` with `service=game-theory`, so the email to Levi is titled "Game theory workshop inquiry" and GA4 still counts the thanks page as `corporate_inquiry`.
 
-Status: DRAFT for Levi. Formats, length, group sizes, and the game list are Claude's starting suggestions. Prices are not set (see `revenue-ops/drafts/corporate-option-sheet.md` for the team-workshop price levels, which can carry over). Nothing here is promised on the site except "we bring the games, run the session, and lead the debrief."
+Status: prices set 2026-11-28. Levi chose the middle level for both corporate services: Strategy Session from $900, Half-Day Strategy Lab from $2,500, Full-Day Program from $4,800 (`src/lib/workshops.ts`, shown on the page). The module list, group sizes, and game list are still Claude's starting suggestions for Levi to adjust as he runs sessions. The travel line on the page (outside central Indiana, travel quoted separately) is Claude's suggestion.
 
 ## Who buys it and why
 
