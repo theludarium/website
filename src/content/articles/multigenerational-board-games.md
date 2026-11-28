@@ -8,6 +8,8 @@ draft: false
 ---
 Finding board games for all ages, the kind that work for a seven-year-old and a seventy-seven-year-old sitting at the same table, is harder than it sounds. Most "family" games bore the adults. Most adult games lose the kids and frustrate the grandparents. But a handful of games sit in the narrow band where everyone has a real chance and a real reason to pay attention. This article lists them, explains what they have in common, and makes the case that mixed-age play is worth the effort.
 
+**The quick answer:** The best board game for all ages is Ticket to Ride, and Codenames is the pick for large groups. Both teach in minutes. Good mixed-age games have short rules, little reading, some luck, no elimination, and play in under an hour.
+
 ## Why does mixed-age play matter?
 
 Modern life sorts people by age. Kids are with kids at school. Adults are with adults at work. Older people, increasingly, are with other older people, or alone. The [U.S. Surgeon General's 2023 advisory](https://www.hhs.gov/sites/default/files/surgeon-general-social-connection-advisory.pdf) on loneliness found that older adults have the highest rates of social isolation. Young adults were the group most likely to report feeling lonely, at almost twice the rate of people over 65.

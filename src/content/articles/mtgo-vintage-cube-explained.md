@@ -8,6 +8,8 @@ draft: false
 ---
 The MTGO Vintage Cube is a 540-card, fully powered Cube that Magic Online offers year-round in single-elimination queues, with leagues around each update, and it is the closest thing the Cube world has to a shared reference point. Black Lotus, the Moxen, Ancestral Recall and the original dual lands are all in it. When Cube players argue about whether a card is "Cube-worthy," the unspoken question is usually whether it would make this list.
 
+**The quick answer:** The MTGO Vintage Cube is Magic Online's 540-card, fully powered Cube, with Black Lotus, the Moxen, Ancestral Recall and the original dual lands. It was built by Wizards' own designers, is updated often, and still shapes the Cubes people build at home.
+
 This article is a profile, not a strategy guide. It covers where the Vintage Cube came from, who maintains it, how it changes, and why a Cube that almost nobody owns in paper still shapes the Cubes people build at kitchen tables. Every claim about dates and people below comes from a page you can open yourself.
 
 ## Where did the Vintage Cube come from?

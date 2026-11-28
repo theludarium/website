@@ -8,6 +8,8 @@ draft: false
 ---
 Deck building games start every player with the same small, weak deck of cards. On each turn you draw a hand, use it to buy better cards, and shuffle the new purchases into your deck so they show up later. The deck is both your resources and your engine, and it gets stronger as the game goes on. Dominion introduced the idea in 2008, and it has spread into card games, board games, video games, and hybrids of all three.
 
+**The quick answer:** In a deck building game, everyone starts with the same weak deck, buys better cards from a shared supply each turn, and shuffles them in so the deck grows stronger. Dominion made that loop the whole game in 2008.
+
 This article explains how deck building works, why [Dominion](https://www.amazon.com/dp/B01LYLIS2U?tag=cubecommonw0a-20)'s version was so clean, what later designers changed, and what to think about if you want to design one yourself.
 
 ## How does a deck building game work?

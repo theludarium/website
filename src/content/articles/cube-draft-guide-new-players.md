@@ -8,6 +8,8 @@ draft: false
 ---
 Every Cube primer needs a Cube draft guide for the person who has never drafted. Not a strategy essay; a single page they can read in the car, with the five things that get a first-timer to a playable deck and a good night. The regulars will skip it. The new drafter will read it three times.
 
+**The quick answer:** A first-time Cube drafter needs four facts: how the draft passes packs, that they are building a forty-card deck with seventeen lands, to stay in two colors, and what happens after the draft. Early on, take removal and cheap cards.
+
 This article gives you the page, section by section, with the reasoning behind each line so you can adapt it to your Cube. The version at the end is ready to copy. It is written for a standard eight-player booster draft of three fifteen-card packs; adjust the numbers if your table does something else. Deeper strategy, for the drafter who wants more, is in [Cube draft strategy](/articles/cube-draft-strategy/).
 
 ## What does a first-timer need to know before pick one?

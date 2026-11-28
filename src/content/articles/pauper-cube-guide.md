@@ -8,6 +8,8 @@ draft: false
 ---
 A pauper Cube is a Cube where every card has been printed at common at least once. That single rule removes nearly every bomb, most of the planeswalkers, and all of the fast mana, and leaves a format where games are decided by sequencing, combat, and card selection. It is the second Cube most owners build, and for a lot of groups it becomes the first one they reach for.
 
+**The quick answer:** A pauper Cube is a Cube where every card has been printed at common at least once. Build it with five color sections, gold cards, colorless cards and fixing lands, then support ten two-color archetypes with commons that anchor each one.
+
 We have already compared [pauper to vintage Cube](/articles/pauper-cube-vs-vintage-cube/) and covered who each suits. This article is the construction guide: how to split the sections, which ten decks to support, the commons that anchor each, and the places where the commons-only rule needs a conscious decision rather than a reflex.
 
 ## What counts as a common?

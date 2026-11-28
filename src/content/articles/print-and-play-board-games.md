@@ -8,6 +8,8 @@ draft: false
 ---
 Print and play board games are games distributed as files. You download a PDF, print it, cut it out, and supply your own dice, cubes, or pencils. For players it is a cheap way to try something new. For designers it is the most powerful testing tool that exists, because a game that is a PDF can be in fifty strangers' hands by tomorrow.
 
+**The quick answer:** A print and play game is a game you get as files: you print, cut, and supply your own dice or cubes. Designers use them to run blind playtests quickly and cheaply, and the best ones are easy to assemble.
+
 This article covers what the format is, how to build a print-and-play version of your own prototype, what makes one easy to assemble, and why so many published games started life this way.
 
 ## What counts as a print and play game?

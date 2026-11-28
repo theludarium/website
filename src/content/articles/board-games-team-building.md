@@ -8,6 +8,8 @@ draft: false
 ---
 Board games for team building work because they do the one thing most offsite activities cannot: they put real decisions, real pressure, and real disagreement on a table where everyone can see them. Nobody learns anything about their colleagues from a ropes course. Everyone learns something from watching how the VP of Sales handles a losing position in [Pandemic](https://www.amazon.com/dp/B00A2HD40E?tag=cubecommonw0a-20).
 
+**The quick answer:** Board games work for team building because they put real decisions and disagreement on a table where everyone can see them. Pandemic, The Crew, Codenames, and Wavelength all teach quickly and involve everyone. Start with cooperative games, then try competitive ones.
+
 This is not a pitch for fun. Fun is a side effect. The case for a game table at your next offsite is that it is the cheapest, fastest, most honest diagnostic of how a team actually works that you can buy.
 
 ## Why do most team-building activities fail?

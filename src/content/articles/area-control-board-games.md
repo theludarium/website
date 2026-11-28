@@ -8,6 +8,8 @@ draft: false
 ---
 Area control board games are about presence on a map. You place pieces in regions, and whoever has the most in a region when it scores gets the reward. The genre includes [Risk](https://www.amazon.com/dp/B01HEQHKNM?tag=cubecommonw0a-20), where presence means armies and the loser is removed from the board, and [El Grande](https://www.amazon.com/dp/B00005UN1N?tag=cubecommonw0a-20), where presence means wooden cubes and nobody is ever eliminated. Both are area control. Only one of them ends friendships.
 
+**The quick answer:** Area control games reward having the most presence in a region. The best ones keep conflict friendly with majority scoring that pays second place, no elimination, and indirect or deterministic fights, so losing a region feels like a negotiation, not a defeat.
+
 This article looks at why conflict on a map so often turns sour, how the best area control designs keep it enjoyable, and what to carry into your own prototype.
 
 ## What is the difference between area control and area majority?

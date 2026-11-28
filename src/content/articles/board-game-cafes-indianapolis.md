@@ -8,6 +8,8 @@ draft: false
 ---
 If you are looking for a board game cafe in Indianapolis, you have more options than you did five years ago and fewer than you will have in five more. This guide covers how to choose among the places that exist, what to expect when you walk in, which neighborhoods tend to have the best options, and what The Ludarium is building for the city next.
 
+**The quick answer:** Start with Elf 'N Moon in Fountain Square, which has free first-come tables and a free game library, or Hitherto Coffee & Gaming Parlour in Greenfield, which has coffee, food, and a large library. Game stores with play space and free library game nights round out the list.
+
 One note before the list. Venues open, move, and close faster than any article can track, so the specific spots below are verified by our editor before publication and rechecked each season. If something has changed, tell us and we will fix it.
 
 ## What kinds of places can you play board games in Indianapolis?

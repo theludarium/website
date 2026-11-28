@@ -8,6 +8,8 @@ draft: false
 ---
 Roll and write games are exactly what the name says. Someone rolls dice, everyone writes something on a sheet, and at the end the sheets are scored. [Yahtzee](https://www.amazon.com/dp/B00TLEMRKM?tag=cubecommonw0a-20) is the ancestor. Ganz Schön Clever, [Welcome To...](https://www.amazon.com/dp/B08MB11DDW?tag=cubecommonw0a-20), and [Cartographers](https://www.amazon.com/dp/B07PDNNLGR?tag=cubecommonw0a-20) are the modern form, and over the last decade the format has become one of the most crowded corners of the hobby.
 
+**The quick answer:** A roll and write is a game where everyone shares the same dice or cards and writes on their own sheet at the same time, then scores at the end. It teaches in about two minutes, plays fast, and scales to big groups.
+
 It is crowded because it looks easy. A sheet, some dice, a few rules. Designers who try it discover the opposite: with almost no components and almost no rules, every design decision is exposed. This article looks at why the format works, what the best examples do, and what makes a good one so hard to build.
 
 ## What makes a roll and write a roll and write?

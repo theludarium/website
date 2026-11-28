@@ -8,6 +8,8 @@ draft: false
 ---
 Gen Con with kids is a different convention from Gen Con without them. The badge rules change, the schedule shrinks, and the Exhibit Hall becomes a place you pass through rather than live in. Done well, it is one of the best family weekends in Indianapolis. Done badly, it is a long, loud, expensive meltdown with dice.
 
+**The quick answer:** Children 11 and older need a full badge. Children 10 and under need a Child Wristband, registered when you buy your badge, and a parent with a badge. Plan for half the hours you would do alone, then cut one more.
+
 We have three daughters and a hometown that hosts the show, so we have run both versions. Here is what we have learned, with the official rules linked.
 
 ## What are the badge rules for children?

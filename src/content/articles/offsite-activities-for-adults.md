@@ -8,6 +8,8 @@ draft: false
 ---
 The best offsite activities for adults respect two facts: the people in the room are grown professionals, and they did not ask to be there. Anything that treats them like campers at an orientation will produce polite compliance and private eye-rolling. Anything that gives them a real thing to do together, with a little stakes and a little laughter, will produce the conversations you were hoping for.
 
+**The quick answer:** Skip the trust fall. The best offsite activities for adults give people a real task with a little stakes, like a hosted game session with mixed tables, cooperative games with a clock, or a cook-together dinner. Plan one 45-minute block and one main block of 90 minutes to two hours.
+
 This is a guide for HR leads and managers planning the next one. It covers what to drop, what to run instead, and how to structure a day so the activities do their job.
 
 ## Why do traditional team-building exercises fail?

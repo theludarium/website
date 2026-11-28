@@ -8,6 +8,8 @@ draft: false
 ---
 Most lists of activities for caregivers assume you have a free afternoon, a sitter, and the energy to use them. If you are caring for a parent, a spouse, or a child with serious needs, you probably have none of those. What you might have is an hour, now and then, and a kind of tiredness that sleep does not reach.
 
+**The quick answer:** A game is often a better break than rest, because it takes your whole attention and switches off the constant vigilance of caregiving. Try a solo game, a jigsaw puzzle left out on a table, or one weekly game night with other people.
+
 This article is about what to do with that hour, and why a game is often a better use of it than rest. It covers games you can play alone, games you can play with the person you care for, and the one game night a week that keeps caregivers from disappearing. It ends with where to find real support, because an hour off is not a substitute for help.
 
 ## Why is a game a better break than rest?

@@ -8,6 +8,8 @@ draft: false
 ---
 Corporate team building cost is one of those numbers that vendors avoid putting on a website, which makes budgeting hard for the HR lead who just needs a figure for the spreadsheet. This article gives you one. More precisely, it gives you several ranges, from a do-it-yourself game night to a fully hosted event, with an explanation of what moves the price.
 
+**The quick answer:** Costs climb from a do-it-yourself game night to a hosted session to a full-service event, and food and venue come on top. City, vendor, headcount and season all move the number.
+
 Every figure here is a rough estimate based on common market pricing, not a quote. Costs vary by city, vendor, headcount, and season. Use these to size a budget, then get real numbers before you commit.
 
 ## What are the three ways to run a corporate game night?

@@ -8,6 +8,8 @@ draft: false
 ---
 A budget Cube does not have to play like a budget Cube. What people love about the MTGO Vintage Cube is not the price tags; it is the feel: turn-one mana, decks that do something unfair, every archetype a real plan, games that swing. Most of that feel comes from design choices, and design is free. The famous cards cost money, but almost every famous card has a cheap cousin that produces the same decision at the table.
 
+**The quick answer:** A 360-card budget Cube can draft like Vintage Cube if you copy its feel, not its price tags. Run signets, talismans and cheap mana creatures for fast mana, support reanimator and storm lightly, and spend extra only on the few cards that matter most.
+
 This article is about building a 360-card Cube for under $200 that drafts like a powered Cube, archetype by archetype, and about the handful of places where spending a little more buys a lot. Prices move; every number here is approximate, checked in October 2026.
 
 ## What makes Vintage Cube feel like Vintage Cube?

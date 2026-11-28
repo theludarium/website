@@ -8,6 +8,8 @@ draft: false
 ---
 Ask a room of adults with ADHD what hobbies have stuck, and board games come up more than you'd expect. Not every game, and not for everyone, but the pattern is consistent enough to be worth explaining. Board games for ADHD adults seem to work for reasons that follow directly from how attention operates when it is hard to steer: structure, novelty, immediate feedback, and other people in the room.
 
+**The quick answer:** Many adults with ADHD find board games hold their attention because games bring structure, fast feedback, novelty, and friendly accountability. Azul, Codenames, The Crew, Just One, and Wavelength are common favorites. Games are a good habit, not a treatment.
+
 This article is about why that is, which games tend to hold attention and which tend to lose it, and how to run a table that works for everyone at it. It is written from experience and from the general research on attention, not as clinical guidance. If you think you may have ADHD, or you have it and are struggling, talk to a doctor. Games are a good habit, not a treatment.
 
 ## Why do board games hold attention when other things don't?

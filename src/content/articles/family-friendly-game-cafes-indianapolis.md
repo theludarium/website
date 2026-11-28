@@ -8,6 +8,8 @@ draft: false
 ---
 A family game cafe in Indianapolis is a specific thing to want: a room where a nine-year-old and a grandparent can both sit down, somebody hands you a game that fits, and nobody is drinking at the next table at two in the afternoon. The city has a few places that do this well and several that do it at certain hours. This guide sorts them by what they are, says which ages they suit, and explains how to make the visit work.
 
+**The quick answer:** Hitherto Coffee & Gaming Parlour in Greenfield is the closest thing the Indianapolis metro has to a true family game cafe. For a free, low-pressure option, try a public library family game night, where staff expect children.
+
 Every venue was checked against its own site or a current listing in October 2026. Hours and age policies change; confirm before you load the car.
 
 ## What makes a place good for families?

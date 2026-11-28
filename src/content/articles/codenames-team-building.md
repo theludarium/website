@@ -9,6 +9,8 @@ draft: false
 ---
 [Codenames](https://www.amazon.com/dp/B014Q1XX9S?tag=cubecommonw0a-20) team building works for a simple reason: the game is nothing but communication, stripped of everything else. One person gives a one-word clue. Their teammates interpret it. Either the shared understanding was there or it was not, and everyone finds out in about ten seconds.
 
+**The quick answer:** Codenames works for team building because it is pure communication: one person gives a one-word clue, and teammates find out fast whether they share an understanding. Plan about 45 minutes, three short games plus a debrief, and watch how spymasters and guessers handle it.
+
 For HR leads and managers, that makes a fifteen-minute game more revealing than most hour-long workshops. You do not need a facilitator's manual. You need a table, the box, and the willingness to watch closely.
 
 ## How does Codenames work?

@@ -9,6 +9,8 @@ draft: false
 ---
 If you are trying to work out how to teach Magic the Gathering to a friend, the answer that works most often is not a starter deck or a rules walkthrough. It is a Cube draft, run at a slow pace, with a patient table. Cube teaches the three things a new player most needs, which are what cards do, how decks fit together, and why the choices matter, and it does them in one evening instead of a month.
 
+**The quick answer:** The best way to teach Magic is a slow, patient Cube draft, ideally pauper or peasant. The new player builds their own deck, sees every card type as an option, and has an experienced friend beside them explaining each pick.
+
 I have taught Magic the wrong way many times. Two starter decks across a kitchen table, me explaining the stack while their eyes glazed. Cube fixed it, and this is why.
 
 ## Why do most attempts to teach Magic fail?

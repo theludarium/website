@@ -8,6 +8,8 @@ draft: false
 ---
 If this is your first time at Gen Con, the most useful thing to know is that it is two conventions at once. One is a four-day schedule of ticketed games you plan months in advance. The other is a city-sized hallway where you wander, demo, and bump into people. First-timers who understand that split have a good weekend. First-timers who treat it as one or the other burn out or feel they missed it. This guide covers the dates, the badge system, the event tickets, and the few decisions that matter most.
 
+**The quick answer:** Plan four to six ticketed events across the four days and leave half of every day open. Walk the Exhibit Hall on Thursday morning, find the open gaming halls, and talk to strangers, because the best games often come from them.
+
 Dates and prices below were checked on gencon.com and in coverage of the 2026 show in October 2026. Confirm the current year before you buy anything.
 
 ## When and where is Gen Con?

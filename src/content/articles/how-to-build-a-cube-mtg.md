@@ -9,6 +9,8 @@ draft: false
 ---
 If you want to know how to build a Cube MTG friends will actually ask to draft again, start small, copy a proven list, and resist the urge to make it clever. A 360-card Cube supports eight drafters, can cost under $200 if you build at the pauper level, and will be ready to shuffle in a few weekends. This guide walks through every decision in order, from card count to the box it lives in.
 
+**The quick answer:** Start with a 360-card Cube, which fits eight drafters with three fifteen-card packs each. Copy a well-tested list instead of designing your own, then swap cards one for one by role as you learn what your group wants.
+
 I built my first Cube from a shoebox of commons and a printed list. It was not good. It was drafted thirty times anyway, because the people at the table did not care about the card list. They cared about the Tuesday.
 
 ## What size should a first Cube be?

@@ -8,6 +8,8 @@ draft: false
 ---
 Gen Con hotels are the one part of the show that frustrates experienced attendees more than first-timers. Tens of thousands of people want a few thousand downtown rooms for the same four nights, and Gen Con's answer is a housing portal with randomly assigned access times, strict minimum stays, and non-refundable deposits. People call it the housing lottery. Gen Con does not use the word, but the odds feel like one.
 
+**The quick answer:** Buy badges early on one account, because only the badge purchaser can request rooms, then rank your hotel choices before housing opens. If you get a late access time, book a suburban room right away and keep checking the portal for returned rooms.
+
 This guide explains the system as Gen Con publishes it, then covers what to do with the result you get.
 
 ## How does the Gen Con housing portal work?

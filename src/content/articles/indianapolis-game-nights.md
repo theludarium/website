@@ -8,6 +8,8 @@ draft: false
 ---
 If you want a game night in Indianapolis this week and do not have a group, there is a public table for you on almost every night of the week. Some are free meetups in brewery back rooms. Some are store events with a small fee. One is a library afternoon for adults only. This guide sorts the confirmed ones by day so you can match a night to your calendar, then explains how to walk into a room of strangers and leave with a game.
 
+**The quick answer:** There is a public game night in Indianapolis on almost every night of the week. Indy Board Game Nomads meets at breweries, game stores run Commander, Pokémon, and Lorcana nights, and libraries host calmer afternoons. Confirm the schedule on the group's page before you go.
+
 Schedules change constantly. Everything below was checked against the venue's own site or a current listing in October 2026. Confirm on the group's page before you go, and tell us when something moves.
 
 ## How do public game nights in Indianapolis work?

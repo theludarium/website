@@ -8,6 +8,8 @@ draft: false
 ---
 The best games for 90 year olds are not children's games, and they are not the games a 90-year-old played at 40, played the same way. They are familiar games with the table set up differently: bigger cards, better light, a slower clock, and people who have learned not to rush. Get those right and a game night at 90 looks a lot like a game night at any age. People talk, tease, compete, and stay an hour longer than they meant to.
 
+**The quick answer:** The best games for 90 year olds are familiar, tolerate a slow pace, and can be adapted for eyes and hands: Rummikub, dominoes, cribbage, euchre, Yahtzee, and Qwirkle. Add large print, good light, and an unhurried table.
+
 This article describes what that night looks like in practice, which games hold up, and how to adapt the room. It is written for adult children, grandchildren, activity directors, and the 90-year-olds themselves, who are usually the least worried about any of this.
 
 ## What does a typical game night look like at 90?

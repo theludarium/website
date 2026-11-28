@@ -9,6 +9,8 @@ draft: false
 ---
 If you want to play [Magic: The Gathering](https://www.amazon.com/dp/B0D9KXBNBB?tag=cubecommonw0a-20) in Indianapolis, you are in a good city for it. Nearly every game store in the metro runs weekly Magic events, Commander night is the most common public game night in town, and Gen Con, North America's largest tabletop convention, comes to the convention center each summer. This guide lists the confirmed places to play by area, explains the formats you will find at each, and covers the one format most stores do not run: Cube.
 
+**The quick answer:** Indianapolis has Magic at nearly every game store in the metro, and Commander night is the easiest first visit. Good Games Indianapolis downtown, Paradigm Games and Gray Gauntlet Games in Fishers are good places to start. Public Cube drafts are rare.
+
 Store schedules shift. Each venue below was checked against its own site or a current listing in October 2026; confirm the night before you drive.
 
 ## Which downtown stores run Magic events?

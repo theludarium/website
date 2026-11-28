@@ -8,6 +8,8 @@ draft: false
 ---
 As of this writing, the Vintage Cube schedule on Magic Online has a league running now, from October 7 until the November 4, 2026 downtime, per the [October 13, 2026 weekly announcements](https://www.mtgo.com/news/mtgo101326). Beyond that, the next run has not been announced. In 2026 the pattern has been one Vintage Cube league per major set release, each lasting about four weeks, with a single-elimination queue available in between.
 
+**The quick answer:** In 2026, Magic Online has run roughly one Vintage Cube league per major set release, each lasting about four weeks, with a single-elimination queue in between. Check the latest mtgo.com announcements for the next run, since none was confirmed past the current one.
+
 This article lists every 2026 run we could confirm from mtgo.com posts, explains how to read the schedule, and tells you what we could not confirm. We have not guessed at any date.
 
 ## When is Vintage Cube running right now?

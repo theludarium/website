@@ -8,6 +8,8 @@ draft: false
 ---
 The best Cube cards this year came from the two-drop slot. That is the headline after six Standard-legal sets between January and October 2026 and the six set reviews in this series. Erode and Bitterbloom Bearer are the two cards we would tell any Cube owner to find. Stingcaster Mage, Emeritus of Conflict, Smaug the Magnificent and Bloom Tender round out the cards we would keep outright. Below is the full accounting: what we would keep, what we would pass, what we would still test, and what the year says about where new cards are coming from.
 
+**The quick answer:** The best new Cube cards of the year were two-drops. Erode and Bitterbloom Bearer are the two to find, and Stingcaster Mage, Emeritus of Conflict, Smaug the Magnificent and Bloom Tender are also keepers.
+
 Each set has its own review in this series; this article is the summary. Set release dates are from Wizards' collecting articles for each set, for example [the Reality Fracture one](https://magic.wizards.com/en/news/feature/collecting-reality-fracture).
 
 ## Which cards earned a permanent slot?

@@ -8,6 +8,8 @@ draft: false
 ---
 Negotiation board games put a sales team through dozens of deals in an evening, each one with a counterpart who has real incentives and a real memory. That is more live reps than most training programs deliver in a quarter. The deals are for sheep and ore rather than annual contracts, but the skills are the same: read the other side, anchor well, know your walkaway, and do not poison the next deal to win this one.
 
+**The quick answer:** Chinatown is the best board game for teaching negotiation, because every point comes from a negotiated deal. Catan is the familiar on-ramp, and Bohnanza, Sheriff of Nottingham, and Cosmic Encounter each train a different skill. Plan about 90 minutes including a debrief.
+
 This guide is for sales leaders and HR partners planning a kickoff, an offsite, or a monthly training block. It covers which games teach what, how to run them, and what to debrief.
 
 ## Why practice negotiation with a game?

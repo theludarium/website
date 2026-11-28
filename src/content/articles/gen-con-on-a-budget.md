@@ -8,6 +8,8 @@ draft: false
 ---
 A Gen Con budget has four lines: the badge, the bed, the food, and the hall. Three of them can be cut hard without making the weekend worse. The fourth, the Exhibit Hall, is where most people lose the money they saved on the other three.
 
+**The quick answer:** Cut the bed, the food, and the badge, and set a number before you enter the Exhibit Hall. Stay in a suburban hotel or split a room, pack lunch, and take a single-day badge if you cannot stay all four days. Demo before you buy, and wait for Sunday.
+
 This guide uses Gen Con's published 2026 prices and housing rules, linked where they come from. It assumes you want to be there all four days, and it shows what changes if you do not.
 
 ## What does a Gen Con badge cost?

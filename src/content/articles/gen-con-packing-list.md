@@ -8,6 +8,8 @@ draft: false
 ---
 A good Gen Con packing list is short on gadgets and long on the boring things: shoes you have already walked ten miles in, a refillable bottle, a bag with a zipper, and your badge, which now carries most event tickets. Gen Con runs four days in downtown Indianapolis, with the next show set for [August 5 to 8, 2027](https://www.gencon.com/). You will be on your feet for most of it, in air conditioning that swings from cold to stale, carrying more than you planned.
 
+**The quick answer:** Pack for problems, not gadgets: your badge or Will Call confirmation and photo ID, a zippered two-strap bag, shoes you have already walked in, a refillable water bottle, and food.
+
 This list is organized by the problem each item solves. Pack for the problems and the rest takes care of itself.
 
 ## What do you need to get in the door?

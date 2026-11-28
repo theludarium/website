@@ -8,6 +8,8 @@ draft: false
 ---
 If you have typed "board game night near me" into a search bar, you already know the hard part: the results are mostly stores selling games and a few event listings from 2019. Public game nights exist in almost every city, but they live in places search engines index poorly. This article tells you where to look, how to tell a good one from a bad one, and what to do when you walk in alone and do not know anyone.
 
+**The quick answer:** Look at board game cafes, game stores, breweries, libraries, community centers, and meetup groups. Search Meetup, Facebook Events, and Eventbrite instead of the general web, call your local game stores, and check your library's calendar.
+
 ## Where do public board game nights actually happen?
 
 Six kinds of places host most of them, and each has a different feel.

@@ -8,6 +8,8 @@ draft: false
 ---
 It sounds backwards. You come home wound tight from work, and the thing that settles you is a difficult game of [Azul](https://www.amazon.com/dp/B077MZ2MPW?tag=cubecommonw0a-20), not a nap. But people who use board games for stress relief report this over and over: the harder the puzzle, within reason, the quieter the mind afterward. There is a reasonable explanation for why, and it has to do with where your attention goes.
 
+**The quick answer:** A hard game can calm you because it takes your full attention and interrupts the loop of worry. Azul, Cascadia, and Patchwork come up most often as relaxing picks, and Wingspan suits a longer evening. Games are not a treatment for anxiety or any other condition.
+
 This article covers what the research suggests about absorption and stress, why a game works differently from a screen, and which games tend to do the job best. It is not a substitute for anything a doctor or therapist would tell you. It is an explanation of something a lot of people have already noticed.
 
 ## Why would a hard game reduce stress instead of adding to it?

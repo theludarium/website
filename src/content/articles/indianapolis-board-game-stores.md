@@ -8,6 +8,8 @@ draft: false
 ---
 If you are searching for board game stores in Indianapolis, the useful answer is not a ranked list. It is a map. The metro is spread out, the stores are spread out with it, and the right shop for you is usually the one you can reach on a weeknight. This guide sorts the confirmed stores by area, says what each is known for, and tells you which ones let you sit down and play.
 
+**The quick answer:** Indianapolis has game stores in every part of the metro, and most have tables to play on, so pick the one you can reach on a weeknight. Good Games downtown has one of the biggest play spaces in the city, and Elf 'N Moon in Fountain Square has free first-come tables.
+
 Stores open, move, and close faster than any article can follow. Every venue below was checked against its own site or a current listing in October 2026. If something has changed, tell us and we will fix it.
 
 ## What makes a game store worth driving to?

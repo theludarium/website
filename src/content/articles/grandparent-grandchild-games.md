@@ -8,6 +8,8 @@ draft: false
 ---
 The best grandparent grandchild activities are not trips or outings. They are small things done over and over, and a standing game is the best of them. A grandchild who plays cribbage with a grandfather every Sunday for six years ends up with something no zoo visit provides: a relationship with its own language, its own jokes, and a reason to sit together that does not depend on anyone having something to say.
 
+**The quick answer:** The best grandparent grandchild activity is a standing game, played again and again. It builds the bond through repetition and shared attention, and it grows with the child: First Orchard at ages 3 to 5, Ticket to Ride at 9 to 12, euchre or chess for teens.
+
 This article is about why that bond forms so well across a board, which games work at each age, and how to make the game a habit rather than an occasion.
 
 ## Why does a game build the bond better than an outing?

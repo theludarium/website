@@ -8,6 +8,8 @@ draft: false
 ---
 A date night in Indianapolis built around board games solves the problem that dinner-and-a-movie cannot: it gives two people something to do with their hands and a reason to talk. Across a table with a game between you, there is no silence to fill and no screen to stare at. The city has a handful of places that are built for it, and a few more that work if you pick the hour. This guide names them, says which night suits which stage of a relationship, and gives a plan for the evening.
 
+**The quick answer:** Elf 'N Moon in Fountain Square is the best board game date spot in Indianapolis, with free tables, a free game library, and a great neighborhood around it. For a daytime date, try Hitherto in Greenfield. On a first date, play something quick and chatty, like Wavelength or Hive.
+
 Venues were checked against their own sites or a current listing in October 2026. Hours shift; check before you book.
 
 ## Where is the best board game date spot in Indianapolis?

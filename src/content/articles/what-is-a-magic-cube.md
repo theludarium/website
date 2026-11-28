@@ -8,6 +8,8 @@ draft: false
 ---
 An MTG Cube is a curated collection of [Magic: The Gathering](https://www.amazon.com/dp/B0D9KXBNBB?tag=cubecommonw0a-20) cards, usually 360 to 540 of them, built by one person to be drafted over and over. Instead of opening sealed booster packs, players shuffle the Cube, deal it into fifteen-card stacks, and draft from those. Nobody buys anything. The same cards come back to the table every time, and the fun comes from how differently they combine each night.
 
+**The quick answer:** A Magic Cube is a curated set of usually 360 to 540 Magic cards that one person builds to be drafted again and again. Players shuffle it, draft from fifteen-card packs, build a deck, play, and return every card to the box afterward.
+
 If you have played Magic once at a kitchen table and bounced off the cost of keeping up, Cube is the version of the game built for you. It is also, in my experience, the best thing that has happened to Magic as a social activity.
 
 ## How does an MTG Cube work?
