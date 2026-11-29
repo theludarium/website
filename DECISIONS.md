@@ -629,3 +629,7 @@ Levi asked for an Academy course on game theory, so players can learn on purpose
 
 Levi chose the middle price level from the corporate option sheet for both services: 90 minutes from $900, a half day from $2,500, a full day from $4,800. The team workshops (Table Session, Half-Day Workshop, Full-Day Program) and the game theory workshops (Strategy Session, Half-Day Strategy Lab, Full-Day Program) now show their formats and "from" prices on their pages, from one data file (`src/lib/workshops.ts`, component `WorkshopFormats.astro`). The travel line ("outside central Indiana, we quote travel separately") is Claude's suggestion and easy to change. No first-client discount is published; it stays a reply option for Levi.
 
+
+## 2026-11-28: Morning automations for Bing, near-miss Google pages, and Amazon links
+
+Levi approved three new morning jobs. ChatGPT search leans on Bing's index and AI assistants send our best visitors, so every new or changed page now goes to Bing (and the other IndexNow engines) each morning. The key file is `public/5182ff22adf8bcac07780a52dc5ba62d.txt`; it is public by design and is not a secret. The submitting script and its state live outside this repo (`revenue-ops/tools/indexnow.mjs`, state in `ludarium-ops`). A second job rewrites the titles, descriptions and one answer section of pages Google ranks between 8 and 20, a few a day, never the same page twice within four weeks. A third checks the Amazon links on the pages that earn, through web search rather than fetching Amazon pages, and swaps dead or replaced listings.
