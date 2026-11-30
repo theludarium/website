@@ -34,5 +34,12 @@ First pass ran 2026-11-30. The shared web search limit (200 per turn, across all
 | Indonesia | done | 6 low picks to firm up |
 | Philippines | thin | modern has 3; confirm the 2008 chess survey source |
 | Vietnam | thin | researched without search; modern has 3 |
+| Iran (note) | to fix | Mench now uses the ludo slug but sits in Iran's modern list; move it to traditional or replace it |
 
-Slug decisions to make before the data build: mancala family (`ayo`, `gebeta`, `congklak`, `sungka`, `bao`, `oware`) as separate games or one; `big-two` and `capsa`; `bau-cua` (banker dice game, borderline under the house-game rule); `parques` and `parchis` vs `ludo`; Iran's `mensch-argere-dich-nicht` vs Germany's `ludo`; `mafia` and `werewolf` as one game.
+Slug decisions (made 2026-11-30, logged in DECISIONS.md):
+- Mafia and Werewolf are one game, slug `mafia`.
+- Mensch ärgere Dich nicht counts as `ludo`; chińczyk too.
+- Parchís and parqués keep their own slugs (`parchis`, `parques`).
+- Each mancala game keeps its own slug (`ayo`, `gebeta`, `congklak`, `sungka`, `bao`).
+- Capsa banting is a note under `big-two`.
+- Bầu cua is a banker dice game, which the rulebook excludes as a house game: replace it in the Vietnam second pass.
