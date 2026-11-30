@@ -9,7 +9,7 @@
 // The page renders the same content as plain HTML (the country list and the
 // per-country pages), so nothing depends on this script to be read or found.
 
-interface Pick {
+interface ListPick {
   rank: number;
   slug: string;
   name: string;
@@ -24,8 +24,8 @@ interface Country {
   focus: [number, number];
   zoom: number;
   summary: string;
-  traditional: Pick[];
-  modern: Pick[];
+  traditional: ListPick[];
+  modern: ListPick[];
 }
 interface Game {
   slug: string;
@@ -427,6 +427,10 @@ function start(root: HTMLElement, data: Payload) {
     renderCard(c);
     if (finder) finder.value = c.slug;
     if (push) history.replaceState(null, '', `/world/?c=${c.slug}`);
+    // On narrow screens the card sits under the globe; bring its top into view.
+    if (push && width <= 860) {
+      setTimeout(() => card.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'nearest' }), 300);
+    }
     track('atlas_country', { country: c.slug });
     wake();
   }
@@ -517,7 +521,7 @@ function start(root: HTMLElement, data: Payload) {
   finder?.addEventListener('change', () => {
     const c = bySlug.get(finder.value);
     if (c) {
-      root.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'center' });
+      if (width > 860) root.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'center' });
       open(c);
     } else if (selected) close();
   });
@@ -532,7 +536,7 @@ function start(root: HTMLElement, data: Payload) {
       const c = bySlug.get(a.dataset.atlasOpen || '');
       if (!c || e.metaKey || e.ctrlKey || e.shiftKey) return;
       e.preventDefault();
-      root.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'center' });
+      if (width > 860) root.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'center' });
       open(c);
     }),
   );

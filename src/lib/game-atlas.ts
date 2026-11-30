@@ -55,7 +55,7 @@ export interface AtlasData {
   games: Record<string, AtlasGame>;
 }
 
-export const ATLAS = atlas as AtlasData;
+export const ATLAS = atlas as unknown as AtlasData;
 
 export function countryBySlug(slug: string): AtlasCountry | undefined {
   return ATLAS.countries.find((c) => c.slug === slug);
