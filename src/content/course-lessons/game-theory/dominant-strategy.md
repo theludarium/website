@@ -29,7 +29,7 @@ On that final turn, drawing train cards scores nothing, because the game ends be
 
 ## Solve a game by crossing out
 
-Here is a made-up mini game, with the kind of secret choice you make in Diplomacy, where every player writes orders in secret and they are revealed together. You and a rival each choose where to send a scout: you pick Forest, Hills, or Swamp, and your rival picks Forest or Hills. Payoffs are points, yours first.
+Here is a made-up mini game. You and a rival each send a scout at the same moment, without seeing the other's choice. You pick Forest, Hills, or Swamp, and your rival picks Forest or Hills. Payoffs are points, yours first.
 
 | | They pick Forest | They pick Hills |
 | --- | --- | --- |
@@ -70,4 +70,3 @@ The same tool solves the most famous game in the field. In the prisoner's dilemm
 - Avinash Dixit and Barry Nalebuff, *Thinking Strategically*, W. W. Norton (1991), on using dominant strategies and eliminating dominated ones
 - Don Ross, "Game Theory," *Stanford Encyclopedia of Philosophy*, on dominance and the assumption that players know each other are rational: [plato.stanford.edu/entries/game-theory](https://plato.stanford.edu/entries/game-theory/)
 - Ticket to Ride rules, Days of Wonder, on the final turn and destination tickets
-- Diplomacy rules, Avalon Hill, on writing orders in secret and revealing them together
