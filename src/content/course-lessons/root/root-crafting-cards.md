@@ -1,11 +1,12 @@
 ---
-title: "Root Cards and Crafting: What to Make and What to Hold"
-description: "Root crafting strategy: how the 54-card deck splits, which persistent effects pay off, the 12-item supply race, and when a card is worth more spent than made."
+title: "Root Crafting Cards: How Crafting Works and What to Make"
+description: "How crafting works in Root: which pieces pay for each card, the persistent effects worth making early, the 12-item race, and when to spend a card instead."
 course: root
 order: 9
 level: 2
 emailSubject: "Every card in Root has three jobs"
 pubDate: 2026-10-25
+updatedDate: 2026-11-30
 draft: false
 oneIdea: "Every Root card can be crafted, spent for its suit, or held as a threat. Craft the cards that keep paying every turn, race for items only when you need them, and hold your ambushes."
 tryThis: "In your next game, each time you draw a card, decide out loud which of its three jobs it will do: craft, spend, or hold."
@@ -24,9 +25,9 @@ The base game's shared deck has 54 cards in four suits: fox, rabbit, mouse, and 
 
 The rest can be crafted, and they come in two kinds. **Immediate effects** resolve and go to the discard pile, and most of them make an item. **Persistent effects** stay in your play area for the rest of the game, and you cannot craft a second copy of one you already have.
 
-## Crafting costs and pieces
+## How does crafting work in Root?
 
-To craft, you activate crafting pieces in clearings matching the suits in the card's bottom-left corner, each piece once per turn. The Marquise uses workshops, the Eyrie use roosts, the Alliance uses sympathy tokens, and the Vagabond exhausts hammers in a clearing matching every icon.
+To craft a card, you activate crafting pieces in clearings matching the suits in the card's bottom-left corner, each piece once per turn. The Marquise uses workshops, the Eyrie use roosts, the Alliance uses sympathy tokens, and the Vagabond exhausts hammers in a clearing matching every icon.
 
 That makes crafting a map question. A faction with crafting pieces in all three suits can make almost anything. A faction with one suit is stuck with what that suit allows. When you choose where to build or spread, ask which cards you will be able to craft from there.
 
