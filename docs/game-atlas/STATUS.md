@@ -46,8 +46,5 @@ Slug decisions (made 2026-11-30, logged in DECISIONS.md):
 
 ## Article follow-ups
 
-- Monopoly and UNO articles state Atlas country counts (22 of 26, 17): recount or remove after the second research pass.
-- Snakes and Ladders presents "roll a 6, go again" as standard: check.
-- Ludo rests on Wikipedia alone: check by hand.
-- Mahjong: dealer's 14th tile and "faan" rest on general knowledge: confirm.
-- After the second pass, recheck every article's "Where the world plays it" country list against the final data.
+- First 40 intro articles fact-checked 2026-11-30 by four independent reviewers: about 25 small fixes, no invented games or origins found. Country counts removed from Monopoly, UNO, Scrabble, Ludo, and Carrom.
+- After the second research pass, recheck every article's "Where the world plays it" country list against the final data.

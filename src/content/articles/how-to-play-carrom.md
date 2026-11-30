@@ -41,7 +41,7 @@ Put the striker on your side of the board so it touches **both baselines**, or s
 
 ### Striking
 
-Flick the striker with a finger. You can use either hand, and under the international laws you can also use your thumb. The striker must be struck, not pushed. Your elbow must stay behind the arrow lines, only your playing arm may touch the board, and you cannot use the table or chair for support. Stay seated: leaving your seat mid-turn costs you the board.
+Flick the striker with a finger. You can use either hand. The striker must be struck, not pushed. Your elbow must stay behind the arrow lines, only your playing arm may touch the board, and you cannot use the table or chair for support. Stay seated: leaving your seat mid-turn costs you the board.
 
 ### Pocketing
 
@@ -95,7 +95,7 @@ The international laws above are the standard for clubs and tournaments. Around 
 
 ## Where the world plays it
 
-Carrom appears in the rankings of four countries on The Game Atlas so far: [Bangladesh](/world/bangladesh/), [Indonesia](/world/indonesia/), [India](/world/india/) and [Pakistan](/world/pakistan/). The International Carrom Federation was founded in Chennai in 1988 and keeps the laws used in international play. Explore more countries on [The Game Atlas](/world/).
+Carrom appears in the rankings of countries on The Game Atlas including [Bangladesh](/world/bangladesh/), [Indonesia](/world/indonesia/), [India](/world/india/) and [Pakistan](/world/pakistan/). The International Carrom Federation was founded in Chennai in 1988 and keeps the laws used in international play. Explore more countries on [The Game Atlas](/world/).
 
 ## Sources
 

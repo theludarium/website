@@ -76,7 +76,7 @@ This is the heart of shogi. Instead of moving, you may take any piece from your 
 - **Resignation.** In serious play, the losing player resigns rather than play on to mate.
 - **Illegal moves lose.** In professional and serious tournament games, an illegal move loses at once. Friendly games often allow a takeback.
 
-A game can also end in a draw. If the same position appears four times, with the same player to move and the same pieces in hand, it is a draw by repetition, called **sennichite**. But if the repetition comes from one player giving check over and over, the checking player loses. A rare draw called **jishogi** can happen when both kings have reached the opponent's promotion zone and neither can be mated; players then count pieces to decide.
+A game can also end in a draw. If the same position appears four times, with the same player to move and the same pieces in hand, it is a draw by repetition, called **sennichite**. But if the repetition comes from one player giving check over and over, the checking player loses. A rare impasse called **jishogi** can happen when both kings have reached the opponent's promotion zone and neither can be mated; players then count pieces to decide.
 
 ## What are the common shogi variations?
 

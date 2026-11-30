@@ -126,7 +126,7 @@ If your games last all night, try the official rules first. Auctions and an empt
 
 ## Where the world plays it
 
-So far Monopoly appears in the rankings of 22 of the 26 countries on The Game Atlas, more than any other game. Those include the [United States](/world/united-states/), the [United Kingdom](/world/united-kingdom/), [Brazil](/world/brazil/), [India](/world/india/), [Nigeria](/world/nigeria/), [Germany](/world/germany/), [Indonesia](/world/indonesia/), [Turkey](/world/turkey/), [Mexico](/world/mexico/) and [Vietnam](/world/vietnam/). It started as Lizzie Magie's The Landlord's Game, patented in 1904, before Parker Brothers published Monopoly in 1935. Explore more countries on [The Game Atlas](/world/).
+So far Monopoly appears in the rankings of more countries on The Game Atlas than any other game. Those include the [United States](/world/united-states/), the [United Kingdom](/world/united-kingdom/), [Brazil](/world/brazil/), [India](/world/india/), [Nigeria](/world/nigeria/), [Germany](/world/germany/), [Indonesia](/world/indonesia/), [Turkey](/world/turkey/), [Mexico](/world/mexico/) and [Vietnam](/world/vietnam/). It started as Lizzie Magie's The Landlord's Game, patented in 1904, before Parker Brothers published Monopoly in 1935. Explore more countries on [The Game Atlas](/world/).
 
 ## Sources
 

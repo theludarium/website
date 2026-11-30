@@ -90,7 +90,7 @@ Once everyone has retired, settle up in this order:
 
 ## What are the common variations?
 
-- **Older Hasbro editions** score differently. In the 2017 edition, for example, you collect 100K for each Action card and each Pet card and 50K for each baby at the end. Pets in that edition are green pegs. Many older sets also use other end-of-game rules entirely.
+- **Older Hasbro editions** score differently. In the 2017 edition, for example, you collect 100K for each Action card and each Pet card and 50K for each baby at the end. Many older sets also use other end-of-game rules entirely.
 - **Themed editions** reskin the board with a franchise and often add their own twists. Follow the rule sheet in that box.
 - **Jinsei Game** in Japan is Takara Tomy's own line, with its own boards, money, and rules that change from edition to edition. It is the same idea, a spinner and a car driving through a life, but not a translation of the Hasbro rules.
 - **House rules** are common in a game this old. Whatever you change, agree on it before the first spin.

@@ -31,7 +31,7 @@ The 3 is the lowest card and the 2 is the highest normal card. The two jokers si
 1. Shuffle and deal **17 cards** to each player.
 2. Put the last **3 cards** face down in the middle. This is the **kitty**.
 
-Traditionally, a card is turned face up and shuffled back into the deck before the deal, and whoever draws it bids first. Any fair way of choosing the first bidder works just as well.
+Traditionally, a card is turned face up and slipped back into the middle of the deck before the deal, and whoever draws it bids first. Any fair way of choosing the first bidder works just as well.
 
 ### How does bidding work?
 

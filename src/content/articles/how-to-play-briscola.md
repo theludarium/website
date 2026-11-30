@@ -77,7 +77,7 @@ Four players form two teams, with partners sitting opposite. Deal three each, tu
 Most groups allow some communication between partners. Two common styles:
 
 - **Signals.** Partners use agreed facial gestures to show which high trumps they hold. In the set described on Pagat, a glance upward means the king and a shrug of one shoulder means the jack.
-- **Talk.** In another style described on Pagat, from around Rome, nobody talks during the first trick. After that, the leader may ask a partner simple questions, such as whether they hold any useless cards, high trumps, or an ace or three.
+- **Talk.** In another style described on Pagat, from around Rome, nobody talks during the first trick. After that, the leader may ask a partner simple questions, such as whether they hold any useless cards, high trumps, or carichi.
 
 Whichever style you use, everyone at the table should know the rules before the first card.
 
@@ -100,7 +100,7 @@ Whichever style you use, everyone at the table should know the rules before the 
 
 ## Where the world plays it
 
-Briscola ranks first among traditional games on our page for [Italy](/world/italy/). Italian Wikipedia calls it one of the most widely played card games in the country, and Pagat names it, with Scopa and Tressette, among Italy's best known traditional card games. If you enjoy it, try [how to play scopa](/articles/how-to-play-scopa/) next, then explore what the rest of the world plays on [The Game Atlas](/world/).
+Briscola ranks first among traditional games on our page for [Italy](/world/italy/). Italian Wikipedia calls it one of the most widely played card games in the country, and Pagat lists it, with Scopa and Tressette, among Italy's popular card games. If you enjoy it, try [how to play scopa](/articles/how-to-play-scopa/) next, then explore what the rest of the world plays on [The Game Atlas](/world/).
 
 ## Sources
 

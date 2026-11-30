@@ -14,7 +14,7 @@ Yunnori, also written yut nori, is the race game Korean families play at the New
 
 ## What do you need to play Yunnori?
 
-- **Four yut sticks.** Each stick has a flat side and a rounded side. The common wooden ones are about a hand's length. A smaller version, **bam yut**, uses little sticks about the size of a chestnut.
+- **Four yut sticks.** Each stick has a flat side and a rounded side. The common wooden ones are about a hand's length. A smaller version, **bam yut**, uses tiny sticks only about two centimeters long, shaken in a small bowl and thrown.
 - **A board (malpan)** with **29 stations**: 20 around the outside of a square, and 9 on two diagonals that cross in the middle. The board is often cloth or paper, and you can draw one by hand.
 - **Four pieces (mal) per side**, in clearly different colors. Coins, buttons, or beans all work.
 - **Two players or two teams.** Three sides can play too.

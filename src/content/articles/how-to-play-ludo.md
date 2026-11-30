@@ -59,7 +59,7 @@ Ludo has a lot of regional rules, so agree on yours before you start. These are 
 
 - **Blocks.** Two of your tokens on the same square form a **block**. In many versions an opponent cannot capture a block, and in some they cannot move past it either.
 - **Safe squares.** Many boards, especially in India, mark a star square in each quarter where no token can be captured. Danish boards mark eight globe squares as safe.
-- **Two dice.** Play in India and Pakistan often uses two dice, with each die able to move a different token.
+- **Two dice.** Play in India and Pakistan often uses two dice. In Pakistan the two numbers can move one token or two, and in India a one on either die can also bring a token out.
 - **Entering on a one.** In Vietnam's version, a one works like a six for bringing a token out and earning another roll.
 - **Easier starts.** Some groups give a player with no tokens out three tries to roll a six, or let them enter on a one or a six.
 - **Extra rolls for captures.** Some tables award a bonus roll for capturing a token or getting one home.
@@ -76,7 +76,7 @@ Ludo also has a big family of relatives. Germany's **Mensch ärgere Dich nicht**
 
 ## Where the world plays it
 
-Ludo appears in the rankings of eight countries on The Game Atlas so far: [Bangladesh](/world/bangladesh/), [Germany](/world/germany/), the [United Kingdom](/world/united-kingdom/), [India](/world/india/), [Nigeria](/world/nigeria/), [Pakistan](/world/pakistan/), [Poland](/world/poland/) and [Vietnam](/world/vietnam/). It grew out of the Indian game pachisi and was patented in England in 1896. Explore every country on [The Game Atlas](/world/).
+Ludo appears in the rankings of countries on The Game Atlas including [Bangladesh](/world/bangladesh/), [Germany](/world/germany/), the [United Kingdom](/world/united-kingdom/), [India](/world/india/), [Nigeria](/world/nigeria/), [Pakistan](/world/pakistan/), [Poland](/world/poland/) and [Vietnam](/world/vietnam/). It grew out of the Indian game pachisi and was first sold under the name Ludo in England in 1896. Explore every country on [The Game Atlas](/world/).
 
 ## Sources
 

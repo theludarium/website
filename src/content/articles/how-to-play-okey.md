@@ -21,7 +21,7 @@ An okey set has:
 - **One six-sided die**, used in the traditional deal.
 - **Racks**, so each player can stand tiles up facing only themselves. Wooden racks are the usual choice.
 
-Okey is almost always played by four people, each for themselves. Two or three can play with the same rules. The whole game moves **anticlockwise**, so the next player is the one on your right.
+Okey is almost always played by four people, each for themselves. Two or three can also play. The whole game moves **anticlockwise**, so the next player is the one on your right.
 
 ## How do you set up okey?
 

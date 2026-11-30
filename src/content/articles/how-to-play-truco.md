@@ -32,7 +32,7 @@ Two things surprise new players. Threes and twos are the highest normal cards. A
 
 Pick a first dealer at random. Play and dealing move **anticlockwise**, so the deal passes to the right after each hand.
 
-1. The dealer shuffles, and the player to the dealer's left cuts.
+1. The dealer shuffles, and another player cuts.
 2. The dealer gives three cards to each player, one at a time, anticlockwise. In Truco Paulista the deal is normally from the bottom of the deck.
 3. The dealer turns the top card of the remaining deck face up. This is the **vira**.
 

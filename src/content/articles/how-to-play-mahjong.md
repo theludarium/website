@@ -74,7 +74,7 @@ Published in 1998 by China's national sports authority. It uses all 144 tiles an
 
 ### Hong Kong (Cantonese)
 
-One of the most common styles. Scoring is counted in **faan**, and a table sets a minimum to win, most commonly three faan. Only one player can win on a single discard.
+One of the most common styles. Scoring is counted in **faan**, and a table sets a minimum to win, most commonly three faan. If two players can win on the same discard, house rules decide whether one or both of them win.
 
 ### Japanese riichi
 

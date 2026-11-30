@@ -85,15 +85,15 @@ If the declarer wins and the game value reaches the bid, the declarer scores tha
 
 **Overbidding** is the trap. If the final value comes up short of your bid (say you bid 30 but your hand turns out to be worth 27), you lose even if you took 61 points. The loss counts as the lowest multiple of your base value that would have reached the bid, doubled.
 
-Tournament sessions run a fixed number of deals: 36 at a three-player table and 48 at a four-player table. Tournaments also add extra points: the declarer gains 50 for each won game and loses 50 for each lost one, and when a declarer loses, each opponent gets 40 points at a three-player table or 30 at a four-player table.
+Tournament sessions usually run a set number of deals: 36 at a three-player table and 48 at a four-player table. Tournaments also add extra points: the declarer gains 50 for each won game and loses 50 for each lost one, and when a declarer loses, each opponent gets 40 points at a three-player table or 30 at a four-player table.
 
 ## What are common Skat variations?
 
 These are additions many groups use. They are not needed for a first game.
 
-- **Kontra and Re:** a defender may say "kontra" before the first card is played to double the score, and the declarer may answer "re" to double it again.
+- **Kontra and Re:** a defender may say "kontra" before playing to the first trick to double the score, and the declarer may answer "re" to double it again.
 - **Ramsch:** instead of throwing the hand in when everyone passes, each player plays alone, and whoever takes the most card points loses.
-- **Open games:** declaring a suit or grand game **ouvert** means laying your cards face up and promising to take every trick. It counts as schwarz announced.
+- **Open games:** declaring a suit or grand game **ouvert** means laying your cards face up and promising to take every trick. It counts as schwarz announced. Unlike the two above, open games are part of the official rules; they are just rare.
 
 ## Tips for your first game of Skat
 

@@ -16,7 +16,7 @@ This guide teaches the classic moderated version, with a detective and a doctor 
 
 ## Where does Mafia come from?
 
-Mafia was created in 1986 by Dimitry Davidoff, who was studying psychology at Moscow State University. It spread through Soviet student dormitories and summer camps and reached the rest of Europe and the United States in the 1990s. In 1997 Andrew Plotkin rewrote it with werewolves, arguing that a hidden monster who looks normal by day fits the game perfectly. Both names are still in wide use today.
+Mafia was created by Dimitry Davidoff in the psychology department of Moscow State University. He began work on it in 1986 and dates the first game to spring 1987. It spread through Soviet student dormitories and summer camps and reached the rest of Europe and the United States in the 1990s. In 1997 Andrew Plotkin rewrote it with werewolves, arguing that a hidden monster who looks normal by day fits the game perfectly. Both names are still in wide use today.
 
 ## What do you need to play Mafia?
 

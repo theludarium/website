@@ -8,7 +8,7 @@ tags: ["how to play french tarot", "french tarot rules", "jeu de tarot", "tarot 
 games: ["french-tarot"]
 draft: false
 ---
-French tarot, or **jeu de tarot**, is a trick-taking game played with a 78-card deck: four suits, 21 numbered trumps and a wild card called the Excuse. In each deal one player, the **taker**, plays alone against the other three. Bidding decides how much risk the taker accepts, and three special cards decide how many points the taker needs. Despite the name, this deck is made for playing, not fortune-telling. Four players is the classic count, and one deal takes about ten minutes.
+French tarot, or **jeu de tarot**, is a trick-taking game played with a 78-card deck: four suits, 21 numbered trumps and a wild card called the Excuse. In each deal one player, the **taker**, plays alone against the other three. Bidding decides how much risk the taker accepts, and three special cards decide how many points the taker needs. Despite the name, this deck is made for playing, not fortune-telling. Four players is the classic count.
 
 **The quick answer:** deal 18 cards to each of four players and six face down as the **dog** (le chien). Players bid once each; the highest bidder becomes the taker and usually uses the dog to improve their hand. Play goes counterclockwise. Follow suit, trump if you cannot, and always play higher in trumps if you can. The taker wins by collecting enough card points, and the target drops for each **oudler** (the 1 and 21 of trumps and the Excuse) in the taker's tricks.
 

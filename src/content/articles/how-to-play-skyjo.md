@@ -21,7 +21,7 @@ Everything comes in the box:
 - **150 playing cards** with values from **-2 to 12**: five -2 cards, fifteen 0 cards, and ten each of -1 and 1 through 12.
 - **A score pad.**
 
-The official sheet lists **2 to 8 players**, ages 8 and up, and about 30 minutes for a game. You also need a pencil and a table with room for everyone's grid.
+The box lists **2 to 8 players**, ages 8 and up, and about 30 minutes for a game. You also need a pencil and a table with room for everyone's grid.
 
 ## How do you set up Skyjo?
 

@@ -38,19 +38,19 @@ There is almost nothing to set up.
    - **Bottom of a ladder:** climb straight up to the square at its top.
    - **Head of a snake:** slide straight down to the square at its tail.
    - **Anywhere else:** stay put.
-4. **Roll a 6 and go again.** Most rules give an extra roll for a 6. Move, check for snakes and ladders, then roll once more.
 
 Ladders only ever take you up, and snakes only ever take you down. Only the square where you stop counts. Passing over a snake's head or a ladder's foot on the way does nothing.
 
 ## How do you win Snakes and Ladders?
 
-The first player to reach the last square, usually 100, wins. Under the standard rules you do not need an exact roll: if your roll would take you past the finish, you still finish.
+The first player to reach the last square, usually 100, wins. Under the basic rules you do not need an exact roll: if your roll would take you past the finish, you still finish.
 
 Because the game is pure luck, there is no strategy to learn. That makes it a gentle way to practice the skills underneath every other board game: counting, taking turns, and winning or losing with good grace.
 
 ## What are the common Snakes and Ladders variations?
 
 - **Exact finish.** Many families require an exact roll to land on 100. If the roll is too big, either you stay where you are, or you count up to 100 and **bounce back** for the rest. The bounce rule can drop you onto a snake near the top, which makes for big swings and longer games.
+- **Roll a 6 and go again.** Many families give an extra roll for a 6: move, check for snakes and ladders, then roll once more. Rule sets differ on this, so agree first.
 - **Two dice.** Rolling two dice and moving the total makes for a much shorter game.
 - **Chutes and Ladders.** In the United States, Milton Bradley published a version in 1943 with a spinner in place of the die and playground slides in place of snakes. The rules work the same way.
 
