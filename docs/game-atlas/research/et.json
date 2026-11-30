@@ -1,0 +1,94 @@
+{
+  "iso2": "ET",
+  "country": "Ethiopia",
+  "researchedOn": "2026-11-30",
+  "summary": "Ethiopia has one of the oldest recorded mancala traditions in the world, gebeta, with boards cut into rock at Aksumite sites. Its own chess, senterej, faded in the 20th century as modern chess took its place, and rummy-style card games are played in Addis Ababa. Documented evidence of what Ethiopians play today is very thin, and no defensible source on modern published games was found.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Gebeta (mancala)",
+      "localName": "ገበጣ (Gebeta)",
+      "slug": "gebeta",
+      "kind": "board",
+      "why": "Gebeta is Ethiopia's own mancala game, with an archaeological record going back to Aksumite times and play across Ethiopia and Eritrea.",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mancala",
+          "title": "Mancala",
+          "publisher": "Wikipedia",
+          "supports": "Lists Gebeta among \"the most popular mancala games\", \"played in Ethiopia and Eritrea (especially in Tigray)\" (uncited bullet), and cites Natsoulas (1995) for a pottery board and rock cuts at Yeha in Ethiopia dated to the 6th and 7th centuries AD."
+        },
+        {
+          "url": "https://www.jstor.org/stable/41931202",
+          "title": "The Game of Mancala with Reference to Commonalities among the Peoples of Ethiopia and in Comparison to Other African Peoples",
+          "publisher": "Theodore Natsoulas, Northeast African Studies 2(2), 1995",
+          "supports": "Academic study of mancala as a game shared across Ethiopia's peoples, as cited by the Wikipedia Mancala article. The text itself could not be loaded."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Gebeta is a mancala game. Slug gebeta is new; it may need to map to a shared mancala slug. Ranked first on cultural weight, not on any count of current players."
+    },
+    {
+      "rank": 2,
+      "name": "Chess",
+      "localName": "ቼዝ (Chess)",
+      "slug": "chess",
+      "kind": "board",
+      "why": "Modern chess replaced Ethiopia's traditional senterej during the second half of the 20th century.",
+      "evidence": [
+        {
+          "url": "http://en.chessbase.com/newsdetail.asp?newsid=5321",
+          "title": "Senterej: Ethiopian chess with a flying start",
+          "publisher": "ChessBase (31 March 2009)",
+          "supports": "\"During the second half of the 20th century, however, Senterej has increasingly been superseded by modern chess.\""
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Chess_in_Africa",
+          "title": "Chess in Africa",
+          "publisher": "Wikipedia",
+          "supports": "Describes senterej as the form of chess \"traditionally played in Ethiopia and Eritrea\" and says its popularity declined in the 20th and 21st centuries."
+        }
+      ],
+      "confidence": "low",
+      "notes": "No Ethiopian Chess Federation player count or FIDE rating figure could be retrieved. Senterej itself is described as extinct or nearly so, so it is not listed."
+    },
+    {
+      "rank": 3,
+      "name": "Business (rummy)",
+      "localName": "Business",
+      "slug": "business-rummy",
+      "kind": "card",
+      "why": "Business, a rummy game close to 500 Rummy, is reported as popular in Addis Ababa.",
+      "evidence": [
+        {
+          "url": "https://www.pagat.com/national/ethiopia.html",
+          "title": "Card games in Ethiopia",
+          "publisher": "Pagat.com (John McLeod, last updated 8 August 2012)",
+          "supports": "Business is a rummy game similar to 500 Rummy, \"said to be popular in Addis Ababa.\""
+        }
+      ],
+      "confidence": "low",
+      "notes": "Single secondhand report. Rummy family, counted as traditional because it is a named folk game played with a standard deck."
+    },
+    {
+      "rank": 4,
+      "name": "Seka",
+      "localName": "Seka",
+      "slug": "seka-ethiopia",
+      "kind": "card",
+      "why": "Seka, another rummy-type card game, is reported as popular in Ethiopia.",
+      "evidence": [
+        {
+          "url": "https://www.pagat.com/national/ethiopia.html",
+          "title": "Card games in Ethiopia",
+          "publisher": "Pagat.com (John McLeod, last updated 8 August 2012)",
+          "supports": "Seka \"is reported to be a popular card game\", another type of rummy, and is \"apparently not related to the Russian game called Seka.\""
+        }
+      ],
+      "confidence": "low",
+      "notes": "Slug seka-ethiopia keeps it apart from the unrelated Russian Seka."
+    }
+  ],
+  "modern": [],
+  "openQuestions": "Evidence for Ethiopia is very thin, and the shared web search budget ran out before Ethiopia could be searched, so this file rests only on pages that could be fetched directly. Only four traditional games are listed; dama (draughts), dominoes, and ludo are plausible fifth picks but no source was found. No modern published game could be defended: nothing was found on Ethiopian sales, retail, cafes, or organized play for Monopoly, UNO, Scrabble, Jenga, or collectible card games. A follow-up pass should search in Amharic (for example ገበጣ, ቼዝ, ካርታ ጨዋታ, ዳማ) and English for Ethiopian news coverage, the Ethiopian Chess Federation's registered players, and Addis Ababa board game cafes or local game publishers. New slugs used: gebeta, business-rummy, seka-ethiopia."
+}

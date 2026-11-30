@@ -1,0 +1,263 @@
+{
+  "iso2": "ID",
+  "country": "Indonesia",
+  "researchedOn": "2026-11-30",
+  "summary": "Indonesia's everyday table games live at the neighborhood guard post (pos ronda), the warung, and the family floor: dominoes (gaple), chess, carrom, playing card games, and the mancala game congklak. Chess had a national boom online in 2021, and dominoes is now being organized as a competitive sport. Modern games are led by mass market cards and boards, while the Pokemon and Yu-Gi-Oh! card games have the biggest organized play scenes.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Dominoes (gaple)",
+      "localName": "Domino / Gaple",
+      "slug": "dominoes",
+      "kind": "tile",
+      "why": "Gaple is the game of the guard post and the coffee stall across Indonesia, and it now has two national bodies running tournaments with thousands of players.",
+      "evidence": [
+        {
+          "url": "https://www.metrotvnews.com/read/kpLCa5Ev-2-ribu-peserta-meriahkan-turnamen-domino-idot-2025",
+          "title": "2 Ribu Peserta Meriahkan Turnamen Domino IDoT 2025",
+          "publisher": "Metro TV News",
+          "supports": "The Indonesia Domino Tournament opened at Gelora Bung Karno on 15 November 2025 with \"dua ribu lebih\" (more than two thousand) participants from more than 20 provinces and eight countries, organized by PORDI."
+        },
+        {
+          "url": "https://timesindonesia.co.id/kopi-times/596933/saat-domino-menulis-ulang-takdirnya-menjadi-olahraga-berprestasi",
+          "title": "Saat Domino Menulis Ulang Takdirnya Menjadi Olahraga Berprestasi",
+          "publisher": "TIMES Indonesia",
+          "supports": "Calls domino \"bagian dari budaya permainan kartu tradisional di masyarakat\" and reports that PB ORADO was accepted as a member of KONI Pusat (the national sports committee) on 21 May 2026."
+        },
+        {
+          "url": "https://www.inews.id/sport/all-sport/kejurnas-orado-2026-resmi-dimulai-28-provinsi-turun-bertarung/all",
+          "title": "Kejurnas ORADO 2026 resmi dimulai, 28 provinsi turun bertarung",
+          "publisher": "iNews",
+          "supports": "Headline reports the 2026 national domino championship run by ORADO with teams from 28 provinces."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Strong cultural and organized play evidence, but no national survey ranks it against other games. Many online gaple apps (for example Higgs Games Island) are also very popular; that is supporting context only and some of those apps are tied to gambling."
+    },
+    {
+      "rank": 2,
+      "name": "Chess",
+      "localName": "Catur",
+      "slug": "chess",
+      "kind": "board",
+      "why": "Chess has a national federation (PERCASI) and strong players, and in 2021 an online chess dispute turned into a national craze with a record YouTube audience.",
+      "evidence": [
+        {
+          "url": "https://www.goodnewsfromindonesia.id/2021/03/23/setelah-sejarah-tertoreh-di-papan-laga",
+          "title": "Setelah Sejarah Tertoreh di Papan Laga",
+          "publisher": "Good News From Indonesia",
+          "supports": "Says online chess became popular among \"puluhan juta orang Indonesia\" (tens of millions of Indonesians) after the Dewa Kipas affair; the follow-up match drew about 1.2 million live YouTube viewers, and online sellers reported chessboard sales up \"hingga 60%\"."
+        },
+        {
+          "url": "https://www.cnnindonesia.com/olahraga/20210326181228-178-622627/alasan-atlet-catur-harus-digembleng-sejak-anak-anak",
+          "title": "Alasan Atlet Catur Harus Digembleng Sejak Anak-anak",
+          "publisher": "CNN Indonesia",
+          "supports": "States that Indonesia had at least 64 top players holding FIDE titles and ratings in 2021, registered through the national federation."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "No survey of how many Indonesians play chess. The 2021 boom is well documented; current player counts were not found."
+    },
+    {
+      "rank": 3,
+      "name": "Cangkul (playing card game)",
+      "localName": "Cangkulan",
+      "slug": "cangkul",
+      "kind": "card",
+      "why": "Among the many games played with a standard deck (kartu remi), cangkul is named as one of the best known to the general public.",
+      "evidence": [
+        {
+          "url": "https://www.jawapos.com/lifestyle/013773239/5-permainan-kartu-remi-yang-seru-cocok-untuk-ide-nongkrong",
+          "title": "5 permainan kartu remi yang seru cocok untuk ide nongkrong",
+          "publisher": "Jawa Pos",
+          "supports": "\"Ada banyak jenis permainan kartu remi yang terkenal di kalangan umum, misalnya seperti cangkul dan 41.\""
+        },
+        {
+          "url": "https://pagat.com/national/indonesia.html",
+          "title": "Card and domino games in Indonesia",
+          "publisher": "Pagat (John McLeod)",
+          "supports": "Lists Cangkul as an Indonesian trick-taking game, alongside 41, Capsa Banting, Capsa Susun, Remi, and Truf."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Card games as a family are clearly huge in Indonesia, but no source ranks one named game above the others. 41 (Empat Satu) and Capsa (Big Two and Chinese poker) are strong alternatives. New slug: cangkul."
+    },
+    {
+      "rank": 4,
+      "name": "Carrom",
+      "localName": "Karambol",
+      "slug": "carrom",
+      "kind": "dexterity",
+      "why": "Carrom boards are standard equipment at neighborhood guard posts and roadside gathering spots.",
+      "evidence": [
+        {
+          "url": "https://mojok.co/esai/karambol-olahraga-yang-paling-merakyat-dan-indonesia-banget/",
+          "title": "Karambol, Olahraga yang Paling Merakyat dan Indonesia Banget",
+          "publisher": "Mojok.co",
+          "supports": "Says carrom boards are \"banyak disediakan di pos-pos ronda di seluruh lingkungan RT di Indonesia\", more common there than billiard tables or futsal courts."
+        }
+      ],
+      "confidence": "low",
+      "notes": "One essay source plus general cultural knowledge. No federation or survey data found."
+    },
+    {
+      "rank": 5,
+      "name": "Congklak (mancala)",
+      "localName": "Congklak / Dakon",
+      "slug": "congklak",
+      "kind": "board",
+      "why": "The best known traditional board game across the archipelago, under many regional names, though today it is played mostly by children and at cultural events.",
+      "evidence": [
+        {
+          "url": "https://sonobudoyo.jogjaprov.go.id/en/tulisan/read/congklak-dan-dakon-jejak-permainan-kuno-yang-tetap-hidup-hingga-kini",
+          "title": "Congklak and Dakon: The Ancient Traditional Game That Lives On Today",
+          "publisher": "Museum Sonobudoyo, Yogyakarta provincial government",
+          "supports": "Says \"the game is known by many different names throughout Indonesia\": dakon or congkak in Java, congklak in Sumatra, dentuman lamban in Lampung, and several names in Sulawesi."
+        },
+        {
+          "url": "https://data.goodstats.id/statistic/10-provinsi-paling-aktif-melakukan-permainan-tradisional-pada-september-2025-LRQWS",
+          "title": "10 Provinsi Paling Aktif Melakukan Permainan Tradisional pada September 2025",
+          "publisher": "GoodStats (citing BPS Susenas)",
+          "supports": "BPS Susenas September 2025 found \"7,88% penduduk berumur lima tahun ke atas pernah melakukan permainan tradisional\"; congklak is listed as an example of a traditional game."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Widely known, but current play rates are uncertain; the BPS figure covers all traditional games, not congklak alone. New slug: congklak (could share a slug with other Southeast Asian mancala such as sungka if the atlas groups them)."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "Monopoly",
+      "localName": "Monopoli",
+      "slug": "monopoly",
+      "kind": "board",
+      "why": "Monopoli is the classic family board game in Indonesia, sold for decades by several local makers in their own unlicensed versions and now in an official Bali edition.",
+      "evidence": [
+        {
+          "url": "https://www.orami.co.id/magazine/board-game",
+          "title": "15 Rekomendasi Board Game Seru, Cocok Dimainkan Bersama!",
+          "publisher": "Orami",
+          "supports": "Names ular tangga and monopoli as the familiar classic board games (\"Bagaimana dengan permainan, seperti ular tangga atau monopoli?\")."
+        },
+        {
+          "url": "https://indonesiaexpat.id/news/iconic-board-game-monopoly-to-launch-bali-edition-in-2025",
+          "title": "Iconic Board Game Monopoly to Launch Bali Edition in 2025",
+          "publisher": "Indonesia Expat",
+          "supports": "Bali became the first location in Indonesia to get its own licensed Monopoly edition, launched in 2025 with the tourism ministry's deputy minister opening the event."
+        },
+        {
+          "url": "https://worldofmonopoly.com/albert/indonesia.htm",
+          "title": "Monopoly in Indonesia",
+          "publisher": "World of Monopoly (fan site)",
+          "supports": "Fan catalogue of Indonesian editions: says \"it was and is frequently copied\" and lists many local versions such as Monopoli Kreasi Baru, Monopoli Eksklusif, Monopoli Gaya Baru, and Monopoli Laga Nasional from several Indonesian manufacturers; the first official Hasbro edition of Indonesia appeared in 2009."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Cultural evidence only; no sales figures. The number of local copies by different makers is a sign of how widely it is played."
+    },
+    {
+      "rank": 2,
+      "name": "UNO",
+      "localName": "UNO",
+      "slug": "uno",
+      "kind": "card",
+      "why": "UNO is the standard hangout and family card game in Indonesian media coverage and is commonly stocked in cafes.",
+      "evidence": [
+        {
+          "url": "https://www.bola.com/ragam/read/5059146/cara-bermain-uno-dan-aturannya",
+          "title": "Cara bermain UNO dan aturannya",
+          "publisher": "Bola.com",
+          "supports": "Says it is common to see UNO cards provided in cafes because the game suits playing while hanging out with friends (\"tidak jarang Anda melihat tersedianya kartu UNO di kafe-kafe\")."
+        },
+        {
+          "url": "https://www.popbela.com/career/inspiration/sejarah-asal-usul-kartu-uno-bermula-dari-perdebatan-ayah-anak-00-m9g5t-fymyw3",
+          "title": "Sejarah asal-usul kartu UNO",
+          "publisher": "Popbela (IDN Media)",
+          "supports": "Indonesian lifestyle coverage of UNO's history, noting its global sales and presence in Indonesia."
+        }
+      ],
+      "confidence": "low",
+      "notes": "No Indonesian sales data found. Placed second behind Monopoly on judgment; the two could swap."
+    },
+    {
+      "rank": 3,
+      "name": "Pokemon Trading Card Game",
+      "localName": "Pokemon Kartu Koleksi",
+      "slug": "pokemon-tcg",
+      "kind": "card",
+      "why": "Pokemon has the largest organized tabletop play in Indonesia, with an official Indonesian language edition and record tournament turnout.",
+      "evidence": [
+        {
+          "url": "https://gizmologi.id/game/indonesia-master-ball-league-catat-sejarah/",
+          "title": "2025-26 Indonesia Master Ball League Catat Sejarah",
+          "publisher": "Gizmologi",
+          "supports": "Quotes Pokemon TCG Asia tournament director Jushiro Kitamura: \"Selama dua hari penyelenggaraan, event ini dihadiri oleh total 1.544 pemain\", a 160.5% increase over the previous year."
+        },
+        {
+          "url": "https://kumparan.com/kumparanhits/indonesia-jadi-salah-satu-negara-dengan-komunitas-pokemon-terbesar-di-asia-27vysUFw2V2",
+          "title": "Indonesia Jadi Salah Satu Negara dengan Komunitas Pokemon Terbesar di Asia",
+          "publisher": "Kumparan",
+          "supports": "Says Indonesia has the fastest growing community among the Pokemon Championship Series Asia host countries, and that participation had never passed 1,000 before this Master Ball League."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Organized play data is solid, but casual play size versus UNO or Monopoly is unknown, so the rank is judgment."
+    },
+    {
+      "rank": 4,
+      "name": "Yu-Gi-Oh! Trading Card Game",
+      "localName": "Yu-Gi-Oh!",
+      "slug": "yugioh",
+      "kind": "card",
+      "why": "Yu-Gi-Oh! runs regular official events in Indonesia with hundreds of players, and an Indonesian won the 2018 Asia Championship.",
+      "evidence": [
+        {
+          "url": "https://ygoprodeck.com/tournament/yot-indonesia-2025-ae-3718",
+          "title": "YOT Indonesia 2025 (AE) 2025-10-25 - Indonesia - 473 Duelists",
+          "publisher": "YGOPRODeck",
+          "supports": "The Yu-Gi-Oh! Open Tournament Indonesia 2025 recorded 473 duelists."
+        },
+        {
+          "url": "https://www.yugioh-card.com/asia/event/yu-gi-oh-open-tournament-indonesia-2025/",
+          "title": "Yu-Gi-Oh! Open Tournament Indonesia 2025",
+          "publisher": "Konami",
+          "supports": "Official event page for the 25 to 26 October 2025 open tournament in Indonesia."
+        },
+        {
+          "url": "https://ygoprodeck.com/tournament/yu-gi-oh-indonesia-city-duel-jakarta-2025-2984",
+          "title": "Yu-Gi-Oh! Indonesia City Duel Jakarta 2025",
+          "publisher": "YGOPRODeck",
+          "supports": "Lists the 20 April 2025 Jakarta City Duel at approximately 256 duelists."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Organized play counts only. Magic: The Gathering also has store communities in several cities (Friday Night Magic), but no player counts were found."
+    },
+    {
+      "rank": 5,
+      "name": "Werewolf (social deduction card game)",
+      "localName": "Werewolf",
+      "slug": "mafia",
+      "kind": "card",
+      "why": "Werewolf is described as one of the board games that has been popular in Indonesia for several years and is a fixture of board game cafes.",
+      "evidence": [
+        {
+          "url": "https://www.orami.co.id/magazine/board-game",
+          "title": "15 Rekomendasi Board Game Seru, Cocok Dimainkan Bersama!",
+          "publisher": "Orami",
+          "supports": "Calls Werewolf a \"permainan papan yang sudah cukup populer di Indonesia sejak beberapa tahun belakangan\"."
+        },
+        {
+          "url": "https://duniagames.co.id/amp/discover/article/review-dots-board-game-cafe/en",
+          "title": "Review Dots Board Game Cafe",
+          "publisher": "Dunia Games",
+          "supports": "Lists Werewolf among the popular board games at a Jakarta board game cafe, with Splendor and King of Tokyo."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Edge case: Werewolf descends from the folk game Mafia (designed by Dimitry Davidoff), and Indonesian players mostly use published editions such as One Night Ultimate Werewolf, so it sits in modern. New slug: werewolf. Thin evidence; Jenga or Scrabble could fill this spot instead."
+    }
+  ],
+  "openQuestions": "No national survey or sales data ranks specific tabletop games in Indonesia. The best card game for the traditional list is unclear (cangkul, 41, capsa, and remi all have claims). Online gaple and capsa apps are very large but were not used as primary evidence. Modern ranks 1, 2, and 5 rest on cultural coverage, not numbers."
+}

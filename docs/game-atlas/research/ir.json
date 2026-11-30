@@ -1,0 +1,124 @@
+{
+  "iso2": "IR",
+  "country": "Iran",
+  "researchedOn": "2026-11-30",
+  "summary": "Iran is one of the homes of the board game: Persian legend credits the invention of nard, the ancestor of backgammon, to the Sasanian era, and chess came west through Persia. Today takhte nard and chess are household games, and card nights center on Persian partnership games like Hokm and Shelem, with Pasur as a fishing game favorite. Among modern games, the social deduction game Mafia is hugely visible, with a six-season streaming show built around play.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Takhte nard (backgammon)",
+      "localName": "تخته‌نرد",
+      "slug": "backgammon",
+      "kind": "board",
+      "why": "Iran's classic two-player board game, with Persian roots going back to the Sasanian era and boards sold in every style in Iranian markets.",
+      "evidence": [
+        { "url": "https://fa.wikipedia.org/wiki/%D8%AA%D8%AE%D8%AA%D9%87%E2%80%8C%D9%86%D8%B1%D8%AF", "title": "تخته‌نرد", "publisher": "Wikipedia (Persian)", "supports": "Says backgammon is common among the peoples of Eastern Europe and the Middle East, \"به ویژه مردم ایران\" (especially the people of Iran), and lists many kinds of boards sold in Iranian markets, from inlaid khatam to carved walnut." },
+        { "url": "https://en.wikipedia.org/wiki/Nard_(game)", "title": "Nard (game)", "publisher": "Wikipedia", "supports": "Calls nard \"a historical Persian tables game for two players\" that \"has been historically popular in Persia,\" with legend crediting its invention to Ardashir or Bozorgmehr." }
+      ],
+      "confidence": "medium",
+      "notes": "Uses the shared backgammon slug; Iranian nard is played on the same board, and the name takhte nard covers both."
+    },
+    {
+      "rank": 2,
+      "name": "Hokm",
+      "localName": "حکم",
+      "slug": "hokm",
+      "kind": "card",
+      "why": "The best loved card game in Iran, a four-player partnership trick-taking game played at family gatherings everywhere.",
+      "evidence": [
+        { "url": "https://en.wikipedia.org/wiki/Hokm", "title": "Hokm", "publisher": "Wikipedia", "supports": "\"Under the name hokm (Persian: حُکْم, trumps) it is very popular in Iran.\"" },
+        { "url": "https://fa.wikipedia.org/wiki/%D8%AD%DA%A9%D9%85_(%D8%A8%D8%A7%D8%B2%DB%8C)", "title": "حکم (بازی)", "publisher": "Wikipedia (Persian)", "supports": "\"در میان بازی‌های ورق حکم نزد ایرانیان از محبوبیت زیادی برخوردار است\" (among card games, Hokm is very popular with Iranians); the four-player version is the most popular form." },
+        { "url": "https://www.pagat.com/national/iran.html", "title": "Card games in Iran", "publisher": "Pagat", "supports": "Lists Hokm first among the card games currently played in Iran." }
+      ],
+      "confidence": "medium",
+      "notes": "Persian Wikipedia ranks Shelem second after Hokm, which supports Hokm as the top card game."
+    },
+    {
+      "rank": 3,
+      "name": "Chess (shatranj)",
+      "localName": "شطرنج",
+      "slug": "chess",
+      "kind": "board",
+      "why": "Chess passed into the wider world through Persia, and modern Iran has a national federation since 1951 and more than twenty grandmasters.",
+      "evidence": [
+        { "url": "https://fa.wikipedia.org/wiki/%D8%B4%D8%B7%D8%B1%D9%86%D8%AC_%D8%AF%D8%B1_%D8%A7%DB%8C%D8%B1%D8%A7%D9%86", "title": "شطرنج در ایران", "publisher": "Wikipedia (Persian)", "supports": "\"فدراسیون شطرنج ایران در سال ۱۳۳۰ خورشیدی (۱۹۵۱ میلادی) تأسیس شد\" (the Iran Chess Federation was founded in 1951); \"تاکنون ۲۲ شطرنج‌باز ایرانی موفق به کسب عنوان استاد بزرگ شطرنج شده‌اند\" (22 Iranian players have earned the grandmaster title); modern chess \"محبوبیت یافت\" (became popular) in Iran." }
+      ],
+      "confidence": "low",
+      "notes": "Only one source checked; registered player counts were not found before the session's search budget ran out. Likely deserves medium or high with federation numbers."
+    },
+    {
+      "rank": 4,
+      "name": "Shelem (Rok)",
+      "localName": "شلم",
+      "slug": "shelem",
+      "kind": "card",
+      "why": "An Iranian bidding and trick-taking partnership game, described as the country's most popular card game after Hokm.",
+      "evidence": [
+        { "url": "https://fa.wikipedia.org/wiki/%D8%B4%D9%84%D9%85_(%D8%A8%D8%A7%D8%B2%DB%8C)", "title": "شلم (بازی)", "publisher": "Wikipedia (Persian)", "supports": "\"شِلِم، روک یا روکن ... بعد از حکم (بازی)، محبوب‌ترین بازی ورق محسوب می‌شود\" (Shelem, Rok, or Rokn is considered the most popular card game after Hokm)." },
+        { "url": "https://www.pagat.com/national/iran.html", "title": "Card games in Iran", "publisher": "Pagat", "supports": "Lists Rok, also called Shelem, among the card games currently played in Iran." },
+        { "url": "https://en.wikipedia.org/wiki/Shelem", "title": "Shelem", "publisher": "Wikipedia", "supports": "Describes Shelem as \"an Iranian trick-taking card game with four players in two partnerships.\"" }
+      ],
+      "confidence": "medium",
+      "notes": ""
+    },
+    {
+      "rank": 5,
+      "name": "Pasur (Chahar barg)",
+      "localName": "پاسور / چهاربرگ",
+      "slug": "pasur",
+      "kind": "card",
+      "why": "A fishing card game, cousin of Egyptian Basra and Italian Scopa, that is widely played in Iran.",
+      "evidence": [
+        { "url": "https://en.wikipedia.org/wiki/Pasur_(card_game)", "title": "Pasur (card game)", "publisher": "Wikipedia", "supports": "\"Played widely in Iran\"; similar to the Egyptian game of Bastra." },
+        { "url": "https://fa.wikipedia.org/wiki/%DA%86%D9%87%D8%A7%D8%B1%D8%A8%D8%B1%DA%AF", "title": "چهاربرگ", "publisher": "Wikipedia (Persian)", "supports": "\"بازی چهاربرگ یک بازی رایج و محبوب ایرانی است\" (Chahar barg is a common and popular Iranian game); also called Haft-khaj, Yazdah, Pasur, and Sur." },
+        { "url": "https://www.pagat.com/national/iran.html", "title": "Card games in Iran", "publisher": "Pagat", "supports": "Lists Pâsur, also called Chahâr barg, among the card games currently played in Iran." }
+      ],
+      "confidence": "medium",
+      "notes": "Dooz (Iranian three or nine men's morris, played in coffee houses per Persian Wikipedia) is a candidate for this list but had thinner evidence."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "Mafia",
+      "localName": "مافیا",
+      "slug": "mafia",
+      "kind": "card",
+      "why": "A social deduction game with enough of a following in Iran to carry a six-season streaming show built entirely around play.",
+      "evidence": [
+        { "url": "https://en.wikipedia.org/wiki/Mafia_Nights", "title": "Mafia Nights", "publisher": "Wikipedia", "supports": "An Iranian show \"based on the Mafia game\"; Filimo renewed it for a fifth series, and producers later said it had become repetitive \"due to the large number of episodes and seasons.\"" },
+        { "url": "https://fa.wikipedia.org/wiki/%D8%B4%D8%A8%E2%80%8C%D9%87%D8%A7%DB%8C_%D9%85%D8%A7%D9%81%DB%8C%D8%A7", "title": "شب‌های مافیا", "publisher": "Wikipedia (Persian)", "supports": "The first episode was released on Filimo on 27 Aban 1399 (18 November 2020); the show ran to 30 Ordibehesht 1403 with six seasons and 84 episodes." },
+        { "url": "https://fa.wikipedia.org/wiki/%D9%85%D8%A7%D9%81%DB%8C%D8%A7_(%D8%A8%D8%A7%D8%B2%DB%8C_%DA%AF%D8%B1%D9%88%D9%87%DB%8C)", "title": "مافیا (بازی گروهی)", "publisher": "Wikipedia (Persian)", "supports": "Lists the home video series Shab-e Mafia among works adapted from the game." }
+      ],
+      "confidence": "low",
+      "notes": "Counted as modern because the game has a credited designer (Dimitry Davidoff, 1986), though no company owns it; most players treat it as a party game. The sources show the show's scale, not player counts, so confidence stays low until a survey or news source on play is found."
+    },
+    {
+      "rank": 2,
+      "name": "Monopoly (Iropoly)",
+      "localName": "مونوپولی / ایروپولی",
+      "slug": "monopoly",
+      "kind": "board",
+      "why": "The economic board game is common enough in Iran to have its own local names, Iropoly and Ropoly.",
+      "evidence": [
+        { "url": "https://fa.wikipedia.org/wiki/%D9%85%D9%88%D9%86%D9%88%D9%BE%D9%88%D9%84%DB%8C_(%D8%A8%D8%A7%D8%B2%DB%8C)", "title": "مونوپولی (بازی)", "publisher": "Wikipedia (Persian)", "supports": "\"که در ایران به نام ایروپولی و روپولی هم شناخته می‌شود\" (also known in Iran as Iropoly and Ropoly)." }
+      ],
+      "confidence": "low",
+      "notes": "Shows local adoption only; no Iranian sales or survey data found."
+    },
+    {
+      "rank": 3,
+      "name": "Mench (Mensch ärgere Dich nicht)",
+      "localName": "منچ",
+      "slug": "mensch-argere-dich-nicht",
+      "kind": "board",
+      "why": "The German race game is a household staple in Iran under a Persian name taken from its German title.",
+      "evidence": [
+        { "url": "https://fa.wikipedia.org/wiki/%D9%85%D9%86%DA%86", "title": "منچ", "publisher": "Wikipedia (Persian)", "supports": "\"نام منچ در ایران برگرفته از واژه نخست نام آلمانی این بازی\" (the name Mench in Iran comes from the first word of the game's German name); credits its invention to Josef Friedrich Schmidt." }
+      ],
+      "confidence": "low",
+      "notes": "Placed in modern because Mensch ärgere Dich nicht has a credited designer and an owning publisher (Schmidt Spiele), unlike Ludo. If the Atlas would rather group it with Ludo, move it to traditional under the ludo slug. Evidence shows the game is known in Iran, not how widely it is played."
+    }
+  ],
+  "openQuestions": "Only three modern picks could be sourced: the shared web search budget ran out before Persian-language news on board game cafes, Iranian publishers, or UNO, Jenga, and hobby titles could be checked, so modern ranks 4 and 5 are left empty rather than guessed. Chess federation player counts are also still needed."
+}

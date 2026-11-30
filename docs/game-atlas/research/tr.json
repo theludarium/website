@@ -1,0 +1,221 @@
+{
+  "iso2": "TR",
+  "country": "Turkey",
+  "researchedOn": "2026-11-30",
+  "summary": "Turkish game life centers on the kahvehane, the neighborhood coffeehouse, where okey tiles and tavla boards are always out. Chess has become a mass school and club activity, with more licensed players than any other sport in the country. Modern box games are a smaller, mostly family and party market led by Hasbro and Mattel classics.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Okey",
+      "localName": "Okey",
+      "slug": "okey",
+      "kind": "tile",
+      "why": "Okey is the default game of Turkish coffeehouses and is described as far more widely played than tavla.",
+      "evidence": [
+        {
+          "url": "https://immaterieelerfgoed.be/nl/erfgoederen/tavla-en-okey-spelen/pdf",
+          "title": "Tavla en Okey spelen",
+          "publisher": "Werkplaats immaterieel erfgoed (Flemish intangible heritage inventory)",
+          "supports": "States \"Okey is veel populairder\" than tavla, and that okey accounts for about 80 percent of the games played in cafes and tea houses, with tavla and card games making up the other 20 percent, adding that this is the case in Turkey and among Turks in Belgium."
+        },
+        {
+          "url": "https://www.dailysabah.com/turkey/turkeys-favorite-coffeehouse-games-go-digital-in-time-of-pandemic/news",
+          "title": "Turkey's favorite coffeehouse games go digital in time of pandemic",
+          "publisher": "Daily Sabah",
+          "supports": "Describes okey as \"a blend of mahjong and rummy which is wildly popular in the coffeehouses across the country\"."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Traditional: no owner, played with common tile sets. The 80 percent figure comes from a heritage inventory file built from community testimony, not a national survey. Okey 101 (101 Okey) is a widely played variant counted here under okey."
+    },
+    {
+      "rank": 2,
+      "name": "Backgammon",
+      "localName": "Tavla",
+      "slug": "backgammon",
+      "kind": "board",
+      "why": "Tavla is the other fixture of the coffeehouse table and the game most strongly tied to Turkish identity abroad.",
+      "evidence": [
+        {
+          "url": "https://immaterieelerfgoed.be/nl/erfgoederen/tavla-en-okey-spelen/pdf",
+          "title": "Tavla en Okey spelen",
+          "publisher": "Werkplaats immaterieel erfgoed (Flemish intangible heritage inventory)",
+          "supports": "Names tavla and okey together as the games of Turkish tea houses, with tavla and card games sharing the roughly 20 percent of play that is not okey."
+        },
+        {
+          "url": "https://www.hurriyet.com.tr/galeri-kahvelerde-oyun-yasak-mi-serbest-mi-41822349",
+          "title": "Kahvelerde oyun yasak mi serbest mi?",
+          "publisher": "Hürriyet (1 June 2021)",
+          "supports": "National news on pandemic rules for kahvehane and kıraathane venues names \"kağıt-okey, tavla\" as the games covered by the ban."
+        },
+        {
+          "url": "https://www.dailysabah.com/life/2014/10/11/top-tavla-tips-for-expats-to-play-like-a-turk",
+          "title": "Top Tavla tips for expats to play like a Turk",
+          "publisher": "Daily Sabah (11 October 2014)",
+          "supports": "Says tavla \"can easily be considered Turkey's national game\" and \"Any tea garden or coffeehouse will always have tavla.\""
+        }
+      ],
+      "confidence": "medium",
+      "notes": "No national federation exists yet; a Türkiye Tavla Birliği runs championships. No survey gives a player count."
+    },
+    {
+      "rank": 3,
+      "name": "Chess",
+      "localName": "Satranç",
+      "slug": "chess",
+      "kind": "board",
+      "why": "Chess has the most licensed athletes of any sport in Turkey, driven by school programs, though casual play is less common than okey or tavla.",
+      "evidence": [
+        {
+          "url": "https://www.haberturk.com/satrancta-parliyoruz-haberler-3759098",
+          "title": "Satrançta parlıyoruz",
+          "publisher": "Habertürk (25 January 2025)",
+          "supports": "Reports licensed chess players rose \"30 binden 1 milyon 631 bin 075'e\" and states \"Satranç, Türkiye'de en fazla lisanslı sporcuya sahip spor dalı.\""
+        },
+        {
+          "url": "https://www.aa.com.tr/tr/spor/satrancta-kadin-sporcu-sayisi-artiyor/1373633",
+          "title": "Satrançta kadın sporcu sayısı artıyor",
+          "publisher": "Anadolu Ajansı (24 January 2019)",
+          "supports": "Cites \"900 bine yaklaşan lisanslı sporcu sayısı\" and 302,324 licensed women players, up from 47,340 in 2012."
+        }
+      ],
+      "confidence": "high",
+      "notes": "Ranked third, not first: license totals count everyone ever registered (many through schools), which measures reach rather than regular adult play. Coffeehouse sources put okey and tavla ahead for everyday play."
+    },
+    {
+      "rank": 4,
+      "name": "Batak",
+      "localName": "Batak",
+      "slug": "batak",
+      "kind": "card",
+      "why": "Batak, a bidding trick-taking game, is one of the standard card games of Turkish coffeehouses and homes.",
+      "evidence": [
+        {
+          "url": "https://www.pagat.com/national/turkey.html",
+          "title": "Card games in Turkey",
+          "publisher": "Pagat.com (John McLeod)",
+          "supports": "Lists Batak among the main Turkish games with the standard pack, describing it as a four player game similar to Oh Hell!, and notes the 52 card pack is in general use in Turkey."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Widely assumed to be among the top card games, but the only independent source found describes rather than ranks it. App store listings call it Turkey's favorite, which is promotional."
+    },
+    {
+      "rank": 5,
+      "name": "Pishti",
+      "localName": "Pişti",
+      "slug": "pisti",
+      "kind": "card",
+      "why": "Pişti, a fishing game, is the simplest and most broadly known Turkish card game, played across generations.",
+      "evidence": [
+        {
+          "url": "https://www.pagat.com/fishing/pishti.html",
+          "title": "Pishti",
+          "publisher": "Pagat.com (John McLeod)",
+          "supports": "Describes Pişti as a popular Turkish game for a standard 52 card pack, usually played by four in partnerships, also called pişpirik."
+        },
+        {
+          "url": "https://www.milliyet.com.tr/oyun/pisti-nasil-oynanir-oyun-kurallari-ve-taktikleri-6334850",
+          "title": "Pişti nasıl oynanır? Oyun kuralları ve taktikleri",
+          "publisher": "Milliyet",
+          "supports": "National newspaper rules guide: \"Eski dönemlerden bu yana kadar iskambil oyunları arasında en çok oynanan bir oyun olmaktadır.\""
+        }
+      ],
+      "confidence": "low",
+      "notes": "Batak and pişti could swap places; no data separates them. King (Turkish King) and papaz kaçtı are close alternatives. Turkish draughts (Türk daması) has clubs and hosted the first Turkish Draughts World Championship in İzmir in 2014, but evidence of mass play was thinner than for these card games."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "Monopoly",
+      "localName": "Monopoly",
+      "slug": "monopoly",
+      "kind": "board",
+      "why": "Monopoly is the best known box game in Turkey, with a national edition whose cities were picked by a public vote.",
+      "evidence": [
+        {
+          "url": "https://www.cnnturk.com/yasam/diger/monopolyde-giresun-istanbul-cekismesi-233665",
+          "title": "Monopoly'de Giresun-İstanbul çekişmesi",
+          "publisher": "CNN Türk (12 February 2010)",
+          "supports": "Reports that for the Monopoly Türkiye vote \"günde ortalama 15 bin kişi\" visited turkiyeoyveriyor.com to vote for their city."
+        },
+        {
+          "url": "https://www.akakce.com/kutu-oyunu.html",
+          "title": "Kutu Oyunu fiyatları",
+          "publisher": "Akakçe (price comparison site)",
+          "supports": "Lists Monopoly first among the five most popular brands in the board game category for November 2026, based on Akakçe shopper data."
+        },
+        {
+          "url": "https://www.webtekno.com/eglenceli-kutu-oyunlari-h139406.html",
+          "title": "Eğlenceli kutu oyunları",
+          "publisher": "Webtekno (23 December 2023)",
+          "supports": "Refers to \"Tabu, Monopoly gibi klasiklerden\", treating both as the familiar classics of Turkish game nights."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "No Turkish sales data by title was found. Akakçe brand popularity is supporting evidence only."
+    },
+    {
+      "rank": 2,
+      "name": "Taboo",
+      "localName": "Tabu",
+      "slug": "taboo",
+      "kind": "party",
+      "why": "Tabu is the classic Turkish party game and is named alongside Monopoly as a household standard.",
+      "evidence": [
+        {
+          "url": "https://www.webtekno.com/eglenceli-kutu-oyunlari-h139406.html",
+          "title": "Eğlenceli kutu oyunları",
+          "publisher": "Webtekno (23 December 2023)",
+          "supports": "Names Tabu with Monopoly as the classics readers may already be tired of."
+        },
+        {
+          "url": "https://www.akakce.com/kutu-oyunu.html",
+          "title": "Kutu Oyunu fiyatları",
+          "publisher": "Akakçe (price comparison site)",
+          "supports": "Tabu A4626 and Tabu Elektronik appear in the site's most compared board games list."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Hasbro brand. Strong reputation in Turkey, but no survey or sales figure found."
+    },
+    {
+      "rank": 3,
+      "name": "UNO",
+      "localName": "Uno",
+      "slug": "uno",
+      "kind": "card",
+      "why": "UNO is the most widely stocked box game in Turkish retail and a staple of board game cafes.",
+      "evidence": [
+        {
+          "url": "https://www.akakce.com/kutu-oyunu.html",
+          "title": "Kutu Oyunu fiyatları",
+          "publisher": "Akakçe (price comparison site)",
+          "supports": "Uno Kartlar W2087 tops the most compared board games list with 226 sellers, followed by Uno Flip with 51 sellers."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Seller counts show availability, not plays. Could rank above Tabu."
+    },
+    {
+      "rank": 4,
+      "name": "Jenga",
+      "localName": "Jenga",
+      "slug": "jenga",
+      "kind": "dexterity",
+      "why": "Jenga was named among the games Turkish families turned to when box game sales jumped in 2020.",
+      "evidence": [
+        {
+          "url": "https://www.posta.com.tr/yazarlar/murat-gulderen/cep-oyunlarina-meydan-okuyorlar-2261032",
+          "title": "Cep oyunlarına meydan okuyorlar",
+          "publisher": "Posta (13 June 2020)",
+          "supports": "Says PayTR data showed box game sales in March to May rose \"yüzde 86\" year on year, estimates the Turkish box game market at \"100 milyon TL civarında\", and names Monopoly, Pandemic, Jenga and Trivial Pursuit as games families turned to."
+        }
+      ],
+      "confidence": "low",
+      "notes": "One newspaper column; no ranking by title."
+    }
+  ],
+  "openQuestions": "No Turkish survey or title-level sales data for board games was found, so the modern list leans on retail popularity and press mentions. Only four modern games could be defended; a fifth (Risk, Scrabble, Rummikub, or Exploding Kittens) had no Turkish source beyond retailer product pages or travel guides. Batak versus pişti order is unsettled, and King or Turkish draughts could replace either. Taboo uses slug taboo, which is not on the shared list."
+}

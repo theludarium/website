@@ -1,0 +1,245 @@
+{
+  "iso2": "CA",
+  "country": "Canada",
+  "researchedOn": "2026-11-30",
+  "summary": "Canada shares North America's mass market favourites, with Monopoly, UNO, and Scrabble in most homes and Pokémon cards topping game sales. Its own traditions run through card tables and cottages: euchre and cribbage across much of the country, regional games like Kaiser and Forty-Fives, and crokinole, a tabletop flicking game that grew up in rural Ontario. Canadians also invented Trivial Pursuit.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Euchre",
+      "localName": "Euchre",
+      "slug": "euchre",
+      "kind": "card",
+      "why": "The trick-taking game most often named as Canada's widespread card table favourite, strongest in Ontario and the East.",
+      "evidence": [
+        {
+          "url": "https://pagat.com/national/canada.html",
+          "title": "Card games in Canada",
+          "publisher": "Pagat (John McLeod)",
+          "supports": "'Various forms of Euchre are popular across a wide area of Canada, as are Cribbage and 9-5-2.'"
+        },
+        {
+          "url": "https://pagat.com/euchre/euchre.html",
+          "title": "Euchre",
+          "publisher": "Pagat (John McLeod)",
+          "supports": "'Euchre is popular across a wide area of Canada (from Nova Scotia to the Midwest)'."
+        },
+        {
+          "url": "https://www.thecanadianencyclopedia.ca/en/article/games",
+          "title": "Games",
+          "publisher": "The Canadian Encyclopedia",
+          "supports": "Describes adult card playing with 'euchre and whist being the most popular in English-speaking Canada'."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "No national survey of card games in Canada was found. Regional favourites include Kaiser in Saskatchewan, Forty-Fives in Nova Scotia, and 120s and 45s in Newfoundland (Pagat)."
+    },
+    {
+      "rank": 2,
+      "name": "Cribbage",
+      "localName": "Crib (Cribble in Quebec)",
+      "slug": "cribbage",
+      "kind": "card",
+      "why": "Played coast to coast, in both English and French Canada, with its own name in Quebec and Newfoundland.",
+      "evidence": [
+        {
+          "url": "https://pagat.com/national/canada.html",
+          "title": "Card games in Canada",
+          "publisher": "Pagat (John McLeod)",
+          "supports": "Cribbage is popular across a wide area of Canada; French-speaking Canadians play Cribbage (called Cribble); Crib is among Newfoundland's popular games."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Widely described as a Canadian staple, but only one solid source was fetched; a CBC guide to cribbage could not be loaded."
+    },
+    {
+      "rank": 3,
+      "name": "Chess",
+      "localName": "Chess / Échecs",
+      "slug": "chess",
+      "kind": "board",
+      "why": "The classic strategy game played across the country, with a national sport organization that runs rated play.",
+      "evidence": [
+        {
+          "url": "https://www.chess.ca/en/",
+          "title": "Chess Federation of Canada",
+          "publisher": "Chess Federation of Canada",
+          "supports": "The CFC describes itself as Canada's National Sport Organization for chess and runs a national rating system."
+        },
+        {
+          "url": "https://www.thecanadianencyclopedia.ca/en/article/games",
+          "title": "Games",
+          "publisher": "The Canadian Encyclopedia",
+          "supports": "Lists chess among the traditional European games, with chequers, backgammon, and nine men's morris, that early Canadians often made by hand."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Ranked on likely reach by analogy with the United States; no Canadian survey or membership figure was found."
+    },
+    {
+      "rank": 4,
+      "name": "Crokinole",
+      "localName": "Crokinole",
+      "slug": "crokinole",
+      "kind": "dexterity",
+      "why": "A tabletop flicking game played in Canadian homes for over 150 years, with its world championship held in Ontario.",
+      "evidence": [
+        {
+          "url": "https://magazine.atlantic.caa.ca/winter-2026/board-game-bliss",
+          "title": "Board game bliss",
+          "publisher": "CAA Atlantic Magazine",
+          "supports": "'Crokinole has been entertaining families for more than 150 years.'"
+        },
+        {
+          "url": "https://www.worldcrokinole.com/",
+          "title": "World Crokinole Championship",
+          "publisher": "World Crokinole Championship",
+          "supports": "The World Crokinole Championship is based in Tavistock, Ontario, Canada."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Traditional: no owner, and boards are made by many craftspeople. Its place is cultural weight; play numbers are probably smaller than the card games above."
+    },
+    {
+      "rank": 5,
+      "name": "Checkers",
+      "localName": "Checkers / Jeu de dames",
+      "slug": "checkers",
+      "kind": "board",
+      "why": "A household classic in both languages, with Quebec keeping its own big-board version.",
+      "evidence": [
+        {
+          "url": "https://www.thecanadianencyclopedia.ca/en/article/games",
+          "title": "Games",
+          "publisher": "The Canadian Encyclopedia",
+          "supports": "Chequers was among the games early Canadians made by hand, and in Quebec chequers (jeu de dames) was often played on a 12 x 12 board rather than 8 x 8."
+        }
+      ],
+      "confidence": "low",
+      "notes": "No modern Canadian figure found. Rummy (Rummy 500 in Newfoundland) and poker are alternatives."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "Monopoly",
+      "localName": "Monopoly",
+      "slug": "monopoly",
+      "kind": "board",
+      "why": "Named the favourite board game in Canada's four largest provinces in a 3,000 person survey.",
+      "evidence": [
+        {
+          "url": "https://www.casino.org/blog/canadas-favourite-board-games/",
+          "title": "Canada's Favourite Board Games by Province and Territory",
+          "publisher": "Casino.org",
+          "supports": "Survey of 3,000 Canadian residents, March 2023: Monopoly was the favourite board game in Ontario, Quebec, British Columbia, Alberta, and Newfoundland and Labrador."
+        },
+        {
+          "url": "https://magazine.atlantic.caa.ca/winter-2026/board-game-bliss",
+          "title": "Board game bliss",
+          "publisher": "CAA Atlantic Magazine",
+          "supports": "Names 'nearly century-old classics (think Monopoly, Scrabble and Clue)' as enduring favourites."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "The survey was run by a gambling information site and publishes no percentages or method beyond sample size, so it is weaker than a pollster's survey."
+    },
+    {
+      "rank": 2,
+      "name": "UNO",
+      "localName": "UNO",
+      "slug": "uno",
+      "kind": "card",
+      "why": "The world's top selling traditional game in retail tracking that includes Canada, and a provincial favourite in the 2023 survey.",
+      "evidence": [
+        {
+          "url": "https://www.ksl.com/article/51031177",
+          "title": "Why this popular card game is still relevant 52 years after its debut",
+          "publisher": "CNN (via KSL)",
+          "supports": "Citing Circana: Uno holds the top spot in the traditional games category and 'has held this title for two years globally'."
+        },
+        {
+          "url": "https://www.casino.org/blog/canadas-favourite-board-games/",
+          "title": "Canada's Favourite Board Games by Province and Territory",
+          "publisher": "Casino.org",
+          "supports": "Uno was the favourite game in Saskatchewan (March 2023 survey)."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "No Canada-only UNO sales figure was found."
+    },
+    {
+      "rank": 3,
+      "name": "Pokémon Trading Card Game",
+      "localName": "Pokémon TCG",
+      "slug": "pokemon-tcg",
+      "kind": "card",
+      "why": "A Pokémon card set was Canada's top selling games and puzzles product of 2024.",
+      "evidence": [
+        {
+          "url": "https://markets.financialcontent.com/pennwell.oilgasjournal/article/gnwcq-2025-1-29-circana-announces-its-annual-global-toy-industry-performance-award-winners",
+          "title": "Circana Announces its Annual Global Toy Industry Performance Award Winners",
+          "publisher": "Circana (press release)",
+          "supports": "Canada, Games and Puzzles, Top Selling Toy: 'Pokémon Scarlet and Violet 151 Ultra Premium Collection,' The Pokémon Company. 'Source: Circana, Retail Tracking Service, Value Sales, January-December 2024'."
+        },
+        {
+          "url": "https://toyassociation.org/PressRoom2/News/2026-News/global-toy-industry-rebounds-in-2025-as-sales-rise-7-percent.aspx",
+          "title": "Global toy industry rebounds in 2025 as sales rise 7 percent",
+          "publisher": "The Toy Association (reporting Circana)",
+          "supports": "'Pokémon retained its crown as the No. 1 toy property globally,' and 'Adult and card games, trading cards, and collectible figures ranked among the fastest growing segments' across Circana's 12 tracked markets in 2025."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Strong sales evidence, but many card buyers collect rather than play (Circana found only a quarter of U.S. adult buyers play), so it is not ranked higher."
+    },
+    {
+      "rank": 4,
+      "name": "Scrabble",
+      "localName": "Scrabble",
+      "slug": "scrabble",
+      "kind": "board",
+      "why": "A provincial favourite and one of the classics Canadians name alongside Monopoly.",
+      "evidence": [
+        {
+          "url": "https://www.casino.org/blog/canadas-favourite-board-games/",
+          "title": "Canada's Favourite Board Games by Province and Territory",
+          "publisher": "Casino.org",
+          "supports": "Scrabble was the favourite board game in Manitoba (March 2023 survey)."
+        },
+        {
+          "url": "https://magazine.atlantic.caa.ca/winter-2026/board-game-bliss",
+          "title": "Board game bliss",
+          "publisher": "CAA Atlantic Magazine",
+          "supports": "Names Monopoly, Scrabble and Clue as enduring classics."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Clue is a close alternative: the same survey reports it popular in every province without topping any."
+    },
+    {
+      "rank": 5,
+      "name": "Trivial Pursuit",
+      "localName": "Trivial Pursuit",
+      "slug": "trivial-pursuit",
+      "kind": "board",
+      "why": "Invented in Montreal and often called Canada's most famous game after hockey.",
+      "evidence": [
+        {
+          "url": "https://www.thecanadianencyclopedia.ca/en/article/trivial-pursuit",
+          "title": "Trivial Pursuit",
+          "publisher": "The Canadian Encyclopedia",
+          "supports": "Invented by Canadians Chris Haney and Scott Abbott in December 1979; 'The game sold 100,000 copies in Canada by the end of 1982.'"
+        },
+        {
+          "url": "https://magazine.atlantic.caa.ca/winter-2026/board-game-bliss",
+          "title": "Board game bliss",
+          "publisher": "CAA Atlantic Magazine",
+          "supports": "'Barring hockey, Trivial Pursuit is probably Canada's most famous game.'"
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Ranked on fame and reach rather than measured current play. The Game of Life (favourite in New Brunswick and Yukon) and Catan (Nova Scotia and PEI) are alternatives."
+    }
+  ],
+  "openQuestions": "No national pollster survey of Canadian game play was found (Léger, Angus Reid, Abacus, and Ipsos turned up nothing on specific games). The only per-game survey is a 2023 Casino.org poll without percentages. Traditional ranks are best judgment from card game references; a Canadian chess or cribbage participation figure would help. The research hit the shared web search limit before searching for Crokinole championship sizes or Quebec-specific data, so Quebec-specific favourites are not covered beyond what Pagat lists (Kaiser as Les Rois, Tarot, Trou du cul, Cribble)."
+}

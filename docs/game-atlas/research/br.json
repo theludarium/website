@@ -1,0 +1,263 @@
+{
+  "iso2": "BR",
+  "country": "Brazil",
+  "researchedOn": "2026-11-30",
+  "summary": "Brazilians gather around truco and dominó in bars, squares and family homes, and the country also runs Latin America's biggest live poker tour. On the modern side, two homegrown classics dominate memory and sales: Estrela's Banco Imobiliário and Grow's War. Hobby games are growing fast, but no national survey yet ranks individual titles.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Truco",
+      "localName": "Truco",
+      "slug": "truco",
+      "kind": "card",
+      "why": "Truco is played across the country in many regional variants and is widely called Brazil's most popular card game, with a national open tournament launched in 2025.",
+      "evidence": [
+        {
+          "url": "https://grandesnomesdapropaganda.com.br/mercado/truco-masters-promete-mudar-o-futuro-do-jogo-no-brasil/",
+          "title": "Truco Masters promete mudar o futuro do jogo no Brasil",
+          "publisher": "Grandes Nomes da Propaganda",
+          "supports": "Article of 1 September 2025 on the Truco Masters championship refers to \"o jogo de cartas mais popular do Brasil, o truco\"."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Truco",
+          "title": "Truco",
+          "publisher": "Wikipedia",
+          "supports": "\"Truco is popular in Brazil, with many regional variations\"; the game is associated with college culture and has featured in advertising campaigns."
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Truco",
+          "title": "Truco",
+          "publisher": "Wikipedia (Portuguese)",
+          "supports": "Says truco arrived with Italian, Portuguese and Spanish immigrants and then spread across the whole country (\"espalhando-se por todo o país\"), with variants such as truco paulista, truco mineiro and truco gaudério."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "No survey measures truco players. The rank rests on agreement across cultural sources. Truco paulista, truco mineiro and truco gaúcho are treated as one entry."
+    },
+    {
+      "rank": 2,
+      "name": "Dominoes",
+      "localName": "Dominó",
+      "slug": "dominoes",
+      "kind": "tile",
+      "why": "Dominó is a fixture of Brazilian bars and public squares, with tables built into many city plazas, especially for adults and older people.",
+      "evidence": [
+        {
+          "url": "https://www.correiobraziliense.com.br/webstories/flipar/2026/03/7370364-origem-desde-a-antiguidade-e-curiosidades-do-domino.html",
+          "title": "Origem desde a Antiguidade e curiosidades do dominó",
+          "publisher": "Correio Braziliense",
+          "supports": "\"No Brasil, por exemplo, o dominó é uma atividade muito comum em bares e praças públicas.\""
+        },
+        {
+          "url": "https://www.tupi.fm/?p=2340003",
+          "title": "Jogos que animavam tardes inteiras sem tecnologia e ainda hoje deixam saudade",
+          "publisher": "Super Rádio Tupi",
+          "supports": "Says groups can still be found playing dominó in squares, clubs and at bar tables, mainly among adults and older people."
+        },
+        {
+          "url": "https://teses.usp.br/teses/disponiveis/16/16134/tde-24032010-103339/en.php",
+          "title": "Master's dissertation on dominoes and older adults",
+          "publisher": "Universidade de São Paulo",
+          "supports": "Academic study chosen because of older people's preference for dominó as a traditional game played in public places."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "A national body, the Confederação Brasileira de Dominó, exists, but no membership figures were found."
+    },
+    {
+      "rank": 3,
+      "name": "Chess",
+      "localName": "Xadrez",
+      "slug": "chess",
+      "kind": "board",
+      "why": "Brazil has a century-old national chess federation and a national tournament circuit that grew to 32 stages across 24 states and the Federal District in 2024.",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Brazilian_Chess_Confederation",
+          "title": "Brazilian Chess Confederation",
+          "publisher": "Wikipedia",
+          "supports": "Founded on November 11, 1924, joined FIDE in 1935, and lists 19 constituent clubs and 30,000 members."
+        },
+        {
+          "url": "https://www.folhape.com.br/esportes/nordeste-xadrez/375767/",
+          "title": "Nordeste se destaca no xadrez e encerra o ano com aumento de torneios oficiais",
+          "publisher": "Folha de Pernambuco",
+          "supports": "CBX president: \"Após 22 etapas do Circuito Nacional em 2022 e 23 etapas em 2023, a confederação vai fechar 2024 com um aumento de 50%, totalizando 32 etapas, abrangendo 24 estados e o Distrito Federal\"."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "The 30,000 member figure on Wikipedia is undated. Federation numbers undercount casual and online play."
+    },
+    {
+      "rank": 4,
+      "name": "Buraco (Canasta)",
+      "localName": "Buraco",
+      "slug": "buraco",
+      "kind": "card",
+      "why": "Buraco, Brazil's name for the canasta family of games, is a staple family card game, and its leading online app calls itself the most popular online buraco in Brazil.",
+      "evidence": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Buraco_(jogo)",
+          "title": "Buraco (jogo)",
+          "publisher": "Wikipedia (Portuguese)",
+          "supports": "Says the game, also called Canasta or Canastra, spread in the 1940s in thousands of variations to Chile, Peru, Brazil and Argentina."
+        },
+        {
+          "url": "https://apps.apple.com/BR/app/id562305385",
+          "title": "Buraco Jogatina: Jogo de Carta",
+          "publisher": "Apple App Store (Brazil)",
+          "supports": "App store listing with about 53 thousand ratings that promotes itself as \"o Buraco online mais popular do Brasil\". Supporting only."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Strong in everyday life but poorly documented. Tranca, a close relative, may belong here instead or alongside it. Slug kept as buraco because the Brazilian rules differ from classic canasta."
+    },
+    {
+      "rank": 5,
+      "name": "Poker (Texas Hold'em)",
+      "localName": "Pôquer",
+      "slug": "poker",
+      "kind": "card",
+      "why": "Brazil hosts the biggest live poker tour in Latin America, and its national confederation, recognized by the Sports Ministry, counts about 12 million players.",
+      "evidence": [
+        {
+          "url": "https://bnldata.com.br/?p=159834",
+          "title": "Premiações nos patamares do futebol e reconhecimento como esporte da mente: entenda a influência do Brasil no Poker",
+          "publisher": "BNLData",
+          "supports": "Citing \"dados da Confederação Brasileira de Texas Hold'em (CBTH)\", says \"há cerca de 12 milhões de jogadores no país\" (18 May 2025)."
+        },
+        {
+          "url": "https://bnldata.com.br/premio-e-publico-recordes-do-evento-principal-do-bsop/",
+          "title": "Prêmio e público recordes do evento principal do BSOP",
+          "publisher": "BNLData",
+          "supports": "A BSOP Millions Start-Up event drew 4.161 entries in 2021, called \"o maior torneio de poker já realizado na América Latina\"."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "The 12 million figure comes from the confederation itself, without a published method. Written up as a game, not as gambling."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "Banco Imobiliário (Monopoly)",
+      "localName": "Banco Imobiliário",
+      "slug": "monopoly",
+      "kind": "board",
+      "why": "Estrela's licensed Monopoly, sold since 1944, was named the best-selling toy in Brazilian history in 2010 with more than 30 million units sold.",
+      "evidence": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Banco_Imobili%C3%A1rio",
+          "title": "Banco Imobiliário",
+          "publisher": "Wikipedia (Portuguese)",
+          "supports": "Calls it \"uma variação local do jogo internacionalmente conhecido como Monopoly\", launched by Estrela in 1944, and says in 2010 it was named \"brinquedo mais bem-sucedido em vendas na história do Brasil\" with \"mais de 30 milhões de unidades vendidas\"."
+        },
+        {
+          "url": "https://www.buscape.com.br/jogos-de-tabuleiro-board-games/jogo-banco-imobiliario-grande-estrela",
+          "title": "Jogo Banco Imobiliário Grande Estrela",
+          "publisher": "Buscapé",
+          "supports": "Price comparison page that repeats the claim of more than 30 million units sold. Supporting only."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Uses the monopoly slug because Banco Imobiliário is Estrela's licensed local version of Monopoly. The 30 million figure could not be traced to an original Estrela release."
+    },
+    {
+      "rank": 2,
+      "name": "War (Risk)",
+      "localName": "War",
+      "slug": "risk",
+      "kind": "board",
+      "why": "Grow's War, a Risk-style strategy game sold since 1972, is the publisher's top title and a shared reference point for generations of Brazilians.",
+      "evidence": [
+        {
+          "url": "https://exame.com/en/for-grown-ups-or-for-kids-grows-trump-card-is-betting-on-both",
+          "title": "For grown-ups or for kids? Grow's trump card is betting on both",
+          "publisher": "Exame",
+          "supports": "Describes \"War, the absolute leader of the brand since 1972\" (3 November 2025)."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Grow_Jogos_e_Brinquedos",
+          "title": "Grow Jogos e Brinquedos",
+          "publisher": "Wikipedia",
+          "supports": "Grow's founder came back from Europe fascinated with Risk; after release, \"the first five thousand units of War were sold out\", and its success led to a second game in 1973."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Uses the risk slug because War is a Brazilian adaptation of Risk, though Grow owns it as its own game. No unit sales were found."
+    },
+    {
+      "rank": 3,
+      "name": "Imagem & Ação (picture guessing game)",
+      "localName": "Imagem & Ação",
+      "slug": "imagem-e-acao",
+      "kind": "board",
+      "why": "Grow's drawing and guessing party game is one of the titles business press credits with shaping Brazilian childhoods, and Grow has spun it off into digital versions.",
+      "evidence": [
+        {
+          "url": "https://exame.com/en/for-grown-ups-or-for-kids-grows-trump-card-is-betting-on-both",
+          "title": "For grown-ups or for kids? Grow's trump card is betting on both",
+          "publisher": "Exame",
+          "supports": "Names Perfil, Imagem & Ação and Senha as games that marked Brazilian childhoods."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Grow_Jogos_e_Brinquedos",
+          "title": "Grow Jogos e Brinquedos",
+          "publisher": "Wikipedia",
+          "supports": "Says Grow moved into electronic games with \"online versions of board games such as War and Imagem e Ação\"."
+        }
+      ],
+      "confidence": "low",
+      "notes": "A Pictionary-style game owned by Grow, kept on its own slug. No sales figures found."
+    },
+    {
+      "rank": 4,
+      "name": "Perfil (clue-guessing trivia game)",
+      "localName": "Perfil",
+      "slug": "perfil",
+      "kind": "board",
+      "why": "Grow's Perfil is named alongside Imagem & Ação as a game that marked Brazilian childhoods.",
+      "evidence": [
+        {
+          "url": "https://exame.com/en/for-grown-ups-or-for-kids-grows-trump-card-is-betting-on-both",
+          "title": "For grown-ups or for kids? Grow's trump card is betting on both",
+          "publisher": "Exame",
+          "supports": "Names Perfil, Imagem & Ação and Senha as games that marked Brazilian childhoods."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Only one solid source. Detetive (Estrela's Clue) and UNO are strong alternatives for this slot."
+    },
+    {
+      "rank": 5,
+      "name": "Pokémon Trading Card Game",
+      "localName": "Pokémon TCG",
+      "slug": "pokemon-tcg",
+      "kind": "card",
+      "why": "Pokémon cards are printed in Portuguese by Copag, Brazil's dominant card maker, and São Paulo hosts the Latin America International Championships.",
+      "evidence": [
+        {
+          "url": "https://istoedinheiro.com.br/rei-do-baralho-2",
+          "title": "Rei do baralho",
+          "publisher": "IstoÉ Dinheiro",
+          "supports": "2011 profile says Copag holds \"cerca de 90% de participação no mercado brasileiro\" of playing cards and that Pokémon trading card games are among its \"maiores destaques recentes\"."
+        },
+        {
+          "url": "https://labs.limitlesstcg.com/0046/player/686",
+          "title": "International Championship São Paulo BR",
+          "publisher": "Limitless TCG",
+          "supports": "Tournament record for the International Championship in São Paulo, November 21 to 23, 2025, listing 2,117 players for the event."
+        },
+        {
+          "url": "https://press.pokemon.com/en/2026-Pokemon-Latin-America-International-Champions-Crowned",
+          "title": "2026 Pokémon Latin America International Champions Crowned",
+          "publisher": "The Pokémon Company International",
+          "supports": "Release dated Nov. 23, 2025 from São Paulo lists Pedro Pertusi [BR] as first in the Trading Card Game Masters Division."
+        }
+      ],
+      "confidence": "low",
+      "notes": "The São Paulo event draws players from across the Americas, so its attendance is not a Brazil-only figure."
+    }
+  ],
+  "openQuestions": "No national survey or title-level sales ranking for Brazil was found; the Radar Tabletop Brasil survey (Asmodee with GoGamers) and Abrinq data cover habits and category growth, not individual games. UNO is almost certainly a top-five modern game in Brazil, sold in local editions by Copag and Mattel, but no source beyond store listings was found, so it is left off. Detetive (Estrela's Clue) is another likely candidate. On the traditional side, tranca, cacheta and damas (checkers) could challenge buraco and poker. The web search budget ran out during this research, so these gaps could not be chased further."
+}

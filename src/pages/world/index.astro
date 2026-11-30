@@ -1,0 +1,405 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import NewsletterForm from '@/components/NewsletterForm.astro';
+import { ATLAS, countriesByName } from '@/lib/game-atlas';
+import worldIndex from '@/data/game-atlas-countries.json';
+import { FOUNDER, SITE } from '@/lib/site';
+
+const countries = countriesByName();
+
+// What the globe script needs: the lists without their sources (those live on each country's page).
+const payload = {
+  countries: ATLAS.countries.map(({ iso2, slug, name, numericId, focus, zoom, summary, traditional, modern }) => ({
+    iso2,
+    slug,
+    name,
+    numericId,
+    focus,
+    zoom,
+    summary,
+    traditional: traditional.map(({ rank, slug, name, localName, why }) => ({ rank, slug, name, localName, why })),
+    modern: modern.map(({ rank, slug, name, localName, why }) => ({ rank, slug, name, localName, why })),
+  })),
+  games: ATLAS.games,
+  index: worldIndex.map(({ i, id, name, lat, lon }) => ({ i, id, name, lat, lon })),
+};
+const json = JSON.stringify(payload).replace(/</g, '\\u003c');
+
+const description = `The Game Atlas: spin the globe and see the most popular traditional and modern tabletop games in ${countries.length} countries, researched with sources.`;
+
+const structuredData = {
+  '@context': 'https://schema.org',
+  '@type': 'WebApplication',
+  name: 'The Game Atlas',
+  url: `${SITE.url}/world/`,
+  description,
+  applicationCategory: 'GameApplication',
+  operatingSystem: 'Any',
+  isAccessibleForFree: true,
+  publisher: { '@id': `${SITE.url}/#organization` },
+};
+---
+
+<BaseLayout title="The Game Atlas: The Most Popular Board Games Around the World" description={description}>
+  <script type="application/ld+json" set:html={JSON.stringify(structuredData)} />
+
+  <section class="atlas-intro container">
+    <p class="eyebrow">The Game Atlas</p>
+    <h1>What does the world play?</h1>
+    <p class="lede">Spin the globe and pick a country to see its five most popular traditional games and five most popular modern ones. Every list is researched, with sources.</p>
+    <label class="atlas-find">
+      <span>Jump to a country</span>
+      <select data-atlas-find>
+        <option value="">Choose a country</option>
+        {countries.map((c) => <option value={c.slug}>{c.name}</option>)}
+      </select>
+    </label>
+  </section>
+
+  <section class="atlas" data-atlas aria-label="Interactive globe">
+    <canvas class="atlas__globe" aria-hidden="true"></canvas>
+    <p class="atlas__hint" aria-hidden="true">Drag to spin. Tap a green country.</p>
+    <p class="atlas__failed">The globe could not load. Every country is listed below.</p>
+    <div class="atlas__label" data-atlas-label hidden></div>
+    <aside class="atlas-card card" data-atlas-card hidden aria-live="polite"></aside>
+  </section>
+
+  <script id="atlas-data" type="application/json" set:html={json} />
+  <script>
+    import '@/scripts/game-atlas';
+  </script>
+
+  <section class="container atlas-countries" id="atlas-countries">
+    <h2>Mapped so far</h2>
+    <p class="atlas-countries__lede">The first {countries.length} countries. More are coming in waves, each with its own research.</p>
+    <ul class="atlas-countries__grid">
+      {
+        countries.map((c) => (
+          <li class="card atlas-country">
+            <h3>
+              <a href={`/world/${c.slug}/`} data-atlas-open={c.slug}>
+                {c.name}
+              </a>
+            </h3>
+            <p>
+              <span class="atlas-country__label">Traditional:</span> {c.traditional.slice(0, 3).map((p) => p.name).join(', ')}
+            </p>
+            <p>
+              <span class="atlas-country__label">Modern:</span> {c.modern.slice(0, 3).map((p) => p.name).join(', ')}
+            </p>
+          </li>
+        ))
+      }
+    </ul>
+  </section>
+
+  <section class="container atlas-method" id="atlas-method">
+    <h2>How we ranked them</h2>
+    <p>
+      "Popular" here means how many people in a country play a game, not how highly critics rate it. So mass-market games sit next to hobby favorites when that is what the evidence shows. We looked for national surveys first, then sales and market data, then the size of clubs, federations, and
+      tournaments, then strong cultural sources. Every pick links to its sources on the country's page, along with how sure we are.
+    </p>
+    <p><strong>Traditional</strong> games have no single owner or designer and are passed down: chess, mahjong, carrom, rummy. <strong>Modern</strong> games are published and owned: Monopoly, UNO, Catan.</p>
+    <p>Spotted something wrong for your country? <a href={`mailto:${FOUNDER.email}?subject=Game%20Atlas%20correction`}>Tell us</a>, with a source if you have one.</p>
+  </section>
+
+  <section class="container atlas-signup">
+    <h2>Get the next wave of countries</h2>
+    <p>One email when new countries land on the Atlas, plus the best of The Ludarium.</p>
+    <NewsletterForm id="atlas-newsletter" />
+  </section>
+</BaseLayout>
+
+<style>
+  .atlas-intro {
+    padding-block: var(--space-8) var(--space-4);
+  }
+
+  .atlas-intro h1 {
+    font-size: var(--text-3xl);
+    max-width: 18ch;
+  }
+
+  .atlas-find {
+    display: inline-flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-3);
+    margin-top: var(--space-4);
+    font-size: var(--text-sm);
+    color: var(--color-text-muted);
+  }
+
+  .atlas-find select {
+    font: inherit;
+    color: var(--color-text);
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-pill);
+    padding: var(--space-2) var(--space-4);
+    min-height: 44px;
+  }
+
+  .atlas {
+    --atlas-land: var(--color-stone);
+    --atlas-mapped: var(--color-primary);
+    --atlas-hover: var(--color-cta);
+    --atlas-sphere: var(--color-surface-alt);
+    --atlas-rim: var(--color-border);
+    position: relative;
+    height: min(78vh, 760px);
+    min-height: 420px;
+    margin-inline: auto;
+    max-width: 1400px;
+    overflow: hidden;
+  }
+
+  .atlas__globe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    touch-action: pan-y;
+    cursor: grab;
+  }
+
+  .atlas.is-engaged .atlas__globe {
+    touch-action: none;
+  }
+
+  .atlas__hint {
+    position: absolute;
+    left: 50%;
+    bottom: var(--space-3);
+    transform: translateX(-50%);
+    margin: 0;
+    font-size: var(--text-xs);
+    color: var(--color-text-muted);
+    pointer-events: none;
+    transition: opacity 400ms ease;
+  }
+
+  .atlas.is-engaged .atlas__hint,
+  .atlas.has-card .atlas__hint {
+    opacity: 0;
+  }
+
+  .atlas__failed {
+    display: none;
+    position: absolute;
+    inset: 45% 0 auto;
+    text-align: center;
+    color: var(--color-text-muted);
+  }
+
+  .atlas.is-failed .atlas__failed {
+    display: block;
+  }
+
+  .atlas__label {
+    position: absolute;
+    top: 0;
+    left: 0;
+    padding: var(--space-1) var(--space-3);
+    border-radius: var(--radius-pill);
+    background: var(--color-text);
+    color: var(--color-bg);
+    font-size: var(--text-xs);
+    pointer-events: none;
+    white-space: nowrap;
+  }
+
+  .atlas-card[hidden] {
+    display: none;
+  }
+
+  .atlas-card {
+    position: absolute;
+    top: var(--space-5);
+    right: var(--space-5);
+    bottom: var(--space-5);
+    width: min(400px, 40%);
+    overflow-y: auto;
+    padding: var(--space-6) var(--space-5) var(--space-5);
+    box-shadow: var(--shadow-lg);
+  }
+
+  @media (max-width: 860px) {
+    .atlas {
+      height: auto;
+      min-height: 0;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .atlas__globe {
+      height: min(70vh, 520px);
+    }
+
+    .atlas-card {
+      position: relative;
+      inset: auto;
+      width: auto;
+      margin: 0 var(--gutter) var(--space-5);
+      overflow: visible;
+    }
+
+    .atlas.has-card .atlas__globe {
+      height: min(46vh, 380px);
+    }
+  }
+
+  .atlas-card :global(.atlas-card__close) {
+    position: absolute;
+    top: var(--space-3);
+    right: var(--space-3);
+    width: 44px;
+    height: 44px;
+    border: 0;
+    border-radius: var(--radius-pill);
+    background: transparent;
+    color: var(--color-text-muted);
+    font-size: 1.6rem;
+    line-height: 1;
+    cursor: pointer;
+  }
+
+  .atlas-card :global(.atlas-card__close:hover) {
+    background: var(--color-surface-alt);
+    color: var(--color-text);
+  }
+
+  .atlas-card :global(.atlas-card__eyebrow) {
+    margin: 0;
+    font-size: var(--text-xs);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--color-text-muted);
+  }
+
+  .atlas-card :global(.atlas-card__title) {
+    margin: var(--space-1) 0 var(--space-3);
+    font-size: var(--text-2xl);
+  }
+
+  .atlas-card :global(.atlas-card__summary) {
+    font-size: var(--text-sm);
+    color: var(--color-text-muted);
+  }
+
+  .atlas-card :global(.atlas-tabs) {
+    display: flex;
+    gap: var(--space-2);
+    margin: var(--space-4) 0 var(--space-3);
+    padding: var(--space-1);
+    border-radius: var(--radius-pill);
+    background: var(--color-surface-alt);
+  }
+
+  .atlas-card :global(.atlas-tab) {
+    flex: 1;
+    min-height: 40px;
+    border: 0;
+    border-radius: var(--radius-pill);
+    background: transparent;
+    color: var(--color-text-muted);
+    font: inherit;
+    font-size: var(--text-sm);
+    cursor: pointer;
+  }
+
+  .atlas-card :global(.atlas-tab[aria-selected='true']) {
+    background: var(--color-surface);
+    color: var(--color-text);
+    box-shadow: var(--shadow-sm);
+  }
+
+  .atlas-card :global(.atlas-list) {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .atlas-card :global(.atlas-pick) {
+    display: grid;
+    grid-template-columns: 2rem 1fr;
+    gap: var(--space-3);
+    padding-block: var(--space-3);
+    border-top: 1px solid var(--color-border);
+  }
+
+  .atlas-card :global(.atlas-pick__rank) {
+    font-family: var(--font-display);
+    font-size: var(--text-xl);
+    color: var(--color-accent);
+    line-height: 1.2;
+  }
+
+  .atlas-card :global(.atlas-pick__name) {
+    font-family: var(--font-display);
+    font-size: var(--text-lg);
+  }
+
+  .atlas-card :global(.atlas-pick__local) {
+    display: block;
+    font-size: var(--text-xs);
+    color: var(--color-text-muted);
+  }
+
+  .atlas-card :global(.atlas-pick__why) {
+    margin: var(--space-1) 0;
+    font-size: var(--text-sm);
+  }
+
+  .atlas-card :global(.atlas-pick__learn) {
+    font-size: var(--text-sm);
+  }
+
+  .atlas-card :global(.atlas-card__more) {
+    margin-top: var(--space-4);
+    font-size: var(--text-sm);
+  }
+
+  .atlas-countries {
+    padding-block: var(--space-8) var(--space-6);
+  }
+
+  .atlas-countries__lede {
+    color: var(--color-text-muted);
+  }
+
+  .atlas-countries__grid {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    gap: var(--space-4);
+    grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr));
+  }
+
+  .atlas-country {
+    padding: var(--space-5);
+  }
+
+  .atlas-country h3 {
+    margin: 0 0 var(--space-2);
+    font-size: var(--text-lg);
+  }
+
+  .atlas-country p {
+    margin: 0;
+    font-size: var(--text-sm);
+  }
+
+  .atlas-country__label {
+    color: var(--color-text-muted);
+  }
+
+  .atlas-method,
+  .atlas-signup {
+    max-width: var(--width-content);
+    padding-block: var(--space-6);
+  }
+
+  .atlas-signup {
+    padding-bottom: var(--space-9);
+  }
+</style>

@@ -1,0 +1,16 @@
+{
+  "backgammon": { "href": "/articles/how-to-play-backgammon/", "label": "How to play backgammon" },
+  "carcassonne": { "href": "/academy/carcassonne/how-to-play-carcassonne/", "label": "Start the Carcassonne course" },
+  "catan": { "href": "/academy/catan/what-is-catan/", "label": "Start the Catan course" },
+  "checkers": { "href": "/articles/how-to-play-checkers/", "label": "How to play checkers" },
+  "chess": { "href": "/academy/chess/how-to-set-up-a-chess-board/", "label": "Start the chess course" },
+  "clue": { "href": "/articles/clue-rules/", "label": "How to play Clue" },
+  "codenames": { "href": "/academy/codenames/how-to-play-codenames/", "label": "Start the Codenames course" },
+  "crokinole": { "href": "/academy/crokinole/how-to-play-crokinole/", "label": "Start the crokinole course" },
+  "flip-7": { "href": "/academy/flip-7/how-to-play-flip-7/", "label": "Start the Flip 7 course" },
+  "one-piece-card-game": { "href": "/academy/one-piece-card-game/how-to-play-one-piece-card-game/", "label": "Start the One Piece course" },
+  "pokemon-tcg": { "href": "/academy/pokemon-tcg/how-to-start-pokemon-tcg/", "label": "Start the Pokémon TCG course" },
+  "risk": { "href": "/articles/risk-rules/", "label": "How to play Risk" },
+  "ticket-to-ride": { "href": "/academy/ticket-to-ride/how-to-play-ticket-to-ride/", "label": "Start the Ticket to Ride course" },
+  "yugioh": { "href": "/academy/yugioh/how-to-play-yugioh/", "label": "Start the Yu-Gi-Oh! course" }
+}

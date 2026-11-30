@@ -1,0 +1,245 @@
+{
+  "iso2": "FR",
+  "country": "France",
+  "researchedOn": "2026-11-30",
+  "summary": "France is one of the biggest board game markets in Europe, with a strong local publishing scene and a long café and family card table tradition. Belote and tarot are the national card games, chess and bridge have some of the largest federations in Europe, and Monopoly and Scrabble remain the household favourites. The fastest risers are small card games, led by Skyjo, and Pokémon cards.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Belote",
+      "localName": "Belote",
+      "slug": "belote",
+      "kind": "card",
+      "why": "Belote is named France's favourite card game in polling and in reference sources.",
+      "evidence": [
+        {
+          "url": "https://www.tendanceouest.com/actualite-135397-60-des-francais-aiment-jouer-en-communaute",
+          "title": "60% des Français aiment jouer en communauté",
+          "publisher": "Tendance Ouest",
+          "supports": "April 2016 report on a poll (institute not named): La Belote est notre jeu de cartes préféré devant le Tarot et la Bataille."
+        },
+        {
+          "url": "https://fr.wikipedia.org/wiki/Belote",
+          "title": "Belote",
+          "publisher": "Wikipédia (French)",
+          "supports": "Calls belote le jeu de carte préféré des Français, cites online platform data placing France first among countries where belote is played, and notes a national championship held since 2006."
+        }
+      ],
+      "confidence": "high",
+      "notes": "The poll is older and its institute is not named, but every source found agrees that belote leads."
+    },
+    {
+      "rank": 2,
+      "name": "French tarot",
+      "localName": "Tarot",
+      "slug": "french-tarot",
+      "kind": "card",
+      "why": "Tarot is France's second favourite card game in polling and has its own national federation.",
+      "evidence": [
+        {
+          "url": "https://www.tendanceouest.com/actualite-135397-60-des-francais-aiment-jouer-en-communaute",
+          "title": "60% des Français aiment jouer en communauté",
+          "publisher": "Tendance Ouest",
+          "supports": "Belote is the favourite card game devant le Tarot et la Bataille: tarot second."
+        },
+        {
+          "url": "https://fr.wikipedia.org/wiki/F%C3%A9d%C3%A9ration_fran%C3%A7aise_de_tarot",
+          "title": "Fédération française de tarot",
+          "publisher": "Wikipédia (French)",
+          "supports": "En 2017, environ 400 clubs et 10 000 joueurs lui sont affiliés."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Played with the 78 card tarot deck. Traditional: no owner, folk rules standardized by the federation."
+    },
+    {
+      "rank": 3,
+      "name": "Chess",
+      "localName": "Échecs",
+      "slug": "chess",
+      "kind": "board",
+      "why": "The French chess federation is the largest tabletop game federation in the country by licensed players.",
+      "evidence": [
+        {
+          "url": "https://fr.wikipedia.org/wiki/F%C3%A9d%C3%A9ration_fran%C3%A7aise_des_%C3%A9checs",
+          "title": "Fédération française des échecs",
+          "publisher": "Wikipédia (French)",
+          "supports": "La FFE compte 92 634 licenciés répartis dans 1009 clubs à la fin de la saison 2025-2026."
+        },
+        {
+          "url": "https://www.ipsos.com/fr-fr/saga-de-lete-2026-episode-4-le-grand-retour-des-jeux-une-mode-ou-un-antidote-aux-mondes-virtuels",
+          "title": "Saga de l'été 2026, épisode 4: le grand retour des jeux",
+          "publisher": "Ipsos France",
+          "supports": "July 2026 essay on the return of games lists les échecs among the games French families play on car trips, next to la Bataille, les Dadas and les Petits Chevaux."
+        }
+      ],
+      "confidence": "high",
+      "notes": "Federation data is strong; no survey of casual chess play in France was found, so its place relative to tarot is a judgment call."
+    },
+    {
+      "rank": 4,
+      "name": "War",
+      "localName": "Bataille",
+      "slug": "war",
+      "kind": "card",
+      "why": "Bataille, the simple children's card game, was the third favourite card game in a national poll.",
+      "evidence": [
+        {
+          "url": "https://www.tendanceouest.com/actualite-135397-60-des-francais-aiment-jouer-en-communaute",
+          "title": "60% des Français aiment jouer en communauté",
+          "publisher": "Tendance Ouest",
+          "supports": "La Belote est notre jeu de cartes préféré devant le Tarot et la Bataille: Bataille third."
+        },
+        {
+          "url": "https://www.ipsos.com/fr-fr/saga-de-lete-2026-episode-4-le-grand-retour-des-jeux-une-mode-ou-un-antidote-aux-mondes-virtuels",
+          "title": "Saga de l'été 2026, épisode 4: le grand retour des jeux",
+          "publisher": "Ipsos France",
+          "supports": "Names la Bataille first among the card and board games passengers play on family car trips."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Slug `war` is the common English name; not on the shared slug list."
+    },
+    {
+      "rank": 5,
+      "name": "Contract bridge",
+      "localName": "Bridge",
+      "slug": "bridge",
+      "kind": "card",
+      "why": "France has one of the largest bridge federations in the world, with tens of thousands of licensed players.",
+      "evidence": [
+        {
+          "url": "https://fr.wikipedia.org/wiki/F%C3%A9d%C3%A9ration_fran%C3%A7aise_de_bridge",
+          "title": "Fédération française de bridge",
+          "publisher": "Wikipédia (French)",
+          "supports": "Pour la saison 2023-2024, elle regroupe 76 782 licenciés dans 1 050 clubs."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Chosen on organized play numbers. Les Petits Chevaux (the French ludo), dames (draughts), rami and yams are all widely played at home, but no data was found to rank them."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "Monopoly",
+      "localName": "Monopoly",
+      "slug": "monopoly",
+      "kind": "board",
+      "why": "Monopoly is named France's favourite board game in polling and keeps coming up as the emblem of the family game revival.",
+      "evidence": [
+        {
+          "url": "https://www.tendanceouest.com/actualite-135397-60-des-francais-aiment-jouer-en-communaute",
+          "title": "60% des Français aiment jouer en communauté",
+          "publisher": "Tendance Ouest",
+          "supports": "Le Monopoly, le Scrabble et le Trivial Pursuit sont nos jeux de société préférés."
+        },
+        {
+          "url": "https://www.ipsos.com/fr-fr/saga-de-lete-2026-episode-4-le-grand-retour-des-jeux-une-mode-ou-un-antidote-aux-mondes-virtuels",
+          "title": "Saga de l'été 2026, épisode 4: le grand retour des jeux",
+          "publisher": "Ipsos France",
+          "supports": "Le succès du Uno, du Monopoly, du Scrabble ou du sudoku raconte ainsi moins une mode passagère qu'un besoin profond."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "No recent France specific sales figure for Monopoly was found."
+    },
+    {
+      "rank": 2,
+      "name": "Scrabble",
+      "localName": "Scrabble",
+      "slug": "scrabble",
+      "kind": "board",
+      "why": "Scrabble polls just behind Monopoly and leads among women and over 35s.",
+      "evidence": [
+        {
+          "url": "https://www.tendanceouest.com/actualite-135397-60-des-francais-aiment-jouer-en-communaute",
+          "title": "60% des Français aiment jouer en communauté",
+          "publisher": "Tendance Ouest",
+          "supports": "Le Scrabble occupe d'ailleurs la première place du classement des femmes et des plus de 35 ans."
+        },
+        {
+          "url": "https://www.journaldugeek.com/2025/04/24/voici-le-jeu-de-societe-le-plus-populaire-de-france/",
+          "title": "Voici le jeu de société le plus populaire de France",
+          "publisher": "Journal du Geek",
+          "supports": "April 2025, citing a Solitaire.net study of Google searches in 36 European countries: c'est le Scrabble qui se classe en tête de classement dans notre pays, ahead of Monopoly and Uno."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "The Google search study is supporting evidence only."
+    },
+    {
+      "rank": 3,
+      "name": "Skyjo",
+      "localName": "Skyjo",
+      "slug": "skyjo",
+      "kind": "card",
+      "why": "Skyjo is the top selling game or toy in France by value and has sold over three million copies there.",
+      "evidence": [
+        {
+          "url": "https://mobicheckin-assets.s3.eu-west-1.amazonaws.com/uploads/events/674704d5513bdac7566eca41/assets-folder675852428b308f004bfd0126/JPICP_716f0d69-76c3-4a3a-a7f4-ca449623b538.pdf",
+          "title": "Le marché des jeux et jouets vise la Ligue des Champions (Journée Presse & Influence, September 2025)",
+          "publisher": "Press release with Circana data",
+          "supports": "Top 10 en valeur, cumul 2025 à date à fin juillet: rank 1 BLACKROCK GAMES SKYJO."
+        },
+        {
+          "url": "https://fr.wikipedia.org/wiki/Skyjo",
+          "title": "Skyjo",
+          "publisher": "Wikipédia (French)",
+          "supports": "Plus de 3 millions d'exemplaires du jeu s'étaient vendus en France in 2024 (citing Le Nouvel Obs, 21 December 2024)."
+        }
+      ],
+      "confidence": "high",
+      "notes": "A French published card game (Blackrock Games). Press coverage also calls it number one in French game and toy sales since 2023."
+    },
+    {
+      "rank": 4,
+      "name": "UNO",
+      "localName": "Uno",
+      "slug": "uno",
+      "kind": "card",
+      "why": "UNO is the card game Ipsos names first when describing French holiday game habits, and it ranks among the top games in search interest.",
+      "evidence": [
+        {
+          "url": "https://www.ipsos.com/fr-fr/saga-de-lete-2026-episode-4-le-grand-retour-des-jeux-une-mode-ou-un-antidote-aux-mondes-virtuels",
+          "title": "Saga de l'été 2026, épisode 4: le grand retour des jeux",
+          "publisher": "Ipsos France",
+          "supports": "Opens with parties de Uno en vacances as a sign of the return of games, and names Uno first in le succès du Uno, du Monopoly, du Scrabble."
+        },
+        {
+          "url": "https://www.journaldugeek.com/2025/04/24/voici-le-jeu-de-societe-le-plus-populaire-de-france/",
+          "title": "Voici le jeu de société le plus populaire de France",
+          "publisher": "Journal du Geek",
+          "supports": "Places Monopoly and Uno behind Scrabble in the Google search ranking for France."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Almost certainly a top five game in France, but no French sales or survey figure was found."
+    },
+    {
+      "rank": 5,
+      "name": "Pokémon Trading Card Game",
+      "localName": "Cartes Pokémon",
+      "slug": "pokemon-tcg",
+      "kind": "card",
+      "why": "Pokémon is France's best selling toy brand for five years running and fills most of the top 10 products by value.",
+      "evidence": [
+        {
+          "url": "https://mobicheckin-assets.s3.eu-west-1.amazonaws.com/uploads/events/674704d5513bdac7566eca41/assets-folder675852428b308f004bfd0126/JPICP_716f0d69-76c3-4a3a-a7f4-ca449623b538.pdf",
+          "title": "Le marché des jeux et jouets vise la Ligue des Champions (Journée Presse & Influence, September 2025)",
+          "publisher": "Press release with Circana data",
+          "supports": "En première position du Top 5 des marques et licences les plus vendues, on retrouve Pokémon pour la cinquième année consécutive; the brand's sales doubled in a year and it placed seven products in the top 10 for January to July 2025. Strategic cards grew 118%."
+        },
+        {
+          "url": "https://www.republikgroup.com/articles/eccb9913-b7b2-f111-a6a7-6045bd9f5987/Jeux%20et%20jouets%20:%20pourquoi%20le%20march%C3%A9%20fran%C3%A7ais%20signe%20une%20ann%C3%A9e%20record%20en%202025",
+          "title": "Jeux et jouets: pourquoi le marché français signe une année record en 2025",
+          "publisher": "Republik Retail",
+          "supports": "January 2026, citing Circana: la domination persistante de licences comme Pokémon, with strategic cards up 78% over the year."
+        }
+      ],
+      "confidence": "high",
+      "notes": "High confidence on sales; sales measure spend, not number of players, which is why it sits fifth."
+    }
+  ],
+  "openQuestions": "No recent national survey (Ifop, Ipsos, YouGov) ranking the games French people play was found; the poll behind the 2016 Tendance Ouest report is not named. Trivial Pursuit, Mille Bornes, Dobble and Les Petits Chevaux all have a case for the lists. A Statista chart of France's most popular board games exists but could not be opened. The web search budget ran out during this country, so several leads (UNO and Monopoly sales in France, Circana annual top lists) were not followed."
+}

@@ -1,0 +1,203 @@
+{
+  "iso2": "PH",
+  "country": "Philippines",
+  "researchedOn": "2026-11-30",
+  "summary": "Chess is the one Philippine table game with national survey backing: in a 2008 leisure survey it was the game adults said they played most often. Around it sits a deep culture of card and tile games played at family gatherings and wakes, led by tong-its, mahjong, and pusoy dos. Modern games include localized Monopoly, the Filipino-invented Game of the Generals, and a growing Pokemon card scene.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Chess",
+      "localName": "Ahedres / Chess",
+      "slug": "chess",
+      "kind": "board",
+      "why": "A national survey found chess was the game Filipino adults played most often, and it has a FIDE member federation within the Philippine Olympic Committee.",
+      "evidence": [
+        {
+          "url": "https://chesslodge.blogspot.com/2009/05/chess-is-most-popular-game-in.html",
+          "title": "Chess is most popular game in (the Philippines)",
+          "publisher": "Chess Lodge blog, reposting the Philippine Daily Inquirer column \"The great popularity of chess\"",
+          "supports": "Quotes the column on the 2008 Survey of Leisure Time and Sports for the International Social Survey Program: \"Those citing it as the game they play most frequently are 15.6 percent in the country.\""
+        },
+        {
+          "url": "https://chessmoso.blogspot.com/2009/06/chess-is-no-1-game-for-pinoys.html",
+          "title": "Chess is No. 1 game for Pinoys",
+          "publisher": "Chessmoso blog (column by Frank \"Boy\" Pestano)",
+          "supports": "Reports that chess was the top answer, at about 15.6 percent, in a survey of Filipino adults fielded March 30 to April 2, 2008 for the International Social Survey Program, citing Social Weather Stations president Mahar Mangahas."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/National_Chess_Federation_of_the_Philippines",
+          "title": "National Chess Federation of the Philippines",
+          "publisher": "Wikipedia",
+          "supports": "Describes the federation as \"the governing chess organization in the Philippines\" and a member of FIDE and the Philippine Olympic Committee."
+        }
+      ],
+      "confidence": "high",
+      "notes": "The survey is from 2008 and the original SWS release and Inquirer page were not retrieved; the figure comes from consistent reposts of Mangahas's column. Secondary reports also project about 8.5 million adult players from 54.1 million adults, but that projection was not read on a fetched page, so it is not quoted here."
+    },
+    {
+      "rank": 2,
+      "name": "Tong-its",
+      "localName": "Tong-its / Tongits",
+      "slug": "tong-its",
+      "kind": "card",
+      "why": "Tong-its is the signature Filipino rummy game, popular since the 1990s and now one of the biggest card games on Philippine phone apps too.",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tong-its",
+          "title": "Tong-its",
+          "publisher": "Wikipedia",
+          "supports": "Describes it as \"a three-player rummy card game popular in the Philippines\" that \"gained popularity in the 1990s in Luzon\"."
+        },
+        {
+          "url": "https://pagat.com/national/philippines.html",
+          "title": "Card games in the Philippines",
+          "publisher": "Pagat (John McLeod)",
+          "supports": "Lists Tong-its, \"a rummy game for three players\", among the card games of the Philippines with Pusoy Dos, Pusoy, and Pekwa."
+        },
+        {
+          "url": "https://mb.com.ph/2021/02/25/tongits-go-the-most-addictive-tongits-game-in-philippines",
+          "title": "Tongits Go: The most addictive Tongits game in Philippines",
+          "publisher": "Manila Bulletin",
+          "supports": "Coverage of a Tongits phone app aimed at Filipino players; app evidence only, cited as support for the game's reach, not as primary evidence."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "No survey ranks card games. The Manila Bulletin page was found but could not be opened (403), so only its headline is used. Many Tongits apps exist; app popularity is supporting evidence only. New slug: tong-its."
+    },
+    {
+      "rank": 3,
+      "name": "Mahjong",
+      "localName": "Madyong / Mahjong",
+      "slug": "mahjong",
+      "kind": "tile",
+      "why": "Mahjong is a fixture of Filipino family gatherings and wakes, well beyond Chinese Filipino households.",
+      "evidence": [
+        {
+          "url": "https://businessmirror.com.ph/2023/01/26/mahjong-as-part-of-chinese-influence-in-filipino-culture/",
+          "title": "Mahjong as part of Chinese influence in Filipino culture",
+          "publisher": "BusinessMirror (Atty. Dennis Gorecho)",
+          "supports": "\"Mahjong is part of Chinese influence in the Philippines as cards and tile games are played when Filipinos attend wake\"; the author also recalls weekend family mahjong gatherings."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Mahjong",
+          "title": "Mahjong",
+          "publisher": "Wikipedia",
+          "supports": "Gives the Tagalog names of the game as madyong, mationg, and machiong."
+        }
+      ],
+      "confidence": "low",
+      "notes": "An Inquirer Plus feature on mahjong at Filipino family gatherings was found in search but could not be opened (403), so it is not cited. No survey or federation data found."
+    },
+    {
+      "rank": 4,
+      "name": "Pusoy Dos (Big Two)",
+      "localName": "Pusoy Dos",
+      "slug": "big-two",
+      "kind": "card",
+      "why": "Pusoy Dos, the Filipino form of Big Two, is a standard game with a regular deck and is often named next to tong-its.",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pusoy_dos",
+          "title": "Big Two (Pusoy dos)",
+          "publisher": "Wikipedia",
+          "supports": "Says the game is popular \"especially throughout mainland China, Hong Kong, Vietnam, Macau, Taiwan, Indonesia, the Philippines, Malaysia and Singapore\" and that \"A variant of the game is called pusoy dos in Filipino.\""
+        },
+        {
+          "url": "https://tribune.net.ph/2025/01/11/pusoy-dos-the-pinoy-card-game",
+          "title": "Pusoy Dos: The Pinoy card game",
+          "publisher": "Daily Tribune",
+          "supports": "Calls Pusoy Dos \"a cherished Pinoy card game\" and \"a shared cultural tradition\"; the piece reads as promotion for an online game platform, so it is weak support."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Slug big-two is shared with Vietnam's tien len and Indonesia's capsa banting if the atlas treats them as one game. Pusoy (the 13-card three-hand game, Chinese poker) is a separate game."
+    },
+    {
+      "rank": 5,
+      "name": "Sungka (mancala)",
+      "localName": "Sungka",
+      "slug": "sungka",
+      "kind": "board",
+      "why": "Sungka is the best known Filipino traditional board game, played at home and in the diaspora.",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Traditional_games_in_the_Philippines",
+          "title": "Traditional games in the Philippines",
+          "publisher": "Wikipedia",
+          "supports": "Describes sungka as \"popular both locally and in the diaspora\" and notes \"it was traditionally a women's game\"."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Sungka",
+          "title": "Southeast Asian mancala",
+          "publisher": "Wikipedia",
+          "supports": "Names the Philippine game sungka (spelled chonca or chongca by Spanish sources) and says Filipino migration spread it to the Marianas and Taiwan."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Cultural recognition is clear, but current play rates are unknown. Dama (Filipino checkers) is a strong alternative for this slot. New slug: sungka (could merge with congklak as Southeast Asian mancala)."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "Monopoly",
+      "localName": "Monopoly",
+      "slug": "monopoly",
+      "kind": "board",
+      "why": "Monopoly has had several official Filipino editions since 2005, a sign of a steady home market.",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_licensed_and_localized_editions_of_Monopoly:_Africa_and_Asia",
+          "title": "List of licensed and localized editions of Monopoly: Africa and Asia",
+          "publisher": "Wikipedia",
+          "supports": "Lists a 2005 edition as \"the first Filipino localization of the board game\", a 2009 edition, a 2012 Here and Now edition with landmarks across the country, and a 2025 Beaches of the Philippines edition."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Editions show market presence, not play rates. No Philippine sales data found."
+    },
+    {
+      "rank": 2,
+      "name": "Game of the Generals",
+      "localName": "Salpakan / Game of the Generals",
+      "slug": "game-of-the-generals",
+      "kind": "board",
+      "why": "Invented in the Philippines in 1970, Game of the Generals is the country's own classic war game and widely known there.",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Game_of_the_Generals",
+          "title": "Game of the Generals",
+          "publisher": "Wikipedia",
+          "supports": "Says Sofronio H. Pasola Jr. invented the game in the Philippines in 1970, publicly released 28 February 1973, and that after release \"it angered some Filipino chess players who thought that Pasola was trying to denigrate chess.\""
+        }
+      ],
+      "confidence": "low",
+      "notes": "Modern because it has a credited designer. The source documents its Filipino origin, not how many people play it today. New slug: game-of-the-generals."
+    },
+    {
+      "rank": 3,
+      "name": "Pokemon Trading Card Game",
+      "localName": "Pokemon TCG",
+      "slug": "pokemon-tcg",
+      "kind": "card",
+      "why": "The Philippines is one of seven host countries of the Pokemon Championship Series in Asia and has its own official league program.",
+      "evidence": [
+        {
+          "url": "https://kumparan.com/kumparanhits/indonesia-jadi-salah-satu-negara-dengan-komunitas-pokemon-terbesar-di-asia-27vysUFw2V2",
+          "title": "Indonesia Jadi Salah Satu Negara dengan Komunitas Pokemon Terbesar di Asia",
+          "publisher": "Kumparan",
+          "supports": "Names the seven Pokemon Championship Series Asia host countries as \"Singapura, Malaysia, Thailand, Taiwan, Hong Kong, Filipina, dan Indonesia.\""
+        },
+        {
+          "url": "https://asia.pokemon-card.com/ph/",
+          "title": "Pokemon Trading Card Game Trainers Website (Philippines)",
+          "publisher": "The Pokemon Company",
+          "supports": "Philippine site announcing the 2026 Pokemon TCG Academia (Philippines), a roadshow, and registration for the Ultra Ball League Season 1."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Shows an official organized play structure but no Philippine player counts were found."
+    }
+  ],
+  "openQuestions": "The shared web search budget ran out partway through this country, so the modern list has only three verified picks instead of five. Likely candidates that still need sources: UNO, Scrabble (the Philippines has a strong competitive Scrabble scene), Magic: The Gathering, and Yu-Gi-Oh!. Not settled: whether dama belongs above sungka, the current play rate of chess beyond the 2008 survey, and the original SWS release for that survey."
+}

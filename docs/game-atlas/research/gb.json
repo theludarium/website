@@ -1,0 +1,251 @@
+{
+  "iso2": "GB",
+  "country": "United Kingdom",
+  "researchedOn": "2026-11-30",
+  "summary": "Britain is a family board game country first: Monopoly, Scrabble and Trivial Pursuit top every national poll, and Christmas is the big game night of the year. Underneath that sits an old pub and parlour tradition of cribbage, dominoes, whist and rummy, plus strong organized chess and bridge. In 2025 Pokémon trading cards drove the growth of the whole games category.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Chess",
+      "localName": "Chess",
+      "slug": "chess",
+      "kind": "board",
+      "why": "Chess shows up in every national board game poll and has the largest and fastest growing federation of any traditional game in England.",
+      "evidence": [
+        {
+          "url": "https://www.awayresorts.co.uk/press-releases/battle-of-the-board-games",
+          "title": "Battle of the board games",
+          "publisher": "Away Resorts (OnePoll survey)",
+          "supports": "OnePoll survey of 2,000 UK adults, November 2024: Chess 24% among the most popular board games (and how many people enjoy playing them), seventh overall."
+        },
+        {
+          "url": "https://yougov.com/en-gb/articles/2052-summer-staycations",
+          "title": "Summer of staycations",
+          "publisher": "YouGov",
+          "supports": "August 2011: among people planning to play board games that summer, chess was the favourite of 6%, behind Monopoly (22%), Scrabble (18%) and Trivial Pursuit (10%)."
+        },
+        {
+          "url": "https://www.chessdom.com/the-english-chess-federation-crosses-the-20-000-members-mark-for-the-first-time/",
+          "title": "The English Chess Federation crosses the 20 000 members mark for the first time",
+          "publisher": "Chessdom",
+          "supports": "September 2025: the English Chess Federation crosses the 20 000 members mark for the first time."
+        }
+      ],
+      "confidence": "high",
+      "notes": "Ranked first over Snakes and Ladders and Ludo, which polled slightly higher in the OnePoll survey (27% and 26% vs 24%), because chess appears in every poll found and has by far the largest organized play. The three are within a few points of each other."
+    },
+    {
+      "rank": 2,
+      "name": "Snakes and Ladders",
+      "localName": "Snakes and Ladders",
+      "slug": "snakes-and-ladders",
+      "kind": "board",
+      "why": "The most enjoyed traditional board game in a 2024 national poll, and a regular in holiday game surveys.",
+      "evidence": [
+        {
+          "url": "https://www.awayresorts.co.uk/press-releases/battle-of-the-board-games",
+          "title": "Battle of the board games",
+          "publisher": "Away Resorts (OnePoll survey)",
+          "supports": "OnePoll survey of 2,000 UK adults, November 2024: Snakes and Ladders 27%, fourth overall and the highest traditional game."
+        },
+        {
+          "url": "https://goodto.com/family/toys/nations-favourite-games-to-play-on-holiday-revealed",
+          "title": "Nation's top 10 favourite games to play on holiday revealed, according to a new survey",
+          "publisher": "GoodTo",
+          "supports": "Survey of 2,000 adults commissioned by The Entertainer, July 2024: Snakes and Ladders eighth in the top 10 holiday games."
+        }
+      ],
+      "confidence": "high",
+      "notes": "Traditional: a folk game descended from the Indian game moksha patam, with no owner."
+    },
+    {
+      "rank": 3,
+      "name": "Ludo",
+      "localName": "Ludo",
+      "slug": "ludo",
+      "kind": "board",
+      "why": "Ludo polls just behind Snakes and Ladders as one of the most enjoyed board games in Britain.",
+      "evidence": [
+        {
+          "url": "https://www.awayresorts.co.uk/press-releases/battle-of-the-board-games",
+          "title": "Battle of the board games",
+          "publisher": "Away Resorts (OnePoll survey)",
+          "supports": "OnePoll survey of 2,000 UK adults, November 2024: Ludo 26%, fifth overall."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Traditional per the rulebook: a renamed pachisi. Only one survey found, but it is a national one."
+    },
+    {
+      "rank": 4,
+      "name": "Rummy",
+      "localName": "Rummy",
+      "slug": "rummy",
+      "kind": "card",
+      "why": "Rummy topped the standard deck card games in a 2024 national survey and is a staple of British home card play.",
+      "evidence": [
+        {
+          "url": "https://goodto.com/family/toys/nations-favourite-games-to-play-on-holiday-revealed",
+          "title": "Nation's top 10 favourite games to play on holiday revealed, according to a new survey",
+          "publisher": "GoodTo",
+          "supports": "Survey of 2,000 adults commissioned by The Entertainer, July 2024: among games played with a standard deck of cards, Rummy ranked first, ahead of Solitaire, Snap and Blackjack."
+        },
+        {
+          "url": "https://pagat.com/national/britain.html",
+          "title": "Card games in Britain",
+          "publisher": "Pagat",
+          "supports": "The 52 card pack is used in Britain as elsewhere for Bridge, and also for Rummy and occasionally Canasta."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "The survey gives a rank but no percentages."
+    },
+    {
+      "rank": 5,
+      "name": "Poker",
+      "localName": "Poker",
+      "slug": "poker",
+      "kind": "card",
+      "why": "Poker was named near the top of a 2023 national poll of favourite card games, though the full figures could not be read.",
+      "evidence": [
+        {
+          "url": "https://www.yorkshirepost.co.uk/read-this/nations-favourite-card-games-revealed-as-blackjack-poker-and-patience-top-the-list-9287017",
+          "title": "Nation's favourite card games revealed as blackjack, poker and patience top the list",
+          "publisher": "Yorkshire Post (NationalWorld syndication)",
+          "supports": "Headline of a poll of 2,000 adults: the nation's favourite card games are blackjack, poker and patience, with snap, rummy and go fish close behind. The article body could not be opened (403)."
+        },
+        {
+          "url": "https://cdcgaming.com/brief/nearly-half-of-brits-say-they-dont-know-how-to-play-popular-card-games-and-avoid-casinos-as-a-result/",
+          "title": "Nearly half of Brits say they don't know how to play popular card games",
+          "publisher": "CDC Gaming Reports",
+          "supports": "October 2023: the poll of 2,000 adults was commissioned by Lottoland.co.uk; more than four in 10 adults don't know how to play poker or blackjack."
+        }
+      ],
+      "confidence": "low",
+      "notes": "The poll was commissioned by a gambling company. Blackjack placed higher but is left out as a casino game played against a house. Patience (solitaire) also placed higher but is a one-player game. Draughts, cribbage, whist, dominoes and bridge are all plausible fifth picks."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "Monopoly",
+      "localName": "Monopoly",
+      "slug": "monopoly",
+      "kind": "board",
+      "why": "Monopoly is the top board game in every British poll found, from 2011 to 2024.",
+      "evidence": [
+        {
+          "url": "https://www.awayresorts.co.uk/press-releases/battle-of-the-board-games",
+          "title": "Battle of the board games",
+          "publisher": "Away Resorts (OnePoll survey)",
+          "supports": "OnePoll survey of 2,000 UK adults, November 2024: Monopoly 55%, first."
+        },
+        {
+          "url": "https://yougov.com/en-gb/articles/2052-summer-staycations",
+          "title": "Summer of staycations",
+          "publisher": "YouGov",
+          "supports": "August 2011: Monopoly was the favourite board game of 22% of those planning to play, first."
+        },
+        {
+          "url": "https://hellorayo.co.uk/heat/christmas/countdown/top-board-games/",
+          "title": "The UK's favourite Christmas board game has been revealed",
+          "publisher": "Heat / Hello Rayo",
+          "supports": "December 2017, Coral survey: Monopoly first among the UK's top 10 after dinner games; 31% of board game players chose Monopoly as their favourite."
+        }
+      ],
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "rank": 2,
+      "name": "Scrabble",
+      "localName": "Scrabble",
+      "slug": "scrabble",
+      "kind": "board",
+      "why": "Scrabble is second in most British polls and second in the largest recent one.",
+      "evidence": [
+        {
+          "url": "https://www.awayresorts.co.uk/press-releases/battle-of-the-board-games",
+          "title": "Battle of the board games",
+          "publisher": "Away Resorts (OnePoll survey)",
+          "supports": "OnePoll survey of 2,000 UK adults, November 2024: Scrabble 44%, second."
+        },
+        {
+          "url": "https://yougov.com/en-gb/articles/2052-summer-staycations",
+          "title": "Summer of staycations",
+          "publisher": "YouGov",
+          "supports": "August 2011: Scrabble 18%, second; it led among over 60s at 26%."
+        },
+        {
+          "url": "https://goodto.com/family/toys/nations-favourite-games-to-play-on-holiday-revealed",
+          "title": "Nation's top 10 favourite games to play on holiday revealed, according to a new survey",
+          "publisher": "GoodTo",
+          "supports": "The Entertainer survey of 2,000 adults, July 2024: Scrabble second among holiday games."
+        }
+      ],
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "rank": 3,
+      "name": "UNO",
+      "localName": "UNO",
+      "slug": "uno",
+      "kind": "card",
+      "why": "UNO was the nation's favourite holiday game in a 2024 national survey that included card games.",
+      "evidence": [
+        {
+          "url": "https://goodto.com/family/toys/nations-favourite-games-to-play-on-holiday-revealed",
+          "title": "Nation's top 10 favourite games to play on holiday revealed, according to a new survey",
+          "publisher": "GoodTo",
+          "supports": "Survey of 2,000 adults commissioned by The Entertainer, July 2024: UNO first, ahead of Scrabble and Monopoly."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "The board game polls did not list card games, so UNO is missing from them rather than ranked low. Placed third, behind the two games that lead every board game poll."
+    },
+    {
+      "rank": 4,
+      "name": "Trivial Pursuit",
+      "localName": "Trivial Pursuit",
+      "slug": "trivial-pursuit",
+      "kind": "board",
+      "why": "Trivial Pursuit is third in both the 2011 YouGov poll and the 2024 OnePoll survey.",
+      "evidence": [
+        {
+          "url": "https://www.awayresorts.co.uk/press-releases/battle-of-the-board-games",
+          "title": "Battle of the board games",
+          "publisher": "Away Resorts (OnePoll survey)",
+          "supports": "OnePoll survey of 2,000 UK adults, November 2024: Trivial Pursuit 31%, third."
+        },
+        {
+          "url": "https://yougov.com/en-gb/articles/2052-summer-staycations",
+          "title": "Summer of staycations",
+          "publisher": "YouGov",
+          "supports": "August 2011: Trivial Pursuit 10%, third."
+        }
+      ],
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "rank": 5,
+      "name": "Pokémon Trading Card Game",
+      "localName": "Pokémon TCG",
+      "slug": "pokemon-tcg",
+      "kind": "card",
+      "why": "Pokémon cards were the UK's top gaining toy property in 2025 and drove the growth of the whole games category.",
+      "evidence": [
+        {
+          "url": "https://www.toyfair.co.uk/uk-toy-market-returns-to-growth-for-first-time-in-five-years/",
+          "title": "UK toy market returns to growth for first time in five years",
+          "publisher": "Toy Fair / BTHA, Circana data",
+          "supports": "Traditional Games & Puzzles grew 15%, driven by strategic trading card games such as Pokémon. Pokémon was the UK's top gaining toy property in 2025 generated by the popularity of strategic trading cards."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Sales data shows growth and spend, not how many people play. Cluedo (24%) and Connect 4 (26%) in the 2024 OnePoll survey have a fair claim to this spot."
+    }
+  ],
+  "openQuestions": "No recent YouGov or Statista survey of what British adults actually play was found; most evidence is commissioned PR polls. The fifth traditional pick is the weakest: poker comes from a gambling company poll whose body could not be read, while draughts, cribbage, whist, dominoes and bridge (England's bridge union counts tens of thousands of players) all have claims. Cluedo and Connect 4 vs Pokémon for modern fifth depends on whether sales growth or player counts should weigh more."
+}

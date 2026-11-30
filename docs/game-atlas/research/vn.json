@@ -1,0 +1,167 @@
+{
+  "iso2": "VN",
+  "country": "Vietnam",
+  "researchedOn": "2026-11-30",
+  "summary": "Vietnam's table game culture centers on xiangqi (co tuong), which encyclopedias describe as widely played there, and on card games with a standard deck, above all tien len, often called the national card game. Lunar New Year (Tet) brings out family games such as the dice game bau cua. Modern games are led by localized Monopoly (co ty phu) and party card games, but evidence for them is thin.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Xiangqi (Chinese chess)",
+      "localName": "Cờ tướng",
+      "slug": "xiangqi",
+      "kind": "board",
+      "why": "Xiangqi is described as widely played in Vietnam, and human-board xiangqi matches are a highlight of village festivals in the north.",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Xiangqi",
+          "title": "Xiangqi",
+          "publisher": "Wikipedia",
+          "supports": "Says xiangqi is \"widely played in both China and Vietnam\" and is called cờ tướng in Vietnamese."
+        },
+        {
+          "url": "https://vi.wikipedia.org/wiki/C%E1%BB%9D_t%C6%B0%E1%BB%9Bng",
+          "title": "Cờ tướng",
+          "publisher": "Wikipedia (Vietnamese)",
+          "supports": "\"Đây là loại cờ phổ biến tại các nước như Trung Quốc, Đài Loan, Việt Nam\" (a popular game in countries such as China, Taiwan, and Vietnam), and says human-board matches (cờ người) at northern delta festivals draw many spectators."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Encyclopedia sources only; no federation membership or survey numbers were found. International chess (cờ vua) is also strong in Vietnam and may deserve a place, but no source was retrieved."
+    },
+    {
+      "rank": 2,
+      "name": "Tien len (Big Two family)",
+      "localName": "Tiến lên",
+      "slug": "tien-len",
+      "kind": "card",
+      "why": "Tien len is often called Vietnam's national card game and spread nationwide from the 1980s.",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ti%E1%BA%BFn_l%C3%AAn",
+          "title": "Tiến lên",
+          "publisher": "Wikipedia",
+          "supports": "\"It may be considered Vietnam's national card game, and is common in communities where Vietnamese migration has occurred.\""
+        },
+        {
+          "url": "https://vi.wikipedia.org/wiki/Ti%E1%BA%BFn_l%C3%AAn",
+          "title": "Tiến lên",
+          "publisher": "Wikipedia (Vietnamese)",
+          "supports": "Says the game \"rộ lên vào khoảng những năm 80\" (took off around the 1980s) and describes regional rule styles, including a Southern style common from Lâm Đồng southward."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Closely related to Big Two (pusoy dos in the Philippines, capsa banting in Indonesia). Kept as its own slug because Vietnamese players treat it as a distinct national game; merge with big-two if the atlas prefers."
+    },
+    {
+      "rank": 3,
+      "name": "Bau cua (dice game)",
+      "localName": "Bầu cua cá cọp",
+      "slug": "bau-cua",
+      "kind": "dice",
+      "why": "Bau cua is the dice game families play at Tet and other holidays.",
+      "evidence": [
+        {
+          "url": "https://vi.wikipedia.org/wiki/B%E1%BA%A7u_cua_c%C3%A1_c%E1%BB%8Dp",
+          "title": "Bầu cua cá cọp",
+          "publisher": "Wikipedia (Vietnamese)",
+          "supports": "\"Người Việt Nam thường chơi trò này vào các dịp lễ, đặc biệt là Tết Nguyên Đán\" (Vietnamese people often play it on holidays, especially Lunar New Year), and cites Toan Ánh (1991) that it \"đến nay vẫn còn thịnh hành\" (is still widespread today)."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Edge case: one player acts as banker, like Crown and Anchor, so it is close to the rulebook's exclusion of house banking games. It is included because it is played at home among family and friends with a folk board and dice, not in casinos. Drop it if the atlas applies the banking rule strictly; cờ cá ngựa or ô ăn quan would move up. New slug: bau-cua."
+    },
+    {
+      "rank": 4,
+      "name": "Phom (Vietnamese rummy)",
+      "localName": "Phỏm / Tá lả",
+      "slug": "phom",
+      "kind": "card",
+      "why": "Phom is the main rummy game of northern Vietnam, played with a standard deck.",
+      "evidence": [
+        {
+          "url": "https://vi.wikipedia.org/wiki/Ph%E1%BB%8Fm",
+          "title": "Phỏm",
+          "publisher": "Wikipedia (Vietnamese)",
+          "supports": "\"Miền Bắc phổ biến tên gọi phỏm\" (the name phỏm is common in the north) and a local tradition that it spread widely from the Kinh Bắc region."
+        }
+      ],
+      "confidence": "low",
+      "notes": "The source article has no citations of its own. Regional (north) rather than national. New slug: phom."
+    },
+    {
+      "rank": 5,
+      "name": "Ludo",
+      "localName": "Cờ cá ngựa",
+      "slug": "ludo",
+      "kind": "board",
+      "why": "Cờ cá ngựa, Vietnam's name for the pachisi family race game, is the local form of a game played across Asia; its rank here is judgment.",
+      "evidence": [
+        {
+          "url": "https://vi.wikipedia.org/wiki/C%E1%BB%9D_c%C3%A1_ng%E1%BB%B1a",
+          "title": "Cờ cá ngựa",
+          "publisher": "Wikipedia (Vietnamese)",
+          "supports": "Says the game descends from Indian Pachisi, became Parcheesi and Ludo, and \"cuối cùng du nhập sang Việt Nam và được gọi là Cờ cá ngựa\" (finally came to Vietnam, where it is called cờ cá ngựa)."
+        }
+      ],
+      "confidence": "low",
+      "notes": "The source confirms the game and its Vietnamese name but says nothing about how popular it is; placement is best judgment. Ô ăn quan (Vietnamese mancala) is the alternative: Vietnamese Wikipedia says it \"đã từng phổ biến ở khắp ba miền\" (was once popular across all three regions) but that \"những năm gần đây chỉ còn được rất ít trẻ em chơi\" (in recent years very few children play it)."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "Monopoly",
+      "localName": "Cờ tỷ phú / Cờ triệu phú",
+      "slug": "monopoly",
+      "kind": "board",
+      "why": "Monopoly has long been sold in Vietnam in localized, unlicensed versions under the names co ty phu and co trieu phu.",
+      "evidence": [
+        {
+          "url": "https://vi.wikipedia.org/wiki/C%E1%BB%9D_t%E1%BB%B7_ph%C3%BA",
+          "title": "Cờ tỷ phú",
+          "publisher": "Wikipedia (Vietnamese)",
+          "supports": "\"Ở Việt Nam cũng phát hành trò Monopoly với các địa danh được Việt hóa, có tên Cờ tỷ phú hoặc Cờ triệu phú\" (Vietnam also released Monopoly with Vietnamese place names, called Cờ tỷ phú or Cờ triệu phú), apparently first by private firms in the South before reunification, and \"chưa từng được mua bản quyền chính thức\" (never officially licensed)."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Long local history, but no sales or play data."
+    },
+    {
+      "rank": 2,
+      "name": "Werewolf (social deduction card game)",
+      "localName": "Ma sói",
+      "slug": "mafia",
+      "kind": "card",
+      "why": "Werewolf has a settled Vietnamese name, Ma soi, a sign it circulates widely, though no play data was found.",
+      "evidence": [
+        {
+          "url": "https://vi.wikipedia.org/wiki/Ma_s%C3%B3i_(tr%C3%B2_ch%C6%A1i)",
+          "title": "Ma sói (trò chơi)",
+          "publisher": "Wikipedia (Vietnamese)",
+          "supports": "Says the game is \"còn được biết đến với cái tên Ma Sói ở Việt Nam\" (also known as Ma Sói in Vietnam)."
+        }
+      ],
+      "confidence": "low",
+      "notes": "The source only shows the game has a settled Vietnamese name; it does not measure popularity. Edge case: descends from the folk game Mafia, played in Vietnam mostly with published Werewolf decks, so placed in modern."
+    },
+    {
+      "rank": 3,
+      "name": "Exploding Kittens",
+      "localName": "Mèo nổ",
+      "slug": "exploding-kittens",
+      "kind": "card",
+      "why": "Exploding Kittens is known in Vietnam by its own local names, meo no and meo boom.",
+      "evidence": [
+        {
+          "url": "https://vi.wikipedia.org/wiki/Exploding_Kittens",
+          "title": "Exploding Kittens",
+          "publisher": "Wikipedia (Vietnamese)",
+          "supports": "Says the game is \"được biết đến ở Việt Nam với cái tên Mèo Nổ hoặc Mèo cảm tử\" (known in Vietnam as Mèo Nổ or Mèo cảm tử), with Mèo Boom listed as another Vietnamese name."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Local names suggest real circulation, but there is no Vietnam play or sales data."
+    }
+  ],
+  "openQuestions": "The shared web search budget ran out before Vietnam could be searched, so this file rests only on encyclopedia pages fetched directly, and the modern list has three picks instead of five. Needs a follow-up pass with Vietnamese news searches (VnExpress, Tuoi Tre, Thanh Nien) on: UNO and other mass market games, the board game cafe scene, Pokemon and Yu-Gi-Oh! organized play, Vietnam Chess Federation player numbers for co vua and co tuong, and whether bau cua should be excluded as a banking game."
+}

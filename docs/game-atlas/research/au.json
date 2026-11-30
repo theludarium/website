@@ -1,0 +1,149 @@
+{
+  "iso2": "AU",
+  "country": "Australia",
+  "researchedOn": "2026-11-30",
+  "summary": "Australia's home card table runs on Five Hundred, often called the national card game, with Euchre and Oh Hell close behind. Chess and bridge have long running national bodies and clubs. On the modern side, mass market favorites like Monopoly, UNO, and the Pokémon card game sit alongside an active Scrabble circuit and a growing hobby scene.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Five Hundred (500)",
+      "localName": "Five Hundred",
+      "slug": "five-hundred",
+      "kind": "card",
+      "why": "A partnership trick-taking game so widely known in Australia that card game references call it the national card game.",
+      "evidence": [
+        { "url": "https://www.pagat.com/national/australia.html", "title": "Card games in Australia", "publisher": "Pagat", "supports": "\"The national card game is Five Hundred.\"" },
+        { "url": "https://www.pagat.com/euchre/500.html", "title": "Five Hundred", "publisher": "Pagat", "supports": "\"Five Hundred is now the national card game of Australia\"; notes that in Australia it is normal to use a 63-card pack for six players." },
+        { "url": "https://en.wikipedia.org/wiki/500_(card_game)", "title": "500 (card game)", "publisher": "Wikipedia", "supports": "\"Despite its American origin, 500 is considered to be popular in Australia\"; cites an informal poll that \"most (non immigrant) Australians will know of the game, even if they last played it at a school camp.\"" }
+      ],
+      "confidence": "medium",
+      "notes": "No survey data; several solid reference sources agree. Traditional because it has no owner and uses a standard deck."
+    },
+    {
+      "rank": 2,
+      "name": "Chess",
+      "localName": "Chess",
+      "slug": "chess",
+      "kind": "board",
+      "why": "Played in Australia since a Melbourne club formed in the 1800s, with a national federation built from seven state and territory associations.",
+      "evidence": [
+        { "url": "https://auschess.org.au/", "title": "Australian Chess Federation", "publisher": "Australian Chess Federation Inc.", "supports": "Lists its member associations: ACT, NSW, SA, TAS, QLD, VIC, and WA, and runs national championships." },
+        { "url": "https://en.wikipedia.org/wiki/Chess_in_Australia", "title": "Chess in Australia", "publisher": "Wikipedia", "supports": "Says a chess club was established in Melbourne in the mid-nineteenth century and the Australian Chess Federation \"consists of seven chess association members.\"" }
+      ],
+      "confidence": "low",
+      "notes": "Player and membership counts were not found before the research session's search budget ran out. Likely ranks higher with numbers."
+    },
+    {
+      "rank": 3,
+      "name": "Euchre",
+      "localName": "Euchre",
+      "slug": "euchre",
+      "kind": "card",
+      "why": "The trick-taking parent of Five Hundred, still a common social card game in Australia, usually played to 11 points.",
+      "evidence": [
+        { "url": "https://www.pagat.com/national/australia.html", "title": "Card games in Australia", "publisher": "Pagat", "supports": "\"Euchre is quite popular in Australia.\"" },
+        { "url": "https://en.wikipedia.org/wiki/Euchre", "title": "Euchre", "publisher": "Wikipedia", "supports": "Euchre is \"still played as a social game\" in places including Australia, and \"In Australia and New Zealand, playing to 11 points ... is common.\"" }
+      ],
+      "confidence": "low",
+      "notes": ""
+    },
+    {
+      "rank": 4,
+      "name": "Contract bridge",
+      "localName": "Bridge",
+      "slug": "bridge",
+      "kind": "card",
+      "why": "Organized nationally since 1935 through the Australian Bridge Federation and its network of clubs.",
+      "evidence": [
+        { "url": "https://en.wikipedia.org/wiki/Australian_Bridge_Federation", "title": "Australian Bridge Federation", "publisher": "Wikipedia", "supports": "The national bridge body, founded in 1935." },
+        { "url": "https://www.abf.com.au/", "title": "Australian Bridge Federation", "publisher": "Australian Bridge Federation", "supports": "Runs a national club finder map for affiliated bridge clubs across Australia." }
+      ],
+      "confidence": "low",
+      "notes": "ABF membership figures were not found in this pass; they would be the federation data needed for a higher rating."
+    },
+    {
+      "rank": 5,
+      "name": "Oh Hell",
+      "localName": "Oh Hell",
+      "slug": "oh-hell",
+      "kind": "card",
+      "why": "A bidding trick-taking game that card references list as popular in Australian homes after Five Hundred and Euchre.",
+      "evidence": [
+        { "url": "https://www.pagat.com/national/australia.html", "title": "Card games in Australia", "publisher": "Pagat", "supports": "Describes Oh Hell! as \"also popular\" in Australia, and notes that Solo Whist is also played." }
+      ],
+      "confidence": "low",
+      "notes": "Best judgment from one reference. Poker home games, mahjong, and backgammon are plausible alternatives, but no Australian source was found for them in this pass."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "Monopoly",
+      "localName": "Monopoly",
+      "slug": "monopoly",
+      "kind": "board",
+      "why": "A household name in Australia, with a long run of Australian city, brand, and sporting editions.",
+      "evidence": [
+        { "url": "https://en.wikipedia.org/wiki/List_of_licensed_and_localized_editions_of_Monopoly:_Oceania", "title": "List of licensed and localized editions of Monopoly: Oceania", "publisher": "Wikipedia", "supports": "Lists many Australian editions, including the 1990 Australia Edition built from streets in several capital cities, an Australian Here and Now edition, AFL, Bunnings, and Australia Post editions." },
+        { "url": "https://en.wikipedia.org/wiki/Monopoly_(game)", "title": "Monopoly (game)", "publisher": "Wikipedia", "supports": "Says popular-vote Here and Now boards were created in several countries including Australia." }
+      ],
+      "confidence": "low",
+      "notes": "No Australian sales or survey figures found in this pass. Ranked first on reach and number of localized editions, a judgment call."
+    },
+    {
+      "rank": 2,
+      "name": "UNO",
+      "localName": "UNO",
+      "slug": "uno",
+      "kind": "card",
+      "why": "A staple family card game in Australia, with new versions still on the national toy association's holiday list.",
+      "evidence": [
+        { "url": "https://austoy.com.au/christmas-list-3/", "title": "Hottest Toys for Christmas", "publisher": "Australian Toy Association", "supports": "The 2026 list includes \"UNO ATTACK® – Mattel\" among its card games." }
+      ],
+      "confidence": "low",
+      "notes": "Supporting evidence only (a trade association pick list). Needs Australian sales or survey data."
+    },
+    {
+      "rank": 3,
+      "name": "Pokémon Trading Card Game",
+      "localName": "Pokémon TCG",
+      "slug": "pokemon-tcg",
+      "kind": "card",
+      "why": "The collectible card game most visible in Australian toy retail, named the toy industry's collectable product of the year in 2026.",
+      "evidence": [
+        { "url": "https://austoy.com.au/toy-fair/2025-awards-winners/product-of-the-year/", "title": "2026 Award Winners: Product of the Year", "publisher": "Australian Toy Association", "supports": "Collectable Product of the Year: \"Pokemon TCG: Mega Evolution Phantasmal Flames Booster – Banter Toys & Collectibles\"." },
+        { "url": "https://austoy.com.au/christmas-list-3/", "title": "Hottest Toys for Christmas", "publisher": "Australian Toy Association", "supports": "Lists \"Pokemon TCG Mega Evolutions Pitch Black Booster Packs\" among the 2026 picks." }
+      ],
+      "confidence": "low",
+      "notes": "Award and pick list are supporting evidence only. Circana toy market data for Australia would likely confirm a higher rank."
+    },
+    {
+      "rank": 4,
+      "name": "Scrabble",
+      "localName": "Scrabble",
+      "slug": "scrabble",
+      "kind": "board",
+      "why": "A long standing household word game in Australia with a national players association and its own tournament circuit.",
+      "evidence": [
+        { "url": "https://www.scrabble.org.au/", "title": "Australian Scrabble Players Association", "publisher": "ASPA", "supports": "The national association for competitive Scrabble, running events such as the youth and adult Trans Tasman matches with New Zealand." },
+        { "url": "https://en.wikipedia.org/wiki/Scrabble", "title": "Scrabble", "publisher": "Wikipedia", "supports": "\"J. W. Spear & Sons acquired the rights to sell the game in Australia and the UK on January 19, 1955,\" and mentions \"particularly prestigious Australian tournaments.\"" }
+      ],
+      "confidence": "low",
+      "notes": ""
+    },
+    {
+      "rank": 5,
+      "name": "Flip 7",
+      "localName": "Flip 7",
+      "slug": "flip-7",
+      "kind": "card",
+      "why": "A quick push-your-luck card game that the Australian toy industry named its game of the year for 2026.",
+      "evidence": [
+        { "url": "https://austoy.com.au/toy-fair/2025-awards-winners/product-of-the-year/", "title": "2026 Award Winners: Product of the Year", "publisher": "Australian Toy Association", "supports": "Game of the Year: \"Flip 7 – asmodee\"." }
+      ],
+      "confidence": "low",
+      "notes": "Placeholder resting on an award alone, which the rulebook treats as supporting evidence. Replace with a better supported pick (Cluedo, Jenga, Catan, Trivial Pursuit, or Codenames are candidates) once sales or survey data is found."
+    }
+  ],
+  "openQuestions": "The shared web search budget ran out partway through this country, so no Australian survey (Roy Morgan, YouGov) or Circana sales data could be checked. The modern list and the order of chess, bridge, and the card games all need a second pass with real numbers. Poker home games and mahjong may belong on the traditional list."
+}

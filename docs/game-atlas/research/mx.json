@@ -1,0 +1,215 @@
+{
+  "iso2": "MX",
+  "country": "Mexico",
+  "researchedOn": "2026-11-30",
+  "summary": "Mexico's best known table game is lotería, the picture card game called out at fairs, school festivals, and family gatherings. Dominoes and Spanish deck card games such as conquián and brisca are long standing social games, and the quick pencil game basta is a traditional favourite. Store shelves mix global brands like UNO, Monopoly, and Pokémon cards with homegrown classics such as Turista and Maratón.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Lotería (Mexican bingo)",
+      "localName": "Lotería",
+      "slug": "loteria",
+      "kind": "card",
+      "why": "Mexico's signature traditional game, played at fairs and festivals and as a common pastime at home.",
+      "evidence": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Lotería_(juego)",
+          "title": "Lotería (juego)",
+          "publisher": "Wikipedia (Spanish)",
+          "supports": "Calls it 'un juego mexicano de azar,' usually played in public places ('ferias, kermeses, festivales escolares') and also 'un popular pasatiempo casero.'"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Lotería",
+          "title": "Lotería",
+          "publisher": "Wikipedia (English)",
+          "supports": "'A traditional Mexican board game of chance' whose cards became 'iconic in Mexican culture'; 'eventually it became a tradition at Mexican fairs.' Don Clemente Jacques began publishing it in 1887."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Traditional: a folk game brought to New Spain in 1769 and printed by many makers. The Don Clemente deck is the classic edition, but no one owns the game."
+    },
+    {
+      "rank": 2,
+      "name": "Dominoes",
+      "localName": "Dominó",
+      "slug": "dominoes",
+      "kind": "tile",
+      "why": "A long standing social game in Mexico, officially recognized as a sport, with its own Mexican style of play.",
+      "evidence": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Dominó",
+          "title": "Dominó",
+          "publisher": "Wikipedia (Spanish)",
+          "supports": "Dominoes is 'reconocido oficialmente como deporte en Chile, México, Puerto Rico y Venezuela'; the Mexican style 'es utilizado principalmente en México y en los torneos internacionales de Dominó.'"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Conquian",
+          "title": "Conquian",
+          "publisher": "Wikipedia (English)",
+          "supports": "Quotes Mexican politician Gonzalo Santos recalling that before the Revolution 'we did nothing other than play Conquián or domino in the bars.'"
+        }
+      ],
+      "confidence": "low",
+      "notes": "No Mexican survey, federation size, or sales figure was found."
+    },
+    {
+      "rank": 3,
+      "name": "Conquián",
+      "localName": "Conquián",
+      "slug": "conquian",
+      "kind": "card",
+      "why": "A rummy game born in Mexico in the 1800s and played with the Spanish 40 card deck.",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Conquian",
+          "title": "Conquian",
+          "publisher": "Wikipedia (English)",
+          "supports": "The game 'originated in Mexico in the mid-1800s'; Robert F. Foster called it 'a great favorite in Mexico and in all the American states bordering upon it.'"
+        },
+        {
+          "url": "https://www.pagat.com/national/mexico.html",
+          "title": "Card games in Mexico",
+          "publisher": "Pagat (John McLeod)",
+          "supports": "Lists Conquián as 'a Rummy game for two or three players' played with the Spanish 40 card pack."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Evidence of popularity is historical; current play levels are unknown. It is the ancestor of rummy games, so the `rummy` slug was not used."
+    },
+    {
+      "rank": 4,
+      "name": "Basta (Scattergories-style word game)",
+      "localName": "Basta",
+      "slug": "basta",
+      "kind": "paper",
+      "why": "A traditional pencil and paper category game known in Mexico by this name; its boxed edition was the fastest growing games property in Mexico in 2024.",
+      "evidence": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Basta_(juego)",
+          "title": "Basta (juego)",
+          "publisher": "Wikipedia (Spanish)",
+          "supports": "The game is called 'basta' in Mexico; 'Este juego tradicional reúne velocidad, memoria y cultura general.'"
+        },
+        {
+          "url": "https://markets.financialcontent.com/pennwell.oilgasjournal/article/gnwcq-2025-1-29-circana-announces-its-annual-global-toy-industry-performance-award-winners",
+          "title": "Circana Announces its Annual Global Toy Industry Performance Award Winners",
+          "publisher": "Circana (press release)",
+          "supports": "Mexico, Games and Puzzles, Top Gaining Toy Property: 'Basta!,' Fotorama. 'Source: Circana, Retail Tracking Service, Value Sales, January-December 2024'."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Traditional: a folk game with no owner (German courts called it a classic played for generations). The Circana award is for Fotorama's boxed edition and measures growth, not total sales. Borderline as a tabletop game since it needs only pencil and paper."
+    },
+    {
+      "rank": 5,
+      "name": "Brisca",
+      "localName": "Brisca",
+      "slug": "brisca",
+      "kind": "card",
+      "why": "A Spanish deck trick-taking game widespread across Latin America, with local Mexican ways to play.",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Brisca",
+          "title": "Brisca",
+          "publisher": "Wikipedia (English)",
+          "supports": "'Brisca and its cousins are widespread in many countries, especially in the Mediterranean and Latin American areas'; 'In some places in Mexico there is another way to win.'"
+        }
+      ],
+      "confidence": "low",
+      "notes": "Chess, poker, and serpientes y escaleras (snakes and ladders, which has its own Mexican edition) are strong alternatives, but no Mexico-specific source was gathered for them before the research hit the search limit."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "UNO",
+      "localName": "UNO",
+      "slug": "uno",
+      "kind": "card",
+      "why": "The world's best selling traditional game in Circana's retail tracking.",
+      "evidence": [
+        {
+          "url": "https://www.ksl.com/article/51031177",
+          "title": "Why this popular card game is still relevant 52 years after its debut",
+          "publisher": "CNN (via KSL)",
+          "supports": "Citing Circana: Uno holds the top spot in the traditional games category and 'has held this title for two years globally'."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Global evidence only; no Mexico-specific UNO figure was found."
+    },
+    {
+      "rank": 2,
+      "name": "Monopoly",
+      "localName": "Monopoly",
+      "slug": "monopoly",
+      "kind": "board",
+      "why": "Sold in a Mexican edition, it is the global property trading game that Mexico's own Turista follows.",
+      "evidence": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Monopoly",
+          "title": "Monopoly",
+          "publisher": "Wikipedia (Spanish)",
+          "supports": "Lists 'Una guitarra (versión de México)' among the tokens, showing a Mexican edition, and describes Mexico's similar game Turista."
+        }
+      ],
+      "confidence": "low",
+      "notes": "No Mexican survey or sales figure found."
+    },
+    {
+      "rank": 3,
+      "name": "Turista",
+      "localName": "Turista / Turista Mundial",
+      "slug": "turista",
+      "kind": "board",
+      "why": "Mexico's homegrown property trading game, built around the Mexican states.",
+      "evidence": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Monopoly",
+          "title": "Monopoly",
+          "publisher": "Wikipedia (Spanish)",
+          "supports": "In Mexico there is 'un juego bastante atractivo llamado Turista, donde se comercializan territorios representando Estados Mexicanos,' plus a 'Turista Mundial' version with world locations."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Modern: a published, branded game. Its publisher and sales were not confirmed from a source."
+    },
+    {
+      "rank": 4,
+      "name": "Pokémon Trading Card Game",
+      "localName": "Pokémon TCG",
+      "slug": "pokemon-tcg",
+      "kind": "card",
+      "why": "Pokémon is the top toy property worldwide, with trading cards among the fastest growing segments.",
+      "evidence": [
+        {
+          "url": "https://toyassociation.org/PressRoom2/News/2026-News/global-toy-industry-rebounds-in-2025-as-sales-rise-7-percent.aspx",
+          "title": "Global toy industry rebounds in 2025 as sales rise 7 percent",
+          "publisher": "The Toy Association (reporting Circana)",
+          "supports": "'Pokémon retained its crown as the No. 1 toy property globally'; 'Adult and card games, trading cards, and collectible figures ranked among the fastest growing segments.'"
+        }
+      ],
+      "confidence": "low",
+      "notes": "Global evidence only. Many buyers collect rather than play."
+    },
+    {
+      "rank": 5,
+      "name": "Maratón",
+      "localName": "Maratón",
+      "slug": "maraton",
+      "kind": "board",
+      "why": "A Mexican trivia board game sold since 1985, popular enough to become a Televisa TV show and run to many editions.",
+      "evidence": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Maratón_(juego_de_mesa)",
+          "title": "Maratón (juego de mesa)",
+          "publisher": "Wikipedia (Spanish)",
+          "supports": "Conceived by Sergio Schaar Chabat and sold by the Schaar family in Mexico; 'Hizo su primera aparición en el año 1985'; Televisa's Canal 5 aired a show based on it in 1987, and the article lists 17 versions."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Cultural evidence only; no sales figure. Jenga and Scrabble are possible alternatives."
+    }
+  ],
+  "openQuestions": "Mexico is the thinnest of the three files. The shared web search limit was reached before Mexico could be searched, so this list rests on encyclopedia pages, Pagat, and Circana's 2024 award list, fetched directly. A second pass should look for: a Mexican survey of games played (Statista, El Financiero, Parametría, INEGI), AMIJU toy industry figures, the size of the Mexican dominoes and chess federations, and Mexico-specific sales for UNO, Monopoly, Jenga, Turista, and Pokémon cards. Chess and poker likely belong on the traditional list but lacked a Mexico source."
+}

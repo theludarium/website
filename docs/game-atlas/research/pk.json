@@ -1,0 +1,179 @@
+{
+  "iso2": "PK",
+  "country": "Pakistan",
+  "researchedOn": "2026-11-30",
+  "summary": "Pakistan's table games are mostly shared South Asian classics: ludo at home and now at roadside chai hotels, carrom in homes and gatherings, and partnership card games like rung (court piece). Chess is small but growing fast, with rated players up roughly tenfold in a few years. Among published modern games the clearest signal is competitive Scrabble, where Pakistani students have won the World Youth Scrabble Championship five times.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Ludo",
+      "localName": "لوڈو (Ludo)",
+      "slug": "ludo",
+      "kind": "board",
+      "why": "Ludo is the board game found in most Pakistani homes, it is spreading to chai hotels, and Pakistan led the world in downloads of a Ludo app during the 2020 lockdown.",
+      "evidence": [
+        {
+          "url": "https://www.arabnews.pk/node/1668571/pakistan",
+          "title": "This Ramadan, families in Pakistan dust off old Ludo boards... and memories",
+          "publisher": "Arab News Pakistan (2 May 2020)",
+          "supports": "\"The most popular board game hidden away in old storage cabinets is the classic 'Ludo.'\" App evidence, supporting only: Sensor Tower data cited show \"5 million downloads\" of Ludo Star 2 after March 2020, with Pakistan ranking highest in the world for downloads."
+        },
+        {
+          "url": "https://tribune.com.pk/story/2624164/another-turn-for-ludo",
+          "title": "Another Turn for Ludo",
+          "publisher": "The Express Tribune, T-Magazine (16 August 2026)",
+          "supports": "\"Once a family pastime, the board game is finding a new life at chai hotels.\" A Quetta dhaba owner: \"I think now it might be played at chai hotels even more than it is played at home.\""
+        },
+        {
+          "url": "https://tribune.com.pk/story/1469436/pakistanis-indulge-ludo-star-wars",
+          "title": "Pakistanis indulge in 'Ludo Star' wars",
+          "publisher": "The Express Tribune (29 July 2017)",
+          "supports": "App evidence, supporting only: the online version of the board game \"has become popular especially among Facebook users\" in Pakistan."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Traditional: a renamed form of pachisi. Wikipedia's Ludo article notes a Pakistani two-dice variation that allows backward moves. The older relative chaupat survives mainly among elders in Potohar villages (Dawn, 20 October 2024)."
+    },
+    {
+      "rank": 2,
+      "name": "Carrom",
+      "localName": "کیرم (Carrom)",
+      "slug": "carrom",
+      "kind": "dexterity",
+      "why": "Carrom is a household and gathering staple in Pakistan, with a national federation since 2004 running college to national level tournaments.",
+      "evidence": [
+        {
+          "url": "https://www.dawn.com/news/1106275",
+          "title": "Long live the 'Queen'",
+          "publisher": "Dawn, Sunday Magazine (18 May 2014)",
+          "supports": "Describes carrom as \"one of the most popular of them played in any household or gathering\" and says the Pakistan Carrom Federation, established in 2004, is \"doing a lot of work for the promotion of the game here.\""
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Pakistan_Carrom_Federation",
+          "title": "Pakistan Carrom Federation",
+          "publisher": "Wikipedia",
+          "supports": "The federation \"has established Carrom clubs in different cities of Pakistan especially in Karachi and Quetta\"; \"Tournaments arranged at different levels include college, zone, district, provincial and national level.\""
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Carrom",
+          "title": "Carrom",
+          "publisher": "Wikipedia",
+          "supports": "The total-point style of play \"is widely accepted in many areas of Bangladesh, India and Pakistan.\""
+        }
+      ],
+      "confidence": "medium",
+      "notes": "No player counts were found for Pakistan."
+    },
+    {
+      "rank": 3,
+      "name": "Rung (court piece)",
+      "localName": "رنگ / کورٹ پیس (Rung, Court Piece)",
+      "slug": "court-piece",
+      "kind": "card",
+      "why": "Rung, the four-player trick-taking game also called court piece, is the best known partnership card game in Pakistan, with double sar as its most common form.",
+      "evidence": [
+        {
+          "url": "https://pagat.com/whist/rang.html",
+          "title": "Court Piece / Rang",
+          "publisher": "Pagat (John McLeod)",
+          "supports": "This game \"is very popular in India and Pakistan\" and \"In Pakistan this game is often known as Rang or Rung, which means trump.\""
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Court_piece",
+          "title": "Court piece",
+          "publisher": "Wikipedia",
+          "supports": "Double sar \"is the most commonly played game in India and Pakistan\"; \"The game is popular in India and Pakistan.\""
+        },
+        {
+          "url": "https://tribune.com.pk/story/529996/bridge-anyone",
+          "title": "Bridge, anyone?",
+          "publisher": "The Express Tribune",
+          "supports": "Notes that bridge traces back to whist, locally known as court piece, or saath haath, showing the local name is common knowledge."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Pagat's Pakistan page lists Seep, Rang, Double Sir, Hidden Rung, Rummy, 3-2-5, Dummy and Getaway as popular, without ranking them. Rung and its variants (double sir, hidden rung) are grouped here as one game family."
+    },
+    {
+      "rank": 4,
+      "name": "Chess",
+      "localName": "شطرنج (Shatranj)",
+      "slug": "chess",
+      "kind": "board",
+      "why": "Chess has many casual players and a fast-growing federation scene, though it has never been mainstream in cricket-first Pakistan.",
+      "evidence": [
+        {
+          "url": "https://tribune.com.pk/article/98161/pakistans-quiet-mind-sports-revolution",
+          "title": "Pakistan's quiet mind sports revolution",
+          "publisher": "The Express Tribune, opinion by Ahmed Moeed Yusuf (2 June 2026)",
+          "supports": "\"Pakistan has issued over 4,720 new FIDE IDs compared to just 978 issued during the previous twenty years combined\"; \"In 2025 alone, Pakistan hosted nearly 200 rated tournaments\"; chess \"has expanded into more than 600 schools nationwide.\""
+        },
+        {
+          "url": "https://www.muslimnetwork.tv/pakistans-chess-revolution-fide-ranked-players-jump-tenfold-in-three-years/",
+          "title": "On World Chess Day, Pakistan celebrates tenfold rise in FIDE-ranked players",
+          "publisher": "Muslim Network TV (19 July 2025)",
+          "supports": "Federation president Hanif Qureshi: FIDE-ranked players grew \"from just 500 to nearly 5,000\"; he estimated \"between 6 to 12 million people in Pakistan play chess\" (his estimate, not a survey)."
+        },
+        {
+          "url": "https://images.dawn.com/news/1193419",
+          "title": "Pakistan's women in chess are proving that it's a queen's game",
+          "publisher": "Dawn Images (27 March 2025)",
+          "supports": "\"There are tons of casual players in the country\" but \"For cricket-obsessed Pakistanis, chess has never really gained mainstream attention.\""
+        }
+      ],
+      "confidence": "high",
+      "notes": "High confidence that chess belongs on the list, based on federation data; its exact rank against card games is less certain."
+    },
+    {
+      "rank": 5,
+      "name": "Seep",
+      "localName": "سیپ (Seep)",
+      "slug": "seep",
+      "kind": "card",
+      "why": "Seep, a partnership fishing card game, is described as very popular in Punjab on both sides of the border and heads Pagat's list of popular Pakistani card games.",
+      "evidence": [
+        {
+          "url": "https://pagat.com/fishing/seep.html",
+          "title": "Seep",
+          "publisher": "Pagat (John McLeod)",
+          "supports": "The 30-point version \"is played in the Punjab, where the game is very popular, both in India and in Pakistan.\" Rule variants were contributed by players from Rawalpindi."
+        },
+        {
+          "url": "https://pagat.com/national/pakistan.html",
+          "title": "Card games in Pakistan",
+          "publisher": "Pagat (John McLeod)",
+          "supports": "Lists Seep first under \"Popular games include:\" (the list is not ranked)."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Regional strength in Punjab, the most populous province. Rummy, teen patti (flash) and snakes and ladders are plausible alternatives; no stronger Pakistani source was found for any of them."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "Scrabble",
+      "localName": "Scrabble",
+      "slug": "scrabble",
+      "kind": "tile",
+      "why": "Pakistan is one of the strongest Scrabble countries in the world, with five World Youth Scrabble Championship titles and several best-team awards.",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/World_Youth_Scrabble_Championships",
+          "title": "World Youth Scrabble Championships",
+          "publisher": "Wikipedia",
+          "supports": "Pakistani winners in 2013 (Moiz Ullah Baig), 2018 and 2021 (Syed Imaad Ali), 2022 (Ali Salman) and 2024 (Affan Salman); Pakistan also won the best national team award in 2013 and 2018."
+        },
+        {
+          "url": "https://qz.com/india/497119/india-wants-to-give-the-world-its-next-scrabble-champion-after-pakistan",
+          "title": "India wants to give the world its next Scrabble champion after Pakistan",
+          "publisher": "Quartz",
+          "supports": "The headline itself presents Pakistan as the region's established Scrabble power (the article body could not be opened)."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Evidence is organised competitive play, which shows a strong school scene but not mass household play."
+    }
+  ],
+  "openQuestions": "The modern list is incomplete: only one game could be supported. The research session's shared web search budget ran out before Pakistan's modern games could be researched, so no sources were found for likely picks such as Monopoly (and local Business clones), UNO, Jenga, Cluedo or Pictionary. A follow-up pass should search Dawn, The Express Tribune, Daraz bestseller data and Urdu sources for these. On the traditional side, the order of ranks 1 to 3 rests on cultural sources rather than surveys, and the fifth slot (Seep) is a low-confidence judgment among Seep, rummy, teen patti and snakes and ladders. Snooker and billiards are very popular in Pakistan but are cue sports, so they are excluded."
+}

@@ -1,0 +1,209 @@
+{
+  "iso2": "EG",
+  "country": "Egypt",
+  "researchedOn": "2026-11-30",
+  "summary": "Egypt's game life runs through the ahwa, the street coffeehouse, where tawla boards, dominoes and a deck of kotshena cards are always at hand. A recreational games federation founded in 2020 held Egypt's first domino championship in 2022 and aims to move that cafe culture into clubs. Modern box games are a family and cafe niche led by Monopoly, known in Arabic as Bank El Haz, and UNO, with a small but growing scene of Egyptian-made card games.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Backgammon",
+      "localName": "طاولة (Tawla)",
+      "slug": "backgammon",
+      "kind": "board",
+      "why": "Tawla is the signature game of the Egyptian ahwa and is found in nearly every coffeehouse and many homes.",
+      "evidence": [
+        {
+          "url": "https://egyptianstreets.com/2022/09/10/sheesh-beesh-egypts-5-most-common-tawla-games-and-how-theyre-played/",
+          "title": "\"Sheesh Beesh\": Egypt's 5 Most Common Tawla Games and How They're Played",
+          "publisher": "Egyptian Streets (10 September 2022)",
+          "supports": "\"Backgammon, known in Egypt as tawla, is one of the most popular games in the country,\" and is \"also often played by families on leisurely summer holidays and in the morning on weekends.\""
+        },
+        {
+          "url": "https://dailynewsegypt.com/2013/09/02/the-tradition-of-tawla/",
+          "title": "The tradition of tawla",
+          "publisher": "Daily News Egypt (2 September 2013)",
+          "supports": "\"in every ahwa it is almost certain you will find a tawla board,\" and even high-end cafes seek gaming licenses to offer tawla."
+        },
+        {
+          "url": "https://www.masrawy.com/news/news_various/details/2022/8/26/2280972/أول-بطولة-دومينو-في-مصر-من-كراسي-المقاهي-إلى-كأس-العالم-",
+          "title": "أول بطولة دومينو في مصر من كراسي المقاهي إلى كأس العالم",
+          "publisher": "Masrawy (26 August 2022)",
+          "supports": "Describes dominoes and tawla as \"صورة رئيسية للمقاهي المصرية\" (a defining image of Egyptian cafes)."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Played in several local variants (mahbousa, 31, gulbehar and others). Egypt has an estimated two million cafes per Al Jazeera, but no survey counts tawla players."
+    },
+    {
+      "rank": 2,
+      "name": "Dominoes",
+      "localName": "دومينو (Domino)",
+      "slug": "dominoes",
+      "kind": "tile",
+      "why": "Dominoes sits beside tawla as the other core ahwa game and now has a national federation and championship.",
+      "evidence": [
+        {
+          "url": "https://www.masrawy.com/news/news_various/details/2022/8/26/2280972/أول-بطولة-دومينو-في-مصر-من-كراسي-المقاهي-إلى-كأس-العالم-",
+          "title": "أول بطولة دومينو في مصر من كراسي المقاهي إلى كأس العالم",
+          "publisher": "Masrawy (26 August 2022)",
+          "supports": "On Egypt's first domino championship, thousands applied but \"انطبقت الشروط على 122 مشاركًا فقط\" (only 122 met the conditions); the organizing federation \"تأسس عام 2020\" to preserve heritage and recreational games."
+        },
+        {
+          "url": "https://www.masrawy.com/news/news_various/details/2021/1/17/1953142/بعد-إعلان-تأسيسه-هل-ينجح-اتحاد-الألعاب-الترفيهية-في-جذب-محبي-الطاولة",
+          "title": "بعد إعلان تأسيسه هل ينجح اتحاد الألعاب الترفيهية في جذب محبي الطاولة",
+          "publisher": "Masrawy (17 January 2021)",
+          "supports": "The new Egyptian Federation for Recreational Games covers tawla and dominoes among its five games and plans a clubs league, cup and national team."
+        },
+        {
+          "url": "https://www.aljazeera.net/misc/2019/12/6/الشباب-والسهر-على-المقاهي-بمصر",
+          "title": "الشباب والسهر على المقاهي بمصر.. بطالة أم ملتقى الأصدقاء؟",
+          "publisher": "Al Jazeera (6 December 2019)",
+          "supports": "Young cafe-goers play cards, while others play \"الطاولة والدومينو والشطرنج\"; cites about two million cafes in Egypt, 150 thousand of them in Cairo."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Sources do not rank dominoes against tawla; tawla gets more coverage as the defining cafe game."
+    },
+    {
+      "rank": 3,
+      "name": "Basra",
+      "localName": "بصرة (Basra), also called Komi",
+      "slug": "basra",
+      "kind": "card",
+      "why": "Basra, a fishing game for two or four, is the best documented Egyptian card game and a cafe and family standard.",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bastra",
+          "title": "Bastra",
+          "publisher": "Wikipedia",
+          "supports": "\"The game is also popular in Egypt, Lebanon, and other Middle Eastern countries,\" and gives rules for \"The Egyptian fishing game, basra\"."
+        },
+        {
+          "url": "https://www.pagat.com/national/egypt.html",
+          "title": "Card games in Egypt",
+          "publisher": "Pagat.com (John McLeod)",
+          "supports": "Lists Basra first among Egyptian card games played with the standard 52 card pack."
+        },
+        {
+          "url": "https://Pagat.Com/fishing/basra.html",
+          "title": "Basra",
+          "publisher": "Pagat.com (John McLeod)",
+          "supports": "Calls Basra a Middle Eastern fishing game \"widely played in coffee houses throughout the Middle East\" and notes the Egyptian game is played to 121 points."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Cards (kotshena) as a whole are clearly a top cafe pastime per Al Jazeera, but no source ranks individual card games in Egypt."
+    },
+    {
+      "rank": 4,
+      "name": "Chess",
+      "localName": "شطرنج (Shatarang)",
+      "slug": "chess",
+      "kind": "board",
+      "why": "Chess is the third board game of the ahwa, named after tawla and dominoes in reporting on cafe life.",
+      "evidence": [
+        {
+          "url": "https://www.aljazeera.net/misc/2019/12/6/الشباب-والسهر-على-المقاهي-بمصر",
+          "title": "الشباب والسهر على المقاهي بمصر.. بطالة أم ملتقى الأصدقاء؟",
+          "publisher": "Al Jazeera (6 December 2019)",
+          "supports": "Lists chess with tawla and dominoes as games young people play in Egyptian cafes."
+        },
+        {
+          "url": "https://artsandculture.google.com/story/NQVBHDR8CQoOYA",
+          "title": "'Locking in' a Good Meal",
+          "publisher": "RAWI Publishing on Google Arts & Culture",
+          "supports": "\"A trip to the coffeehouse almost always means a game of chess or backgammon, here served with a side of calming anise tea.\""
+        }
+      ],
+      "confidence": "low",
+      "notes": "No Egyptian Chess Federation player count was found before the search budget ran out."
+    },
+    {
+      "rank": 5,
+      "name": "Estimation",
+      "localName": "استيمشن (Estimation)",
+      "slug": "estimation",
+      "kind": "card",
+      "why": "Estimation, an exact-bidding trick game, is one of the card games Egyptians name first, alongside El Shayeb and Tarneeb.",
+      "evidence": [
+        {
+          "url": "https://www.pagat.com/national/egypt.html",
+          "title": "Card games in Egypt",
+          "publisher": "Pagat.com (John McLeod)",
+          "supports": "Lists Estimation, \"exact bidding group\", among the card games played in Egypt."
+        },
+        {
+          "url": "https://egyptianstreets.com/2020/04/16/5-classic-family-activities-boardgames-to-re-visit-during-quarantine/",
+          "title": "5 Classic Family Activities & Boardgames to Re-Visit During Quarantine",
+          "publisher": "Egyptian Streets (16 April 2020)",
+          "supports": "Gives Estimation, El Shayeb and Tarneeb as examples of card games in its honorable mentions."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Could be replaced by Tarneeb, El Shayeb (an old maid game), or Snakes and Ladders. No ranking data exists."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "Monopoly",
+      "localName": "بنك الحظ (Bank El Haz)",
+      "slug": "monopoly",
+      "kind": "board",
+      "why": "Monopoly, known in Arabic as Bank El Haz, is the classic family board game in Egypt and has an Egyptian city edition.",
+      "evidence": [
+        {
+          "url": "https://egyptianstreets.com/2020/04/16/5-classic-family-activities-boardgames-to-re-visit-during-quarantine/",
+          "title": "5 Classic Family Activities & Boardgames to Re-Visit During Quarantine",
+          "publisher": "Egyptian Streets (16 April 2020)",
+          "supports": "\"Monopoly is definitely a classic board game that has lived on one generation after another.\""
+        },
+        {
+          "url": "https://ar.wikipedia.org/wiki/بنك_الحظ",
+          "title": "مونوبولي (بنك الحظ)",
+          "publisher": "Arabic Wikipedia",
+          "supports": "Gives بنك الحظ (Bank El Haz) as an Arabic name for Monopoly and describes an edition featuring major Arab cities with Egyptian cities such as Cairo, Alexandria, Luxor, Aswan and Port Said."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Bank El Haz sets are counted here under Monopoly. No Egyptian sales data was found."
+    },
+    {
+      "rank": 2,
+      "name": "UNO",
+      "localName": "أونو (Uno)",
+      "slug": "uno",
+      "kind": "card",
+      "why": "UNO is named as the classic card game Egyptian families and friend groups reach for.",
+      "evidence": [
+        {
+          "url": "https://egyptianstreets.com/2020/04/16/5-classic-family-activities-boardgames-to-re-visit-during-quarantine/",
+          "title": "5 Classic Family Activities & Boardgames to Re-Visit During Quarantine",
+          "publisher": "Egyptian Streets (16 April 2020)",
+          "supports": "\"Uno may not be a board game, but it's a fun classic card game.\""
+        }
+      ],
+      "confidence": "low",
+      "notes": "One cultural source only."
+    },
+    {
+      "rank": 3,
+      "name": "Risk",
+      "localName": "ريسك (Risk)",
+      "slug": "risk",
+      "kind": "board",
+      "why": "Risk is the long-lasting strategy game named alongside Monopoly in Egyptian family game coverage.",
+      "evidence": [
+        {
+          "url": "https://egyptianstreets.com/2020/04/16/5-classic-family-activities-boardgames-to-re-visit-during-quarantine/",
+          "title": "5 Classic Family Activities & Boardgames to Re-Visit During Quarantine",
+          "publisher": "Egyptian Streets (16 April 2020)",
+          "supports": "Lists Risk as \"Another long-lasting board game\" among its five picks."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Thin; one article. Ranked on that article alone."
+    }
+  ],
+  "openQuestions": "Only three modern games could be defended. The shared web search budget ran out partway through Egypt, so no Egyptian toy market data, retailer bestseller lists, Egyptian Chess Federation numbers, or Pokemon or Magic organized play figures were checked. Candidates to research next: Scrabble, Jenga, Taboo, Connect Four (an honorable mention in Egyptian Streets), and Egyptian-made card games such as Bee3 and 2ool Ameme (Egyptian Streets, 2021, reports the local market is \"growing at a steady pace\" but gives no sales). Traditional card game order (Basra, Estimation, Tarneeb, El Shayeb, Konkan) is unranked by any source. Basra and Estimation use new slugs basra and estimation."
+}

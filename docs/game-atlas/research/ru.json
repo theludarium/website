@@ -1,0 +1,239 @@
+{
+  "iso2": "RU",
+  "country": "Russia",
+  "researchedOn": "2026-11-30",
+  "summary": "Russia's game culture rests on a few deep classics: Durak, the card game nearly every Russian knows, and chess, where the country has long been a world power. Draughts, Preferans, and backgammon (nardy, especially in the North Caucasus) fill out the traditional table. A large modern hobby scene has grown up around the publisher Hobby World and store chains like Mosigra, while Mafia, the party game invented at Moscow State University in 1986, spread from Russia to the world.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Durak",
+      "localName": "Дурак",
+      "slug": "durak",
+      "kind": "card",
+      "why": "Durak is Russia's national card game, known to almost anyone who has played cards there, and it displaced Preferans as the most popular card game in the 20th century.",
+      "evidence": [
+        {
+          "url": "https://www.pagat.com/national/russia.html",
+          "title": "Card games in Russia",
+          "publisher": "Pagat.com (John McLeod)",
+          "supports": "\"The national game is Durak, which is known to almost any Russian who has ever played cards\""
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Durak",
+          "title": "Durak",
+          "publisher": "Wikipedia (citing Parlett, The Penguin Book of Card Games, 2008, pp. 465 to 466)",
+          "supports": "\"It is Russia's most popular card game, having displaced [Preferans].\""
+        },
+        {
+          "url": "https://ru.wikipedia.org/wiki/Дурак_(карточная_игра)",
+          "title": "Дурак (карточная игра)",
+          "publisher": "Wikipedia (Russian)",
+          "supports": "\"Игра получила большое распространение в России и странах бывшего СССР.\" In the 20th century it became the most popular card game in the former Soviet republics, ahead of Preferans and Russian-style poker."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Every source agrees, but none gives survey data. A VCIOM or FOM survey on card games would move this to high."
+    },
+    {
+      "rank": 2,
+      "name": "Chess",
+      "localName": "Шахматы",
+      "slug": "chess",
+      "kind": "board",
+      "why": "A national telephone survey found 4% of Russian adults play chess, the highest of any game it asked about, and Russia has long been the world's strongest chess nation.",
+      "evidence": [
+        {
+          "url": "https://www.rbc.ru/society/22/01/2018/5a65fa709a79472ac8701172",
+          "title": "Survey of the most popular sports among Russians",
+          "publisher": "RBC, reporting MAGRAM Market Research (22 January 2018; telephone survey, November 2017, n=2,871, ages 18 and over)",
+          "supports": "4% of respondents play chess and 7% watch others play; billiards is 2% play and 5% watch."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Chess_in_Russia",
+          "title": "Chess in Russia",
+          "publisher": "Wikipedia",
+          "supports": "Cites the same 2018 survey (7% follow chess, 4% participate) and says that in 2017 \"25 of the world's top 100 chess players were Russian.\""
+        }
+      ],
+      "confidence": "high",
+      "notes": "The survey measured sports and active pastimes, not all tabletop play, so it does not rank chess against Durak."
+    },
+    {
+      "rank": 3,
+      "name": "Draughts (Russian draughts)",
+      "localName": "Шашки (русские шашки)",
+      "slug": "checkers",
+      "kind": "board",
+      "why": "Russian draughts is described as the traditional and most popular form of draughts in Russia, with a national federation running competitions since 1995.",
+      "evidence": [
+        {
+          "url": "https://ru.wikipedia.org/wiki/Русские_шашки",
+          "title": "Русские шашки",
+          "publisher": "Wikipedia (Russian), citing the Federation of Draughts of Russia",
+          "supports": "\"традиционный и наиболее популярный вид шашек в России\"; before the war \"в стране насчитывалось свыше 100 тысяч шашистов\"."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Played on the 8x8 board with flying kings and backward captures, unlike English checkers, but uses the shared checkers slug. The player count is historical; no current figure found."
+    },
+    {
+      "rank": 4,
+      "name": "Preferans",
+      "localName": "Преферанс",
+      "slug": "preferans",
+      "kind": "card",
+      "why": "Preferans is the serious player's card game in Russia, played since the mid-19th century and long a fixture of student and artistic life.",
+      "evidence": [
+        {
+          "url": "https://www.pagat.com/national/russia.html",
+          "title": "Card games in Russia",
+          "publisher": "Pagat.com (John McLeod)",
+          "supports": "\"Among more serious card players Preferans is popular\""
+        },
+        {
+          "url": "https://ru.wikipedia.org/wiki/Преферанс",
+          "title": "Преферанс",
+          "publisher": "Wikipedia (Russian)",
+          "supports": "\"Получила распространение в России в середине XIX века.\" Notes the game is often shown in Soviet and Russian films and series."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Russian Wikipedia's line that Preferans is still extremely popular among students carries a citation-needed tag, so it is not used."
+    },
+    {
+      "rank": 5,
+      "name": "Backgammon",
+      "localName": "Нарды",
+      "slug": "backgammon",
+      "kind": "board",
+      "why": "Nardy is popular across Russia and especially in the North Caucasus republics, where Vladikavkaz even has a street monument to two backgammon players.",
+      "evidence": [
+        {
+          "url": "https://ru.wikipedia.org/wiki/Нарды",
+          "title": "Нарды",
+          "publisher": "Wikipedia (Russian)",
+          "supports": "\"Нарды популярны в России (особенно в республиках Северного Кавказа).\" Notes a monument in Vladikavkaz to two townspeople playing nardy, and links the Federation of Sports Nardy of Russia."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Best judgment. Dominoes (courtyard Kozyol) is the main alternative for this slot; Russian Wikipedia calls Kozyol the most popular dominoes variant but without a source."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "Monopoly",
+      "localName": "Монополия",
+      "slug": "monopoly",
+      "kind": "board",
+      "why": "Monopoly and its Soviet-era clones were the country's first economic board games, and the format has stayed a household name since the late 1980s.",
+      "evidence": [
+        {
+          "url": "https://ru.wikipedia.org/wiki/Монополия_(игра)",
+          "title": "Монополия (игра)",
+          "publisher": "Wikipedia (Russian)",
+          "supports": "On 17 September 1988 the firm Petropan began selling a localized Monopoly analogue, \"Менеджер\", which \"имел очень большой успех\"; homemade Monopolies were popular in the 1980s; \"В 2010 году вышла «Монополия Россия» с 22 российскими городами.\""
+        }
+      ],
+      "confidence": "low",
+      "notes": "Ranked first on judgment of mass market reach. No Russian survey or sales figure found."
+    },
+    {
+      "rank": 2,
+      "name": "Catan",
+      "localName": "Колонизаторы (Catan)",
+      "slug": "catan",
+      "kind": "board",
+      "why": "Catan, sold in Russia as Kolonizatory, tops the customer-favourites lists of the two biggest hobby game chains and was one of Hobby World's founding bestsellers.",
+      "evidence": [
+        {
+          "url": "https://www.mosigra.ru/",
+          "title": "Mosigra home page, \"Народный топ\"",
+          "publisher": "Mosigra (retailer, viewed 2026-11-30)",
+          "supports": "Колонизаторы is number 1 in the \"Народный топ\" block."
+        },
+        {
+          "url": "https://hobbygames.ru/catalog-top",
+          "title": "Самые интересные настольные игры (Хиты)",
+          "publisher": "Hobby Games (retailer, viewed 2026-11-30)",
+          "supports": "Catan: Колонизаторы is number 3 on the hits page; it is also number 1 in the home page \"Народный топ\" block."
+        },
+        {
+          "url": "https://ru.wikipedia.org/wiki/Hobby_World",
+          "title": "Hobby World",
+          "publisher": "Wikipedia (Russian)",
+          "supports": "Names Колонизаторы, Каркассон and Манчкин as world-famous bestsellers released in Russia by Hobby-Igry, the company that became Hobby World."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Retailer lists are supporting evidence only, and these are hobby chains, which skew toward enthusiasts."
+    },
+    {
+      "rank": 3,
+      "name": "UNO",
+      "localName": "Уно",
+      "slug": "uno",
+      "kind": "card",
+      "why": "UNO is one of the few mass market titles that appears on the hobby chains' bestseller lists.",
+      "evidence": [
+        {
+          "url": "https://www.mosigra.ru/nastolnye-igry-hity",
+          "title": "Хиты",
+          "publisher": "Mosigra (retailer, viewed 2026-11-30)",
+          "supports": "Уно is number 14 on the hits page, which says \"Это игры, которые чаще всего покупают гости нашего магазина.\""
+        },
+        {
+          "url": "https://hobbygames.ru/",
+          "title": "Hobby Games home page, \"Народный топ\"",
+          "publisher": "Hobby Games (retailer, viewed 2026-11-30)",
+          "supports": "Игра UNO is number 17 in the \"Народный топ\" block."
+        }
+      ],
+      "confidence": "low",
+      "notes": "No mass market sales data found; supermarket and marketplace sales (Ozon, Wildberries) are not covered."
+    },
+    {
+      "rank": 4,
+      "name": "Mafia",
+      "localName": "Мафия",
+      "slug": "mafia",
+      "kind": "party",
+      "why": "Mafia was invented in the USSR in 1986 by Moscow State University student Dmitry Davidoff and became a Russian institution, with clubs, televised versions, and competing sports federations.",
+      "evidence": [
+        {
+          "url": "https://ru.wikipedia.org/wiki/Мафия_(игра)",
+          "title": "Мафия (игра)",
+          "publisher": "Wikipedia (Russian)",
+          "supports": "\"Игра создана в СССР весной 1986 года студентом факультета психологии МГУ\"; describes clubs from 1998, Russian TV versions (\"Против мафии\" 2004, \"MAFIA\" on Muz-TV 2009), Russia's entry into the FIIM international rating on 19 April 2013, and new Russian federations from 2021."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Edge case. Mafia has a credited designer, so it goes in modern, but it is often played with no published set and many versions exist. Its place as a party game rather than a board or card game may need an editorial call."
+    },
+    {
+      "rank": 5,
+      "name": "Ticket to Ride",
+      "localName": "Ticket to Ride: Европа",
+      "slug": "ticket-to-ride",
+      "kind": "board",
+      "why": "Ticket to Ride: Europe sits near the top of both big hobby chains' bestseller lists.",
+      "evidence": [
+        {
+          "url": "https://www.mosigra.ru/nastolnye-igry-hity",
+          "title": "Хиты",
+          "publisher": "Mosigra (retailer, viewed 2026-11-30)",
+          "supports": "Ticket to Ride: Европа is number 4 on the hits page, sorted by popularity."
+        },
+        {
+          "url": "https://hobbygames.ru/catalog-top",
+          "title": "Самые интересные настольные игры (Хиты)",
+          "publisher": "Hobby Games (retailer, viewed 2026-11-30)",
+          "supports": "Ticket to Ride: Европа is number 11 on the hits page and number 6 in the home page \"Народный топ\" block."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Close alternatives: Munchkin (Манчкин; Mosigra hits number 17, and named by Hobby World as a founding bestseller), Carcassonne (Mosigra hits number 9), Everdell, and Bunker. Erudit, the Russian Scrabble, and Imaginarium, a Russian Dixit-style game, may be bigger in homes but we found no evidence to place them."
+    }
+  ],
+  "openQuestions": "The web search budget ran out before Russia, so this file was built from pages fetched directly (Wikipedia, Pagat, RBC, and retailer pages) without fresh searches. No VCIOM or FOM survey on board or card games was located; one likely exists and could firm up Durak, Lotto, Dominoes, and the modern list. The modern list leans on hobby store rankings and misses mass market channels (Ozon, Wildberries, supermarkets), so Monopoly and UNO are placed on judgment."
+}

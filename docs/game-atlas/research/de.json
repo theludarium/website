@@ -1,0 +1,269 @@
+{
+  "iso2": "DE",
+  "country": "Germany",
+  "researchedOn": "2026-11-30",
+  "summary": "Germany is one of the world's great board game countries: it hosts SPIEL in Essen, the largest board game fair, and gave the hobby the Spiel des Jahres award and Catan. At home, though, the family classics still lead: Mensch ärgere Dich nicht, Monopoly, and Rommé top the surveys, while Skat, the national card game, is listed as intangible cultural heritage.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Ludo",
+      "localName": "Mensch ärgere Dich nicht",
+      "slug": "ludo",
+      "kind": "board",
+      "why": "Every survey we found puts Mensch ärgere Dich nicht at or near the top: it is the most widespread board game in German homes and the one most people play several times a year.",
+      "evidence": [
+        {
+          "url": "https://yougov.com/de-de/artikel/14652-gesellschaftsspiele-zwei-drittel-halten-sich-fur-g",
+          "title": "Gesellschaftsspiele: Zwei Drittel halten sich für gute Verlierer",
+          "publisher": "YouGov Deutschland (February 2016, n=1,735)",
+          "supports": "41 percent of all respondents play \"Mensch ärgere dich nicht\" several times a year."
+        },
+        {
+          "url": "https://www.ipsos.com/de-de/brettspiele-some-games-never-change",
+          "title": "Brettspiele: Some Games Never Change",
+          "publisher": "Ipsos Deutschland (online survey, February 2015, n=1,000, ages 16 to 70)",
+          "supports": "\"Dabei sind die Klassiker Monopoly, Mensch ärgere Dich nicht und Rommé die Lieblingsspiele der Deutschen.\""
+        },
+        {
+          "url": "https://de.statista.com/infografik/amp/19742/umfrage-welche-gesellschaftsspiele-die-deutschen-zuhause-haben",
+          "title": "Spielemesse SPIEL Essen 2019: welche Gesellschaftsspiele die Deutschen zuhause haben",
+          "publisher": "Statista (2019)",
+          "supports": "Names Mensch ärgere dich nicht the most widespread board game in Germany, the result of a Statista survey of 1,021 respondents aged 18 and over."
+        },
+        {
+          "url": "https://www.tagesspiegel.de/gesellschaft/lob-des-spielens-wer-uno-zockt-streitet-nicht-uber-politik-12859438.html",
+          "title": "Lob des Spielens: Wer Uno zockt, streitet nicht über Politik",
+          "publisher": "Der Tagesspiegel (20.12.2024)",
+          "supports": "\"„Mensch, ärgere dich nicht“ liegt in 77 Prozent aller deutschen Haushalte bereit\""
+        }
+      ],
+      "confidence": "high",
+      "notes": "Edge case. Mensch ärgere Dich nicht was published by Josef Friedrich Schmidt around 1907/08 and the name is a Schmidt Spiele brand, but it is a cross-and-circle race game in the pachisi and Ludo family, sold in countless generic sets, and Germans treat it as a folk classic. Filed as traditional under the shared ludo slug, following the rulebook's Ludo ruling. Sparkasse (24.11.2025) says it has sold about 100 million copies."
+    },
+    {
+      "rank": 2,
+      "name": "Rummy",
+      "localName": "Rommé",
+      "slug": "rummy",
+      "kind": "card",
+      "why": "Rommé is named in a representative Ipsos survey as one of the three favourite games of Germans, the only card game in that group.",
+      "evidence": [
+        {
+          "url": "https://www.ipsos.com/de-de/brettspiele-some-games-never-change",
+          "title": "Brettspiele: Some Games Never Change",
+          "publisher": "Ipsos Deutschland (February 2015, n=1,000)",
+          "supports": "\"Dabei sind die Klassiker Monopoly, Mensch ärgere Dich nicht und Rommé die Lieblingsspiele der Deutschen.\""
+        },
+        {
+          "url": "https://www.deutschland.de/de/topic/leben/was-deutschland-spielt",
+          "title": "Was Deutschland spielt",
+          "publisher": "deutschland.de (Federal Foreign Office portal, 02.06.2025)",
+          "supports": "\"Zu den Favoriten gehören außerdem Rommé, Schach, Uno und Kniffel.\""
+        }
+      ],
+      "confidence": "high",
+      "notes": "The Ipsos survey is from 2015; no newer game-by-game survey was found."
+    },
+    {
+      "rank": 3,
+      "name": "Skat",
+      "localName": "Skat",
+      "slug": "skat",
+      "kind": "card",
+      "why": "Skat is Germany's national card game, added to the nationwide register of intangible cultural heritage in 2016 and backed by a national federation and an online league.",
+      "evidence": [
+        {
+          "url": "https://web.de/magazine/panorama/skat-uni-gegenseitiges-helfen-meckerkultur-42904240",
+          "title": "Skat an der Uni: gegenseitiges Helfen statt Meckerkultur",
+          "publisher": "web.de / dpa (updated 03.11.2026)",
+          "supports": "\"2016 wurde es in das bundesweite Verzeichnis für immaterielles Kulturerbe aufgenommen.\" The Deutscher Skatverband now has about 14,000 members after losing 5,000 in ten years; the Deutscher Online-Skatverband reports \"Etwa 25.000 aktive Spieler\" on its server."
+        },
+        {
+          "url": "https://www.pagat.com/national/germany.html",
+          "title": "Card games in Germany",
+          "publisher": "Pagat.com (John McLeod)",
+          "supports": "Calls it \"the German national card game Skat\", played with 32 French-suited cards in most of the country."
+        }
+      ],
+      "confidence": "high",
+      "notes": "Federation membership is falling and players skew older, so Skat may be widely known more than widely played among under-30s. No survey gives a share of the population who play it."
+    },
+    {
+      "rank": 4,
+      "name": "Chess",
+      "localName": "Schach",
+      "slug": "chess",
+      "kind": "board",
+      "why": "The German Chess Federation is close to 100,000 members in about 2,300 clubs and growing, and chess is listed among Germany's favourite games.",
+      "evidence": [
+        {
+          "url": "https://www.schwaebische.de/panorama/schach-in-deutschland-erlebt-starken-aufwind-4737793",
+          "title": "Schach in Deutschland erlebt starken Aufwind",
+          "publisher": "Schwäbische Zeitung / dpa (July 2026)",
+          "supports": "Federation president Paul Meyer-Dunker: \"Wir sind kurz davor, die 100.000-Marke zu überschreiten.\" and \"Bundesweit gibt es rund 2.300 Schachvereine.\""
+        },
+        {
+          "url": "https://www.deutschland.de/de/topic/leben/was-deutschland-spielt",
+          "title": "Was Deutschland spielt",
+          "publisher": "deutschland.de (02.06.2025)",
+          "supports": "\"Zu den Favoriten gehören außerdem Rommé, Schach, Uno und Kniffel.\""
+        }
+      ],
+      "confidence": "high",
+      "notes": "Ranked below Skat and Rommé because it is not named in the household surveys, though its organized play is far larger than Skat's."
+    },
+    {
+      "rank": 5,
+      "name": "Doppelkopf",
+      "localName": "Doppelkopf",
+      "slug": "doppelkopf",
+      "kind": "card",
+      "why": "Doppelkopf is the leading trick-taking game across northern Germany and the Rhine-Main area, where it rivals Skat.",
+      "evidence": [
+        {
+          "url": "https://www.pagat.com/national/germany.html",
+          "title": "Card games in Germany",
+          "publisher": "Pagat.com (John McLeod)",
+          "supports": "Doppelkopf \"is popular throughout northern Germany\"; in Bavaria \"the games of Schafkopf and Watten are more popular\"."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Doppelkopf",
+          "title": "Doppelkopf",
+          "publisher": "Wikipedia",
+          "supports": "In Germany, Doppelkopf is nearly as popular as Skat, especially in Northern Germany and the Rhein-Main region."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Regional. In Bavaria Schafkopf would take this slot; no national survey separates the two."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "Monopoly",
+      "localName": "Monopoly",
+      "slug": "monopoly",
+      "kind": "board",
+      "why": "Monopoly appears in every German survey we found as a favourite and is among the two best-known board games in the country.",
+      "evidence": [
+        {
+          "url": "https://www.ipsos.com/de-de/brettspiele-some-games-never-change",
+          "title": "Brettspiele: Some Games Never Change",
+          "publisher": "Ipsos Deutschland (February 2015, n=1,000)",
+          "supports": "Monopoly is first in \"die Klassiker Monopoly, Mensch ärgere Dich nicht und Rommé die Lieblingsspiele der Deutschen\"; today's 50 to 59 year olds also name Monopoly as a favourite from their youth."
+        },
+        {
+          "url": "https://yougov.com/de-de/artikel/14652-gesellschaftsspiele-zwei-drittel-halten-sich-fur-g",
+          "title": "Gesellschaftsspiele: Zwei Drittel halten sich für gute Verlierer",
+          "publisher": "YouGov Deutschland (February 2016, n=1,735)",
+          "supports": "41% of self-described poor losers and 33% of good losers play Monopoly several times a year."
+        },
+        {
+          "url": "https://www.deutschland.de/de/topic/leben/was-deutschland-spielt",
+          "title": "Was Deutschland spielt",
+          "publisher": "deutschland.de (02.06.2025)",
+          "supports": "Klassiker wie „Mensch ärgere dich nicht“ und Monopoly sind die bekanntesten Brettspiele in Deutschland."
+        }
+      ],
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "rank": 2,
+      "name": "Yahtzee",
+      "localName": "Kniffel",
+      "slug": "yahtzee",
+      "kind": "dice",
+      "why": "Kniffel, Schmidt Spiele's version of Yahtzee, is a household staple and is named among Germany's favourite games.",
+      "evidence": [
+        {
+          "url": "https://www.deutschland.de/de/topic/leben/was-deutschland-spielt",
+          "title": "Was Deutschland spielt",
+          "publisher": "deutschland.de (02.06.2025)",
+          "supports": "\"Zu den Favoriten gehören außerdem Rommé, Schach, Uno und Kniffel.\""
+        },
+        {
+          "url": "https://www.rossmann.de/de/marken/schmidt-spiele/c/online-dachmarke_5549769",
+          "title": "Schmidt Spiele: Die Geschichte eines berühmten Spieleklassikers",
+          "publisher": "Rossmann brand page for Schmidt Spiele",
+          "supports": "Says the game is found in many game collections \"mit über 90 Millionen Verkäufen\". Retailer and manufacturer claim, not audited, and not limited to Germany. Seen in the search result text; the page itself did not load for us, so recheck before quoting."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Kniffel is a branded game (Schmidt Spiele in Germany, Yahtzee by Hasbro elsewhere), so it goes in modern. Uses the slug yahtzee for cross-country matching."
+    },
+    {
+      "rank": 3,
+      "name": "UNO",
+      "localName": "Uno",
+      "slug": "uno",
+      "kind": "card",
+      "why": "UNO is named among Germany's favourite games, though we found no German survey figure for it.",
+      "evidence": [
+        {
+          "url": "https://www.deutschland.de/de/topic/leben/was-deutschland-spielt",
+          "title": "Was Deutschland spielt",
+          "publisher": "deutschland.de (02.06.2025)",
+          "supports": "\"Zu den Favoriten gehören außerdem Rommé, Schach, Uno und Kniffel.\""
+        }
+      ],
+      "confidence": "low",
+      "notes": "Ranked on judgment: one solid source only. Its rank relative to Catan is not settled by data."
+    },
+    {
+      "rank": 4,
+      "name": "Catan",
+      "localName": "Catan (Die Siedler von Catan)",
+      "slug": "catan",
+      "kind": "board",
+      "why": "Catan, published by Stuttgart's Kosmos in 1995, is the best-known German hobby game and is tracked by Allensbach as an example of what Germans play.",
+      "evidence": [
+        {
+          "url": "https://www.deutschland.de/de/topic/leben/was-deutschland-spielt",
+          "title": "Was Deutschland spielt",
+          "publisher": "deutschland.de (02.06.2025)",
+          "supports": "Describes Die Siedler von Catan as Klaus Teuber's 1995 bestseller, translated into 35 languages."
+        },
+        {
+          "url": "https://www.kosmos.de/Bilder/Footer/Presse/Presseinfos/250107_CATAN%20Relaunch/250107_CATAN_2025_Relaunch%20Pressemeldung.pdf",
+          "title": "CATAN: Das Spiel in neuem Glanz (press release)",
+          "publisher": "KOSMOS (07.01.2025)",
+          "supports": "\"Mit bisher über 45 Millionen verkauften Exemplaren weltweit in mehr als 100 Ländern hat CATAN die Welt der Brettspiele nachhaltig geprägt.\" (Worldwide figure, not Germany only.)"
+        },
+        {
+          "url": "https://www.sparkasse.de/aktuelles/brettspiele.html",
+          "title": "Brettspiele",
+          "publisher": "Sparkasse (24.11.2025)",
+          "supports": "Names \"Die Siedler von Catan\" with Carcassonne and Codenames as games that became bestsellers after the Spiel des Jahres award."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Statista lists an IfD Allensbach series (2019 to 2024) on how many Germans play games \"like Monopoly or Siedler von Catan\", but the figures are paywalled."
+    },
+    {
+      "rank": 5,
+      "name": "Carcassonne",
+      "localName": "Carcassonne",
+      "slug": "carcassonne",
+      "kind": "tile",
+      "why": "Carcassonne, the 2001 Spiel des Jahres from Hans im Glück, is one of the German hobby games most often named as a lasting bestseller.",
+      "evidence": [
+        {
+          "url": "https://www.sparkasse.de/aktuelles/brettspiele.html",
+          "title": "Brettspiele",
+          "publisher": "Sparkasse (24.11.2025)",
+          "supports": "Names Carcassonne, Codenames and Die Siedler von Catan as games that became bestsellers through the Spiel des Jahres award."
+        },
+        {
+          "url": "https://deutschland.de/en/topic/life/the-games-germany-plays",
+          "title": "The games Germany plays",
+          "publisher": "deutschland.de (02.06.2025)",
+          "supports": "Lists Carcassonne among German board games that have achieved global success."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Thin for this slot. Close alternatives with no better evidence: Memory (Ravensburger), Hitster (Jumbo, named by Circana, DVSI and BVS in November 2024 as a strong growth driver), and Pokémon TCG."
+    }
+  ],
+  "openQuestions": "No current game-by-game national survey was found; the Ipsos (2015) and YouGov (2016) data are dated, and the Allensbach and Statista series that break out specific games are paywalled. UNO, Kniffel and Catan are ordered on judgment. A Circana Germany ranking of games by sales would settle the modern list."
+}
