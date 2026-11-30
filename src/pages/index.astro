@@ -7,6 +7,9 @@ import { getArticles } from '@/lib/articles';
 import { CATEGORIES, SITE } from '@/lib/site';
 
 const latest = (await getArticles()).slice(0, 3);
+
+// Holiday gift spot: shows in builds up to Dec 25, 2026. Remove this block after the season.
+const showGiftSpot = new Date() < new Date('2026-12-26T00:00:00-05:00');
 ---
 
 <BaseLayout>
@@ -31,6 +34,21 @@ const latest = (await getArticles()).slice(0, 3);
       </p>
     </div>
   </section>
+
+  {
+    showGiftSpot && (
+      <section class="section section--tight-top">
+        <div class="container">
+          <a class="card gift-spot" href="/articles/holiday-board-game-gift-guide-2026/">
+            <p class="eyebrow">Holiday gift guide</p>
+            <h2>Shopping for someone who loves games?</h2>
+            <p>Our safest picks for every kind of player, plus guides for kids, couples, and coworkers.</p>
+            <span class="card__more">See the gift guide</span>
+          </a>
+        </div>
+      </section>
+    )
+  }
 
   <section class="section section--tight-top">
     <div class="container">
@@ -151,6 +169,16 @@ const latest = (await getArticles()).slice(0, 3);
 <style>
   .section--tight-top {
     padding-top: 0;
+  }
+
+  .gift-spot {
+    padding: var(--space-7) var(--space-6);
+    border-left: 6px solid var(--brand-lamplight);
+  }
+
+  .gift-spot h2 {
+    margin-top: 0;
+    font-size: var(--text-2xl);
   }
 
   .latest-grid {
