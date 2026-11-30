@@ -2859,7 +2859,7 @@
         },
         {
           "rank": 3,
-          "slug": "mensch-argere-dich-nicht",
+          "slug": "ludo",
           "name": "Mench (Mensch ärgere Dich nicht)",
           "localName": "منچ",
           "why": "The German race game is a household staple in Iran under a Persian name taken from its German title.",
@@ -5700,7 +5700,9 @@
     },
     "belote": {
       "slug": "belote",
-      "name": "Belote"
+      "name": "Belote",
+      "href": "/articles/how-to-play-belote/",
+      "linkLabel": "How to play Belote"
     },
     "big-two": {
       "slug": "big-two",
@@ -5712,7 +5714,9 @@
     },
     "bridge": {
       "slug": "bridge",
-      "name": "Contract bridge"
+      "name": "Contract bridge",
+      "href": "/articles/how-to-play-bridge/",
+      "linkLabel": "How to play Contract bridge"
     },
     "brisca": {
       "slug": "brisca",
@@ -5720,7 +5724,9 @@
     },
     "briscola": {
       "slug": "briscola",
-      "name": "Briscola"
+      "name": "Briscola",
+      "href": "/articles/how-to-play-briscola/",
+      "linkLabel": "How to play Briscola"
     },
     "buraco": {
       "slug": "buraco",
@@ -5750,7 +5756,9 @@
     },
     "carrom": {
       "slug": "carrom",
-      "name": "Carrom"
+      "name": "Carrom",
+      "href": "/articles/how-to-play-carrom/",
+      "linkLabel": "How to play Carrom"
     },
     "catan": {
       "slug": "catan",
@@ -5796,7 +5804,9 @@
     },
     "cribbage": {
       "slug": "cribbage",
-      "name": "Cribbage"
+      "name": "Cribbage",
+      "href": "/articles/how-to-play-cribbage/",
+      "linkLabel": "How to play Cribbage"
     },
     "crokinole": {
       "slug": "crokinole",
@@ -5810,7 +5820,9 @@
     },
     "daifugo": {
       "slug": "daifugo",
-      "name": "Daifugo"
+      "name": "Daifugo",
+      "href": "/articles/how-to-play-daifugo/",
+      "linkLabel": "How to play Daifugo"
     },
     "dixit": {
       "slug": "dixit",
@@ -5818,15 +5830,21 @@
     },
     "dominoes": {
       "slug": "dominoes",
-      "name": "Dominoes"
+      "name": "Dominoes",
+      "href": "/articles/how-to-play-dominoes/",
+      "linkLabel": "How to play Dominoes"
     },
     "doppelkopf": {
       "slug": "doppelkopf",
-      "name": "Doppelkopf"
+      "name": "Doppelkopf",
+      "href": "/articles/how-to-play-doppelkopf/",
+      "linkLabel": "How to play Doppelkopf"
     },
     "dou-dizhu": {
       "slug": "dou-dizhu",
-      "name": "Dou Dizhu"
+      "name": "Dou Dizhu",
+      "href": "/articles/how-to-play-dou-dizhu/",
+      "linkLabel": "How to play Dou Dizhu"
     },
     "dummy": {
       "slug": "dummy",
@@ -5834,7 +5852,9 @@
     },
     "durak": {
       "slug": "durak",
-      "name": "Durak"
+      "name": "Durak",
+      "href": "/articles/how-to-play-durak/",
+      "linkLabel": "How to play Durak"
     },
     "estimation": {
       "slug": "estimation",
@@ -5842,7 +5862,9 @@
     },
     "euchre": {
       "slug": "euchre",
-      "name": "Euchre"
+      "name": "Euchre",
+      "href": "/articles/how-to-play-euchre/",
+      "linkLabel": "How to play Euchre"
     },
     "exploding-kittens": {
       "slug": "exploding-kittens",
@@ -5850,7 +5872,9 @@
     },
     "five-hundred": {
       "slug": "five-hundred",
-      "name": "Five Hundred"
+      "name": "Five Hundred",
+      "href": "/articles/how-to-play-five-hundred/",
+      "linkLabel": "How to play Five Hundred"
     },
     "flip-7": {
       "slug": "flip-7",
@@ -5860,7 +5884,9 @@
     },
     "french-tarot": {
       "slug": "french-tarot",
-      "name": "French tarot"
+      "name": "French tarot",
+      "href": "/articles/how-to-play-french-tarot/",
+      "linkLabel": "How to play French tarot"
     },
     "game-of-the-generals": {
       "slug": "game-of-the-generals",
@@ -5872,11 +5898,15 @@
     },
     "go": {
       "slug": "go",
-      "name": "Go"
+      "name": "Go",
+      "href": "/articles/how-to-play-go/",
+      "linkLabel": "How to play Go"
     },
     "go-stop": {
       "slug": "go-stop",
-      "name": "Go-Stop"
+      "name": "Go-Stop",
+      "href": "/articles/how-to-play-go-stop/",
+      "linkLabel": "How to play Go-Stop"
     },
     "gomoku": {
       "slug": "gomoku",
@@ -5900,11 +5930,15 @@
     },
     "janggi": {
       "slug": "janggi",
-      "name": "Janggi"
+      "name": "Janggi",
+      "href": "/articles/how-to-play-janggi/",
+      "linkLabel": "How to play Janggi"
     },
     "jenga": {
       "slug": "jenga",
-      "name": "Jenga"
+      "name": "Jenga",
+      "href": "/articles/how-to-play-jenga/",
+      "linkLabel": "How to play Jenga"
     },
     "loteria": {
       "slug": "loteria",
@@ -5912,15 +5946,21 @@
     },
     "ludo": {
       "slug": "ludo",
-      "name": "Ludo"
+      "name": "Ludo",
+      "href": "/articles/how-to-play-ludo/",
+      "linkLabel": "How to play Ludo"
     },
     "mafia": {
       "slug": "mafia",
-      "name": "Werewolf"
+      "name": "Mafia (Werewolf)",
+      "href": "/articles/how-to-play-mafia/",
+      "linkLabel": "How to play Mafia (Werewolf)"
     },
     "mahjong": {
       "slug": "mahjong",
-      "name": "Mahjong"
+      "name": "Mahjong",
+      "href": "/articles/how-to-play-mahjong/",
+      "linkLabel": "How to play Mahjong"
     },
     "makao": {
       "slug": "makao",
@@ -5934,13 +5974,11 @@
       "slug": "maraton",
       "name": "Maratón"
     },
-    "mensch-argere-dich-nicht": {
-      "slug": "mensch-argere-dich-nicht",
-      "name": "Mench"
-    },
     "monopoly": {
       "slug": "monopoly",
-      "name": "Monopoly"
+      "name": "Monopoly",
+      "href": "/articles/how-to-play-monopoly/",
+      "linkLabel": "How to play Monopoly"
     },
     "oh-hell": {
       "slug": "oh-hell",
@@ -5948,7 +5986,9 @@
     },
     "okey": {
       "slug": "okey",
-      "name": "Okey"
+      "name": "Okey",
+      "href": "/articles/how-to-play-okey/",
+      "linkLabel": "How to play Okey"
     },
     "old-maid": {
       "slug": "old-maid",
@@ -5962,7 +6002,9 @@
     },
     "othello": {
       "slug": "othello",
-      "name": "Othello"
+      "name": "Othello",
+      "href": "/articles/how-to-play-othello/",
+      "linkLabel": "How to play Othello"
     },
     "pasur": {
       "slug": "pasur",
@@ -5992,7 +6034,9 @@
     },
     "poker": {
       "slug": "poker",
-      "name": "Poker"
+      "name": "Poker",
+      "href": "/articles/how-to-play-poker/",
+      "linkLabel": "How to play Poker"
     },
     "preferans": {
       "slug": "preferans",
@@ -6014,7 +6058,9 @@
     },
     "rummy": {
       "slug": "rummy",
-      "name": "Rummy"
+      "name": "Rummy",
+      "href": "/articles/how-to-play-rummy/",
+      "linkLabel": "How to play Rummy"
     },
     "sanguosha": {
       "slug": "sanguosha",
@@ -6026,7 +6072,9 @@
     },
     "scopa": {
       "slug": "scopa",
-      "name": "Scopa"
+      "name": "Scopa",
+      "href": "/articles/how-to-play-scopa/",
+      "linkLabel": "How to play Scopa"
     },
     "scotland-yard": {
       "slug": "scotland-yard",
@@ -6034,7 +6082,9 @@
     },
     "scrabble": {
       "slug": "scrabble",
-      "name": "Scrabble"
+      "name": "Scrabble",
+      "href": "/articles/how-to-play-scrabble/",
+      "linkLabel": "How to play Scrabble"
     },
     "seep": {
       "slug": "seep",
@@ -6050,23 +6100,33 @@
     },
     "shogi": {
       "slug": "shogi",
-      "name": "Shogi"
+      "name": "Shogi",
+      "href": "/articles/how-to-play-shogi/",
+      "linkLabel": "How to play Shogi"
     },
     "skat": {
       "slug": "skat",
-      "name": "Skat"
+      "name": "Skat",
+      "href": "/articles/how-to-play-skat/",
+      "linkLabel": "How to play Skat"
     },
     "skyjo": {
       "slug": "skyjo",
-      "name": "Skyjo"
+      "name": "Skyjo",
+      "href": "/articles/how-to-play-skyjo/",
+      "linkLabel": "How to play Skyjo"
     },
     "snakes-and-ladders": {
       "slug": "snakes-and-ladders",
-      "name": "Snakes and Ladders"
+      "name": "Snakes and Ladders",
+      "href": "/articles/how-to-play-snakes-and-ladders/",
+      "linkLabel": "How to play Snakes and Ladders"
     },
     "solitaire": {
       "slug": "solitaire",
-      "name": "Solitaire"
+      "name": "Solitaire",
+      "href": "/articles/how-to-play-solitaire/",
+      "linkLabel": "How to play Solitaire"
     },
     "sungka": {
       "slug": "sungka",
@@ -6078,11 +6138,15 @@
     },
     "teen-patti": {
       "slug": "teen-patti",
-      "name": "Teen Patti"
+      "name": "Teen Patti",
+      "href": "/articles/how-to-play-teen-patti/",
+      "linkLabel": "How to play Teen Patti"
     },
     "the-game-of-life": {
       "slug": "the-game-of-life",
-      "name": "The Game of Life"
+      "name": "The Game of Life",
+      "href": "/articles/how-to-play-the-game-of-life/",
+      "linkLabel": "How to play The Game of Life"
     },
     "ticket-to-ride": {
       "slug": "ticket-to-ride",
@@ -6104,11 +6168,15 @@
     },
     "trivial-pursuit": {
       "slug": "trivial-pursuit",
-      "name": "Trivial Pursuit"
+      "name": "Trivial Pursuit",
+      "href": "/articles/how-to-play-trivial-pursuit/",
+      "linkLabel": "How to play Trivial Pursuit"
     },
     "truco": {
       "slug": "truco",
-      "name": "Truco"
+      "name": "Truco",
+      "href": "/articles/how-to-play-truco/",
+      "linkLabel": "How to play Truco"
     },
     "turista": {
       "slug": "turista",
@@ -6124,7 +6192,9 @@
     },
     "uno": {
       "slug": "uno",
-      "name": "UNO"
+      "name": "UNO",
+      "href": "/articles/how-to-play-uno/",
+      "linkLabel": "How to play UNO"
     },
     "war": {
       "slug": "war",
@@ -6136,11 +6206,15 @@
     },
     "xiangqi": {
       "slug": "xiangqi",
-      "name": "Xiangqi"
+      "name": "Xiangqi",
+      "href": "/articles/how-to-play-xiangqi/",
+      "linkLabel": "How to play Xiangqi"
     },
     "yahtzee": {
       "slug": "yahtzee",
-      "name": "Yahtzee"
+      "name": "Yahtzee",
+      "href": "/articles/how-to-play-yahtzee/",
+      "linkLabel": "How to play Yahtzee"
     },
     "yugioh": {
       "slug": "yugioh",
@@ -6150,7 +6224,9 @@
     },
     "yunnori": {
       "slug": "yunnori",
-      "name": "Yunnori"
+      "name": "Yunnori",
+      "href": "/articles/how-to-play-yunnori/",
+      "linkLabel": "How to play Yunnori"
     }
   }
 }

@@ -43,3 +43,11 @@ Slug decisions (made 2026-11-30, logged in DECISIONS.md):
 - Each mancala game keeps its own slug (`ayo`, `gebeta`, `congklak`, `sungka`, `bao`).
 - Capsa banting is a note under `big-two`.
 - Bầu cua is a banker dice game, which the rulebook excludes as a house game: replace it in the Vietnam second pass.
+
+## Article follow-ups
+
+- Monopoly and UNO articles state Atlas country counts (22 of 26, 17): recount or remove after the second research pass.
+- Snakes and Ladders presents "roll a 6, go again" as standard: check.
+- Ludo rests on Wikipedia alone: check by hand.
+- Mahjong: dealer's 14th tile and "faan" rest on general knowledge: confirm.
+- After the second pass, recheck every article's "Where the world plays it" country list against the final data.

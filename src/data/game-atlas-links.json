@@ -1,16 +1,223 @@
 {
-  "backgammon": { "href": "/articles/how-to-play-backgammon/", "label": "How to play backgammon" },
-  "carcassonne": { "href": "/academy/carcassonne/how-to-play-carcassonne/", "label": "Start the Carcassonne course" },
-  "catan": { "href": "/academy/catan/what-is-catan/", "label": "Start the Catan course" },
-  "checkers": { "href": "/articles/how-to-play-checkers/", "label": "How to play checkers" },
-  "chess": { "href": "/academy/chess/how-to-set-up-a-chess-board/", "label": "Start the chess course" },
-  "clue": { "href": "/articles/clue-rules/", "label": "How to play Clue" },
-  "codenames": { "href": "/academy/codenames/how-to-play-codenames/", "label": "Start the Codenames course" },
-  "crokinole": { "href": "/academy/crokinole/how-to-play-crokinole/", "label": "Start the crokinole course" },
-  "flip-7": { "href": "/academy/flip-7/how-to-play-flip-7/", "label": "Start the Flip 7 course" },
-  "one-piece-card-game": { "href": "/academy/one-piece-card-game/how-to-play-one-piece-card-game/", "label": "Start the One Piece course" },
-  "pokemon-tcg": { "href": "/academy/pokemon-tcg/how-to-start-pokemon-tcg/", "label": "Start the Pokémon TCG course" },
-  "risk": { "href": "/articles/risk-rules/", "label": "How to play Risk" },
-  "ticket-to-ride": { "href": "/academy/ticket-to-ride/how-to-play-ticket-to-ride/", "label": "Start the Ticket to Ride course" },
-  "yugioh": { "href": "/academy/yugioh/how-to-play-yugioh/", "label": "Start the Yu-Gi-Oh! course" }
+  "backgammon": {
+    "href": "/articles/how-to-play-backgammon/",
+    "label": "How to play backgammon"
+  },
+  "belote": {
+    "href": "/articles/how-to-play-belote/",
+    "label": "How to play Belote"
+  },
+  "bridge": {
+    "href": "/articles/how-to-play-bridge/",
+    "label": "How to play Contract bridge",
+    "name": "Contract bridge"
+  },
+  "briscola": {
+    "href": "/articles/how-to-play-briscola/",
+    "label": "How to play Briscola"
+  },
+  "carcassonne": {
+    "href": "/academy/carcassonne/how-to-play-carcassonne/",
+    "label": "Start the Carcassonne course"
+  },
+  "carrom": {
+    "href": "/articles/how-to-play-carrom/",
+    "label": "How to play Carrom"
+  },
+  "catan": {
+    "href": "/academy/catan/what-is-catan/",
+    "label": "Start the Catan course"
+  },
+  "checkers": {
+    "href": "/articles/how-to-play-checkers/",
+    "label": "How to play checkers"
+  },
+  "chess": {
+    "href": "/academy/chess/how-to-set-up-a-chess-board/",
+    "label": "Start the chess course"
+  },
+  "clue": {
+    "href": "/articles/clue-rules/",
+    "label": "How to play Clue"
+  },
+  "codenames": {
+    "href": "/academy/codenames/how-to-play-codenames/",
+    "label": "Start the Codenames course"
+  },
+  "cribbage": {
+    "href": "/articles/how-to-play-cribbage/",
+    "label": "How to play Cribbage"
+  },
+  "crokinole": {
+    "href": "/academy/crokinole/how-to-play-crokinole/",
+    "label": "Start the crokinole course"
+  },
+  "daifugo": {
+    "href": "/articles/how-to-play-daifugo/",
+    "label": "How to play Daifugo"
+  },
+  "dominoes": {
+    "href": "/articles/how-to-play-dominoes/",
+    "label": "How to play Dominoes"
+  },
+  "doppelkopf": {
+    "href": "/articles/how-to-play-doppelkopf/",
+    "label": "How to play Doppelkopf"
+  },
+  "dou-dizhu": {
+    "href": "/articles/how-to-play-dou-dizhu/",
+    "label": "How to play Dou Dizhu"
+  },
+  "durak": {
+    "href": "/articles/how-to-play-durak/",
+    "label": "How to play Durak"
+  },
+  "euchre": {
+    "href": "/articles/how-to-play-euchre/",
+    "label": "How to play Euchre"
+  },
+  "five-hundred": {
+    "href": "/articles/how-to-play-five-hundred/",
+    "label": "How to play Five Hundred"
+  },
+  "flip-7": {
+    "href": "/academy/flip-7/how-to-play-flip-7/",
+    "label": "Start the Flip 7 course"
+  },
+  "french-tarot": {
+    "href": "/articles/how-to-play-french-tarot/",
+    "label": "How to play French tarot",
+    "name": "French tarot"
+  },
+  "go": {
+    "href": "/articles/how-to-play-go/",
+    "label": "How to play Go",
+    "name": "Go"
+  },
+  "go-stop": {
+    "href": "/articles/how-to-play-go-stop/",
+    "label": "How to play Go-Stop"
+  },
+  "janggi": {
+    "href": "/articles/how-to-play-janggi/",
+    "label": "How to play Janggi"
+  },
+  "jenga": {
+    "href": "/articles/how-to-play-jenga/",
+    "label": "How to play Jenga"
+  },
+  "ludo": {
+    "href": "/articles/how-to-play-ludo/",
+    "label": "How to play Ludo"
+  },
+  "mafia": {
+    "href": "/articles/how-to-play-mafia/",
+    "label": "How to play Mafia (Werewolf)",
+    "name": "Mafia (Werewolf)"
+  },
+  "mahjong": {
+    "href": "/articles/how-to-play-mahjong/",
+    "label": "How to play Mahjong"
+  },
+  "monopoly": {
+    "href": "/articles/how-to-play-monopoly/",
+    "label": "How to play Monopoly"
+  },
+  "okey": {
+    "href": "/articles/how-to-play-okey/",
+    "label": "How to play Okey"
+  },
+  "one-piece-card-game": {
+    "href": "/academy/one-piece-card-game/how-to-play-one-piece-card-game/",
+    "label": "Start the One Piece course"
+  },
+  "othello": {
+    "href": "/articles/how-to-play-othello/",
+    "label": "How to play Othello"
+  },
+  "pokemon-tcg": {
+    "href": "/academy/pokemon-tcg/how-to-start-pokemon-tcg/",
+    "label": "Start the Pokémon TCG course"
+  },
+  "poker": {
+    "href": "/articles/how-to-play-poker/",
+    "label": "How to play Poker"
+  },
+  "risk": {
+    "href": "/articles/risk-rules/",
+    "label": "How to play Risk"
+  },
+  "rummy": {
+    "href": "/articles/how-to-play-rummy/",
+    "label": "How to play Rummy"
+  },
+  "scopa": {
+    "href": "/articles/how-to-play-scopa/",
+    "label": "How to play Scopa"
+  },
+  "scrabble": {
+    "href": "/articles/how-to-play-scrabble/",
+    "label": "How to play Scrabble"
+  },
+  "shogi": {
+    "href": "/articles/how-to-play-shogi/",
+    "label": "How to play Shogi"
+  },
+  "skat": {
+    "href": "/articles/how-to-play-skat/",
+    "label": "How to play Skat"
+  },
+  "skyjo": {
+    "href": "/articles/how-to-play-skyjo/",
+    "label": "How to play Skyjo"
+  },
+  "snakes-and-ladders": {
+    "href": "/articles/how-to-play-snakes-and-ladders/",
+    "label": "How to play Snakes and Ladders"
+  },
+  "solitaire": {
+    "href": "/articles/how-to-play-solitaire/",
+    "label": "How to play Solitaire"
+  },
+  "teen-patti": {
+    "href": "/articles/how-to-play-teen-patti/",
+    "label": "How to play Teen Patti"
+  },
+  "the-game-of-life": {
+    "href": "/articles/how-to-play-the-game-of-life/",
+    "label": "How to play The Game of Life",
+    "name": "The Game of Life"
+  },
+  "ticket-to-ride": {
+    "href": "/academy/ticket-to-ride/how-to-play-ticket-to-ride/",
+    "label": "Start the Ticket to Ride course"
+  },
+  "trivial-pursuit": {
+    "href": "/articles/how-to-play-trivial-pursuit/",
+    "label": "How to play Trivial Pursuit"
+  },
+  "truco": {
+    "href": "/articles/how-to-play-truco/",
+    "label": "How to play Truco"
+  },
+  "uno": {
+    "href": "/articles/how-to-play-uno/",
+    "label": "How to play UNO"
+  },
+  "xiangqi": {
+    "href": "/articles/how-to-play-xiangqi/",
+    "label": "How to play Xiangqi"
+  },
+  "yahtzee": {
+    "href": "/articles/how-to-play-yahtzee/",
+    "label": "How to play Yahtzee"
+  },
+  "yugioh": {
+    "href": "/academy/yugioh/how-to-play-yugioh/",
+    "label": "Start the Yu-Gi-Oh! course"
+  },
+  "yunnori": {
+    "href": "/articles/how-to-play-yunnori/",
+    "label": "How to play Yunnori"
+  }
 }
