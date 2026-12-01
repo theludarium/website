@@ -8404,7 +8404,9 @@
     },
     "kumiliki": {
       "slug": "kumiliki",
-      "name": "Kumiliki"
+      "name": "Kumiliki",
+      "href": "/articles/how-to-play-kumiliki/",
+      "linkLabel": "How to play Kumiliki"
     },
     "loteria": {
       "slug": "loteria",
