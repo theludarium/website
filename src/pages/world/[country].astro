@@ -61,7 +61,7 @@ const structuredData = {
 const researched = new Date(country.researchedOn).toLocaleDateString('en-US', { month: 'long', year: 'numeric', timeZone: 'UTC' });
 ---
 
-<BaseLayout title={`The Most Popular Board Games in ${country.name}`} description={description}>
+<BaseLayout title={`The Most Popular Board Games in ${country.name}`} description={description} image={`/og/world/${country.slug}.png`} imageAlt={`The Game Atlas: what ${country.name} plays`}>
   <script type="application/ld+json" set:html={JSON.stringify(structuredData)} />
 
   <article class="container country">
