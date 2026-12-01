@@ -43,6 +43,11 @@ const COUNTRIES = {
   CA: { slug: 'canada', numericId: '124', focus: [-100, 58], zoom: 1.6 },
   PL: { slug: 'poland', numericId: '616', focus: [19.4, 52], zoom: 4.4 },
   AU: { slug: 'australia', numericId: '036', focus: [134, -25], zoom: 2 },
+  // Wave 2 (research pending; a country appears only once its research file exists)
+  CD: { slug: 'dr-congo', numericId: '180', focus: [23, -2.5], zoom: 2.6 },
+  TZ: { slug: 'tanzania', numericId: '834', focus: [35, -6.3], zoom: 3.2 },
+  MM: { slug: 'myanmar', numericId: '104', focus: [96, 20], zoom: 3.2 },
+  SD: { slug: 'sudan', numericId: '729', focus: [30, 15], zoom: 2.8 },
 };
 
 const RESEARCH = 'docs/game-atlas/research';
