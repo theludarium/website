@@ -1,0 +1,257 @@
+{
+  "iso2": "GR",
+  "country": "Greece",
+  "researchedOn": "2026-12-01",
+  "summary": "Greek game life is built around the kafeneio, where a wooden tavli board and a deck of cards for biriba, prefa, or xeri are always close at hand. Chess is organized through a federation with about 200 local clubs and a growing schools program. Among younger players, the card game Tichu became a cafe and university staple, and a growing adult board game market has made Catan, Codenames, and Dixit steady sellers.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Backgammon",
+      "localName": "Τάβλι (Tavli)",
+      "slug": "backgammon",
+      "kind": "board",
+      "why": "Tavli, played as a set of three games (portes, plakoto, fevga), is the game every Greek is said to know and the fixture of every kafeneio.",
+      "evidence": [
+        {
+          "url": "https://www.lifo.gr/tropos-zois/living/anthropoi-apo-olo-ton-kosmo-taxidepsan-sto-loytraki-gia-na-diagonistoyn-sto",
+          "title": "Άνθρωποι από όλο τον κόσμο ταξίδεψαν στο Λουτράκι για να διαγωνιστούν στο τάβλι",
+          "publisher": "LiFO (22 March 2023)",
+          "supports": "\"Όλοι οι Έλληνες ξέρουν να παίζουν τάβλι, αλλά παίζουν πόρτες - πλακωτό - φεύγα\"; says no traditional kafeneio is complete without a wooden tavli board; the Loutraki tournament drew \"143 παίκτες από 29 χώρες\", organized by the president of the Panhellenic Backgammon Federation."
+        },
+        {
+          "url": "https://www.tanea.gr/2010/08/17/greece/20-erwtiseis-o-kalos-paiktis-den-kerdizei-panta-kerdizei-pio-syxna/",
+          "title": "[20 ΕΡΩΤΗΣΕΙΣ] Ο καλός παίκτης δεν κερδίζει πάντα, κερδίζει πιο συχνά",
+          "publisher": "Τα Νέα (17 August 2010)",
+          "supports": "\"Το τάβλι είναι από τα αγαπηµένα παιχνίδια των Ελλήνων\"; \"Η Ελληνική Οµοσπονδία Βackgammon ιδρύθηκε το φθινόπωρο του 2007.\""
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Tavli",
+          "title": "Tavli",
+          "publisher": "Wikipedia",
+          "supports": "\"in Greece the most popular form of tables is Tavli\"; describes portes, plakoto and fevga as the three games played in series."
+        },
+        {
+          "url": "https://el.wikipedia.org/wiki/Τάβλι",
+          "title": "Τάβλι",
+          "publisher": "Βικιπαίδεια",
+          "supports": "Says tavli \"παίζεται από ανθρώπους κάθε ηλικίας\" and \"έχει συνδεθεί με τα καφενεία και τις καφετέριες\"."
+        },
+        {
+          "url": "https://www.in.gr/2024/12/13/life/culture-live/ti-einai-tavli-gia-ton-ellina-o-antonis-krompas-mila-gia-paixnidi-pou-exei-simatodotisei-mia-olokliri-epoxi/",
+          "title": "Τι είναι το τάβλι για τον Έλληνα;",
+          "publisher": "in.gr (13 December 2024)",
+          "supports": "An actor in Kechaidis's classic play Το Τάβλι says the game is now seen as old-fashioned by younger generations and is found mostly \"σε κάποια καφενεία και σε ανθρώπους μεγαλύτερων ηλικιών\"."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Traditional; portes, plakoto and fevga are all counted under backgammon per the settled rule. No survey or federation membership count was found, so it stays medium despite broad agreement. The in.gr interview is a counterweight: tavli skews older, and one blog source claims Tichu has overtaken it in cafes among the young."
+    },
+    {
+      "rank": 2,
+      "name": "Chess",
+      "localName": "Σκάκι",
+      "slug": "chess",
+      "kind": "board",
+      "why": "Chess has the largest organized structure of any Greek tabletop game: a federation founded in 1948, about 200 local clubs and unions, and a schools program feeding national student championships of about 1,600 players.",
+      "evidence": [
+        {
+          "url": "https://www.skai.gr/news/greece/to-skaki-sto-programma-nipiagogeion-kai-dimotikon",
+          "title": "Το σκάκι «μπαίνει» στο πρόγραμμα νηπιαγωγείων και δημοτικών",
+          "publisher": "ΣΚΑΪ (23 April 2023)",
+          "supports": "Chess enters kindergarten and primary schools through the Skills Workshops, which the Hellenic Chess Federation calls \"το πρώτο θεσμικό και ουσιαστικό βήμα\"; local chess clubs and unions number \"περίπου 200\"."
+        },
+        {
+          "url": "https://www.fide.com/?p=46178",
+          "title": "Chess in Schools: Greek Chess Federation's national initiative",
+          "publisher": "FIDE (9 May 2026)",
+          "supports": "The Greek National Student Chess Championships in Thessaloniki on 2 and 3 May drew around 1,600 students from 74 schools, with 1,223 in the individual events."
+        },
+        {
+          "url": "https://el.wikipedia.org/wiki/Ελληνική_Σκακιστική_Ομοσπονδία",
+          "title": "Ελληνική Σκακιστική Ομοσπονδία",
+          "publisher": "Βικιπαίδεια",
+          "supports": "\"Ιδρύθηκε το 1948\"."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "No total of registered players was found; the federation's own documents and the sports ministry PDF did not yield a count. Ranked second on organized play; everyday casual play is likely lower than tavli or cards."
+    },
+    {
+      "rank": 3,
+      "name": "Biriba",
+      "localName": "Μπιρίμπα",
+      "slug": "biriba",
+      "kind": "card",
+      "why": "Biriba, a two-deck partnership rummy game, is described as one of the best known card games in Greece.",
+      "evidence": [
+        {
+          "url": "https://pagat.com/rummy/biriba.html",
+          "title": "Biriba",
+          "publisher": "Pagat.com (John McLeod)",
+          "supports": "\"Biriba (Greek: «Μπιρίμπα») is one of the best known card games in Greece, and is also played in Cyprus.\""
+        },
+        {
+          "url": "https://www.pagat.com/national/greece.html",
+          "title": "Card games in Greece",
+          "publisher": "Pagat.com (John McLeod)",
+          "supports": "Lists Biriba among \"Some popular games\" in Greece: \"a two pack rummy game in which the aim is to make \"biribas\"\"."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Biriba",
+          "title": "Biriba",
+          "publisher": "Wikipedia",
+          "supports": "\"Biriba (Greek: Μπιρίμπα) is a Greek variant of the card game rummy based on the Italian Pinnacola.\""
+        }
+      ],
+      "confidence": "low",
+      "notes": "New slug biriba. Both popularity statements come from one reference site; Wikipedia confirms only that it is a Greek game. No Greek press ranking of card games was found. Ranked above prefa and xeri because it is the only Greek card game the sources call one of the best known."
+    },
+    {
+      "rank": 4,
+      "name": "Prefa (Greek Preferans)",
+      "localName": "Πρέφα",
+      "slug": "preferans",
+      "kind": "card",
+      "why": "Prefa, the Greek form of Preferans, is played throughout Greece and is especially popular in kafeneia, among older players, and among students.",
+      "evidence": [
+        {
+          "url": "https://el.wikipedia.org/wiki/Πρέφα",
+          "title": "Πρέφα",
+          "publisher": "Βικιπαίδεια",
+          "supports": "\"Το παιχνίδι παίζεται σε όλη την Ελλάδα\"; \"Είναι ιδιαίτερα δημοφιλές ανάμεσα σε ηλικιωμένους, στα καφενεία αλλά και μεταξύ φοιτητών\"; especially frequent in Crete."
+        },
+        {
+          "url": "https://www.pagat.com/national/greece.html",
+          "title": "Card games in Greece",
+          "publisher": "Pagat.com (John McLeod)",
+          "supports": "Describes Prefa as \"a variation of Preference, highly valued among university students and old village people!\""
+        }
+      ],
+      "confidence": "low",
+      "notes": "Reuses the existing preferans slug, since Prefa is a regional form of the same game. Two reference sources agree, but no press or organized-play evidence was found."
+    },
+    {
+      "rank": 5,
+      "name": "Xeri",
+      "localName": "Ξερή",
+      "slug": "xeri",
+      "kind": "card",
+      "why": "Xeri, a simple two-player fishing game, is described by Pagat as a well-known Greek card game.",
+      "evidence": [
+        {
+          "url": "https://pagat.com/fishing/xeri.html",
+          "title": "Xeri (Ξερή)",
+          "publisher": "Pagat.com (John McLeod)",
+          "supports": "Introduces Xeri as \"a well-known Greek card game\"."
+        },
+        {
+          "url": "https://www.pagat.com/national/greece.html",
+          "title": "Card games in Greece",
+          "publisher": "Pagat.com (John McLeod)",
+          "supports": "Lists Xeri among popular Greek games: \"another fishing game in which the cards are played in a single pile\"."
+        }
+      ],
+      "confidence": "low",
+      "notes": "New slug xeri; it resembles Turkish pişti but scores differently, so the pisti slug was not reused. Single reference site only. Kontsina, Diloti, and Mpourloto (Greek belote) are close alternatives; Pagat lists Diloti first among Greek games, but no source called it more widely played than xeri."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "Monopoly",
+      "localName": "Monopoly",
+      "slug": "monopoly",
+      "kind": "board",
+      "why": "Monopoly has had Greek editions for decades, got Athens and Thessaloniki city editions in 2015 and 2016, and is still treated as the classic box game in Greek press.",
+      "evidence": [
+        {
+          "url": "https://www.parapolitika.gr/ellada/article/219859/o-kurios-monopoly-pigainei-sti-thessaloniki/",
+          "title": "Ο κύριος MONOPOLY πηγαίνει στη Θεσσαλονίκη",
+          "publisher": "Parapolitika (27 April 2016)",
+          "supports": "Calls Monopoly a game \"που όλοι γνωρίζουν και αγαπούν\" and announces a Thessaloniki edition following \"την έκδοση της Αθήνας\", due in shops from September 2016."
+        },
+        {
+          "url": "https://www.in.gr/2015/01/09/stories/features/monopoly-to-epitrapezio-poy-monopwlei-gia-dekaeties-to-endiaferon-mas/",
+          "title": "Monopoly: Το επιτραπέζιο που Μονοπωλεί για δεκαετίες το ενδιαφέρον μας!",
+          "publisher": "in.gr (9 January 2015)",
+          "supports": "Notes the game is sold in 43 languages \"μεταξύ των οποίων και η ελληνική\" and recalls the older Greek board in drachmas, with \"Λεωφόρος Αμαλίας\" the top property at 40,000 drachmas."
+        },
+        {
+          "url": "https://www.newmoney.gr/journal/οι-μεγάλοι-παίζουν-η-άνοδος-των-επιτρα/",
+          "title": "Οι μεγάλοι παίζουν: η άνοδος των επιτραπέζιων παιχνιδιών στην Ελλάδα",
+          "publisher": "Newmoney (4 February 2026)",
+          "supports": "In a feature on the Greek board game boom, names Monopoly and Scrabble as the classics that still spark rematches."
+        },
+        {
+          "url": "https://www.in.gr/2022/12/07/plus/kid/6-klasika-epitrapezia-pou-den-prepei-na-leipoun-apo-kanena-spiti/",
+          "title": "6 κλασικά επιτραπέζια που δεν πρέπει να λείπουν από κανένα σπίτι",
+          "publisher": "in.gr (7 December 2022)",
+          "supports": "Includes Monopoly (\"Old time classic!\") among six classic board games every home should have."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "No Greek sales figures were found. A fan site says Hasbro Hellas took over Greek editions in the early 1990s from the earlier publisher, but it was not opened, so it is not cited."
+    },
+    {
+      "rank": 2,
+      "name": "Tichu",
+      "localName": "Tichu (Τίχου)",
+      "slug": "tichu",
+      "kind": "card",
+      "why": "Tichu, a Swiss partnership climbing game, became a cafe and university staple in Greece, with sources saying Greece is where it is most popular.",
+      "evidence": [
+        {
+          "url": "https://blogs.tuni.fi/playlab/game-reviews/tichu-whats-a-chinese-game-doing-in-europe/",
+          "title": "Tichu: What's a Chinese game doing in Europe?",
+          "publisher": "Tampere University Playlab blog (Christina Roumelioti, 28 November 2016)",
+          "supports": "\"a Tichu card deck now decorates almost every table and is a necessary accessory in coffee houses\"; \"Its popularity even surpassed the one of the Greek version of backgammon as a necessary companion to a good cup of coffee.\""
+        },
+        {
+          "url": "https://radii.co/?p=54387",
+          "title": "Tichu: The Swiss-Made, Chinese-Themed Card Game That's Popular in Greece",
+          "publisher": "RADII (Mia Fan, 14 January 2026)",
+          "supports": "\"In Greece, there is a must-play card game among college students\"; \"Tichu is especially popular in European countries, including Switzerland and Germany, but most of all, Greece.\""
+        }
+      ],
+      "confidence": "medium",
+      "notes": "New slug tichu. Modern: designed by Urs Hostettler, published 1991. Two independent sources ten years apart agree, but both are blogs or magazines, not data; the claim that it overtook tavli in cafes is one writer's view. Greek apps (Zoo.gr) and online communities also exist but were not used as evidence."
+    },
+    {
+      "rank": 3,
+      "name": "Catan",
+      "localName": "Οι Άποικοι του Κατάν",
+      "slug": "catan",
+      "kind": "board",
+      "why": "Catan is named first among the steady best sellers of the Greek board game boom, published locally in Greek by Kaissa.",
+      "evidence": [
+        {
+          "url": "https://www.newmoney.gr/journal/οι-μεγάλοι-παίζουν-η-άνοδος-των-επιτρα/",
+          "title": "Οι μεγάλοι παίζουν: η άνοδος των επιτραπέζιων παιχνιδιών στην Ελλάδα",
+          "publisher": "Newmoney (4 February 2026)",
+          "supports": "Catan, Dixit, Ticket to Ride and Codenames \"βρίσκονται σταθερά ανάμεσα στους πιο εμπορικούς\", usually priced between 25 and 40 euros."
+        }
+      ],
+      "confidence": "low",
+      "notes": "One press source. Kaissa's Greek edition (Οι Άποικοι του Κατάν) appears in Greek retail listings in search results, but no listing was opened and no Greek sales number was found."
+    },
+    {
+      "rank": 4,
+      "name": "Codenames",
+      "localName": "Codenames",
+      "slug": "codenames",
+      "kind": "party",
+      "why": "Codenames is named among the steady best sellers of the Greek adult board game boom.",
+      "evidence": [
+        {
+          "url": "https://www.newmoney.gr/journal/οι-μεγάλοι-παίζουν-η-άνοδος-των-επιτρα/",
+          "title": "Οι μεγάλοι παίζουν: η άνοδος των επιτραπέζιων παιχνιδιών στην Ελλάδα",
+          "publisher": "Newmoney (4 February 2026)",
+          "supports": "Lists Codenames with Catan, Dixit and Ticket to Ride as entry-level games that \"βρίσκονται σταθερά ανάμεσα στους πιο εμπορικούς\"."
+        }
+      ],
+      "confidence": "low",
+      "notes": "One press source, and it names Dixit and Ticket to Ride in the same breath, so this slot could go to either. Palermo (the Greek name for Mafia, slug mafia) is widely believed to be a Greek party staple, and Kaissa published a Greek Palermo game in 2013, but no source describing its popularity was found."
+    }
+  ],
+  "openQuestions": "No Greek survey, ELSTAT data, or title-level sales data for board or card games was found, and Greek price comparison sites (Skroutz, BestPrice) refused automated access, so the modern list rests on press features and is mostly low confidence. Kathimerini pages could not be reached. Still open: (1) Palermo (mafia) may belong on the modern list but no source on its popularity turned up. (2) UNO is sold in Greece but no Greek source on its popularity was found. (3) Codenames at 5 could just as well be Dixit or Ticket to Ride. (4) The order of biriba, prefa and xeri rests on reference sites, not data; Kontsina and Diloti are close. (5) The Hellenic Chess Federation's registered player total was not found. New slugs: biriba, xeri, tichu. Reused: preferans for prefa, taboo, backgammon for tavli. Taboo was dropped on review: its only support was two gift lists, which the rulebook does not accept as evidence."
+}

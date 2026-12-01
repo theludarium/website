@@ -121,7 +121,7 @@ The name comes from Telefunken, a German radio and television company. Pagat not
 
 ## Where the world plays it
 
-Telefunken ranks fourth among traditional games on our page for [Venezuela](/world/venezuela/). Pagat describes it as played especially in Venezuela, Ecuador, Peru, and Bolivia, and to some extent in Colombia. Explore more games from around the world on [The Game Atlas](/world/).
+Telefunken ranks fourth among traditional games on our page for [Venezuela](/world/venezuela/). Pagat describes it as played especially in Venezuela, Ecuador, Peru, and Bolivia, and to some extent in Colombia. The Atlas also ranks it in [Ecuador](/world/ecuador/). Explore more games from around the world on [The Game Atlas](/world/).
 
 ## Sources
 

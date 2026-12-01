@@ -96,7 +96,7 @@ A big-group game for a double-twelve set. Every player builds their own train of
 
 ## Where the world plays it
 
-The Game Atlas ranks dominoes among the top games of [Brazil](/world/brazil/), [Colombia](/world/colombia/), [Egypt](/world/egypt/), [Indonesia](/world/indonesia/), [Mexico](/world/mexico/), and [Sudan](/world/sudan/). Each country page shows how dominoes fits into local life alongside the other games people play there. The Atlas also ranks it in [Algeria](/world/algeria/), [Iraq](/world/iraq/), [Peru](/world/peru/), [Saudi Arabia](/world/saudi-arabia/), and [Venezuela](/world/venezuela/). Explore every country on [The Game Atlas](/world/).
+The Game Atlas ranks dominoes among the top games of [Brazil](/world/brazil/), [Colombia](/world/colombia/), [Egypt](/world/egypt/), [Indonesia](/world/indonesia/), [Mexico](/world/mexico/), and [Sudan](/world/sudan/). Each country page shows how dominoes fits into local life alongside the other games people play there. The Atlas also ranks it in [Algeria](/world/algeria/), [Iraq](/world/iraq/), [Peru](/world/peru/), [Portugal](/world/portugal/), [Saudi Arabia](/world/saudi-arabia/), and [Venezuela](/world/venezuela/). Explore every country on [The Game Atlas](/world/).
 
 A game this social belongs on a shared table. The Ludarium is building toward a [membership game lounge in Indianapolis](/lounges/indianapolis/), a home for every kind of game group, domino players included. If you like games where luck and skill share the table, read our piece on [luck vs skill in board games](/articles/luck-vs-skill-board-games/), or learn another classic: [how to play backgammon](/articles/how-to-play-backgammon/).
 

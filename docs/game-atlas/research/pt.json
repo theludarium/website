@@ -1,0 +1,215 @@
+{
+  "iso2": "PT",
+  "country": "Portugal",
+  "researchedOn": "2026-12-01",
+  "summary": "Portugal plays with the 40 card deck. Sueca, a four player partnership game, is played in cafés, taverns and parks and fills municipal and parish tournaments across the country, and bisca is its smaller cousin. Modern board games are growing around conventions in Porto and Leiria and a small local design scene, but no Portuguese survey or sales ranking of individual games was found, so the modern list is short and rests on thin evidence.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Sueca",
+      "localName": "Sueca",
+      "slug": "sueca",
+      "kind": "card",
+      "why": "Sueca is the card game every source ties to Portugal: played in taverns, cafés and parks, and the subject of municipal tournaments up and down the country.",
+      "evidence": [
+        {
+          "url": "https://www.pagat.com/national/portugal.html",
+          "title": "Card games in Portugal",
+          "publisher": "Pagat (John McLeod)",
+          "supports": "Lists sueca first under \"Popular Portuguese games include:\", describing it as \"a point-trick game of the ace-ten group for four players using a 40-card deck.\""
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Sueca_(card_game)",
+          "title": "Sueca (card game)",
+          "publisher": "Wikipedia",
+          "supports": "Calls sueca \"a very popular card game in Portuguese communities\", played socially and in taverns (\"taberna\") or pubs (\"tasca\"), and in officiated tournaments (\"torneio\"), some with cash prizes."
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Sueca_(jogo_de_cartas)",
+          "title": "Sueca (jogo de cartas)",
+          "publisher": "Wikipedia (Portuguese)",
+          "supports": "A Sueca é um jogo de cartas bastante popular em Portugal, no Brasil e em Angola."
+        },
+        {
+          "url": "https://postal.pt/nacional/alcoutim-disputou-campeonato-de-sueca/",
+          "title": "Alcoutim disputou campeonato de sueca",
+          "publisher": "Postal do Algarve (29 April 2016)",
+          "supports": "Quotes the municipality: \"o Jogo de Sueca é um jogo de cartas bastante popular em Portugal\" and it is \"normal encontrar 'partidas' de sueca por entre os locais de convívio do nosso concelho.\" The tournament drew \"38 equipas, contabilizando um total de 76 participantes.\""
+        },
+        {
+          "url": "https://www.rtp.pt/noticias/cultura/penela-recebe-maior-torneio-do-mundo-de-sueca_v507860",
+          "title": "Penela recebe maior torneio do mundo de Sueca",
+          "publisher": "RTP Notícias",
+          "supports": "Public broadcaster report headlined as the world's largest sueca tournament, in Penela, with \"largas centenas de jogadores\". No date shown on the page."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Its own slug: sueca is the four player, ten card partnership member of the bisca family. Strong and consistent cultural evidence, and tournaments are run by many municipalities (Alvaiázere, Ansião, Póvoa de Lanhoso, Penela among them), but no survey measures how many Portuguese play it, so it stays medium. English Wikipedia's claim that it is the national card game was not found on the page itself."
+    },
+    {
+      "rank": 2,
+      "name": "Bisca",
+      "localName": "Bisca",
+      "slug": "bisca",
+      "kind": "card",
+      "why": "Bisca is the Portuguese point-trick game behind sueca, listed among the country's popular card games and named as a staple of the traditional deck.",
+      "evidence": [
+        {
+          "url": "https://www.pagat.com/national/portugal.html",
+          "title": "Card games in Portugal",
+          "publisher": "Pagat (John McLeod)",
+          "supports": "Second under \"Popular Portuguese games include:\", as \"a related game usually played by two or six players.\""
+        },
+        {
+          "url": "https://www.pagat.com/aceten/bisca.html",
+          "title": "Bisca",
+          "publisher": "Pagat (John McLeod)",
+          "supports": "Describes bisca as \"a Portuguese point-trick game, closely related to Italian Briscola and Spanish Brisca\", in which the Seven rather than the Three ranks between the Ace and King. Variants: Bisca de Três, Bisca de Nove, Bisca de Seis, Bisca de Quatro."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Bisca_(card_game)",
+          "title": "Bisca (card game)",
+          "publisher": "Wikipedia",
+          "supports": "\"a Portuguese version of the Italian game Bríscola\", card order A, 7, K, J, Q, 6, 5, 4, 3, 2, with the Seven called bisca, manilha or seta; \"The 4 player partnerships version, with 10 cards dealt for each player, is also known as Sueca.\""
+        },
+        {
+          "url": "https://www.timeout.pt/lisboa/pt/compras/baralhos-para-toda-a-obra-jogos-de-cartas-para-bons-e-maus-perdedores",
+          "title": "Baralhos para toda a obra: jogos de cartas para bons e maus perdedores",
+          "publisher": "Time Out Lisboa (18 January 2021)",
+          "supports": "\"Do jogo do peixinho à bisca, o baralho de cartas tradicional é, como se costuma dizer, “pau para toda a obra”.\""
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Own slug, not brisca. Bisca belongs to the same briscola family, but in bisca the Seven (the manilha) is the 10 point card that Spanish brisca and Italian briscola give to the Three, the usual Portuguese game deals three, seven or nine cards, and both Pagat and Portuguese players treat it as a game of its own. Brazilian variants (bisca capixaba) can share this slug. Sources agree it is a Portuguese classic but none measures its popularity against sueca."
+    },
+    {
+      "rank": 3,
+      "name": "Chess",
+      "localName": "Xadrez",
+      "slug": "chess",
+      "kind": "board",
+      "why": "Chess has a national federation of about 4,000 registered players in more than 100 clubs, the largest organized play we found for any traditional game in Portugal.",
+      "evidence": [
+        {
+          "url": "https://www.record.pt/opiniao/detalhe/o-xadrez-aprendeu-a-fazer-barulho",
+          "title": "O xadrez aprendeu a fazer barulho",
+          "publisher": "Record (opinion, Daniel Sá, 14 September 2026)",
+          "supports": "\"A Federação Portuguesa de Xadrez apresenta cerca de 4.000 atletas federados e mais de 100 clubes.\""
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Federation figures come from one opinion column in the sports daily Record, not the federation's own report (its annual report PDF was too large to read). Ranked below the two card games because federated numbers are small and casual play is not measured."
+    },
+    {
+      "rank": 4,
+      "name": "Dominoes",
+      "localName": "Dominó",
+      "slug": "dominoes",
+      "kind": "tile",
+      "why": "Dominó is a familiar café and community game, with regional tournaments between senior care homes and parish projects built around it.",
+      "evidence": [
+        {
+          "url": "https://postal.pt/algarve/apolinario-costa-utente-da-misericordia-de-moncarapacho-vence-torneio-regional-de-domino-em-loule/",
+          "title": "Apolinário Costa, utente da Misericórdia de Moncarapacho, vence torneio regional de dominó em Loulé",
+          "publisher": "Postal do Algarve",
+          "supports": "Reports the III Torneio de Dominó Inter-Misericórdias at the Salão Municipal de Loulé, won by an 84 year old resident of the Santa Casa da Misericórdia de Moncarapacho. Seen in search result text; page not opened."
+        },
+        {
+          "url": "https://postal.pt/algarve/jogo-do-domino-com-imagens-de-ferreiras-chega-a-cerca-de-1-500-alunos/",
+          "title": "Jogo do dominó com imagens de Ferreiras chega a cerca de 1.500 alunos",
+          "publisher": "Postal do Algarve",
+          "supports": "The Junta de Freguesia de Ferreiras (Albufeira) gave a 28 piece dominó set with local images to about 1,500 students. Seen in search result text; page not opened."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Thin and regional (both sources are Algarve local news). No national dominó federation or championship was found. Included on judgment as a common café game; recheck both pages before quoting."
+    },
+    {
+      "rank": 5,
+      "name": "King",
+      "localName": "King",
+      "slug": "king",
+      "kind": "card",
+      "why": "King, a compendium trick-avoidance game for four, is third in Pagat's list of popular Portuguese card games.",
+      "evidence": [
+        {
+          "url": "https://www.pagat.com/national/portugal.html",
+          "title": "Card games in Portugal",
+          "publisher": "Pagat (John McLeod)",
+          "supports": "Third under \"Popular Portuguese games include:\", described as \"a compendium game for four players, in which most of the contracts involve avoiding taking certain cards in tricks.\""
+        }
+      ],
+      "confidence": "low",
+      "notes": "One source only. Close alternatives with no better evidence: damas (checkers; the Federação Portuguesa de Damas has public sporting utility status and ran its 33rd national championship of damas clássicas in 2013, per IDF64), and Americana and Burro, also on Pagat's list."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "Monopoly",
+      "localName": "Monopólio",
+      "slug": "monopoly",
+      "kind": "board",
+      "why": "Monopólio is the household classic, sold in Portuguese editions built on the streets of Lisbon and Porto.",
+      "evidence": [
+        {
+          "url": "https://www.e-konomista.pt/monopolio-faz-90-anos/",
+          "title": "Monopólio faz 90 anos",
+          "publisher": "e-konomista (3 September 2025)",
+          "supports": "Notes Portuguese \"versões baseadas em cidades como Lisboa e Porto\": \"Jogar a versão portuguesa é, de certa forma, passear por uma Lisboa ou Porto reinventados.\""
+        },
+        {
+          "url": "https://www.cmjornal.pt/cultura/amp/lisboa_na_edicao_mundial_do_monopoly",
+          "title": "Lisboa já tem lugar no tabuleiro do Monopólio",
+          "publisher": "Correio da Manhã (19 March 2015)",
+          "supports": "In the fan vote for the Monopoly Here & Now world edition, \"mais de 4 milhões de fãs, de 182 países diferentes, votaram nas 22 cidades\" and \"Lisboa está no 4.º lugar das preferências.\""
+        }
+      ],
+      "confidence": "low",
+      "notes": "Placed first on judgment: it is the one modern game with Portuguese editions and press coverage, but no Portuguese sales or survey data was found. The vote figure is worldwide, not Portuguese."
+    },
+    {
+      "rank": 2,
+      "name": "UNO",
+      "localName": "Uno",
+      "slug": "uno",
+      "kind": "card",
+      "why": "Portuguese press names UNO first among the classic card games on sale in Portugal.",
+      "evidence": [
+        {
+          "url": "https://www.timeout.pt/lisboa/pt/compras/baralhos-para-toda-a-obra-jogos-de-cartas-para-bons-e-maus-perdedores",
+          "title": "Baralhos para toda a obra: jogos de cartas para bons e maus perdedores",
+          "publisher": "Time Out Lisboa (18 January 2021)",
+          "supports": "Opens with \"Dos clássicos como o Uno, que assinala este ano meio século de história\" and calls it \"um dos jogos de cartas mais populares do mundo\"."
+        }
+      ],
+      "confidence": "low",
+      "notes": "One shopping guide; the popularity line is about the world, not Portugal."
+    },
+    {
+      "rank": 3,
+      "name": "Catan",
+      "localName": "Catan",
+      "slug": "catan",
+      "kind": "board",
+      "why": "Catan has a Portuguese edition from Devir and a national championship whose turnout surprised organizers, and it anchors Devir's Iberian sales.",
+      "evidence": [
+        {
+          "url": "https://observador.pt/2016/06/17/conhece-um-jogo-chamado-catan-mark-zuckerberg-adora-o/",
+          "title": "Conhece um jogo chamado Catan? Mark Zuckerberg adora-o",
+          "publisher": "Observador (17 June 2016)",
+          "supports": "\"Distribuído no nosso país pela Devir\"; at the national championship on 5 June it was \"o número de jogadores e o número de jogos em simultâneo que realmente surpreenderam\"; the champion represents Portugal at the world championship."
+        },
+        {
+          "url": "https://es.ara.cat/economia/empresas/devir-semilla-catalana-gigante-juegos-mesa-trajo-catan_1_5265771.html",
+          "title": "Devir, la semilla catalana del gigante de los juegos de mesa que te trajo el Catan",
+          "publisher": "Ara (25 January 2025)",
+          "supports": "Catan and Carcassonne: \"Dos juegos que aún hoy generan el 30% de facturación de Devir Iberia\"; the company's games are distributed \"en España y Portugal\"."
+        }
+      ],
+      "confidence": "low",
+      "notes": "The revenue share is shared with Carcassonne and covers Spain and Portugal together; the championship article gives no player count."
+    }
+  ],
+  "openQuestions": "No Portuguese survey of which games people play and no sales ranking of board games was found: GfK Portugal (via Interempresas, June 2025) reports games and puzzles up 14.8 percent in value in early 2025 but names no titles, and El Corte Inglés and FNAC Christmas lists are dominated by LEGO. The modern list is therefore cut to three low confidence picks rather than padded; Scrabble, Trivial Pursuit, Carcassonne, Dobble, Pokémon TCG and Hitster are plausible but had no Portugal specific source. On the traditional side, the order of chess and dominó is a judgment call, and King versus damas (checkers) for fifth place is open. Bisca was given its own slug rather than brisca (see its notes); merge it with brisca only if the Atlas groups whole card families. The Portuguese design scene (MEBO Games, Pythagoras) is real but no evidence shows any of its titles among the most played. Expresso and SIC Notícias could not be searched."
+}

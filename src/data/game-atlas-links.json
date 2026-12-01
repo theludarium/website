@@ -665,5 +665,61 @@
   "marriage": {
     "href": "/articles/how-to-play-marriage/",
     "label": "How to play Marriage"
+  },
+  "sueca": {
+    "href": "/articles/how-to-play-sueca/",
+    "label": "How to play Sueca"
+  },
+  "bisca": {
+    "href": "/articles/how-to-play-bisca/",
+    "label": "How to play Bisca"
+  },
+  "king": {
+    "href": "/articles/how-to-play-king/",
+    "label": "How to play King"
+  },
+  "kasino": {
+    "href": "/articles/how-to-play-kasino/",
+    "label": "How to play Kasino"
+  },
+  "whist": {
+    "href": "/articles/how-to-play-whist/",
+    "label": "How to play whist"
+  },
+  "chicago": {
+    "href": "/articles/how-to-play-chicago/",
+    "label": "How to play Chicago"
+  },
+  "alfapet": {
+    "href": "/articles/how-to-play-alfapet/",
+    "label": "How to play Alfapet"
+  },
+  "romanian-whist": {
+    "href": "/articles/how-to-play-romanian-whist/",
+    "label": "How to play Romanian whist"
+  },
+  "macao": {
+    "href": "/articles/how-to-play-macao/",
+    "label": "How to play Macao"
+  },
+  "biriba": {
+    "href": "/articles/how-to-play-biriba/",
+    "label": "How to play Biriba"
+  },
+  "xeri": {
+    "href": "/articles/how-to-play-xeri/",
+    "label": "How to play Xeri"
+  },
+  "tichu": {
+    "href": "/articles/how-to-play-tichu/",
+    "label": "How to play Tichu"
+  },
+  "bancopoly": {
+    "href": "/articles/how-to-play-bancopoly/",
+    "label": "How to play Bancopoly"
+  },
+  "cuarenta": {
+    "href": "/articles/how-to-play-cuarenta/",
+    "label": "How to play Cuarenta"
   }
 }

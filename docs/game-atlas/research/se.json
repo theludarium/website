@@ -1,0 +1,269 @@
+{
+  "iso2": "SE",
+  "country": "Sweden",
+  "researchedOn": "2026-12-01",
+  "summary": "Swedes play often: in a Kantar survey for Asmodee in May 2026, half of Swedes said they play board games at least once a month, and the retail institute HUI named the board game Sweden's Christmas gift of 2023. Chess is the standout organized game, built on school chess, while Fia med knuff, Alfapet and Yatzy are household classics and Chicago, kasino and whist are named as the most popular card games. No Swedish ranking of individual games was found, so most picks below rest on cultural evidence.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Chess",
+      "localName": "Schack",
+      "slug": "chess",
+      "kind": "board",
+      "why": "The Swedish Chess Federation had 43,500 members in 2023, mostly young players, and its school competition Schackfyran draws about 25,000 fourth graders a year.",
+      "evidence": [
+        {
+          "url": "https://www.svt.se/nyheter/lokalt/dalarna/schack-allt-mer-populart-bland-skolelever-i-borlange-aldrig-varit-starkare-an-nu",
+          "title": "Schack allt mer populärt bland skolelever i Borlänge",
+          "publisher": "SVT Nyheter Dalarna (1 February 2025)",
+          "supports": "\"År 2023 hade Sveriges schackförbund 43 500 medlemmar (det är de senaste officiella siffrorna).\" \"Av dem var 88 procent under 25 år.\" School chess clubs have \"exploderat de senaste åtta åren\", per federation statistics."
+        },
+        {
+          "url": "https://www.fide.com/schackfyran-swedens-chess-in-education-initiative-bringing-thousands-of-children-together/",
+          "title": "Schackfyran: Sweden's chess-in-education initiative bringing thousands of children together",
+          "publisher": "FIDE (4 May 2026)",
+          "supports": "\"Today, around 25,000 fourth-grade students from over 1,000 classes participate annually\"; the 2026 national final in Stockholm \"brought together more than 3,000 children\"; since 1978 it \"has introduced more than half a million students to chess.\""
+        }
+      ],
+      "confidence": "high",
+      "notes": "A search snippet of the federation's 2025 annual report (schack.se, SSF-VB-2025.pdf) gave 48,335 members in 2,330 clubs at 31 December 2025, but the PDF text could not be extracted to confirm it, so the verified 2023 figure is used. Membership is driven by school chess, so it measures young players more than adult play."
+    },
+    {
+      "rank": 2,
+      "name": "Ludo",
+      "localName": "Fia med knuff",
+      "slug": "ludo",
+      "kind": "board",
+      "why": "Fia med knuff, Sweden's name for the ludo family race game, has been sold in Sweden for about a century and is still a favourite at youth centres.",
+      "evidence": [
+        {
+          "url": "https://sv.wikipedia.org/wiki/Fia_med_knuff",
+          "title": "Fia med knuff",
+          "publisher": "Wikipedia (Swedish)",
+          "supports": "\"Spelet är en förenkling av det indiska spelet Pachisi\"; other versions are called Ludo in English and Mensch ärgere Dich nicht in German; \"I Sverige har spelet förekommit i skrift sedan 1920-talet\" and it \"har sålts i miljontal\"."
+        },
+        {
+          "url": "https://www.svt.se/nyheter/lokalt/sormland/sa-fick-fritidsgardarna-i-trosa-ungdomar-att-valja-bort-mobilen",
+          "title": "Så fick fritidsgårdarna i Trosa ungdomar att välja bort mobilen",
+          "publisher": "SVT Nyheter Sörmland (15 April 2025)",
+          "supports": "Youth centres where phones are put away: \"I stället spelas bland annat pingis, biljard och sällskapsspel\", and \"en favorit är fia med knuff\"."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Alga_AB",
+          "title": "Alga (game publisher)",
+          "publisher": "Wikipedia",
+          "supports": "Lists \"Fia (Mensch ärgere Dich nicht)\" under the Swedish publisher Alga's traditional board games."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Fia med knuff counts as ludo under the settled rule. The sales line in Swedish Wikipedia is not limited to Sweden. No Swedish survey ranks it."
+    },
+    {
+      "rank": 3,
+      "name": "Kasino (Casino)",
+      "localName": "Kasino",
+      "slug": "kasino",
+      "kind": "card",
+      "why": "Kasino, the Scandinavian form of the fishing game Casino, has been played in Sweden for two centuries and is named among the most popular card games there today.",
+      "evidence": [
+        {
+          "url": "https://www.pagat.com/national/sweden.html",
+          "title": "Card games in Sweden",
+          "publisher": "Pagat (John McLeod, last updated 24 June 2025)",
+          "supports": "\"However I am told that the most popular games in Sweden now are Chicago, Kasino, Krypkasino, Mulle, Whist and Bismarck.\""
+        },
+        {
+          "url": "https://sv.wikipedia.org/wiki/Kasino_(kortspel)",
+          "title": "Kasino (kortspel)",
+          "publisher": "Wikipedia (Swedish)",
+          "supports": "\"I Sverige har kasino spelats sedan början av 1800-talet.\""
+        }
+      ],
+      "confidence": "low",
+      "notes": "Slug kasino rather than casino, so the card game is not confused with gambling houses; it is the same family as the English game Casino. Pagat's list is hearsay (\"I am told\"), and the Wikipedia line is about history, not current popularity. Krypkasino is a variant and is folded in here."
+    },
+    {
+      "rank": 4,
+      "name": "Whist",
+      "localName": "Whist",
+      "slug": "whist",
+      "kind": "card",
+      "why": "Whist is on Pagat's list of the most popular card games in Sweden today.",
+      "evidence": [
+        {
+          "url": "https://www.pagat.com/national/sweden.html",
+          "title": "Card games in Sweden",
+          "publisher": "Pagat (John McLeod, last updated 24 June 2025)",
+          "supports": "Whist is named in \"the most popular games in Sweden now are Chicago, Kasino, Krypkasino, Mulle, Whist and Bismarck.\""
+        }
+      ],
+      "confidence": "low",
+      "notes": "One source. Bridge has an active national federation (Svenska Bridgeförbundet, budgeting 5,580,000 kronor in member fees for 2025/2026 per its plan), but no member count was found, so it is left out."
+    },
+    {
+      "rank": 5,
+      "name": "Chicago",
+      "localName": "Chicago",
+      "slug": "chicago",
+      "kind": "card",
+      "why": "Chicago, a Swedish trick and poker hand card game said to come from Stockholm, heads Pagat's list of Sweden's most popular card games.",
+      "evidence": [
+        {
+          "url": "https://www.pagat.com/national/sweden.html",
+          "title": "Card games in Sweden",
+          "publisher": "Pagat (John McLeod, last updated 24 June 2025)",
+          "supports": "Chicago is first in \"the most popular games in Sweden now are Chicago, Kasino, Krypkasino, Mulle, Whist and Bismarck.\""
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Chicago_(card_game)",
+          "title": "Chicago (card game)",
+          "publisher": "Wikipedia",
+          "supports": "\"The game was allegedly invented in an underground poker club at Hammarbykajen, Stockholm in Sweden\" and \"is a variation of the Swedish card game, Fem-kort.\" The article calls it one of the most popular card games in Finland."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Traditional: a folk game with no owner, played with a standard deck, written about as a game, not gambling. Close alternatives with no better evidence: vändåtta (the Swedish crazy eights), plump, skitgubbe and Kalaha (mancala), all named in informal sources only."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "Alfapet",
+      "localName": "Alfapet",
+      "slug": "alfapet",
+      "kind": "board",
+      "why": "Alfapet was Sweden's name for Scrabble for almost four decades and survives as Alga's own word game; Swedish media still use Alfapet as the everyday name for the word game.",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Alfapet",
+          "title": "Alfapet",
+          "publisher": "Wikipedia",
+          "supports": "Alga \"was granted a license by J. W. Spear & Sons to market Scrabble in Sweden\" and sold it as Alfapet for almost four decades; when the licence ended in the early 1990s, BRIO/Alga kept the name and launched a similar game with a 17x17 board and 120 tiles."
+        },
+        {
+          "url": "https://www.svt.se/nyheter/nyhetstecken/sa-blir-du-mastare-pa-wordfeud",
+          "title": "Så blir du mästare på Wordfeud",
+          "publisher": "SVT Nyhetstecken (8 February 2012)",
+          "supports": "\"Scrabble, eller Alfapet, som det heter på svenska är ett ordkunskapsspel\": the public broadcaster treats Alfapet as the everyday Swedish name for the word game."
+        },
+        {
+          "url": "https://www.svt.se/nyheter/lokalt/jamtland/dela-med-dig-vilket-bradspel-ar-roligast",
+          "title": "Dela med dig: vilket brädspel är roligast?",
+          "publisher": "SVT Nyheter Jämtland reader chat (5 June 2026)",
+          "supports": "A reader writes she is \"helt chockad över att ingen har sagt världens roligaste spel: ALFAPET\". Informal, supporting only."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Own slug, not scrabble. Before the early 1990s Alfapet was Scrabble under licence; since then it has been a different design (17x17 board, 120 tiles, a separate Q tile, extra bonus and minus squares) owned by Alga. Fold it into scrabble only if the Atlas prefers family matching over exact games. Ranked first on the strength of evidence, not sales data."
+    },
+    {
+      "rank": 2,
+      "name": "Monopoly",
+      "localName": "Monopol",
+      "slug": "monopoly",
+      "kind": "board",
+      "why": "Monopol has been published in Swedish since 1937 and was for decades one of the few board games every home had.",
+      "evidence": [
+        {
+          "url": "https://www.worldofmonopoly.com/albert/sweden.htm",
+          "title": "Monopoly in Sweden",
+          "publisher": "World of Monopoly (collector site, citing Dan Glimne)",
+          "supports": "\"The first edition came out in April or May 1937, under licence from Parker\"; \"Alga published Monopoly from 1938 to 1983\"; \"Monopoly has since then been in Parker/Hasbro hands.\""
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Alga_AB",
+          "title": "Alga (game publisher)",
+          "publisher": "Wikipedia",
+          "supports": "Alga \"took over the publication of Monopol (Monopoly) from Åhlén & Åkerlund, another Bonnier company.\""
+        },
+        {
+          "url": "https://www.dagensps.se/weekend/noje-underhallning/9-bradspelstips-i-jul-som-absolut-inte-ar-monopol/",
+          "title": "9 brädspelstips i jul som absolut inte är Monopol",
+          "publisher": "Dagens PS (Bilbo Göransson, 7 December 2022)",
+          "supports": "\"Tiden då Diamanten, Bondespelet och Monopol var de enda alternativen är historia.\" The headline itself treats Monopol as the default Christmas board game."
+        }
+      ],
+      "confidence": "low",
+      "notes": "History and cultural framing only; no Swedish sales or survey figure was found. The collector site is a secondary source."
+    },
+    {
+      "rank": 3,
+      "name": "Yatzy (Yahtzee)",
+      "localName": "Yatzy",
+      "slug": "yahtzee",
+      "kind": "dice",
+      "why": "Yatzy, the Scandinavian form of Yahtzee, is most popular in the Nordic countries, and Swedish publishers have sold their own variants since the 1980s.",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Yatzy",
+          "title": "Yatzy",
+          "publisher": "Wikipedia",
+          "supports": "\"Yatzy is most popular in the Nordic countries.\" Short description: \"Dice game popular in Scandinavia\"."
+        },
+        {
+          "url": "https://sv.wikipedia.org/wiki/Yatzy",
+          "title": "Yatzy",
+          "publisher": "Wikipedia (Swedish)",
+          "supports": "\"Den amerikanska varianten av spelet heter Yahtzee. Reglerna är samma, med några få undantag.\" Alga published the variant Trippel (Trippelyatzy) in 1987."
+        },
+        {
+          "url": "https://www.svt.se/nyheter/lokalt/jamtland/dela-med-dig-vilket-bradspel-ar-roligast",
+          "title": "Dela med dig: vilket brädspel är roligast?",
+          "publisher": "SVT Nyheter Jämtland reader chat (5 June 2026)",
+          "supports": "A reader says yatzy \"har väl också sin charm\". Informal, supporting only."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Edge case. In Scandinavia Yatzy is sold by many makers with generic score pads, so many Swedes would call it a folk game; it is filed as modern under the shared yahtzee slug to match Germany's Kniffel. Rules differ slightly from Yahtzee (pairs and two pairs, a 50 point bonus for the upper section)."
+    },
+    {
+      "rank": 4,
+      "name": "Catan",
+      "localName": "Catan (Settlers från Catan)",
+      "slug": "catan",
+      "kind": "board",
+      "why": "Catan is the modern hobby game most often named in Swedish coverage we found, though the evidence is informal.",
+      "evidence": [
+        {
+          "url": "https://www.svt.se/nyheter/lokalt/jamtland/dela-med-dig-vilket-bradspel-ar-roligast",
+          "title": "Dela med dig: vilket brädspel är roligast?",
+          "publisher": "SVT Nyheter Jämtland reader chat (5 June 2026)",
+          "supports": "A reader: \"Settlers, catan är en klar favorit.\" Informal, supporting only."
+        },
+        {
+          "url": "https://www.inderes.se/en/releases/spelkvallen-ar-den-nya-utekvallen-sex-av-tio-svenskar-valjer-bradspel-framfor-att-ga-ut",
+          "title": "Spelkvällen är den nya utekvällen: sex av tio svenskar väljer brädspel framför att gå ut",
+          "publisher": "Asmodee press release via Inderes (4 June 2026)",
+          "supports": "Names CATAN first among examples of Asmodee's games in a release on a Kantar survey of 1,000 Swedes; the survey itself reports no results for individual games."
+        }
+      ],
+      "confidence": "low",
+      "notes": "No Swedish sales figure found. The Asmodee release is publisher marketing."
+    },
+    {
+      "rank": 5,
+      "name": "Ticket to Ride",
+      "localName": "Ticket to Ride",
+      "slug": "ticket-to-ride",
+      "kind": "board",
+      "why": "Days of Wonder made a Nordic map edition of Ticket to Ride and first released it only in Scandinavian languages, a sign of how strong the game is in the region.",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ticket_to_Ride_(board_game)",
+          "title": "Ticket to Ride (board game)",
+          "publisher": "Wikipedia",
+          "supports": "The Nordic Countries version \"was initially released in only the Swedish, Norwegian, Danish and Finnish languages in 2007\" before a general release in 2008."
+        },
+        {
+          "url": "https://www.svt.se/nyheter/lokalt/jamtland/dela-med-dig-vilket-bradspel-ar-roligast",
+          "title": "Dela med dig: vilket brädspel är roligast?",
+          "publisher": "SVT Nyheter Jämtland reader chat (5 June 2026)",
+          "supports": "A reader: \"Ticket to ride är också roligt.\" Informal, supporting only."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Indirect evidence. UNO, Hitster, Rummikub and Trivial Pursuit are equally plausible for this slot and had no Sweden specific source."
+    }
+  ],
+  "openQuestions": "No Swedish survey ranking individual games and no sales chart was found. The Kantar survey for Asmodee (May 2026, 1,000 Swedes) gives play frequency only: \"Varannan svensk (50 %) spelar brädspel minst en gång i månaden\" and \"Nästan var femte svensk (19 %) spelar brädspel varje vecka\". HUI's Årets Julklapp 2023 named the board game category without titles, and Euromonitor and Circana Sweden data are paywalled. Only chess rests on hard numbers; the card games rest mainly on Pagat, and the modern list below Alfapet on history and informal reader comments. Alfapet was given its own slug (see notes). Contenders without enough evidence: vändåtta, plump, skitgubbe, bridge and Kalaha (traditional); UNO, Hitster, Rummikub, Trivial Pursuit and Pokémon TCG (modern). DN, SvD, Aftonbladet and Expressen could not be searched, and no SCB leisure survey breaking out board games was found."
+}

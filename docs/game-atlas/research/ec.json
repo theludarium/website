@@ -1,0 +1,203 @@
+{
+  "iso2": "EC",
+  "country": "Ecuador",
+  "researchedOn": "2026-12-01",
+  "summary": "Ecuador's own card game is cuarenta, a fishing game played with a 40 card deck that has had a Campeonato Mundial de 40 in Quito every year since 1969, with 96 pairs in the 2025 edition. Chess is organized through a national federation and school championships, street checkers games run on Guayaquil sidewalks, and contract rummy (telefunken) is played at home. On the modern side, Monopoly had its own Ecuador edition in 2009, and collectible card games fill national championships in Quito and Guayaquil.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Cuarenta (Forty)",
+      "localName": "Cuarenta (40)",
+      "slug": "cuarenta",
+      "kind": "card",
+      "why": "Ecuador's national card game, played in parks, plazas, and offices, with an annual championship in Quito that has run since 1969.",
+      "evidence": [
+        {
+          "url": "https://www.expreso.ec/quito/el-campeonato-mundial-de-40-pura-tradicion-de-las-fiestas-de-quito-266046.html",
+          "title": "Fiestas de Quito 2025: lo que debes saber del emblemático Campeonato Mundial de 40",
+          "publisher": "Expreso",
+          "supports": "28 November 2025: lists 'Participantes: 96 parejas'; says the tournament has run 'ininterrumpidamente desde hace 56 años' since 1969, organized by the Pichincha sports journalists' association (APDP), and calls 40 'un juego popular nivel nacional' that has become 'emblema de las Fiestas de Quito.'"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Cuarenta",
+          "title": "Cuarenta",
+          "publisher": "Wikipedia (English)",
+          "supports": "'Cuarenta is the national card game of Ecuador.' 'This game is almost exclusively played in Ecuador' and 'even has official tournaments.'"
+        },
+        {
+          "url": "https://www.pagat.com/national/ecuador.html",
+          "title": "Card games in Ecuador",
+          "publisher": "Pagat.com (John McLeod)",
+          "supports": "Calls cuarenta 'The national game,' 'a fishing game played with a 40 card pack made from the standard 52 card pack by omitting 8s, 9s and 10s.'"
+        },
+        {
+          "url": "https://primicias.ec/noticias/el-chat/cinco-razones-juego-40-fiestas-quito",
+          "title": "Cinco razones para jugar 40 en las Fiestas de Quito",
+          "publisher": "Primicias",
+          "supports": "December 2022: calls it 'este juego tan popular de las fiestas,' played 'tanto en parques, plazas y oficinas,' and dates the first Campeonato Mundial de 40 to 1969 at Pasaje Amador in Quito's historic center."
+        },
+        {
+          "url": "https://www.expreso.ec/actualidad/partida-naipes-dura-veinte-anos-sauces-37397.html",
+          "title": "Una partida de naipes que dura veinte años en Sauces",
+          "publisher": "Expreso",
+          "supports": "March 2018, Guayaquil: 'entre 20 a 30 vecinos,' mostly retirees, have met for about 20 years to play 'Al 40 y a la monita' from 17:00 to 24:00, showing the game is also played on the coast."
+        }
+      ],
+      "confidence": "high",
+      "notes": "Traditional: a folk game with no owner, credited by Primicias to Chimborazo and Tungurahua and described as a South American variant of Spanish ronda. Its own slug. The 'Mundial' is organized play, not a federation; no national count of players was found. Rated high on several independent sources plus 56 years of organized play with 96 pairs, but there is no survey."
+    },
+    {
+      "rank": 2,
+      "name": "Chess",
+      "localName": "Ajedrez",
+      "slug": "chess",
+      "kind": "board",
+      "why": "Ecuador has a national federation (FEDA) that runs school and youth championships and sends large delegations to regional youth events.",
+      "evidence": [
+        {
+          "url": "https://www.expreso.ec/deportes/ecuador-regresa-con-20-medallas-de-festival-sudamericano-de-ajedrez-268496.html",
+          "title": "Ecuador regresa con 20 medallas de Festival Sudamericano de Ajedrez",
+          "publisher": "Expreso",
+          "supports": "19 December 2025: Ecuador's delegation to the South American youth chess festival in Cali was 'compuesto por 108 representantes' and 'sumó 22 medallas'; the event had about 700 players, 'otro récord para el torneo.'"
+        },
+        {
+          "url": "https://elmercurio.com.ec/?p=880241",
+          "title": "Azuayos participan en Nacional Escolar y Colegial de Ajedrez",
+          "publisher": "El Mercurio (Cuenca)",
+          "supports": "November 2020: the 'primer Campeonato Nacional Escolar y Colegial Sub 7 y Sub 13 Online de Ajedrez,' organized by the Federación Ecuatoriana de Ajedrez (FEDA), with 'alrededor de 15 cuencanos' entered in Under 13 alone."
+        },
+        {
+          "url": "https://primicias.ec/noticias/jugada/eldeportequequeremos/gambitos-ataques-defensas-riesgos-ajedrez-ecuador",
+          "title": "Gambitos, ataques, defensas, estrategias y otras peripecias del ajedrez",
+          "publisher": "Primicias",
+          "supports": "December 2021: Martha Fierro's 'Ajedrez en tu barrio' program: 'Contamos con 200 chicos entre 5 y 18 años, que reciben clases tres veces por semana.'"
+        }
+      ],
+      "confidence": "medium",
+      "notes": "No FEDA membership total or count of rated players was found. A search result said Ecuador hosted the 2025 South American Under 20 championship, but the source PDF could not be read, so it is not cited. Primicias (2022, per a search result) reported FEDA could not receive public funds for lack of a registered board, so federation data may be patchy."
+    },
+    {
+      "rank": 3,
+      "name": "Checkers (Draughts)",
+      "localName": "Damas (often called damas chinas in Guayaquil)",
+      "slug": "checkers",
+      "kind": "board",
+      "why": "Open air checkers games draw a dozen or more regular players on Guayaquil sidewalks, a tradition some players have kept for decades.",
+      "evidence": [
+        {
+          "url": "https://www.extra.ec/noticia/actualidad/centro-guayaquil-engrupidotes-damas-61472.html",
+          "title": "En el centro de Guayaquil están 'engrupidotes' con sus damas",
+          "publisher": "Extra",
+          "supports": "24 December 2021: on Lorenzo de Garaycoa street, players 'Casi siempre superan la docena' and sometimes pass 20; 'Hay unos que tienen hasta 50 años jugando.' The board is described as squares of two colors with round pieces (fichas)."
+        }
+      ],
+      "confidence": "low",
+      "notes": "The article uses the name 'damas chinas' but describes a two color squared board with round pieces, which is checkers, not Chinese checkers; that is why the `checkers` slug is used. Only one source, and it covers one city."
+    },
+    {
+      "rank": 4,
+      "name": "Telefunken (contract rummy)",
+      "localName": "Telefunken",
+      "slug": "telefunken",
+      "kind": "card",
+      "why": "A contract rummy game with two decks and jokers that card game references list as played especially in Ecuador and its neighbors, with an Ecuadorian sequence of contracts.",
+      "evidence": [
+        {
+          "url": "https://www.pagat.com/rummy/telefunken.html",
+          "title": "Telefunken - card game rules",
+          "publisher": "Pagat.com (John McLeod)",
+          "supports": "Telefunken is 'played in certain South American countries, especially in Venezuela, Ecuador, Peru and Bolivia, and also to some extent in Colombia,' and 'In Ecuador, a different sequence of contracts is normally used.'"
+        },
+        {
+          "url": "https://www.pagat.com/national/ecuador.html",
+          "title": "Card games in Ecuador",
+          "publisher": "Pagat.com (John McLeod)",
+          "supports": "Lists telefunken as one of the two card games described for Ecuador: 'The contract rummy game Telefunken uses two standard international packs with four jokers (108 cards).'"
+        }
+      ],
+      "confidence": "low",
+      "notes": "Both sources are the same card game reference site; no Ecuadorian press or survey was found. Same slug as Venezuela's telefunken. Traditional: a folk rummy game with no owner."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "Monopoly",
+      "localName": "Monopoly (Monopolio)",
+      "slug": "monopoly",
+      "kind": "board",
+      "why": "Monopoly got a licensed Ecuador edition in 2009 with an initial run of 15,000 units, and Ecuadorian brands still use it for local editions such as Barcelona SC's centenary collection.",
+      "evidence": [
+        {
+          "url": "https://www.eluniverso.com/2009/06/07/1/1382/C140DA674D924CB89B445B0655B1CAD5.html",
+          "title": "Juego 'vende' al país",
+          "publisher": "El Universo",
+          "supports": "7 June 2009: Monopoly Ecuador, designed by El Rosado (Mi Juguetería) with Hasbro's support, went on sale on 20 May with 15,000 units, with another 15,000 due by the end of that month, at $29.90."
+        },
+        {
+          "url": "https://www.primicias.ec/deportes/barcelonasc-coleccion-juegos-mesa-centenario-82454",
+          "title": "¡A jugar! Barcelona SC presenta una colección de juegos de mesa por su centenario",
+          "publisher": "Primicias",
+          "supports": "31 October 2024: the Guayaquil football club's centenary collection includes 'Monopolios, cartas, carros y hasta rompecabezas,' with the club promoting 'el Monopolio y otros productos exclusivos.'"
+        }
+      ],
+      "confidence": "medium",
+      "notes": "The 15,000 units are a shipment for one local edition in 2009, not total sales. No current Ecuadorian sales figure or survey was found."
+    },
+    {
+      "rank": 2,
+      "name": "Yu-Gi-Oh! Trading Card Game",
+      "localName": "Yu-Gi-Oh!",
+      "slug": "yugioh",
+      "kind": "card",
+      "why": "Ecuador's Yu-Gi-Oh! national championship draws hundreds of players, the largest organized card game turnout found in the country.",
+      "evidence": [
+        {
+          "url": "https://www.expreso.ec/ciencia-y-tecnologia/294-jugadores-compitieron-definir-campeon-nacional-yugioh-2022-128294.html",
+          "title": "294 jugadores compitieron para definir al campeón nacional de YuGiOh! 2022",
+          "publisher": "Expreso",
+          "supports": "May 2022: '294 jugadores' competed at the Centro de Convenciones de Guayaquil; 'Los aficionados a este juego de cartas volvieron a tener un torneo presencial masivo tras la pandemia.'"
+        },
+        {
+          "url": "https://yugiohblog.konami.com/2017/championships/latin-america-nationals-2017-ecuador/",
+          "title": "Latin America Nationals 2017: Ecuador",
+          "publisher": "Konami",
+          "supports": "August 2017: the Ecuador national champion beat the 'other 202 Duelists.'"
+        },
+        {
+          "url": "https://www.yugioh-card.com/lat-am/events-item/national-qualifiers-2024/",
+          "title": "National Qualifiers 2024",
+          "publisher": "Konami",
+          "supports": "Lists Ecuador's 2024 national qualifier in Quito (Miami Convenciones y Eventos, 25 to 26 May 2024) among 16 Latin American countries."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Organized play counts only; they show a committed player base, not how many Ecuadorians play casually. Ranked above Pokémon because its event turnouts are larger in the sources found."
+    },
+    {
+      "rank": 3,
+      "name": "Pokémon Trading Card Game",
+      "localName": "Pokémon TCG",
+      "slug": "pokemon-tcg",
+      "kind": "card",
+      "why": "Ecuador sent its first junior players to the Pokémon card game world championship in 2024, and local leagues are forming in cities like Cuenca.",
+      "evidence": [
+        {
+          "url": "https://primicias.ec/entretenimiento/ninos-ecuatorianos-viaja-hawai-mundial-pokemon-76203",
+          "title": "Cuatro niños ecuatorianos viajan a Hawái para competir en el famoso Mundial de Pokémon",
+          "publisher": "Primicias",
+          "supports": "12 August 2024: four children aged 10 to 12 (three from Quito, one from Guayaquil) qualified in 'la modalidad clásica: el juego de cartas coleccionables'; the article puts the country's junior player community at about 60 children."
+        },
+        {
+          "url": "https://elmercurio.com.ec/actualidad/2025/12/14/comunidad-pokemon-tcg-cuenca/",
+          "title": "Cuenca tiene la primera comunidad de Pokémon TCG en Ecuador",
+          "publisher": "El Mercurio (Cuenca)",
+          "supports": "14 December 2025: 'más de 150 miembros en WhatsApp' and 'entre 30 y 50 jugadores semanales,' with tournaments 'jueves, viernes y sábado.'"
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Ecuador's 2018 Pokémon world champion, Paul Ruiz, won the video game (VGC) division, not the card game, so he is not cited. The '60 children' figure is not clearly limited to the card game. Many buyers collect rather than play."
+    }
+  ],
+  "openQuestions": "No Ecuadorian survey of games played and no toy market data by title were found; Primicias (2021, 2022) reports only that board games were gaining ground among toys and that toy and game imports were USD 53 million for January to October 2021, with no titles. Dominoes was searched three ways and no Ecuadorian source turned up (no federation, league, or press coverage), so it is left off despite likely play on the coast; parchís and ludo also had no Ecuadorian source. No FEDA chess membership total was found. Two ESPOL theses (on cuarenta and on the local board game market) and a UPS thesis on traditional games were too large to open and may hold survey data. The modern list leans on organized collectible card game play because no Ecuadorian source covered UNO, Jenga beyond one cafe, Catan, or other mass market games; a sales source for UNO would likely move it up. Ecualotería, a 2025 Ecuadorian reworking of lotería, exists, but no source shows traditional lotería is common in Ecuador. 'La monita', played alongside cuarenta in Guayaquil, could not be identified. Magic and Jenga were dropped on review: each rested on a single venue (one Quito store, one Cuenca cafe), which shows where the game is played, not how widely."
+}

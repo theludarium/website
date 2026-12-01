@@ -1,0 +1,227 @@
+{
+  "iso2": "RO",
+  "country": "Romania",
+  "researchedOn": "2026-12-01",
+  "summary": "Romanian game life runs on a few household standards: a table (backgammon) board, a set of remi tiles, and a deck of cards for whist or macao. Chess has a long federation history and now hosts elite events in Bucharest, while a national table tournament filled a Bucharest sports hall in 2025. Modern box games are a smaller but growing market, led in retail by Catan, Monopoly, and family party games.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Backgammon",
+      "localName": "Table",
+      "slug": "backgammon",
+      "kind": "board",
+      "why": "Table is the classic Romanian board game of homes and parks, with its own federation, a national ranking, and a national open tournament capped at 512 players.",
+      "evidence": [
+        {
+          "url": "https://turneulnationaldetable.ro",
+          "title": "Turneul Național de Table",
+          "publisher": "Turneul Național de Table (event organizer)",
+          "supports": "The national open table tournament at Sala Floreasca in Bucharest says \"România joacă table\"; its FAQ caps entry at \"Numărul maxim de jucători admiși este de 512\", the 2026 edition ran on 21 and 22 November 2026, and the next edition announces a \"fond de premii record în valoare de 12.300 EURO\"."
+        },
+        {
+          "url": "https://financiarul.ro/actualitate/turneul-national-de-table-bucuresti-2025-mize-mari-si-atmosfera-de-neuitat/",
+          "title": "Turneul Național de Table București 2025: mize mari și atmosferă de neuitat",
+          "publisher": "Financiarul.ro (2 October 2025)",
+          "supports": "Cites \"un recent sondaj național\" in which \"82%\" of Romanians say table is an excellent way to socialize and \"81%\" consider the game is for anyone regardless of age; expects 512 registered players at the first edition."
+        },
+        {
+          "url": "https://www.puterea.ro/?p=432502",
+          "title": "Primul mare concurs de table al anului: 24-25 ianuarie 2025, Târgu Ocna",
+          "publisher": "Puterea (8 January 2025)",
+          "supports": "The Romanian table federation (FRTB) announced the year's first major contest, organized by Clubul Sportiv Chessback, where players earn points toward the \"Clasamentul Național al României\"; the article notes that \"tablele sunt sport\"."
+        },
+        {
+          "url": "https://www.forbes.ro/?p=56222",
+          "title": "Elefant.ro: vânzările de board games s-au dublat în 2013 față de anul anterior",
+          "publisher": "Forbes România (3 March 2014)",
+          "supports": "Elefant.ro CEO Dan Vidrașcu describes the old Romanian pattern: \"Dacă în urmă cu 20-30 de ani românii se reuneau acasă pentru jocuri de cărți, table sau șah\"."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Traditional: no owner, common sets. The Financiarul survey figures come from an unnamed \"national survey\" quoted in coverage of a commercial tournament; the pollster and sample are not given, and the search for the original survey failed, so the numbers are reported as the article states them and not treated as survey-grade evidence. The 512 cap is the organizer's own figure. No count of how many Romanians play was found. A Sport.ro video headline says \"la table avem campioni mondiali\" but the page has no detail, so it is not cited."
+    },
+    {
+      "rank": 2,
+      "name": "Chess",
+      "localName": "Șah",
+      "slug": "chess",
+      "kind": "board",
+      "why": "Chess has the best documented organized base of any Romanian tabletop game, for years ranking third among all sports federations by registered athletes, and Bucharest now hosts a Grand Chess Tour event.",
+      "evidence": [
+        {
+          "url": "https://www.zf.ro/business-sportiv/business-sportiv-sportul-performanta-pierdut-aproape-10-000-sportivi-22467769",
+          "title": "Business sportiv: sportul de performanță a pierdut aproape 10.000 de sportivi",
+          "publisher": "Ziarul Financiar (23 August 2024), citing the National Sports Agency and the National Institute of Statistics",
+          "supports": "Chess \"a fost câţiva ani la rând pe locul al treilea în clasamentul federaţiilor după numărul de sportivi\", but \"Şahul a numărat anul trecut doar 5.000 de sportivi legitimaţi, faţă de 19.000 în 2022.\""
+        },
+        {
+          "url": "https://www.fide.com/vincent-keymer-wins-super-chess-classic-romania-in-breakthrough-grand-chess-tour-debut/",
+          "title": "Vincent Keymer wins Super Chess Classic Romania in breakthrough Grand Chess Tour debut",
+          "publisher": "FIDE (24 May 2026)",
+          "supports": "Reports the Super Chess Classic Romania in Bucharest, a ten-player Grand Chess Tour round robin with Romanian wildcard Bogdan-Daniel Deac, described by the tour's executive director as one of chess's biggest stages."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Federation-type data exists but is inconsistent: Ziarul Financiar reports 19,000 registered athletes in 2022 falling to 5,000 in 2023, while search snippets quoted federation leaders claiming over 20,000 or about 25,000 registered players (those pages refused automated access, so they are not cited). Registered athletes measure organized play, not casual play, which is why table ranks above it."
+    },
+    {
+      "rank": 3,
+      "name": "Romanian Whist",
+      "localName": "Whist",
+      "slug": "romanian-whist",
+      "kind": "card",
+      "why": "Romanian whist, an exact-bidding trick game of the Oh Hell family, is the first game named in standard references on Romanian card play.",
+      "evidence": [
+        {
+          "url": "https://www.pagat.com/national/romania.html",
+          "title": "Card games in Romania",
+          "publisher": "Pagat.com (John McLeod)",
+          "supports": "Lists Whist first under \"Popular games include:\", describing it as \"not classic whist but a game players try to take the exact number of tricks that they bid.\""
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Romanian_whist",
+          "title": "Romanian whist",
+          "publisher": "Wikipedia",
+          "supports": "\"It is currently popular in Romania, and there it is simply called \"whist\".\""
+        }
+      ],
+      "confidence": "medium",
+      "notes": "New slug romanian-whist: it is an exact-bid game like Oh Hell, not classic whist, and no existing slug fits. No survey or Romanian press ranking of card games was found; Rentz, a compendium game that includes a whist round, is also widely played."
+    },
+    {
+      "rank": 4,
+      "name": "Ludo",
+      "localName": "Nu te supăra, frate!",
+      "slug": "ludo",
+      "kind": "board",
+      "why": "Nu te supăra, frate! (Don't get upset, brother), the local name of the ludo family game, is the board game Romanian press names as a childhood staple across generations.",
+      "evidence": [
+        {
+          "url": "https://www.g4media.ro/video-cristian-panu-jucator-si-colectionar-despre-fenomenul-board-game-in-romania-de-la-nu-te-supara-frate-la-jocurile-europene-si-americane.html",
+          "title": "Cristian Panu, jucător și colecționar, despre fenomenul board game în România: de la Nu te supăra, frate la jocurile europene și americane",
+          "publisher": "G4Media (7 December 2021)",
+          "supports": "Calls board games the \"refugiul generației care a crescut cu ”Piticot” sau ”Nu te supăra, frate!”\" and estimates \"Cel mai probabil, sute de mii de români joacă măcar un joc de societate.\""
+        },
+        {
+          "url": "https://www.forbes.ro/?p=85521",
+          "title": "1,2,3, la perete stai!",
+          "publisher": "Forbes România (22 August 2018)",
+          "supports": "Lists \"Nu te supăra frate\" with Monopoly, Risc and Șah among games \"testate de întregi generaţii\"."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Counted as ludo under the settled rule that Mensch ärgere Dich nicht counts as ludo; Nu te supăra, frate is the Romanian name for the same game. Evidence is cultural, not a survey. Piticot, a Romanian children's race game of the same era, came up alongside it but was not researched further."
+    },
+    {
+      "rank": 5,
+      "name": "Macao (Crazy Eights family)",
+      "localName": "Macao",
+      "slug": "macao",
+      "kind": "card",
+      "why": "Macao, the Romanian version of Crazy Eights, is the second game Pagat lists for Romania and a national TV news site calls it one of the most popular card games.",
+      "evidence": [
+        {
+          "url": "https://www.pagat.com/national/romania.html",
+          "title": "Card games in Romania",
+          "publisher": "Pagat.com (John McLeod)",
+          "supports": "Lists Macau second among popular Romanian games: \"the local version of Crazy Eights, played with a 52-card pack to which two jokers may be added.\""
+        },
+        {
+          "url": "https://stirileprotv.ro/divers/cum-se-joaca-macao-regulile-unuia-dintre-cele-mai-populare-jocuri-de-carti.html",
+          "title": "Cum se joacă Macao. Regulile unuia dintre cele mai populare jocuri de cărți",
+          "publisher": "Știrile ProTV (4 January 2024)",
+          "supports": "A national broadcaster's rules guide headlined as the rules of \"unuia dintre cele mai populare jocuri de cărți\"; the article does not name a country."
+        }
+      ],
+      "confidence": "low",
+      "notes": "New slug macao (Romanians write Macao; Pagat spells it Macau). Close call with Șeptică, which a Bună Ziua Iași guide (11 April 2025, https://www.bzi.ro/reguli-septica-iata-tot-ce-trebuie-sa-stii-despre-jocul-de-carti-preferat-al-romanilor-5229192) calls \"jocul de cărți preferat al românilor\"; Macao was kept because a national outlet covers it and Pagat lists it higher. A sponsored Alba24 piece also calls Macao Romania's best loved card game but is advertising, so it is not cited."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "Rummikub",
+      "localName": "Remi (remi pe tablă)",
+      "slug": "rummikub",
+      "kind": "tile",
+      "why": "Remi, the tile rummy game sold as Rummikub, is a fixture of Romanian homes, was invented by a Romanian-born emigrant, and ranked second only to Catan in an online retailer's board game sales in 2013.",
+      "evidence": [
+        {
+          "url": "https://www.forbes.ro/?p=56222",
+          "title": "Elefant.ro: vânzările de board games s-au dublat în 2013 față de anul anterior",
+          "publisher": "Forbes România (3 March 2014)",
+          "supports": "Elefant.ro's 2013 board game sales put Coloniștii din Catan first and \"tradiționalul joc de Rummy\" second; over 3,000 such games were sold that year."
+        },
+        {
+          "url": "https://www.pagat.com/national/romania.html",
+          "title": "Card games in Romania",
+          "publisher": "Pagat.com (John McLeod)",
+          "supports": "Notes that Tile Rummy is played in Romania with \"a set of 106 numbered wooden tiles\"."
+        },
+        {
+          "url": "https://playtech.ro/2026/povestea-evreului-roman-care-a-inventat-jocul-remi-cum-i-a-venit-ideea-lui-ephraim-herteanu/",
+          "title": "Povestea evreului român care a inventat jocul remi. Cum i-a venit ideea lui Ephraim Herțeanu",
+          "publisher": "Playtech.ro (26 January 2026)",
+          "supports": "Introduces the tile game as \"atât de îndrăgit în România și nu numai\" and tells the story of its Romanian-born inventor."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Romanian remi played with tiles is counted as rummikub under the settled rule; it is modern because the brand is owned and credited to Ephraim Hertzano. The Forbes piece says only \"Rummy\"; in a board game sales chart this most likely means the tile set, but that is an inference. The brief said Romania is a world power at the Rummikub World Championship; the full winners list on Russian Wikipedia (https://ru.wikipedia.org/wiki/Руммикуб, 1991 to 2024) shows no Romanian winner (winners came from Japan, the Netherlands, Egypt, Brazil and Hungary), so that claim is not used."
+    },
+    {
+      "rank": 2,
+      "name": "Catan",
+      "localName": "Coloniștii din Catan",
+      "slug": "catan",
+      "kind": "board",
+      "why": "Catan was the best-selling board game at a major Romanian online retailer in 2013 and a Romanian publisher called it one of the most popular family games in 2020.",
+      "evidence": [
+        {
+          "url": "https://www.forbes.ro/?p=56222",
+          "title": "Elefant.ro: vânzările de board games s-au dublat în 2013 față de anul anterior",
+          "publisher": "Forbes România (3 March 2014)",
+          "supports": "Coloniștii din Catan was elefant.ro's best-selling game for the whole of 2013, and many of the remaining chart positions were Catan extensions."
+        },
+        {
+          "url": "https://www.revistabiz.ro/pentru-unii-joaca-pentru-altii-business/",
+          "title": "Business din joacă: Cum arată piața jocurilor de societate din România",
+          "publisher": "Revista Biz (15 September 2020)",
+          "supports": "Ideal Board Games founder Adrian-Ștefan Cîrstea: \"Gama de jocuri Catan este una dintre cele mai populare în această categorie\"; the company had run out of some Catan products."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Sales evidence comes from one retailer in one year (2013) plus a distributor's statement, so it shows Catan leads the hobby segment rather than that it outsells mass market games overall."
+    },
+    {
+      "rank": 3,
+      "name": "Monopoly",
+      "localName": "Monopoly",
+      "slug": "monopoly",
+      "kind": "board",
+      "why": "Monopoly is the mass market box game Romanian press names across generations, and a large Romanian distributor listed it first among the most sought family games in 2020.",
+      "evidence": [
+        {
+          "url": "https://www.revistabiz.ro/pentru-unii-joaca-pentru-altii-business/",
+          "title": "Business din joacă: Cum arată piața jocurilor de societate din România",
+          "publisher": "Revista Biz (15 September 2020)",
+          "supports": "Gameology's managing director: \"printre cele mai căutate jocuri au fost Monopoly, Cameleonul și Campionii Distracției\"."
+        },
+        {
+          "url": "https://www.forbes.ro/?p=85521",
+          "title": "1,2,3, la perete stai!",
+          "publisher": "Forbes România (22 August 2018)",
+          "supports": "Names Monopoly among games \"testate de întregi generaţii\"."
+        },
+        {
+          "url": "https://www.gandul.ro/magazin/romania-a-fost-inclusa-pe-tabla-de-joc-monopoly-here-and-now-2015-cu-un-obiectiv-14110466",
+          "title": "România a fost inclusă pe tabla de joc „Monopoly Here and Now” 2015 cu un obiectiv",
+          "publisher": "Gândul (7 April 2015)",
+          "supports": "Hasbro Romania's brand manager comments after Bucharest \"s-a situat pe locul al 21-lea\" in the global vote, earning Romania a property on the 2015 world board."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "No Romanian sales figure for Monopoly was found. Could rank above Catan on general recognition; Catan stays second because it has the only title-level sales data."
+    }
+  ],
+  "openQuestions": "Only four modern games could be defended. UNO, Activity (Piatnik), Dixit and Codenames are sold in Romania, but no Romanian sales data, survey, or press ranking was found for them (a Bună Ziua Iași UNO rules guide makes no Romania claim, and Activity turned up only as a Bucharest event listing). No GfK, INS, or INSCOP survey of board or card game play was found. The table survey figures quoted by Financiarul could not be traced to a named pollster. Chess registration numbers conflict (19,000 in 2022 and 5,000 in 2023 per Ziarul Financiar, versus federation claims of 20,000 or more). The brief's claim that Romania is a Rummikub world power did not check out: no Romanian has won the World Rummikub Championship (1991 to 2024). Macao versus Șeptică at traditional 5 is a coin flip. New slugs: romanian-whist, macao, the-chameleon. The Chameleon was dropped on review: both best-seller claims come from Gameology, the company that publishes or distributes it."
+}

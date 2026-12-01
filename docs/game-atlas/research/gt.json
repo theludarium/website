@@ -1,0 +1,173 @@
+{
+  "iso2": "GT",
+  "country": "Guatemala",
+  "researchedOn": "2026-12-01",
+  "summary": "Guatemala's clearest traditional table games are chess, which the Ministry of Education is bringing into classrooms with about 5,000 teachers trained, and lotería, the picture card game of fairs and family gatherings whose first decks came from Mexico. On the modern side, Monopoly sits beside Bancopoly, a Guatemalan property game first published in 1979 that many families grew up with, while UNO and Jenga are the classics on the shelves of Guatemala City's board game restaurants.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Chess",
+      "localName": "Ajedrez",
+      "slug": "chess",
+      "kind": "board",
+      "why": "Chess has the strongest institutional backing of any table game in Guatemala: a national federation, free state academies, school festivals, and a Ministry of Education program to teach it in classrooms.",
+      "evidence": [
+        {
+          "url": "https://agn.gt/ajedrez-en-el-aula-suma-a-5-mil-docentes-en-curso-de-formacion/",
+          "title": "Ajedrez en el Aula suma a 5 mil docentes en curso de formación",
+          "publisher": "Agencia Guatemalteca de Noticias (AGN)",
+          "supports": "5 October 2026: the Ministry of Education's 'Ajedrez en el Aula' program began with a pilot in '57 centros educativos de nivel primario'; 'aproximadamente 5 mil docentes' took the first phase course and 'mil ya cuentan con diploma de finalización.'"
+        },
+        {
+          "url": "https://agn.gt/el-mcd-promueve-el-ajedrez-en-guatemala",
+          "title": "El MCD promueve el ajedrez en Guatemala",
+          "publisher": "Agencia Guatemalteca de Noticias (AGN)",
+          "supports": "20 July 2023: of the Ministry of Culture and Sports' five sports centers, 'en tres se cuenta con la modalidad de ajedrez,' with free academies open to children, teenagers, and adults."
+        },
+        {
+          "url": "https://agn.gt/estudiantes-participan-en-festival-departamental-de-ajedrez/",
+          "title": "Estudiantes participan en Festival Departamental de Ajedrez",
+          "publisher": "Agencia Guatemalteca de Noticias (AGN)",
+          "supports": "25 April 2024, San Marcos: 'Más de 80 menores participaron en el Festival Departamental de Ajedrez' (the body gives 50 boys and 40 girls aged 9 to 12), run by the state school sports program (Digef)."
+        },
+        {
+          "url": "https://agn.gt/inauguran-torneo-revolucion-de-ajedrez-2025-en-el-palacio-nacional-de-la-cultura/",
+          "title": "Inauguran Torneo Revolución de Ajedrez 2025 en el Palacio Nacional de la Cultura",
+          "publisher": "Agencia Guatemalteca de Noticias (AGN)",
+          "supports": "18 October 2025: the second Torneo Revolución de Ajedrez, organized by the Ministry of Culture and Sports, with players from 'ocho años' to adults."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "All evidence is from the state news agency and shows programs and events, not a count of players. No membership figure for the Federación Nacional de Ajedrez de Guatemala was found. A search result reported about 300 players at the 2025 Torneo Revolución, but the article opened did not give a number, so none is cited."
+    },
+    {
+      "rank": 2,
+      "name": "Lotería (Mexican bingo)",
+      "localName": "Lotería",
+      "slug": "loteria",
+      "kind": "card",
+      "why": "Lotería is a favorite family game in Guatemala and a fixture of the capital's Feria de Jocotenango, played with the same Mexican picture cards.",
+      "evidence": [
+        {
+          "url": "https://www.prensalibre.com/?p=19642572",
+          "title": "Estos son los cinco juegos más populares de la Feria de Jocotenango en Guatemala",
+          "publisher": "Prensa Libre",
+          "supports": "26 July 2024: 'La lotería es el juego favorito de varias familias guatemaltecas.' Historian Aníbal Chajón says 'las primeras loterías que circulaban en nuestro país fueron impresas en México,' which is why the cards show the nopal, catrín, and chalupa."
+        },
+        {
+          "url": "https://lahora.gt/buenas-noticias/gortiz/2022/05/12/la-loteria-millennial-creada-por-guatemalteco-se-abre-paso-en-tiendas-target/",
+          "title": "La Lotería Millennial creada por guatemalteco se abre paso en tiendas Target",
+          "publisher": "La Hora",
+          "supports": "12 May 2022: a Guatemalan designer's updated lotería deck; he says it 'ayuda a mantener viva la tradición de jugar lotería con amigos y familiares.'"
+        }
+      ],
+      "confidence": "medium",
+      "notes": "The Prensa Libre line is a photo caption, and the La Hora piece is about a deck sold in the United States, so the second source is supporting only. Same slug as Mexico's lotería: it is the same game and the same Mexican deck. Not to be confused with Guatemala's numbered state lotteries, which are not tabletop games."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "Monopoly",
+      "localName": "Monopoly",
+      "slug": "monopoly",
+      "kind": "board",
+      "why": "Monopoly is the classic named first in Guatemala City's board game restaurants and has had its own Guatemalan national championship.",
+      "evidence": [
+        {
+          "url": "https://emisorasunidas.com/2021/06/30/oakland-mall-inaugura-monopoly-en-escala-real/",
+          "title": "¡Diversión en familia! Oakland Mall inaugura Monopoly en escala real",
+          "publisher": "Emisoras Unidas",
+          "supports": "30 June 2021: a life size Monopoly board at Oakland Mall hosted the '2021 National Championship Monopoly Guatemala'; the national champion would go on to the Central American final 'para ganar un premio de US$5,000.'"
+        },
+        {
+          "url": "https://www.prensalibre.com/revista-d/diversion-sobre-la-mesa-donde-encontrar-restaurantes-con-juegos-de-mesa-en-la-ciudad-de-guatemala/",
+          "title": "Diversión sobre la mesa: dónde encontrar restaurantes con juegos de mesa en la Ciudad de Guatemala",
+          "publisher": "Prensa Libre (Revista D)",
+          "supports": "3 August 2026: the restaurant Mucheese names Jenga, Uno, and Monopoly as its classics, among 180 games of which only 10 are classics."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "No Guatemalan sales figure or survey was found. The championship was a mall promotion. Ranked above Bancopoly because its evidence does not come from its own maker."
+    },
+    {
+      "rank": 2,
+      "name": "Bancopoly (Guatemalan property trading game)",
+      "localName": "Bancopoly",
+      "slug": "bancopoly",
+      "kind": "board",
+      "why": "A Guatemalan property game first published in 1979 and still in print, with special editions into 2024; coverage tied to its maker calls it part of many families' childhood.",
+      "evidence": [
+        {
+          "url": "https://www.prensalibre.com/economia/vida-empresarial/el-juego-de-mesa-favorito-de-los-guatemaltecos/",
+          "title": "El juego de mesa favorito de los guatemaltecos",
+          "publisher": "Prensa Libre (Vida Empresarial)",
+          "supports": "30 November 2024: calls Bancopoly 'el clásico juego de mesa que ha unido a familias guatemaltecas por décadas,' marking its 45th anniversary; first edition 1979, later a Compacto edition, a 20th anniversary edition, a 2014 El Salvador edition, and a 2021 Bicentenario edition."
+        },
+        {
+          "url": "https://lahora.gt/lh-comercial/redaccioncomercial/2024/11/26/bancopoly-cumple-45-anos-y-bi-mazda-y-otras-marcas-se-unen-a-la-celebracion-en-una-edicion-especial/",
+          "title": "Bancopoly cumple 45 años y BI, Mazda y otras marcas se unen a la celebración en una edición especial",
+          "publisher": "La Hora (LH Comercial, sponsored)",
+          "supports": "26 November 2024: 'En 1976 Marco Antonio Dorigoni González creo Bancopoly,' inspired by Costa Rica's 'Gran Banco' and the US 'Monopoly'; first edition 1979."
+        },
+        {
+          "url": "https://newsinamerica.com/pdcc/noticias/gerenciales/2025/uniformes-de-guatemala-y-juegos-metta-presentan-coleccion-conmemorativa-de-bancopoly/",
+          "title": "Uniformes de Guatemala y Juegos Metta presentan colección conmemorativa de Bancopoly",
+          "publisher": "News in America (Gerenciales; source credited as Juegos Metta)",
+          "supports": "28 August 2025: calls it 'el tradicional y muy chapín juego de Bancopoly,' 'parte de la infancia y la identidad de muchas familias guatemaltecas,' launching a clothing line for people who 'crecieron jugando.'"
+        }
+      ],
+      "confidence": "low",
+      "notes": "New slug: a separate owned product (Metta, Guatemala), like Colombia's Tío Rico or Mexico's Turista. All three sources trace back to the maker's own announcements (one is labeled sponsored, one credits Juegos Metta as its source), so the 'favorite' claim is the brand's, not a survey. Its long run and many editions are the real evidence. Rated low for that reason."
+    },
+    {
+      "rank": 3,
+      "name": "UNO",
+      "localName": "UNO",
+      "slug": "uno",
+      "kind": "card",
+      "why": "UNO is a standard in Guatemala City's board game restaurants and has had a Guatemala themed edition sold by a local toy chain.",
+      "evidence": [
+        {
+          "url": "https://www.prensalibre.com/revista-d/diversion-sobre-la-mesa-donde-encontrar-restaurantes-con-juegos-de-mesa-en-la-ciudad-de-guatemala/",
+          "title": "Diversión sobre la mesa: dónde encontrar restaurantes con juegos de mesa en la Ciudad de Guatemala",
+          "publisher": "Prensa Libre (Revista D)",
+          "supports": "3 August 2026: Uno is named at two of the three restaurants (Mucheese's classics, and RoofPong's 'juegos sencillos' with Jenga, Rummikub, and Basta)."
+        },
+        {
+          "url": "https://www.soy502.com/articulo/jugueton-presenta-juego-uno-imagenes-guatemala-101337",
+          "title": "Juguetón presenta el juego UNO con imagenes de Guatemala",
+          "publisher": "Soy502",
+          "supports": "Headline only, as shown in search results: a UNO deck with images of Guatemala presented by the toy chain Juguetón."
+        },
+        {
+          "url": "https://www.prensalibre.com/vida/salud-y-familia/juego-de-cartas-uno-solucion-al-debate-de-respuesta-a-una-carta-2/",
+          "title": "Juego de cartas UNO: solución al debate de respuesta a una carta +2",
+          "publisher": "Prensa Libre",
+          "supports": "12 April 2025: a national paper explaining UNO's +2 rule debate, calling it a game 'de los más jugados desde finales del siglo XX' that 'sigue entreteniendo a familias y amigos en la actualidad' (a general claim, not Guatemala specific)."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Soy502 blocked automated access (HTTP 403), so its article was found in search but not opened; only the headline is used. A second Soy502 headline, 'El juego de mesa \"Uno\" dedica divertida edición a Guatemala', may describe the same edition. No sales or survey data."
+    },
+    {
+      "rank": 4,
+      "name": "Jenga",
+      "localName": "Jenga",
+      "slug": "jenga",
+      "kind": "dexterity",
+      "why": "Jenga is the one game named at all three Guatemala City board game restaurants in Prensa Libre's guide.",
+      "evidence": [
+        {
+          "url": "https://www.prensalibre.com/revista-d/diversion-sobre-la-mesa-donde-encontrar-restaurantes-con-juegos-de-mesa-en-la-ciudad-de-guatemala/",
+          "title": "Diversión sobre la mesa: dónde encontrar restaurantes con juegos de mesa en la Ciudad de Guatemala",
+          "publisher": "Prensa Libre (Revista D)",
+          "supports": "3 August 2026: Jenga is listed at Mucheese (with Uno and Monopoly), RoofPong (with Uno, Rummikub, and Basta), and Café Cartel (with Rummy, Sequence, and chess)."
+        }
+      ],
+      "confidence": "low",
+      "notes": "One source about three venues in one city; it does not rank games."
+    }
+  ],
+  "openQuestions": "Only two traditional games could be defended. Dominoes, card games (chinchón, burro, siete locos), checkers, and parchís or ludo were all searched in Guatemalan outlets and none had a usable source: no dominoes federation, league, or press coverage turned up, and the only page naming chinchón as Guatemala's favorite card game is an unsourced rules site, so it was not used. A Soy502 holiday article listed 'cartas, dominó, jenga, bingo, lotería' as family games, but Soy502 blocked access and only the search snippet was seen, so it is not cited. Basta and rummy each appear once, at single Guatemala City restaurants, which is not enough. USAC's Centro de Estudios de las Culturas en Guatemala has folklore papers on popular games, but its server refused connections; they may document card and table games. No Guatemalan survey of games played, toy market data by title, or chess federation membership total was found. Bancopoly's popularity claims all come from its maker, Metta; an independent source would firm it up, and it could fairly rank above Monopoly if one were found. Yu-Gi-Oh! was dropped on review: a Konami qualifier listing shows organized play exists, not how widely the game is played."
+}

@@ -3149,6 +3149,201 @@
       ]
     },
     {
+      "iso2": "EC",
+      "slug": "ecuador",
+      "name": "Ecuador",
+      "numericId": "218",
+      "focus": [
+        -78.5,
+        -1.5
+      ],
+      "zoom": 4.6,
+      "summary": "Ecuador's own card game is cuarenta, a fishing game played with a 40 card deck that has had a Campeonato Mundial de 40 in Quito every year since 1969, with 96 pairs in the 2025 edition. Chess is organized through a national federation and school championships, street checkers games run on Guayaquil sidewalks, and contract rummy (telefunken) is played at home. On the modern side, Monopoly had its own Ecuador edition in 2009, and collectible card games fill national championships in Quito and Guayaquil.",
+      "researchedOn": "2026-12-01",
+      "traditional": [
+        {
+          "rank": 1,
+          "slug": "cuarenta",
+          "name": "Cuarenta (Forty)",
+          "localName": "Cuarenta (40)",
+          "why": "Ecuador's national card game, played in parks, plazas, and offices, with an annual championship in Quito that has run since 1969.",
+          "confidence": "high",
+          "evidence": [
+            {
+              "url": "https://www.expreso.ec/quito/el-campeonato-mundial-de-40-pura-tradicion-de-las-fiestas-de-quito-266046.html",
+              "title": "Fiestas de Quito 2025: lo que debes saber del emblemático Campeonato Mundial de 40",
+              "publisher": "Expreso",
+              "supports": "28 November 2025: lists 'Participantes: 96 parejas'; says the tournament has run 'ininterrumpidamente desde hace 56 años' since 1969, organized by the Pichincha sports journalists' association (APDP), and calls 40 'un juego popular nivel nacional' that has become 'emblema de las Fiestas de Quito.'"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Cuarenta",
+              "title": "Cuarenta",
+              "publisher": "Wikipedia (English)",
+              "supports": "'Cuarenta is the national card game of Ecuador.' 'This game is almost exclusively played in Ecuador' and 'even has official tournaments.'"
+            },
+            {
+              "url": "https://www.pagat.com/national/ecuador.html",
+              "title": "Card games in Ecuador",
+              "publisher": "Pagat.com (John McLeod)",
+              "supports": "Calls cuarenta 'The national game,' 'a fishing game played with a 40 card pack made from the standard 52 card pack by omitting 8s, 9s and 10s.'"
+            },
+            {
+              "url": "https://primicias.ec/noticias/el-chat/cinco-razones-juego-40-fiestas-quito",
+              "title": "Cinco razones para jugar 40 en las Fiestas de Quito",
+              "publisher": "Primicias",
+              "supports": "December 2022: calls it 'este juego tan popular de las fiestas,' played 'tanto en parques, plazas y oficinas,' and dates the first Campeonato Mundial de 40 to 1969 at Pasaje Amador in Quito's historic center."
+            },
+            {
+              "url": "https://www.expreso.ec/actualidad/partida-naipes-dura-veinte-anos-sauces-37397.html",
+              "title": "Una partida de naipes que dura veinte años en Sauces",
+              "publisher": "Expreso",
+              "supports": "March 2018, Guayaquil: 'entre 20 a 30 vecinos,' mostly retirees, have met for about 20 years to play 'Al 40 y a la monita' from 17:00 to 24:00, showing the game is also played on the coast."
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "chess",
+          "name": "Chess",
+          "localName": "Ajedrez",
+          "why": "Ecuador has a national federation (FEDA) that runs school and youth championships and sends large delegations to regional youth events.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.expreso.ec/deportes/ecuador-regresa-con-20-medallas-de-festival-sudamericano-de-ajedrez-268496.html",
+              "title": "Ecuador regresa con 20 medallas de Festival Sudamericano de Ajedrez",
+              "publisher": "Expreso",
+              "supports": "19 December 2025: Ecuador's delegation to the South American youth chess festival in Cali was 'compuesto por 108 representantes' and 'sumó 22 medallas'; the event had about 700 players, 'otro récord para el torneo.'"
+            },
+            {
+              "url": "https://elmercurio.com.ec/?p=880241",
+              "title": "Azuayos participan en Nacional Escolar y Colegial de Ajedrez",
+              "publisher": "El Mercurio (Cuenca)",
+              "supports": "November 2020: the 'primer Campeonato Nacional Escolar y Colegial Sub 7 y Sub 13 Online de Ajedrez,' organized by the Federación Ecuatoriana de Ajedrez (FEDA), with 'alrededor de 15 cuencanos' entered in Under 13 alone."
+            },
+            {
+              "url": "https://primicias.ec/noticias/jugada/eldeportequequeremos/gambitos-ataques-defensas-riesgos-ajedrez-ecuador",
+              "title": "Gambitos, ataques, defensas, estrategias y otras peripecias del ajedrez",
+              "publisher": "Primicias",
+              "supports": "December 2021: Martha Fierro's 'Ajedrez en tu barrio' program: 'Contamos con 200 chicos entre 5 y 18 años, que reciben clases tres veces por semana.'"
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "slug": "checkers",
+          "name": "Checkers (Draughts)",
+          "localName": "Damas (often called damas chinas in Guayaquil)",
+          "why": "Open air checkers games draw a dozen or more regular players on Guayaquil sidewalks, a tradition some players have kept for decades.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://www.extra.ec/noticia/actualidad/centro-guayaquil-engrupidotes-damas-61472.html",
+              "title": "En el centro de Guayaquil están 'engrupidotes' con sus damas",
+              "publisher": "Extra",
+              "supports": "24 December 2021: on Lorenzo de Garaycoa street, players 'Casi siempre superan la docena' and sometimes pass 20; 'Hay unos que tienen hasta 50 años jugando.' The board is described as squares of two colors with round pieces (fichas)."
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "slug": "telefunken",
+          "name": "Telefunken (contract rummy)",
+          "localName": "Telefunken",
+          "why": "A contract rummy game with two decks and jokers that card game references list as played especially in Ecuador and its neighbors, with an Ecuadorian sequence of contracts.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://www.pagat.com/rummy/telefunken.html",
+              "title": "Telefunken - card game rules",
+              "publisher": "Pagat.com (John McLeod)",
+              "supports": "Telefunken is 'played in certain South American countries, especially in Venezuela, Ecuador, Peru and Bolivia, and also to some extent in Colombia,' and 'In Ecuador, a different sequence of contracts is normally used.'"
+            },
+            {
+              "url": "https://www.pagat.com/national/ecuador.html",
+              "title": "Card games in Ecuador",
+              "publisher": "Pagat.com (John McLeod)",
+              "supports": "Lists telefunken as one of the two card games described for Ecuador: 'The contract rummy game Telefunken uses two standard international packs with four jokers (108 cards).'"
+            }
+          ]
+        }
+      ],
+      "modern": [
+        {
+          "rank": 1,
+          "slug": "monopoly",
+          "name": "Monopoly",
+          "localName": "Monopoly (Monopolio)",
+          "why": "Monopoly got a licensed Ecuador edition in 2009 with an initial run of 15,000 units, and Ecuadorian brands still use it for local editions such as Barcelona SC's centenary collection.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.eluniverso.com/2009/06/07/1/1382/C140DA674D924CB89B445B0655B1CAD5.html",
+              "title": "Juego 'vende' al país",
+              "publisher": "El Universo",
+              "supports": "7 June 2009: Monopoly Ecuador, designed by El Rosado (Mi Juguetería) with Hasbro's support, went on sale on 20 May with 15,000 units, with another 15,000 due by the end of that month, at $29.90."
+            },
+            {
+              "url": "https://www.primicias.ec/deportes/barcelonasc-coleccion-juegos-mesa-centenario-82454",
+              "title": "¡A jugar! Barcelona SC presenta una colección de juegos de mesa por su centenario",
+              "publisher": "Primicias",
+              "supports": "31 October 2024: the Guayaquil football club's centenary collection includes 'Monopolios, cartas, carros y hasta rompecabezas,' with the club promoting 'el Monopolio y otros productos exclusivos.'"
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "yugioh",
+          "name": "Yu-Gi-Oh! Trading Card Game",
+          "localName": "Yu-Gi-Oh!",
+          "why": "Ecuador's Yu-Gi-Oh! national championship draws hundreds of players, the largest organized card game turnout found in the country.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.expreso.ec/ciencia-y-tecnologia/294-jugadores-compitieron-definir-campeon-nacional-yugioh-2022-128294.html",
+              "title": "294 jugadores compitieron para definir al campeón nacional de YuGiOh! 2022",
+              "publisher": "Expreso",
+              "supports": "May 2022: '294 jugadores' competed at the Centro de Convenciones de Guayaquil; 'Los aficionados a este juego de cartas volvieron a tener un torneo presencial masivo tras la pandemia.'"
+            },
+            {
+              "url": "https://yugiohblog.konami.com/2017/championships/latin-america-nationals-2017-ecuador/",
+              "title": "Latin America Nationals 2017: Ecuador",
+              "publisher": "Konami",
+              "supports": "August 2017: the Ecuador national champion beat the 'other 202 Duelists.'"
+            },
+            {
+              "url": "https://www.yugioh-card.com/lat-am/events-item/national-qualifiers-2024/",
+              "title": "National Qualifiers 2024",
+              "publisher": "Konami",
+              "supports": "Lists Ecuador's 2024 national qualifier in Quito (Miami Convenciones y Eventos, 25 to 26 May 2024) among 16 Latin American countries."
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "slug": "pokemon-tcg",
+          "name": "Pokémon Trading Card Game",
+          "localName": "Pokémon TCG",
+          "why": "Ecuador sent its first junior players to the Pokémon card game world championship in 2024, and local leagues are forming in cities like Cuenca.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://primicias.ec/entretenimiento/ninos-ecuatorianos-viaja-hawai-mundial-pokemon-76203",
+              "title": "Cuatro niños ecuatorianos viajan a Hawái para competir en el famoso Mundial de Pokémon",
+              "publisher": "Primicias",
+              "supports": "12 August 2024: four children aged 10 to 12 (three from Quito, one from Guayaquil) qualified in 'la modalidad clásica: el juego de cartas coleccionables'; the article puts the country's junior player community at about 60 children."
+            },
+            {
+              "url": "https://elmercurio.com.ec/actualidad/2025/12/14/comunidad-pokemon-tcg-cuenca/",
+              "title": "Cuenca tiene la primera comunidad de Pokémon TCG en Ecuador",
+              "publisher": "El Mercurio (Cuenca)",
+              "supports": "14 December 2025: 'más de 150 miembros en WhatsApp' and 'entre 30 y 50 jugadores semanales,' with tournaments 'jueves, viernes y sábado.'"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "iso2": "EG",
       "slug": "egypt",
       "name": "Egypt",
@@ -4514,6 +4709,418 @@
               "title": "Search results for monopoly",
               "publisher": "Jumia Ghana (retailer)",
               "supports": "Showed \"(13 products found)\" on 1 December 2026, including Monopoly Classic and Monopoly Global Village, plus at least one non-game item. Availability only."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "iso2": "GR",
+      "slug": "greece",
+      "name": "Greece",
+      "numericId": "300",
+      "focus": [
+        23,
+        39
+      ],
+      "zoom": 5,
+      "summary": "Greek game life is built around the kafeneio, where a wooden tavli board and a deck of cards for biriba, prefa, or xeri are always close at hand. Chess is organized through a federation with about 200 local clubs and a growing schools program. Among younger players, the card game Tichu became a cafe and university staple, and a growing adult board game market has made Catan, Codenames, and Dixit steady sellers.",
+      "researchedOn": "2026-12-01",
+      "traditional": [
+        {
+          "rank": 1,
+          "slug": "backgammon",
+          "name": "Backgammon",
+          "localName": "Τάβλι (Tavli)",
+          "why": "Tavli, played as a set of three games (portes, plakoto, fevga), is the game every Greek is said to know and the fixture of every kafeneio.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.lifo.gr/tropos-zois/living/anthropoi-apo-olo-ton-kosmo-taxidepsan-sto-loytraki-gia-na-diagonistoyn-sto",
+              "title": "Άνθρωποι από όλο τον κόσμο ταξίδεψαν στο Λουτράκι για να διαγωνιστούν στο τάβλι",
+              "publisher": "LiFO (22 March 2023)",
+              "supports": "\"Όλοι οι Έλληνες ξέρουν να παίζουν τάβλι, αλλά παίζουν πόρτες - πλακωτό - φεύγα\"; says no traditional kafeneio is complete without a wooden tavli board; the Loutraki tournament drew \"143 παίκτες από 29 χώρες\", organized by the president of the Panhellenic Backgammon Federation."
+            },
+            {
+              "url": "https://www.tanea.gr/2010/08/17/greece/20-erwtiseis-o-kalos-paiktis-den-kerdizei-panta-kerdizei-pio-syxna/",
+              "title": "[20 ΕΡΩΤΗΣΕΙΣ] Ο καλός παίκτης δεν κερδίζει πάντα, κερδίζει πιο συχνά",
+              "publisher": "Τα Νέα (17 August 2010)",
+              "supports": "\"Το τάβλι είναι από τα αγαπηµένα παιχνίδια των Ελλήνων\"; \"Η Ελληνική Οµοσπονδία Βackgammon ιδρύθηκε το φθινόπωρο του 2007.\""
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Tavli",
+              "title": "Tavli",
+              "publisher": "Wikipedia",
+              "supports": "\"in Greece the most popular form of tables is Tavli\"; describes portes, plakoto and fevga as the three games played in series."
+            },
+            {
+              "url": "https://el.wikipedia.org/wiki/Τάβλι",
+              "title": "Τάβλι",
+              "publisher": "Βικιπαίδεια",
+              "supports": "Says tavli \"παίζεται από ανθρώπους κάθε ηλικίας\" and \"έχει συνδεθεί με τα καφενεία και τις καφετέριες\"."
+            },
+            {
+              "url": "https://www.in.gr/2024/12/13/life/culture-live/ti-einai-tavli-gia-ton-ellina-o-antonis-krompas-mila-gia-paixnidi-pou-exei-simatodotisei-mia-olokliri-epoxi/",
+              "title": "Τι είναι το τάβλι για τον Έλληνα;",
+              "publisher": "in.gr (13 December 2024)",
+              "supports": "An actor in Kechaidis's classic play Το Τάβλι says the game is now seen as old-fashioned by younger generations and is found mostly \"σε κάποια καφενεία και σε ανθρώπους μεγαλύτερων ηλικιών\"."
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "chess",
+          "name": "Chess",
+          "localName": "Σκάκι",
+          "why": "Chess has the largest organized structure of any Greek tabletop game: a federation founded in 1948, about 200 local clubs and unions, and a schools program feeding national student championships of about 1,600 players.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.skai.gr/news/greece/to-skaki-sto-programma-nipiagogeion-kai-dimotikon",
+              "title": "Το σκάκι «μπαίνει» στο πρόγραμμα νηπιαγωγείων και δημοτικών",
+              "publisher": "ΣΚΑΪ (23 April 2023)",
+              "supports": "Chess enters kindergarten and primary schools through the Skills Workshops, which the Hellenic Chess Federation calls \"το πρώτο θεσμικό και ουσιαστικό βήμα\"; local chess clubs and unions number \"περίπου 200\"."
+            },
+            {
+              "url": "https://www.fide.com/?p=46178",
+              "title": "Chess in Schools: Greek Chess Federation's national initiative",
+              "publisher": "FIDE (9 May 2026)",
+              "supports": "The Greek National Student Chess Championships in Thessaloniki on 2 and 3 May drew around 1,600 students from 74 schools, with 1,223 in the individual events."
+            },
+            {
+              "url": "https://el.wikipedia.org/wiki/Ελληνική_Σκακιστική_Ομοσπονδία",
+              "title": "Ελληνική Σκακιστική Ομοσπονδία",
+              "publisher": "Βικιπαίδεια",
+              "supports": "\"Ιδρύθηκε το 1948\"."
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "slug": "biriba",
+          "name": "Biriba",
+          "localName": "Μπιρίμπα",
+          "why": "Biriba, a two-deck partnership rummy game, is described as one of the best known card games in Greece.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://pagat.com/rummy/biriba.html",
+              "title": "Biriba",
+              "publisher": "Pagat.com (John McLeod)",
+              "supports": "\"Biriba (Greek: «Μπιρίμπα») is one of the best known card games in Greece, and is also played in Cyprus.\""
+            },
+            {
+              "url": "https://www.pagat.com/national/greece.html",
+              "title": "Card games in Greece",
+              "publisher": "Pagat.com (John McLeod)",
+              "supports": "Lists Biriba among \"Some popular games\" in Greece: \"a two pack rummy game in which the aim is to make \"biribas\"\"."
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Biriba",
+              "title": "Biriba",
+              "publisher": "Wikipedia",
+              "supports": "\"Biriba (Greek: Μπιρίμπα) is a Greek variant of the card game rummy based on the Italian Pinnacola.\""
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "slug": "preferans",
+          "name": "Prefa (Greek Preferans)",
+          "localName": "Πρέφα",
+          "why": "Prefa, the Greek form of Preferans, is played throughout Greece and is especially popular in kafeneia, among older players, and among students.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://el.wikipedia.org/wiki/Πρέφα",
+              "title": "Πρέφα",
+              "publisher": "Βικιπαίδεια",
+              "supports": "\"Το παιχνίδι παίζεται σε όλη την Ελλάδα\"; \"Είναι ιδιαίτερα δημοφιλές ανάμεσα σε ηλικιωμένους, στα καφενεία αλλά και μεταξύ φοιτητών\"; especially frequent in Crete."
+            },
+            {
+              "url": "https://www.pagat.com/national/greece.html",
+              "title": "Card games in Greece",
+              "publisher": "Pagat.com (John McLeod)",
+              "supports": "Describes Prefa as \"a variation of Preference, highly valued among university students and old village people!\""
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "slug": "xeri",
+          "name": "Xeri",
+          "localName": "Ξερή",
+          "why": "Xeri, a simple two-player fishing game, is described by Pagat as a well-known Greek card game.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://pagat.com/fishing/xeri.html",
+              "title": "Xeri (Ξερή)",
+              "publisher": "Pagat.com (John McLeod)",
+              "supports": "Introduces Xeri as \"a well-known Greek card game\"."
+            },
+            {
+              "url": "https://www.pagat.com/national/greece.html",
+              "title": "Card games in Greece",
+              "publisher": "Pagat.com (John McLeod)",
+              "supports": "Lists Xeri among popular Greek games: \"another fishing game in which the cards are played in a single pile\"."
+            }
+          ]
+        }
+      ],
+      "modern": [
+        {
+          "rank": 1,
+          "slug": "monopoly",
+          "name": "Monopoly",
+          "localName": "Monopoly",
+          "why": "Monopoly has had Greek editions for decades, got Athens and Thessaloniki city editions in 2015 and 2016, and is still treated as the classic box game in Greek press.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.parapolitika.gr/ellada/article/219859/o-kurios-monopoly-pigainei-sti-thessaloniki/",
+              "title": "Ο κύριος MONOPOLY πηγαίνει στη Θεσσαλονίκη",
+              "publisher": "Parapolitika (27 April 2016)",
+              "supports": "Calls Monopoly a game \"που όλοι γνωρίζουν και αγαπούν\" and announces a Thessaloniki edition following \"την έκδοση της Αθήνας\", due in shops from September 2016."
+            },
+            {
+              "url": "https://www.in.gr/2015/01/09/stories/features/monopoly-to-epitrapezio-poy-monopwlei-gia-dekaeties-to-endiaferon-mas/",
+              "title": "Monopoly: Το επιτραπέζιο που Μονοπωλεί για δεκαετίες το ενδιαφέρον μας!",
+              "publisher": "in.gr (9 January 2015)",
+              "supports": "Notes the game is sold in 43 languages \"μεταξύ των οποίων και η ελληνική\" and recalls the older Greek board in drachmas, with \"Λεωφόρος Αμαλίας\" the top property at 40,000 drachmas."
+            },
+            {
+              "url": "https://www.newmoney.gr/journal/οι-μεγάλοι-παίζουν-η-άνοδος-των-επιτρα/",
+              "title": "Οι μεγάλοι παίζουν: η άνοδος των επιτραπέζιων παιχνιδιών στην Ελλάδα",
+              "publisher": "Newmoney (4 February 2026)",
+              "supports": "In a feature on the Greek board game boom, names Monopoly and Scrabble as the classics that still spark rematches."
+            },
+            {
+              "url": "https://www.in.gr/2022/12/07/plus/kid/6-klasika-epitrapezia-pou-den-prepei-na-leipoun-apo-kanena-spiti/",
+              "title": "6 κλασικά επιτραπέζια που δεν πρέπει να λείπουν από κανένα σπίτι",
+              "publisher": "in.gr (7 December 2022)",
+              "supports": "Includes Monopoly (\"Old time classic!\") among six classic board games every home should have."
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "tichu",
+          "name": "Tichu",
+          "localName": "Tichu (Τίχου)",
+          "why": "Tichu, a Swiss partnership climbing game, became a cafe and university staple in Greece, with sources saying Greece is where it is most popular.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://blogs.tuni.fi/playlab/game-reviews/tichu-whats-a-chinese-game-doing-in-europe/",
+              "title": "Tichu: What's a Chinese game doing in Europe?",
+              "publisher": "Tampere University Playlab blog (Christina Roumelioti, 28 November 2016)",
+              "supports": "\"a Tichu card deck now decorates almost every table and is a necessary accessory in coffee houses\"; \"Its popularity even surpassed the one of the Greek version of backgammon as a necessary companion to a good cup of coffee.\""
+            },
+            {
+              "url": "https://radii.co/?p=54387",
+              "title": "Tichu: The Swiss-Made, Chinese-Themed Card Game That's Popular in Greece",
+              "publisher": "RADII (Mia Fan, 14 January 2026)",
+              "supports": "\"In Greece, there is a must-play card game among college students\"; \"Tichu is especially popular in European countries, including Switzerland and Germany, but most of all, Greece.\""
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "slug": "catan",
+          "name": "Catan",
+          "localName": "Οι Άποικοι του Κατάν",
+          "why": "Catan is named first among the steady best sellers of the Greek board game boom, published locally in Greek by Kaissa.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://www.newmoney.gr/journal/οι-μεγάλοι-παίζουν-η-άνοδος-των-επιτρα/",
+              "title": "Οι μεγάλοι παίζουν: η άνοδος των επιτραπέζιων παιχνιδιών στην Ελλάδα",
+              "publisher": "Newmoney (4 February 2026)",
+              "supports": "Catan, Dixit, Ticket to Ride and Codenames \"βρίσκονται σταθερά ανάμεσα στους πιο εμπορικούς\", usually priced between 25 and 40 euros."
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "slug": "codenames",
+          "name": "Codenames",
+          "localName": "Codenames",
+          "why": "Codenames is named among the steady best sellers of the Greek adult board game boom.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://www.newmoney.gr/journal/οι-μεγάλοι-παίζουν-η-άνοδος-των-επιτρα/",
+              "title": "Οι μεγάλοι παίζουν: η άνοδος των επιτραπέζιων παιχνιδιών στην Ελλάδα",
+              "publisher": "Newmoney (4 February 2026)",
+              "supports": "Lists Codenames with Catan, Dixit and Ticket to Ride as entry-level games that \"βρίσκονται σταθερά ανάμεσα στους πιο εμπορικούς\"."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "iso2": "GT",
+      "slug": "guatemala",
+      "name": "Guatemala",
+      "numericId": "320",
+      "focus": [
+        -90.4,
+        15.5
+      ],
+      "zoom": 5.4,
+      "summary": "Guatemala's clearest traditional table games are chess, which the Ministry of Education is bringing into classrooms with about 5,000 teachers trained, and lotería, the picture card game of fairs and family gatherings whose first decks came from Mexico. On the modern side, Monopoly sits beside Bancopoly, a Guatemalan property game first published in 1979 that many families grew up with, while UNO and Jenga are the classics on the shelves of Guatemala City's board game restaurants.",
+      "researchedOn": "2026-12-01",
+      "traditional": [
+        {
+          "rank": 1,
+          "slug": "chess",
+          "name": "Chess",
+          "localName": "Ajedrez",
+          "why": "Chess has the strongest institutional backing of any table game in Guatemala: a national federation, free state academies, school festivals, and a Ministry of Education program to teach it in classrooms.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://agn.gt/ajedrez-en-el-aula-suma-a-5-mil-docentes-en-curso-de-formacion/",
+              "title": "Ajedrez en el Aula suma a 5 mil docentes en curso de formación",
+              "publisher": "Agencia Guatemalteca de Noticias (AGN)",
+              "supports": "5 October 2026: the Ministry of Education's 'Ajedrez en el Aula' program began with a pilot in '57 centros educativos de nivel primario'; 'aproximadamente 5 mil docentes' took the first phase course and 'mil ya cuentan con diploma de finalización.'"
+            },
+            {
+              "url": "https://agn.gt/el-mcd-promueve-el-ajedrez-en-guatemala",
+              "title": "El MCD promueve el ajedrez en Guatemala",
+              "publisher": "Agencia Guatemalteca de Noticias (AGN)",
+              "supports": "20 July 2023: of the Ministry of Culture and Sports' five sports centers, 'en tres se cuenta con la modalidad de ajedrez,' with free academies open to children, teenagers, and adults."
+            },
+            {
+              "url": "https://agn.gt/estudiantes-participan-en-festival-departamental-de-ajedrez/",
+              "title": "Estudiantes participan en Festival Departamental de Ajedrez",
+              "publisher": "Agencia Guatemalteca de Noticias (AGN)",
+              "supports": "25 April 2024, San Marcos: 'Más de 80 menores participaron en el Festival Departamental de Ajedrez' (the body gives 50 boys and 40 girls aged 9 to 12), run by the state school sports program (Digef)."
+            },
+            {
+              "url": "https://agn.gt/inauguran-torneo-revolucion-de-ajedrez-2025-en-el-palacio-nacional-de-la-cultura/",
+              "title": "Inauguran Torneo Revolución de Ajedrez 2025 en el Palacio Nacional de la Cultura",
+              "publisher": "Agencia Guatemalteca de Noticias (AGN)",
+              "supports": "18 October 2025: the second Torneo Revolución de Ajedrez, organized by the Ministry of Culture and Sports, with players from 'ocho años' to adults."
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "loteria",
+          "name": "Lotería (Mexican bingo)",
+          "localName": "Lotería",
+          "why": "Lotería is a favorite family game in Guatemala and a fixture of the capital's Feria de Jocotenango, played with the same Mexican picture cards.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.prensalibre.com/?p=19642572",
+              "title": "Estos son los cinco juegos más populares de la Feria de Jocotenango en Guatemala",
+              "publisher": "Prensa Libre",
+              "supports": "26 July 2024: 'La lotería es el juego favorito de varias familias guatemaltecas.' Historian Aníbal Chajón says 'las primeras loterías que circulaban en nuestro país fueron impresas en México,' which is why the cards show the nopal, catrín, and chalupa."
+            },
+            {
+              "url": "https://lahora.gt/buenas-noticias/gortiz/2022/05/12/la-loteria-millennial-creada-por-guatemalteco-se-abre-paso-en-tiendas-target/",
+              "title": "La Lotería Millennial creada por guatemalteco se abre paso en tiendas Target",
+              "publisher": "La Hora",
+              "supports": "12 May 2022: a Guatemalan designer's updated lotería deck; he says it 'ayuda a mantener viva la tradición de jugar lotería con amigos y familiares.'"
+            }
+          ]
+        }
+      ],
+      "modern": [
+        {
+          "rank": 1,
+          "slug": "monopoly",
+          "name": "Monopoly",
+          "localName": "Monopoly",
+          "why": "Monopoly is the classic named first in Guatemala City's board game restaurants and has had its own Guatemalan national championship.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://emisorasunidas.com/2021/06/30/oakland-mall-inaugura-monopoly-en-escala-real/",
+              "title": "¡Diversión en familia! Oakland Mall inaugura Monopoly en escala real",
+              "publisher": "Emisoras Unidas",
+              "supports": "30 June 2021: a life size Monopoly board at Oakland Mall hosted the '2021 National Championship Monopoly Guatemala'; the national champion would go on to the Central American final 'para ganar un premio de US$5,000.'"
+            },
+            {
+              "url": "https://www.prensalibre.com/revista-d/diversion-sobre-la-mesa-donde-encontrar-restaurantes-con-juegos-de-mesa-en-la-ciudad-de-guatemala/",
+              "title": "Diversión sobre la mesa: dónde encontrar restaurantes con juegos de mesa en la Ciudad de Guatemala",
+              "publisher": "Prensa Libre (Revista D)",
+              "supports": "3 August 2026: the restaurant Mucheese names Jenga, Uno, and Monopoly as its classics, among 180 games of which only 10 are classics."
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "bancopoly",
+          "name": "Bancopoly (Guatemalan property trading game)",
+          "localName": "Bancopoly",
+          "why": "A Guatemalan property game first published in 1979 and still in print, with special editions into 2024; coverage tied to its maker calls it part of many families' childhood.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://www.prensalibre.com/economia/vida-empresarial/el-juego-de-mesa-favorito-de-los-guatemaltecos/",
+              "title": "El juego de mesa favorito de los guatemaltecos",
+              "publisher": "Prensa Libre (Vida Empresarial)",
+              "supports": "30 November 2024: calls Bancopoly 'el clásico juego de mesa que ha unido a familias guatemaltecas por décadas,' marking its 45th anniversary; first edition 1979, later a Compacto edition, a 20th anniversary edition, a 2014 El Salvador edition, and a 2021 Bicentenario edition."
+            },
+            {
+              "url": "https://lahora.gt/lh-comercial/redaccioncomercial/2024/11/26/bancopoly-cumple-45-anos-y-bi-mazda-y-otras-marcas-se-unen-a-la-celebracion-en-una-edicion-especial/",
+              "title": "Bancopoly cumple 45 años y BI, Mazda y otras marcas se unen a la celebración en una edición especial",
+              "publisher": "La Hora (LH Comercial, sponsored)",
+              "supports": "26 November 2024: 'En 1976 Marco Antonio Dorigoni González creo Bancopoly,' inspired by Costa Rica's 'Gran Banco' and the US 'Monopoly'; first edition 1979."
+            },
+            {
+              "url": "https://newsinamerica.com/pdcc/noticias/gerenciales/2025/uniformes-de-guatemala-y-juegos-metta-presentan-coleccion-conmemorativa-de-bancopoly/",
+              "title": "Uniformes de Guatemala y Juegos Metta presentan colección conmemorativa de Bancopoly",
+              "publisher": "News in America (Gerenciales; source credited as Juegos Metta)",
+              "supports": "28 August 2025: calls it 'el tradicional y muy chapín juego de Bancopoly,' 'parte de la infancia y la identidad de muchas familias guatemaltecas,' launching a clothing line for people who 'crecieron jugando.'"
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "slug": "uno",
+          "name": "UNO",
+          "localName": "UNO",
+          "why": "UNO is a standard in Guatemala City's board game restaurants and has had a Guatemala themed edition sold by a local toy chain.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.prensalibre.com/revista-d/diversion-sobre-la-mesa-donde-encontrar-restaurantes-con-juegos-de-mesa-en-la-ciudad-de-guatemala/",
+              "title": "Diversión sobre la mesa: dónde encontrar restaurantes con juegos de mesa en la Ciudad de Guatemala",
+              "publisher": "Prensa Libre (Revista D)",
+              "supports": "3 August 2026: Uno is named at two of the three restaurants (Mucheese's classics, and RoofPong's 'juegos sencillos' with Jenga, Rummikub, and Basta)."
+            },
+            {
+              "url": "https://www.soy502.com/articulo/jugueton-presenta-juego-uno-imagenes-guatemala-101337",
+              "title": "Juguetón presenta el juego UNO con imagenes de Guatemala",
+              "publisher": "Soy502",
+              "supports": "Headline only, as shown in search results: a UNO deck with images of Guatemala presented by the toy chain Juguetón."
+            },
+            {
+              "url": "https://www.prensalibre.com/vida/salud-y-familia/juego-de-cartas-uno-solucion-al-debate-de-respuesta-a-una-carta-2/",
+              "title": "Juego de cartas UNO: solución al debate de respuesta a una carta +2",
+              "publisher": "Prensa Libre",
+              "supports": "12 April 2025: a national paper explaining UNO's +2 rule debate, calling it a game 'de los más jugados desde finales del siglo XX' that 'sigue entreteniendo a familias y amigos en la actualidad' (a general claim, not Guatemala specific)."
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "slug": "jenga",
+          "name": "Jenga",
+          "localName": "Jenga",
+          "why": "Jenga is the one game named at all three Guatemala City board game restaurants in Prensa Libre's guide.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://www.prensalibre.com/revista-d/diversion-sobre-la-mesa-donde-encontrar-restaurantes-con-juegos-de-mesa-en-la-ciudad-de-guatemala/",
+              "title": "Diversión sobre la mesa: dónde encontrar restaurantes con juegos de mesa en la Ciudad de Guatemala",
+              "publisher": "Prensa Libre (Revista D)",
+              "supports": "3 August 2026: Jenga is listed at Mucheese (with Uno and Monopoly), RoofPong (with Uno, Rummikub, and Basta), and Café Cartel (with Rummy, Sequence, and chess)."
             }
           ]
         }
@@ -9907,6 +10514,428 @@
       ]
     },
     {
+      "iso2": "PT",
+      "slug": "portugal",
+      "name": "Portugal",
+      "numericId": "620",
+      "focus": [
+        -8.2,
+        39.6
+      ],
+      "zoom": 5.4,
+      "summary": "Portugal plays with the 40 card deck. Sueca, a four player partnership game, is played in cafés, taverns and parks and fills municipal and parish tournaments across the country, and bisca is its smaller cousin. Modern board games are growing around conventions in Porto and Leiria and a small local design scene, but no Portuguese survey or sales ranking of individual games was found, so the modern list is short and rests on thin evidence.",
+      "researchedOn": "2026-12-01",
+      "traditional": [
+        {
+          "rank": 1,
+          "slug": "sueca",
+          "name": "Sueca",
+          "localName": "Sueca",
+          "why": "Sueca is the card game every source ties to Portugal: played in taverns, cafés and parks, and the subject of municipal tournaments up and down the country.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.pagat.com/national/portugal.html",
+              "title": "Card games in Portugal",
+              "publisher": "Pagat (John McLeod)",
+              "supports": "Lists sueca first under \"Popular Portuguese games include:\", describing it as \"a point-trick game of the ace-ten group for four players using a 40-card deck.\""
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Sueca_(card_game)",
+              "title": "Sueca (card game)",
+              "publisher": "Wikipedia",
+              "supports": "Calls sueca \"a very popular card game in Portuguese communities\", played socially and in taverns (\"taberna\") or pubs (\"tasca\"), and in officiated tournaments (\"torneio\"), some with cash prizes."
+            },
+            {
+              "url": "https://pt.wikipedia.org/wiki/Sueca_(jogo_de_cartas)",
+              "title": "Sueca (jogo de cartas)",
+              "publisher": "Wikipedia (Portuguese)",
+              "supports": "A Sueca é um jogo de cartas bastante popular em Portugal, no Brasil e em Angola."
+            },
+            {
+              "url": "https://postal.pt/nacional/alcoutim-disputou-campeonato-de-sueca/",
+              "title": "Alcoutim disputou campeonato de sueca",
+              "publisher": "Postal do Algarve (29 April 2016)",
+              "supports": "Quotes the municipality: \"o Jogo de Sueca é um jogo de cartas bastante popular em Portugal\" and it is \"normal encontrar 'partidas' de sueca por entre os locais de convívio do nosso concelho.\" The tournament drew \"38 equipas, contabilizando um total de 76 participantes.\""
+            },
+            {
+              "url": "https://www.rtp.pt/noticias/cultura/penela-recebe-maior-torneio-do-mundo-de-sueca_v507860",
+              "title": "Penela recebe maior torneio do mundo de Sueca",
+              "publisher": "RTP Notícias",
+              "supports": "Public broadcaster report headlined as the world's largest sueca tournament, in Penela, with \"largas centenas de jogadores\". No date shown on the page."
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "bisca",
+          "name": "Bisca",
+          "localName": "Bisca",
+          "why": "Bisca is the Portuguese point-trick game behind sueca, listed among the country's popular card games and named as a staple of the traditional deck.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.pagat.com/national/portugal.html",
+              "title": "Card games in Portugal",
+              "publisher": "Pagat (John McLeod)",
+              "supports": "Second under \"Popular Portuguese games include:\", as \"a related game usually played by two or six players.\""
+            },
+            {
+              "url": "https://www.pagat.com/aceten/bisca.html",
+              "title": "Bisca",
+              "publisher": "Pagat (John McLeod)",
+              "supports": "Describes bisca as \"a Portuguese point-trick game, closely related to Italian Briscola and Spanish Brisca\", in which the Seven rather than the Three ranks between the Ace and King. Variants: Bisca de Três, Bisca de Nove, Bisca de Seis, Bisca de Quatro."
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Bisca_(card_game)",
+              "title": "Bisca (card game)",
+              "publisher": "Wikipedia",
+              "supports": "\"a Portuguese version of the Italian game Bríscola\", card order A, 7, K, J, Q, 6, 5, 4, 3, 2, with the Seven called bisca, manilha or seta; \"The 4 player partnerships version, with 10 cards dealt for each player, is also known as Sueca.\""
+            },
+            {
+              "url": "https://www.timeout.pt/lisboa/pt/compras/baralhos-para-toda-a-obra-jogos-de-cartas-para-bons-e-maus-perdedores",
+              "title": "Baralhos para toda a obra: jogos de cartas para bons e maus perdedores",
+              "publisher": "Time Out Lisboa (18 January 2021)",
+              "supports": "\"Do jogo do peixinho à bisca, o baralho de cartas tradicional é, como se costuma dizer, “pau para toda a obra”.\""
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "slug": "chess",
+          "name": "Chess",
+          "localName": "Xadrez",
+          "why": "Chess has a national federation of about 4,000 registered players in more than 100 clubs, the largest organized play we found for any traditional game in Portugal.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.record.pt/opiniao/detalhe/o-xadrez-aprendeu-a-fazer-barulho",
+              "title": "O xadrez aprendeu a fazer barulho",
+              "publisher": "Record (opinion, Daniel Sá, 14 September 2026)",
+              "supports": "\"A Federação Portuguesa de Xadrez apresenta cerca de 4.000 atletas federados e mais de 100 clubes.\""
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "slug": "dominoes",
+          "name": "Dominoes",
+          "localName": "Dominó",
+          "why": "Dominó is a familiar café and community game, with regional tournaments between senior care homes and parish projects built around it.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://postal.pt/algarve/apolinario-costa-utente-da-misericordia-de-moncarapacho-vence-torneio-regional-de-domino-em-loule/",
+              "title": "Apolinário Costa, utente da Misericórdia de Moncarapacho, vence torneio regional de dominó em Loulé",
+              "publisher": "Postal do Algarve",
+              "supports": "Reports the III Torneio de Dominó Inter-Misericórdias at the Salão Municipal de Loulé, won by an 84 year old resident of the Santa Casa da Misericórdia de Moncarapacho. Seen in search result text; page not opened."
+            },
+            {
+              "url": "https://postal.pt/algarve/jogo-do-domino-com-imagens-de-ferreiras-chega-a-cerca-de-1-500-alunos/",
+              "title": "Jogo do dominó com imagens de Ferreiras chega a cerca de 1.500 alunos",
+              "publisher": "Postal do Algarve",
+              "supports": "The Junta de Freguesia de Ferreiras (Albufeira) gave a 28 piece dominó set with local images to about 1,500 students. Seen in search result text; page not opened."
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "slug": "king",
+          "name": "King",
+          "localName": "King",
+          "why": "King, a compendium trick-avoidance game for four, is third in Pagat's list of popular Portuguese card games.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://www.pagat.com/national/portugal.html",
+              "title": "Card games in Portugal",
+              "publisher": "Pagat (John McLeod)",
+              "supports": "Third under \"Popular Portuguese games include:\", described as \"a compendium game for four players, in which most of the contracts involve avoiding taking certain cards in tricks.\""
+            }
+          ]
+        }
+      ],
+      "modern": [
+        {
+          "rank": 1,
+          "slug": "monopoly",
+          "name": "Monopoly",
+          "localName": "Monopólio",
+          "why": "Monopólio is the household classic, sold in Portuguese editions built on the streets of Lisbon and Porto.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://www.e-konomista.pt/monopolio-faz-90-anos/",
+              "title": "Monopólio faz 90 anos",
+              "publisher": "e-konomista (3 September 2025)",
+              "supports": "Notes Portuguese \"versões baseadas em cidades como Lisboa e Porto\": \"Jogar a versão portuguesa é, de certa forma, passear por uma Lisboa ou Porto reinventados.\""
+            },
+            {
+              "url": "https://www.cmjornal.pt/cultura/amp/lisboa_na_edicao_mundial_do_monopoly",
+              "title": "Lisboa já tem lugar no tabuleiro do Monopólio",
+              "publisher": "Correio da Manhã (19 March 2015)",
+              "supports": "In the fan vote for the Monopoly Here & Now world edition, \"mais de 4 milhões de fãs, de 182 países diferentes, votaram nas 22 cidades\" and \"Lisboa está no 4.º lugar das preferências.\""
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "uno",
+          "name": "UNO",
+          "localName": "Uno",
+          "why": "Portuguese press names UNO first among the classic card games on sale in Portugal.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://www.timeout.pt/lisboa/pt/compras/baralhos-para-toda-a-obra-jogos-de-cartas-para-bons-e-maus-perdedores",
+              "title": "Baralhos para toda a obra: jogos de cartas para bons e maus perdedores",
+              "publisher": "Time Out Lisboa (18 January 2021)",
+              "supports": "Opens with \"Dos clássicos como o Uno, que assinala este ano meio século de história\" and calls it \"um dos jogos de cartas mais populares do mundo\"."
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "slug": "catan",
+          "name": "Catan",
+          "localName": "Catan",
+          "why": "Catan has a Portuguese edition from Devir and a national championship whose turnout surprised organizers, and it anchors Devir's Iberian sales.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://observador.pt/2016/06/17/conhece-um-jogo-chamado-catan-mark-zuckerberg-adora-o/",
+              "title": "Conhece um jogo chamado Catan? Mark Zuckerberg adora-o",
+              "publisher": "Observador (17 June 2016)",
+              "supports": "\"Distribuído no nosso país pela Devir\"; at the national championship on 5 June it was \"o número de jogadores e o número de jogos em simultâneo que realmente surpreenderam\"; the champion represents Portugal at the world championship."
+            },
+            {
+              "url": "https://es.ara.cat/economia/empresas/devir-semilla-catalana-gigante-juegos-mesa-trajo-catan_1_5265771.html",
+              "title": "Devir, la semilla catalana del gigante de los juegos de mesa que te trajo el Catan",
+              "publisher": "Ara (25 January 2025)",
+              "supports": "Catan and Carcassonne: \"Dos juegos que aún hoy generan el 30% de facturación de Devir Iberia\"; the company's games are distributed \"en España y Portugal\"."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "iso2": "RO",
+      "slug": "romania",
+      "name": "Romania",
+      "numericId": "642",
+      "focus": [
+        25,
+        45.8
+      ],
+      "zoom": 4.6,
+      "summary": "Romanian game life runs on a few household standards: a table (backgammon) board, a set of remi tiles, and a deck of cards for whist or macao. Chess has a long federation history and now hosts elite events in Bucharest, while a national table tournament filled a Bucharest sports hall in 2025. Modern box games are a smaller but growing market, led in retail by Catan, Monopoly, and family party games.",
+      "researchedOn": "2026-12-01",
+      "traditional": [
+        {
+          "rank": 1,
+          "slug": "backgammon",
+          "name": "Backgammon",
+          "localName": "Table",
+          "why": "Table is the classic Romanian board game of homes and parks, with its own federation, a national ranking, and a national open tournament capped at 512 players.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://turneulnationaldetable.ro",
+              "title": "Turneul Național de Table",
+              "publisher": "Turneul Național de Table (event organizer)",
+              "supports": "The national open table tournament at Sala Floreasca in Bucharest says \"România joacă table\"; its FAQ caps entry at \"Numărul maxim de jucători admiși este de 512\", the 2026 edition ran on 21 and 22 November 2026, and the next edition announces a \"fond de premii record în valoare de 12.300 EURO\"."
+            },
+            {
+              "url": "https://financiarul.ro/actualitate/turneul-national-de-table-bucuresti-2025-mize-mari-si-atmosfera-de-neuitat/",
+              "title": "Turneul Național de Table București 2025: mize mari și atmosferă de neuitat",
+              "publisher": "Financiarul.ro (2 October 2025)",
+              "supports": "Cites \"un recent sondaj național\" in which \"82%\" of Romanians say table is an excellent way to socialize and \"81%\" consider the game is for anyone regardless of age; expects 512 registered players at the first edition."
+            },
+            {
+              "url": "https://www.puterea.ro/?p=432502",
+              "title": "Primul mare concurs de table al anului: 24-25 ianuarie 2025, Târgu Ocna",
+              "publisher": "Puterea (8 January 2025)",
+              "supports": "The Romanian table federation (FRTB) announced the year's first major contest, organized by Clubul Sportiv Chessback, where players earn points toward the \"Clasamentul Național al României\"; the article notes that \"tablele sunt sport\"."
+            },
+            {
+              "url": "https://www.forbes.ro/?p=56222",
+              "title": "Elefant.ro: vânzările de board games s-au dublat în 2013 față de anul anterior",
+              "publisher": "Forbes România (3 March 2014)",
+              "supports": "Elefant.ro CEO Dan Vidrașcu describes the old Romanian pattern: \"Dacă în urmă cu 20-30 de ani românii se reuneau acasă pentru jocuri de cărți, table sau șah\"."
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "chess",
+          "name": "Chess",
+          "localName": "Șah",
+          "why": "Chess has the best documented organized base of any Romanian tabletop game, for years ranking third among all sports federations by registered athletes, and Bucharest now hosts a Grand Chess Tour event.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.zf.ro/business-sportiv/business-sportiv-sportul-performanta-pierdut-aproape-10-000-sportivi-22467769",
+              "title": "Business sportiv: sportul de performanță a pierdut aproape 10.000 de sportivi",
+              "publisher": "Ziarul Financiar (23 August 2024), citing the National Sports Agency and the National Institute of Statistics",
+              "supports": "Chess \"a fost câţiva ani la rând pe locul al treilea în clasamentul federaţiilor după numărul de sportivi\", but \"Şahul a numărat anul trecut doar 5.000 de sportivi legitimaţi, faţă de 19.000 în 2022.\""
+            },
+            {
+              "url": "https://www.fide.com/vincent-keymer-wins-super-chess-classic-romania-in-breakthrough-grand-chess-tour-debut/",
+              "title": "Vincent Keymer wins Super Chess Classic Romania in breakthrough Grand Chess Tour debut",
+              "publisher": "FIDE (24 May 2026)",
+              "supports": "Reports the Super Chess Classic Romania in Bucharest, a ten-player Grand Chess Tour round robin with Romanian wildcard Bogdan-Daniel Deac, described by the tour's executive director as one of chess's biggest stages."
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "slug": "romanian-whist",
+          "name": "Romanian Whist",
+          "localName": "Whist",
+          "why": "Romanian whist, an exact-bidding trick game of the Oh Hell family, is the first game named in standard references on Romanian card play.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.pagat.com/national/romania.html",
+              "title": "Card games in Romania",
+              "publisher": "Pagat.com (John McLeod)",
+              "supports": "Lists Whist first under \"Popular games include:\", describing it as \"not classic whist but a game players try to take the exact number of tricks that they bid.\""
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Romanian_whist",
+              "title": "Romanian whist",
+              "publisher": "Wikipedia",
+              "supports": "\"It is currently popular in Romania, and there it is simply called \"whist\".\""
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "slug": "ludo",
+          "name": "Ludo",
+          "localName": "Nu te supăra, frate!",
+          "why": "Nu te supăra, frate! (Don't get upset, brother), the local name of the ludo family game, is the board game Romanian press names as a childhood staple across generations.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.g4media.ro/video-cristian-panu-jucator-si-colectionar-despre-fenomenul-board-game-in-romania-de-la-nu-te-supara-frate-la-jocurile-europene-si-americane.html",
+              "title": "Cristian Panu, jucător și colecționar, despre fenomenul board game în România: de la Nu te supăra, frate la jocurile europene și americane",
+              "publisher": "G4Media (7 December 2021)",
+              "supports": "Calls board games the \"refugiul generației care a crescut cu ”Piticot” sau ”Nu te supăra, frate!”\" and estimates \"Cel mai probabil, sute de mii de români joacă măcar un joc de societate.\""
+            },
+            {
+              "url": "https://www.forbes.ro/?p=85521",
+              "title": "1,2,3, la perete stai!",
+              "publisher": "Forbes România (22 August 2018)",
+              "supports": "Lists \"Nu te supăra frate\" with Monopoly, Risc and Șah among games \"testate de întregi generaţii\"."
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "slug": "macao",
+          "name": "Macao (Crazy Eights family)",
+          "localName": "Macao",
+          "why": "Macao, the Romanian version of Crazy Eights, is the second game Pagat lists for Romania and a national TV news site calls it one of the most popular card games.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://www.pagat.com/national/romania.html",
+              "title": "Card games in Romania",
+              "publisher": "Pagat.com (John McLeod)",
+              "supports": "Lists Macau second among popular Romanian games: \"the local version of Crazy Eights, played with a 52-card pack to which two jokers may be added.\""
+            },
+            {
+              "url": "https://stirileprotv.ro/divers/cum-se-joaca-macao-regulile-unuia-dintre-cele-mai-populare-jocuri-de-carti.html",
+              "title": "Cum se joacă Macao. Regulile unuia dintre cele mai populare jocuri de cărți",
+              "publisher": "Știrile ProTV (4 January 2024)",
+              "supports": "A national broadcaster's rules guide headlined as the rules of \"unuia dintre cele mai populare jocuri de cărți\"; the article does not name a country."
+            }
+          ]
+        }
+      ],
+      "modern": [
+        {
+          "rank": 1,
+          "slug": "rummikub",
+          "name": "Rummikub",
+          "localName": "Remi (remi pe tablă)",
+          "why": "Remi, the tile rummy game sold as Rummikub, is a fixture of Romanian homes, was invented by a Romanian-born emigrant, and ranked second only to Catan in an online retailer's board game sales in 2013.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.forbes.ro/?p=56222",
+              "title": "Elefant.ro: vânzările de board games s-au dublat în 2013 față de anul anterior",
+              "publisher": "Forbes România (3 March 2014)",
+              "supports": "Elefant.ro's 2013 board game sales put Coloniștii din Catan first and \"tradiționalul joc de Rummy\" second; over 3,000 such games were sold that year."
+            },
+            {
+              "url": "https://www.pagat.com/national/romania.html",
+              "title": "Card games in Romania",
+              "publisher": "Pagat.com (John McLeod)",
+              "supports": "Notes that Tile Rummy is played in Romania with \"a set of 106 numbered wooden tiles\"."
+            },
+            {
+              "url": "https://playtech.ro/2026/povestea-evreului-roman-care-a-inventat-jocul-remi-cum-i-a-venit-ideea-lui-ephraim-herteanu/",
+              "title": "Povestea evreului român care a inventat jocul remi. Cum i-a venit ideea lui Ephraim Herțeanu",
+              "publisher": "Playtech.ro (26 January 2026)",
+              "supports": "Introduces the tile game as \"atât de îndrăgit în România și nu numai\" and tells the story of its Romanian-born inventor."
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "catan",
+          "name": "Catan",
+          "localName": "Coloniștii din Catan",
+          "why": "Catan was the best-selling board game at a major Romanian online retailer in 2013 and a Romanian publisher called it one of the most popular family games in 2020.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.forbes.ro/?p=56222",
+              "title": "Elefant.ro: vânzările de board games s-au dublat în 2013 față de anul anterior",
+              "publisher": "Forbes România (3 March 2014)",
+              "supports": "Coloniștii din Catan was elefant.ro's best-selling game for the whole of 2013, and many of the remaining chart positions were Catan extensions."
+            },
+            {
+              "url": "https://www.revistabiz.ro/pentru-unii-joaca-pentru-altii-business/",
+              "title": "Business din joacă: Cum arată piața jocurilor de societate din România",
+              "publisher": "Revista Biz (15 September 2020)",
+              "supports": "Ideal Board Games founder Adrian-Ștefan Cîrstea: \"Gama de jocuri Catan este una dintre cele mai populare în această categorie\"; the company had run out of some Catan products."
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "slug": "monopoly",
+          "name": "Monopoly",
+          "localName": "Monopoly",
+          "why": "Monopoly is the mass market box game Romanian press names across generations, and a large Romanian distributor listed it first among the most sought family games in 2020.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.revistabiz.ro/pentru-unii-joaca-pentru-altii-business/",
+              "title": "Business din joacă: Cum arată piața jocurilor de societate din România",
+              "publisher": "Revista Biz (15 September 2020)",
+              "supports": "Gameology's managing director: \"printre cele mai căutate jocuri au fost Monopoly, Cameleonul și Campionii Distracției\"."
+            },
+            {
+              "url": "https://www.forbes.ro/?p=85521",
+              "title": "1,2,3, la perete stai!",
+              "publisher": "Forbes România (22 August 2018)",
+              "supports": "Names Monopoly among games \"testate de întregi generaţii\"."
+            },
+            {
+              "url": "https://www.gandul.ro/magazin/romania-a-fost-inclusa-pe-tabla-de-joc-monopoly-here-and-now-2015-cu-un-obiectiv-14110466",
+              "title": "România a fost inclusă pe tabla de joc „Monopoly Here and Now” 2015 cu un obiectiv",
+              "publisher": "Gândul (7 April 2015)",
+              "supports": "Hasbro Romania's brand manager comments after Bucharest \"s-a situat pe locul al 21-lea\" in the global vote, earning Romania a property on the 2015 world board."
+            }
+          ]
+        }
+      ]
+    },
+    {
       "iso2": "RU",
       "slug": "russia",
       "name": "Russia",
@@ -10650,6 +11679,261 @@
               "title": "DOMA: A Card Game Testing Your Knowledge of Sudan",
               "publisher": "500 Words Magazine (Khartoum, 2018)",
               "supports": "Says that in Sudan \"card games such as UNO, Blackjack, Solitaire, Kalooki (or Conan) are more popular than board games.\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "iso2": "SE",
+      "slug": "sweden",
+      "name": "Sweden",
+      "numericId": "752",
+      "focus": [
+        16.3,
+        62.4
+      ],
+      "zoom": 3.4,
+      "summary": "Swedes play often: in a Kantar survey for Asmodee in May 2026, half of Swedes said they play board games at least once a month, and the retail institute HUI named the board game Sweden's Christmas gift of 2023. Chess is the standout organized game, built on school chess, while Fia med knuff, Alfapet and Yatzy are household classics and Chicago, kasino and whist are named as the most popular card games. No Swedish ranking of individual games was found, so most picks below rest on cultural evidence.",
+      "researchedOn": "2026-12-01",
+      "traditional": [
+        {
+          "rank": 1,
+          "slug": "chess",
+          "name": "Chess",
+          "localName": "Schack",
+          "why": "The Swedish Chess Federation had 43,500 members in 2023, mostly young players, and its school competition Schackfyran draws about 25,000 fourth graders a year.",
+          "confidence": "high",
+          "evidence": [
+            {
+              "url": "https://www.svt.se/nyheter/lokalt/dalarna/schack-allt-mer-populart-bland-skolelever-i-borlange-aldrig-varit-starkare-an-nu",
+              "title": "Schack allt mer populärt bland skolelever i Borlänge",
+              "publisher": "SVT Nyheter Dalarna (1 February 2025)",
+              "supports": "\"År 2023 hade Sveriges schackförbund 43 500 medlemmar (det är de senaste officiella siffrorna).\" \"Av dem var 88 procent under 25 år.\" School chess clubs have \"exploderat de senaste åtta åren\", per federation statistics."
+            },
+            {
+              "url": "https://www.fide.com/schackfyran-swedens-chess-in-education-initiative-bringing-thousands-of-children-together/",
+              "title": "Schackfyran: Sweden's chess-in-education initiative bringing thousands of children together",
+              "publisher": "FIDE (4 May 2026)",
+              "supports": "\"Today, around 25,000 fourth-grade students from over 1,000 classes participate annually\"; the 2026 national final in Stockholm \"brought together more than 3,000 children\"; since 1978 it \"has introduced more than half a million students to chess.\""
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "ludo",
+          "name": "Ludo",
+          "localName": "Fia med knuff",
+          "why": "Fia med knuff, Sweden's name for the ludo family race game, has been sold in Sweden for about a century and is still a favourite at youth centres.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://sv.wikipedia.org/wiki/Fia_med_knuff",
+              "title": "Fia med knuff",
+              "publisher": "Wikipedia (Swedish)",
+              "supports": "\"Spelet är en förenkling av det indiska spelet Pachisi\"; other versions are called Ludo in English and Mensch ärgere Dich nicht in German; \"I Sverige har spelet förekommit i skrift sedan 1920-talet\" and it \"har sålts i miljontal\"."
+            },
+            {
+              "url": "https://www.svt.se/nyheter/lokalt/sormland/sa-fick-fritidsgardarna-i-trosa-ungdomar-att-valja-bort-mobilen",
+              "title": "Så fick fritidsgårdarna i Trosa ungdomar att välja bort mobilen",
+              "publisher": "SVT Nyheter Sörmland (15 April 2025)",
+              "supports": "Youth centres where phones are put away: \"I stället spelas bland annat pingis, biljard och sällskapsspel\", and \"en favorit är fia med knuff\"."
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Alga_AB",
+              "title": "Alga (game publisher)",
+              "publisher": "Wikipedia",
+              "supports": "Lists \"Fia (Mensch ärgere Dich nicht)\" under the Swedish publisher Alga's traditional board games."
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "slug": "kasino",
+          "name": "Kasino (Casino)",
+          "localName": "Kasino",
+          "why": "Kasino, the Scandinavian form of the fishing game Casino, has been played in Sweden for two centuries and is named among the most popular card games there today.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://www.pagat.com/national/sweden.html",
+              "title": "Card games in Sweden",
+              "publisher": "Pagat (John McLeod, last updated 24 June 2025)",
+              "supports": "\"However I am told that the most popular games in Sweden now are Chicago, Kasino, Krypkasino, Mulle, Whist and Bismarck.\""
+            },
+            {
+              "url": "https://sv.wikipedia.org/wiki/Kasino_(kortspel)",
+              "title": "Kasino (kortspel)",
+              "publisher": "Wikipedia (Swedish)",
+              "supports": "\"I Sverige har kasino spelats sedan början av 1800-talet.\""
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "slug": "whist",
+          "name": "Whist",
+          "localName": "Whist",
+          "why": "Whist is on Pagat's list of the most popular card games in Sweden today.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://www.pagat.com/national/sweden.html",
+              "title": "Card games in Sweden",
+              "publisher": "Pagat (John McLeod, last updated 24 June 2025)",
+              "supports": "Whist is named in \"the most popular games in Sweden now are Chicago, Kasino, Krypkasino, Mulle, Whist and Bismarck.\""
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "slug": "chicago",
+          "name": "Chicago",
+          "localName": "Chicago",
+          "why": "Chicago, a Swedish trick and poker hand card game said to come from Stockholm, heads Pagat's list of Sweden's most popular card games.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://www.pagat.com/national/sweden.html",
+              "title": "Card games in Sweden",
+              "publisher": "Pagat (John McLeod, last updated 24 June 2025)",
+              "supports": "Chicago is first in \"the most popular games in Sweden now are Chicago, Kasino, Krypkasino, Mulle, Whist and Bismarck.\""
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Chicago_(card_game)",
+              "title": "Chicago (card game)",
+              "publisher": "Wikipedia",
+              "supports": "\"The game was allegedly invented in an underground poker club at Hammarbykajen, Stockholm in Sweden\" and \"is a variation of the Swedish card game, Fem-kort.\" The article calls it one of the most popular card games in Finland."
+            }
+          ]
+        }
+      ],
+      "modern": [
+        {
+          "rank": 1,
+          "slug": "alfapet",
+          "name": "Alfapet",
+          "localName": "Alfapet",
+          "why": "Alfapet was Sweden's name for Scrabble for almost four decades and survives as Alga's own word game; Swedish media still use Alfapet as the everyday name for the word game.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Alfapet",
+              "title": "Alfapet",
+              "publisher": "Wikipedia",
+              "supports": "Alga \"was granted a license by J. W. Spear & Sons to market Scrabble in Sweden\" and sold it as Alfapet for almost four decades; when the licence ended in the early 1990s, BRIO/Alga kept the name and launched a similar game with a 17x17 board and 120 tiles."
+            },
+            {
+              "url": "https://www.svt.se/nyheter/nyhetstecken/sa-blir-du-mastare-pa-wordfeud",
+              "title": "Så blir du mästare på Wordfeud",
+              "publisher": "SVT Nyhetstecken (8 February 2012)",
+              "supports": "\"Scrabble, eller Alfapet, som det heter på svenska är ett ordkunskapsspel\": the public broadcaster treats Alfapet as the everyday Swedish name for the word game."
+            },
+            {
+              "url": "https://www.svt.se/nyheter/lokalt/jamtland/dela-med-dig-vilket-bradspel-ar-roligast",
+              "title": "Dela med dig: vilket brädspel är roligast?",
+              "publisher": "SVT Nyheter Jämtland reader chat (5 June 2026)",
+              "supports": "A reader writes she is \"helt chockad över att ingen har sagt världens roligaste spel: ALFAPET\". Informal, supporting only."
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "monopoly",
+          "name": "Monopoly",
+          "localName": "Monopol",
+          "why": "Monopol has been published in Swedish since 1937 and was for decades one of the few board games every home had.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://www.worldofmonopoly.com/albert/sweden.htm",
+              "title": "Monopoly in Sweden",
+              "publisher": "World of Monopoly (collector site, citing Dan Glimne)",
+              "supports": "\"The first edition came out in April or May 1937, under licence from Parker\"; \"Alga published Monopoly from 1938 to 1983\"; \"Monopoly has since then been in Parker/Hasbro hands.\""
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Alga_AB",
+              "title": "Alga (game publisher)",
+              "publisher": "Wikipedia",
+              "supports": "Alga \"took over the publication of Monopol (Monopoly) from Åhlén & Åkerlund, another Bonnier company.\""
+            },
+            {
+              "url": "https://www.dagensps.se/weekend/noje-underhallning/9-bradspelstips-i-jul-som-absolut-inte-ar-monopol/",
+              "title": "9 brädspelstips i jul som absolut inte är Monopol",
+              "publisher": "Dagens PS (Bilbo Göransson, 7 December 2022)",
+              "supports": "\"Tiden då Diamanten, Bondespelet och Monopol var de enda alternativen är historia.\" The headline itself treats Monopol as the default Christmas board game."
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "slug": "yahtzee",
+          "name": "Yatzy (Yahtzee)",
+          "localName": "Yatzy",
+          "why": "Yatzy, the Scandinavian form of Yahtzee, is most popular in the Nordic countries, and Swedish publishers have sold their own variants since the 1980s.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Yatzy",
+              "title": "Yatzy",
+              "publisher": "Wikipedia",
+              "supports": "\"Yatzy is most popular in the Nordic countries.\" Short description: \"Dice game popular in Scandinavia\"."
+            },
+            {
+              "url": "https://sv.wikipedia.org/wiki/Yatzy",
+              "title": "Yatzy",
+              "publisher": "Wikipedia (Swedish)",
+              "supports": "\"Den amerikanska varianten av spelet heter Yahtzee. Reglerna är samma, med några få undantag.\" Alga published the variant Trippel (Trippelyatzy) in 1987."
+            },
+            {
+              "url": "https://www.svt.se/nyheter/lokalt/jamtland/dela-med-dig-vilket-bradspel-ar-roligast",
+              "title": "Dela med dig: vilket brädspel är roligast?",
+              "publisher": "SVT Nyheter Jämtland reader chat (5 June 2026)",
+              "supports": "A reader says yatzy \"har väl också sin charm\". Informal, supporting only."
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "slug": "catan",
+          "name": "Catan",
+          "localName": "Catan (Settlers från Catan)",
+          "why": "Catan is the modern hobby game most often named in Swedish coverage we found, though the evidence is informal.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://www.svt.se/nyheter/lokalt/jamtland/dela-med-dig-vilket-bradspel-ar-roligast",
+              "title": "Dela med dig: vilket brädspel är roligast?",
+              "publisher": "SVT Nyheter Jämtland reader chat (5 June 2026)",
+              "supports": "A reader: \"Settlers, catan är en klar favorit.\" Informal, supporting only."
+            },
+            {
+              "url": "https://www.inderes.se/en/releases/spelkvallen-ar-den-nya-utekvallen-sex-av-tio-svenskar-valjer-bradspel-framfor-att-ga-ut",
+              "title": "Spelkvällen är den nya utekvällen: sex av tio svenskar väljer brädspel framför att gå ut",
+              "publisher": "Asmodee press release via Inderes (4 June 2026)",
+              "supports": "Names CATAN first among examples of Asmodee's games in a release on a Kantar survey of 1,000 Swedes; the survey itself reports no results for individual games."
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "slug": "ticket-to-ride",
+          "name": "Ticket to Ride",
+          "localName": "Ticket to Ride",
+          "why": "Days of Wonder made a Nordic map edition of Ticket to Ride and first released it only in Scandinavian languages, a sign of how strong the game is in the region.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Ticket_to_Ride_(board_game)",
+              "title": "Ticket to Ride (board game)",
+              "publisher": "Wikipedia",
+              "supports": "The Nordic Countries version \"was initially released in only the Swedish, Norwegian, Danish and Finnish languages in 2007\" before a general release in 2008."
+            },
+            {
+              "url": "https://www.svt.se/nyheter/lokalt/jamtland/dela-med-dig-vilket-bradspel-ar-roligast",
+              "title": "Dela med dig: vilket brädspel är roligast?",
+              "publisher": "SVT Nyheter Jämtland reader chat (5 June 2026)",
+              "supports": "A reader: \"Ticket to ride är också roligt.\" Informal, supporting only."
             }
           ]
         }
@@ -12864,6 +14148,12 @@
       "href": "/articles/how-to-play-albastini/",
       "linkLabel": "How to play Albastini"
     },
+    "alfapet": {
+      "slug": "alfapet",
+      "name": "Alfapet",
+      "href": "/articles/how-to-play-alfapet/",
+      "linkLabel": "How to play Alfapet"
+    },
     "ayo": {
       "slug": "ayo",
       "name": "Ayo",
@@ -12881,6 +14171,12 @@
       "name": "Baloot",
       "href": "/articles/how-to-play-baloot/",
       "linkLabel": "How to play Baloot"
+    },
+    "bancopoly": {
+      "slug": "bancopoly",
+      "name": "Bancopoly",
+      "href": "/articles/how-to-play-bancopoly/",
+      "linkLabel": "How to play Bancopoly"
     },
     "bang": {
       "slug": "bang",
@@ -12923,6 +14219,18 @@
       "name": "Big Two",
       "href": "/articles/how-to-play-big-two/",
       "linkLabel": "How to play Pusoy Dos"
+    },
+    "biriba": {
+      "slug": "biriba",
+      "name": "Biriba",
+      "href": "/articles/how-to-play-biriba/",
+      "linkLabel": "How to play Biriba"
+    },
+    "bisca": {
+      "slug": "bisca",
+      "name": "Bisca",
+      "href": "/articles/how-to-play-bisca/",
+      "linkLabel": "How to play Bisca"
     },
     "blood-on-the-clocktower": {
       "slug": "blood-on-the-clocktower",
@@ -13026,6 +14334,12 @@
       "href": "/academy/chess/how-to-set-up-a-chess-board/",
       "linkLabel": "Start the chess course"
     },
+    "chicago": {
+      "slug": "chicago",
+      "name": "Chicago",
+      "href": "/articles/how-to-play-chicago/",
+      "linkLabel": "How to play Chicago"
+    },
     "chinchon": {
       "slug": "chinchon",
       "name": "Chinchón",
@@ -13079,6 +14393,12 @@
       "name": "Crokinole",
       "href": "/academy/crokinole/how-to-play-crokinole/",
       "linkLabel": "Start the crokinole course"
+    },
+    "cuarenta": {
+      "slug": "cuarenta",
+      "name": "Cuarenta",
+      "href": "/articles/how-to-play-cuarenta/",
+      "linkLabel": "How to play Cuarenta"
     },
     "daifugo": {
       "slug": "daifugo",
@@ -13278,11 +14598,23 @@
       "href": "/articles/how-to-play-kadi/",
       "linkLabel": "How to play Kadi"
     },
+    "kasino": {
+      "slug": "kasino",
+      "name": "Kasino",
+      "href": "/articles/how-to-play-kasino/",
+      "linkLabel": "How to play Kasino"
+    },
     "kharbga": {
       "slug": "kharbga",
       "name": "Kharbga",
       "href": "/articles/how-to-play-kharbga/",
       "linkLabel": "How to play Kharbga"
+    },
+    "king": {
+      "slug": "king",
+      "name": "King",
+      "href": "/articles/how-to-play-king/",
+      "linkLabel": "How to play King"
     },
     "klaverjassen": {
       "slug": "klaverjassen",
@@ -13319,6 +14651,12 @@
       "name": "Ludo",
       "href": "/articles/how-to-play-ludo/",
       "linkLabel": "How to play Ludo"
+    },
+    "macao": {
+      "slug": "macao",
+      "name": "Macao",
+      "href": "/articles/how-to-play-macao/",
+      "linkLabel": "How to play Macao"
     },
     "mafia": {
       "slug": "mafia",
@@ -13472,7 +14810,7 @@
     },
     "preferans": {
       "slug": "preferans",
-      "name": "Preferans",
+      "name": "Prefa",
       "href": "/articles/how-to-play-preferans/",
       "linkLabel": "How to play Preferans"
     },
@@ -13493,6 +14831,12 @@
       "name": "TEG",
       "href": "/articles/risk-rules/",
       "linkLabel": "How to play Risk"
+    },
+    "romanian-whist": {
+      "slug": "romanian-whist",
+      "name": "Romanian Whist",
+      "href": "/articles/how-to-play-romanian-whist/",
+      "linkLabel": "How to play Romanian whist"
     },
     "ronda": {
       "slug": "ronda",
@@ -13632,6 +14976,12 @@
       "href": "/articles/how-to-play-spar/",
       "linkLabel": "How to play Spar"
     },
+    "sueca": {
+      "slug": "sueca",
+      "name": "Sueca",
+      "href": "/articles/how-to-play-sueca/",
+      "linkLabel": "How to play Sueca"
+    },
     "sungka": {
       "slug": "sungka",
       "name": "Sungka",
@@ -13667,6 +15017,12 @@
       "name": "Thunee",
       "href": "/articles/how-to-play-thunee/",
       "linkLabel": "How to play Thunee"
+    },
+    "tichu": {
+      "slug": "tichu",
+      "name": "Tichu",
+      "href": "/articles/how-to-play-tichu/",
+      "linkLabel": "How to play Tichu"
     },
     "ticket-to-ride": {
       "slug": "ticket-to-ride",
@@ -13776,11 +15132,23 @@
       "href": "/articles/how-to-play-war/",
       "linkLabel": "How to play War"
     },
+    "whist": {
+      "slug": "whist",
+      "name": "Whist",
+      "href": "/articles/how-to-play-whist/",
+      "linkLabel": "How to play whist"
+    },
     "whot": {
       "slug": "whot",
       "name": "Whot",
       "href": "/articles/how-to-play-whot/",
       "linkLabel": "How to play Whot"
+    },
+    "xeri": {
+      "slug": "xeri",
+      "name": "Xeri",
+      "href": "/articles/how-to-play-xeri/",
+      "linkLabel": "How to play Xeri"
     },
     "xiangqi": {
       "slug": "xiangqi",
