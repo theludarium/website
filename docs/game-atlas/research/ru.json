@@ -1,0 +1,281 @@
+{
+  "iso2": "RU",
+  "country": "Russia",
+  "researchedOn": "2026-11-30",
+  "summary": "Russia's game culture rests on a few deep classics. In a 2023 Levada Center survey, card games (led by Durak, the game nearly every Russian knows), chess, and draughts were the traditional games adults played most, ahead of lotto, backgammon, and dominoes. The modern market is large and growing, put at 36.8 billion rubles in 2025, and its best sellers are mass market and party games like Monopoly, Scrabble, Jenga, and the Russian-made Imaginarium, while Mafia, invented at Moscow State University in 1986, spread from Russia to the world.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Durak",
+      "localName": "Дурак",
+      "slug": "durak",
+      "kind": "card",
+      "why": "Card games are the traditional games Russian adults play most, and Durak is the national card game, known to almost anyone who has played cards there.",
+      "evidence": [
+        {
+          "url": "https://www.levada.ru/?p=32113",
+          "title": "Games Russians Play",
+          "publisher": "Levada Center (face-to-face survey, 23 to 29 November 2023, 1,625 adults in 50 regions; chart \"Which of the following games have you been playing recently, at least occasionally?\")",
+          "supports": "Card games: 14.4% of all respondents in November 2023 (14.5% in 2013, 14.6% in 2016), the highest of any traditional game. Text: \"respondents play games on a smartphone, cards, chess and checkers.\""
+        },
+        {
+          "url": "https://www.pagat.com/national/russia.html",
+          "title": "Card games in Russia",
+          "publisher": "Pagat.com (John McLeod)",
+          "supports": "\"The national game is Durak, which is known to almost any Russian who has ever played cards\""
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Durak",
+          "title": "Durak",
+          "publisher": "Wikipedia (citing Parlett, The Penguin Book of Card Games, 2008, pp. 465 to 466)",
+          "supports": "\"It is Russia's most popular card game, having displaced [Preferans].\""
+        },
+        {
+          "url": "https://ru.wikipedia.org/wiki/Дурак_(карточная_игра)",
+          "title": "Дурак (карточная игра)",
+          "publisher": "Wikipedia (Russian)",
+          "supports": "\"Игра получила большое распространение в России и странах бывшего СССР.\" In the 20th century it became the most popular card game in the former Soviet republics, ahead of Preferans and Russian-style poker."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "The Levada survey counts card games as one group and does not name Durak; Durak's place at the head of that group rests on Pagat and Parlett. Ranked first because the card games group beats chess (12.7%)."
+    },
+    {
+      "rank": 2,
+      "name": "Chess",
+      "localName": "Шахматы",
+      "slug": "chess",
+      "kind": "board",
+      "why": "Chess is the second most played traditional game in the Levada survey, played by about one Russian adult in eight and by one man in five, and Russia has long been the world's strongest chess nation.",
+      "evidence": [
+        {
+          "url": "https://www.levada.ru/?p=32113",
+          "title": "Games Russians Play",
+          "publisher": "Levada Center (survey of 23 to 29 November 2023, 1,625 adults)",
+          "supports": "Chess: 12.7% of all respondents (9.7% in 2013, 11.2% in 2016); 20.5% of men and 6.3% of women. Text: \"Men are more likely than women say they play chess (21% and 6% respectively)\"."
+        },
+        {
+          "url": "https://www.rbc.ru/society/22/01/2018/5a65fa709a79472ac8701172",
+          "title": "Survey of the most popular sports among Russians",
+          "publisher": "RBC, reporting MAGRAM Market Research (22 January 2018; telephone survey, November 2017, n=2,871, ages 18 and over)",
+          "supports": "4% of respondents play chess and 7% watch others play."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Chess_in_Russia",
+          "title": "Chess in Russia",
+          "publisher": "Wikipedia",
+          "supports": "Says that in 2017 \"25 of the world's top 100 chess players were Russian.\""
+        }
+      ],
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "rank": 3,
+      "name": "Draughts (Russian draughts)",
+      "localName": "Шашки (русские шашки)",
+      "slug": "checkers",
+      "kind": "board",
+      "why": "One Russian adult in ten plays draughts, a share that has held steady for a decade, and Russian draughts is described as the country's traditional and most popular form.",
+      "evidence": [
+        {
+          "url": "https://www.levada.ru/?p=32113",
+          "title": "Games Russians Play",
+          "publisher": "Levada Center (survey of 23 to 29 November 2023, 1,625 adults)",
+          "supports": "Checkers: 10.2% of all respondents in November 2023 (10.4% in 2013, 10.2% in 2016); 11.8% of men and 8.8% of women."
+        },
+        {
+          "url": "https://ru.wikipedia.org/wiki/Русские_шашки",
+          "title": "Русские шашки",
+          "publisher": "Wikipedia (Russian), citing the Federation of Draughts of Russia",
+          "supports": "\"традиционный и наиболее популярный вид шашек в России\"; before the war \"в стране насчитывалось свыше 100 тысяч шашистов\"."
+        }
+      ],
+      "confidence": "high",
+      "notes": "Played on the 8x8 board with flying kings and backward captures, unlike English checkers, but uses the shared checkers slug. The survey does not split draughts by variant."
+    },
+    {
+      "rank": 4,
+      "name": "Russian lotto",
+      "localName": "Лото (русское лото)",
+      "slug": "lotto",
+      "kind": "board",
+      "why": "Lotto, the family number game played with numbered cards and wooden barrels, is played by about one adult in twelve and is the one traditional game women play more than men.",
+      "evidence": [
+        {
+          "url": "https://www.levada.ru/2024/01/24/igry-v-kotorye-igrayut-rossiyane/",
+          "title": "Игры, в которые играют россияне",
+          "publisher": "Levada Center (24 January 2024; survey of 23 to 29 November 2023, 1,625 adults)",
+          "supports": "\"женщины чаще мужчин говорят, что играют в лото (11% и 5% соответственно)\". The chart, labelled \"Bingo\" in the English version, gives 8.2% of all respondents (6.9% in 2013, 5.5% in 2016)."
+        },
+        {
+          "url": "https://ru.wikipedia.org/wiki/Лото",
+          "title": "Лото",
+          "publisher": "Wikipedia (Russian)",
+          "supports": "Equipment: \"бочонки, карточки и фишки\"; \"В России же лото появилось лишь в XVIII веке\"; \"В СССР лото было признано семейной и развивающей игрой\"."
+        }
+      ],
+      "confidence": "high",
+      "notes": "New in the second pass, replacing Preferans, which no survey measures separately. Counted as a home tabletop game, not a lottery: the Levada survey asks about lotteries as a separate item (6.8%). The English Levada chart translates лото as \"Bingo\"."
+    },
+    {
+      "rank": 5,
+      "name": "Backgammon",
+      "localName": "Нарды",
+      "slug": "backgammon",
+      "kind": "board",
+      "why": "Nardy is played by 7.6% of Russian adults and by more than one man in ten, and it is especially popular in the North Caucasus republics.",
+      "evidence": [
+        {
+          "url": "https://www.levada.ru/?p=32113",
+          "title": "Games Russians Play",
+          "publisher": "Levada Center (survey of 23 to 29 November 2023, 1,625 adults)",
+          "supports": "Backgammon: 7.6% of all respondents (7.0% in 2013, 6.7% in 2016); 10.8% of men and 5.1% of women. Text: \"backgammon (13% and 3%)\" for men and women."
+        },
+        {
+          "url": "https://ru.wikipedia.org/wiki/Нарды",
+          "title": "Нарды",
+          "publisher": "Wikipedia (Russian)",
+          "supports": "\"Нарды популярны в России (особенно в республиках Северного Кавказа).\" Notes a monument in Vladikavkaz to two townspeople playing nardy."
+        }
+      ],
+      "confidence": "high",
+      "notes": "The Levada text and chart give slightly different male and female shares for backgammon (13% and 3% against 10.8% and 5.1%); the all-respondent figure is from the chart. Dominoes is next at 6.2% (7.8% in 2013). Preferans, dropped from this list, is part of the card games group and is \"popular\" among serious players per Pagat."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "Monopoly",
+      "localName": "Монополия",
+      "slug": "monopoly",
+      "kind": "board",
+      "why": "Monopoly is the game Levada names as its example of modern table games in its surveys of what Russians play, it is a long-time top seller on Ozon, and it has been a household name since the late 1980s.",
+      "evidence": [
+        {
+          "url": "https://www.levada.ru/?p=32113",
+          "title": "Games Russians Play",
+          "publisher": "Levada Center (survey of 23 to 29 November 2023, 1,625 adults)",
+          "supports": "\"Other table games (e.g. Monopoly, Scrabble, etc.)\": 8.1% of all respondents in November 2023, up from 3.6% in 2013 and 3.5% in 2016."
+        },
+        {
+          "url": "https://www.bfm.ru/news/222868",
+          "title": "BFM.ru news item on a Levada Center games survey (headline not captured)",
+          "publisher": "BFM.ru (20 July 2013, reporting the Levada Center)",
+          "supports": "Says that \"казалось бы, популярные настольные игры\", Monopoly and Scrabble (\"монополию и скрэбл\"), are played by \"всего 4%\"."
+        },
+        {
+          "url": "https://oborot.ru/news/samye-prodavaemye-tovary-na-ozon-opublikovany-dannye-po-nastolnym-igram-i133181.html",
+          "title": "Самые продаваемые товары на Ozon: опубликованы данные по настольным играм",
+          "publisher": "Oborot.ru (5 April 2021, reporting Ozon)",
+          "supports": "Ozon's best-selling board games by \"количества проданных единиц на основе данных с 2003 года\": Монополия is number 6 of 9."
+        },
+        {
+          "url": "https://ru.wikipedia.org/wiki/Монополия_(игра)",
+          "title": "Монополия (игра)",
+          "publisher": "Wikipedia (Russian)",
+          "supports": "On 17 September 1988 Petropan began selling a localized Monopoly analogue, \"Менеджер\", which \"имел очень большой успех\"; \"В 2010 году вышла «Монополия Россия» с 22 российскими городами.\""
+        }
+      ],
+      "confidence": "medium",
+      "notes": "The surveys give one figure for Monopoly and Scrabble together (and other table games in 2023), so Monopoly's own share is unknown. Ranked first over the Ozon leaders because it is the survey's named example."
+    },
+    {
+      "rank": 2,
+      "name": "Scrabble",
+      "localName": "Скрэббл (Эрудит)",
+      "slug": "scrabble",
+      "kind": "tile",
+      "why": "Scrabble is the other game Levada names in its table games question and is number 3 in Ozon's all-time board game sales.",
+      "evidence": [
+        {
+          "url": "https://www.levada.ru/?p=32113",
+          "title": "Games Russians Play",
+          "publisher": "Levada Center (survey of 23 to 29 November 2023, 1,625 adults)",
+          "supports": "\"Other table games (e.g. Monopoly, Scrabble, etc.)\": 8.1% of all respondents in November 2023."
+        },
+        {
+          "url": "https://www.bfm.ru/news/222868",
+          "title": "BFM.ru news item on a Levada Center games survey (headline not captured)",
+          "publisher": "BFM.ru (20 July 2013, reporting the Levada Center)",
+          "supports": "Monopoly and Scrabble (\"монополию и скрэбл\") are played by \"всего 4%\"."
+        },
+        {
+          "url": "https://oborot.ru/news/samye-prodavaemye-tovary-na-ozon-opublikovany-dannye-po-nastolnym-igram-i133181.html",
+          "title": "Самые продаваемые товары на Ozon: опубликованы данные по настольным играм",
+          "publisher": "Oborot.ru (5 April 2021, reporting Ozon)",
+          "supports": "Скрэббл is number 3 of Ozon's best-selling board games by units sold since 2003."
+        },
+        {
+          "url": "https://ru.wikipedia.org/wiki/Скрэббл",
+          "title": "Скрэббл",
+          "publisher": "Wikipedia (Russian)",
+          "supports": "\"В русскоязычной среде известна также под названиями «Эрудит» или «Словодел».\" First described in Russian in Nauka i Zhizn (1968, No. 7) as \"Крестословица\"."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Erudit is a Russian-language version with 131 tiles, sold under its own name; both are counted here as Scrabble. New in the second pass."
+    },
+    {
+      "rank": 3,
+      "name": "Jenga",
+      "localName": "Дженга",
+      "slug": "jenga",
+      "kind": "dexterity",
+      "why": "Jenga is number 1 in Ozon's ranking of best-selling board games by units sold since 2003.",
+      "evidence": [
+        {
+          "url": "https://oborot.ru/news/samye-prodavaemye-tovary-na-ozon-opublikovany-dannye-po-nastolnym-igram-i133181.html",
+          "title": "Самые продаваемые товары на Ozon: опубликованы данные по настольным играм",
+          "publisher": "Oborot.ru (5 April 2021, reporting Ozon)",
+          "supports": "\"Дженга\" is number 1 of 9 in Ozon's best-selling board games, ranked by units sold since 2003."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Sales data, but from one marketplace and one source, and five years old. New in the second pass."
+    },
+    {
+      "rank": 4,
+      "name": "Imaginarium",
+      "localName": "Имаджинариум",
+      "slug": "imaginarium",
+      "kind": "card",
+      "why": "Imaginarium, a Russian-made association card game in the style of Dixit, is number 2 in Ozon's all-time board game sales.",
+      "evidence": [
+        {
+          "url": "https://oborot.ru/news/samye-prodavaemye-tovary-na-ozon-opublikovany-dannye-po-nastolnym-igram-i133181.html",
+          "title": "Самые продаваемые товары на Ozon: опубликованы данные по настольным играм",
+          "publisher": "Oborot.ru (5 April 2021, reporting Ozon)",
+          "supports": "\"Имаджинариум\" is number 2 of 9 in Ozon's best-selling board games, ranked by units sold since 2003."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Only one source; we could not open a page on its publisher or history. New in the second pass."
+    },
+    {
+      "rank": 5,
+      "name": "Mafia",
+      "localName": "Мафия",
+      "slug": "mafia",
+      "kind": "party",
+      "why": "Mafia was invented in the USSR in 1986 by Moscow State University student Dmitry Davidoff, became a Russian institution with clubs and TV versions, and its boxed editions are among Ozon's all-time best sellers.",
+      "evidence": [
+        {
+          "url": "https://ru.wikipedia.org/wiki/Мафия_(игра)",
+          "title": "Мафия (игра)",
+          "publisher": "Wikipedia (Russian)",
+          "supports": "\"Игра создана в СССР весной 1986 года студентом факультета психологии МГУ\"; describes clubs from 1998, Russian TV versions (\"Против мафии\" 2004, \"MAFIA\" on Muz-TV 2009), Russia's entry into the FIIM international rating on 19 April 2013, and new Russian federations from 2021."
+        },
+        {
+          "url": "https://oborot.ru/news/samye-prodavaemye-tovary-na-ozon-opublikovany-dannye-po-nastolnym-igram-i133181.html",
+          "title": "Самые продаваемые товары на Ozon: опубликованы данные по настольным играм",
+          "publisher": "Oborot.ru (5 April 2021, reporting Ozon)",
+          "supports": "\"Мафия\" is number 7 of 9 in Ozon's best-selling board games by units sold since 2003."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Edge case. Mafia has a credited designer, so it goes in modern, but it is often played with no published set and many versions exist. Shares the mafia slug with Werewolf."
+    }
+  ],
+  "openQuestions": "Second pass (2026-11-30): the Levada Center's 2023 survey now anchors the traditional list, but it groups all card games together, so Durak's lead over Preferans rests on cultural sources. VCIOM has published reviews on intellectual games and chess (\"Интеллект играющий\", \"Что наша жизнь? Игра!\", \"Россияне и шахматы: ход конём?\") but wciom.ru refused automated access, so their figures are not used. Levada's single \"other table games\" item hides how Monopoly, Scrabble, and newer titles compare. The modern list leans on one Ozon all-time ranking (2021), which puts Jenga 1, Imaginarium 2, Scrabble 3, Who Am I? 4, Evolution 5, Monopoly 6, Mafia 7, UNO 8, and Ekivoki 9. Dropped from the first pass: Catan, UNO, and Ticket to Ride, which rest on hobby chain lists (Mosigra hits: Ticket to Ride: Europe 4, UNO 14, Munchkin 17; T-Zh's 2023 bestseller ranking from Hobby Games, Mosigra and GaGa.ru, which merges UNO with the Russian Svintus). No Mosigra or Hobby World statement with copy counts, no FOM survey, and no current Wildberries or Ozon title ranking was found before the web search budget ran out. Market size: 36.8 billion rubles in 2025, about 70% bought on marketplaces (New Retail, 10 November 2026, citing the Russian Chamber of Commerce and Industry's e-commerce council)."
+}

@@ -1,0 +1,281 @@
+{
+  "iso2": "IT",
+  "country": "Italy",
+  "researchedOn": "2026-11-30",
+  "summary": "Italy's table games are, first of all, card games played with regional 40 card decks: briscola, scopa and tressette are the classic trio, and burraco has spread to every corner of the country since the 1980s. Chess is booming, with a record federation and millions of regular players. In a 2025 YouGov poll Italians named Monopoly, UNO and RisiKo!, Italy's own take on Risk, as their favourite board games, while Pokémon cards drove the toy market's growth.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Briscola",
+      "localName": "Briscola",
+      "slug": "briscola",
+      "kind": "card",
+      "why": "Briscola is described as one of the most widely played card games in Italy and one of its three national card games.",
+      "evidence": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Briscola",
+          "title": "Briscola",
+          "publisher": "Wikipedia (Italian)",
+          "supports": "La briscola è uno dei più diffusi giochi di carte in Italia, che ha dato origine a numerose varianti (footnoted to Parlett 1990)."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Scopa",
+          "title": "Scopa",
+          "publisher": "Wikipedia (English)",
+          "supports": "Scopa is one of the three major national card games in Italy, alongside Briscola and Tresette (citing Parlett, Oxford Dictionary of Card Games, 1992)."
+        },
+        {
+          "url": "https://pagat.com/national/italy.html",
+          "title": "Card games in Italy",
+          "publisher": "Pagat",
+          "supports": "Lists Briscola and Briscola Chiamata among the popular games played with Italian 40 card packs."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "No survey found. Briscola and scopa could swap places; the order is a judgment call."
+    },
+    {
+      "rank": 2,
+      "name": "Scopa",
+      "localName": "Scopa",
+      "slug": "scopa",
+      "kind": "card",
+      "why": "Scopa is a popular Italian card game, played across the whole country since at least the 1700s and counted among the three national card games.",
+      "evidence": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Scopa_(gioco)",
+          "title": "Scopa (gioco)",
+          "publisher": "Wikipedia (Italian)",
+          "supports": "La scopa è un popolare gioco di carte italiano; risulta già diffusa in tutt'Italia nel XVIII secolo (citing Angiolino e Sidoti 2010)."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Scopa",
+          "title": "Scopa",
+          "publisher": "Wikipedia (English)",
+          "supports": "One of the three major national card games in Italy, alongside Briscola and Tresette."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Includes scopone, the four player partnership form."
+    },
+    {
+      "rank": 3,
+      "name": "Chess",
+      "localName": "Scacchi",
+      "slug": "chess",
+      "kind": "board",
+      "why": "A 2026 federation poll found about 15 million Italians have played chess and 3.6 million play several times a week, and federation membership hit a record in 2025.",
+      "evidence": [
+        {
+          "url": "https://tg24.sky.it/sport/2026/03/17/federazione-scacchi-campagna",
+          "title": "Federscacchi, il sondaggio: circa 15 milioni di italiani hanno giocato a scacchi",
+          "publisher": "Sky TG24 (reporting a Winpoll survey for the Federazione Scacchistica Italiana)",
+          "supports": "17 March 2026: 'circa 15 milioni di italiani dichiarano di aver giocato a scacchi' and '3,6 milioni li praticano più volte a settimana.'"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Federazione_Scacchistica_Italiana",
+          "title": "Federazione Scacchistica Italiana",
+          "publisher": "Wikipedia (Italian)",
+          "supports": "Nel 2025 gli iscritti hanno raggiunto quota 23.880, record storico."
+        }
+      ],
+      "confidence": "high",
+      "notes": "Moved up from 4: chess is the only traditional game in Italy with both survey and federation figures. The poll was commissioned by the federation, and its sample size and dates were not given in the report."
+    },
+    {
+      "rank": 4,
+      "name": "Burraco",
+      "localName": "Burraco",
+      "slug": "burraco",
+      "kind": "card",
+      "why": "Burraco spread from southern Italy across the whole country from the mid 1980s; its main federation reports nearly 16,000 members, and it tops a 2026 study of online interest in card games.",
+      "evidence": [
+        {
+          "url": "https://pagat.com/national/italy.html",
+          "title": "Card games in Italy",
+          "publisher": "Pagat",
+          "supports": "Since the late 20th century a two deck canasta-based game Burraco 'has become extremely popular.'"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Burraco",
+          "title": "Burraco",
+          "publisher": "Wikipedia (Italian)",
+          "supports": "Appeared in southern Italy in the mid 1980s and poco alla volta inizia a diffondersi su larga scala nel resto del paese (citing F.I.Bur. and Il Sole 24 Ore, 19 August 2018); F.I.Bur., founded 1994, resta la più diffusa e influente of several federations."
+        },
+        {
+          "url": "https://apps.apple.com/mx/app/fibur/id1088234696",
+          "title": "FIBUR (app description)",
+          "publisher": "Federazione Italiana Burraco",
+          "supports": "'F.I.BUR. - Federazione Italiana Burraco -con circa 160 affiliate e quasi 16000 tesserati.'"
+        },
+        {
+          "url": "https://www.balarm.it/news/i-giochi-piu-popolari-in-sicilia-sotto-l-ombrellone-in-vetta-due-intramontabili-168335",
+          "title": "I giochi più popolari in Sicilia sotto l'ombrellone",
+          "publisher": "Balarm (reporting a BonusFinder study of Ahrefs and Google Trends data)",
+          "supports": "23 July 2026, combined online interest score for card games: 'Il burraco sale così al primo posto con 9,1 su 10,' ahead of scala 40 (6.7), briscola (5.6), scopa (3.2) and tressette (1.4). Supporting evidence only."
+        }
+      ],
+      "confidence": "high",
+      "notes": "Traditional: a rummy family game from South America with no owner or credited designer. The F.I.Bur. membership figure comes from the federation's own undated app listing, and other burraco federations exist, so total organized players may be higher. The search study is from a gambling comparison site and only supports, never ranks."
+    },
+    {
+      "rank": 5,
+      "name": "Tressette",
+      "localName": "Tressette",
+      "slug": "tressette",
+      "kind": "card",
+      "why": "Tressette is the third of Italy's classic national card games and is played mainly in Italy.",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Scopa",
+          "title": "Scopa",
+          "publisher": "Wikipedia (English)",
+          "supports": "Names Tresette, with Scopa and Briscola, as one of the three major national card games in Italy."
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Tressette",
+          "title": "Tressette",
+          "publisher": "Wikipedia (Italian)",
+          "supports": "Il tressette è giocato principalmente in Italia."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Scala 40 is the main rival for this spot: the BonusFinder study reported by Balarm says 'la scala 40 è il gioco più cercato in Italia con 30.000 ricerche mensili,' but search data alone cannot place a game. Dama (Italian draughts), sette e mezzo and poker are also plausible."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "Monopoly",
+      "localName": "Monopoli / Monopoly",
+      "slug": "monopoly",
+      "kind": "board",
+      "why": "Italians named Monopoly their favourite board game by a wide margin in a 2025 YouGov poll, and it is Italy's most searched board game.",
+      "evidence": [
+        {
+          "url": "https://yougov.com/it-it/articoli/51764-lintramontabile-fascino-dei-giochi-tendenze-e-preferenze-degli-italiani",
+          "title": "L'intramontabile fascino dei giochi: tendenze e preferenze degli italiani",
+          "publisher": "YouGov Italia",
+          "supports": "10 March 2025, CAWI survey of 1,011 adults in Italy, 17 to 18 February 2025: 'Il gioco di società preferito dal campione degli italiani intervistati è Monopoli (54%),' followed by Uno (36%) and Risiko (35%)."
+        },
+        {
+          "url": "https://lepetitjournal.com/expat-mag/societe/monopoly-uno-scrabble-epingle-jeu-europe-411753",
+          "title": "Monopoly, Uno ou Scrabble... Mais qui tire son épingle du jeu dans le monde ?",
+          "publisher": "Le Petit Journal",
+          "supports": "May 2025, citing a Solitaire.net study of Google searches in 36 European countries: le Monopoly arrive en tête dans 15 pays, dont l'Italie."
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Monopoly",
+          "title": "Monopoly",
+          "publisher": "Wikipedia (Italian)",
+          "supports": "The Italian edition was launched in Milan in 1936, demonstrated house to house and at La Rinascente, where una folla nutrita di persone came to learn it."
+        }
+      ],
+      "confidence": "high",
+      "notes": "Raised from low: the YouGov poll is a national survey. It asks about favourite board games, not about how many people play, and does not cover traditional card games."
+    },
+    {
+      "rank": 2,
+      "name": "UNO",
+      "localName": "UNO",
+      "slug": "uno",
+      "kind": "card",
+      "why": "UNO was Italians' second favourite game in a 2025 YouGov poll, named by 36%.",
+      "evidence": [
+        {
+          "url": "https://yougov.com/it-it/articoli/51764-lintramontabile-fascino-dei-giochi-tendenze-e-preferenze-degli-italiani",
+          "title": "L'intramontabile fascino dei giochi: tendenze e preferenze degli italiani",
+          "publisher": "YouGov Italia",
+          "supports": "10 March 2025, survey of 1,011 adults: after Monopoli (54%), 'Uno (36%)' and 'Risiko (35%)' follow in second and third place."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "New to the list (replaces Cluedo). One strong survey source; no Italian sales figure was found, so it stays medium. UNO and RisiKo! are one point apart, so their order is close to a tie."
+    },
+    {
+      "rank": 3,
+      "name": "RisiKo!",
+      "localName": "RisiKo!",
+      "slug": "risk",
+      "kind": "board",
+      "why": "RisiKo!, Italy's own edition of Risk, was Italians' third favourite game in a 2025 YouGov poll and is described as the most widespread war and geopolitics game in Italy, with an official tournament circuit.",
+      "evidence": [
+        {
+          "url": "https://yougov.com/it-it/articoli/51764-lintramontabile-fascino-dei-giochi-tendenze-e-preferenze-degli-italiani",
+          "title": "L'intramontabile fascino dei giochi: tendenze e preferenze degli italiani",
+          "publisher": "YouGov Italia",
+          "supports": "10 March 2025, survey of 1,011 adults: favourite board games are Monopoli (54%), Uno (36%) and 'Risiko (35%)'."
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Gioco_da_tavolo",
+          "title": "Gioco da tavolo",
+          "publisher": "Wikipedia (Italian)",
+          "supports": "RisiKo!, il più diffuso in Italia fra le molte migliaia di giochi che simulano la guerra e la geopolitica."
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/RisiKo!",
+          "title": "RisiKo!",
+          "publisher": "Wikipedia (Italian)",
+          "supports": "The RisiKo! Challenge edition viene utilizzata per disputare i tornei ufficiali del gioco."
+        }
+      ],
+      "confidence": "high",
+      "notes": "Uses the shared slug `risk`. RisiKo! is the Italian edition with its own rules: the defender may roll three dice. Raised from low on the YouGov survey."
+    },
+    {
+      "rank": 4,
+      "name": "Pokémon Trading Card Game",
+      "localName": "Carte Pokémon",
+      "slug": "pokemon-tcg",
+      "kind": "card",
+      "why": "Pokémon was one of the top gaining toy properties in Italy in 2025, when strategic trading card games led the market's growth.",
+      "evidence": [
+        {
+          "url": "https://www.assogiocattoli.eu/wp-content/uploads/2026/01/CS_MERCATODELGIOCATTOLOATRAINARELARIPRESACOLLEZIONISMOELICENZE_OK.pdf",
+          "title": "Mercato del giocattolo e della prima infanzia: collezionabili e licenze trainano la ripresa",
+          "publisher": "Assogiocattoli (Circana data)",
+          "supports": "January 2026: Italy's toy market grew 6% in value in 2025, led by categories including strategic trade card games; collectibles grew 37%; Pokémon, Formula 1 e Lilo & Stitch hanno registrato i guadagni più elevati; giochi da tavolo si confermano centrali nelle serate degli italiani."
+        },
+        {
+          "url": "https://www.assogiocattoli.eu/wp-content/uploads/2024/01/CS_ASSOGIOCATTOLI_DATI2023.pdf",
+          "title": "Giochi da tavolo, puzzle e peluche: ecco i protagonisti del mercato",
+          "publisher": "Assogiocattoli (Circana Toys Retail Tracking Service, Italy 2023)",
+          "supports": "January 2024: Pokémon raggiunge il podio of toy properties in 2023; board games and puzzles had the best revenue growth, grazie alle carte da gioco collezionabili."
+        },
+        {
+          "url": "https://www.circana.com/post/circana-announces-its-annual-global-toy-industry-performance-award-winners-2",
+          "title": "Circana Announces its Annual Global Toy Industry Performance Award Winners",
+          "publisher": "Circana",
+          "supports": "28 January 2026, Europe-wide (Circana lists no separate Italy award; Italy is among its tracked markets): Top Gaining Toy Property in Games and Puzzles, 'Pokémon, The Pokémon Company'; 'Source: Circana, Retail Tracking Service, Value Sales, January-December 2025.'"
+        }
+      ],
+      "confidence": "high",
+      "notes": "Sales data measures spend, not the number of players. It sits below the three YouGov leaders because that poll, the only Italian measure of what people prefer, did not name it."
+    },
+    {
+      "rank": 5,
+      "name": "Scarabeo",
+      "localName": "Scarabeo",
+      "slug": "scarabeo",
+      "kind": "board",
+      "why": "Scarabeo, the Italian word game in the Scrabble family, is the favourite game of Italians aged 55 and over in a 2025 YouGov poll and has been sold in Italy since the 1950s.",
+      "evidence": [
+        {
+          "url": "https://yougov.com/it-it/articoli/51764-lintramontabile-fascino-dei-giochi-tendenze-e-preferenze-degli-italiani",
+          "title": "L'intramontabile fascino dei giochi: tendenze e preferenze degli italiani",
+          "publisher": "YouGov Italia",
+          "supports": "10 March 2025: 'Il gioco preferito dai 55+ è Scarabeo' (no percentage given)."
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Scarabeo_(gioco)",
+          "title": "Scarabeo (gioco)",
+          "publisher": "Wikipedia (Italian)",
+          "supports": "Scarabeo è una variante italiana del più famoso gioco da tavolo Scrabble, pubblicato nel 1954 da Aldo Pasetti; later transferred to Editrice Giochi, which owns the trademark."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Raised from low: the survey names it the top game for one large age group, though without a national percentage. Close alternatives from the same poll: Cluedo (stands out among younger players), Taboo (34% in central Italy), and Trivial Pursuit (33% on the islands)."
+    }
+  ],
+  "openQuestions": "Second pass (2026-11-30) found a YouGov Italia poll (February 2025, 1,011 adults) that settles the top three modern games, but it covers board games only, gives percentages for just the top three, and does not ask about traditional card games. Still open: no survey ranks briscola, scopa, tressette, burraco or scala 40, so briscola versus scopa for first place is unsettled. A 2024 Google Trends piece from a gambling site (casinos.com) puts scopa ahead in every region, while the 2026 BonusFinder study puts briscola ahead of scopa on its combined score, and neither counts as primary evidence. No current FIGB (bridge) membership total was found. Circana's public Italian data names categories and properties (Pokémon) but no individual best selling board game titles. Whether chess (survey and federation data) should outrank burraco (federation data) depends on figures we do not have for casual burraco play. The search budget ran out before every lead could be followed."
+}

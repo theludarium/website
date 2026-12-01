@@ -1,0 +1,293 @@
+{
+  "iso2": "JP",
+  "country": "Japan",
+  "researchedOn": "2026-11-30",
+  "summary": "Japan has the best national data of any country here: the Japan Productivity Center's annual Leisure White Paper measures how many people play shogi, Go, mahjong, and card games every year. Card games with a standard deck reach the most people, shogi and mahjong are close rivals, and Go has a smaller but deep following. On the modern side, UNO and the Japanese edition of The Game of Life lead family play, while Japan is also the world's busiest trading card market, led by the Pokemon Trading Card Game.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Daifugo (Rich Man, Poor Man; also called President)",
+      "localName": "大富豪 / 大貧民",
+      "slug": "daifugo",
+      "kind": "card",
+      "why": "The best known card game for teens and adults in Japan, ranked first or second in every favorite card game survey found, and played inside the card game category that the Leisure White Paper shows reaches far more people than shogi or mahjong.",
+      "evidence": [
+        {
+          "url": "https://news.allabout.co.jp/articles/o/31828/",
+          "title": "好きな「トランプ遊び」ランキング! 3位「七並べ」、2位「大富豪・大貧民」、1位はおなじみの?",
+          "publisher": "All About News (LINE Research survey)",
+          "supports": "LINE Research survey of 5,252 people aged 15 to 59 across Japan, August 6 to 10, 2021: 大富豪・大貧民 ranked 2nd among favorite card games, behind Babanuki."
+        },
+        {
+          "url": "https://news.mynavi.jp/article/20140401-a189/",
+          "title": "【男性編】好きなトランプゲームランキング - 1位はローカルルールがある…",
+          "publisher": "Mynavi News",
+          "supports": "Survey of 348 male members, February 2014: Daifugo (Daihinmin) ranked 1st as favorite card game at 40.2%, ahead of Babanuki at 21.6%."
+        },
+        {
+          "url": "https://news.mynavi.jp/article/20140401-a253/",
+          "title": "【女性編】好きなトランプゲームランキング - 1位はドキドキするあのゲーム",
+          "publisher": "Mynavi News",
+          "supports": "Survey of 400 female members, February 2014: Daifugo ranked 2nd at 28.0%, behind Babanuki at 34.5%."
+        },
+        {
+          "url": "https://cdn.kyodonewsprwire.jp/prwfile/release/M106914/202607142536/_prw_PA1fl_6Sq4p8GI.pdf",
+          "title": "レジャー白書2026 (速報版)",
+          "publisher": "Japan Productivity Center (日本生産性本部 余暇創研)",
+          "supports": "2025 participation rate for 「トランプ、オセロ、カルタ、花札など」 was 15.9%, against 4.2% for shogi, 4.3% for mahjong, and 1.0% for Go. The category is not broken down by game."
+        }
+      ],
+      "confidence": "high",
+      "notes": "Played with a standard 52-card deck plus jokers, with many house rules. The Leisure White Paper only measures card games as a group (together with Othello, karuta, and hanafuda), so the rank among individual card games comes from favorite-game surveys, not participation counts."
+    },
+    {
+      "rank": 2,
+      "name": "Babanuki (Old Maid)",
+      "localName": "ババ抜き",
+      "slug": "old-maid",
+      "kind": "card",
+      "why": "The first card game most Japanese children learn, and the top or second choice in national favorite card game surveys.",
+      "evidence": [
+        {
+          "url": "https://news.allabout.co.jp/articles/o/31828/",
+          "title": "好きな「トランプ遊び」ランキング! 3位「七並べ」、2位「大富豪・大貧民」、1位はおなじみの?",
+          "publisher": "All About News (LINE Research survey)",
+          "supports": "LINE Research survey of 5,252 people, August 2021: the 1st place favorite card game was ババ抜き/ジジ抜き, with Daifugo 2nd and Sevens 3rd."
+        },
+        {
+          "url": "https://news.mynavi.jp/article/20140401-a253/",
+          "title": "【女性編】好きなトランプゲームランキング - 1位はドキドキするあのゲーム",
+          "publisher": "Mynavi News",
+          "supports": "Survey of 400 female members, February 2014: Babanuki 1st at 34.5%."
+        },
+        {
+          "url": "https://news.mynavi.jp/article/20140401-a189/",
+          "title": "【男性編】好きなトランプゲームランキング - 1位はローカルルールがある…",
+          "publisher": "Mynavi News",
+          "supports": "Survey of 348 male members, February 2014: Babanuki 2nd at 21.6%."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "The All About article returned an error when opened, so the LINE Research first place comes from search result text and the article's headline (which confirms Daifugo 2nd and Sevens 3rd). The Mynavi surveys are older and drawn from site members. Babanuki and Daifugo could reasonably swap places."
+    },
+    {
+      "rank": 3,
+      "name": "Mahjong (Japanese riichi mahjong)",
+      "localName": "麻雀",
+      "slug": "mahjong",
+      "kind": "tile",
+      "why": "The Leisure White Paper puts mahjong participation level with shogi, and offline gamers name it alongside card games as what they play most.",
+      "evidence": [
+        {
+          "url": "https://cdn.kyodonewsprwire.jp/prwfile/release/M106914/202607142536/_prw_PA1fl_6Sq4p8GI.pdf",
+          "title": "レジャー白書2026 (速報版)",
+          "publisher": "Japan Productivity Center (日本生産性本部 余暇創研)",
+          "supports": "2025 participation rate for 麻雀 was 4.3%, with 18.6 average plays a year."
+        },
+        {
+          "url": "https://www.cross-m.co.jp/report/20220804game",
+          "title": "ゲームに関する調査（2022年）オフラインゲーム編",
+          "publisher": "Cross Marketing",
+          "supports": "Survey of 500 people aged 15 to 69 who play offline games at least monthly, July 2022: playing cards (トランプ) and mahjong were the most played titles, followed by Othello, UNO, solitaire, Jinsei Game, and shogi."
+        }
+      ],
+      "confidence": "high",
+      "notes": "Ranked just above shogi because its 2025 participation rate (4.3%) edges shogi's (4.2%) and the Cross Marketing survey places it higher. The two are effectively tied."
+    },
+    {
+      "rank": 4,
+      "name": "Shogi (Japanese chess)",
+      "localName": "将棋",
+      "slug": "shogi",
+      "kind": "board",
+      "why": "Japan's national board game, played by millions each year according to the Leisure White Paper, with a strong professional scene that drives national news.",
+      "evidence": [
+        {
+          "url": "https://cdn.kyodonewsprwire.jp/prwfile/release/M106914/202607142536/_prw_PA1fl_6Sq4p8GI.pdf",
+          "title": "レジャー白書2026 (速報版)",
+          "publisher": "Japan Productivity Center (日本生産性本部 余暇創研)",
+          "supports": "2025 participation rate for 将棋 was 4.2%, with a wish-to-play rate of 5.1%."
+        },
+        {
+          "url": "https://www.j-cast.com/2015/10/22248656.html?p=all",
+          "title": "「週刊将棋」休刊でわかった将棋界の危機 「参加人口」激減、棋士収入も大幅ダウン",
+          "publisher": "J-CAST News",
+          "supports": "Citing the Leisure White Paper: the shogi participation population aged 15 and over fell from 1270万人 in 2009 to 670万人 in 2013."
+        }
+      ],
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "rank": 5,
+      "name": "Go",
+      "localName": "囲碁",
+      "slug": "go",
+      "kind": "board",
+      "why": "Long established in Japan with a professional system and national association, but the Leisure White Paper shows a much smaller player base than shogi or mahjong.",
+      "evidence": [
+        {
+          "url": "https://cdn.kyodonewsprwire.jp/prwfile/release/M106914/202607142536/_prw_PA1fl_6Sq4p8GI.pdf",
+          "title": "レジャー白書2026 (速報版)",
+          "publisher": "Japan Productivity Center (日本生産性本部 余暇創研)",
+          "supports": "2025 participation rate for 囲碁 was 1.0%."
+        },
+        {
+          "url": "https://bunshun.jp/articles/-/55250?page=4",
+          "title": "「ヒカルの碁ネタは必修です」「みんなに心の中を読まれてる」上野愛咲美女流棋聖・梨紗初段が笑って話す“棋士あるある”と恋愛観",
+          "publisher": "Bunshun Online (文春オンライン)",
+          "supports": "\"囲碁人口は180万人（「レジャー白書2021」より）と減少傾向なようです。\""
+        }
+      ],
+      "confidence": "high",
+      "notes": "Hanafuda games (Koi-Koi) and karuta are also widely known but have no separate participation data; Go has hard numbers, so it takes the fifth spot."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "UNO",
+      "localName": "UNO（ウノ）",
+      "slug": "uno",
+      "kind": "card",
+      "why": "Ranked the favorite card or board game in Japan's largest recent survey, ahead of playing cards and The Game of Life.",
+      "evidence": [
+        {
+          "url": "https://news.allabout.co.jp/articles/o/31829/",
+          "title": "好きな「カードゲーム/ボードゲーム」ランキング! 3位「人生ゲーム」、2位「トランプ」、1位は?",
+          "publisher": "All About News (LINE Research survey)",
+          "supports": "LINE Research survey of 5,252 people aged 15 to 59, August 6 to 10, 2021: UNO ranked 1st at 58.4%, トランプ 2nd, 人生ゲーム 3rd."
+        },
+        {
+          "url": "https://www.cross-m.co.jp/report/20220804game",
+          "title": "ゲームに関する調査（2022年）オフラインゲーム編",
+          "publisher": "Cross Marketing",
+          "supports": "Among offline gamers surveyed in July 2022, UNO was one of the most played titles, after playing cards, mahjong, and Othello."
+        }
+      ],
+      "confidence": "high",
+      "notes": "The All About article returned an error when opened; the 58.4% figure and ranking come from search result text and the article headline."
+    },
+    {
+      "rank": 2,
+      "name": "The Game of Life (Jinsei Game)",
+      "localName": "人生ゲーム",
+      "slug": "the-game-of-life",
+      "kind": "board",
+      "why": "Takara Tomy's Japanese edition has sold for more than 50 years, ranks third in national favorite game surveys, and still gets several new editions a year.",
+      "evidence": [
+        {
+          "url": "https://news.allabout.co.jp/articles/o/31829/",
+          "title": "好きな「カードゲーム/ボードゲーム」ランキング! 3位「人生ゲーム」、2位「トランプ」、1位は?",
+          "publisher": "All About News (LINE Research survey)",
+          "supports": "人生ゲーム ranked 3rd favorite card or board game in the August 2021 LINE Research survey of 5,252 people."
+        },
+        {
+          "url": "https://www.hokkaido-np.co.jp/article/1371624/",
+          "title": "86作目は奇跡が山ほど起きる夢いっぱいのドリーム版「人生ゲーム ミラクルドリーム」10月31日(土)新発売",
+          "publisher": "Hokkaido Shimbun (Takara Tomy press release)",
+          "supports": "September 2026 release: \"累計販売個数は1,600万個を超えています\" for the series, with the new edition the 86th."
+        },
+        {
+          "url": "https://www.businessinsider.jp/article/263521/",
+          "title": "「人生ゲーム」には昭和・平成・令和の日本社会が映し出されている。タカラトミーに聞く開発の工夫【発売55周年】",
+          "publisher": "Business Insider Japan",
+          "supports": "January 2023: \"累計販売数は累計で約1500万個以上にのぼります。\""
+        }
+      ],
+      "confidence": "high",
+      "notes": "Japan's 人生ゲーム is Takara Tomy's licensed edition of the Milton Bradley (now Hasbro) game, heavily localized since 1968, so it shares the-game-of-life slug."
+    },
+    {
+      "rank": 3,
+      "name": "Othello",
+      "localName": "オセロ",
+      "slug": "othello",
+      "kind": "board",
+      "why": "Invented and trademarked in Japan in 1973, sold in the tens of millions there, and named among the most played offline games.",
+      "evidence": [
+        {
+          "url": "https://prtimes.jp/main/html/rd/p/000000915.000005808.html",
+          "title": "「オセロ小学生グランプリ2026」決勝大会を開催",
+          "publisher": "MegaHouse via PR TIMES",
+          "supports": "\"累計出荷個数は 現在2,641万個（1973年4月～2026年3月）となります\"; the 2026 elementary school grand prix drew 439 entrants across regional blocks."
+        },
+        {
+          "url": "https://www.cross-m.co.jp/report/20220804game",
+          "title": "ゲームに関する調査（2022年）オフラインゲーム編",
+          "publisher": "Cross Marketing",
+          "supports": "Othello was named the next most played title after playing cards and mahjong among offline gamers, July 2022."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Modern, not traditional: Othello has a credited designer (Goro Hasegawa) and is a trademark sold by MegaHouse, even though it resembles the older public domain game Reversi. The press release does not say whether the shipment figure is Japan only."
+    },
+    {
+      "rank": 4,
+      "name": "Pokemon Trading Card Game",
+      "localName": "ポケモンカードゲーム",
+      "slug": "pokemon-tcg",
+      "kind": "card",
+      "why": "The best-selling trading card game in Japan two years running, and the most played in organized and family play by a wide margin.",
+      "evidence": [
+        {
+          "url": "https://www.4gamer.net/games/256/G025620/20250514053/",
+          "title": "優れたトレーディングカードゲームを表彰する「Media Create TCG Award」創設。2025年大賞は「ポケモンカードゲーム」に",
+          "publisher": "4Gamer.net",
+          "supports": "Media Create's grand prize for \"2024年度において最も販売数の多かったTCGシリーズ\" (best-selling TCG series, April 2024 to March 2025) went to the Pokemon Trading Card Game."
+        },
+        {
+          "url": "https://prtimes.jp/main/html/rd/p/000000008.000162295.html",
+          "title": "Media Create TCG Award 2026 入賞TCGシリーズを発表",
+          "publisher": "Media Create via PR TIMES",
+          "supports": "The Pokemon Trading Card Game won the grand prize for the most units sold in fiscal 2025, its second straight year."
+        },
+        {
+          "url": "https://torecamap.co.jp/column/tcg-population-ranking/",
+          "title": "【2026年版】トレカ人口ランキング！主要8タイトルの非公認大会数を独自調査",
+          "publisher": "Torecamap (トレカの地図)",
+          "supports": "Count of non-official tournaments listed in Japan, October 2025 to September 2026: Pokemon 16,749, Duel Masters 4,286, ONE PIECE 2,898, Yu-Gi-Oh! 1,574, Magic 1,137. The site notes counts are not player counts."
+        },
+        {
+          "url": "https://www.toy-people.com/jp/?p=107376",
+          "title": "TCGは親子のコミュニケーションツールに？ 小学生のいる家庭の8割が「一緒に遊んだ」経験ありとの調査結果が発表",
+          "publisher": "Toy People News",
+          "supports": "tanQ survey of Tokyo-area parents of elementary schoolers who play TCGs: Pokemon Trading Card Game 69.3%, ONE PIECE Card Game 24.8%, Yu-Gi-Oh! 22.5%, Duel Masters 19%."
+        }
+      ],
+      "confidence": "high",
+      "notes": "Ranked below the family games because its players are a subset of the population, but it leads all trading card games, a market the Japan Toy Association put at more than 300 billion yen in fiscal 2024."
+    },
+    {
+      "rank": 5,
+      "name": "ONE PIECE Card Game",
+      "localName": "ONE PIECEカードゲーム",
+      "slug": "one-piece-card-game",
+      "kind": "card",
+      "why": "Bandai's card game is the clear second trading card game among Japanese children and grew fast enough to win Media Create's growth award.",
+      "evidence": [
+        {
+          "url": "https://www.toy-people.com/jp/?p=107376",
+          "title": "TCGは親子のコミュニケーションツールに？ 小学生のいる家庭の8割が「一緒に遊んだ」経験ありとの調査結果が発表",
+          "publisher": "Toy People News",
+          "supports": "ONE PIECE Card Game 2nd at 24.8%, ahead of Yu-Gi-Oh! at 22.5% and Duel Masters at 19%."
+        },
+        {
+          "url": "https://www.4gamer.net/games/256/G025620/20250514053/",
+          "title": "優れたトレーディングカードゲームを表彰する「Media Create TCG Award」創設。2025年大賞は「ポケモンカードゲーム」に",
+          "publisher": "4Gamer.net",
+          "supports": "The ジャンプアップ賞 for the TCG series whose sales grew most over the prior year (fiscal 2024) went to the ONE PIECE Card Game."
+        },
+        {
+          "url": "https://torecamap.co.jp/column/tcg-population-ranking/",
+          "title": "【2026年版】トレカ人口ランキング！主要8タイトルの非公認大会数を独自調査",
+          "publisher": "Torecamap (トレカの地図)",
+          "supports": "ONE PIECE ranked 3rd by non-official tournament count (2,898), behind Pokemon and Duel Masters."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Yu-Gi-Oh! and Duel Masters are close behind and the sources disagree on the order: Duel Masters leads ONE PIECE in tournament listings, while ONE PIECE leads in the family survey. No title-level sales figures were public."
+    }
+  ],
+  "openQuestions": "The Leisure White Paper groups playing cards, Othello, karuta, and hanafuda into one 15.9% category, so the order among individual card games relies on favorite-game surveys. Hanafuda (Koi-Koi) and karuta are widely known but had no separate data. The two All About articles reporting the 2021 LINE Research surveys blocked direct access; their rankings were confirmed only through headlines and search result text. Title-level TCG sales for Yu-Gi-Oh!, Duel Masters, and ONE PIECE are not public, so the fifth modern pick could be any of the three."
+}

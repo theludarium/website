@@ -113,6 +113,7 @@ Keep it simple. No CMS, database, or user accounts. Add a dependency only when i
 | `/articles/[slug]/` | Article | The reading experience; signup at the end |
 | `/articles/category/[category]/` | Category | Articles in one category |
 | `/play/` | Tools | Directory of the game tools, one card each |
+| `/world/` | The Game Atlas | A dotted globe: pick a country to see its top five traditional and top five modern games, each linked to a lesson or intro article; `/world/[country]/` pages carry the full lists and sources. Research method: `docs/game-atlas/RESEARCH.md` |
 | `/card-catalogue/` | Card Catalogue | Find games by feel; Play Profile and group picks, stored on the visitor's device |
 | `/rpg-demo-library/` | RPG Demo Library | Play intro adventures of pen-and-paper RPGs before buying |
 | `/game-night-madness/` | Game Night Madness | Tabletop game bracket app |

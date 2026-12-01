@@ -1,0 +1,287 @@
+{
+  "iso2": "VN",
+  "country": "Vietnam",
+  "researchedOn": "2026-11-30",
+  "summary": "Vietnam's table game culture centers on xiangqi (cờ tướng), played daily in parks and on sidewalks, and on card games with a standard deck, above all tiến lên, often called the national card game and a fixture of Tết. International chess has a strong organized scene. Modern games are led by localized Monopoly (cờ tỷ phú) and easy party games such as Ma sói, UNO, and Mèo nổ, with a small but growing board game cafe scene.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Xiangqi (Chinese chess)",
+      "localName": "Cờ tướng",
+      "slug": "xiangqi",
+      "kind": "board",
+      "why": "Xiangqi is described as widely played in Vietnam, has its own national federation, and is a daily sight in Hanoi's parks and on its sidewalks.",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Xiangqi",
+          "title": "Xiangqi",
+          "publisher": "Wikipedia",
+          "supports": "Says xiangqi is \"widely played in both China and Vietnam\" and is called cờ tướng in Vietnamese."
+        },
+        {
+          "url": "https://vi.wikipedia.org/wiki/C%E1%BB%9D_t%C6%B0%E1%BB%9Bng",
+          "title": "Cờ tướng",
+          "publisher": "Wikipedia (Vietnamese)",
+          "supports": "\"Đây là loại cờ phổ biến tại các nước như Trung Quốc, Đài Loan, Việt Nam\" (a popular game in countries such as China, Taiwan, and Vietnam), and says human-board matches (cờ người) at northern delta festivals draw many spectators."
+        },
+        {
+          "url": "https://saigoneer.com/saigon-culture/24820-the-peculiar-gender-dynamics-of-hanoi-s-male-dominated-cờ-tướng-scene",
+          "title": "The Peculiar Gender Dynamics of Hanoi's Male-Dominated Cờ Tướng Scene",
+          "publisher": "Saigoneer (Elise Luong), 6 September 2022",
+          "supports": "Says the game has \"for generations been hugely popular in Hanoi\" and that \"daily tournaments can be seen in every park of Hanoi\"."
+        },
+        {
+          "url": "https://vietnamnet.vn/en/there-s-nothing-boring-about-board-games-2271085.html",
+          "title": "There's nothing boring about board games",
+          "publisher": "Vietnam News Service, via VietNamNet Global, 22 April 2024",
+          "supports": "Names \"Cờ tướng\" (Chinese Chess), with cờ cá ngựa and cờ tỉ phú, as games that remain deeply rooted in Vietnam's gaming culture."
+        },
+        {
+          "url": "https://baoquocte.vn/lien-doan-co-tuong-viet-nam-ra-mat-ban-chap-hanh-moi-238254.html",
+          "title": "Liên đoàn Cờ tướng Việt Nam ra mắt Ban Chấp hành mới",
+          "publisher": "Báo Quốc tế, 13 August 2023",
+          "supports": "The Vietnam Xiangqi Federation (Liên đoàn Cờ tướng Việt Nam), a national body separate from the chess federation, held its second congress (2023 to 2028) in Hanoi and elected 33 executive members."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "No survey or player counts. A search result reported nearly 400 entrants at the 2025 national youth xiangqi championship (Lao Động), but that page did not load, so it is not cited. Confidence stays medium: several solid sources agree, none measure play."
+    },
+    {
+      "rank": 2,
+      "name": "Tien len (Big Two family)",
+      "localName": "Tiến lên",
+      "slug": "tien-len",
+      "kind": "card",
+      "why": "Tien len is often called Vietnam's national card game and spread nationwide from the 1980s.",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ti%E1%BA%BFn_l%C3%AAn",
+          "title": "Tiến lên",
+          "publisher": "Wikipedia",
+          "supports": "\"It may be considered Vietnam's national card game, and is common in communities where Vietnamese migration has occurred.\""
+        },
+        {
+          "url": "https://vi.wikipedia.org/wiki/Ti%E1%BA%BFn_l%C3%AAn",
+          "title": "Tiến lên",
+          "publisher": "Wikipedia (Vietnamese)",
+          "supports": "Says the game \"rộ lên vào khoảng những năm 80\" (took off around the 1980s) and describes regional rule styles, including a Southern style common from Lâm Đồng southward."
+        },
+        {
+          "url": "https://vietcetera.com/vn/5-ly-do-giai-thich-vi-sao-choi-bai-ngay-tet-lai-vui-den-vay",
+          "title": "5 Lý do giải thích vì sao chơi bài ngày Tết lại vui đến vậy",
+          "publisher": "Vietcetera (Thanh Trúc), February 2026",
+          "supports": "Names \"Tiến Lên, Xì Dzách (21 điểm), hay Bài Cào (9 nút)\" as the simple folk card games of Tết, describes four-player Tiến Lên Miền Nam games with onlookers cheering, and notes the Tiến Lên phrase \"tôi có 3 bích\" has entered everyday speech."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Closely related to Big Two (pusoy dos in the Philippines, capsa banting in Indonesia). Kept as its own slug because Vietnamese players treat it as a distinct national game; merge with big-two if the atlas prefers. Xì dách and bài cào, named alongside it at Tết, are banker-style games and are left out under the house-game rule."
+    },
+    {
+      "rank": 3,
+      "name": "Chess",
+      "localName": "Cờ vua",
+      "slug": "chess",
+      "kind": "board",
+      "why": "Chess has a national federation with large club championships and one of the world's deepest youth pools, which puts it next to xiangqi in organized play.",
+      "evidence": [
+        {
+          "url": "https://baolaocai.vn/1200-ky-thu-tranh-tai-tai-giai-vo-dich-co-vua-cac-cau-lac-bo-quoc-gia-2024-post387136.html",
+          "title": "1.200 kỳ thủ tranh tài tại Giải vô địch Cờ vua các Câu lạc bộ Quốc gia 2024",
+          "publisher": "Báo Lào Cai (citing Báo Tin tức), 18 July 2024",
+          "supports": "The 2024 National Club Chess Championship, run with the Vietnam Chess Federation in Bà Rịa-Vũng Tàu, \"thu hút 1.200 kỳ thủ đến từ 34 tỉnh, thành phố, ngành\" (drew 1,200 players from 34 provinces, cities, and sectors)."
+        },
+        {
+          "url": "https://tdtt.gov.vn/news/id/94094/vietnam-s-youth-chess-team-enters-the-world-s-top-5",
+          "title": "Vietnam's youth chess team enters the world's top 5",
+          "publisher": "Sports Administration of Vietnam (Cục Thể dục thể thao), 24 February 2026",
+          "supports": "Vietnam has \"three U18 players surpassing the 2400 Elo mark\" on FIDE's February list and ranks \"among the top five countries globally\" for U18 talent depth."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Federation and tournament data show a strong organized scene, but no national count of registered players was found. Ranked below xiangqi and tiến lên because those are the everyday games; replaces bầu cua."
+    },
+    {
+      "rank": 4,
+      "name": "Ludo",
+      "localName": "Cờ cá ngựa",
+      "slug": "ludo",
+      "kind": "board",
+      "why": "Cờ cá ngựa, Vietnam's name for the pachisi family race game, is named in national press as a game that remains deeply rooted in Vietnamese play, and local makers still sell it.",
+      "evidence": [
+        {
+          "url": "https://vi.wikipedia.org/wiki/C%E1%BB%9D_c%C3%A1_ng%E1%BB%B1a",
+          "title": "Cờ cá ngựa",
+          "publisher": "Wikipedia (Vietnamese)",
+          "supports": "Says the game descends from Indian Pachisi, became Parcheesi and Ludo, and \"cuối cùng du nhập sang Việt Nam và được gọi là Cờ cá ngựa\" (finally came to Vietnam, where it is called cờ cá ngựa)."
+        },
+        {
+          "url": "https://vietnamnet.vn/en/there-s-nothing-boring-about-board-games-2271085.html",
+          "title": "There's nothing boring about board games",
+          "publisher": "Vietnam News Service, via VietNamNet Global, 22 April 2024",
+          "supports": "Names \"Cờ cá ngựa\" (Parcheesi), with cờ tướng and cờ tỉ phú, as games that remain deeply rooted in Vietnam's gaming culture."
+        },
+        {
+          "url": "https://vietcetera.com/vn/5-thuong-hieu-board-game-viet-nam-cho-nhung-ngay-cai-dien-thoai",
+          "title": "5 Thương hiệu board game Việt Nam cho những ngày cai điện thoại",
+          "publisher": "Vietcetera (Tài Thy)",
+          "supports": "Profiles the Vietnamese brand Maztermind's wooden-board edition of Cờ Cá Ngựa among five local board game brands."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "No play data; placement rests on national press and the encyclopedia. Ô ăn quan (Vietnamese mancala) is the alternative: Vietnamese Wikipedia says it \"đã từng phổ biến ở khắp ba miền\" (was once popular across all three regions) but that \"những năm gần đây chỉ còn được rất ít trẻ em chơi\" (in recent years very few children play it)."
+    },
+    {
+      "rank": 5,
+      "name": "Phom (Vietnamese rummy)",
+      "localName": "Phỏm / Tá lả",
+      "slug": "phom",
+      "kind": "card",
+      "why": "Phom is the main rummy game of northern Vietnam, played with a standard deck.",
+      "evidence": [
+        {
+          "url": "https://vi.wikipedia.org/wiki/Ph%E1%BB%8Fm",
+          "title": "Phỏm",
+          "publisher": "Wikipedia (Vietnamese)",
+          "supports": "\"Miền Bắc phổ biến tên gọi phỏm\" (the name phỏm is common in the north) and a local tradition that it spread widely from the Kinh Bắc region."
+        }
+      ],
+      "confidence": "low",
+      "notes": "The source article has no citations of its own. Regional (north) rather than national. New slug: phom."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "Monopoly",
+      "localName": "Cờ tỷ phú / Cờ triệu phú",
+      "slug": "monopoly",
+      "kind": "board",
+      "why": "Monopoly has been sold in Vietnam for decades in localized versions called cờ tỷ phú, and national press counts it among the games most rooted in Vietnamese play.",
+      "evidence": [
+        {
+          "url": "https://vi.wikipedia.org/wiki/C%E1%BB%9D_t%E1%BB%B7_ph%C3%BA",
+          "title": "Cờ tỷ phú",
+          "publisher": "Wikipedia (Vietnamese)",
+          "supports": "\"Ở Việt Nam cũng phát hành trò Monopoly với các địa danh được Việt hóa, có tên Cờ tỷ phú hoặc Cờ triệu phú\" (Vietnam also released Monopoly with Vietnamese place names, called Cờ tỷ phú or Cờ triệu phú), apparently first by private firms in the South before reunification, and \"chưa từng được mua bản quyền chính thức\" (never officially licensed)."
+        },
+        {
+          "url": "https://vietnamnet.vn/en/there-s-nothing-boring-about-board-games-2271085.html",
+          "title": "There's nothing boring about board games",
+          "publisher": "Vietnam News Service, via VietNamNet Global, 22 April 2024",
+          "supports": "Names \"Cờ tỉ phú\" (Monopoly), with cờ tướng and cờ cá ngựa, as games that remain deeply rooted in Vietnam's gaming culture."
+        },
+        {
+          "url": "https://www.momo.vn/blog/tro-choi-tet-nguyen-dan-tu-hon-cot-dan-gian-den-c117dt2419",
+          "title": "Trò chơi Tết Nguyên Đán: Từ hồn cốt dân gian đến giải trí số 2026",
+          "publisher": "MoMo Blog (M_Service, Vietnamese e-wallet), 2026",
+          "supports": "\"Những bộ Board Game như Ma Sói, Mèo Nổ hay Cờ Tỷ Phú phiên bản Việt (với tên đường phố Việt Nam)\" are \"đang trở thành lựa chọn hàng đầu cho các buổi họp lớp, tụ tập bạn bè dịp Tết\" (becoming a top choice for class reunions and friends' gatherings at Tết). Company blog, supporting only."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Long local history and press agreement, but no sales or play data."
+    },
+    {
+      "rank": 2,
+      "name": "Werewolf (social deduction card game)",
+      "localName": "Ma sói",
+      "slug": "mafia",
+      "kind": "card",
+      "why": "Werewolf, known as Ma sói, is named in national press as one of Vietnam's popular easy games and has several Vietnamese-made editions.",
+      "evidence": [
+        {
+          "url": "https://vi.wikipedia.org/wiki/Ma_s%C3%B3i_(tr%C3%B2_ch%C6%A1i)",
+          "title": "Ma sói (trò chơi)",
+          "publisher": "Wikipedia (Vietnamese)",
+          "supports": "Says the game is \"còn được biết đến với cái tên Ma Sói ở Việt Nam\" (also known as Ma Sói in Vietnam)."
+        },
+        {
+          "url": "https://vietnamnet.vn/en/there-s-nothing-boring-about-board-games-2271085.html",
+          "title": "There's nothing boring about board games",
+          "publisher": "Vietnam News Service, via VietNamNet Global, 22 April 2024",
+          "supports": "\"Popular games that are easy to play include UNO, Bang and Werewolf.\""
+        },
+        {
+          "url": "https://vietcetera.com/vn/5-thuong-hieu-board-game-viet-nam-cho-nhung-ngay-cai-dien-thoai",
+          "title": "5 Thương hiệu board game Việt Nam cho những ngày cai điện thoại",
+          "publisher": "Vietcetera (Tài Thy)",
+          "supports": "Says the local publisher Board Game Việt is tied to the Vietnamese Ma Sói community and \"nổi bật với rất nhiều phiên bản Ma Sói khác nhau\" (stands out for its many versions of Ma Sói); also calls BoardgameVN \"cộng đồng board game lớn nhất Việt Nam\" with \"hơn 356,000 người theo dõi\"."
+        },
+        {
+          "url": "https://www.momo.vn/blog/tro-choi-tet-nguyen-dan-tu-hon-cot-dan-gian-den-c117dt2419",
+          "title": "Trò chơi Tết Nguyên Đán: Từ hồn cốt dân gian đến giải trí số 2026",
+          "publisher": "MoMo Blog (M_Service, Vietnamese e-wallet), 2026",
+          "supports": "Names Ma Sói first among board games \"đang trở thành lựa chọn hàng đầu cho các buổi họp lớp, tụ tập bạn bè dịp Tết\". Company blog, supporting only."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "No play data. Edge case: descends from the folk game Mafia, played in Vietnam mostly with published Werewolf decks, so placed in modern; shares the mafia slug."
+    },
+    {
+      "rank": 3,
+      "name": "UNO",
+      "localName": "Uno",
+      "slug": "uno",
+      "kind": "card",
+      "why": "UNO is named in national press as one of the popular easy games in Vietnam.",
+      "evidence": [
+        {
+          "url": "https://vietnamnet.vn/en/there-s-nothing-boring-about-board-games-2271085.html",
+          "title": "There's nothing boring about board games",
+          "publisher": "Vietnam News Service, via VietNamNet Global, 22 April 2024",
+          "supports": "\"Popular games that are easy to play include UNO, Bang and Werewolf.\""
+        }
+      ],
+      "confidence": "low",
+      "notes": "One solid source only. A VnReview piece (vnreview.vn/thread/top-5-board-game-hay-hot-nhat-thang-5-2022.351843721041715) mentions UNO and its Vietnamese variant UMO but only says UNO is on many online game apps, so it is not cited as support."
+    },
+    {
+      "rank": 4,
+      "name": "Exploding Kittens",
+      "localName": "Mèo nổ",
+      "slug": "exploding-kittens",
+      "kind": "card",
+      "why": "Exploding Kittens is known in Vietnam by its own local names, meo no and meo boom.",
+      "evidence": [
+        {
+          "url": "https://vi.wikipedia.org/wiki/Exploding_Kittens",
+          "title": "Exploding Kittens",
+          "publisher": "Wikipedia (Vietnamese)",
+          "supports": "Says the game is \"được biết đến ở Việt Nam với cái tên Mèo Nổ hoặc Mèo cảm tử\" (known in Vietnam as Mèo Nổ or Mèo cảm tử), with Mèo Boom listed as another Vietnamese name."
+        },
+        {
+          "url": "https://vnreview.vn/thread/top-5-board-game-hay-hot-nhat-thang-5-2022.351843721041715",
+          "title": "Top 5 Board Game hay hot nhất tháng 5/2022",
+          "publisher": "VnReview",
+          "supports": "Says Mèo Nổ \"nổi ầm ầm trong khoảng 2 năm gần đây trên khắp các mạng xã hội\" and that after a free version \"game Mèo nổ Online chính thức bùng nổ và lan rộng trong giới trẻ Việt Nam\" (the online version spread among Vietnamese youth). Mostly about the app, supporting only."
+        },
+        {
+          "url": "https://www.momo.vn/blog/tro-choi-tet-nguyen-dan-tu-hon-cot-dan-gian-den-c117dt2419",
+          "title": "Trò chơi Tết Nguyên Đán: Từ hồn cốt dân gian đến giải trí số 2026",
+          "publisher": "MoMo Blog (M_Service, Vietnamese e-wallet), 2026",
+          "supports": "Names Mèo Nổ among board games becoming a top choice for Tết gatherings of friends and classmates. Company blog, supporting only."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Local names and several mentions suggest real circulation, but sources are weak and partly about the app. No Vietnam play or sales data."
+    },
+    {
+      "rank": 5,
+      "name": "Bang!",
+      "localName": "Bang!",
+      "slug": "bang",
+      "kind": "card",
+      "why": "Bang!, the Wild West hidden-role card game, is named in national press next to UNO and Werewolf as one of Vietnam's popular easy games.",
+      "evidence": [
+        {
+          "url": "https://vietnamnet.vn/en/there-s-nothing-boring-about-board-games-2271085.html",
+          "title": "There's nothing boring about board games",
+          "publisher": "Vietnam News Service, via VietNamNet Global, 22 April 2024",
+          "supports": "\"Popular games that are easy to play include UNO, Bang and Werewolf.\""
+        }
+      ],
+      "confidence": "low",
+      "notes": "One source only; best judgment for the fifth slot. Modern: designed by Emiliano Sciarra, published by dV Giochi. New slug: bang. Pokémon TCG was considered, but no official Vietnamese organized play or reliable source was found."
+    }
+  ],
+  "openQuestions": "Bầu cua was removed as a banker dice game (house-game rule); xì dách and bài cào are left out for the same reason. No national survey or federation player totals were found for chess or xiangqi, so neither is high. Not settled: relative rank of chess and cờ cá ngựa in everyday play; whether phỏm (regional, north) should give way to ô ăn quan or tổ tôm; whether Pokémon TCG, Yu-Gi-Oh!, or Magic have enough organized play in Vietnam to enter the modern list (one community guide said Vietnam has no national Pokémon championship yet). UNO and Bang! rest on a single VNS article. The second pass ran out of web searches before VnExpress, Tuổi Trẻ, and Thanh Niên could be searched directly for board game market data."
+}

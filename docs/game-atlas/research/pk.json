@@ -1,0 +1,299 @@
+{
+  "iso2": "PK",
+  "country": "Pakistan",
+  "researchedOn": "2026-11-30",
+  "summary": "Pakistan's table games are mostly shared South Asian classics: ludo at home and now at roadside chai hotels, carrom in homes and gatherings, and partnership card games like rung (court piece). Chess is small but growing fast, with rated players up roughly tenfold in a few years. Among published games, Monopoly (locally Karorpatti) and the board and card game Sequence are the familiar household names, and Scrabble has a strong school scene that has produced more world youth champions than any other country.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Ludo",
+      "localName": "لوڈو (Ludo)",
+      "slug": "ludo",
+      "kind": "board",
+      "why": "Ludo is the board game found in most Pakistani homes, it is spreading to chai hotels, and Pakistan led the world in downloads of a Ludo app during the 2020 lockdown.",
+      "evidence": [
+        {
+          "url": "https://www.arabnews.pk/node/1668571/pakistan",
+          "title": "This Ramadan, families in Pakistan dust off old Ludo boards... and memories",
+          "publisher": "Arab News Pakistan (2 May 2020)",
+          "supports": "\"The most popular board game hidden away in old storage cabinets is the classic 'Ludo.'\" App evidence, supporting only: Sensor Tower data cited show \"5 million downloads\" of Ludo Star 2 after March 2020, with Pakistan ranking highest in the world for downloads."
+        },
+        {
+          "url": "https://tribune.com.pk/story/2624164/another-turn-for-ludo",
+          "title": "Another Turn for Ludo",
+          "publisher": "The Express Tribune, T-Magazine (16 August 2026)",
+          "supports": "\"Once a family pastime, the board game is finding a new life at chai hotels.\" A Quetta dhaba owner: \"I think now it might be played at chai hotels even more than it is played at home.\""
+        },
+        {
+          "url": "https://tribune.com.pk/story/1469436/pakistanis-indulge-ludo-star-wars",
+          "title": "Pakistanis indulge in 'Ludo Star' wars",
+          "publisher": "The Express Tribune (29 July 2017)",
+          "supports": "App evidence, supporting only: the online version of the board game \"has become popular especially among Facebook users\" in Pakistan."
+        },
+        {
+          "url": "https://pakobserver.net/indoor-games-back-in-vogue-over-lockdown/",
+          "title": "Indoor games back in vogue over lockdown",
+          "publisher": "Pakistan Observer (18 April 2020)",
+          "supports": "Karachi market survey during the 2020 lockdown: \"Three indoor games were proving to be popular: Ludo, carrom board and sequence card games.\" A seller said the cardboard Ludo \"regular rate is Rs80, but it is being sold for Rs150 these days.\""
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Traditional: a renamed form of pachisi. Wikipedia's Ludo article notes a Pakistani two-dice variation that allows backward moves. The older relative chaupat survives mainly among elders in Potohar villages (Dawn, 20 October 2024)."
+    },
+    {
+      "rank": 2,
+      "name": "Carrom",
+      "localName": "کیرم (Carrom)",
+      "slug": "carrom",
+      "kind": "dexterity",
+      "why": "Carrom is a household and gathering staple in Pakistan, with a national federation since 2004 running college to national level tournaments.",
+      "evidence": [
+        {
+          "url": "https://www.dawn.com/news/1106275",
+          "title": "Long live the 'Queen'",
+          "publisher": "Dawn, Sunday Magazine (18 May 2014)",
+          "supports": "Describes carrom as \"one of the most popular of them played in any household or gathering\" and says the Pakistan Carrom Federation, established in 2004, is \"doing a lot of work for the promotion of the game here.\""
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Pakistan_Carrom_Federation",
+          "title": "Pakistan Carrom Federation",
+          "publisher": "Wikipedia",
+          "supports": "The federation \"has established Carrom clubs in different cities of Pakistan especially in Karachi and Quetta\"; \"Tournaments arranged at different levels include college, zone, district, provincial and national level.\""
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Carrom",
+          "title": "Carrom",
+          "publisher": "Wikipedia",
+          "supports": "The total-point style of play \"is widely accepted in many areas of Bangladesh, India and Pakistan.\""
+        },
+        {
+          "url": "https://pakobserver.net/indoor-games-back-in-vogue-over-lockdown/",
+          "title": "Indoor games back in vogue over lockdown",
+          "publisher": "Pakistan Observer (18 April 2020)",
+          "supports": "Names carrom among the three indoor games \"proving to be popular\" in Karachi markets in the 2020 lockdown; \"the price of a 2×2 carrom board has increased from Rs1,300 to Rs2,200.\""
+        }
+      ],
+      "confidence": "medium",
+      "notes": "No player counts were found for Pakistan. The 2020 market report shows strong demand but is a local snapshot."
+    },
+    {
+      "rank": 3,
+      "name": "Rung (court piece)",
+      "localName": "رنگ / کورٹ پیس (Rung, Court Piece)",
+      "slug": "court-piece",
+      "kind": "card",
+      "why": "Rung, the four-player trick-taking game also called court piece, is the best known partnership card game in Pakistan, with double sar as its most common form.",
+      "evidence": [
+        {
+          "url": "https://pagat.com/whist/rang.html",
+          "title": "Court Piece / Rang",
+          "publisher": "Pagat (John McLeod)",
+          "supports": "This game \"is very popular in India and Pakistan\" and \"In Pakistan this game is often known as Rang or Rung, which means trump.\""
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Court_piece",
+          "title": "Court piece",
+          "publisher": "Wikipedia",
+          "supports": "Double sar \"is the most commonly played game in India and Pakistan\"; \"The game is popular in India and Pakistan.\""
+        },
+        {
+          "url": "https://tribune.com.pk/story/529996/bridge-anyone",
+          "title": "Bridge, anyone?",
+          "publisher": "The Express Tribune",
+          "supports": "Notes that bridge traces back to whist, locally known as court piece, or saath haath, showing the local name is common knowledge."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Pagat's Pakistan page lists Seep, Rang, Double Sir, Hidden Rung, Rummy, 3-2-5, Dummy and Getaway as popular, without ranking them. Rung and its variants (double sir, hidden rung) are grouped here as one game family."
+    },
+    {
+      "rank": 4,
+      "name": "Chess",
+      "localName": "شطرنج (Shatranj)",
+      "slug": "chess",
+      "kind": "board",
+      "why": "Chess has many casual players and a fast-growing federation scene, though it has never been mainstream in cricket-first Pakistan.",
+      "evidence": [
+        {
+          "url": "https://tribune.com.pk/article/98161/pakistans-quiet-mind-sports-revolution",
+          "title": "Pakistan's quiet mind sports revolution",
+          "publisher": "The Express Tribune, opinion by Ahmed Moeed Yusuf (2 June 2026)",
+          "supports": "\"Pakistan has issued over 4,720 new FIDE IDs compared to just 978 issued during the previous twenty years combined\"; \"In 2025 alone, Pakistan hosted nearly 200 rated tournaments\"; chess \"has expanded into more than 600 schools nationwide.\""
+        },
+        {
+          "url": "https://www.muslimnetwork.tv/pakistans-chess-revolution-fide-ranked-players-jump-tenfold-in-three-years/",
+          "title": "On World Chess Day, Pakistan celebrates tenfold rise in FIDE-ranked players",
+          "publisher": "Muslim Network TV (19 July 2025)",
+          "supports": "Federation president Hanif Qureshi: FIDE-ranked players grew \"from just 500 to nearly 5,000\"; he estimated \"between 6 to 12 million people in Pakistan play chess\" (his estimate, not a survey)."
+        },
+        {
+          "url": "https://images.dawn.com/news/1193419",
+          "title": "Pakistan's women in chess are proving that it's a queen's game",
+          "publisher": "Dawn Images (27 March 2025)",
+          "supports": "\"There are tons of casual players in the country\" but \"For cricket-obsessed Pakistanis, chess has never really gained mainstream attention.\""
+        }
+      ],
+      "confidence": "high",
+      "notes": "High confidence that chess belongs on the list, based on federation data; its exact rank against card games is less certain."
+    },
+    {
+      "rank": 5,
+      "name": "Seep",
+      "localName": "سیپ (Seep)",
+      "slug": "seep",
+      "kind": "card",
+      "why": "Seep, a partnership fishing card game, is described as very popular in Punjab on both sides of the border and heads Pagat's list of popular Pakistani card games.",
+      "evidence": [
+        {
+          "url": "https://pagat.com/fishing/seep.html",
+          "title": "Seep",
+          "publisher": "Pagat (John McLeod)",
+          "supports": "The 30-point version \"is played in the Punjab, where the game is very popular, both in India and in Pakistan.\" Rule variants were contributed by players from Rawalpindi."
+        },
+        {
+          "url": "https://pagat.com/national/pakistan.html",
+          "title": "Card games in Pakistan",
+          "publisher": "Pagat (John McLeod)",
+          "supports": "Lists Seep first under \"Popular games include:\" (the list is not ranked)."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Regional strength in Punjab, the most populous province. Rummy, teen patti (flash) and snakes and ladders are plausible alternatives; no stronger Pakistani source was found for any of them."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "Monopoly",
+      "localName": "کروڑ پتی (Karorpatti), Monopoly",
+      "slug": "monopoly",
+      "kind": "board",
+      "why": "Monopoly is familiar enough in Pakistan to have a local name and a Pakistani edition, and a 2026 report on Pakistan's board game scene names it among the games most people already know.",
+      "evidence": [
+        {
+          "url": "https://tribune.com.pk/story/2635494/the-return-of-offline-fun",
+          "title": "The return of offline fun",
+          "publisher": "The Express Tribune, T-Magazine, by Nabil Tahir (18 October 2026)",
+          "supports": "Boardgame Baithak founder Taha Jawed found that \"Most people he came across knew Ludo, Monopoly or Sequence.\""
+        },
+        {
+          "url": "https://www.dawn.com/news/1761496",
+          "title": "Famous board games",
+          "publisher": "Dawn, Young World (24 June 2023)",
+          "supports": "\"Monopoly, or Karorpatti as it is known in our regions, is a classic board game\". The article closes by saying the games it lists \"have achieved widespread recognition and have become a part of our cultural fabric.\""
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_licensed_and_localized_editions_of_Monopoly:_Africa_and_Asia",
+          "title": "List of licensed and localized editions of Monopoly: Africa and Asia",
+          "publisher": "Wikipedia",
+          "supports": "Lists a Pakistan edition: \"Known as Crorepati baopaar.\" Shows a local edition exists."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "No sales data for Pakistan was found. Unlicensed Monopoly-style sets and 2 in 1 Monopoly and Ludo boards are widely sold by Pakistani retailers; they are counted with Monopoly. The order of ranks 1 and 2 is close."
+    },
+    {
+      "rank": 2,
+      "name": "Sequence",
+      "localName": "Sequence",
+      "slug": "sequence",
+      "kind": "board",
+      "why": "Sequence, a board and card game, is the one published game named alongside ludo and carrom as a lockdown best seller in Karachi, and a 2026 report lists it among the games most Pakistanis already know.",
+      "evidence": [
+        {
+          "url": "https://pakobserver.net/indoor-games-back-in-vogue-over-lockdown/",
+          "title": "Indoor games back in vogue over lockdown",
+          "publisher": "Pakistan Observer (18 April 2020)",
+          "supports": "\"Three indoor games were proving to be popular: Ludo, carrom board and sequence card games.\" \"A sequence card game is costs Rs1,150. The old price was Rs900.\" (quoted as printed)"
+        },
+        {
+          "url": "https://tribune.com.pk/story/2635494/the-return-of-offline-fun",
+          "title": "The return of offline fun",
+          "publisher": "The Express Tribune, T-Magazine, by Nabil Tahir (18 October 2026)",
+          "supports": "\"Most people he came across knew Ludo, Monopoly or Sequence.\""
+        },
+        {
+          "url": "https://www.dawn.com/news/1761496",
+          "title": "Famous board games",
+          "publisher": "Dawn, Young World (24 June 2023)",
+          "supports": "Lists Sequence among famous board games: \"It is a strategic card game that combines elements of luck and skill.\""
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Modern: Sequence was designed by Doug Reuter and is published by Jax. Local Pakistani printings are also sold. The market evidence is a two-neighbourhood Karachi survey, not national data."
+    },
+    {
+      "rank": 3,
+      "name": "Scrabble",
+      "localName": "Scrabble",
+      "slug": "scrabble",
+      "kind": "tile",
+      "why": "Pakistan has more World Youth Scrabble champions than any other country, and its school championships draw hundreds of players.",
+      "evidence": [
+        {
+          "url": "https://www.dawn.com/news/1895536",
+          "title": "Pakistan's old English manners spell youth Scrabble success",
+          "publisher": "Dawn, via AFP (3 March 2025)",
+          "supports": "Pakistan has \"more past victors than any other nation since the tournament debuted in 2006\"; \"the word-spelling game has a cult youth following in Pakistan\"; one coach is \"coaching some 6,000 students across Karachi's school system.\""
+        },
+        {
+          "url": "https://tribune.com.pk/story/842483/inter-school-scrabble-championship-karachi-holds-second-biggest-event-in-the-world",
+          "title": "Inter-School Scrabble Championship: Karachi holds second biggest event in the world",
+          "publisher": "The Express Tribune (22 February 2015)",
+          "supports": "The Pakistan Scrabble Association \"featured a record number of 726 players in the 2015 Horlicks Inter-School Scrabble Championship\", \"making it the second largest event in the world in terms of participation\" (the organisers' claim)."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/World_Youth_Scrabble_Championships",
+          "title": "World Youth Scrabble Championships",
+          "publisher": "Wikipedia",
+          "supports": "Pakistani winners in 2013 (Moiz Ullah Baig), 2018 and 2021 (Syed Imaad Ali), 2022 (Ali Salman) and 2024 (Affan Salman); Pakistan also won the best national team award in 2013 and 2018."
+        }
+      ],
+      "confidence": "high",
+      "notes": "High confidence that Scrabble belongs on the list, based on organised play. The evidence is a strong school scene, mostly in Karachi, rather than mass household play, so it ranks below the two games more people already know."
+    },
+    {
+      "rank": 4,
+      "name": "Jenga",
+      "localName": "Jenga",
+      "slug": "jenga",
+      "kind": "dexterity",
+      "why": "Jenga is presented to Pakistani children as a game most of them have played, and it turns up at the new activity cafes in Lahore.",
+      "evidence": [
+        {
+          "url": "https://www.dawn.com/news/1761496",
+          "title": "Famous board games",
+          "publisher": "Dawn, Young World (24 June 2023)",
+          "supports": "\"Most of you may have played Jenga, an absolutely amazing and thrilling game\"."
+        },
+        {
+          "url": "https://www.arabnews.pk/node/2614878/pakistan",
+          "title": "In Lahore's activity-based cafes, youngsters unwind with pottery, lattes and rage rooms",
+          "publisher": "Arab News Pakistan, by Farheen Ale Syed (11 September 2025)",
+          "supports": "\"Aysel, a student busy playing Jenga with her friends, agreed.\" A visitor: \"We play board games like Jenga and sometimes we draw.\""
+        }
+      ],
+      "confidence": "low",
+      "notes": "Two passing mentions, no sales or survey data."
+    },
+    {
+      "rank": 5,
+      "name": "UNO",
+      "localName": "UNO",
+      "slug": "uno",
+      "kind": "card",
+      "why": "UNO is sold widely in Pakistan and is one of the famous games a national newspaper introduces to its young readers, but no Pakistani source measures how widely it is played.",
+      "evidence": [
+        {
+          "url": "https://www.dawn.com/news/1761496",
+          "title": "Famous board games",
+          "publisher": "Dawn, Young World (24 June 2023)",
+          "supports": "\"Uno is a fast-paced and thrilling card game that requires quick thinking and strategic planning.\" The article closes by saying the games it lists \"have achieved widespread recognition and have become a part of our cultural fabric.\""
+        }
+      ],
+      "confidence": "low",
+      "notes": "Single source; Pakistani retailers (Daraz, Naheed, Laptab) list many UNO editions, but listings are not sales data. Mafia was named as a favourite at Boardgame Baithak sessions (Express Tribune, 18 October 2026), and Connect Four and snakes and ladders were the games named at Karachi's Pi Social board game lounge (Dawn Images, 2017); neither has more support than UNO."
+    }
+  ],
+  "openQuestions": "No sales ranking or survey of published games in Pakistan was found; Daraz did not expose sold counts, so the modern order rests on press coverage. Monopoly and Sequence are close for first place; Jenga and UNO each rest on thin evidence and could be swapped with Mafia, Connect Four or Pictionary if better data turns up. On the traditional side, the order of ranks 1 to 3 rests on cultural sources rather than surveys, and the fifth slot (Seep) is a low-confidence judgment among Seep, rummy, teen patti and snakes and ladders. Mahjong is a fast-growing new club scene in Pakistan's big cities (Express Tribune, 4 October 2026) but is not yet widely played. Snooker and billiards are very popular in Pakistan but are cue sports, so they are excluded."
+}

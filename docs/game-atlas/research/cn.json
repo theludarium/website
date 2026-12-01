@@ -1,0 +1,317 @@
+{
+  "iso2": "CN",
+  "country": "China",
+  "researchedOn": "2026-11-30",
+  "summary": "China's tabletop life is built on card and tile games played in homes, parks, and teahouses. Dou Dizhu and mahjong are everyday social games, xiangqi is the classic board game, and Guandan has boomed from Jiangsu and Anhui into a nationwide craze. Among modern games, the homegrown hit Sanguosha leads a market worth 7.825 billion yuan in 2025, alongside Werewolf, the Pokemon TCG, and the Ultraman cards in every schoolyard.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Dou Dizhu (Fight the Landlord)",
+      "localName": "斗地主",
+      "slug": "dou-dizhu",
+      "kind": "card",
+      "why": "China's sports authority estimates that about 140 million people can play it, and national business press calls it the country's most popular card game.",
+      "evidence": [
+        {
+          "url": "https://www.sport.gov.cn/n20001280/n20745751/n20767274/c22083677/content.html",
+          "title": "趣味棋牌竞技化试水用创新做法推动发展",
+          "publisher": "General Administration of Sport of China (国家体育总局)",
+          "supports": "April 2016: \"据估算，全国约有1.4亿人会玩，目前国内有几十个网络平台开设有二打一游戏。\" (estimated 140 million people nationwide play Dou Dizhu, the 二打一 game)."
+        },
+        {
+          "url": "https://www.nbd.com.cn/articles/2016-09-08/1037202.html",
+          "title": "别拿斗地主不当体育项目！它还有个官方称呼，99%的人都想不到！",
+          "publisher": "National Business Daily (每日经济新闻)",
+          "supports": "Calls Dou Dizhu \"中国最受欢迎的扑克牌游戏\" and reports that of 1,017 online games approved in 2016 so far, 49 had 斗地主 in the name."
+        },
+        {
+          "url": "https://www.sport.gov.cn/n20001280/n20067662/n20067613/c22901551/content.html",
+          "title": "趣味棋牌竞技化发展方针中迈出坚实一步",
+          "publisher": "General Administration of Sport of China (国家体育总局)",
+          "supports": "September 2016: the first national championship of competitive 二打一 based on Dou Dizhu launched; the game \"在民间有着广泛的群众基础，深受老百姓喜爱\"."
+        }
+      ],
+      "confidence": "high",
+      "notes": "The 140 million figure is an estimate from 2016 of people who know how to play, not a survey of regular players."
+    },
+    {
+      "rank": 2,
+      "name": "Mahjong",
+      "localName": "麻将",
+      "slug": "mahjong",
+      "kind": "tile",
+      "why": "More than two million Chinese players have registered as mahjong athletes under the national rating system, mahjong tables were a best-selling New Year purchase, and China's sports authority has issued national competition rules since 1998.",
+      "evidence": [
+        {
+          "url": "https://www.chinanews.com.cn/ty/2023/01-18/9938032.shtml",
+          "title": "首届中国麻将公开赛3月开打 超200万人注册为运动员",
+          "publisher": "China News Service (中新网)",
+          "supports": "January 2023: \"麻将运动技术等级评定中心总计发放119万余张业余段位证书，已经有超过两百万名麻将爱好者正式注册成为麻将运动员\", with 140 players at the top amateur rank of 9 dan."
+        },
+        {
+          "url": "https://m.jiemian.com/article/7073702.html",
+          "title": "数据｜春节哪里人打麻将最\"上头\"，年轻人比老年人还痴迷？",
+          "publisher": "Jiemian (界面新闻)",
+          "supports": "Citing Taobao and Baidu data: \"\"麻将机\"成2021年春节最受欢迎年货，日销量同比增长超130%。\" Among people searching for 麻将, \"20-29岁人群最多，占到近4成\"."
+        },
+        {
+          "url": "https://zh.wikipedia.org/wiki/麻将",
+          "title": "麻将",
+          "publisher": "Chinese Wikipedia",
+          "supports": "Mahjong was banned after 1949 as gambling, the ban was formally lifted in 1985, and \"1998年7月，中国国家体育总局制定了国标麻雀玩法\" (national standard rules issued in July 1998)."
+        }
+      ],
+      "confidence": "high",
+      "notes": "The two million figure counts registered athletes in the rating system set up by the International Mahjong League and the Hangzhou branch of the China Qiyuan, not everyone who plays. The search data in Jiemian describes who searches, not who plays. No national count of casual players was found, but the registered player base alone is larger than any figure found for xiangqi or Go."
+    },
+    {
+      "rank": 3,
+      "name": "Xiangqi (Chinese chess)",
+      "localName": "象棋",
+      "slug": "xiangqi",
+      "kind": "board",
+      "why": "China's classic board game, national intangible cultural heritage and an official sport since 1956, whose national amateur championship drew more than one million players.",
+      "evidence": [
+        {
+          "url": "https://paper.people.com.cn/rmrb/html/2024-01/26/nw.D110000renmrb_20240126_3-15.htm",
+          "title": "感受象棋魅力 传承象棋文化",
+          "publisher": "People's Daily (人民日报)",
+          "supports": "January 2024, on the national amateur xiangqi championship: \"在31个省（区、市）组织了800余场线下分站赛，开展7场网络赛区月赛，线上线下参赛人数超过100万，参赛人数创历届之最。\""
+        },
+        {
+          "url": "https://zh.wikipedia.org/wiki/象棋",
+          "title": "象棋",
+          "publisher": "Chinese Wikipedia",
+          "supports": "Listed as a 國家級非物質文化遺產代表性項目 by the State Council in 2008; \"1956年1月，國家體委宣佈將棋類列入體育運動項目\", with the first national championship that December."
+        },
+        {
+          "url": "https://www.sport.gov.cn/n20001280/n20067662/n20067613/c23175359/content.html",
+          "title": "国家体育总局正式同意\"中国象棋\"更名为\"象棋\"",
+          "publisher": "General Administration of Sport of China (国家体育总局)",
+          "supports": "February 2009: the sports authority approved renaming 中国象棋 to 象棋 \"为促进该项目在世界范围内的普及和推广\"."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Xiangqi",
+          "title": "Xiangqi",
+          "publisher": "English Wikipedia",
+          "supports": "Xiangqi \"is widely played in both China and Vietnam\"; a photo caption notes it is \"a popular weekend activity in Beijing.\""
+        }
+      ],
+      "confidence": "high",
+      "notes": "The one million figure counts entrants to one national amateur event (online and offline), run by the Chinese Xiangqi Association, so the true number of players is far larger. Popular claims of a xiangqi population in the hundreds of millions still could not be traced to a source."
+    },
+    {
+      "rank": 4,
+      "name": "Guandan (Throwing Eggs)",
+      "localName": "掼蛋",
+      "slug": "guandan",
+      "kind": "card",
+      "why": "A team card game from Jiangsu and Anhui that boomed nationwide in 2023, with an unofficial estimate of 140 million fans and a place at the National Mind Sports Games.",
+      "evidence": [
+        {
+          "url": "https://www.thepaper.cn/newsDetail_forward_26209662",
+          "title": "从\"游戏牌\"到\"体育牌\"\"文化牌\"，掼蛋为什么这样香？",
+          "publisher": "The Paper (澎湃新闻)",
+          "supports": "January 2024: unofficial statistics say \"仅在江苏和安徽两省就有超过2000万人经常参加各类掼蛋活动，全国掼蛋爱好者已达1.4亿人\"; in 2023 Guandan \"被列为第五届全国智力运动会表演项目\"."
+        },
+        {
+          "url": "https://zh.wikipedia.org/wiki/掼蛋",
+          "title": "掼蛋",
+          "publisher": "Chinese Wikipedia",
+          "supports": "Describes Guandan as having \"再次爆火\" in 2023, and notes the national sports authority's chess and card center issued unified competitive rules for Huai'an Guandan."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "The 140 million figure is explicitly unofficial. Played with two standard decks; no owner or credited designer, so traditional. Some Chinese state media criticized the craze in 2024, which may cool it."
+    },
+    {
+      "rank": 5,
+      "name": "Go (Weiqi)",
+      "localName": "围棋",
+      "slug": "go",
+      "kind": "board",
+      "why": "One of the three great board games of Chinese culture, with a national association that runs more than 20 national youth events a year and has trained nearly 10,000 certified teachers, though its player base looks smaller than the card and tile games above.",
+      "evidence": [
+        {
+          "url": "https://www.bjnews.com.cn/detail/175206493619656.html",
+          "title": "关于\"十五五\"期间进一步加强青少年围棋工作的意见",
+          "publisher": "Chinese Weiqi Association (中国围棋协会), via Beijing News (新京报)",
+          "supports": "July 2025, on the 14th Five-Year Plan period: \"每年开展20多项全国青少年围棋赛事，直接参赛1万人以上\" and \"每年培训围棋教师2000余人\". The association says it will build a statistics system because no national player count exists yet."
+        },
+        {
+          "url": "https://m.bjnews.com.cn/detail/174593746419357.html",
+          "title": "关于开展中级围棋师资培训实施方案",
+          "publisher": "Chinese Weiqi Association (中国围棋协会), via Beijing News (新京报)",
+          "supports": "April 2025: \"全国已有28个省级围棋协会举办近百场初级围棋师资培训\" and \"已培养近万名持证围棋教师\"."
+        },
+        {
+          "url": "https://zh.wikipedia.org/wiki/围棋",
+          "title": "围棋",
+          "publisher": "Chinese Wikipedia",
+          "supports": "\"圍棋運動现已遍佈世界各地，但唯日本、韓國、中国大陆與台灣最為興盛\"; more than 40 million players worldwide as of mid-2008, most in East Asia, citing the International Go Federation."
+        },
+        {
+          "url": "https://www.intergofed.org/asia/",
+          "title": "Asia members",
+          "publisher": "International Go Federation",
+          "supports": "Lists the Chinese Weiqi Association as China's member association since 1982."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "The association itself says China has no national Go player count yet. Gomoku (五子棋), Chinese checkers (跳棋), and Aeroplane Chess (飞行棋, a ludo variant) are very widely known and could challenge this spot, but no participation figures for them were found."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "Sanguosha (Legends of the Three Kingdoms)",
+      "localName": "三国杀",
+      "slug": "sanguosha",
+      "kind": "card",
+      "why": "China's homegrown hobby card game hit sells more than five million sets a year, and its online version has more than 400 million registered users, by far the biggest figures for any modern tabletop game in China.",
+      "evidence": [
+        {
+          "url": "https://c.m.163.com/news/a/KVFPIC5T051489O2.html",
+          "title": "桌游报告：市场规模达78亿元 玩法创意具备高价值",
+          "publisher": "Gamma Data (伽马数据), via NetEase News",
+          "supports": "June 2026, from the 《桌游发展研究报告》 by 中国音数协游戏工委, 伽马数据 and 杭州游卡: \"《三国杀》系列卡牌年销售额超500万套，线上版本累计注册用户超4亿。\" The same report puts China's 2025 board game market at \"78.25亿元\"."
+        },
+        {
+          "url": "https://t.cj.sina.com.cn/articles/view/3231588240/c09e1f9000102440w",
+          "title": "桌游报告：市场规模达78亿元 玩法创意具备高价值",
+          "publisher": "Sina Finance (新浪财经)",
+          "supports": "Republishes the same report figures, including \"《三国杀》系列卡牌年销售额超500万套，线上版本累计注册用户超4亿。\""
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Sanguosha",
+          "title": "Legends of the Three Kingdoms",
+          "publisher": "English Wikipedia",
+          "supports": "Citing China Daily: \"Sales of LTK totaled 20 million yuan in 2009, and 100 million yuan in 2010.\""
+        },
+        {
+          "url": "https://zh.wikipedia.org/wiki/三国杀",
+          "title": "三国杀",
+          "publisher": "Chinese Wikipedia",
+          "supports": "Describes it as \"主要流行于兩岸四地的桌上纸牌游戲和網上遊戲\", designed originally by Huang Kai (KayaK) and published by YOKA Games; its online version was \"大陆第1款商业網上桌上游戏\"."
+        }
+      ],
+      "confidence": "high",
+      "notes": "The sales figure comes from an industry report co-written by Sanguosha's own publisher (Hangzhou Youka, YOKA Games), so it is a publisher figure. The 400 million registered users are cumulative accounts for the online version, not active players of the card game."
+    },
+    {
+      "rank": 2,
+      "name": "Werewolf (Langrensha)",
+      "localName": "狼人杀",
+      "slug": "mafia",
+      "kind": "card",
+      "why": "The social deduction game became China's hottest party game around 2016, filled board game bars, spun off dozens of apps and online shows, and its descendants still drive the clubs today.",
+      "evidence": [
+        {
+          "url": "https://zh.wikipedia.org/wiki/狼人杀",
+          "title": "狼人殺",
+          "publisher": "Chinese Wikipedia",
+          "supports": "The 狼人杀 board game was published in 2010 by Beijing's 大魔王桌遊俱樂部 and now by 狼人殺（海南）文化傳媒有限公司; lists the 2016 mainland online show 《饭局的诱惑》 among spin-off variety programs."
+        },
+        {
+          "url": "https://news.pedaily.cn/202002/451326.shtml",
+          "title": "风口上，狼人选择不杀了",
+          "publisher": "PEdaily (投资界), from the WeChat column 吴怼怼",
+          "supports": "February 2020: by the second half of 2017 \"市面上至少有40款狼人杀APP\"; in 2016 the app 天天狼人杀 drew interest from \"近30家投资机构\"; the article also describes the offline boom cooling and the flagship club JYclub closing its stores in November 2019."
+        },
+        {
+          "url": "https://www.nbd.com.cn/articles/2022-04-10/2211502.html",
+          "title": "闭店潮之下，剧本杀靠《血染钟楼》续命？",
+          "publisher": "National Business Daily (每日经济新闻)",
+          "supports": "April 2022: describes Blood on the Clocktower as \"《狼人杀》进阶版\", showing Werewolf as the reference point for China's social deduction scene."
+        },
+        {
+          "url": "https://zh.wikipedia.org/wiki/%E6%AE%BA%E4%BA%BA%E9%81%8A%E6%88%B2",
+          "title": "殺人遊戲",
+          "publisher": "Chinese Wikipedia",
+          "supports": "Calls 狼人杀 the form of Werewolf \"大中華地區流行\" (popular in Greater China)."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Derived from Mafia (Dimitry Davidoff) and The Werewolves of Millers Hollow; the Chinese edition is an owned, published product, so modern. Shares the mafia slug with Mafia and Werewolf in other countries. NetEase's official Werewolf app claims \"2亿\" players on its store page, but that is marketing for a digital game and was not used. No player count for the card game was found, and sources agree the offline peak was around 2016 to 2017."
+    },
+    {
+      "rank": 3,
+      "name": "Pokemon Trading Card Game",
+      "localName": "宝可梦集换式卡牌游戏",
+      "slug": "pokemon-tcg",
+      "kind": "card",
+      "why": "Since the Simplified Chinese edition launched in 2022, organized play has grown fast: the Beijing Masters went from more than 3,000 players in 2023 to nearly 7,000 in 2025.",
+      "evidence": [
+        {
+          "url": "https://www.gcores.com/articles/204633",
+          "title": "2025宝可梦北京大师赛圆满落幕",
+          "publisher": "GCORES (机核)",
+          "supports": "September 2025: \"本次北京大师赛共吸引参赛选手近七千人，到场游客两万六千余人\"; the Masters series \"自宝可梦简中版卡牌发布以来已连续举办十一场\"."
+        },
+        {
+          "url": "https://cn.chinadaily.com.cn/a/202306/25/WS6497c725a310ba94c561340a.html",
+          "title": "宝可梦卡牌2023北京大师赛热血来袭",
+          "publisher": "China Daily (中国日报网)",
+          "supports": "June 2023: \"逾3000名来自五湖四海的宝可梦训练家聚首京城\", a record for the event, with Shenzhen and Shanghai Masters to follow."
+        },
+        {
+          "url": "https://zh.wikipedia.org/wiki/%E5%AF%B6%E5%8F%AF%E5%A4%A2%E9%9B%86%E6%8F%9B%E5%BC%8F%E5%8D%A1%E7%89%8C%E9%81%8A%E6%88%B2",
+          "title": "寶可夢集換式卡牌遊戲",
+          "publisher": "Chinese Wikipedia",
+          "supports": "\"中國大陸則在2022年10月28日發售簡體中文版\", with a run of Simplified Chinese products through 2023."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Organized play evidence only; no mainland sales figure was found. The 2026 Gamma Data board game report also names the Simplified Chinese launch as a growth driver but gives no number."
+    },
+    {
+      "rank": 4,
+      "name": "Ultraman cards (Kayou)",
+      "localName": "奥特曼卡片 (卡游)",
+      "slug": "ultraman-cards",
+      "kind": "card",
+      "why": "Kayou's licensed collectible cards, led by Ultraman, are the biggest card product in China by far, with 8.2 billion yuan of card sales in 2024, and children trade and battle with them in schoolyards across the country.",
+      "evidence": [
+        {
+          "url": "https://www.yicai.com/news/102576171.html",
+          "title": "卡游二次递表港交所：营收大增、多IP发展，领跑泛娱乐行业",
+          "publisher": "Yicai (第一财经)",
+          "supports": "April 2025, from Kayou's Hong Kong listing filing: trading card revenue was \"人民币 39.3亿元、 21.79亿元及 82亿元\" in 2022, 2023 and 2024; \"核心产品集换式卡牌市场份额已达71.1%\"; \"目前卡游销量前列的IP有奥特曼、小马宝莉等\"."
+        },
+        {
+          "url": "https://www.tmtpost.com/6289074.html",
+          "title": "奥特曼卡牌，小学生家长的新型收割机",
+          "publisher": "TMTPost (钛媒体), from NetEase Tech",
+          "supports": "October 2022: \"市面上的奥特曼卡牌，大多数都出自一家名为\"卡游\"的浙江公司\"; unlike older collectible cards, \"奥特曼卡牌则多了一项玩法\", namely 竞技 (competitive play); describes primary school children buying cards heavily."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Sales evidence is strong, but these cards are bought mostly to collect and trade, and the battle rules are simple, so their place on a list of games played is a judgment call. The revenue covers all of Kayou's licensed card lines (Ultraman, My Little Pony and others), not Ultraman alone. Modern: a published product owned by Kayou under license. Not the same as Bandai's separate Ultraman Card Game."
+    },
+    {
+      "rank": 5,
+      "name": "Blood on the Clocktower",
+      "localName": "血染钟楼",
+      "slug": "blood-on-the-clocktower",
+      "kind": "card",
+      "why": "The social deduction game swept China's board game bars and murder mystery shops in 2022, and national business press called it young people's new social game.",
+      "evidence": [
+        {
+          "url": "https://www.nbd.com.cn/articles/2022-04-10/2211502.html",
+          "title": "闭店潮之下，剧本杀靠《血染钟楼》续命？",
+          "publisher": "National Business Daily (每日经济新闻)",
+          "supports": "April 2022: \"作为狼人杀进阶版，《血染钟楼》正在年轻人群体中流行开来\"; \"百度搜索显示，《血染钟楼》的相关搜索结果超过406万\"; its Baidu index rose from 3419 on March 27 to 10252 on April 8."
+        },
+        {
+          "url": "https://m.huxiu.com/article/553716.html",
+          "title": "拯救了剧本杀店的《血染钟楼》，到底是个什么游戏",
+          "publisher": "Huxiu (虎嗅), from 游戏研究社",
+          "supports": "May 2022: the game \"在短短数月席卷全国线下游戏领域\"; also reports that copies in Chinese shops were unlicensed until a Chinese company partnered with publisher The Pandemonium Institute."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Designed by Steven Medway and published by The Pandemonium Institute, so modern. The evidence is from the 2022 boom; a 2023 commentary reprinted by CBNData said it had cooled in the largest cities, and no player count was found. Monopoly (大富翁) and UNO were dropped from this list: no mainland sales or survey evidence was found for either, 大富翁 in China is best known as a video game series, and a September 2025 Baijing article on Mattel163 says UNO's \"国内虽然热度一般\" (popularity in China is only average)."
+    }
+  ],
+  "openQuestions": "Still no national survey of what Chinese people play: the best evidence is the 2016 sports authority estimate for Dou Dizhu, registered player counts for mahjong, event entries for xiangqi and Go, and the 2026 Gamma Data board game report, which excludes traditional games, Jubensha, and collectible cards. The Chinese Weiqi Association says it has no national Go count yet. Open: whether Kayou's Ultraman cards belong on a list of games played rather than collected; a player count for the Werewolf card game; mainland sales for the Pokemon TCG; and whether Gomoku, Chinese checkers, or Aeroplane Chess outrank Go. A Shangpu consulting report on the board game market (survey.shangpu-china.com) could not be read as text. Jubensha (script murder mystery games) is a huge industry but is a genre, not a single game, so it was left off."
+}

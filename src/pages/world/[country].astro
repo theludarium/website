@@ -1,0 +1,264 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import NewsletterForm from '@/components/NewsletterForm.astro';
+import { ATLAS, countriesByName, gameFor, type AtlasCountry, type AtlasPick } from '@/lib/game-atlas';
+import { FOUNDER, SITE } from '@/lib/site';
+
+export function getStaticPaths() {
+  return ATLAS.countries.map((country) => ({ params: { country: country.slug }, props: { country } }));
+}
+
+interface Props {
+  country: AtlasCountry;
+}
+
+const { country } = Astro.props;
+const others = countriesByName().filter((c) => c.slug !== country.slug);
+
+// Number every source once, in order of first use, so the lists can cite them as [1], [2].
+const sources: { url: string; title: string; publisher: string }[] = [];
+function cite(p: AtlasPick): number[] {
+  return p.evidence.map((e) => {
+    let i = sources.findIndex((s) => s.url === e.url);
+    if (i < 0) {
+      sources.push({ url: e.url, title: e.title, publisher: e.publisher });
+      i = sources.length - 1;
+    }
+    return i + 1;
+  });
+}
+const lists = [
+  { key: 'traditional', heading: `Traditional games in ${country.name}`, picks: country.traditional.map((p) => ({ ...p, refs: cite(p), game: gameFor(p.slug) })) },
+  { key: 'modern', heading: `Modern games in ${country.name}`, picks: country.modern.map((p) => ({ ...p, refs: cite(p), game: gameFor(p.slug) })) },
+];
+
+const sure = { high: 'Strong evidence', medium: 'Good evidence', low: 'Thin evidence' } as const;
+const short = (s?: string) => s?.replace(/\s*\(.*?\)\s*/g, ' ').trim();
+const topTrad = short(country.traditional[0]?.name);
+const topModern = short(country.modern[0]?.name);
+const words = ['no', 'one', 'two', 'three', 'four', 'five'];
+const count = (n: number) => words[n] ?? String(n);
+const full = `The most popular board and card games in ${country.name}: ${count(country.traditional.length)} traditional${topTrad ? `, led by ${topTrad}` : ''}, and ${count(country.modern.length)} modern${topModern ? `, led by ${topModern}` : ''}. Ranked with sources.`;
+const description = full.length <= 160 ? full : `The most popular board and card games in ${country.name}, traditional${topTrad ? ` (led by ${topTrad})` : ''} and modern, ranked with sources.`;
+
+const url = `${SITE.url}/world/${country.slug}/`;
+const structuredData = {
+  '@context': 'https://schema.org',
+  '@graph': lists.map((l) => ({
+    '@type': 'ItemList',
+    name: l.heading,
+    url: `${url}#${l.key}`,
+    itemListOrder: 'https://schema.org/ItemListOrderDescending',
+    numberOfItems: l.picks.length,
+    itemListElement: l.picks.map((p) => ({
+      '@type': 'ListItem',
+      position: p.rank,
+      name: p.name,
+      ...(p.game?.href ? { url: `${SITE.url}${p.game.href}` } : {}),
+    })),
+  })),
+};
+const researched = new Date(country.researchedOn).toLocaleDateString('en-US', { month: 'long', year: 'numeric', timeZone: 'UTC' });
+---
+
+<BaseLayout title={`The Most Popular Board Games in ${country.name}`} description={description}>
+  <script type="application/ld+json" set:html={JSON.stringify(structuredData)} />
+
+  <article class="container country">
+    <p class="eyebrow"><a href="/world/">The Game Atlas</a></p>
+    <h1>What {country.name} plays</h1>
+    <p class="lede">{country.summary}</p>
+    <p class="country__globe"><a class="button button--ghost" href={`/world/?c=${country.slug}`}>See {country.name} on the globe</a></p>
+
+    {
+      lists.map((l) => (
+        <section class="country__list" id={l.key}>
+          <h2>{l.heading}</h2>
+          {l.picks.length < 5 && (
+            <p class="country__note">
+              {l.picks.length === 0
+                ? `We have not found solid evidence yet for which ${l.key} games are most played in ${country.name}, so we are leaving this list empty rather than guessing.`
+                : `We could only find solid evidence for ${l.picks.length} ${l.key} games in ${country.name}, so the list stops there rather than guessing.`}
+            </p>
+          )}
+          <ol>
+            {l.picks.map((p) => (
+              <li class="card pick">
+                <span class="pick__rank" aria-hidden="true">
+                  {p.rank}
+                </span>
+                <div>
+                  <h3 class="pick__name">
+                    {p.game?.href ? <a href={p.game.href}>{p.name}</a> : p.name}
+                    {p.localName && p.localName !== p.name && <span class="pick__local">{p.localName}</span>}
+                  </h3>
+                  <p>{p.why}</p>
+                  <p class="pick__meta">
+                    <span class:list={['pick__sure', `is-${p.confidence}`]}>{sure[p.confidence]}</span>
+                    <span>
+                      Sources:{' '}
+                      {p.refs.map((r, i) => (
+                        <>
+                          {i > 0 && ', '}
+                          <a href={`#source-${r}`}>[{r}]</a>
+                        </>
+                      ))}
+                    </span>
+                    {p.game?.href && (
+                      <a class="text-link" href={p.game.href}>
+                        {p.game.linkLabel || 'Learn to play'}
+                      </a>
+                    )}
+                  </p>
+                </div>
+              </li>
+            ))}
+          </ol>
+        </section>
+      ))
+    }
+
+    <section class="country__sources">
+      <h2>Sources</h2>
+      <p class="country__note">Researched in {researched}. "Popular" means how many people play a game, not how well critics rate it. <a href="/world/#atlas-method">How we ranked them</a>.</p>
+      <ol>
+        {
+          sources.map((s, i) => (
+            <li id={`source-${i + 1}`}>
+              <a href={s.url} rel="noopener" target="_blank">
+                {s.title}
+              </a>
+              {s.publisher && <span>, {s.publisher}</span>}
+            </li>
+          ))
+        }
+      </ol>
+      <p class="country__note">Know {country.name} better than our sources do? <a href={`mailto:${FOUNDER.email}?subject=Game%20Atlas%3A%20${encodeURIComponent(country.name)}`}>Send a correction</a>.</p>
+    </section>
+
+    <section class="country__signup">
+      <h2>Get the next wave of countries</h2>
+      <NewsletterForm id="country-newsletter" />
+    </section>
+
+    <nav class="country__others" aria-label="Other countries">
+      <h2>More countries</h2>
+      <ul>
+        {
+          others.map((c) => (
+            <li>
+              <a href={`/world/${c.slug}/`}>{c.name}</a>
+            </li>
+          ))
+        }
+      </ul>
+    </nav>
+  </article>
+</BaseLayout>
+
+<style>
+  .country {
+    max-width: var(--width-content);
+    padding-block: var(--space-8) var(--space-9);
+  }
+
+  .country h1 {
+    font-size: var(--text-3xl);
+  }
+
+  .country__globe {
+    margin-block: var(--space-5) var(--space-7);
+  }
+
+  .country__list ol {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    gap: var(--space-3);
+  }
+
+  .pick {
+    display: grid;
+    grid-template-columns: 2.25rem 1fr;
+    gap: var(--space-3);
+    padding: var(--space-5);
+  }
+
+  .pick__rank {
+    font-family: var(--font-display);
+    font-size: var(--text-2xl);
+    line-height: 1.1;
+    color: var(--color-accent);
+  }
+
+  .pick__name {
+    margin: 0 0 var(--space-2);
+    font-size: var(--text-xl);
+  }
+
+  .pick__local {
+    display: block;
+    margin-top: var(--space-1);
+    font-family: var(--font-body);
+    font-size: var(--text-sm);
+    font-weight: 400;
+    color: var(--color-text-muted);
+  }
+
+  .pick p {
+    margin: 0;
+  }
+
+  .pick__meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2) var(--space-4);
+    margin-top: var(--space-3) !important;
+    font-size: var(--text-sm);
+    color: var(--color-text-muted);
+  }
+
+  .pick__sure::before {
+    content: '';
+    display: inline-block;
+    width: 0.55em;
+    height: 0.55em;
+    margin-right: 0.4em;
+    border-radius: 50%;
+    background: var(--color-stone);
+  }
+
+  .pick__sure.is-high::before {
+    background: var(--color-primary);
+  }
+
+  .pick__sure.is-medium::before {
+    background: var(--color-cta);
+  }
+
+  .country__list,
+  .country__sources,
+  .country__signup,
+  .country__others {
+    margin-top: var(--space-7);
+  }
+
+  .country__sources ol {
+    font-size: var(--text-sm);
+    padding-left: 1.5rem;
+    overflow-wrap: anywhere;
+  }
+
+  .country__note {
+    font-size: var(--text-sm);
+    color: var(--color-text-muted);
+  }
+
+  .country__others ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2) var(--space-4);
+  }
+</style>

@@ -1,0 +1,533 @@
+{
+  "2ool-ameme": {
+    "href": "/articles/how-to-play-2ool-ameme/",
+    "label": "How to play 2ool Ameme"
+  },
+  "30-seconds": {
+    "href": "/articles/how-to-play-30-seconds/",
+    "label": "How to play 30 Seconds"
+  },
+  "a-math": {
+    "href": "/articles/how-to-play-a-math/",
+    "label": "How to play A-Math"
+  },
+  "ayo": {
+    "href": "/articles/how-to-play-ayo/",
+    "label": "How to play Ayo"
+  },
+  "backgammon": {
+    "href": "/articles/how-to-play-backgammon/",
+    "label": "How to play backgammon"
+  },
+  "bang": {
+    "href": "/articles/how-to-play-bang/",
+    "label": "How to play Bang!"
+  },
+  "bao": {
+    "href": "/articles/how-to-play-bao/",
+    "label": "How to play Bao"
+  },
+  "basra": {
+    "href": "/articles/how-to-play-basra/",
+    "label": "How to play Basra"
+  },
+  "basta": {
+    "href": "/articles/how-to-play-basta/",
+    "label": "How to play Basta"
+  },
+  "batak": {
+    "href": "/articles/how-to-play-batak/",
+    "label": "How to play Batak"
+  },
+  "belote": {
+    "href": "/articles/how-to-play-belote/",
+    "label": "How to play Belote"
+  },
+  "big-two": {
+    "href": "/articles/how-to-play-big-two/",
+    "label": "How to play Pusoy Dos"
+  },
+  "blood-on-the-clocktower": {
+    "href": "/articles/how-to-play-blood-on-the-clocktower/",
+    "label": "How to play Blood on the Clocktower"
+  },
+  "blue-marble": {
+    "href": "/articles/how-to-play-blue-marble/",
+    "label": "How to play Blue Marble"
+  },
+  "bridge": {
+    "href": "/articles/how-to-play-bridge/",
+    "label": "How to play Contract bridge",
+    "name": "Contract bridge"
+  },
+  "brisca": {
+    "href": "/articles/how-to-play-brisca/",
+    "label": "How to play Brisca"
+  },
+  "briscola": {
+    "href": "/articles/how-to-play-briscola/",
+    "label": "How to play Briscola"
+  },
+  "buraco": {
+    "href": "/articles/how-to-play-buraco/",
+    "label": "How to play Buraco"
+  },
+  "burraco": {
+    "href": "/articles/how-to-play-burraco/",
+    "label": "How to play Burraco"
+  },
+  "business-rummy": {
+    "href": "/articles/how-to-play-business-rummy/",
+    "label": "How to play Business"
+  },
+  "call-bridge": {
+    "href": "/articles/how-to-play-call-bridge/",
+    "label": "How to play Call Bridge"
+  },
+  "cangkul": {
+    "href": "/articles/how-to-play-cangkul/",
+    "label": "How to play Cangkul"
+  },
+  "carcassonne": {
+    "href": "/academy/carcassonne/how-to-play-carcassonne/",
+    "label": "Start the Carcassonne course"
+  },
+  "carrom": {
+    "href": "/articles/how-to-play-carrom/",
+    "label": "How to play Carrom"
+  },
+  "catan": {
+    "href": "/academy/catan/what-is-catan/",
+    "label": "Start the Catan course"
+  },
+  "checkers": {
+    "href": "/articles/how-to-play-checkers/",
+    "label": "How to play checkers"
+  },
+  "chess": {
+    "href": "/academy/chess/how-to-set-up-a-chess-board/",
+    "label": "Start the chess course"
+  },
+  "clue": {
+    "href": "/articles/clue-rules/",
+    "label": "How to play Clue"
+  },
+  "codenames": {
+    "href": "/academy/codenames/how-to-play-codenames/",
+    "label": "Start the Codenames course"
+  },
+  "congklak": {
+    "href": "/articles/how-to-play-congklak/",
+    "label": "How to play Congklak"
+  },
+  "connect-four": {
+    "href": "/articles/how-to-play-connect-four/",
+    "label": "How to play Connect Four"
+  },
+  "conquian": {
+    "href": "/articles/how-to-play-conquian/",
+    "label": "How to play Conquián"
+  },
+  "court-piece": {
+    "href": "/articles/how-to-play-court-piece/",
+    "label": "How to play Rung"
+  },
+  "cribbage": {
+    "href": "/articles/how-to-play-cribbage/",
+    "label": "How to play Cribbage"
+  },
+  "crokinole": {
+    "href": "/academy/crokinole/how-to-play-crokinole/",
+    "label": "Start the crokinole course"
+  },
+  "da-vinci-code": {
+    "href": "/articles/how-to-play-da-vinci-code/",
+    "label": "How to play The Da Vinci Code"
+  },
+  "daifugo": {
+    "href": "/articles/how-to-play-daifugo/",
+    "label": "How to play Daifugo"
+  },
+  "dead-mans-draw": {
+    "href": "/articles/how-to-play-dead-mans-draw/",
+    "label": "How to play Zir Khaki"
+  },
+  "dixit": {
+    "href": "/articles/how-to-play-dixit/",
+    "label": "How to play Dixit"
+  },
+  "dobble": {
+    "href": "/articles/how-to-play-dobble/",
+    "label": "How to play Dobble"
+  },
+  "dominoes": {
+    "href": "/articles/how-to-play-dominoes/",
+    "label": "How to play Dominoes"
+  },
+  "doppelkopf": {
+    "href": "/articles/how-to-play-doppelkopf/",
+    "label": "How to play Doppelkopf"
+  },
+  "dou-dizhu": {
+    "href": "/articles/how-to-play-dou-dizhu/",
+    "label": "How to play Dou Dizhu"
+  },
+  "dummy": {
+    "href": "/articles/how-to-play-dummy/",
+    "label": "How to play Dummy"
+  },
+  "dungeons-and-dragons": {
+    "href": "/articles/how-to-play-dnd-for-beginners/",
+    "label": "How to play D&D",
+    "name": "Dungeons & Dragons"
+  },
+  "durak": {
+    "href": "/articles/how-to-play-durak/",
+    "label": "How to play Durak"
+  },
+  "estimation": {
+    "href": "/articles/how-to-play-estimation/",
+    "label": "How to play Estimation"
+  },
+  "euchre": {
+    "href": "/articles/how-to-play-euchre/",
+    "label": "How to play Euchre"
+  },
+  "exploding-kittens": {
+    "href": "/articles/how-to-play-exploding-kittens/",
+    "label": "How to play Exploding Kittens"
+  },
+  "five-hundred": {
+    "href": "/articles/how-to-play-five-hundred/",
+    "label": "How to play Five Hundred"
+  },
+  "flip-7": {
+    "href": "/academy/flip-7/how-to-play-flip-7/",
+    "label": "Start the Flip 7 course"
+  },
+  "french-tarot": {
+    "href": "/articles/how-to-play-french-tarot/",
+    "label": "How to play French tarot",
+    "name": "French tarot"
+  },
+  "game-of-the-generals": {
+    "href": "/articles/how-to-play-game-of-the-generals/",
+    "label": "How to play Game of the Generals"
+  },
+  "gebeta": {
+    "href": "/articles/how-to-play-gebeta/",
+    "label": "How to play Gebeta"
+  },
+  "go": {
+    "href": "/articles/how-to-play-go/",
+    "label": "How to play Go",
+    "name": "Go"
+  },
+  "go-stop": {
+    "href": "/articles/how-to-play-go-stop/",
+    "label": "How to play Go-Stop"
+  },
+  "gomoku": {
+    "href": "/articles/how-to-play-gomoku/",
+    "label": "How to play Omok"
+  },
+  "guandan": {
+    "href": "/articles/how-to-play-guandan/",
+    "label": "How to play Guandan"
+  },
+  "halli-galli": {
+    "href": "/articles/how-to-play-halli-galli/",
+    "label": "How to play Halli Galli"
+  },
+  "hokm": {
+    "href": "/articles/how-to-play-hokm/",
+    "label": "How to play Hokm"
+  },
+  "imagem-e-acao": {
+    "href": "/articles/how-to-play-imagem-e-acao/",
+    "label": "How to play Imagem & Ação"
+  },
+  "imaginarium": {
+    "href": "/articles/how-to-play-imaginarium/",
+    "label": "How to play Imaginarium"
+  },
+  "janggi": {
+    "href": "/articles/how-to-play-janggi/",
+    "label": "How to play Janggi"
+  },
+  "jenga": {
+    "href": "/articles/how-to-play-jenga/",
+    "label": "How to play Jenga"
+  },
+  "kadi": {
+    "href": "/articles/how-to-play-kadi/",
+    "label": "How to play Kadi"
+  },
+  "loteria": {
+    "href": "/articles/how-to-play-loteria/",
+    "label": "How to play Lotería"
+  },
+  "lotto": {
+    "href": "/articles/how-to-play-lotto/",
+    "label": "How to play Russian lotto"
+  },
+  "ludo": {
+    "href": "/articles/how-to-play-ludo/",
+    "label": "How to play Ludo"
+  },
+  "mafia": {
+    "href": "/articles/how-to-play-mafia/",
+    "label": "How to play Mafia (Werewolf)",
+    "name": "Mafia (Werewolf)"
+  },
+  "magic": {
+    "href": "/academy/magic/how-to-start-playing-magic/",
+    "label": "Start the Magic course",
+    "name": "Magic: The Gathering"
+  },
+  "mahjong": {
+    "href": "/articles/how-to-play-mahjong/",
+    "label": "How to play Mahjong"
+  },
+  "makruk": {
+    "href": "/articles/how-to-play-makruk/",
+    "label": "How to play Makruk"
+  },
+  "maraton": {
+    "href": "/articles/how-to-play-maraton/",
+    "label": "How to play Maratón"
+  },
+  "monopoly": {
+    "href": "/articles/how-to-play-monopoly/",
+    "label": "How to play Monopoly"
+  },
+  "morabaraba": {
+    "href": "/articles/how-to-play-morabaraba/",
+    "label": "How to play Morabaraba"
+  },
+  "mus": {
+    "href": "/articles/how-to-play-mus/",
+    "label": "How to play Mus"
+  },
+  "okey": {
+    "href": "/articles/how-to-play-okey/",
+    "label": "How to play Okey"
+  },
+  "old-maid": {
+    "href": "/articles/how-to-play-old-maid/",
+    "label": "How to play Babanuki"
+  },
+  "one-piece-card-game": {
+    "href": "/academy/one-piece-card-game/how-to-play-one-piece-card-game/",
+    "label": "Start the One Piece course"
+  },
+  "othello": {
+    "href": "/articles/how-to-play-othello/",
+    "label": "How to play Othello"
+  },
+  "parchis": {
+    "href": "/articles/how-to-play-parchis/",
+    "label": "How to play Parchís"
+  },
+  "parques": {
+    "href": "/articles/how-to-play-parques/",
+    "label": "How to play Parqués"
+  },
+  "pasur": {
+    "href": "/articles/how-to-play-pasur/",
+    "label": "How to play Pasur"
+  },
+  "perfil": {
+    "href": "/articles/how-to-play-perfil/",
+    "label": "How to play Perfil"
+  },
+  "phom": {
+    "href": "/articles/how-to-play-phom/",
+    "label": "How to play Phom"
+  },
+  "pisti": {
+    "href": "/articles/how-to-play-pisti/",
+    "label": "How to play Pishti"
+  },
+  "pokemon-tcg": {
+    "href": "/academy/pokemon-tcg/how-to-start-pokemon-tcg/",
+    "label": "Start the Pokémon TCG course"
+  },
+  "poker": {
+    "href": "/articles/how-to-play-poker/",
+    "label": "How to play Poker"
+  },
+  "president": {
+    "href": "/articles/how-to-play-president/",
+    "label": "How to play Slave"
+  },
+  "risk": {
+    "href": "/articles/risk-rules/",
+    "label": "How to play Risk"
+  },
+  "rummikub": {
+    "href": "/articles/how-to-play-rummikub/",
+    "label": "How to play Rummikub"
+  },
+  "rummy": {
+    "href": "/articles/how-to-play-rummy/",
+    "label": "How to play Rummy"
+  },
+  "sanguosha": {
+    "href": "/articles/how-to-play-sanguosha/",
+    "label": "How to play Sanguosha"
+  },
+  "scarabeo": {
+    "href": "/articles/how-to-play-scarabeo/",
+    "label": "How to play Scarabeo"
+  },
+  "scopa": {
+    "href": "/articles/how-to-play-scopa/",
+    "label": "How to play Scopa"
+  },
+  "scotland-yard": {
+    "href": "/articles/how-to-play-scotland-yard/",
+    "label": "How to play Scotland Yard"
+  },
+  "scrabble": {
+    "href": "/articles/how-to-play-scrabble/",
+    "label": "How to play Scrabble"
+  },
+  "seep": {
+    "href": "/articles/how-to-play-seep/",
+    "label": "How to play Seep"
+  },
+  "seka-ethiopia": {
+    "href": "/articles/how-to-play-seka/",
+    "label": "How to play Seka"
+  },
+  "sequence": {
+    "href": "/articles/sequence-game-rules/",
+    "label": "How to play Sequence"
+  },
+  "shelem": {
+    "href": "/articles/how-to-play-shelem/",
+    "label": "How to play Shelem"
+  },
+  "shogi": {
+    "href": "/articles/how-to-play-shogi/",
+    "label": "How to play Shogi"
+  },
+  "skat": {
+    "href": "/articles/how-to-play-skat/",
+    "label": "How to play Skat"
+  },
+  "skyjo": {
+    "href": "/articles/how-to-play-skyjo/",
+    "label": "How to play Skyjo"
+  },
+  "snakes-and-ladders": {
+    "href": "/articles/how-to-play-snakes-and-ladders/",
+    "label": "How to play Snakes and Ladders"
+  },
+  "solitaire": {
+    "href": "/articles/how-to-play-solitaire/",
+    "label": "How to play Solitaire"
+  },
+  "sungka": {
+    "href": "/articles/how-to-play-sungka/",
+    "label": "How to play Sungka"
+  },
+  "taboo": {
+    "href": "/articles/how-to-play-taboo/",
+    "label": "How to play Taboo"
+  },
+  "teen-patti": {
+    "href": "/articles/how-to-play-teen-patti/",
+    "label": "How to play Teen Patti"
+  },
+  "the-game-of-life": {
+    "href": "/articles/how-to-play-the-game-of-life/",
+    "label": "How to play The Game of Life",
+    "name": "The Game of Life"
+  },
+  "thunee": {
+    "href": "/articles/how-to-play-thunee/",
+    "label": "How to play Thunee"
+  },
+  "ticket-to-ride": {
+    "href": "/academy/ticket-to-ride/how-to-play-ticket-to-ride/",
+    "label": "Start the Ticket to Ride course"
+  },
+  "tien-len": {
+    "href": "/articles/how-to-play-tien-len/",
+    "label": "How to play Tien len"
+  },
+  "tio-rico": {
+    "href": "/articles/how-to-play-tio-rico/",
+    "label": "How to play Tío Rico Mc. Pato"
+  },
+  "tong-its": {
+    "href": "/articles/how-to-play-tong-its/",
+    "label": "How to play Tong-its"
+  },
+  "tressette": {
+    "href": "/articles/how-to-play-tressette/",
+    "label": "How to play Tressette"
+  },
+  "trivial-pursuit": {
+    "href": "/articles/how-to-play-trivial-pursuit/",
+    "label": "How to play Trivial Pursuit"
+  },
+  "truco": {
+    "href": "/articles/how-to-play-truco/",
+    "label": "How to play Truco"
+  },
+  "turista": {
+    "href": "/articles/how-to-play-turista/",
+    "label": "How to play Turista"
+  },
+  "tute": {
+    "href": "/articles/how-to-play-tute/",
+    "label": "How to play Tute"
+  },
+  "twenty-nine": {
+    "href": "/articles/how-to-play-twenty-nine/",
+    "label": "How to play Twenty-nine"
+  },
+  "tysiac": {
+    "href": "/articles/how-to-play-tysiac/",
+    "label": "How to play Tysiąc"
+  },
+  "ultraman-cards": {
+    "href": "/articles/how-to-play-ultraman-cards/",
+    "label": "About Ultraman cards"
+  },
+  "uno": {
+    "href": "/articles/how-to-play-uno/",
+    "label": "How to play UNO"
+  },
+  "virus": {
+    "href": "/articles/how-to-play-virus/",
+    "label": "How to play Virus!"
+  },
+  "war": {
+    "href": "/articles/how-to-play-war/",
+    "label": "How to play War"
+  },
+  "whot": {
+    "href": "/articles/how-to-play-whot/",
+    "label": "How to play Whot"
+  },
+  "xiangqi": {
+    "href": "/articles/how-to-play-xiangqi/",
+    "label": "How to play Xiangqi"
+  },
+  "yahtzee": {
+    "href": "/articles/how-to-play-yahtzee/",
+    "label": "How to play Yahtzee"
+  },
+  "yugioh": {
+    "href": "/academy/yugioh/how-to-play-yugioh/",
+    "label": "Start the Yu-Gi-Oh! course"
+  },
+  "yunnori": {
+    "href": "/articles/how-to-play-yunnori/",
+    "label": "How to play Yunnori"
+  }
+}

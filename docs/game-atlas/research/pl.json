@@ -1,0 +1,293 @@
+{
+  "iso2": "PL",
+  "country": "Poland",
+  "researchedOn": "2026-11-30",
+  "summary": "Poland is one of Europe's larger board game markets, with a busy publishing scene led by Rebel, Trefl, and Nasza Księgarnia, and publishers interviewed for the National Centre for Culture think it may be the third or fourth biggest in Europe. Chess is the strongest traditional game, known by more than two in five adults and backed by a large federation, while Tysiąc, Chińczyk (Ludo), and draughts are played in homes across the country. On the modern side, Monopoly is still what many Poles picture when they hear \"board game\", and long-selling party and family titles like Dobble, UNO, Dixit, and Ticket to Ride fill the shelves.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Chess",
+      "localName": "Szachy",
+      "slug": "chess",
+      "kind": "board",
+      "why": "Chess is the traditional game the most Poles know how to play, and it has by far the largest organized base, with a federation register of over 124,000 members and a schools program in more than 1,200 schools.",
+      "evidence": [
+        {
+          "url": "https://www.cbos.pl/PL/publikacje/raporty/open_file.php?id=4876",
+          "title": "Aktywność fizyczna Polaków (BS/129/2013)",
+          "publisher": "CBOS (face-to-face CAPI survey, 1 to 12 August 2013, representative sample of 904 adults)",
+          "supports": "\"Grać w szachy potrafi ponad dwie piąte badanych (43%), natomiast w brydża – zaledwie co siódmy (14%).\" Chess skills rose from 40% in 2002 to 43% in 2013."
+        },
+        {
+          "url": "https://pl.wikipedia.org/wiki/Polski_Związek_Szachowy",
+          "title": "Polski Związek Szachowy",
+          "publisher": "Wikipedia (citing the federation's Central Register, February 2024)",
+          "supports": "\"ponad 124 tysiące zarejestrowanych członków i 475 klubów szachowych\""
+        },
+        {
+          "url": "https://www.forbes.pl/biznes/szachy-hitem-na-youtubie-na-tym-dzis-zarabia-sie-przyzwoite-pieniadze/8w1c9nt",
+          "title": "Szachy hitem na YouTubie. Na tym dziś zarabia się przyzwoite pieniądze",
+          "publisher": "Forbes Polska (14 November 2024)",
+          "supports": "Michał Kanarkiewicz, citing the Polish branch of chess.com: \"w szachy aktywnie gra ok. pół miliona osób\"; \"Mamy ponad 125 tys. zarejestrowanych szachistów i szachistek w Polskim Związku Szachowym.\""
+        },
+        {
+          "url": "http://szachywszkole.pzszach.pl",
+          "title": "Edukacja przez szachy w szkole",
+          "publisher": "Polski Związek Szachowy (post of 18 June 2018)",
+          "supports": "\"w projekcie uczestniczy obecnie ponad 1200 szkół\" and \"zostało przeszkolonych ponad 4 tys. nauczycieli\""
+        }
+      ],
+      "confidence": "high",
+      "notes": "The CBOS survey measures who can play, not how often. The half-million active players figure is a chess.com estimate quoted in Forbes, not a survey."
+    },
+    {
+      "rank": 2,
+      "name": "Tysiąc (Thousand)",
+      "localName": "Tysiąc",
+      "slug": "tysiac",
+      "kind": "card",
+      "why": "Tysiąc is the Polish card game most often described as a household favourite, played with a 24-card pack by two to four people.",
+      "evidence": [
+        {
+          "url": "https://www.pagat.com/national/poland.html",
+          "title": "Card games in Poland",
+          "publisher": "Pagat.com (John McLeod)",
+          "supports": "Lists Tysiąc first among popular games with the French-suited pack, \"similar to the Russian game Tysiacha\"."
+        },
+        {
+          "url": "https://www.morele.net/wiadomosc/jak-grac-w-tysiaca-popularna-gra-karciana-bez-tajemnic/18439/",
+          "title": "Jak grać w tysiąca? Popularna gra karciana bez tajemnic",
+          "publisher": "Morele.net (24 February 2025)",
+          "supports": "\"Gra w tysiąca to jedna z popularniejszych rozgrywek karcianych, która jest przeznaczona dla dwóch, trzech lub czterech osób.\""
+        },
+        {
+          "url": "https://pl.wikipedia.org/wiki/Tysiąc_(gra_karciana)",
+          "title": "Tysiąc (gra karciana)",
+          "publisher": "Wikipedia",
+          "supports": "Describes the four-player version as \"najbardziej popularna i znana\"; one variant is \"popularna szczególnie w południowych rejonach Polski\"."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "No survey names individual card games. The same game family is played in Russia and Ukraine as Tysyacha; the shared slug tysiac is used for both."
+    },
+    {
+      "rank": 3,
+      "name": "Ludo",
+      "localName": "Chińczyk",
+      "slug": "ludo",
+      "kind": "board",
+      "why": "Chińczyk, the Polish name for Ludo, came out as the most played board game among young children in a national education survey, and it is the first game many Poles picture when they hear \"board game\".",
+      "evidence": [
+        {
+          "url": "https://www.ibe.edu.pl/images/prasa/gry-i-uczniowie-informacja-prasowa-IBE-14-11.doc",
+          "title": "Jakie gry wybierają uczniowie i z czym to się wiąże?",
+          "publisher": "Instytut Badań Edukacyjnych (press release, 14 November 2014; TUNSS study of over 3,000 children aged 6 and 7, 2012 and 2013)",
+          "supports": "\"Najpopularniejszymi planszówkami zarówno w mieście, jak i na wsi są Chińczyk, Warcaby, Monopol i Grzybobranie.\""
+        },
+        {
+          "url": "https://nck.pl/upload/2021/06/raport-badanie-komercyjnych-wydawcow-gier-planszowych-w-polsce.pdf",
+          "title": "Badanie komercyjnych wydawców i producentów gier planszowych w Polsce",
+          "publisher": "Narodowe Centrum Kultury, research by Kantar Polska (May 2021)",
+          "supports": "\"Wielu z nas, słysząc o „grach planszowych”, myśli o chińczyku, Monopoly czy Eurobiznesie.\""
+        },
+        {
+          "url": "https://pl.wikipedia.org/wiki/Chińczyk_(gra)",
+          "title": "Chińczyk (gra)",
+          "publisher": "Wikipedia",
+          "supports": "Identifies Chińczyk with Ludo and Mensch ärgere Dich nicht, and notes it is \"czasami także w Polsce\" called \"Człowieku, nie irytuj się\"."
+        },
+        {
+          "url": "https://www.empik.com/bestsellery/zabawki/gry-planszowe",
+          "title": "Bestsellery: gry planszowe",
+          "publisher": "Empik (retailer bestseller page, viewed 2026-11-30)",
+          "supports": "\"Chińczyk Rodzina Treflików\" (Trefl) at number 28 on the board game bestseller page."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "The IBE survey covers six and seven year olds, not adults, so it shows Chińczyk's place in family play rather than adult play."
+    },
+    {
+      "rank": 4,
+      "name": "Draughts (checkers)",
+      "localName": "Warcaby",
+      "slug": "checkers",
+      "kind": "board",
+      "why": "Warcaby is one of the most played board games among Polish children in the IBE survey, and Poland has played organized draughts since 1973 with a national federation since 2004.",
+      "evidence": [
+        {
+          "url": "https://www.ibe.edu.pl/images/prasa/gry-i-uczniowie-informacja-prasowa-IBE-14-11.doc",
+          "title": "Jakie gry wybierają uczniowie i z czym to się wiąże?",
+          "publisher": "Instytut Badań Edukacyjnych (press release, 14 November 2014)",
+          "supports": "\"Najpopularniejszymi planszówkami zarówno w mieście, jak i na wsi są Chińczyk, Warcaby, Monopol i Grzybobranie.\""
+        },
+        {
+          "url": "https://pl.wikipedia.org/wiki/Warcaby",
+          "title": "Warcaby",
+          "publisher": "Wikipedia",
+          "supports": "\"W Polsce regularne rozgrywki warcabowe rozpoczęto w roku 1973\"; \"w 2004 powstał Polski Związek Warcabowy, który należy do FMJD.\" The federation backs two variants: 100-square Polish (international) draughts and 64-square classic draughts."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Replaces Makao from the first pass, which had only one source. Home play is mostly the 64-square game; the sport form is the 10x10 game the rest of the world calls international draughts. No federation membership figure was found."
+    },
+    {
+      "rank": 5,
+      "name": "Bridge",
+      "localName": "Brydż",
+      "slug": "bridge",
+      "kind": "card",
+      "why": "About one Polish adult in seven says they can play bridge, and the game has a national federation founded in 1956 with thousands of registered tournament players.",
+      "evidence": [
+        {
+          "url": "https://www.cbos.pl/PL/publikacje/raporty/open_file.php?id=4876",
+          "title": "Aktywność fizyczna Polaków (BS/129/2013)",
+          "publisher": "CBOS (face-to-face CAPI survey, 1 to 12 August 2013, representative sample of 904 adults)",
+          "supports": "\"w brydża – zaledwie co siódmy (14%)\"; \"jedynie 7% kobiet i 21% mężczyzn potrafi grać w brydża\". The share was 15% in 2002."
+        },
+        {
+          "url": "https://pl.wikipedia.org/wiki/Polski_Związek_Brydża_Sportowego",
+          "title": "Polski Związek Brydża Sportowego",
+          "publisher": "Wikipedia (citing the federation's 2020 management report)",
+          "supports": "\"Na rok 2019 zarejestrowanych było 6595 zawodników\"; founding meeting in Warsaw on 23 October 1956."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "The survey measures who can play, not how often. Makao (Crazy Eights), Kierki, Remik, and Wojna are likely played more often at home, but no source measures them; Makao has only Pagat's description as \"the Polish version of Crazy Eights\"."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "Monopoly",
+      "localName": "Monopoly",
+      "slug": "monopoly",
+      "kind": "board",
+      "why": "Monopoly is among the most played board games in the IBE children's survey, is what many Poles picture when they hear \"board game\" according to the National Centre for Culture, and still sells in classic and city editions.",
+      "evidence": [
+        {
+          "url": "https://www.ibe.edu.pl/images/prasa/gry-i-uczniowie-informacja-prasowa-IBE-14-11.doc",
+          "title": "Jakie gry wybierają uczniowie i z czym to się wiąże?",
+          "publisher": "Instytut Badań Edukacyjnych (press release, 14 November 2014)",
+          "supports": "\"Najpopularniejszymi planszówkami zarówno w mieście, jak i na wsi są Chińczyk, Warcaby, Monopol i Grzybobranie.\""
+        },
+        {
+          "url": "https://nck.pl/upload/2021/06/raport-badanie-komercyjnych-wydawcow-gier-planszowych-w-polsce.pdf",
+          "title": "Badanie komercyjnych wydawców i producentów gier planszowych w Polsce",
+          "publisher": "Narodowe Centrum Kultury, research by Kantar Polska (May 2021)",
+          "supports": "\"Wielu z nas, słysząc o „grach planszowych”, myśli o chińczyku, Monopoly czy Eurobiznesie.\" Also notes that Monopoly-inspired games such as Fortuna and Eurobiznes became popular in Poland in the 1980s."
+        },
+        {
+          "url": "https://www.empik.com/bestsellery/zabawki/gry-planszowe",
+          "title": "Bestsellery: gry planszowe",
+          "publisher": "Empik (retailer bestseller page, viewed 2026-11-30)",
+          "supports": "Monopoly Classic Refresh at number 7 and MONOPOLY edycja Lublin at number 18."
+        },
+        {
+          "url": "https://pl.wikipedia.org/wiki/Eurobiznes",
+          "title": "Eurobiznes",
+          "publisher": "Wikipedia",
+          "supports": "Calls Eurobiznes a \"polska gra planszowa wzorowana na Monopoly\"."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Eurobiznes is a separate game and is not counted here; it is cited only for Monopoly's cultural reach. The IBE survey is of young children."
+    },
+    {
+      "rank": 2,
+      "name": "Dobble (Spot It!)",
+      "localName": "Dobble",
+      "slug": "dobble",
+      "kind": "card",
+      "why": "Polish publishers interviewed for the National Centre for Culture name Dobble as an evergreen that keeps selling without marketing, with print runs likely in the hundreds of thousands against a usual 1,000 to 3,000.",
+      "evidence": [
+        {
+          "url": "https://nck.pl/upload/2021/06/raport-badanie-komercyjnych-wydawcow-gier-planszowych-w-polsce.pdf",
+          "title": "Badanie komercyjnych wydawców i producentów gier planszowych w Polsce",
+          "publisher": "Narodowe Centrum Kultury, research by Kantar Polska (May 2021)",
+          "supports": "Evergreens that \"sprzedają się dobrze od wielu lat. Są to np. Carcassone, Dobble, Sabotażysta, Azul.\" A publisher: \"Dobble można liczyć prawdopodobnie w kilkuset tysiącach\", while most games get 1,000 copies, reprinted to 2,000 or 3,000."
+        },
+        {
+          "url": "https://www.forbes.pl/biznes/gry-planszowe-na-domowej-kwarantannie-polska-trzecim-rynkiem-planszowek/bsj78b8",
+          "title": "Planszówki. Figurki, pionki i karty wygrały z koronawirusem",
+          "publisher": "Forbes Polska (28 May 2020)",
+          "supports": "Names Dixit, Dobble, Wsiąść do pociągu: Europa and Splendor in Rebel's line-up; Rebel's Piotr Widerski: \"Właśnie najpopularniejsze gry sprzedają się teraz w Rebelu najlepiej.\""
+        }
+      ],
+      "confidence": "medium",
+      "notes": "The print run figure is one publisher's estimate (\"prawdopodobnie\"), not audited sales. Dobble was not on the Empik bestseller page viewed on 2026-11-30."
+    },
+    {
+      "rank": 3,
+      "name": "UNO",
+      "localName": "UNO",
+      "slug": "uno",
+      "kind": "card",
+      "why": "UNO holds two places in the top 13 of Empik's board game bestseller page, the classic deck and UNO No Mercy.",
+      "evidence": [
+        {
+          "url": "https://www.empik.com/bestsellery/zabawki/gry-planszowe",
+          "title": "Bestsellery: gry planszowe",
+          "publisher": "Empik (retailer bestseller page, viewed 2026-11-30)",
+          "supports": "UNO card game (Mattel) at number 4 and UNO No Mercy at number 13."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Retailer bestseller pages are supporting evidence only; no survey or market data found. Ranked above Dixit on mass market reach, which is judgment."
+    },
+    {
+      "rank": 4,
+      "name": "Dixit",
+      "localName": "Dixit",
+      "slug": "dixit",
+      "kind": "card",
+      "why": "Dixit has been one of Rebel's core sellers for over a decade and is still on the bestseller lists.",
+      "evidence": [
+        {
+          "url": "https://www.forbes.pl/biznes/gry-planszowe-na-domowej-kwarantannie-polska-trzecim-rynkiem-planszowek/bsj78b8",
+          "title": "Planszówki. Figurki, pionki i karty wygrały z koronawirusem",
+          "publisher": "Forbes Polska (28 May 2020)",
+          "supports": "Names Dixit, Dobble, Wsiąść do pociągu: Europa and Splendor in Rebel's line-up; Rebel's Piotr Widerski: \"Właśnie najpopularniejsze gry sprzedają się teraz w Rebelu najlepiej.\""
+        },
+        {
+          "url": "https://www.rp.pl/kultura/art13300601-planszomaniacy",
+          "title": "Planszomaniacy",
+          "publisher": "Rzeczpospolita / Sukces (26 December 2012)",
+          "supports": "Rebel's Magdalena Jedlińska: \"W Polsce przede wszystkim sprzedają się gry imprezowe\"; names Wsiąść do Pociągu, Dixit and K2 as popular light family games."
+        },
+        {
+          "url": "https://www.empik.com/bestsellery/zabawki/gry-planszowe",
+          "title": "Bestsellery: gry planszowe",
+          "publisher": "Empik (retailer bestseller page, viewed 2026-11-30)",
+          "supports": "Dixit (Rebel) at number 19."
+        }
+      ],
+      "confidence": "medium",
+      "notes": ""
+    },
+    {
+      "rank": 5,
+      "name": "Ticket to Ride",
+      "localName": "Wsiąść do pociągu",
+      "slug": "ticket-to-ride",
+      "kind": "board",
+      "why": "Ticket to Ride, sold in Poland as Wsiąść do pociągu, is named by Rebel in two national outlets eight years apart as one of its most popular games.",
+      "evidence": [
+        {
+          "url": "https://www.forbes.pl/biznes/gry-planszowe-na-domowej-kwarantannie-polska-trzecim-rynkiem-planszowek/bsj78b8",
+          "title": "Planszówki. Figurki, pionki i karty wygrały z koronawirusem",
+          "publisher": "Forbes Polska (28 May 2020)",
+          "supports": "Lists \"Wsiąść do pociągu: Europa\" among the Rebel hits selling best during the 2020 lockdown."
+        },
+        {
+          "url": "https://www.rp.pl/kultura/art13300601-planszomaniacy",
+          "title": "Planszomaniacy",
+          "publisher": "Rzeczpospolita / Sukces (26 December 2012)",
+          "supports": "Names Wsiąść do Pociągu among popular light family games."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Close alternatives: Jenga (Empik number 1, but only that one snapshot, so it drops from the first pass), Wirus! (Empik number 2 plus three expansions in the top 31), Carcassonne (an NCK evergreen, Empik number 26), Tajniacy (Codenames, Empik number 14), Grzybobranie (Trefl; named in the IBE children's survey and Empik numbers 11 and 23, but its designer and status as a modern game are unclear), Catan (Empik number 25), and Scrabble (Empik number 21; Polska Federacja Scrabble, founded 1997)."
+    }
+  ],
+  "openQuestions": "Second pass (2026-11-30): CBOS game questions found so far cover gambling and, in 2013, whether adults can play chess (43%) and bridge (14%); the August 2026 CBOS report on free time (Czas wolny Polaków, 83/2026) mentions only computer games. No adult survey ranks card games, so the order of Tysiąc, Chińczyk, and draughts, and the absence of Makao, are best judgment. The IBE survey that supports Chińczyk, draughts, and Monopoly covers six and seven year olds. The NCK and Kantar report (2021) gives no title-level sales, only publisher interviews. No Rebel or Trefl sales statement with copy counts, no GUS leisure data on games, and no IBRiS poll was found before the web search budget ran out; a Statista chart of Polish board game buyers exists but could not be opened. UNO and Jenga rest on one Empik snapshot."
+}

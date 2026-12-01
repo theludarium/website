@@ -1,0 +1,245 @@
+{
+  "iso2": "US",
+  "country": "United States",
+  "researchedOn": "2026-11-30",
+  "summary": "Americans grow up on mass market family games, and Monopoly, UNO, and Scrabble are close to universal. Card games are the most common way adults play, from poker and rummy to solitaire, while checkers and chess are the classic board games almost everyone learns. Trading card games, led by Pokémon, are now the biggest money driver in the toy aisle.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Poker",
+      "localName": "Poker",
+      "slug": "poker",
+      "kind": "card",
+      "why": "The most played adult card game in the country, with the largest organized tournament scene in the world.",
+      "evidence": [
+        {
+          "url": "https://yougov.com/en-us/articles/45795-how-americans-feel-about-30-card-games",
+          "title": "How Americans feel about 30 card games",
+          "publisher": "YouGov",
+          "supports": "Survey of 1,000 U.S. adult citizens, May 10 to 12, 2023: 60% have played poker and 41% have played Texas Hold'em."
+        },
+        {
+          "url": "https://troypress.com/last-game-played-survey",
+          "title": "Last game played survey",
+          "publisher": "Researchscape (Troy Press)",
+          "supports": "One-question polls of U.S. online consumers, March 23, 2016: poker was the most named last card game played, at 12.6%, ahead of Uno (9.4%) and rummy (6.4%)."
+        },
+        {
+          "url": "https://www.cardplayer.com/poker-news/2025-world-series-of-poker-main-event-attracts-9735-entries-to-become-third-largest-ever-held",
+          "title": "2025 World Series of Poker Main Event attracts 9,735 entries to become third largest ever held",
+          "publisher": "Card Player",
+          "supports": "The 2025 WSOP $10,000 Main Event in Las Vegas attracted 9,735 entries."
+        }
+      ],
+      "confidence": "high",
+      "notes": "Solitaire, Go Fish, and blackjack have higher 'ever played' figures in the same YouGov survey; blackjack is excluded as a house game. Poker ranks first on current adult play and organized play."
+    },
+    {
+      "rank": 2,
+      "name": "Checkers",
+      "localName": "Checkers",
+      "slug": "checkers",
+      "kind": "board",
+      "why": "The second most played classic board game in a 2026 national survey, behind only Monopoly.",
+      "evidence": [
+        {
+          "url": "https://yougov.com/en-us/articles/54943-what-americans-think-about-board-games",
+          "title": "What Americans think about board games",
+          "publisher": "YouGov",
+          "supports": "Survey of 1,131 U.S. adult citizens, May 6 to 10, 2026: 'Other games that many Americans have played include checkers (46% have played it many times)'."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "One strong national survey; no second source with a figure found."
+    },
+    {
+      "rank": 3,
+      "name": "Chess",
+      "localName": "Chess",
+      "slug": "chess",
+      "kind": "board",
+      "why": "A majority of adults know how to play, about one in five play at least occasionally, and the national federation passed 100,000 members.",
+      "evidence": [
+        {
+          "url": "https://yougov.com/en-us/articles/49761-how-many-americans-play-and-follow-chess",
+          "title": "How many Americans play and follow chess",
+          "publisher": "YouGov",
+          "supports": "Survey of 1,105 U.S. adult citizens, June 12 to 14, 2024: 4% play chess regularly and 17% occasionally; 43% do not know how to play."
+        },
+        {
+          "url": "https://new.uschess.org/news/us-chess-membership-tops-100000",
+          "title": "US Chess membership tops 100,000",
+          "publisher": "US Chess Federation",
+          "supports": "'As of February 19, 2023, we have 100,179 members.'"
+        }
+      ],
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "rank": 4,
+      "name": "Rummy (Gin rummy)",
+      "localName": "Gin rummy",
+      "slug": "rummy",
+      "kind": "card",
+      "why": "About half of adults have played gin rummy, and rummy shows up among the card games people last played.",
+      "evidence": [
+        {
+          "url": "https://yougov.com/en-us/articles/45795-how-americans-feel-about-30-card-games",
+          "title": "How Americans feel about 30 card games",
+          "publisher": "YouGov",
+          "supports": "52% of U.S. adults have played gin rummy (May 2023)."
+        },
+        {
+          "url": "https://troypress.com/last-game-played-survey",
+          "title": "Last game played survey",
+          "publisher": "Researchscape (Troy Press)",
+          "supports": "Rummy was the third most named last card game played, at 6.4% (March 2016)."
+        }
+      ],
+      "confidence": "high",
+      "notes": "Spades is a close alternative: 50% have played it in the same YouGov survey, and it carries strong cultural weight in some communities."
+    },
+    {
+      "rank": 5,
+      "name": "Solitaire",
+      "localName": "Solitaire (Klondike)",
+      "slug": "solitaire",
+      "kind": "card",
+      "why": "The card game the most Americans have ever played, though much of that play now happens on screens.",
+      "evidence": [
+        {
+          "url": "https://yougov.com/en-us/articles/45795-how-americans-feel-about-30-card-games",
+          "title": "How Americans feel about 30 card games",
+          "publisher": "YouGov",
+          "supports": "Solitaire was the most played card game in the survey: 83% of U.S. adults have played it, ahead of Go Fish (79%)."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Ranked fifth, not first, because the survey does not separate physical card play from digital solitaire. Go Fish (79% have played) is mostly a children's game and was left off."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "Monopoly",
+      "localName": "Monopoly",
+      "slug": "monopoly",
+      "kind": "board",
+      "why": "The most played board game in the country in every survey found; only 5% of adults have never played it.",
+      "evidence": [
+        {
+          "url": "https://yougov.com/en-us/articles/54943-what-americans-think-about-board-games",
+          "title": "What Americans think about board games",
+          "publisher": "YouGov",
+          "supports": "'Monopoly topped the list: 53% say they have played it many times and only 5% say they have never played it.' 98% of Americans 45 and older have played it."
+        },
+        {
+          "url": "https://troypress.com/last-game-played-survey",
+          "title": "Last game played survey",
+          "publisher": "Researchscape (Troy Press)",
+          "supports": "Monopoly was the most named last board game played, at 33.2%, far ahead of The Game of Life (5.8%) and Scrabble (5.2%) (March 2016)."
+        },
+        {
+          "url": "https://aytm.com/post/scrabble-survey",
+          "title": "Scrabble Survey: Monopoly, Scrabble Named America's Favorite Board Games",
+          "publisher": "AYTM",
+          "supports": "'38% chose Monopoly as their favorite board game' (April 2015)."
+        }
+      ],
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "rank": 2,
+      "name": "UNO",
+      "localName": "UNO",
+      "slug": "uno",
+      "kind": "card",
+      "why": "The top selling traditional game in U.S. retail tracking for years running.",
+      "evidence": [
+        {
+          "url": "https://www.ksl.com/article/51031177",
+          "title": "Why this popular card game is still relevant 52 years after its debut",
+          "publisher": "CNN (via KSL)",
+          "supports": "Citing Circana: 'Uno currently holds the top spot in the traditional games category,' a title held 'two years globally, and three in the U.S.' Mattel says almost one set was sold in the U.S. every second in 2023."
+        },
+        {
+          "url": "https://troypress.com/last-game-played-survey",
+          "title": "Last game played survey",
+          "publisher": "Researchscape (Troy Press)",
+          "supports": "Uno was the second most named last card game played, at 9.4% (March 2016)."
+        }
+      ],
+      "confidence": "high",
+      "notes": "Circana's 2024 U.S. Games and Puzzles toy industry award went to Mattel's UNO Card Game Assortment (reported in search results; the Circana page did not load in full)."
+    },
+    {
+      "rank": 3,
+      "name": "Scrabble",
+      "localName": "Scrabble",
+      "slug": "scrabble",
+      "kind": "board",
+      "why": "The clear second favorite board game after Monopoly, played many times by over a third of adults.",
+      "evidence": [
+        {
+          "url": "https://yougov.com/en-us/articles/54943-what-americans-think-about-board-games",
+          "title": "What Americans think about board games",
+          "publisher": "YouGov",
+          "supports": "37% of U.S. adults have played Scrabble many times (May 2026)."
+        },
+        {
+          "url": "https://aytm.com/post/scrabble-survey",
+          "title": "Scrabble Survey: Monopoly, Scrabble Named America's Favorite Board Games",
+          "publisher": "AYTM",
+          "supports": "'28% chose Scrabble as their favorite board game' (April 2015)."
+        }
+      ],
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "rank": 4,
+      "name": "Yahtzee",
+      "localName": "Yahtzee",
+      "slug": "yahtzee",
+      "kind": "dice",
+      "why": "Tied with Connect Four as the most played published game after Monopoly and Scrabble in a 2026 national survey.",
+      "evidence": [
+        {
+          "url": "https://yougov.com/en-us/articles/54943-what-americans-think-about-board-games",
+          "title": "What Americans think about board games",
+          "publisher": "YouGov",
+          "supports": "30% of U.S. adults have played Yahtzee many times, the same share as Connect Four; 81% of those 45 and older have played it."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Modern: a Hasbro-owned brand. Connect Four (also 30%) is an equal alternative; Yahtzee was picked because the survey gives an extra 'ever played' figure for it."
+    },
+    {
+      "rank": 5,
+      "name": "Pokémon Trading Card Game",
+      "localName": "Pokémon TCG",
+      "slug": "pokemon-tcg",
+      "kind": "card",
+      "why": "The single biggest driver of U.S. toy and game sales in 2025, though many buyers collect rather than play.",
+      "evidence": [
+        {
+          "url": "https://www.spielwarenmesse.de/en/mag/toy-market-news/us-toy-industry-returns-to-growth-in-2025/",
+          "title": "US toy industry returns to growth in 2025",
+          "publisher": "Spielwarenmesse (reporting Circana)",
+          "supports": "'Games & Puzzles, the largest segment, led with a 37% dollar increase, largely fueled by Pokémon.' 'Pokémon ranked as the top toy property, generating $2.5 billion in U.S. sales, up 87% year over year.'"
+        },
+        {
+          "url": "https://www.retailbrew.com/stories/2025/06/06/collectible-trading-cards-and-adults-drive-toy-sales-in-2025-circana",
+          "title": "Collectible trading cards and adults drive toy sales in 2025",
+          "publisher": "Retail Brew (reporting Circana)",
+          "supports": "19% of adult toy shoppers bought Pokémon cards for themselves over six months, but 'Circana found that just a quarter of these buyers play the game.'"
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Sales are huge, but the $2.5 billion covers the whole Pokémon toy property, and Circana says most adult card buyers do not play. Ranked fifth for that reason. Magic: The Gathering is the other major U.S. trading card game."
+    }
+  ],
+  "openQuestions": "No single survey covers both card and board games with the same measure, so the order mixes 'played many times' (board games, 2026) and 'ever played' (card games, 2023). Clue, Connect Four, Sorry!, and The Game of Life all have a case for modern #4 or #5. Mahjong is surging (YouGov: 13% have played many times, 50% never), and Spades and Go Fish were close calls for the traditional list. Dominoes had no U.S. survey data."
+}

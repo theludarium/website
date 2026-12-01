@@ -1,0 +1,299 @@
+{
+  "iso2": "MX",
+  "country": "Mexico",
+  "researchedOn": "2026-11-30",
+  "summary": "Mexico's best known table game is lotería, the picture card game called out at fairs, school festivals, and family gatherings. Dominoes and cards are everyday social games with an organized dominoes federation, and chess draws thousands to festivals in Mexico City's Zócalo. Store shelves mix global brands like UNO, Monopoly, and Pokémon cards, which led Mexico's toy sales growth in 2025, with homegrown classics such as Turista and Maratón.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Lotería (Mexican bingo)",
+      "localName": "Lotería",
+      "slug": "loteria",
+      "kind": "card",
+      "why": "Mexico's signature traditional game, played at fairs and festivals and as a common pastime at home.",
+      "evidence": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Lotería_(juego)",
+          "title": "Lotería (juego)",
+          "publisher": "Wikipedia (Spanish)",
+          "supports": "Calls it 'un juego mexicano de azar,' usually played in public places ('ferias, kermeses, festivales escolares') and also 'un popular pasatiempo casero.'"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Lotería",
+          "title": "Lotería",
+          "publisher": "Wikipedia (English)",
+          "supports": "'A traditional Mexican board game of chance' whose cards became 'iconic in Mexican culture'; 'eventually it became a tradition at Mexican fairs.' Don Clemente Jacques began publishing it in 1887."
+        },
+        {
+          "url": "https://www.xataka.com.mx/seleccion/uno-a-mexicana-clasico-juego-mesa-mattel-ahora-tiene-edicion-especial-loteria-oferta",
+          "title": "UNO hace homenaje a México con la nueva versión de la Lotería: este es su precio",
+          "publisher": "Xataka México",
+          "supports": "3 February 2026: Mattel made a UNO edition with Don Clemente lotería art; the piece calls UNO and lotería 'estos dos clásicos juegos de mesa' and says the edition 'estuvo agotado durante los últimos dos meses en casi todas las tiendas.'"
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Traditional: a folk game brought to New Spain in 1769 and printed by many makers. The Don Clemente deck is the classic edition, but no one owns the game. No survey or sales figure was found, so it stays medium even though every source treats it as the national game."
+    },
+    {
+      "rank": 2,
+      "name": "Dominoes",
+      "localName": "Dominó",
+      "slug": "dominoes",
+      "kind": "tile",
+      "why": "An everyday social game in Mexico, recognized as a sport, with a national federation of state associations and a yearly national championship.",
+      "evidence": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Dominó",
+          "title": "Dominó",
+          "publisher": "Wikipedia (Spanish)",
+          "supports": "Dominoes is 'reconocido oficialmente como deporte en Chile, México, Puerto Rico y Venezuela'; the Mexican style 'es utilizado principalmente en México y en los torneos internacionales de Dominó.'"
+        },
+        {
+          "url": "https://grupoanimal.mx/sociedad/uno-de-cada-diez-mexicanos-apuesta-en-juegos-de-azar",
+          "title": "Uno de cada diez mexicanos apuesta en juegos de azar",
+          "publisher": "Grupo Animal (reporting a Consulta Mitofsky survey)",
+          "supports": "23 February 2013, Consulta Mitofsky telephone survey of adults: 'el 11% afirmó que en los últimos seis meses ha apostado en algún juego de mesa como el dominó o las cartas con amigos'; 'El dominó como las cartas fueron jugados más por los jóvenes (23%).'"
+        },
+        {
+          "url": "https://culcobcs.com/noticias/realizan-nacional-de-domino/",
+          "title": "Realizan Nacional de Dominó",
+          "publisher": "Culcobcs (Baja California Sur)",
+          "supports": "29 March 2023: the 'XXXVI Campeonato Nacional de Dominó 2023' was held 'con la participación de 115 competidores' from '19 estados de la República Mexicana,' under the 'Federación de Dominó de la República Mexicana.'"
+        },
+        {
+          "url": "https://zetatijuana.com/2013/01/busca-masificar-el-domino/",
+          "title": "Busca masificar el dominó",
+          "publisher": "Zeta Tijuana",
+          "supports": "4 January 2013: 'El Dominó deportivo en México está organizado por 20 asociaciones estatales.'"
+        }
+      ],
+      "confidence": "medium",
+      "notes": "The Mitofsky figure covers betting on dominoes or cards together with friends, so it does not isolate dominoes and is an old (2013) number. No federation membership total was found."
+    },
+    {
+      "rank": 3,
+      "name": "Chess",
+      "localName": "Ajedrez",
+      "slug": "chess",
+      "kind": "board",
+      "why": "Mass chess festivals have filled Mexico City's main square with thousands of players, and the city's club scene is growing.",
+      "evidence": [
+        {
+          "url": "https://en.chessbase.com/post/guinne-che-records-in-mexico-city",
+          "title": "Guinness chess records in Mexico City",
+          "publisher": "ChessBase",
+          "supports": "24 October 2006, on the 'Festival de Ajedrez Ciudad de Mexico 2006' in the Zócalo with Anatoly Karpov as guest of honour: '14,000 participants are expected'; a caption refers to 'the 12,000 participants who were present on the square.'"
+        },
+        {
+          "url": "https://www.razon.com.mx/ciudad/2025/07/20/festival-del-ajedrez-mexico-tenochtitlan-reune-a-6-mil-participantes-en-el-zocalo-de-cdmx/",
+          "title": "Festival del Ajedrez México Tenochtitlan reúne a 6 mil participantes en el Zócalo de CDMX",
+          "publisher": "La Razón",
+          "supports": "July 2025: the festival, organized by the city's Secretaría de Cultura and PILARES, drew '6 mil ajedrecistas y aficionados' to the Zócalo."
+        },
+        {
+          "url": "https://www.chilango.com/que-hacer/del-tablero-al-parque-asi-crece-el-ajedrez-en-la-ciudad-de-mexico/",
+          "title": "Ajedrez en la CDMX: la comunidad que crece entre parques, Pilares y clubes",
+          "publisher": "Chilango",
+          "supports": "27 July 2026: the Asociación de Clubes de Ajedrez del Distrito Federal 'agrupa a más de 30 grupos de diversas alcaldías'; the city's first tournaments in 2025 drew more than 300 participants."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "All sources are from Mexico City. No national survey or FENAMAC (national federation) membership total was found."
+    },
+    {
+      "rank": 4,
+      "name": "Basta (Scattergories-style word game)",
+      "localName": "Basta",
+      "slug": "basta",
+      "kind": "paper",
+      "why": "A traditional pencil and paper category game known in Mexico by this name; its boxed edition was the fastest growing games property in Mexico in 2024.",
+      "evidence": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Basta_(juego)",
+          "title": "Basta (juego)",
+          "publisher": "Wikipedia (Spanish)",
+          "supports": "The game is called 'basta' in Mexico; 'Este juego tradicional reúne velocidad, memoria y cultura general.'"
+        },
+        {
+          "url": "https://markets.financialcontent.com/pennwell.oilgasjournal/article/gnwcq-2025-1-29-circana-announces-its-annual-global-toy-industry-performance-award-winners",
+          "title": "Circana Announces its Annual Global Toy Industry Performance Award Winners",
+          "publisher": "Circana (press release)",
+          "supports": "Mexico, Games and Puzzles, Top Gaining Toy Property: 'Basta!,' Fotorama. 'Source: Circana, Retail Tracking Service, Value Sales, January-December 2024'."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Traditional: a folk game with no owner (German courts called it a classic played for generations). The Circana award is for Fotorama's boxed edition and measures growth, not total sales. Borderline as a tabletop game since it needs only pencil and paper."
+    },
+    {
+      "rank": 5,
+      "name": "Conquián",
+      "localName": "Conquián",
+      "slug": "conquian",
+      "kind": "card",
+      "why": "A rummy game born in Mexico in the 1800s and played with the Spanish 40 card deck.",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Conquian",
+          "title": "Conquian",
+          "publisher": "Wikipedia (English)",
+          "supports": "The game 'originated in Mexico in the mid-1800s'; Robert F. Foster called it 'a great favorite in Mexico and in all the American states bordering upon it.' Quotes Gonzalo Santos recalling that before the Revolution 'we did nothing other than play Conquián or domino in the bars.'"
+        },
+        {
+          "url": "https://www.pagat.com/national/mexico.html",
+          "title": "Card games in Mexico",
+          "publisher": "Pagat (John McLeod)",
+          "supports": "Conquián 'has been played in Mexico since the mid 19th century,' using the Spanish 40 card pack."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Evidence of popularity is historical; current play levels are unknown. It is the ancestor of rummy games, so the `rummy` slug was not used. Moved down from 3 because chess now has Mexico sources. Brisca dropped off the list: its only source was a general Latin American description."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "UNO",
+      "localName": "UNO",
+      "slug": "uno",
+      "kind": "card",
+      "why": "The world's best selling traditional game in Circana's tracking, with a Mexico-only lotería edition that sold out and Mattel UNO clubs coming to Mexico City.",
+      "evidence": [
+        {
+          "url": "https://www.ksl.com/article/51031177",
+          "title": "Why this popular card game is still relevant 52 years after its debut",
+          "publisher": "CNN (via KSL)",
+          "supports": "Citing Circana: Uno holds the top spot in the traditional games category and 'has held this title for two years globally'."
+        },
+        {
+          "url": "https://www.xataka.com.mx/seleccion/uno-a-mexicana-clasico-juego-mesa-mattel-ahora-tiene-edicion-especial-loteria-oferta",
+          "title": "UNO hace homenaje a México con la nueva versión de la Lotería: este es su precio",
+          "publisher": "Xataka México",
+          "supports": "3 February 2026: Mattel's UNO lotería edition 'estuvo agotado durante los últimos dos meses en casi todas las tiendas'; the piece asks '¿Quién nunca ha jugado alguno de estos dos clásicos juegos de mesa?'"
+        },
+        {
+          "url": "https://www.merca20.com/?p=12582969",
+          "title": "Mattel expande los clubes sociales de UNO a 14 ciudades, incluida Ciudad de México",
+          "publisher": "Merca2.0",
+          "supports": "19 June 2026: 'Mattel expande los clubes sociales de UNO a 14 ciudades, incluida Ciudad de México.'"
+        }
+      ],
+      "confidence": "low",
+      "notes": "Still no Mexico sales figure or survey. The Mexican sources show presence and brand investment, not how many people play."
+    },
+    {
+      "rank": 2,
+      "name": "Pokémon Trading Card Game",
+      "localName": "Pokémon TCG (JCC Pokémon)",
+      "slug": "pokemon-tcg",
+      "kind": "card",
+      "why": "Pokémon was Mexico's top gaining toy property of 2025 and top gaining games property, and Mexican regional tournaments draw more than a thousand players.",
+      "evidence": [
+        {
+          "url": "https://www.circana.com/post/circana-announces-its-annual-global-toy-industry-performance-award-winners-2",
+          "title": "Circana Announces its Annual Global Toy Industry Performance Award Winners",
+          "publisher": "Circana",
+          "supports": "28 January 2026, Mexico: Top Gaining Toy Property of the Year, Pokémon; Top Gaining Toy Property in Games and Puzzles, 'Pokémon, The Pokémon Company.' 'Source: Circana, Retail Tracking Service, Value Sales, January-December 2025.'"
+        },
+        {
+          "url": "https://labs.limitlesstcg.com/0018/player/1140",
+          "title": "Regional Championship Mérida",
+          "publisher": "Limitless TCG",
+          "supports": "Regional Championship Mérida, 'February 8-9, 2025,' lists '1151 players.'"
+        },
+        {
+          "url": "https://www.posta.com.mx/mexico/pokemon-se-apodera-de-merida-con-el-campeonato-regional-2025/vl1763399",
+          "title": "Pokémon se apodera de Mérida con el Campeonato Regional 2025",
+          "publisher": "Posta",
+          "supports": "9 February 2025: 'Este torneo marcó la primera vez que un Regional Pokémon se celebra en México desde 2016'; entry required 'una baraja válida de JCC Pokémon,' and high demand filled registration quickly."
+        }
+      ],
+      "confidence": "high",
+      "notes": "Circana measures growth in value sales across all Pokémon toys, not card sales alone, and many buyers collect rather than play. Moved up from 4 because it now has the strongest Mexico-specific evidence of any modern game."
+    },
+    {
+      "rank": 3,
+      "name": "Monopoly",
+      "localName": "Monopoly",
+      "slug": "monopoly",
+      "kind": "board",
+      "why": "Sold in a Mexican edition and used by Mexican media as the standard reference for a property trading game, next to Mexico's own Turista.",
+      "evidence": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Monopoly",
+          "title": "Monopoly",
+          "publisher": "Wikipedia (Spanish)",
+          "supports": "Lists 'Una guitarra (versión de México)' among the tokens, showing a Mexican edition, and describes Mexico's similar game Turista."
+        },
+        {
+          "url": "https://www.chilango.com/agenda/otros/tururu-juego-de-mesa-metro/",
+          "title": "'Tururú': el juego de mesa para quienes aman el Metro chilango",
+          "publisher": "Chilango",
+          "supports": "22 April 2022: a new Mexico City game is pitched as 'más dinámico que un juego de Turista Mundial o Monopoly, que a veces se eternizan.'"
+        },
+        {
+          "url": "https://www.sopitas.com/mientras-tanto/boom-juegos-de-mesa-donde-jugar-cdmx-comunidad/amp/",
+          "title": "El Boom de los Juegos de Mesa (y dónde jugarlos)",
+          "publisher": "Sopitas",
+          "supports": "September 2024: names classic games 'como el Parkasé, el Monopoly o el Turista.'"
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Cultural evidence only; no Mexican survey or sales figure was found."
+    },
+    {
+      "rank": 4,
+      "name": "Turista",
+      "localName": "Turista / Turista Mundial",
+      "slug": "turista",
+      "kind": "board",
+      "why": "Mexico's homegrown property trading game, a household classic that Mexican media treat as something everyone knows.",
+      "evidence": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Monopoly",
+          "title": "Monopoly",
+          "publisher": "Wikipedia (Spanish)",
+          "supports": "In Mexico there is 'un juego bastante atractivo llamado Turista, donde se comercializan territorios representando Estados Mexicanos,' plus a 'Turista Mundial' version with world locations."
+        },
+        {
+          "url": "https://www.chilango.com/ocio/juegos-de-mesa-en-la-cdmx/amp/",
+          "title": "Juegos de mesa en la CDMX",
+          "publisher": "Chilango",
+          "supports": "9 July 2018: 'Este asunto va más allá del Turista, Maratón, Pictionary o Serpientes y escaleras que todos conocemos.'"
+        },
+        {
+          "url": "https://www.sopitas.com/mientras-tanto/boom-juegos-de-mesa-donde-jugar-cdmx-comunidad/amp/",
+          "title": "El Boom de los Juegos de Mesa (y dónde jugarlos)",
+          "publisher": "Sopitas",
+          "supports": "September 2024: board games 'puede remitirnos al Turista o las Damas Chinas arrumbadas en el armario.'"
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Modern: a published, branded game; current editions are sold under the Fotorama brand. No sales figure was found."
+    },
+    {
+      "rank": 5,
+      "name": "Maratón",
+      "localName": "Maratón",
+      "slug": "maraton",
+      "kind": "board",
+      "why": "A Mexican trivia board game sold since 1985, popular enough to become a Televisa TV show and named by Mexican media among the games everyone knows.",
+      "evidence": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Maratón_(juego_de_mesa)",
+          "title": "Maratón (juego de mesa)",
+          "publisher": "Wikipedia (Spanish)",
+          "supports": "Conceived by Sergio Schaar Chabat and sold by the Schaar family in Mexico; 'Hizo su primera aparición en el año 1985'; Televisa's Canal 5 aired a show based on it in 1987, and the article lists 17 versions."
+        },
+        {
+          "url": "https://www.chilango.com/ocio/juegos-de-mesa-en-la-cdmx/amp/",
+          "title": "Juegos de mesa en la CDMX",
+          "publisher": "Chilango",
+          "supports": "9 July 2018: 'Este asunto va más allá del Turista, Maratón, Pictionary o Serpientes y escaleras que todos conocemos.'"
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Cultural evidence only; no sales figure. Jenga and Pictionary are possible alternatives."
+    }
+  ],
+  "openQuestions": "Second pass (2026-11-30) ran Spanish searches but found no national survey ranking the games Mexicans play, no AMIJU (Mexican toy makers' association) figures by game, and no Circana Mexico list of top selling games; Circana's public Mexico awards cover only top gaining properties (Basta! in 2024, Pokémon in 2025). Profeco's December 2024 toy study tested Lotería, Jenga, Monopoly, and Adivina quién, but chose products for quality testing, not popularity. Still open: a sales or survey figure for UNO, Monopoly, Turista, and Maratón in Mexico; FENAMAC chess and dominoes federation membership totals; and whether poker (no Mexico source found), serpientes y escaleras (named by Chilango among games 'que todos conocemos'), or brisca should replace basta or conquián. The order inside each list below the top two is a judgment call. The search budget ran out before every lead could be followed."
+}

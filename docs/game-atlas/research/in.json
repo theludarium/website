@@ -1,0 +1,275 @@
+{
+  "iso2": "IN",
+  "country": "India",
+  "researchedOn": "2026-11-30",
+  "summary": "India is the home of pachisi and chaturanga, and its everyday table games are still ludo, carrom, chess and card games like rummy and teen patti, played at home, in neighbourhoods and at festivals. Ludo and rummy now reach most players through phone apps, while chess has become a national obsession with a world champion and tens of thousands of rated players. Modern published games are a smaller, growing market led by Monopoly and UNO, with a young board game cafe scene in the big cities.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Ludo",
+      "localName": "लूडो (Ludo)",
+      "slug": "ludo",
+      "kind": "board",
+      "why": "Ludo, the modern form of the Indian game pachisi, is played across the country on boards and is the base of India's most downloaded mobile game.",
+      "evidence": [
+        {
+          "url": "https://naavik.co/digest/ludo-king-takes-over-the-indian-mobile-games-market/",
+          "title": "Ludo King Takes Over the Indian Mobile Games Market",
+          "publisher": "Naavik",
+          "supports": "App evidence, supporting only: says \"Ludo is an extremely popular board game in the Indian subcontinent\" and that Ludo King \"is the most downloaded game in India through the first three quarters of 2024\", with India \"nearly 80% of downloads\"."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Ludo_King",
+          "title": "Ludo King",
+          "publisher": "Wikipedia",
+          "supports": "App evidence, supporting only: Ludo King was \"the first Indian gaming application to pass 100 million downloads\", passed one billion downloads in 2024, and is a modern take on Ludo, which comes from the Indian game pachisi."
+        },
+        {
+          "url": "https://www.localsamosa.com/people-culture/board-games-are-back-9601316",
+          "title": "Board Games are Back in Trend and India Can't Get Enough",
+          "publisher": "Local Samosa (31 July 2025)",
+          "supports": "Cultural: \"Pachisi evolved into Ludo, but India's obsession for board games has lingered on.\""
+        }
+      ],
+      "confidence": "high",
+      "notes": "Traditional: a renamed form of pachisi with no owner. App download numbers are cited only as supporting evidence of how widely the game itself is played."
+    },
+    {
+      "rank": 2,
+      "name": "Carrom",
+      "localName": "कैरम (Carrom)",
+      "slug": "carrom",
+      "kind": "dexterity",
+      "why": "Carrom is a household and neighbourhood staple with a national federation since 1956 and state associations across the country.",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Carrom_in_India",
+          "title": "Carrom in India",
+          "publisher": "Wikipedia",
+          "supports": "\"Carrom is deeply ingrained in Indian culture and is a common pastime in many households.\" Administered by the All-India Carrom Federation, established in 1956; India hosted the 1991 and 2000 World Championships."
+        },
+        {
+          "url": "https://www.indiancarrom.co.in/history-2/",
+          "title": "History",
+          "publisher": "All India Carrom Federation",
+          "supports": "Federation data: the AICF grew from 6 state associations in 1956 to forty-seven affiliated units (30 State Associations and 17 Institutions); players must register with the federation every year before any district, state or federation tournament."
+        },
+        {
+          "url": "https://theprint.in/pageturner/excerpt/carrom-indias-favourite-game/2688634",
+          "title": "Strike that: how carrom became India's favourite game at home",
+          "publisher": "ThePrint, excerpt from MAP Academy (13 July 2025)",
+          "supports": "Carrom \"remains a very popular household and neighbourhood game in South and Southeast Asia, played by people of all ages.\""
+        }
+      ],
+      "confidence": "high",
+      "notes": "No national count of registered carrom players was found; confidence rests on federation structure plus consistent cultural sources."
+    },
+    {
+      "rank": 3,
+      "name": "Chess",
+      "localName": "शतरंज (Shatranj)",
+      "slug": "chess",
+      "kind": "board",
+      "why": "India is a chess superpower with a world champion, a fast-growing grandmaster count, and one of the largest national lists of FIDE-registered players.",
+      "evidence": [
+        {
+          "url": "https://aicf.in/56446-indians-in-fide-rating-list/",
+          "title": "56446 Indians in FIDE rating list",
+          "publisher": "All India Chess Federation",
+          "supports": "Federation data: \"In the July 2016 list, FIDE had 56,446 Indians while Russia jumped ahead to 57,071.\" (AICF notes these counts include rated and unrated players.)"
+        },
+        {
+          "url": "https://www.wikipedia.org/wiki/Chess_in_India",
+          "title": "Chess in India",
+          "publisher": "Wikipedia",
+          "supports": "Describes the growth of Indian chess and D Gukesh winning the FIDE World Championship on 12 December 2024 at age 18."
+        },
+        {
+          "url": "https://www.outlookbusiness.com/magazine/changemakers-2024-indias-young-chess-wizards-are-making-the-right-moves",
+          "title": "Changemakers 2024: India's Young Chess Wizards are Making the Right Moves",
+          "publisher": "Outlook Business (October 2024)",
+          "supports": "\"India has 85 grandmasters in chess, up from 20 in 2007.\""
+        }
+      ],
+      "confidence": "high",
+      "notes": "Chess descends from the Indian game chaturanga. The most recent FIDE count found on the AICF site is from 2016; a current figure was not confirmed."
+    },
+    {
+      "rank": 4,
+      "name": "Rummy (Indian rummy)",
+      "localName": "रमी (Rummy)",
+      "slug": "rummy",
+      "kind": "card",
+      "why": "Thirteen-card Indian rummy is the country's best known skill card game and was the largest real-money card game online until the 2025 ban.",
+      "evidence": [
+        {
+          "url": "https://cmrindia.com/indias-real-money-gaming-boom-rummy-leads-the-charge-in-mobile-gaming-revolution-says-cmr-unomer-study/",
+          "title": "India's Real Money Gaming Boom: Rummy Leads the Charge in Mobile Gaming Revolution, says CMR-Unomer Study",
+          "publisher": "CyberMedia Research (5 November 2024)",
+          "supports": "Survey of 1,044 real money gamers across seven cities: rummy \"remains the most popular\" real-money game, helped by familiarity with the game. Online evidence, supporting only."
+        },
+        {
+          "url": "https://entrackr.com/?p=151734",
+          "title": "Entrackr article on online rummy revenue (title not captured)",
+          "publisher": "Entrackr",
+          "supports": "Reports that the top four rummy companies, including Rummy Circle, Junglee Rummy, Adda 52 and A23, had combined revenue of Rs 4,000 crore, per The Online Rummy Federation (an industry body figure)."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "The strongest numbers are for online real-money rummy, which the Promotion and Regulation of Online Gaming Act, 2025 banned. Rummy as a home card game with a standard deck is long established, but no survey of home play was found."
+    },
+    {
+      "rank": 5,
+      "name": "Teen Patti (three cards, flash)",
+      "localName": "तीन पत्ती (Teen Patti)",
+      "slug": "teen-patti",
+      "kind": "card",
+      "why": "Teen patti is the classic Indian family card game, especially at Diwali, when night-long card sessions are a widely reported tradition.",
+      "evidence": [
+        {
+          "url": "https://qz.com/india/1107444/the-diwali-tradition-of-playing-cards-is-turning-into-a-high-stakes-affair-online",
+          "title": "The Diwali tradition of playing cards is turning into a high-stakes affair online",
+          "publisher": "Quartz",
+          "supports": "\"Night-long card-game sessions with family and friends have long been a staple of Diwali gatherings in India.\""
+        },
+        {
+          "url": "https://homegrown.co.in/homegrown-voices/teen-patti-how-indias-favorite-card-game-became-a-diwali-tradition",
+          "title": "Teen Patti: How India's Favorite Card Game Became A Diwali Tradition",
+          "publisher": "Homegrown",
+          "supports": "Calls teen patti India's favourite card game and describes families clearing the dining table for long evenings of teen patti at Diwali."
+        },
+        {
+          "url": "https://thestatesman.com/lifestyle/prosperous-gambling-the-tradition-of-playing-cards-on-diwali-1503358950.html",
+          "title": "Prosperous Gambling: the tradition of playing cards on Diwali",
+          "publisher": "The Statesman",
+          "supports": "National newspaper coverage of the Diwali card-playing tradition in which teen patti is the central game."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Often played for small stakes among family and friends; listed here as a game. Snakes and ladders (Moksha Patam) was the main alternative for this slot."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "Monopoly",
+      "localName": "Monopoly (also sold as Business or Vyapaar)",
+      "slug": "monopoly",
+      "kind": "board",
+      "why": "Monopoly has been sold in India since 1995, has more than 20 local versions, and the trading game format is a household standard under names like Business.",
+      "evidence": [
+        {
+          "url": "https://www.campaignindia.in/article/monopolys-digital-turn-tests-a-century-of-play/505873",
+          "title": "Monopoly's digital turn tests a century of play",
+          "publisher": "Campaign India (17 November 2025)",
+          "supports": "\"Hasbro today manages more than 20 Monopoly versions in India\"; \"The classic board accounts for roughly 30% of sales\"; \"The challenge lies not in building awareness for Monopoly.\""
+        },
+        {
+          "url": "https://www.exchange4media.com/kids-news/funskool-brings-world-monopoly-championship-to-india-13213.html",
+          "title": "Funskool brings world Monopoly championship to India",
+          "publisher": "exchange4media (2004)",
+          "supports": "Funskool's marketing manager is quoted saying Monopoly was introduced in India by Funskool in 1995 and became its most popular and best selling board game. A company claim; the full page could not be opened, the quote is from the search result."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Many Indian makers sell unlicensed Monopoly-style games called Business or Vyapaar; they are counted here with Monopoly because players treat them as the same game. No independent ranking against other games was found."
+    },
+    {
+      "rank": 2,
+      "name": "UNO",
+      "localName": "UNO",
+      "slug": "uno",
+      "kind": "card",
+      "why": "UNO is Mattel's lead game brand in India and its Indian sales more than doubled from 2022 to 2024, per Mattel.",
+      "evidence": [
+        {
+          "url": "https://www.tribuneindia.com/news/business/uno-show-em-no-mercy-the-wildest-most-chaotic-uno-ever",
+          "title": "UNO Show 'Em No Mercy: The Wildest, Most Chaotic UNO Ever",
+          "publisher": "The Tribune, BusinessWire India press release (20 February 2025)",
+          "supports": "\"From 2022 to 2024, its sales in India have more than doubled.\" Company-sourced."
+        },
+        {
+          "url": "https://www.marketresearch.com/Euromonitor-International-v746/Toys-Games-India-41548302",
+          "title": "Toys and Games in India",
+          "publisher": "Euromonitor International (report summary)",
+          "supports": "Summary says Mattel leads due to popularity of brands including Barbie, Uno, and Hot Wheels (toys and games overall). The page itself could not be opened; quoted from the search result."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Both sources are company or vendor summaries; no unit sales figure for India was found."
+    },
+    {
+      "rank": 3,
+      "name": "Scrabble",
+      "localName": "Scrabble",
+      "slug": "scrabble",
+      "kind": "tile",
+      "why": "Scrabble has an organised national scene in India with a rating system, a national championship, state chapters and school leagues.",
+      "evidence": [
+        {
+          "url": "https://qz.com/india/497119/india-wants-to-give-the-world-its-next-scrabble-champion-after-pakistan",
+          "title": "India wants to give the world its next Scrabble champion after Pakistan",
+          "publisher": "Quartz",
+          "supports": "The headline presents India's push to grow competitive Scrabble and produce a world champion (the article body could not be opened)."
+        },
+        {
+          "url": "https://www.freepressjournal.in/sports/all-india-school-scrabble-championship-aissc-2026",
+          "title": "All-India School Scrabble Championship (AISSC) 2026",
+          "publisher": "Free Press Journal",
+          "supports": "The Scrabble Association of India launched a national inter-school championship for Classes 5 to 8."
+        },
+        {
+          "url": "https://www.essar.com/?p=92877",
+          "title": "The 14-year-old, who is India's reigning national champion, has won the World Youth Scrabble Championship in Malaysia",
+          "publisher": "Essar",
+          "supports": "India's reigning national champion, 14, won the WESPA World Youth Scrabble Championship in Malaysia; refers to the 25th National Scrabble Championship."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Organised play is real but small in absolute numbers; no sales data found."
+    },
+    {
+      "rank": 4,
+      "name": "Scotland Yard",
+      "localName": "Scotland Yard",
+      "slug": "scotland-yard",
+      "kind": "board",
+      "why": "Made and sold in India for decades by Funskool, Scotland Yard is named by the company as one of its biggest board game sellers.",
+      "evidence": [
+        {
+          "url": "https://www.exchange4media.com/marketing-news/our-proposition-is-to-offer-a-wide-range-of-quality-toys-philip-royappan-funskool-138289.html",
+          "title": "Our proposition is to offer a wide range of quality toys: Philip Royappan, Funskool",
+          "publisher": "exchange4media",
+          "supports": "Interview: Othello from Mega House and Scotland Yard from Ravensburger are Funskool's best sellers and biggest board games. Undated in the result; the full page could not be opened."
+        },
+        {
+          "url": "https://funskoolindia.com/product/scotland-yard",
+          "title": "Scotland Yard",
+          "publisher": "Funskool India",
+          "supports": "Funskool makes and sells Scotland Yard in India, alongside Deluxe and Junior editions (shows the product line, not popularity)."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Single company interview of uncertain date. Credited designers and a publisher-owned brand make it modern."
+    },
+    {
+      "rank": 5,
+      "name": "Othello",
+      "localName": "Othello",
+      "slug": "othello",
+      "kind": "board",
+      "why": "Funskool names Othello, which it makes under licence, as one of its two best selling board games in India.",
+      "evidence": [
+        {
+          "url": "https://www.exchange4media.com/marketing-news/our-proposition-is-to-offer-a-wide-range-of-quality-toys-philip-royappan-funskool-138289.html",
+          "title": "Our proposition is to offer a wide range of quality toys: Philip Royappan, Funskool",
+          "publisher": "exchange4media",
+          "supports": "Interview: Othello from Mega House and Scotland Yard from Ravensburger are Funskool's best sellers and biggest board games. Undated in the result; the full page could not be opened."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Modern: a trademarked game with a credited designer (Goro Hasegawa) owned by MegaHouse, though it descends from the older game reversi. Thin evidence; Cluedo, Jenga and Catan are plausible alternatives with no stronger Indian sources found."
+    }
+  ],
+  "openQuestions": "No national survey of what Indians play at the table was found, so the traditional order rests on app data, federation structure and cultural sources. Snakes and ladders (Moksha Patam) is almost certainly very widely known and may deserve a top-5 slot over teen patti. Pachisi and chaupar survive mostly as heritage games. For modern games there is no independent sales ranking; ranks 4 and 5 rest on one undated Funskool interview. A Business Standard report (October 2025) on the board game cafe revival says Catan remains popular and Indian titles like SHASN are growing, but the page could not be opened to quote it. Online real-money rummy and teen patti data predate the 2025 national ban on real-money games."
+}

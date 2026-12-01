@@ -1,0 +1,275 @@
+{
+  "iso2": "NG",
+  "country": "Nigeria",
+  "researchedOn": "2026-11-30",
+  "summary": "Nigeria is a Scrabble superpower: the game is a recognized sport with clubs in every state, and Nigerian players fill a large share of the world's top rankings. Ayo, the Yoruba mancala known by other names across the country, is the classic board game, while ludo, draughts, and chess are played everywhere from homes to roadside stalls. Whot is the card game in nearly every house and student hostel.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Ayo (mancala)",
+      "localName": "Ayò Ọlọ́pọ́n (Yoruba)",
+      "slug": "ayo",
+      "kind": "board",
+      "why": "Nigerian national press and the New York Times both describe ayo as one of the country's most popular games.",
+      "evidence": [
+        {
+          "url": "https://thesun.ng/which-classic-board-games-have-stood-the-test-of-time-in-nigeria/",
+          "title": "Which classic board games have stood the test of time in Nigeria?",
+          "publisher": "The Sun (Nigeria), 23 April 2022",
+          "supports": "Calls Ayo \"arguably the most popular board game in Nigeria.\""
+        },
+        {
+          "url": "https://chicagocrusader.com/?p=6727",
+          "title": "Monopoly tournament in Nigeria mirrors chaos of the real-life property market (New York Times, republished)",
+          "publisher": "The New York Times via Chicago Crusader, 19 October 2016",
+          "supports": "\"Chess and ayo, a game similar to mancala, are popular here.\""
+        }
+      ],
+      "confidence": "medium",
+      "notes": "No national survey or federation count found. Ranked first on consistent cultural evidence. Slug 'ayo' is new; oware and other mancala games in other countries may want their own slugs or a shared 'mancala' decision. Ayo is known by other names in other parts of Nigeria (for example Ncho in Igbo areas); local names here are common usage, not taken from a cited source."
+    },
+    {
+      "rank": 2,
+      "name": "Ludo",
+      "localName": "Ludo",
+      "slug": "ludo",
+      "kind": "board",
+      "why": "Ludo is named among Nigeria's enduring board games, has had a Lagos state championship and school competitions, and its phone versions are described as the country's most popular family game.",
+      "evidence": [
+        {
+          "url": "https://thesun.ng/which-classic-board-games-have-stood-the-test-of-time-in-nigeria/",
+          "title": "Which classic board games have stood the test of time in Nigeria?",
+          "publisher": "The Sun (Nigeria), 23 April 2022",
+          "supports": "Calls Ludo \"another popular board game in Nigeria\" that \"has proven itself through time in Nigeria.\""
+        },
+        {
+          "url": "https://lagosmetropolitan.com/2022/07/19/100-players-compete-in-lagos-ludo-championship",
+          "title": "100 players compete in Lagos Ludo Championship",
+          "publisher": "Lagos Metropolitan, 19 July 2022",
+          "supports": "\"No fewer than 100 participants are expected to compete for championship honours.\" Organiser Olaide Graham: \"The game of Ludo is widely accepted by all.\""
+        },
+        {
+          "url": "https://leadership.ng/tech-feature-digital-ludo-king-would-you-play-it/",
+          "title": "TECH FEATURE Digital Ludo King: Would You Play It?",
+          "publisher": "Leadership (Nigeria)",
+          "supports": "Says the Ludo King app \"is the most popular 'family game' in Nigeria because almost every phone can play it.\" (Supporting only: this is about the digital version.)"
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Traditional per the rulebook (a renamed pachisi)."
+    },
+    {
+      "rank": 3,
+      "name": "Draughts (checkers)",
+      "localName": "Draft or draught",
+      "slug": "checkers",
+      "kind": "board",
+      "why": "Draughts is listed among Nigeria's classic board games and the federal sports ministry has worked to form a national draughts federation.",
+      "evidence": [
+        {
+          "url": "https://thesun.ng/which-classic-board-games-have-stood-the-test-of-time-in-nigeria/",
+          "title": "Which classic board games have stood the test of time in Nigeria?",
+          "publisher": "The Sun (Nigeria), 23 April 2022",
+          "supports": "Says checkers or draughts is \"popular not only in Nigeria but also all over the world.\""
+        },
+        {
+          "url": "https://thetidenewsonline.com/2018/07/09/national-draught-federation-is-underway-sports-ministry",
+          "title": "National Draught Federation Is Underway -Sports Ministry",
+          "publisher": "The Tide (Port Harcourt), 9 July 2018",
+          "supports": "\"The Federal Ministry of Youths and Sports says a National Draught Federation is underway.\" Organisers wanted to counter the view that draught was \"for lazy and jobless people in the society.\""
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Played in Nigeria on the 64-square board with 12 pieces each, per The Tide. Could not confirm whether the national federation was formed after 2018."
+    },
+    {
+      "rank": 4,
+      "name": "Chess",
+      "localName": "Chess",
+      "slug": "chess",
+      "kind": "board",
+      "why": "Chess has an active national federation, large school championships, and a recent surge of interest after Tunde Onakoya's 60-hour world record game.",
+      "evidence": [
+        {
+          "url": "https://www.premiumtimesng.com/sports/nigeria-sports-news/875937-ecobank-2026-national-schools-team-chess-championship-targets-1500-players.html",
+          "title": "Ecobank 2026 National Schools Team Chess Championship targets 1,500 players",
+          "publisher": "Premium Times, 29 April 2026",
+          "supports": "The 2026 event was \"expected to feature about 1,500 pupils and students drawn from 300 schools nationwide\"; participation reached \"1,830 students from 360 schools in 2025.\""
+        },
+        {
+          "url": "https://www.aljazeera.com/features/2024/8/7/young-nigerians-find-pawns-of-purpose-after-local-chess-prodigys-success",
+          "title": "Young Nigerians find pawns of purpose after local chess prodigy's success",
+          "publisher": "Al Jazeera, 7 August 2024",
+          "supports": "Reports that \"there is renewed passion for the game due to Onakoya\" in Lagos clubs and schools, while noting limited state support."
+        },
+        {
+          "url": "https://chicagocrusader.com/?p=6727",
+          "title": "Monopoly tournament in Nigeria mirrors chaos of the real-life property market (New York Times, republished)",
+          "publisher": "The New York Times via Chicago Crusader, 19 October 2016",
+          "supports": "\"Chess and ayo, a game similar to mancala, are popular here.\""
+        }
+      ],
+      "confidence": "medium",
+      "notes": "School championship numbers are organized play, but there is no national count of players. The Sun (2022) lists chess only as an honorable mention, so it ranks below ludo and draughts here."
+    },
+    {
+      "rank": 5,
+      "name": "Snakes and ladders",
+      "localName": "Snakes and ladders",
+      "slug": "snakes-and-ladders",
+      "kind": "board",
+      "why": "Named among Nigeria's lasting classic board games, though with little evidence beyond that.",
+      "evidence": [
+        {
+          "url": "https://thesun.ng/which-classic-board-games-have-stood-the-test-of-time-in-nigeria/",
+          "title": "Which classic board games have stood the test of time in Nigeria?",
+          "publisher": "The Sun (Nigeria), 23 April 2022",
+          "supports": "\"Honorable mentions include Chess, Snakes & Ladders, and several others.\""
+        }
+      ],
+      "confidence": "low",
+      "notes": "Thin evidence. Commonly sold as the reverse of ludo boards in Nigerian markets, but no source quantifies play."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "Scrabble",
+      "localName": "Scrabble",
+      "slug": "scrabble",
+      "kind": "board",
+      "why": "Nigeria is the world's top Scrabble nation by team results, with clubs across all 36 states, official sport status, and a large share of the world's top-rated players.",
+      "evidence": [
+        {
+          "url": "https://michiganpublic.org/2016-08-27/and-the-no-1-scrabble-nation-in-the-world-is",
+          "title": "And The No. 1 Scrabble Nation In The World Is ...",
+          "publisher": "NPR (Ofeibea Quist-Arcton), 27 August 2016, via Michigan Public",
+          "supports": "\"Up to 30 of the top 100 global players are from Nigeria\"; \"There are scores of clubs up and down the 36 states\"; \"Scrabble was given official recognition as a sport in Nigeria in the 1990s.\""
+        },
+        {
+          "url": "https://www.ewn.co.za/nigeria-reaffirms-dominance-with-victory-at-african-scrabble-championship/",
+          "title": "Nigeria reaffirms dominance with victory at African Scrabble Championship",
+          "publisher": "Eyewitness News (South Africa)",
+          "supports": "Nigeria won \"the overall title at the 16th African Scrabble Championship held in Monrovia, Liberia\" and claimed \"seven of the 10 positions overall.\""
+        },
+        {
+          "url": "https://www.sbs.com.au/news/article/first-african-winner-of-world-scrabble-championships-celebrates-victory/dqapffldj",
+          "title": "First African winner of World Scrabble Championships celebrates victory",
+          "publisher": "SBS News, 9 November 2015",
+          "supports": "Wellington Jighere of Nigeria celebrated his victory as the first African winner of the English-language world championship."
+        }
+      ],
+      "confidence": "high",
+      "notes": "Organized-play evidence is strong. Casual play numbers are not measured, but Scrabble is also named among Nigeria's enduring home games by The Sun (2022)."
+    },
+    {
+      "rank": 2,
+      "name": "Whot",
+      "localName": "Whot! (Naija Whot)",
+      "slug": "whot",
+      "kind": "card",
+      "why": "Whot is widely described as Nigeria's national card game and a staple of homes and student hostels.",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Whot!",
+          "title": "Whot!",
+          "publisher": "Wikipedia",
+          "supports": "Credits William Henry Storey, who trademarked Whot in 1935; says the Nigerian version \"has been described as Nigeria's national card game.\""
+        },
+        {
+          "url": "https://www.pulse.ng/story/the-best-card-and-board-games-2024122709395629311",
+          "title": "11 Best Nigerian Board & Card Games To Play with Families & Friends",
+          "publisher": "Pulse Nigeria (Precious Omolu)",
+          "supports": "Says Whot \"has been a staple in almost every house and student hostel since the beginning of time.\""
+        },
+        {
+          "url": "https://www.pagat.com/national/nigeria.html",
+          "title": "Card games in Nigeria",
+          "publisher": "Pagat.com (John McLeod)",
+          "supports": "Lists WHOT! as a game that \"has become popular in Nigeria.\""
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Placed in modern because it has a credited designer (W. H. Storey, 1935) and an owned trademark (now Winning Moves). Many Nigerians treat it as a folk game played with locally printed 54-card packs, so a case exists for traditional. By sheer number of casual players it may outrank Scrabble, but no survey settles that."
+    },
+    {
+      "rank": 3,
+      "name": "Monopoly",
+      "localName": "Monopoly (including the City of Lagos edition)",
+      "slug": "monopoly",
+      "kind": "board",
+      "why": "A Lagos edition launched in 2012 sold out, Lagos State named Monopoly an official sport in 2016, and its schools championship drew more than 1,200 students.",
+      "evidence": [
+        {
+          "url": "https://chicagocrusader.com/?p=6727",
+          "title": "Monopoly tournament in Nigeria mirrors chaos of the real-life property market (New York Times, republished)",
+          "publisher": "The New York Times via Chicago Crusader, 19 October 2016",
+          "supports": "The Lagos Under-17 Monopoly Championship drew \"more than 1,200 students\"; \"Monopoly began to take off about four years ago here\"; \"the Lagos State Sports Commission named Monopoly an officially recognized sport.\""
+        },
+        {
+          "url": "https://www.howwemadeitinafrica.com/interview-the-company-behind-the-lagos-version-of-monopoly/",
+          "title": "Interview: The company behind the Lagos version of Monopoly",
+          "publisher": "How we made it in Africa, 23 January 2013",
+          "supports": "\"Apparently the Lagos edition has been a huge hit\"; launched for Christmas 2012, \"it was top of hundreds of Christmas lists.\""
+        },
+        {
+          "url": "https://pmexpressng.com/?p=1384",
+          "title": "World Record: 1,300 Students Play At Lagos U-17 Monopoly Championship",
+          "publisher": "P.M. Express (Taiwo Adelu), 1 October 2016",
+          "supports": "The 2016 Lagos Under-17 championship had \"no fewer than 1,300 students competing at a time and under one roof\", beating \"the former record of 605 people set by Universal studio in Singapore on 19 March, 2016\". Bestman Games said it would keep training game masters \"to popularise Monopoly in schools.\""
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Evidence is strongest for Lagos and for around 2012 to 2016. No national sales figures found. Search results also mention a Nigeria Centenary edition from Bestman Games, but no fetched page confirmed it, so it is not cited."
+    },
+    {
+      "rank": 4,
+      "name": "Jenga",
+      "localName": "Jenga",
+      "slug": "jenga",
+      "kind": "dexterity",
+      "why": "Jenga is named among house party games popular in Nigeria and is widely sold, often bundled with a Whot deck.",
+      "evidence": [
+        {
+          "url": "https://www.pulse.ng/story/games-to-play-at-house-party-with-friends-2024072620153827808",
+          "title": "What games can you play at your next house party with friends?",
+          "publisher": "Pulse Nigeria (Pulse Mix), 10 November 2023",
+          "supports": "Calls Jenga \"a popular stacking game that is perfect for parties\" and closes: \"These are just a few of the many fun house party games that are popular in Nigeria.\""
+        },
+        {
+          "url": "https://www.jumia.com.ng/catalog/?q=jenga",
+          "title": "Search results for jenga",
+          "publisher": "Jumia Nigeria (retailer)",
+          "supports": "Reported \"62 products found\" for Jenga on 30 November 2026, including \"JENGA WOODEN GAME- 48 PCS (BIG SIZE) + FREE WHOT\". Shows availability only, not how widely it is played."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Thin: one Nigerian list article plus retail. Many listings are unbranded block-tower copies sold under the Jenga name. Ranked above UNO because it has far more retail listings and is less overshadowed by a local equivalent; the order is a judgment call."
+    },
+    {
+      "rank": 5,
+      "name": "UNO",
+      "localName": "Uno",
+      "slug": "uno",
+      "kind": "card",
+      "why": "UNO is named among house party games popular in Nigeria, though Whot, its close local cousin, is the card game most Nigerians reach for.",
+      "evidence": [
+        {
+          "url": "https://www.pulse.ng/story/games-to-play-at-house-party-with-friends-2024072620153827808",
+          "title": "What games can you play at your next house party with friends?",
+          "publisher": "Pulse Nigeria (Pulse Mix), 10 November 2023",
+          "supports": "\"Uno is a classic card game that is perfect for all ages.\" The piece closes: \"These are just a few of the many fun house party games that are popular in Nigeria.\""
+        },
+        {
+          "url": "https://www.jumia.com.ng/mlp-uno-cards/",
+          "title": "Uno cards",
+          "publisher": "Jumia Nigeria (retailer)",
+          "supports": "Lists 11 UNO card game products on 30 November 2026, including Wild and Flip editions. Shows availability only."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Thin: one Nigerian list article plus retail. Whot fills the same role in most Nigerian homes, which likely limits UNO's reach; no source measures either."
+    }
+  ],
+  "openQuestions": "Jenga and UNO fill the modern list on one Pulse Nigeria list article plus Jumia retail listings, so both are low confidence; a better source would be a Nigerian retail or distributor sales figure. Trivial Pursuit and Nigerian-made party games (Na the Matter, Gidi Words, Village War, One Chance) are sold in Nigeria, but no source found shows how widely they are played: Pulse (2025) describes them without any popularity claim, and NIBCARD's Wikipedia page calls Village War one of the \"popular entrants in the Nigerian tabletop industry\" without a citation. Whot could be argued as traditional; it is modern here on the rulebook's credited-designer test. No national survey of game play exists for Nigeria; Statista and Sensor Tower pages found cover digital games only. Ranking between draughts and chess is a judgment call. The Guardian Nigeria pieces on classic board games and on Whot as the national card game were found in search but blocked fetching (403 again on 30 November 2026), so they are not cited. The Pulse URL cited for Whot now serves the 24 June 2025 version of that article, which still carries the quoted line. Web search budget ran out during this pass, so Nigerian searches for UNO and Jenga news coverage beyond Pulse were not exhausted."
+}
