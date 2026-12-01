@@ -2,7 +2,7 @@
   "iso2": "AU",
   "country": "Australia",
   "researchedOn": "2026-11-30",
-  "summary": "Australia's home card table runs on Five Hundred, often called the national card game, with Euchre and Oh Hell close behind. Chess and bridge have long running national bodies and clubs. On the modern side, mass market favorites like Monopoly, UNO, and the Pokémon card game sit alongside an active Scrabble circuit and a growing hobby scene.",
+  "summary": "Australia's home card table runs on Five Hundred, often called the national card game, while free poker nights fill pubs and clubs across the country. Chess and bridge have long running national bodies, with bridge alone counting about 32,000 club members. On the modern side, the Pokémon card game leads Australian toy sales, alongside household names like Monopoly, UNO, and Scrabble and a strong tabletop roleplaying scene.",
   "traditional": [
     {
       "rank": 1,
@@ -21,20 +21,51 @@
     },
     {
       "rank": 2,
+      "name": "Poker (Texas hold'em)",
+      "localName": "Poker",
+      "slug": "poker",
+      "kind": "card",
+      "why": "Free Texas hold'em tournaments run every week in pubs, sporting clubs, and RSLs nationwide, and the largest league alone reports more than 70,000 players a month.",
+      "evidence": [
+        { "url": "https://playapl.com/about/become-a-host-venue", "title": "Become a host venue", "publisher": "Australian Poker League", "supports": "Lists \"850,000+\" annual poker players, \"70,000+\" monthly active players, and \"500+\" weekly events nationwide; calls itself \"Australia's #1 poker league.\"" },
+        { "url": "https://www.fullhousevenues.com.au/products/apl", "title": "Australian Poker League", "publisher": "Full House Venues", "supports": "Calls the APL \"Australia's largest in-venue poker league\" with \"1 Million\" \"Seated players per year nationally\" and \"600+\" events every week nationally." },
+        { "url": "https://www.vgccc.vic.gov.au/for-community/community-and-charitable-fundraising/poker", "title": "Poker", "publisher": "Victorian Gambling and Casino Control Commission", "supports": "\"Poker games and tournaments are commonly played outside casinos including at pubs and sporting or community clubs.\" Allowed \"provided players do not have to pay money to play in the game or tournament.\"" }
+      ],
+      "confidence": "medium",
+      "notes": "Player figures are the league operator's own and differ between its two pages (850,000+ annual players on one, 1 Million seated players per year on the other); seated players likely counts entries, not people. The regulator page confirms the pub and club scene independently. Pub poker in Australia is free to enter, so it is a social game night rather than gambling. No survey of home poker games was found."
+    },
+    {
+      "rank": 3,
       "name": "Chess",
       "localName": "Chess",
       "slug": "chess",
       "kind": "board",
-      "why": "Played in Australia since a Melbourne club formed in the 1800s, with a national federation built from seven state and territory associations.",
+      "why": "Played in Australia since a Melbourne club formed in the 1800s, with a national federation of seven state and territory associations and school tournaments reaching hundreds of schools.",
       "evidence": [
         { "url": "https://auschess.org.au/", "title": "Australian Chess Federation", "publisher": "Australian Chess Federation Inc.", "supports": "Lists its member associations: ACT, NSW, SA, TAS, QLD, VIC, and WA, and runs national championships." },
-        { "url": "https://en.wikipedia.org/wiki/Chess_in_Australia", "title": "Chess in Australia", "publisher": "Wikipedia", "supports": "Says a chess club was established in Melbourne in the mid-nineteenth century and the Australian Chess Federation \"consists of seven chess association members.\"" }
+        { "url": "https://en.wikipedia.org/wiki/Chess_in_Australia", "title": "Chess in Australia", "publisher": "Wikipedia", "supports": "Says a chess club was established in Melbourne in the mid-nineteenth century and the Australian Chess Federation \"consists of seven chess association members.\"" },
+        { "url": "https://en.wikipedia.org/wiki/Chess_Kids", "title": "Chess Kids", "publisher": "Wikipedia", "supports": "Chess Kids runs tournaments for students \"in more than 645 schools across Australia\"; participation \"had grown from 821 children the first year to over 9,000 students competing\" in 2007." }
       ],
-      "confidence": "low",
-      "notes": "Player and membership counts were not found before the research session's search budget ran out. Likely ranks higher with numbers."
+      "confidence": "medium",
+      "notes": "An official ACF count of registered or rated players was still not found; third-party FIDE trackers could not be opened. The school figure is from 2007."
     },
     {
-      "rank": 3,
+      "rank": 4,
+      "name": "Contract bridge",
+      "localName": "Bridge",
+      "slug": "bridge",
+      "kind": "card",
+      "why": "Organized nationally since 1935, bridge has about 32,000 registered club members across more than 340 affiliated clubs.",
+      "evidence": [
+        { "url": "https://www.abf.com.au/celebrating-100-years-of-contract-bridge/", "title": "Celebrating 100 Years of Contract Bridge", "publisher": "Australian Bridge Federation", "supports": "Bridge in Australia is \"32,000 members strong\" across \"more than 340 affiliated clubs nationwide\"; a footnote gives the actual numbers as 31,958 members and 343 clubs, \"updated regularly on the ABF website\" (posted November 21, 2025)." },
+        { "url": "https://en.wikipedia.org/wiki/Australian_Bridge_Federation", "title": "Australian Bridge Federation", "publisher": "Wikipedia", "supports": "The national bridge body, founded in 1935." },
+        { "url": "https://www.abf.com.au/", "title": "Australian Bridge Federation", "publisher": "Australian Bridge Federation", "supports": "Runs a national club finder map for affiliated bridge clubs across Australia." }
+      ],
+      "confidence": "high",
+      "notes": "Federation membership counts club members only; casual home bridge is not measured. Ranked below poker and chess because those have wider casual play, though no survey compares them directly."
+    },
+    {
+      "rank": 5,
       "name": "Euchre",
       "localName": "Euchre",
       "slug": "euchre",
@@ -45,77 +76,54 @@
         { "url": "https://en.wikipedia.org/wiki/Euchre", "title": "Euchre", "publisher": "Wikipedia", "supports": "Euchre is \"still played as a social game\" in places including Australia, and \"In Australia and New Zealand, playing to 11 points ... is common.\"" }
       ],
       "confidence": "low",
-      "notes": ""
-    },
-    {
-      "rank": 4,
-      "name": "Contract bridge",
-      "localName": "Bridge",
-      "slug": "bridge",
-      "kind": "card",
-      "why": "Organized nationally since 1935 through the Australian Bridge Federation and its network of clubs.",
-      "evidence": [
-        { "url": "https://en.wikipedia.org/wiki/Australian_Bridge_Federation", "title": "Australian Bridge Federation", "publisher": "Wikipedia", "supports": "The national bridge body, founded in 1935." },
-        { "url": "https://www.abf.com.au/", "title": "Australian Bridge Federation", "publisher": "Australian Bridge Federation", "supports": "Runs a national club finder map for affiliated bridge clubs across Australia." }
-      ],
-      "confidence": "low",
-      "notes": "ABF membership figures were not found in this pass; they would be the federation data needed for a higher rating."
-    },
-    {
-      "rank": 5,
-      "name": "Oh Hell",
-      "localName": "Oh Hell",
-      "slug": "oh-hell",
-      "kind": "card",
-      "why": "A bidding trick-taking game that card references list as popular in Australian homes after Five Hundred and Euchre.",
-      "evidence": [
-        { "url": "https://www.pagat.com/national/australia.html", "title": "Card games in Australia", "publisher": "Pagat", "supports": "Describes Oh Hell! as \"also popular\" in Australia, and notes that Solo Whist is also played." }
-      ],
-      "confidence": "low",
-      "notes": "Best judgment from one reference. Poker home games, mahjong, and backgammon are plausible alternatives, but no Australian source was found for them in this pass."
+      "notes": "Reference sources only. Oh Hell (also named popular by Pagat) and mahjong (reported clubs growing in Australian cities) are the closest alternatives."
     }
   ],
   "modern": [
     {
       "rank": 1,
-      "name": "Monopoly",
-      "localName": "Monopoly",
-      "slug": "monopoly",
-      "kind": "board",
-      "why": "A household name in Australia, with a long run of Australian city, brand, and sporting editions.",
-      "evidence": [
-        { "url": "https://en.wikipedia.org/wiki/List_of_licensed_and_localized_editions_of_Monopoly:_Oceania", "title": "List of licensed and localized editions of Monopoly: Oceania", "publisher": "Wikipedia", "supports": "Lists many Australian editions, including the 1990 Australia Edition built from streets in several capital cities, an Australian Here and Now edition, AFL, Bunnings, and Australia Post editions." },
-        { "url": "https://en.wikipedia.org/wiki/Monopoly_(game)", "title": "Monopoly (game)", "publisher": "Wikipedia", "supports": "Says popular-vote Here and Now boards were created in several countries including Australia." }
-      ],
-      "confidence": "low",
-      "notes": "No Australian sales or survey figures found in this pass. Ranked first on reach and number of localized editions, a judgment call."
-    },
-    {
-      "rank": 2,
-      "name": "UNO",
-      "localName": "UNO",
-      "slug": "uno",
-      "kind": "card",
-      "why": "A staple family card game in Australia, with new versions still on the national toy association's holiday list.",
-      "evidence": [
-        { "url": "https://austoy.com.au/christmas-list-3/", "title": "Hottest Toys for Christmas", "publisher": "Australian Toy Association", "supports": "The 2026 list includes \"UNO ATTACK® – Mattel\" among its card games." }
-      ],
-      "confidence": "low",
-      "notes": "Supporting evidence only (a trade association pick list). Needs Australian sales or survey data."
-    },
-    {
-      "rank": 3,
       "name": "Pokémon Trading Card Game",
       "localName": "Pokémon TCG",
       "slug": "pokemon-tcg",
       "kind": "card",
-      "why": "The collectible card game most visible in Australian toy retail, named the toy industry's collectable product of the year in 2026.",
+      "why": "Pokémon was Australia's top-selling toy property every month of 2026, and trading cards make up most of those sales.",
       "evidence": [
-        { "url": "https://austoy.com.au/toy-fair/2025-awards-winners/product-of-the-year/", "title": "2026 Award Winners: Product of the Year", "publisher": "Australian Toy Association", "supports": "Collectable Product of the Year: \"Pokemon TCG: Mega Evolution Phantasmal Flames Booster – Banter Toys & Collectibles\"." },
-        { "url": "https://austoy.com.au/christmas-list-3/", "title": "Hottest Toys for Christmas", "publisher": "Australian Toy Association", "supports": "Lists \"Pokemon TCG Mega Evolutions Pitch Black Booster Packs\" among the 2026 picks." }
+        { "url": "https://www.circana.com/post/australia-s-toy-sales-jump-11-as-christmas-shopping-season-gets-underway-says-circana", "title": "Australia's toy sales jump 11% as Christmas shopping season gets underway", "publisher": "Circana", "supports": "\"Pokémon continues to be a standout performer, retaining their position as the top-selling toy property every month in 2026.\" Also: \"trading cards accounting for 59% of year-to-date collectible toy sales.\" (November 2026)" },
+        { "url": "https://www.circana.com/post/australian-toy-market-surges-13-in-first-half-of-2026-as-fandom-trading-cards-and-building-sets-f", "title": "Australian toy market surges 13% in first half of 2026", "publisher": "Circana", "supports": "Strategic Trading Card Games were the largest dollar and unit gaining subclass; \"STCG accounted for more than half of the gains within Games & Puzzles\"; \"Trading cards account for the majority of Pokémon toy sales.\" (August 2026)" },
+        { "url": "https://insideretail.com.au/sectors/australian-toy-market-sales-soar-these-are-the-hottest-categories-202608", "title": "Australian toy market sales soar. These are the hottest categories", "publisher": "Inside Retail", "supports": "\"Pokémon was the top-performing property, with trading cards accounting for the majority of its toy sales.\"" },
+        { "url": "https://austoy.com.au/toy-fair/2025-awards-winners/product-of-the-year/", "title": "2026 Award Winners: Product of the Year", "publisher": "Australian Toy Association", "supports": "Collectable Product of the Year: \"Pokemon TCG: Mega Evolution Phantasmal Flames Booster – Banter Toys & Collectibles\"." }
+      ],
+      "confidence": "high",
+      "notes": "Sales data measures buying, and many buyers collect rather than play, which is the main reason a household game like Monopoly could still outrank it on play. Ranked first because it is the only modern game with Australian sales data behind it."
+    },
+    {
+      "rank": 2,
+      "name": "Monopoly",
+      "localName": "Monopoly",
+      "slug": "monopoly",
+      "kind": "board",
+      "why": "A household name in Australia, with a long run of Australian city, brand, sporting, and community editions.",
+      "evidence": [
+        { "url": "https://en.wikipedia.org/wiki/List_of_licensed_and_localized_editions_of_Monopoly:_Oceania", "title": "List of licensed and localized editions of Monopoly: Oceania", "publisher": "Wikipedia", "supports": "Lists many Australian editions, including the 1990 Australia Edition built from streets in several capital cities, an Australian Here and Now edition, AFL, Bunnings, and Australia Post editions." },
+        { "url": "https://en.wikipedia.org/wiki/Monopoly_(game)", "title": "Monopoly (game)", "publisher": "Wikipedia", "supports": "Says popular-vote Here and Now boards were created in several countries including Australia." },
+        { "url": "https://www.katherine.nt.gov.au/news/monopoly-the-worlds-favourite-family-game-brand-creates-australian-edition-to-raise-funds-for-local-communities/99?c=2", "title": "Monopoly creates Australian edition to raise funds for local communities", "publisher": "Katherine Town Council", "supports": "The 2020 Australian Community Relief Edition launched nationally on 25 November 2020, with \"22 local communities from around the nation\" on the board and \"$5 per Australian Community Relief Edition MONOPOLY game\" donated to the Australian Red Cross." }
+      ],
+      "confidence": "medium",
+      "notes": "Several cultural sources agree, but no Australian sales or survey figures were found."
+    },
+    {
+      "rank": 3,
+      "name": "UNO",
+      "localName": "UNO",
+      "slug": "uno",
+      "kind": "card",
+      "why": "A staple family card game in Australia, big enough for Mattel to release an Australian edition in 2026 and for the national toy association to list it again for Christmas.",
+      "evidence": [
+        { "url": "https://www.bandt.com.au/aussie-uno-has-finally-arrived/", "title": "Aussie UNO has finally arrived", "publisher": "B&T", "supports": "Mattel's UNO Artiste Mulga limited edition, designed by Australian artist Joel Moore; Mattel Asia Pacific's Paul Faulkner: \"Australians have always had a knack for putting their own spin on UNO and we're leaning into that.\" (5 November 2026)" },
+        { "url": "https://austoy.com.au/christmas-list-3/", "title": "Hottest Toys for Christmas", "publisher": "Australian Toy Association", "supports": "The 2026 list includes \"UNO ATTACK® – Mattel\" among its card games." }
       ],
       "confidence": "low",
-      "notes": "Award and pick list are supporting evidence only. Circana toy market data for Australia would likely confirm a higher rank."
+      "notes": "No longer rests on the trade association list alone, but still no Australian sales or survey figures."
     },
     {
       "rank": 4,
@@ -123,27 +131,28 @@
       "localName": "Scrabble",
       "slug": "scrabble",
       "kind": "board",
-      "why": "A long standing household word game in Australia with a national players association and its own tournament circuit.",
+      "why": "A long standing household word game in Australia with its own national players association and tournament circuit.",
       "evidence": [
-        { "url": "https://www.scrabble.org.au/", "title": "Australian Scrabble Players Association", "publisher": "ASPA", "supports": "The national association for competitive Scrabble, running events such as the youth and adult Trans Tasman matches with New Zealand." },
+        { "url": "https://www.scrabble.org.au/", "title": "Scrabble Australia", "publisher": "Australian Scrabble Players Association", "supports": "The national association for competitive Scrabble, running events such as the youth and adult Trans Tasman matches with New Zealand." },
+        { "url": "https://scrabble.org.au/about/numbers.htm", "title": "Membership numbers", "publisher": "Australian Scrabble Players Association", "supports": "National membership of 453 in 2025 and 442 in 2024, counted \"at some point in the year.\"" },
         { "url": "https://en.wikipedia.org/wiki/Scrabble", "title": "Scrabble", "publisher": "Wikipedia", "supports": "\"J. W. Spear & Sons acquired the rights to sell the game in Australia and the UK on January 19, 1955,\" and mentions \"particularly prestigious Australian tournaments.\"" }
       ],
       "confidence": "low",
-      "notes": ""
+      "notes": "The competitive scene is small (453 members), so its place rests on household familiarity, which no Australian source measured."
     },
     {
       "rank": 5,
-      "name": "Flip 7",
-      "localName": "Flip 7",
-      "slug": "flip-7",
-      "kind": "card",
-      "why": "A quick push-your-luck card game that the Australian toy industry named its game of the year for 2026.",
+      "name": "Dungeons & Dragons",
+      "localName": "D&D",
+      "slug": "dungeons-and-dragons",
+      "kind": "roleplaying",
+      "why": "A 2025 survey covering Australia found about one in six Australian adults play or have played tabletop roleplaying or wargames, and Dungeons & Dragons was the most played title in that survey.",
       "evidence": [
-        { "url": "https://austoy.com.au/toy-fair/2025-awards-winners/product-of-the-year/", "title": "2026 Award Winners: Product of the Year", "publisher": "Australian Toy Association", "supports": "Game of the Year: \"Flip 7 – asmodee\"." }
+        { "url": "https://www.geeknative.com/172115/aussie-gamers-spend-big-tabletop-gaming-survey-highlights-surprising-stats", "title": "Aussie gamers spend big: tabletop gaming survey highlights surprising stats", "publisher": "Geek Native", "supports": "Reports Compare the Market's survey: in Australia \"only 15.7% of adults participating in the hobby\" (tabletop roleplaying games or wargames), with millennials at 24.5%; the combined top-ten list for Australia, Canada, and the USA puts Dungeons & Dragons first at 32.01%. (April 3, 2025)" }
       ],
       "confidence": "low",
-      "notes": "Placeholder resting on an award alone, which the rulebook treats as supporting evidence. Replace with a better supported pick (Cluedo, Jenga, Catan, Trivial Pursuit, or Codenames are candidates) once sales or survey data is found."
+      "notes": "Replaces Flip 7, which rested on an award alone. The survey's game ranking is for three countries combined, not Australia alone, and the original Compare the Market page could not be opened. Catan, Cluedo, and Jenga remain plausible alternatives without Australian data."
     }
   ],
-  "openQuestions": "The shared web search budget ran out partway through this country, so no Australian survey (Roy Morgan, YouGov) or Circana sales data could be checked. The modern list and the order of chess, bridge, and the card games all need a second pass with real numbers. Poker home games and mahjong may belong on the traditional list."
+  "openQuestions": "No Australian survey ranking named board games was found (Roy Morgan reports only a combined video, computer, or board games figure). Circana data settles Pokémon but does not break out Monopoly, UNO, or Scrabble, so ranks 2 to 5 of the modern list are judgment. An official ACF count of registered chess players was not found. The order of poker, chess, and bridge is a judgment from organized play sizes, not a survey. Mahjong clubs are reported to be growing in Australian cities and could replace Euchre with better evidence. Web searches ran out again near the end of this pass."
 }

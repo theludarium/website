@@ -2,7 +2,7 @@
   "iso2": "PH",
   "country": "Philippines",
   "researchedOn": "2026-11-30",
-  "summary": "Chess is the one Philippine table game with national survey backing: in a 2008 leisure survey it was the game adults said they played most often. Around it sits a deep culture of card and tile games played at family gatherings and wakes, led by tong-its, mahjong, and pusoy dos. Modern games include localized Monopoly, the Filipino-invented Game of the Generals, and a growing Pokemon card scene.",
+  "summary": "Chess is the one Philippine table game with national survey backing: in a 2008 leisure survey it was the game adults said they played most often. Around it sits a deep culture of card and tile games played at family gatherings and wakes, led by tong-its, mahjong, and pusoy dos. Modern games include localized Monopoly, a long-running competitive Scrabble circuit, big Pokémon and Magic card scenes, and the Filipino-invented Game of the Generals.",
   "traditional": [
     {
       "rank": 1,
@@ -19,6 +19,12 @@
           "supports": "Quotes the column on the 2008 Survey of Leisure Time and Sports for the International Social Survey Program: \"Those citing it as the game they play most frequently are 15.6 percent in the country.\""
         },
         {
+          "url": "https://thebrownmandiary.blogspot.com/2009/05/chess-is-numero-uno.html",
+          "title": "Chess is numero uno",
+          "publisher": "The Brown Man Diary blog, quoting and linking Mahar Mangahas's Philippine Daily Inquirer column \"The great popularity of chess\" (opinion.inquirer.net, 30 May 2009)",
+          "supports": "Quotes the column: \"Those citing it as the game they play most frequently are 15.6 percent in the country.\" and \"This projects to 8.5 million adult chess players nationwide, based on a population of 54.1 million Filipino adults\"."
+        },
+        {
           "url": "https://chessmoso.blogspot.com/2009/06/chess-is-no-1-game-for-pinoys.html",
           "title": "Chess is No. 1 game for Pinoys",
           "publisher": "Chessmoso blog (column by Frank \"Boy\" Pestano)",
@@ -29,10 +35,16 @@
           "title": "National Chess Federation of the Philippines",
           "publisher": "Wikipedia",
           "supports": "Describes the federation as \"the governing chess organization in the Philippines\" and a member of FIDE and the Philippine Olympic Committee."
+        },
+        {
+          "url": "https://billiardscongressofthephi.blogspot.com/2009/04/sws-report-on-national-sports.html",
+          "title": "SWS Report on National Sports Associations (7 August 2008), reposted",
+          "publisher": "Social Weather Stations release, reposted by the Billiards and Snooker Congress of the Philippines blog",
+          "supports": "Confirms the SWS survey behind the column: fieldwork March 30 to April 2, 2008, 1,200 adults interviewed face to face nationwide. This release covers sports associations, not the chess question; it names the \"National Chess Federation of the Philippines (5%)\" among associations respondents said were doing well."
         }
       ],
       "confidence": "high",
-      "notes": "The survey is from 2008 and the original SWS release and Inquirer page were not retrieved; the figure comes from consistent reposts of Mangahas's column. Secondary reports also project about 8.5 million adult players from 54.1 million adults, but that projection was not read on a fetched page, so it is not quoted here."
+      "notes": "The 15.6 percent figure is from a 2008 survey and is now confirmed by three independent reposts of Mangahas's Inquirer column, one of which links the original column at opinion.inquirer.net/inquireropinion/columns/view/20090530-207896/The-great-popularity-of-chess (found, but it returned 403 and could not be opened). A reposted SWS release confirms the survey's dates and sample but does not carry the chess question. The original SWS release on games was not found."
     },
     {
       "rank": 2,
@@ -144,60 +156,138 @@
       "localName": "Monopoly",
       "slug": "monopoly",
       "kind": "board",
-      "why": "Monopoly has had several official Filipino editions since 2005, a sign of a steady home market.",
+      "why": "Monopoly has had several official Filipino editions since 2005 and is a standard family game in Philippine toy stores, a sign of a steady home market.",
       "evidence": [
         {
           "url": "https://en.wikipedia.org/wiki/List_of_licensed_and_localized_editions_of_Monopoly:_Africa_and_Asia",
           "title": "List of licensed and localized editions of Monopoly: Africa and Asia",
           "publisher": "Wikipedia",
           "supports": "Lists a 2005 edition as \"the first Filipino localization of the board game\", a 2009 edition, a 2012 Here and Now edition with landmarks across the country, and a 2025 Beaches of the Philippines edition."
+        },
+        {
+          "url": "https://www.toykingdom.com.ph/blogs/lifestyle/5-classic-indoor-family-games-that-bring-everyone-together",
+          "title": "5 Classic Indoor Family Games that Bring Everyone Together",
+          "publisher": "Toy Kingdom (Philippine toy retailer), 31 August 2023",
+          "supports": "Lists Monopoly and UNO among five classic indoor family games, describing Monopoly as a game where players \"buy, trade, and build properties to get rich\". Retailer page, supporting only."
         }
       ],
       "confidence": "low",
-      "notes": "Editions show market presence, not play rates. No Philippine sales data found."
+      "notes": "Editions and retail presence show market reach, not play rates. No Philippine sales data found. An Inquirer Lifestyle piece of family Christmas board games naming UNO, Monopoly, and Scrabble (lifestyle.inquirer.net/?p=20134) was found in search but returned 403, so it is not cited as evidence."
     },
     {
       "rank": 2,
+      "name": "Scrabble",
+      "localName": "Scrabble",
+      "slug": "scrabble",
+      "kind": "board",
+      "why": "The Philippines runs a national Scrabble championship circuit with regional qualifiers, school and university clubs, and sends national teams to world championships.",
+      "evidence": [
+        {
+          "url": "https://www.gmanetwork.com/news/sports/content/68457/cebuano-is-59th-in-world-scrabble-2-other-pinoys-in-27th-69th/story",
+          "title": "Cebuano is 59th in world Scrabble; 2 other Pinoys in 27th, 69th",
+          "publisher": "GMA News Online (citing Sun.Star), 13 November 2007",
+          "supports": "Three Filipinos played the World Scrabble Championships in Mumbai: Teodoro Martus Jr. \"finished 59th among 106 players\", Carmina Odette Rio \"finished at 27th place\", Ronald Credo \"69th\"; Martus had won \"the fourth leg of the National Scrabble Championships\"."
+        },
+        {
+          "url": "https://www.philstar.com/cebu-sports/2019/04/04/1907213/over-100-word-wizards-join-philippines-scrabble-championship",
+          "title": "Over 100 word wizards to join Philippines scrabble championship",
+          "publisher": "The Philippine Star (The Freeman), 4 April 2019",
+          "supports": "The Cebu leg of the 2019 Philippine National Qualifying Scrabble Championship, run by the Cebu Scrabble Association with the Cebu City Sports Commission and DepEd Cebu City; organizer quoted: \"We are expecting about a hundred participants in the different levels.\""
+        },
+        {
+          "url": "https://iskomunidad.upd.edu.ph/index.php/UP_Scrabble_Club",
+          "title": "UP Scrabble Club",
+          "publisher": "Iskomunidad, University of the Philippines Diliman",
+          "supports": "Says \"The Club was established in July 15, 2005\" and runs Isko-Rabble, \"an annual university-wide Scrabble tournament\"; lists the Philippine International Scrabble Open and a World Youth Scrabble tournament among announced events."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Evidence is organized play, not household play rates. Search results also showed a Philippine National Scrabble Championship 2024 in Cebu and an eight-player Philippine team for the 2021 WESPA Championships (Cebu Daily News), but those pages returned 403 and are not cited."
+    },
+    {
+      "rank": 3,
+      "name": "Pokémon Trading Card Game",
+      "localName": "Pokémon TCG",
+      "slug": "pokemon-tcg",
+      "kind": "card",
+      "why": "The Philippines has its own official Pokémon league, and its 2026 national event drew 1,034 players to the main tournament, the biggest Pokémon competitive event in the country's history.",
+      "evidence": [
+        {
+          "url": "https://asia-press.portal-pokemon.com/press-release/master-ball-league-2025-26-philippines_20260427/",
+          "title": "\"2025-26 Philippines Master Ball League\" Sets Record for Highest Attendance in Tournament History",
+          "publisher": "The Pokémon Company (Asia press release), 27 April 2026",
+          "supports": "At SMX Convention Center, Manila, on 25 and 26 April 2026: 3,475 attendees, \"a remarkable increase of 270%\" on the previous year, with 1,034 players in the main tournament and 2,441 visitors at side events. The release does not split the main tournament between card game and video game players."
+        },
+        {
+          "url": "https://asia.pokemon-card.com/ph/",
+          "title": "Pokémon Trading Card Game Trainers Website (Philippines)",
+          "publisher": "The Pokémon Company",
+          "supports": "Philippine site announcing the 2026 Pokémon TCG Academia (Philippines), a roadshow, and registration for the Ultra Ball League Season 1."
+        },
+        {
+          "url": "https://kumparan.com/kumparanhits/indonesia-jadi-salah-satu-negara-dengan-komunitas-pokemon-terbesar-di-asia-27vysUFw2V2",
+          "title": "Indonesia Jadi Salah Satu Negara dengan Komunitas Pokemon Terbesar di Asia",
+          "publisher": "Kumparan",
+          "supports": "Names the seven Pokemon Championship Series Asia host countries as \"Singapura, Malaysia, Thailand, Taiwan, Hong Kong, Filipina, dan Indonesia.\""
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Strong organized play data, but no count of casual players. The 1,034 figure may include video game divisions; the release does not say."
+    },
+    {
+      "rank": 4,
+      "name": "Magic: The Gathering",
+      "localName": "Magic",
+      "slug": "magic",
+      "kind": "card",
+      "why": "Magic has had an organized Philippine scene since the 1990s, Manila has hosted Grand Prix events, and its World Magic Cup qualifiers were described as the biggest in the world.",
+      "evidence": [
+        {
+          "url": "https://article.hareruyamtg.com/article/article_en_93/?lang=en",
+          "title": "The Pinoy Planeswalker Cup",
+          "publisher": "Hareruya (Japanese Magic retailer and media), 8 March 2017",
+          "supports": "Quotes pro player Tomoharu Saito: \"The Philippines has quite the passionate & friendly Magic community\" and \"their WMCQ events has the largest number of participants for any WMCQ in the world.\""
+        },
+        {
+          "url": "https://blogs.magicjudges.org/reports/?p=727",
+          "title": "Tournament Report for WMCQ #1, Philippines 2015",
+          "publisher": "Magic Judges blog",
+          "supports": "World Magic Cup Qualifier in Makati City, 22 and 23 August 2015: \"the final tally was 475 registered players\"."
+        },
+        {
+          "url": "https://apps.magicjudges.org/events/7241",
+          "title": "Grand Prix Manila 2017",
+          "publisher": "Magic Judges event listing",
+          "supports": "Lists Grand Prix Manila 2017, 2 to 4 June 2017, SMX Convention Center, Pasay, Standard format."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Evidence is mostly 2015 to 2017. A 2014 Inquirer esports piece in search results said Manila had hosted six Grand Prix and GP Manila 2012 drew over 1,100, but the page returned 403, so those figures are not cited. New shared slug: magic."
+    },
+    {
+      "rank": 5,
       "name": "Game of the Generals",
       "localName": "Salpakan / Game of the Generals",
       "slug": "game-of-the-generals",
       "kind": "board",
-      "why": "Invented in the Philippines in 1970, Game of the Generals is the country's own classic war game and widely known there.",
+      "why": "Invented in the Philippines in 1970, Game of the Generals is the country's own classic war game and once filled school and inter-university tournaments.",
       "evidence": [
         {
           "url": "https://en.wikipedia.org/wiki/Game_of_the_Generals",
           "title": "Game of the Generals",
           "publisher": "Wikipedia",
           "supports": "Says Sofronio H. Pasola Jr. invented the game in the Philippines in 1970, publicly released 28 February 1973, and that after release \"it angered some Filipino chess players who thought that Pasola was trying to denigrate chess.\""
-        }
-      ],
-      "confidence": "low",
-      "notes": "Modern because it has a credited designer. The source documents its Filipino origin, not how many people play it today. New slug: game-of-the-generals."
-    },
-    {
-      "rank": 3,
-      "name": "Pokemon Trading Card Game",
-      "localName": "Pokemon TCG",
-      "slug": "pokemon-tcg",
-      "kind": "card",
-      "why": "The Philippines is one of seven host countries of the Pokemon Championship Series in Asia and has its own official league program.",
-      "evidence": [
-        {
-          "url": "https://kumparan.com/kumparanhits/indonesia-jadi-salah-satu-negara-dengan-komunitas-pokemon-terbesar-di-asia-27vysUFw2V2",
-          "title": "Indonesia Jadi Salah Satu Negara dengan Komunitas Pokemon Terbesar di Asia",
-          "publisher": "Kumparan",
-          "supports": "Names the seven Pokemon Championship Series Asia host countries as \"Singapura, Malaysia, Thailand, Taiwan, Hong Kong, Filipina, dan Indonesia.\""
         },
         {
-          "url": "https://asia.pokemon-card.com/ph/",
-          "title": "Pokemon Trading Card Game Trainers Website (Philippines)",
-          "publisher": "The Pokemon Company",
-          "supports": "Philippine site announcing the 2026 Pokemon TCG Academia (Philippines), a roadshow, and registration for the Ultra Ball League Season 1."
+          "url": "https://varsitarian.net/sports/?p=3838",
+          "title": "Game of the generals once conquered metro universities",
+          "publisher": "The Varsitarian (University of Santo Tomas student paper), 9 April 2009",
+          "supports": "\"The game was so popular back then that even an inter-scholastic meet was held annually\"; the first UST tournament \"opened on July 7, 1974\", with inventor Sofronio Pasola at the opening."
         }
       ],
       "confidence": "low",
-      "notes": "Shows an official organized play structure but no Philippine player counts were found."
+      "notes": "Modern because it has a credited designer. Sources document its origin and past tournament popularity, not how many people play it today. Kept at 5 over UNO and Yu-Gi-Oh!, which lack better evidence (see openQuestions)."
     }
   ],
-  "openQuestions": "The shared web search budget ran out partway through this country, so the modern list has only three verified picks instead of five. Likely candidates that still need sources: UNO, Scrabble (the Philippines has a strong competitive Scrabble scene), Magic: The Gathering, and Yu-Gi-Oh!. Not settled: whether dama belongs above sungka, the current play rate of chess beyond the 2008 survey, and the original SWS release for that survey."
+  "openQuestions": "Second pass ran out of web searches before the traditional list beyond chess could be rechecked. Not settled: whether dama (Filipino checkers) belongs above sungka; current chess play rates beyond the 2008 survey; the original SWS release with the chess question (the Inquirer column and SWS site could not be opened). UNO is likely widely played but only a retailer page (Toy Kingdom) and an unopenable Inquirer Lifestyle piece support it, so it is not listed. Yu-Gi-Oh! has organized play: ygoprodeck.com tournament records list the Yu-Gi-Oh! World Championship Asia Qualifier 2024 Philippines (1 June 2024) at \"216 Duelists\" and Battle Nexus Philippines 2026 (28 March 2026) at \"approx. 230 Duelists\"; it could replace Game of the Generals at 5 if the atlas weighs current organized play over cultural standing. Monopoly at 1 is judgment based on localized editions; no sales or survey data separates it from Scrabble or UNO."
 }

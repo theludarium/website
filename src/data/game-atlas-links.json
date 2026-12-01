@@ -68,6 +68,11 @@
     "href": "/articles/how-to-play-dou-dizhu/",
     "label": "How to play Dou Dizhu"
   },
+  "dungeons-and-dragons": {
+    "href": "/articles/how-to-play-dnd-for-beginners/",
+    "label": "How to play D&D",
+    "name": "Dungeons & Dragons"
+  },
   "durak": {
     "href": "/articles/how-to-play-durak/",
     "label": "How to play Durak"
@@ -115,6 +120,11 @@
     "label": "How to play Mafia (Werewolf)",
     "name": "Mafia (Werewolf)"
   },
+  "magic": {
+    "href": "/academy/magic/how-to-start-playing-magic/",
+    "label": "Start the Magic course",
+    "name": "Magic: The Gathering"
+  },
   "mahjong": {
     "href": "/articles/how-to-play-mahjong/",
     "label": "How to play Mahjong"
@@ -158,6 +168,10 @@
   "scrabble": {
     "href": "/articles/how-to-play-scrabble/",
     "label": "How to play Scrabble"
+  },
+  "sequence": {
+    "href": "/articles/sequence-game-rules/",
+    "label": "How to play Sequence"
   },
   "shogi": {
     "href": "/articles/how-to-play-shogi/",

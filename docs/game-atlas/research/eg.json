@@ -2,7 +2,7 @@
   "iso2": "EG",
   "country": "Egypt",
   "researchedOn": "2026-11-30",
-  "summary": "Egypt's game life runs through the ahwa, the street coffeehouse, where tawla boards, dominoes and a deck of kotshena cards are always at hand. A recreational games federation founded in 2020 held Egypt's first domino championship in 2022 and aims to move that cafe culture into clubs. Modern box games are a family and cafe niche led by Monopoly, known in Arabic as Bank El Haz, and UNO, with a small but growing scene of Egyptian-made card games.",
+  "summary": "Egypt's game life runs through the ahwa, the street coffeehouse, where tawla boards, dominoes, chess sets and a deck of kotshena cards are always at hand. A recreational games federation founded in 2020 held Egypt's first domino championship in 2022, and chess has an organized scene of more than 16,000 FIDE-registered players. Modern box games are a family and cafe niche led by Monopoly, known in Arabic as Bank El Haz, and UNO, both made by Egyptian factories, with homegrown party games such as 2ool Ameme now selling in the tens of thousands.",
   "traditional": [
     {
       "rank": 1,
@@ -66,6 +66,42 @@
     },
     {
       "rank": 3,
+      "name": "Chess",
+      "localName": "شطرنج (Shatarang)",
+      "slug": "chess",
+      "kind": "board",
+      "why": "Chess is the third board game of the ahwa and has Egypt's largest organized game community, with more than 16,000 players registered with FIDE.",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Geography_of_chess",
+          "title": "Geography of chess",
+          "publisher": "Wikipedia (federation table citing the FIDE ratings database)",
+          "supports": "Lists the Egyptian Chess Federation with 6 grandmasters and 16,217 registered players, from a table of \"players registered for each federation in the FIDE database, as of January 2024\"."
+        },
+        {
+          "url": "https://aawsat.com/node/2502376",
+          "title": "لاعبو الشطرنج يعودون إلى الطاولات مجدداً في مصر",
+          "publisher": "Asharq Al-Awsat (11 September 2020)",
+          "supports": "Says chess \"استطاعت تحقيق شعبية واسعة حتى أن محبيها لا يزالون يصطحبون لوح الشطرنج معهم للعب في النوادي والمقاهي\" (achieved wide popularity, so that fans still carry boards to play in clubs and cafes), and covers tournaments registered with the Egyptian Chess Federation."
+        },
+        {
+          "url": "https://www.aljazeera.net/misc/2019/12/6/الشباب-والسهر-على-المقاهي-بمصر",
+          "title": "الشباب والسهر على المقاهي بمصر.. بطالة أم ملتقى الأصدقاء؟",
+          "publisher": "Al Jazeera (6 December 2019)",
+          "supports": "Lists chess with tawla and dominoes as games young people play in Egyptian cafes."
+        },
+        {
+          "url": "https://artsandculture.google.com/story/NQVBHDR8CQoOYA",
+          "title": "'Locking in' a Good Meal",
+          "publisher": "RAWI Publishing on Google Arts & Culture",
+          "supports": "\"A trip to the coffeehouse almost always means a game of chess or backgammon, here served with a side of calming anise tea.\""
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Ranked above the card games because it is the only traditional game here with player-count data. The 16,217 figure is everyone registered in the FIDE database, not a count of active players. Cards as a whole may well be played by more Egyptians than chess."
+    },
+    {
+      "rank": 4,
       "name": "Basra",
       "localName": "بصرة (Basra), also called Komi",
       "slug": "basra",
@@ -92,31 +128,7 @@
         }
       ],
       "confidence": "low",
-      "notes": "Cards (kotshena) as a whole are clearly a top cafe pastime per Al Jazeera, but no source ranks individual card games in Egypt."
-    },
-    {
-      "rank": 4,
-      "name": "Chess",
-      "localName": "شطرنج (Shatarang)",
-      "slug": "chess",
-      "kind": "board",
-      "why": "Chess is the third board game of the ahwa, named after tawla and dominoes in reporting on cafe life.",
-      "evidence": [
-        {
-          "url": "https://www.aljazeera.net/misc/2019/12/6/الشباب-والسهر-على-المقاهي-بمصر",
-          "title": "الشباب والسهر على المقاهي بمصر.. بطالة أم ملتقى الأصدقاء؟",
-          "publisher": "Al Jazeera (6 December 2019)",
-          "supports": "Lists chess with tawla and dominoes as games young people play in Egyptian cafes."
-        },
-        {
-          "url": "https://artsandculture.google.com/story/NQVBHDR8CQoOYA",
-          "title": "'Locking in' a Good Meal",
-          "publisher": "RAWI Publishing on Google Arts & Culture",
-          "supports": "\"A trip to the coffeehouse almost always means a game of chess or backgammon, here served with a side of calming anise tea.\""
-        }
-      ],
-      "confidence": "low",
-      "notes": "No Egyptian Chess Federation player count was found before the search budget ran out."
+      "notes": "Also called Komi (الكومي) in Egypt. Cards (kotshena) as a whole are clearly a top cafe pastime per Al Jazeera, but no source ranks individual card games in Egypt."
     },
     {
       "rank": 5,
@@ -140,7 +152,7 @@
         }
       ],
       "confidence": "low",
-      "notes": "Could be replaced by Tarneeb, El Shayeb (an old maid game), or Snakes and Ladders. No ranking data exists."
+      "notes": "Could be replaced by Tarneeb, El Shayeb (an old maid game), or Snakes and Ladders, which Youm7 (2019) reports is still sold as a 1990s favorite. No ranking data exists."
     }
   ],
   "modern": [
@@ -150,7 +162,7 @@
       "localName": "بنك الحظ (Bank El Haz)",
       "slug": "monopoly",
       "kind": "board",
-      "why": "Monopoly, known in Arabic as Bank El Haz, is the classic family board game in Egypt and has an Egyptian city edition.",
+      "why": "Monopoly, known in Arabic as Bank El Haz, is the classic Egyptian family board game, made locally since the 1990s and still sold in popular markets.",
       "evidence": [
         {
           "url": "https://egyptianstreets.com/2020/04/16/5-classic-family-activities-boardgames-to-re-visit-during-quarantine/",
@@ -163,10 +175,22 @@
           "title": "مونوبولي (بنك الحظ)",
           "publisher": "Arabic Wikipedia",
           "supports": "Gives بنك الحظ (Bank El Haz) as an Arabic name for Monopoly and describes an edition featuring major Arab cities with Egyptian cities such as Cairo, Alexandria, Luxor, Aswan and Port Said."
+        },
+        {
+          "url": "https://www.elwatannews.com/news/details/898282",
+          "title": "بالفيديو والصور| بنك الحظ وكونكت فور وكلودو.. من الاستيراد للصناعة المصرية الكاملة",
+          "publisher": "El Watan (4 January 2016)",
+          "supports": "Headline names Bank El Haz first among games that went from imports to fully Egyptian manufacture; a factory manager says the plant makes \"Board Games مثل لعبة بنك الحظ\" (board games such as Bank El Haz), and the Nilco company also prints Monopoly Deal."
+        },
+        {
+          "url": "https://www.youm7.com/story/2019/3/29/فاكر-السلم-والتعبان-وبنك-الحظ-ألعاب-جيل-التسعينات-ما-زالت/4188747",
+          "title": "فاكر السلم والتعبان وبنك الحظ.. ألعاب جيل التسعينات ما زالت تحارب للبقاء",
+          "publisher": "Youm7 (29 March 2019)",
+          "supports": "A downtown Cairo toy seller says Bank El Haz cost 3.5 pounds and now costs 10 pounds, and that these 1990s games are still sold, especially in mid Ramadan and during the Eids."
         }
       ],
-      "confidence": "low",
-      "notes": "Bank El Haz sets are counted here under Monopoly. No Egyptian sales data was found."
+      "confidence": "medium",
+      "notes": "Bank El Haz sets and Monopoly Deal are counted here under Monopoly. No Egyptian sales figures were found."
     },
     {
       "rank": 2,
@@ -174,20 +198,74 @@
       "localName": "أونو (Uno)",
       "slug": "uno",
       "kind": "card",
-      "why": "UNO is named as the classic card game Egyptian families and friend groups reach for.",
+      "why": "UNO is the classic family card game in Egyptian coverage, and an Egyptian factory prints it alongside standard playing cards.",
       "evidence": [
         {
           "url": "https://egyptianstreets.com/2020/04/16/5-classic-family-activities-boardgames-to-re-visit-during-quarantine/",
           "title": "5 Classic Family Activities & Boardgames to Re-Visit During Quarantine",
           "publisher": "Egyptian Streets (16 April 2020)",
           "supports": "\"Uno may not be a board game, but it's a fun classic card game.\""
+        },
+        {
+          "url": "https://www.elwatannews.com/news/details/898282",
+          "title": "بالفيديو والصور| بنك الحظ وكونكت فور وكلودو.. من الاستيراد للصناعة المصرية الكاملة",
+          "publisher": "El Watan (4 January 2016)",
+          "supports": "The factory manager says it prints \"الكوتشينة، ومونوبلي ديل، وسعودي ديل، وأونو\" (playing cards, Monopoly Deal, Saudi Deal and UNO)."
         }
       ],
-      "confidence": "low",
-      "notes": "One cultural source only."
+      "confidence": "medium",
+      "notes": "Local manufacture shows steady demand but gives no sales figure."
     },
     {
       "rank": 3,
+      "name": "2ool Ameme (Egyptian What Do You Meme?)",
+      "localName": "2ool Ameme",
+      "slug": "2ool-ameme",
+      "kind": "card",
+      "why": "2ool Ameme, an Egyptian meme-caption party game, is reported as a national bestseller and the best known of a wave of homegrown games.",
+      "evidence": [
+        {
+          "url": "https://scenenow.com/Buzz/Egypt-s-Favourite-Board-Game-2ool-Ameme-Has-Reached-New-York",
+          "title": "Egypt's Favourite Board Game '2ool Ameme' Has Reached New York",
+          "publisher": "CairoScene / Scene Now (2 February 2022)",
+          "supports": "Says 2ool Ameme \"quickly became one of Egypt's most popular gaming startups with their games 2ool Ameme and 2ool aw E3mel becoming national bestsellers. So far, the trio has sold more than 50,000 games in Egypt.\""
+        },
+        {
+          "url": "https://www.cairo360.com/?p=1703692",
+          "title": "Egyptian Board and Card Games to Kill Time With",
+          "publisher": "Cairo 360 (9 March 2022)",
+          "supports": "\"While generic games are popular among such nights, a few local board games have emerged and are taking over the market\", listing 2ool A Meme first, described as \"The Egyptian version of the 'What Do You Meme?' board game.\""
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Modern: an owned brand from the Egyptian company 2oolameme. The 50,000 figure is the founders' total across all their games, as reported in 2022. New slug 2ool-ameme."
+    },
+    {
+      "rank": 4,
+      "name": "Connect Four",
+      "localName": "كونكت فور (Connect Four)",
+      "slug": "connect-four",
+      "kind": "board",
+      "why": "Connect Four is one of the three family games Egyptian factories took from import to full local manufacture, and is named in Egyptian family game coverage.",
+      "evidence": [
+        {
+          "url": "https://www.elwatannews.com/news/details/898282",
+          "title": "بالفيديو والصور| بنك الحظ وكونكت فور وكلودو.. من الاستيراد للصناعة المصرية الكاملة",
+          "publisher": "El Watan (4 January 2016)",
+          "supports": "Headline names \"بنك الحظ وكونكت فور وكلودو\" (Bank El Haz, Connect Four and Cluedo) as games that moved from imports to fully Egyptian manufacture."
+        },
+        {
+          "url": "https://egyptianstreets.com/2020/04/16/5-classic-family-activities-boardgames-to-re-visit-during-quarantine/",
+          "title": "5 Classic Family Activities & Boardgames to Re-Visit During Quarantine",
+          "publisher": "Egyptian Streets (16 April 2020)",
+          "supports": "Lists Connect Four among its honorable mentions, with Snakes and Ladders and card games."
+        }
+      ],
+      "confidence": "low",
+      "notes": "No sales figures. Ranked on local manufacture and one cultural mention."
+    },
+    {
+      "rank": 5,
       "name": "Risk",
       "localName": "ريسك (Risk)",
       "slug": "risk",
@@ -202,8 +280,8 @@
         }
       ],
       "confidence": "low",
-      "notes": "Thin; one article. Ranked on that article alone."
+      "notes": "Thin; one article. Clue (Cluedo), also made in Egypt per El Watan (2016), is an equally thin alternative."
     }
   ],
-  "openQuestions": "Only three modern games could be defended. The shared web search budget ran out partway through Egypt, so no Egyptian toy market data, retailer bestseller lists, Egyptian Chess Federation numbers, or Pokemon or Magic organized play figures were checked. Candidates to research next: Scrabble, Jenga, Taboo, Connect Four (an honorable mention in Egyptian Streets), and Egyptian-made card games such as Bee3 and 2ool Ameme (Egyptian Streets, 2021, reports the local market is \"growing at a steady pace\" but gives no sales). Traditional card game order (Basra, Estimation, Tarneeb, El Shayeb, Konkan) is unranked by any source. Basra and Estimation use new slugs basra and estimation."
+  "openQuestions": "No survey or sales data ranks any game in Egypt, so the order within each list is judgment from cultural, manufacturing and organized-play sources. Tawla against dominoes is unsettled; the recreational games federation covers both but published no player counts that were found. Traditional card games (Basra, Estimation, Tarneeb, El Shayeb, Konkan) are clearly common in cafes and homes but no Egyptian source ranks them; Egyptian news searches in Arabic turned up nothing on Konkan or El Shayeb. Modern ranks 4 and 5 are thin: Clue (Cluedo), Monopoly Deal as its own entry, Jenga, Scrabble and Taboo are alternatives with no better evidence found. Board game cafes (Monoplay, Huff in Maadi, Pixels) exist in Cairo but none published what is played most. No Pokemon, Magic or Yu-Gi-Oh organized play figures for Egypt were found. The web search budget ran out during this pass. New slugs: basra, estimation, 2ool-ameme."
 }

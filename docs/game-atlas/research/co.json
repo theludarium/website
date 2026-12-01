@@ -96,24 +96,6 @@
     },
     {
       "rank": 4,
-      "name": "Veintiuna (Twenty-one)",
-      "localName": "La 21 (veintiuna)",
-      "slug": "twenty-one",
-      "kind": "card",
-      "why": "Colombian sources name 21 first among the country's popular card games, played at home and on trips with the family deck.",
-      "evidence": [
-        {
-          "url": "https://canaltrece.com.co/noticias/juegos-de-mesa-colombia-populares-clasicos-espanol/",
-          "title": "Los juegos de mesa de los colombianos",
-          "publisher": "Canal Trece (Colombian public regional TV)",
-          "supports": "La '21', 'El tute', el popular 'Ni mierda' y 'Tríos' son algunos de los juegos de cartas más populares de Colombia."
-        }
-      ],
-      "confidence": "low",
-      "notes": "Only one source. Played among friends and family as a folk banking game, not the casino version against a house. If another country file uses a blackjack slug for the same home game, merge them."
-    },
-    {
-      "rank": 5,
       "name": "Tute",
       "localName": "Tute",
       "slug": "tute",
@@ -259,5 +241,5 @@
       "notes": "One source, and the attendance figure it gives (61 Masters players) is for the video game side, not the card game. Magic: The Gathering is an equal candidate; no Colombian figures were found for either."
     }
   ],
-  "openQuestions": "No Colombian survey of games played and no Colombian toy market data by title were found; Fenalco reported only that board game sales rose 80 percent in the first month of lockdown (El Tiempo). The modern list after Monopoly and Tío Rico rests on recommendation lists, and fifth place is a placeholder for collectible card games. The card game picks (21, tute) rest on one Canal Trece article; Ni mierda, Tríos, poker and rummy are all plausible. Damas chinas (Chinese checkers) is named as a family tradition by El País and may belong on the traditional list. No membership figure was found for the Colombian chess federation or for organized dominoes."
+  "openQuestions": "No Colombian survey of games played and no Colombian toy market data by title were found; Fenalco reported only that board game sales rose 80 percent in the first month of lockdown (El Tiempo). The modern list after Monopoly and Tío Rico rests on recommendation lists, and fifth place is a placeholder for collectible card games. The card game picks (21, tute) rest on one Canal Trece article; Ni mierda, Tríos, poker and rummy are all plausible. Damas chinas (Chinese checkers) is named as a family tradition by El País and may belong on the traditional list. No membership figure was found for the Colombian chess federation or for organized dominoes. Veintiuna (21) was removed on 2026-11-30: it is played against a banker, which the rulebook excludes as a house game, so the traditional list stands at four until a fifth game is sourced (damas chinas, poker, and rummy are the leads)."
 }

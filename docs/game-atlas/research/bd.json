@@ -2,10 +2,52 @@
   "iso2": "BD",
   "country": "Bangladesh",
   "researchedOn": "2026-11-30",
-  "summary": "In Bangladesh the carrom board is a fixture of homes and neighbourhood clubs, ludo (ludu) is a family staple that has moved onto phones, and chess has a long organised history that produced South Asia's first grandmaster. Card games like twenty-nine and call bridge fill evenings with friends. Published modern games are a small scene, with Monopoly remembered from childhood and Scrabble and hobby games growing among students.",
+  "summary": "In Bangladesh ludo (ludu) is called the country's most popular board game and the carrom board is a fixture of homes and neighbourhood clubs, while chess has a long organised history that produced South Asia's first grandmaster. Card games like twenty-nine and call bridge fill evenings with friends. Among published games, UNO and Monopoly are the familiar names in shops and homes, and a small but active hobby community in Dhaka gathers around Catan.",
   "traditional": [
     {
       "rank": 1,
+      "name": "Ludo (ludu)",
+      "localName": "লুডু (Ludu)",
+      "slug": "ludo",
+      "kind": "board",
+      "why": "Ludu is called the most popular board game in Bangladesh by the national press, sits at the centre of the local game market, and is played at home by all ages and now on phones.",
+      "evidence": [
+        {
+          "url": "https://www.thedailystar.net/lifestyle/news/board-games-when-you-are-bored-2033805",
+          "title": "Board games for when you are bored",
+          "publisher": "The Daily Star, by Ashif Ahmed Rudro (25 January 2021)",
+          "supports": "\"The most popular board game in Bangladesh is of course - Ludo.\" \"Games like Ludo and Chess are so popular that even today you will see people sitting under a tree.\" Also names \"Sap-Ludo (Snakes and Ladders)\"."
+        },
+        {
+          "url": "https://thefinancialexpress.com.bd/youth-and-entrepreneurship/how-bangladeshs-youths-are-rediscovering-social-connection-1",
+          "title": "How Bangladesh's youths are rediscovering social connection",
+          "publisher": "The Financial Express, by Tasnima Zerin (7 December 2025)",
+          "supports": "\"Locally, the market centres on perennial favourites like Ludo, UNO, Chess, and Carrom\"; it closes on \"the Ludo and Uno set found in every department store.\""
+        },
+        {
+          "url": "https://www.thedailystar.net/shout/cover-story/board-game-we-deserve-1498195",
+          "title": "Board games we deserve",
+          "publisher": "The Daily Star, Shout (29 November 2017)",
+          "supports": "\"Ludo has always been a staple when it comes to Bangladeshi board game culture.\" App evidence, supporting only: \"There has been a viral rise in the love for Ludo in the form of a mobile app.\""
+        },
+        {
+          "url": "https://bn.wikipedia.org/wiki/লুডু",
+          "title": "লুডু (Ludo)",
+          "publisher": "Bengali Wikipedia",
+          "supports": "Calls ludo one of people's most popular games (\"এই খেলা মানুষের একটি জনপ্রিয় খেলা বললেও চলে\") and says married women in villages enjoy playing it in their spare time."
+        },
+        {
+          "url": "https://www.thedailystar.net/life-living/news/make-your-kids-winter-holiday-memorable-3228356",
+          "title": "Make your kid's winter holiday memorable",
+          "publisher": "The Daily Star (23 January 2023)",
+          "supports": "The writer recalls family time \"playing chess, ludo, monopoly, and carrom matches\" before the internet."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Traditional: a renamed form of pachisi. Moved up from second in the 2026-11-30 pass because a national newspaper calls it the country's most popular board game and a market report lists it first; carrom has the stronger organised play, so the order is still a judgment."
+    },
+    {
+      "rank": 2,
       "name": "Carrom",
       "localName": "ক্যারম (Carrom)",
       "slug": "carrom",
@@ -29,40 +71,16 @@
           "title": "How to get a black-belt in carrom?",
           "publisher": "The Daily Star (13 February 2016)",
           "supports": "Humour column: \"Carrom board is the second most common thing in Bangladesh for a Bangladeshi after the crow.\""
+        },
+        {
+          "url": "https://thefinancialexpress.com.bd/youth-and-entrepreneurship/how-bangladeshs-youths-are-rediscovering-social-connection-1",
+          "title": "How Bangladesh's youths are rediscovering social connection",
+          "publisher": "The Financial Express, by Tasnima Zerin (7 December 2025)",
+          "supports": "Lists Carrom among the \"perennial favourites\" at the centre of the local game market, with \"predictable spikes during major festivals and holidays.\""
         }
       ],
       "confidence": "medium",
-      "notes": "No national player count was found. Placed first because the national encyclopedia, the federation record and the press all treat it as the country's signature indoor game."
-    },
-    {
-      "rank": 2,
-      "name": "Ludo (ludu)",
-      "localName": "লুডু (Ludu)",
-      "slug": "ludo",
-      "kind": "board",
-      "why": "Ludu is described as a staple of Bangladeshi board game culture, played at home by all ages and now hugely popular as a phone app.",
-      "evidence": [
-        {
-          "url": "https://www.thedailystar.net/shout/cover-story/board-game-we-deserve-1498195",
-          "title": "Board games we deserve",
-          "publisher": "The Daily Star, Shout (29 November 2017)",
-          "supports": "\"Ludo has always been a staple when it comes to Bangladeshi board game culture.\" App evidence, supporting only: \"There has been a viral rise in the love for Ludo in the form of a mobile app.\""
-        },
-        {
-          "url": "https://bn.wikipedia.org/wiki/লুডু",
-          "title": "লুডু (Ludo)",
-          "publisher": "Bengali Wikipedia",
-          "supports": "Calls ludo one of people's most popular games (\"এই খেলা মানুষের একটি জনপ্রিয় খেলা বললেও চলে\") and says married women in villages enjoy playing it in their spare time."
-        },
-        {
-          "url": "https://www.thedailystar.net/life-living/news/make-your-kids-winter-holiday-memorable-3228356",
-          "title": "Make your kid's winter holiday memorable",
-          "publisher": "The Daily Star (23 January 2023)",
-          "supports": "The writer recalls family time \"playing chess, ludo, monopoly, and carrom matches\" before the internet."
-        }
-      ],
-      "confidence": "medium",
-      "notes": "Traditional: a renamed form of pachisi. It may well be played by more people than carrom, especially counting phone play; no Bangladesh-specific download data was found to settle the order."
+      "notes": "No national player count was found. Ranked second, close behind ludo; the national encyclopedia, the federation record and the press all treat it as a signature indoor game."
     },
     {
       "rank": 3,
@@ -131,38 +149,122 @@
           "title": "Card games in Bangladesh",
           "publisher": "Pagat (John McLeod)",
           "supports": "Lists Call Bridge (Call Break), \"a four-player game similar to the American game Spades, but played without partners,\" among the card games played in Bangladesh."
+        },
+        {
+          "url": "https://catsatcards.com/By_Locale/Bangladesh.html",
+          "title": "Card Games in Bangladesh",
+          "publisher": "Cats at Cards (reference site, no named author)",
+          "supports": "Its summary box gives \"Most Popular Card Game\" as Call Break."
         }
       ],
       "confidence": "low",
-      "notes": "Single source. Teen patti, rung and getaway (bhabhi) also appear on Pagat's Bangladesh list. Traditional folk board games such as baghbandi and sholo guti (mogalpathan) are recorded by Banglapedia but with no evidence of wide play today."
+      "notes": "Two hobby reference sites, no press or survey source. Cats at Cards calls call break the most popular card game in Bangladesh, which would put it above twenty-nine; with no stronger source, the order is kept. Teen patti, rung and getaway (bhabhi) also appear on Pagat's Bangladesh list. Traditional folk board games such as baghbandi and sholo guti (mogalpathan) are recorded by Banglapedia, and The Daily Star (2021) says baghbandi is \"hardly seen these days.\""
     }
   ],
   "modern": [
     {
       "rank": 1,
+      "name": "UNO",
+      "localName": "উনো (UNO)",
+      "slug": "uno",
+      "kind": "card",
+      "why": "UNO is the published game named next to ludo, chess and carrom at the centre of the local game market, and it is fairly common in Bangladesh's cities.",
+      "evidence": [
+        {
+          "url": "https://thefinancialexpress.com.bd/youth-and-entrepreneurship/how-bangladeshs-youths-are-rediscovering-social-connection-1",
+          "title": "How Bangladesh's youths are rediscovering social connection",
+          "publisher": "The Financial Express, by Tasnima Zerin (7 December 2025)",
+          "supports": "\"Locally, the market centres on perennial favourites like Ludo, UNO, Chess, and Carrom\"; \"the Ludo and Uno set found in every department store.\" At a family gathering, \"Someone suggests Uno, a card game.\""
+        },
+        {
+          "url": "https://www.tbsnews.net/node/854581",
+          "title": "Exploring the world of Bangladesh's tabletop game enthusiasts",
+          "publisher": "The Business Standard, by Eshadi Sharif (19 May 2024)",
+          "supports": "Polashi designer Arafat, of the Dhaka board game community, says \"Bangladesh is limited to available games such as Uno, Ludo and Snakes and Ladders.\""
+        },
+        {
+          "url": "https://bangla.thedailystar.net/news/diverse/news-438586",
+          "title": "তাহলে কি ভুল নিয়মে উনো খেলেছি (So have we been playing UNO by the wrong rules?)",
+          "publisher": "The Daily Star Bangla (10 January 2023)",
+          "supports": "\"বাংলাদেশে এই খেলাটি খুব বেশি জনপ্রিয় না হলেও শহরাঞ্চলে এটি বেশ প্রচলিত খেলা।\" (Although the game is not very popular in Bangladesh, it is fairly common in urban areas.)"
+        },
+        {
+          "url": "https://www.thedailystar.net/node/2207806",
+          "title": "3 Card Games for Your Next Reunion",
+          "publisher": "The Daily Star, by Farnaz Fawad Hasan (27 October 2021)",
+          "supports": "\"What is a get-together with your cousins or friends without a good game of UNO or Go Fish?\""
+        }
+      ],
+      "confidence": "medium",
+      "notes": "No sales figures were found. The Daily Star Bangla says UNO is mainly an urban game, so its reach outside cities is uncertain."
+    },
+    {
+      "rank": 2,
       "name": "Monopoly",
       "localName": "মনোপলি (Monopoly)",
       "slug": "monopoly",
       "kind": "board",
-      "why": "Monopoly is the published board game Bangladeshi writers name alongside chess, ludo and carrom as a childhood family game.",
+      "why": "Monopoly is the published board game Bangladeshi writers name alongside ludo, chess and carrom, both as a childhood family game and as a current recommendation.",
       "evidence": [
         {
           "url": "https://www.thedailystar.net/life-living/news/make-your-kids-winter-holiday-memorable-3228356",
           "title": "Make your kid's winter holiday memorable",
           "publisher": "The Daily Star (23 January 2023)",
           "supports": "The writer recalls family time \"playing chess, ludo, monopoly, and carrom matches\" before the internet."
+        },
+        {
+          "url": "https://www.thedailystar.net/lifestyle/news/board-games-when-you-are-bored-2033805",
+          "title": "Board games for when you are bored",
+          "publisher": "The Daily Star, by Ashif Ahmed Rudro (25 January 2021)",
+          "supports": "\"If you need a game with a little bit of drama to pass your time, play Monopoly.\" Contrasts chess with Ludo and Monopoly: \"unlike Ludo and Monopoly, only two players can play at a time.\""
+        },
+        {
+          "url": "https://www.thedailystar.net/shout/game-review/news/old-games-new-fun-1851286",
+          "title": "Old games, new fun",
+          "publisher": "The Daily Star, Shout (8 January 2020)",
+          "supports": "At a Dhaka board game night, \"One of the big hits of the night amongst the attendees was the classic game with a modern twist\", a Game of Thrones edition of Monopoly."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Three Daily Star pieces agree; no sales data found. Local Monopoly-style games sold as Business may account for much of this play and are counted with Monopoly. Unlike UNO, it was not named in the 2025 market report."
+    },
+    {
+      "rank": 3,
+      "name": "Catan",
+      "localName": "Catan",
+      "slug": "catan",
+      "kind": "board",
+      "why": "Catan is the game that unites Bangladesh's organised board game community, which ran a Catan tournament in 2024, though its high price keeps it a hobby game.",
+      "evidence": [
+        {
+          "url": "https://asianews.network/bangladesh-board-game-community-building-connections-through-play/",
+          "title": "Bangladesh board game community: Building connections through play",
+          "publisher": "The Daily Star, by Rehnuma Shahreen, republished by Asia News Network (31 January 2025)",
+          "supports": "Among the Bangladesh Board Game Community, \"one game seems to unite most of them, Catan\"; at its Catan Cup 2024, \"around 50 people participated in this tournament.\""
+        },
+        {
+          "url": "https://www.tbsnews.net/node/854581",
+          "title": "Exploring the world of Bangladesh's tabletop game enthusiasts",
+          "publisher": "The Business Standard, by Eshadi Sharif (19 May 2024)",
+          "supports": "The Bangladesh Board Game Community's Facebook group has \"more than 2,100 members to date\" and \"around 30 participants meet at Panaderia restaurant\" each Saturday; \"Even the cheapest printed copies of famous games such as Catan are too expensive\" for newcomers."
+        },
+        {
+          "url": "https://www.thedailystar.net/rising-stars/news/five-amazing-board-and-card-games-worth-checking-out-3407826",
+          "title": "Five amazing board and card games worth checking out",
+          "publisher": "The Daily Star, Rising Stars (31 August 2023)",
+          "supports": "Catan leads the list: \"The result here is an experience that is easy to get the hang of and deadly addictive.\""
         }
       ],
       "confidence": "low",
-      "notes": "One personal recollection in a national newspaper; no sales data found. Local Monopoly-style games sold as Business may account for much of this play."
+      "notes": "Strong evidence that Catan leads the hobby scene, but that scene is small (thousands, not millions), so its national rank is a judgment."
     },
     {
-      "rank": 2,
+      "rank": 4,
       "name": "Scrabble",
       "localName": "স্ক্র্যাবল (Scrabble)",
       "slug": "scrabble",
       "kind": "tile",
-      "why": "Scrabble has a national association that runs international school championships, and the national press calls it iconic.",
+      "why": "Scrabble has a national association that runs school championships, though organised play is still small and centred on one district.",
       "evidence": [
         {
           "url": "https://www.thedailystar.net/sports/more-sports/news/kaliganj-hosts-intl-scrabble-cship-again-3251321",
@@ -175,31 +277,19 @@
           "title": "Five amazing board and card games worth checking out",
           "publisher": "The Daily Star, Rising Stars (31 August 2023)",
           "supports": "On Scrabble: \"The design is so iconic it doesn't even require an introduction.\""
-        }
-      ],
-      "confidence": "low",
-      "notes": "Organised play exists but is small and still being built up."
-    },
-    {
-      "rank": 3,
-      "name": "Catan",
-      "localName": "Catan",
-      "slug": "catan",
-      "kind": "board",
-      "why": "Catan is the lead recommendation in a national newspaper's guide to board games for young Bangladeshi readers.",
-      "evidence": [
+        },
         {
-          "url": "https://www.thedailystar.net/rising-stars/news/five-amazing-board-and-card-games-worth-checking-out-3407826",
-          "title": "Five amazing board and card games worth checking out",
-          "publisher": "The Daily Star, Rising Stars (31 August 2023)",
-          "supports": "On Catan: \"The result here is an experience that is easy to get the hang of and deadly addictive.\" The article does not say how widely it is played in Bangladesh."
+          "url": "https://www.thedailystar.net/node/1727002",
+          "title": "Lalmonirhat school organises 1st int'l Scrabble competition",
+          "publisher": "The Daily Star (8 April 2019)",
+          "supports": "\"Among the participants, 10 were students from nine schools in Nepal, while 66 were students from 32 schools in Bangladesh.\" A visiting teacher believes \"its popularity in Bangladesh will grow soon.\""
         }
       ],
       "confidence": "low",
-      "notes": "A recommendation list, not evidence of how many people play; included as best judgment for the hobby scene."
+      "notes": "Organised play exists but is small (under 200 Bangladeshi students per event) and still being built up."
     },
     {
-      "rank": 4,
+      "rank": 5,
       "name": "Codenames",
       "localName": "Codenames",
       "slug": "codenames",
@@ -214,8 +304,8 @@
         }
       ],
       "confidence": "low",
-      "notes": "A recommendation list, not evidence of how many people play."
+      "notes": "A recommendation list, not evidence of how many people play. The same list names Mafia and Coup; Mafia or the locally made Polashi (a social deduction card game from the Dhaka community, The Business Standard 2024) are equally plausible fifth picks."
     }
   ],
-  "openQuestions": "The modern list has only four games, all low confidence. The research session's shared web search budget ran out before Bangladesh's modern games could be searched properly, so these picks come from what could be read directly on The Daily Star and reference sites. No sources were found for likely mass-market picks such as UNO, local Business (Monopoly-style) sets, Jenga or Snakes and Ladders sets from named publishers. A follow-up pass should search Prothom Alo, The Daily Star, Dhaka Tribune and Bengali-language sources, plus Daraz Bangladesh bestseller data. On the traditional side, carrom versus ludo for first place is unsettled, and call bridge rests on one source."
+  "openQuestions": "No sales ranking or survey of published games in Bangladesh was found; Daraz and other retailers did not expose sold counts, and no Prothom Alo or Dhaka Tribune coverage of modern games turned up. UNO and Monopoly are well supported as the mass-market pair; places 3 to 5 come from a small hobby and school scene, and Codenames could be swapped for Mafia or the local game Polashi. On the traditional side, ludo versus carrom for first place is still a judgment, and call bridge versus twenty-nine is unsettled: one reference site calls call break the most popular card game, but no press source confirms either."
 }

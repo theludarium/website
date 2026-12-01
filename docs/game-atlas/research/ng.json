@@ -211,11 +211,65 @@
           "title": "Interview: The company behind the Lagos version of Monopoly",
           "publisher": "How we made it in Africa, 23 January 2013",
           "supports": "\"Apparently the Lagos edition has been a huge hit\"; launched for Christmas 2012, \"it was top of hundreds of Christmas lists.\""
+        },
+        {
+          "url": "https://pmexpressng.com/?p=1384",
+          "title": "World Record: 1,300 Students Play At Lagos U-17 Monopoly Championship",
+          "publisher": "P.M. Express (Taiwo Adelu), 1 October 2016",
+          "supports": "The 2016 Lagos Under-17 championship had \"no fewer than 1,300 students competing at a time and under one roof\", beating \"the former record of 605 people set by Universal studio in Singapore on 19 March, 2016\". Bestman Games said it would keep training game masters \"to popularise Monopoly in schools.\""
         }
       ],
       "confidence": "medium",
-      "notes": "Evidence is strongest for Lagos and for around 2012 to 2016. No national sales figures found."
+      "notes": "Evidence is strongest for Lagos and for around 2012 to 2016. No national sales figures found. Search results also mention a Nigeria Centenary edition from Bestman Games, but no fetched page confirmed it, so it is not cited."
+    },
+    {
+      "rank": 4,
+      "name": "Jenga",
+      "localName": "Jenga",
+      "slug": "jenga",
+      "kind": "dexterity",
+      "why": "Jenga is named among house party games popular in Nigeria and is widely sold, often bundled with a Whot deck.",
+      "evidence": [
+        {
+          "url": "https://www.pulse.ng/story/games-to-play-at-house-party-with-friends-2024072620153827808",
+          "title": "What games can you play at your next house party with friends?",
+          "publisher": "Pulse Nigeria (Pulse Mix), 10 November 2023",
+          "supports": "Calls Jenga \"a popular stacking game that is perfect for parties\" and closes: \"These are just a few of the many fun house party games that are popular in Nigeria.\""
+        },
+        {
+          "url": "https://www.jumia.com.ng/catalog/?q=jenga",
+          "title": "Search results for jenga",
+          "publisher": "Jumia Nigeria (retailer)",
+          "supports": "Reported \"62 products found\" for Jenga on 30 November 2026, including \"JENGA WOODEN GAME- 48 PCS (BIG SIZE) + FREE WHOT\". Shows availability only, not how widely it is played."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Thin: one Nigerian list article plus retail. Many listings are unbranded block-tower copies sold under the Jenga name. Ranked above UNO because it has far more retail listings and is less overshadowed by a local equivalent; the order is a judgment call."
+    },
+    {
+      "rank": 5,
+      "name": "UNO",
+      "localName": "Uno",
+      "slug": "uno",
+      "kind": "card",
+      "why": "UNO is named among house party games popular in Nigeria, though Whot, its close local cousin, is the card game most Nigerians reach for.",
+      "evidence": [
+        {
+          "url": "https://www.pulse.ng/story/games-to-play-at-house-party-with-friends-2024072620153827808",
+          "title": "What games can you play at your next house party with friends?",
+          "publisher": "Pulse Nigeria (Pulse Mix), 10 November 2023",
+          "supports": "\"Uno is a classic card game that is perfect for all ages.\" The piece closes: \"These are just a few of the many fun house party games that are popular in Nigeria.\""
+        },
+        {
+          "url": "https://www.jumia.com.ng/mlp-uno-cards/",
+          "title": "Uno cards",
+          "publisher": "Jumia Nigeria (retailer)",
+          "supports": "Lists 11 UNO card game products on 30 November 2026, including Wild and Flip editions. Shows availability only."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Thin: one Nigerian list article plus retail. Whot fills the same role in most Nigerian homes, which likely limits UNO's reach; no source measures either."
     }
   ],
-  "openQuestions": "Only three modern games could be defended with sources. UNO, Jenga, Trivial Pursuit, and Nigerian-made party games (Na the Matter, Gidi Words, Village War) are sold in Nigeria, but no source found shows how widely they are played, so they are left out rather than padded. Whot could be argued as traditional; it is modern here on the rulebook's credited-designer test. No national survey of game play exists for Nigeria; Statista and Sensor Tower pages found cover digital games only. Ranking between draughts and chess is a judgment call. The Guardian Nigeria pieces on classic board games and on Whot as the national card game were found in search but blocked fetching, so they are not cited."
+  "openQuestions": "Jenga and UNO fill the modern list on one Pulse Nigeria list article plus Jumia retail listings, so both are low confidence; a better source would be a Nigerian retail or distributor sales figure. Trivial Pursuit and Nigerian-made party games (Na the Matter, Gidi Words, Village War, One Chance) are sold in Nigeria, but no source found shows how widely they are played: Pulse (2025) describes them without any popularity claim, and NIBCARD's Wikipedia page calls Village War one of the \"popular entrants in the Nigerian tabletop industry\" without a citation. Whot could be argued as traditional; it is modern here on the rulebook's credited-designer test. No national survey of game play exists for Nigeria; Statista and Sensor Tower pages found cover digital games only. Ranking between draughts and chess is a judgment call. The Guardian Nigeria pieces on classic board games and on Whot as the national card game were found in search but blocked fetching (403 again on 30 November 2026), so they are not cited. The Pulse URL cited for Whot now serves the 24 June 2025 version of that article, which still carries the quoted line. Web search budget ran out during this pass, so Nigerian searches for UNO and Jenga news coverage beyond Pulse were not exhausted."
 }

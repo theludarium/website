@@ -2,7 +2,7 @@
   "iso2": "ET",
   "country": "Ethiopia",
   "researchedOn": "2026-11-30",
-  "summary": "Ethiopia has one of the oldest recorded mancala traditions in the world, gebeta, with boards cut into rock at Aksumite sites. Its own chess, senterej, faded in the 20th century as modern chess took its place, and rummy-style card games are played in Addis Ababa. Documented evidence of what Ethiopians play today is very thin, and no defensible source on modern published games was found.",
+  "summary": "Ethiopia has one of the oldest recorded mancala traditions in the world, gebeta, which is still one of the country's 11 official cultural sports and is played in towns and villages alike. Its own chess, senterej, gave way to modern chess in the 20th century, and today the Ethiopian Chess Federation has about a thousand FIDE-registered players and government backing. Rummy-style and fishing card games are played in Addis Ababa, but no defensible source on modern published games was found.",
   "traditional": [
     {
       "rank": 1,
@@ -10,7 +10,7 @@
       "localName": "ገበጣ (Gebeta)",
       "slug": "gebeta",
       "kind": "board",
-      "why": "Gebeta is Ethiopia's own mancala game, with an archaeological record going back to Aksumite times and play across Ethiopia and Eritrea.",
+      "why": "Gebeta is Ethiopia's own mancala game, with an archaeological record back to Aksumite times, and it is one of only 11 games given official cultural sport status for national competition.",
       "evidence": [
         {
           "url": "https://en.wikipedia.org/wiki/Mancala",
@@ -23,10 +23,22 @@
           "title": "The Game of Mancala with Reference to Commonalities among the Peoples of Ethiopia and in Comparison to Other African Peoples",
           "publisher": "Theodore Natsoulas, Northeast African Studies 2(2), 1995",
           "supports": "Academic study of mancala as a game shared across Ethiopia's peoples, as cited by the Wikipedia Mancala article. The text itself could not be loaded."
+        },
+        {
+          "url": "https://www.intechopen.com/online-first/88815",
+          "title": "Creating a Culturally Responsive Mathematics Education: The Case of Gebeta Game in Ethiopia",
+          "publisher": "Solomon A. Tesfamicael and Danyal Farsani, IntechOpen peer-reviewed chapter (8 January 2024)",
+          "supports": "\"there are 294 local games, according to the Cultural Sports Office of the country. Only 11 have been considered official cultural sports for competitions in the country. The Gebeta game is one of these 11 games that have obtained official status. It is played across towns and rural areas in the country.\" The authors filmed players from a Gebeta team in an Addis Ababa subcity."
+        },
+        {
+          "url": "https://ethiopianbusinessreview.net/?p=6205",
+          "title": "Ethiopia's Neglected Sports",
+          "publisher": "Ethiopian Business Review, No. 69 (December 2018 to January 2019)",
+          "supports": "Names gebeta among \"the oldest traditional games in Ethiopia\"; the Ethiopian Cultural Sports Federation runs \"three annual competitions and festival which attract close to 1,000 delegates, to compete in 11 different cultural games\", though its head says \"The interest in cultural games is very low.\""
         }
       ],
-      "confidence": "low",
-      "notes": "Gebeta is a mancala game. Slug gebeta is new; it may need to map to a shared mancala slug. Ranked first on cultural weight, not on any count of current players."
+      "confidence": "medium",
+      "notes": "Gebeta is a mancala game; slug gebeta follows other countries' game-specific mancala slugs (bao, ayo, congklak, sungka). Ranked first on cultural weight and official status, not on a count of current players. Sources agree traditional games are losing ground to football and screens, especially in cities."
     },
     {
       "rank": 2,
@@ -34,7 +46,7 @@
       "localName": "ቼዝ (Chess)",
       "slug": "chess",
       "kind": "board",
-      "why": "Modern chess replaced Ethiopia's traditional senterej during the second half of the 20th century.",
+      "why": "Modern chess replaced Ethiopia's traditional senterej in the 20th century and now has the country's only measured organized-play base among tabletop games.",
       "evidence": [
         {
           "url": "http://en.chessbase.com/newsdetail.asp?newsid=5321",
@@ -47,10 +59,22 @@
           "title": "Chess in Africa",
           "publisher": "Wikipedia",
           "supports": "Describes senterej as the form of chess \"traditionally played in Ethiopia and Eritrea\" and says its popularity declined in the 20th and 21st centuries."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Geography_of_chess",
+          "title": "Geography of chess",
+          "publisher": "Wikipedia (federation table citing the FIDE ratings database)",
+          "supports": "Lists the Ethiopian Chess Federation with 0 grandmasters and 1,071 registered players, from a table of \"players registered for each federation in the FIDE database, as of January 2024\"."
+        },
+        {
+          "url": "https://www.fide.com/fide-director-for-chess-development-visits-ethiopia/",
+          "title": "FIDE Director for Chess Development visits Ethiopia",
+          "publisher": "FIDE (11 December 2025)",
+          "supports": "Reports the National Rapid and Blitz Chess Championships in Addis Ababa, government support for the federation, and that the federation \"has ambitious plans to make chess an integral part of Ethiopian culture\"."
         }
       ],
-      "confidence": "low",
-      "notes": "No Ethiopian Chess Federation player count or FIDE rating figure could be retrieved. Senterej itself is described as extinct or nearly so, so it is not listed."
+      "confidence": "medium",
+      "notes": "The 1,071 figure is everyone registered with FIDE, a small base for a country this size. Senterej itself is described as extinct or nearly so, so it is not listed."
     },
     {
       "rank": 3,
@@ -83,12 +107,36 @@
           "title": "Card games in Ethiopia",
           "publisher": "Pagat.com (John McLeod, last updated 8 August 2012)",
           "supports": "Seka \"is reported to be a popular card game\", another type of rummy, and is \"apparently not related to the Russian game called Seka.\""
+        },
+        {
+          "url": "https://catsatcards.com/By_Locale/Ethiopia.html",
+          "title": "Card Games in Ethiopia",
+          "publisher": "Cats At Cards (card game reference site)",
+          "supports": "Lists Seka among \"Card Games from Ethiopia\", with Ethiopian Basra, Elewenjewe and Injera Be Wat."
         }
       ],
       "confidence": "low",
-      "notes": "Slug seka-ethiopia keeps it apart from the unrelated Russian Seka."
+      "notes": "Slug seka-ethiopia keeps it apart from the unrelated Russian Seka. Two reference sites, no Ethiopian source."
+    },
+    {
+      "rank": 5,
+      "name": "Basra (Ethiopian Basra)",
+      "localName": "Basra",
+      "slug": "basra",
+      "kind": "card",
+      "why": "A card game reference site names Ethiopian Basra, a fishing game, as the most popular card game in Ethiopia.",
+      "evidence": [
+        {
+          "url": "https://catsatcards.com/By_Locale/Ethiopia.html",
+          "title": "Card Games in Ethiopia",
+          "publisher": "Cats At Cards (card game reference site)",
+          "supports": "Gives \"Most Popular Card Game Ethiopian Basra\" and \"Most Common Deck Standard International Deck\"; also lists African Cassino and Briscola as played there."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Single reference site with no cited source. Uses the shared basra slug on the assumption that Ethiopian Basra is a regional form of the Middle Eastern fishing game; its rules page could not be loaded to confirm. Could rank higher if a better source backs the most-popular claim."
     }
   ],
   "modern": [],
-  "openQuestions": "Evidence for Ethiopia is very thin, and the shared web search budget ran out before Ethiopia could be searched, so this file rests only on pages that could be fetched directly. Only four traditional games are listed; dama (draughts), dominoes, and ludo are plausible fifth picks but no source was found. No modern published game could be defended: nothing was found on Ethiopian sales, retail, cafes, or organized play for Monopoly, UNO, Scrabble, Jenga, or collectible card games. A follow-up pass should search in Amharic (for example ገበጣ, ቼዝ, ካርታ ጨዋታ, ዳማ) and English for Ethiopian news coverage, the Ethiopian Chess Federation's registered players, and Addis Ababa board game cafes or local game publishers. New slugs used: gebeta, business-rummy, seka-ethiopia."
+  "openQuestions": "Ethiopia was searched in English and Amharic this pass (gebeta, chess, karta card games, dama, board game cafes, Monopoly, Scrabble, UNO). No source was found on Ethiopian sales, retail, cafes, or organized play for any modern published game, so the modern list is left empty rather than guessed. Addis Ababa coverage of leisure points to video game zones and entertainment malls, not tabletop games. The order of the card games is unsettled: Pagat says Business is popular in Addis Ababa, while Cats At Cards calls Ethiopian Basra the most popular card game; neither cites a source, and no Ethiopian news source on card games was found. Dama (draughts), dominoes and ludo remain plausible but unsourced. Whether Ethiopian Basra matches the Middle Eastern Basra rules needs checking. The web search budget ran out during this pass; next steps are Amharic-language news (Ethiopian Press Agency, Reporter Amharic, Fana), the Ethiopian Cultural Sports Federation's competition results for gebeta, and Addis Ababa toy and stationery retailers. New slugs used: gebeta, business-rummy, seka-ethiopia (basra is shared with Egypt)."
 }

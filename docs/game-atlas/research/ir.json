@@ -2,7 +2,7 @@
   "iso2": "IR",
   "country": "Iran",
   "researchedOn": "2026-11-30",
-  "summary": "Iran is one of the homes of the board game: Persian legend credits the invention of nard, the ancestor of backgammon, to the Sasanian era, and chess came west through Persia. Today takhte nard and chess are household games, and card nights center on Persian partnership games like Hokm and Shelem, with Pasur as a fishing game favorite. Among modern games, the social deduction game Mafia is hugely visible, with a six-season streaming show built around play.",
+  "summary": "Iran is one of the homes of the board game: Persian legend credits the invention of nard, the ancestor of backgammon, to the Sasanian era, and chess came west through Persia. Today takhte nard and chess are household games, and card nights center on Persian partnership games like Hokm and Shelem, with Pasur as a fishing game favorite. Among modern games, the social deduction game Mafia leads, with a six-season streaming show and dedicated Mafia nights at the board game cafés of Tehran, where Iranian publishers' own games share the shelves with international hits.",
   "traditional": [
     {
       "rank": 1,
@@ -39,12 +39,13 @@
       "localName": "شطرنج",
       "slug": "chess",
       "kind": "board",
-      "why": "Chess passed into the wider world through Persia, and modern Iran has a national federation since 1951 and more than twenty grandmasters.",
+      "why": "Chess passed into the wider world through Persia, and modern Iran has had a national federation since 1951, more than twenty grandmasters, and an Asian Games team gold in 2022.",
       "evidence": [
-        { "url": "https://fa.wikipedia.org/wiki/%D8%B4%D8%B7%D8%B1%D9%86%D8%AC_%D8%AF%D8%B1_%D8%A7%DB%8C%D8%B1%D8%A7%D9%86", "title": "شطرنج در ایران", "publisher": "Wikipedia (Persian)", "supports": "\"فدراسیون شطرنج ایران در سال ۱۳۳۰ خورشیدی (۱۹۵۱ میلادی) تأسیس شد\" (the Iran Chess Federation was founded in 1951); \"تاکنون ۲۲ شطرنج‌باز ایرانی موفق به کسب عنوان استاد بزرگ شطرنج شده‌اند\" (22 Iranian players have earned the grandmaster title); modern chess \"محبوبیت یافت\" (became popular) in Iran." }
+        { "url": "https://fa.wikipedia.org/wiki/%D8%B4%D8%B7%D8%B1%D9%86%D8%AC_%D8%AF%D8%B1_%D8%A7%DB%8C%D8%B1%D8%A7%D9%86", "title": "شطرنج در ایران", "publisher": "Wikipedia (Persian)", "supports": "\"شطرنج مدرن در ایران نیز محبوبیت یافت\" (modern chess also became popular in Iran) and the Iran Chess Federation was founded in 1330 SH (1951) and joined FIDE; \"تاکنون ۲۲ شطرنج‌باز ایرانی موفق به کسب عنوان استاد بزرگ شطرنج شده‌اند\" (22 Iranian players have earned the grandmaster title); the men's national team won the team gold medal at the 2022 Hangzhou Asian Games." },
+        { "url": "https://fa.wikipedia.org/wiki/%D8%A8%D8%A7%D8%B2%DB%8C%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%B3%D9%86%D8%AA%DB%8C_%D8%A7%DB%8C%D8%B1%D8%A7%D9%86", "title": "بازی‌های سنتی ایران", "publisher": "Wikipedia (Persian)", "supports": "Lists chess as the board game among Iran's traditional games: historical shatranj came to Iran from India about 1,000 years ago and \"در میان ایرانیان و مردم خاورمیانه محبوب شد\" (became popular among Iranians and the people of the Middle East)." }
       ],
-      "confidence": "low",
-      "notes": "Only one source checked; registered player counts were not found before the session's search budget ran out. Likely deserves medium or high with federation numbers."
+      "confidence": "medium",
+      "notes": "Raised from low on a second Persian source and the federation and team records. Registered player counts are still missing: third-party FIDE trackers that list Iranian rated players could not be opened."
     },
     {
       "rank": 4,
@@ -74,7 +75,7 @@
         { "url": "https://www.pagat.com/national/iran.html", "title": "Card games in Iran", "publisher": "Pagat", "supports": "Lists Pâsur, also called Chahâr barg, among the card games currently played in Iran." }
       ],
       "confidence": "medium",
-      "notes": "Dooz (Iranian three or nine men's morris, played in coffee houses per Persian Wikipedia) is a candidate for this list but had thinner evidence."
+      "notes": "Mench (Mensch ärgere Dich nicht, filed under the ludo slug) was considered for this list after leaving the modern list, but its one source shows only that the game is known in Iran, which does not outrank Pasur's three. Dooz (Iranian nine men's morris, which Persian Wikipedia says is also played in coffee houses) is another candidate with thinner evidence."
     }
   ],
   "modern": [
@@ -83,15 +84,16 @@
       "name": "Mafia",
       "localName": "مافیا",
       "slug": "mafia",
-      "kind": "card",
-      "why": "A social deduction game with enough of a following in Iran to carry a six-season streaming show built entirely around play.",
+      "kind": "party",
+      "why": "The social deduction game at the center of Iranian game nights, with a six-season streaming show built around play and dedicated Mafia programs at many Tehran board game cafés.",
       "evidence": [
         { "url": "https://en.wikipedia.org/wiki/Mafia_Nights", "title": "Mafia Nights", "publisher": "Wikipedia", "supports": "An Iranian show \"based on the Mafia game\"; Filimo renewed it for a fifth series, and producers later said it had become repetitive \"due to the large number of episodes and seasons.\"" },
         { "url": "https://fa.wikipedia.org/wiki/%D8%B4%D8%A8%E2%80%8C%D9%87%D8%A7%DB%8C_%D9%85%D8%A7%D9%81%DB%8C%D8%A7", "title": "شب‌های مافیا", "publisher": "Wikipedia (Persian)", "supports": "The first episode was released on Filimo on 27 Aban 1399 (18 November 2020); the show ran to 30 Ordibehesht 1403 with six seasons and 84 episodes." },
-        { "url": "https://fa.wikipedia.org/wiki/%D9%85%D8%A7%D9%81%DB%8C%D8%A7_(%D8%A8%D8%A7%D8%B2%DB%8C_%DA%AF%D8%B1%D9%88%D9%87%DB%8C)", "title": "مافیا (بازی گروهی)", "publisher": "Wikipedia (Persian)", "supports": "Lists the home video series Shab-e Mafia among works adapted from the game." }
+        { "url": "https://safarmarket.com/blog/attractions/iran/tehran/game-board-cafes-tehran", "title": "Board game cafés of Tehran", "publisher": "Safarmarket", "supports": "\"بسیاری از کافه بازی های تهران برنامه‌های مخصوص مافیا هم دارند\" (many of Tehran's game cafés also have dedicated Mafia programs); also says the number of game cafés in Tehran has grown (updated 24 Azar 1404, December 2025)." },
+        { "url": "https://en.wikipedia.org/wiki/Board_game_caf%C3%A9", "title": "Board game café", "publisher": "Wikipedia", "supports": "Its Iran section, citing Polygon, describes a Tehran café that \"involves playthroughs of Dungeons & Dragons and Mafia as well as a library of mostly Iranian board games.\"" }
       ],
-      "confidence": "low",
-      "notes": "Counted as modern because the game has a credited designer (Dimitry Davidoff, 1986), though no company owns it; most players treat it as a party game. The sources show the show's scale, not player counts, so confidence stays low until a survey or news source on play is found."
+      "confidence": "medium",
+      "notes": "Raised from low: the show plus café coverage now agree. Counted as modern because the game has a credited designer (Dimitry Davidoff, 1986), though no company owns it. Kind changed from card to party, since it is often played without cards. No survey or player count found."
     },
     {
       "rank": 2,
@@ -99,26 +101,54 @@
       "localName": "مونوپولی / ایروپولی",
       "slug": "monopoly",
       "kind": "board",
-      "why": "The economic board game is common enough in Iran to have its own local names, Iropoly and Ropoly.",
+      "why": "The economic board game is common enough in Iran to have its own local names, Iropoly and Ropoly, and it sits on Tehran café shelves.",
       "evidence": [
-        { "url": "https://fa.wikipedia.org/wiki/%D9%85%D9%88%D9%86%D9%88%D9%BE%D9%88%D9%84%DB%8C_(%D8%A8%D8%A7%D8%B2%DB%8C)", "title": "مونوپولی (بازی)", "publisher": "Wikipedia (Persian)", "supports": "\"که در ایران به نام ایروپولی و روپولی هم شناخته می‌شود\" (also known in Iran as Iropoly and Ropoly)." }
+        { "url": "https://fa.wikipedia.org/wiki/%D9%85%D9%88%D9%86%D9%88%D9%BE%D9%88%D9%84%DB%8C_(%D8%A8%D8%A7%D8%B2%DB%8C)", "title": "مونوپولی (بازی)", "publisher": "Wikipedia (Persian)", "supports": "\"که در ایران به نام ایروپولی و روپولی هم شناخته می‌شود\" (also known in Iran as Iropoly and Ropoly)." },
+        { "url": "https://safarmarket.com/blog/attractions/iran/tehran/game-board-cafes-tehran", "title": "Board game cafés of Tehran", "publisher": "Safarmarket", "supports": "One café's popular titles are listed as \"جومانجی، توباگو، مونوپولی\" (Jumanji, Tobago, Monopoly)." }
       ],
       "confidence": "low",
       "notes": "Shows local adoption only; no Iranian sales or survey data found."
     },
     {
       "rank": 3,
-      "name": "Mench (Mensch ärgere Dich nicht)",
-      "localName": "منچ",
-      "slug": "ludo",
-      "kind": "board",
-      "why": "The German race game is a household staple in Iran under a Persian name taken from its German title.",
+      "name": "UNO",
+      "localName": "اونو",
+      "slug": "uno",
+      "kind": "card",
+      "why": "Iranian game media treat UNO as the card game everyone has heard of, and it is sold in Iran through the country's largest online store.",
       "evidence": [
-        { "url": "https://fa.wikipedia.org/wiki/%D9%85%D9%86%DA%86", "title": "منچ", "publisher": "Wikipedia (Persian)", "supports": "\"نام منچ در ایران برگرفته از واژه نخست نام آلمانی این بازی\" (the name Mench in Iran comes from the first word of the game's German name); credits its invention to Josef Friedrich Schmidt." }
+        { "url": "https://www.zoomg.ir/learning/314976-best-tabletop-games-you-can-buy-right-now/", "title": "بهترین بازی های رومیزی با قیمت مناسب", "publisher": "Zoomg", "supports": "\"هر کسی که حتی کمی با بازی‌های رومیزی آشنا باشد، قطعا نام بازی UNO را شنیده است\" (anyone who knows even a little about board games has certainly heard of UNO); says the basic version can be bought from Digikala. (April 2020)" },
+        { "url": "https://www.digikala.com/mag/board-game-buying-guide/", "title": "بهترین بازی‌های رومیزی زیر ۵۰۰ هزار تومان", "publisher": "Digikala Mag", "supports": "Places UNO fifth in its 2025 buying guide and says \"به یکی از محبوب‌ترین بازی‌های جهان تبدیل شده است\" (it has become one of the most popular games in the world). (August 2025)" }
       ],
       "confidence": "low",
-      "notes": "Placed in modern because Mensch ärgere Dich nicht has a credited designer and an owning publisher (Schmidt Spiele), unlike Ludo. If the Atlas would rather group it with Ludo, move it to traditional under the ludo slug. Evidence shows the game is known in Iran, not how widely it is played."
+      "notes": "Both sources are Iranian buying guides, so this is supporting evidence only; neither measures play in Iran."
+    },
+    {
+      "rank": 4,
+      "name": "Zir Khaki (Dead Man's Draw)",
+      "localName": "زیرخاکی",
+      "slug": "dead-mans-draw",
+      "kind": "card",
+      "why": "A licensed Iranian edition of the push-your-luck card game Dead Man's Draw that Iranian game media describe as one of the popular card games.",
+      "evidence": [
+        { "url": "https://www.zoomg.ir/learning/314976-best-tabletop-games-you-can-buy-right-now/", "title": "بهترین بازی های رومیزی با قیمت مناسب", "publisher": "Zoomg", "supports": "Describes Zir Khaki as a legal localization (بومی‌سازی قانونی) of Dead Man's Draw by an Iranian publisher that \"به یکی از بازی‌های کارتی خوب، محبوب و اعتیادآور کارتی تبدیل شده است\" (has become one of the good, popular, and addictive card games). (April 2020)" }
+      ],
+      "confidence": "low",
+      "notes": "One buying-guide source. Included to represent Iran's local publishing scene, which localizes foreign games under Persian names; a better documented Iranian title could replace it."
+    },
+    {
+      "rank": 5,
+      "name": "Jenga",
+      "localName": "جنگا",
+      "slug": "jenga",
+      "kind": "dexterity",
+      "why": "A staple of Tehran's game cafés, named alongside Mafia among the games they run.",
+      "evidence": [
+        { "url": "https://safarmarket.com/blog/attractions/iran/tehran/game-board-cafes-tehran", "title": "Board game cafés of Tehran", "publisher": "Safarmarket", "supports": "One café offers \"از بازی‌های کلاسیک دورهمی گرفته تا بازی‌های مثل مافیا، کهربا، شریف، ساگرادا، جنگا\" (from classic get-together games to games like Mafia, Kahroba, Sharif, Sagrada, Jenga)." }
+      ],
+      "confidence": "low",
+      "notes": "Thin: one travel-guide mention. Codenames, Catan, and Iranian titles such as Kahroba and Sharif are the alternatives, none with better Iranian evidence found."
     }
   ],
-  "openQuestions": "Only three modern picks could be sourced: the shared web search budget ran out before Persian-language news on board game cafes, Iranian publishers, or UNO, Jenga, and hobby titles could be checked, so modern ranks 4 and 5 are left empty rather than guessed. Chess federation player counts are also still needed."
+  "openQuestions": "Mench (Mensch ärgere Dich nicht) was dropped from the modern list because its slug files it as traditional and its single source does not outrank any traditional pick; a source on how widely it is played could bring it back. The modern list beyond Mafia rests on Iranian buying guides and a café guide, not sales or survey data; Iranian publisher sales figures, Digikala bestseller data, or Persian news on game cafés would settle ranks 2 to 5. Rich Uncle (عمو پولدار) is a candidate for the modern list, but no source on it was found. Iran's count of FIDE rated players was not confirmed. Web searches ran out partway through this pass."
 }

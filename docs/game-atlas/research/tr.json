@@ -84,6 +84,36 @@
     },
     {
       "rank": 4,
+      "name": "Pishti",
+      "localName": "Pişti",
+      "slug": "pisti",
+      "kind": "card",
+      "why": "Pişti, a fishing game, is the simplest and most broadly known Turkish card game, and two national newspapers call it one of the most played or most loved card games in Turkey.",
+      "evidence": [
+        {
+          "url": "https://www.pagat.com/fishing/pishti.html",
+          "title": "Pishti",
+          "publisher": "Pagat.com (John McLeod)",
+          "supports": "Describes Pişti as a popular Turkish game for a standard 52 card pack, usually played by four in partnerships, also called pişpirik."
+        },
+        {
+          "url": "https://www.milliyet.com.tr/oyun/pisti-nasil-oynanir-oyun-kurallari-ve-taktikleri-6334850",
+          "title": "Pişti nasıl oynanır? Oyun kuralları ve taktikleri",
+          "publisher": "Milliyet",
+          "supports": "National newspaper rules guide: \"Eski dönemlerden bu yana kadar iskambil oyunları arasında en çok oynanan bir oyun olmaktadır.\""
+        },
+        {
+          "url": "https://www.gazetevatan.com/gundem/2026nin-en-populer-yilbasi-kart-oyunlari-iskambil-ile-evde-eglenceli-oyunlar-2338375",
+          "title": "2026’nın En Popüler Yılbaşı Kart Oyunları: İskambil ile Evde Eğlenceli Oyunlar",
+          "publisher": "Gazete Vatan (31 December 2025)",
+          "supports": "New Year's card game feature built around pişti, calling it a game \"Türkiye’de en sevilen kağıt oyunları arasında yer alan\"."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Raised from low to medium and moved above batak in the second pass: two national papers (Milliyet, Gazete Vatan) independently describe it as among Turkey's most played or most loved card games. Neither gives a number."
+    },
+    {
+      "rank": 5,
       "name": "Batak",
       "localName": "Batak",
       "slug": "batak",
@@ -98,31 +128,7 @@
         }
       ],
       "confidence": "low",
-      "notes": "Widely assumed to be among the top card games, but the only independent source found describes rather than ranks it. App store listings call it Turkey's favorite, which is promotional."
-    },
-    {
-      "rank": 5,
-      "name": "Pishti",
-      "localName": "Pişti",
-      "slug": "pisti",
-      "kind": "card",
-      "why": "Pişti, a fishing game, is the simplest and most broadly known Turkish card game, played across generations.",
-      "evidence": [
-        {
-          "url": "https://www.pagat.com/fishing/pishti.html",
-          "title": "Pishti",
-          "publisher": "Pagat.com (John McLeod)",
-          "supports": "Describes Pişti as a popular Turkish game for a standard 52 card pack, usually played by four in partnerships, also called pişpirik."
-        },
-        {
-          "url": "https://www.milliyet.com.tr/oyun/pisti-nasil-oynanir-oyun-kurallari-ve-taktikleri-6334850",
-          "title": "Pişti nasıl oynanır? Oyun kuralları ve taktikleri",
-          "publisher": "Milliyet",
-          "supports": "National newspaper rules guide: \"Eski dönemlerden bu yana kadar iskambil oyunları arasında en çok oynanan bir oyun olmaktadır.\""
-        }
-      ],
-      "confidence": "low",
-      "notes": "Batak and pişti could swap places; no data separates them. King (Turkish King) and papaz kaçtı are close alternatives. Turkish draughts (Türk daması) has clubs and hosted the first Turkish Draughts World Championship in İzmir in 2014, but evidence of mass play was thinner than for these card games."
+      "notes": "Widely assumed to be among the top card games, but the only independent source found describes rather than ranks it. App store listings call it \"Türk kültürünün en popüler kağıt oyunu\" and one app claims 25 million registered users; both are developer claims, so they are not cited. Searches for batak tournaments in Turkish news found none. King (Turkish King) and papaz kaçtı are close alternatives; English Wikipedia's Turkish King page does not describe it as popular in Turkey. Turkish draughts (Türk daması) has clubs and hosted the first Turkish Draughts World Championship in İzmir in 2014, but evidence of mass play was thinner than for these card games."
     }
   ],
   "modern": [
@@ -141,6 +147,18 @@
           "supports": "Reports that for the Monopoly Türkiye vote \"günde ortalama 15 bin kişi\" visited turkiyeoyveriyor.com to vote for their city."
         },
         {
+          "url": "https://www.milliyet.com.tr/kultur-sanat/huzurlarinizda-monopoly-turkiye-1288992",
+          "title": "Huzurlarınızda Monopoly Türkiye!",
+          "publisher": "Milliyet (14 September 2010)",
+          "supports": "At the launch of Monopoly Türkiye: \"700.000’den fazla oy toplandı\" in the city vote, and \"Oylama süresince site toplam 5.6 milyon kez görüntülendi.\""
+        },
+        {
+          "url": "https://www.hurriyet.com.tr/gundem/buyuklere-oyunlar-39114679",
+          "title": "Büyüklere oyunlar",
+          "publisher": "Hürriyet (21 November 1999)",
+          "supports": "On the Turkish box game market: Monopoly \"bugün hem dünyada hem de Türkiye'de liderliğini koruyor.\""
+        },
+        {
           "url": "https://www.akakce.com/kutu-oyunu.html",
           "title": "Kutu Oyunu fiyatları",
           "publisher": "Akakçe (price comparison site)",
@@ -154,7 +172,7 @@
         }
       ],
       "confidence": "medium",
-      "notes": "No Turkish sales data by title was found. Akakçe brand popularity is supporting evidence only."
+      "notes": "No Turkish sales data by title was found. Akakçe brand popularity is supporting evidence only (rechecked 30 November 2026: Monopoly is also the brand with the most price alarms). The 700,000 vote count measures interest in a national edition, not sales."
     },
     {
       "rank": 2,
@@ -175,10 +193,22 @@
           "title": "Kutu Oyunu fiyatları",
           "publisher": "Akakçe (price comparison site)",
           "supports": "Tabu A4626 and Tabu Elektronik appear in the site's most compared board games list."
+        },
+        {
+          "url": "https://www.hurriyet.com.tr/gundem/buyuklere-oyunlar-39114679",
+          "title": "Büyüklere oyunlar",
+          "publisher": "Hürriyet (21 November 1999)",
+          "supports": "Introduces Tabu to Turkish readers as \"Yetişkin oyunlarının en yenisi\", sold through the distributor Intertoy, which was already preparing new cards."
+        },
+        {
+          "url": "https://www.haberturk.com/stil/yariyil-tatili-icin-15-oyun-3758690",
+          "title": "Yarıyıl tatili için kutu oyunları",
+          "publisher": "Habertürk (26 January 2025)",
+          "supports": "Includes Tabu in a national newspaper's list of 13 box games for the school mid-term break, alongside UNO Flip, Monopoly, Jenga, and Scrabble."
         }
       ],
       "confidence": "low",
-      "notes": "Hasbro brand. Strong reputation in Turkey, but no survey or sales figure found."
+      "notes": "Hasbro brand, on sale in Turkey since at least 1999. Turkish press has treated it as a household classic for 25 years, but none of the sources measures play or sales, so it stays low."
     },
     {
       "rank": 3,
@@ -192,11 +222,17 @@
           "url": "https://www.akakce.com/kutu-oyunu.html",
           "title": "Kutu Oyunu fiyatları",
           "publisher": "Akakçe (price comparison site)",
-          "supports": "Uno Kartlar W2087 tops the most compared board games list with 226 sellers, followed by Uno Flip with 51 sellers."
+          "supports": "On 30 November 2026, Uno Kartlar W2087 tops the most compared board games list with 218 sellers, followed by Uno Flip Kartlar with 51 sellers."
+        },
+        {
+          "url": "https://www.haberturk.com/stil/yariyil-tatili-icin-15-oyun-3758690",
+          "title": "Yarıyıl tatili için kutu oyunları",
+          "publisher": "Habertürk (26 January 2025)",
+          "supports": "Lists UNO Flip first in a national newspaper's selection of 13 box games for the school mid-term break."
         }
       ],
       "confidence": "low",
-      "notes": "Seller counts show availability, not plays. Could rank above Tabu."
+      "notes": "Seller counts show availability, not plays (the first pass recorded 226 sellers; the count moves day to day). Search results also show UNO editions on the supermarket chain Migros's site (not opened), which points to mass reach, but no Turkish news coverage of UNO play was found. Could rank above Tabu."
     },
     {
       "rank": 4,
@@ -211,11 +247,47 @@
           "title": "Cep oyunlarına meydan okuyorlar",
           "publisher": "Posta (13 June 2020)",
           "supports": "Says PayTR data showed box game sales in March to May rose \"yüzde 86\" year on year, estimates the Turkish box game market at \"100 milyon TL civarında\", and names Monopoly, Pandemic, Jenga and Trivial Pursuit as games families turned to."
+        },
+        {
+          "url": "https://www.haberturk.com/stil/yariyil-tatili-icin-15-oyun-3758690",
+          "title": "Yarıyıl tatili için kutu oyunları",
+          "publisher": "Habertürk (26 January 2025)",
+          "supports": "Calls it \"En popüler oyunlardan biri olan Hasbro Jenga\" in a list of 13 box games for the school mid-term break."
+        },
+        {
+          "url": "https://www.hurriyet.com.tr/gundem/buyuklere-oyunlar-39114679",
+          "title": "Büyüklere oyunlar",
+          "publisher": "Hürriyet (21 November 1999)",
+          "supports": "Describes Jenga (\"Mikado prensibine dayanan Jenga, 54 tahta bloktan oluşuyor\") among the box games on the Turkish market in 1999."
         }
       ],
       "confidence": "low",
-      "notes": "One newspaper column; no ranking by title."
+      "notes": "Three press mentions over 25 years, but none ranks it or gives a Turkish sales figure."
+    },
+    {
+      "rank": 5,
+      "name": "Scrabble",
+      "localName": "Scrabble (kelime oyunu)",
+      "slug": "scrabble",
+      "kind": "board",
+      "why": "Scrabble has been sold in Turkey since at least the 1990s and Turkish press calls it the best loved word game, though no Turkish data measures its play.",
+      "evidence": [
+        {
+          "url": "https://www.haberturk.com/stil/yariyil-tatili-icin-15-oyun-3758690",
+          "title": "Yarıyıl tatili için kutu oyunları",
+          "publisher": "Habertürk (26 January 2025)",
+          "supports": "\"En sevilen kelime oyunu Scrabble\"; Scrabble Junior is also on the list of 13 box games."
+        },
+        {
+          "url": "https://www.hurriyet.com.tr/gundem/buyuklere-oyunlar-39114679",
+          "title": "Büyüklere oyunlar",
+          "publisher": "Hürriyet (21 November 1999)",
+          "supports": "In a piece on the Turkish box game market: Scrabble \"Kutu oyunları arasında farklı bir ünü var\" and \"O kadar popüler ki turnuvaları bile düzenleniyor\" (the tournament line is general, not specific to Turkey)."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Weakest pick on the list. No Turkish Scrabble federation or national championship was found; the only Turkish tournament found was an English-practice event at Erzurum Technical University (December 2025), which says nothing about Turkish-language play. Turkish word-game play has largely moved to apps such as Kelimelik, which is not Scrabble. Chosen over Risk, Rummikub, Pictionary, and Trivial Pursuit because it has the most Turkish press mentions; Kızma Birader appears in the same lists but is a ludo-family game, so it belongs on the traditional side if anywhere."
     }
   ],
-  "openQuestions": "No Turkish survey or title-level sales data for board games was found, so the modern list leans on retail popularity and press mentions. Only four modern games could be defended; a fifth (Risk, Scrabble, Rummikub, or Exploding Kittens) had no Turkish source beyond retailer product pages or travel guides. Batak versus pişti order is unsettled, and King or Turkish draughts could replace either. Taboo uses slug taboo, which is not on the shared list."
+  "openQuestions": "No Turkish survey or title-level sales data for board games was found, so the modern list leans on retail popularity and press mentions; Hürriyet (1999) and Habertürk (2025) give the clearest picture of the mass-market set (Monopoly, Tabu, Jenga, Scrabble, UNO). The fifth modern pick, Scrabble, is low and could fairly be swapped for Trivial Pursuit, Risk, or Rummikub if better Turkish evidence turns up. Searches for Turkish box game sales rankings, a Hasbro or Mattel Türkiye bestseller statement, a consumer survey, and UNO or batak tournaments all came up empty; Steam rankings dominate Turkish \"en çok satan oyun\" results. Batak stays low and now ranks below pişti, which has two national newspaper sources; King or Turkish draughts could still replace batak. Taboo uses slug taboo, which is not on the shared list. Web search budget ran out late in this pass."
 }

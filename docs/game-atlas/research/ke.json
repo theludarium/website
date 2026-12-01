@@ -23,16 +23,10 @@
           "title": "Kenya Institute of Bankers Interbank Sports: Will regulators CBK think their way to a historic 21st draughts title?",
           "publisher": "The Standard (Kenya)",
           "supports": "October 2022: the Central Bank of Kenya team defends its draughts title at the Kenya Institute of Bankers Interbank Sports, chasing a 21st draughts title. The article opens: \"Most Kenyans think draughts is a lazy man's game.\""
-        },
-        {
-          "url": "https://sk.sagepub.com/ency/edvol/embed/play/chpt/kenya",
-          "title": "Kenya, in Encyclopedia of Play in Today's Society",
-          "publisher": "SAGE (ed. Rodney P. Carlisle, 2009)",
-          "supports": "The search result excerpt for this entry says checkers is far more popular than chess in Kenya. The fetched preview was cut off before the games section, so this line could not be read on the page itself."
         }
       ],
       "confidence": "medium",
-      "notes": "A Kenyan grandmaster, Crispin 'Goj' Odhiambo, is reported as ranked fifth in the world, and the Kenya Open is held in Nairobi, but the articles describing this were paywalled or blocked, so they are not cited. No count of players exists."
+      "notes": "The SAGE Encyclopedia of Play in Today's Society (2009) entry on Kenya (sk.sagepub.com) appeared in a search excerpt saying checkers is far more popular than chess there, but on recheck (30 November 2026) the page is behind a sign-in wall and its text could not be read, so it is no longer cited. A Kenyan grandmaster, Crispin 'Goj' Odhiambo, is reported as ranked fifth in the world, and the Kenya Open is held in Nairobi, but the articles describing this were paywalled or blocked, so they are not cited. No count of players exists."
     },
     {
       "rank": 2,
@@ -162,7 +156,19 @@
           "url": "https://wespa.org/news/kenyascrabble.shtml",
           "title": "WESPA in Profile: Kenya",
           "publisher": "World English Scrabble Players Association",
-          "supports": "Per the search result excerpt: the first national tournament in 1991 drew 94 players, and \"there are currently more than 800 rated players in Scrabble Kenya's rosters.\" The page returned a 404 when fetched, so this could not be checked on the page and the profile is undated."
+          "supports": "Per the search result excerpt (seen again on 30 November 2026): from \"an initial tournament attendance in 1991 of 94 players\", Kenya's national tournaments have grown, and there are \"more than 800 rated players in Scrabble Kenya's rosters\". The page still returns a 404 when fetched, so this could not be checked on the page and the profile is undated."
+        },
+        {
+          "url": "https://scrabblekenya.com/",
+          "title": "Scrabble Kenya",
+          "publisher": "Scrabble Kenya (national association)",
+          "supports": "The association lists \"12 or more national competitions in our yearly calendar\", held in places including Nairobi, Machakos, Nakuru, Murang'a, Busia, and Eldoret, and links to the World Youth Scrabble Championship 2026."
+        },
+        {
+          "url": "https://wysc2026.co.ke",
+          "title": "World Youth Scrabble Championship 2026",
+          "publisher": "WYSC 2026 organizing committee",
+          "supports": "The championship for \"the world's top under-18 players\" was set for 7 to 9 August 2026 at Trademark Hotel, Limuru Road, Nairobi."
         },
         {
           "url": "https://www.the-star.co.ke/sports/2022-10-26-oyende-places-fourth-as-kenya-win-silver-at-africa-show",
@@ -228,7 +234,7 @@
           "url": "https://www.the-star.co.ke/news/2023-02-21-card-and-board-games-to-play-at-home",
           "title": "Card and board games to play at home",
           "publisher": "The Star (Kenya)",
-          "supports": "February 2023: Uno is one of five games recommended to Kenyan readers to play at home."
+          "supports": "21 February 2023: Uno is one of five games recommended to Kenyan readers to play at home, under the line \"Card games and board games are popular games to play\"; the paper explains its rules (\"you match the colour or number of the card\")."
         },
         {
           "url": "https://jiji.co.ke/nairobi-central/books-and-games/uno-wild-card-game-iiVLU1GYxE6aLStqMiom9rxW.html",
@@ -241,5 +247,5 @@
       "notes": "Thin evidence; included because it is the only other modern game named in Kenyan press coverage of home games."
     }
   ],
-  "openQuestions": "Only three modern games could be defended. Catan, Codenames, Dixit, Exploding Kittens and Kenyan-made games (Kumiliki, Kenya at 50) turn up at Nairobi board game cafes and meetups, but nothing shows how widely they are played, so they are left out rather than padded. No national survey of game play exists for Kenya; the GeoPoll Gaming in Africa reports cover video games and the Ipsos and GeoPoll Kenya surveys cover betting. The Kenya Times profile of draughts grandmaster Crispin Odhiambo was blocked (403) and The Standard's draughts pieces are paywalled after the opening, so the size of the Kenya Draughts Association is unknown. The WESPA Kenya profile (800+ rated players) returned 404 on fetch; its figure comes from the search excerpt. The order of draughts and chess is a judgment call: chess has the numbers, draughts has the streets. Kadi could be argued as either `kadi` or a crazy-eights family slug if one is added later."
+  "openQuestions": "Second pass (30 November 2026) still found only three defensible modern games. A search for UNO in Kenya turned up nothing beyond The Star's 2023 home-games piece and Jiji classified listings (UNO, UNO Stacko, Phase 10). Afar's note on the Bao Box cafe in Nairobi names Monopoly and Settlers of Catan on its shelves, which shows a hobby scene but not mass play, so Catan stays out. The web search budget ran out partway through this pass, so Kenyan searches for Jenga, Catan, Kumiliki, and ludo were not run; a follow-up should try nation.africa, the-star.co.ke, and standardmedia.co.ke for those names. UNO and ludo remain low: no new Kenyan source was found for either. Codenames, Dixit, Exploding Kittens and Kenyan-made games (Kumiliki, Kenya at 50) turn up at Nairobi board game cafes and meetups, but nothing shows how widely they are played, so they are left out rather than padded. No national survey of game play exists for Kenya; the GeoPoll Gaming in Africa reports cover video games and the Ipsos and GeoPoll Kenya surveys cover betting. The Kenya Times profile of draughts grandmaster Crispin Odhiambo was blocked (403) and The Standard's draughts pieces are paywalled after the opening, so the size of the Kenya Draughts Association is unknown. The WESPA Kenya profile (800+ rated players) and the WESPA Kenya ranking page both returned 404 on recheck; the 800+ figure still comes only from the search excerpt, now backed by Scrabble Kenya's own site (12 or more national competitions a year). The SAGE encyclopedia line on checkers versus chess could not be read on recheck and was dropped from the evidence. The order of draughts and chess is a judgment call: chess has the numbers, draughts has the streets. Kadi could be argued as either `kadi` or a crazy-eights family slug if one is added later."
 }
