@@ -33,11 +33,13 @@ const lists = [
 ];
 
 const sure = { high: 'Strong evidence', medium: 'Good evidence', low: 'Thin evidence' } as const;
-const topTrad = country.traditional[0]?.name;
-const topModern = country.modern[0]?.name;
+const short = (s?: string) => s?.replace(/\s*\(.*?\)\s*/g, ' ').trim();
+const topTrad = short(country.traditional[0]?.name);
+const topModern = short(country.modern[0]?.name);
 const words = ['no', 'one', 'two', 'three', 'four', 'five'];
 const count = (n: number) => words[n] ?? String(n);
-const description = `The most popular board and card games in ${country.name}: ${count(country.traditional.length)} traditional${topTrad ? `, led by ${topTrad}` : ''}, and ${count(country.modern.length)} modern${topModern ? `, led by ${topModern}` : ''}. Ranked with sources.`;
+const full = `The most popular board and card games in ${country.name}: ${count(country.traditional.length)} traditional${topTrad ? `, led by ${topTrad}` : ''}, and ${count(country.modern.length)} modern${topModern ? `, led by ${topModern}` : ''}. Ranked with sources.`;
+const description = full.length <= 160 ? full : `The most popular board and card games in ${country.name}, traditional${topTrad ? ` (led by ${topTrad})` : ''} and modern, ranked with sources.`;
 
 const url = `${SITE.url}/world/${country.slug}/`;
 const structuredData = {
