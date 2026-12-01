@@ -23,6 +23,10 @@
     "href": "/articles/how-to-play-backgammon/",
     "label": "How to play backgammon"
   },
+  "baloot": {
+    "href": "/articles/how-to-play-baloot/",
+    "label": "How to play Baloot"
+  },
   "bang": {
     "href": "/articles/how-to-play-bang/",
     "label": "How to play Bang!"
@@ -96,6 +100,10 @@
     "href": "/academy/carcassonne/how-to-play-carcassonne/",
     "label": "Start the Carcassonne course"
   },
+  "carrera-de-mente": {
+    "href": "/articles/how-to-play-carrera-de-mente/",
+    "label": "How to play Carrera de Mente"
+  },
   "carrom": {
     "href": "/articles/how-to-play-carrom/",
     "label": "How to play Carrom"
@@ -111,6 +119,10 @@
   "chess": {
     "href": "/academy/chess/how-to-set-up-a-chess-board/",
     "label": "Start the chess course"
+  },
+  "chinchon": {
+    "href": "/articles/how-to-play-chinchon/",
+    "label": "How to play Chinchón"
   },
   "clue": {
     "href": "/articles/clue-rules/",
@@ -189,6 +201,14 @@
     "href": "/articles/how-to-play-durak/",
     "label": "How to play Durak"
   },
+  "escoba": {
+    "href": "/articles/how-to-play-escoba/",
+    "label": "How to play Escoba de 15"
+  },
+  "estanciero": {
+    "href": "/articles/how-to-play-estanciero/",
+    "label": "How to play Estanciero"
+  },
   "estimation": {
     "href": "/articles/how-to-play-estimation/",
     "label": "How to play Estimation"
@@ -259,6 +279,10 @@
     "href": "/articles/how-to-play-imaginarium/",
     "label": "How to play Imaginarium"
   },
+  "jackaroo": {
+    "href": "/articles/how-to-play-jackaroo/",
+    "label": "How to play Jackaroo"
+  },
   "janggi": {
     "href": "/articles/how-to-play-janggi/",
     "label": "How to play Janggi"
@@ -270,6 +294,10 @@
   "kadi": {
     "href": "/articles/how-to-play-kadi/",
     "label": "How to play Kadi"
+  },
+  "klaverjassen": {
+    "href": "/articles/how-to-play-klaverjassen/",
+    "label": "How to play Klaverjassen"
   },
   "kumiliki": {
     "href": "/articles/how-to-play-kumiliki/",
@@ -373,6 +401,10 @@
     "href": "/articles/how-to-play-poker/",
     "label": "How to play Poker"
   },
+  "preferans": {
+    "href": "/articles/how-to-play-preferans/",
+    "label": "How to play Preferans"
+  },
   "president": {
     "href": "/articles/how-to-play-president/",
     "label": "How to play Slave"
@@ -389,9 +421,17 @@
     "href": "/articles/how-to-play-rummy/",
     "label": "How to play Rummy"
   },
+  "saidina": {
+    "href": "/articles/how-to-play-saidina/",
+    "label": "How to play Saidina"
+  },
   "sanguosha": {
     "href": "/articles/how-to-play-sanguosha/",
     "label": "How to play Sanguosha"
+  },
+  "saudi-deal": {
+    "href": "/articles/how-to-play-saudi-deal/",
+    "label": "How to play Saudi Deal"
   },
   "scarabeo": {
     "href": "/articles/how-to-play-scarabeo/",

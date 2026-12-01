@@ -10440,7 +10440,9 @@
     },
     "baloot": {
       "slug": "baloot",
-      "name": "Baloot"
+      "name": "Baloot",
+      "href": "/articles/how-to-play-baloot/",
+      "linkLabel": "How to play Baloot"
     },
     "bang": {
       "slug": "bang",
@@ -10552,7 +10554,9 @@
     },
     "carrera-de-mente": {
       "slug": "carrera-de-mente",
-      "name": "Carrera de Mente"
+      "name": "Carrera de Mente",
+      "href": "/articles/how-to-play-carrera-de-mente/",
+      "linkLabel": "How to play Carrera de Mente"
     },
     "carrom": {
       "slug": "carrom",
@@ -10580,7 +10584,9 @@
     },
     "chinchon": {
       "slug": "chinchon",
-      "name": "Chinchón"
+      "name": "Chinchón",
+      "href": "/articles/how-to-play-chinchon/",
+      "linkLabel": "How to play Chinchón"
     },
     "clue": {
       "slug": "clue",
@@ -10692,11 +10698,15 @@
     },
     "escoba": {
       "slug": "escoba",
-      "name": "Escoba de 15"
+      "name": "Escoba de 15",
+      "href": "/articles/how-to-play-escoba/",
+      "linkLabel": "How to play Escoba de 15"
     },
     "estanciero": {
       "slug": "estanciero",
-      "name": "Estanciero"
+      "name": "Estanciero",
+      "href": "/articles/how-to-play-estanciero/",
+      "linkLabel": "How to play Estanciero"
     },
     "estimation": {
       "slug": "estimation",
@@ -10796,7 +10806,9 @@
     },
     "jackaroo": {
       "slug": "jackaroo",
-      "name": "Jackaroo"
+      "name": "Jackaroo",
+      "href": "/articles/how-to-play-jackaroo/",
+      "linkLabel": "How to play Jackaroo"
     },
     "janggi": {
       "slug": "janggi",
@@ -10818,7 +10830,9 @@
     },
     "klaverjassen": {
       "slug": "klaverjassen",
-      "name": "Klaverjassen"
+      "name": "Klaverjassen",
+      "href": "/articles/how-to-play-klaverjassen/",
+      "linkLabel": "How to play Klaverjassen"
     },
     "kumiliki": {
       "slug": "kumiliki",
@@ -10966,7 +10980,9 @@
     },
     "preferans": {
       "slug": "preferans",
-      "name": "Preferans"
+      "name": "Preferans",
+      "href": "/articles/how-to-play-preferans/",
+      "linkLabel": "How to play Preferans"
     },
     "president": {
       "slug": "president",
@@ -10994,7 +11010,9 @@
     },
     "saidina": {
       "slug": "saidina",
-      "name": "Saidina"
+      "name": "Saidina",
+      "href": "/articles/how-to-play-saidina/",
+      "linkLabel": "How to play Saidina"
     },
     "sanguosha": {
       "slug": "sanguosha",
@@ -11004,7 +11022,9 @@
     },
     "saudi-deal": {
       "slug": "saudi-deal",
-      "name": "Saudi Deal"
+      "name": "Saudi Deal",
+      "href": "/articles/how-to-play-saudi-deal/",
+      "linkLabel": "How to play Saudi Deal"
     },
     "scarabeo": {
       "slug": "scarabeo",
