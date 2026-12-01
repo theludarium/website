@@ -8,6 +8,8 @@ draft: false
 ---
 Most psychological safety team activities try to build trust by talking about trust. That works slowly, if at all. A game table builds it differently: it puts everyone in a situation where mistakes are cheap, visible, and shared, and lets the group discover that nothing bad happens when someone gets it wrong. One hour of that teaches more than a workshop on vulnerability.
 
+**The quick answer:** A game table builds psychological safety faster than a workshop, because mistakes are cheap, visible, and shared. Cooperative and clue-giving games like Just One, Hanabi, and The Crew work best. Managers should play, be wrong early, and skip the lecture afterward.
+
 This piece is for HR leads and managers who have the concept and want a practical way to grow it. It explains why games work, which ones work best, and how to run them without turning play into a program.
 
 ## What is psychological safety, in plain terms?

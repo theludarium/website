@@ -8,6 +8,8 @@ draft: false
 ---
 Leadership assessment games work because a cooperative board game creates a small, honest version of a crisis. In [Pandemic](https://www.amazon.com/dp/B00A2HD40E?tag=cubecommonw0a-20), four people share one goal, limited time, and incomplete information. Someone has to propose a plan. Someone has to disagree. Someone has to notice the thing everyone missed. Within forty-five minutes, you will have seen each of those moments, and you will know who did what.
 
+**The quick answer:** Play a cooperative game like Pandemic and watch behavior, not volume. Look for who frames the problem, assigns roles, updates when the plan breaks, makes space for quiet players, and owns the loss. One game is a small sample, so read it fairly and treat it as a lens, not a verdict.
+
 This is a guide for managers and HR leads who want a better read on emerging leaders than a performance review provides. It is not a replacement for proper assessment. It is a lens that most organizations never think to use.
 
 ## Why Pandemic, and not a competitive game?

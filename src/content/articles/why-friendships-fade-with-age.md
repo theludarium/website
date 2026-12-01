@@ -8,6 +8,8 @@ draft: false
 ---
 Friendships fade with age for reasons that have almost nothing to do with how much people like each other. They fade because the structures that held them up are removed one at a time, and because adults rarely replace those structures on purpose. The good news is that the fix is not heroic. It is a single habit, kept for years.
 
+**The quick answer:** Friendships fade with age because adult life removes proximity, repeated unplanned contact, and settings where people relax. The fix is one standing weekly commitment with the same small group, built around something to do. A weekly game night fits that well.
+
 This article explains the mechanics of the fade, what the research says about why it matters, and why a standing game night is the most reliable version of the habit that reverses it.
 
 ## Why do friendships fade as we get older?

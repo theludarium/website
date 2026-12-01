@@ -8,6 +8,8 @@ draft: false
 ---
 When people talk about the Blue Zones, they talk about beans, olive oil, and walking up hills. They rarely mention that in Sardinia, the old men meet in the plaza every afternoon to play cards. Blue Zones social connection is the part of the longevity story that gets the least attention and may matter the most, and it often takes the form of a game.
 
+**The quick answer:** Social connection may be the part of Blue Zones longevity that matters most, and games are often how it happens. Sardinian men meet to play cards every afternoon, and Okinawans keep a lifelong friend group called a moai. The shared thread is ritual with the same people, which a standing weekly game night can copy.
+
 This article looks at what the Blue Zones research says about social ritual, why games show up in it so often, and what someone in Indianapolis or anywhere else could borrow from it. It is not a diet plan. It is an argument for a standing card game.
 
 ## What are the Blue Zones, and what did the research find?

@@ -8,6 +8,8 @@ draft: false
 ---
 If you have ever written off board games as something for kids or for people with too much free time, this article is for you. The link between board games and loneliness is not a cute idea. It is a practical answer to one of the most serious public-health problems in the country. A weekly game night costs less than a gym membership, needs no special skill, and gives you the one thing the research keeps pointing to: regular, in-person time with the same people.
 
+**The quick answer:** Board games ease loneliness by giving you what it lacks: regular, in-person time with the same people. A game table supplies repetition, low stakes, and a shared focus. Start small by inviting two people, and pick games like Codenames, Just One, or The Crew that never knock anyone out.
+
 Here is the case, made plainly.
 
 ## How bad is the loneliness problem, really?

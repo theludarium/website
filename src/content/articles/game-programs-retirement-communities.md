@@ -8,6 +8,8 @@ draft: false
 ---
 Game programs are the most common retirement community activities on any calendar and, in our experience, the most unevenly run. One community has a Tuesday euchre table that has met for eleven years and would riot if cancelled. The one down the road has "Game Time, 2:00, Activity Room" and three people who wander in for the cookies. The games are the same. The program is not.
 
+**The quick answer:** Game programs last when they run the same game at the same time every week. Let a resident own the group, keep a visible standings sheet, and have regulars invite newcomers in person. Choose games residents already know, such as euchre or Rummikub, and fix the room for light, sound, and large print.
+
 This article is for activity directors, life enrichment staff, volunteers, and family members who want to understand what separates the first room from the second. It draws on what residents, staff, and volunteers describe, and on the research on why this matters.
 
 ## Why do game programs matter in senior living?

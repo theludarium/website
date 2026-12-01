@@ -8,6 +8,8 @@ draft: false
 ---
 The best convention tips for introverts are not about being braver. They are about pacing. A gaming convention is a four-day marathon of noise, strangers, and decisions, and the people who enjoy it most are not the loudest ones. They are the ones who know when to step out, where the quiet rooms are, and how to let the game do the talking.
 
+**The quick answer:** Plan around pacing, not bravery. Alternate spending and charging, build in a quiet hour every day, and meet people through ticketed events and looking-for-players flags instead of small talk. The tables are easier than the crowds, so let the game carry the conversation.
+
 This plan was written for Gen Con, which is the hardest case, and works at any of the smaller shows too. If you have ever left a convention early and told yourself you were just tired, this is for you.
 
 ## Why are conventions hard for introverts in particular?

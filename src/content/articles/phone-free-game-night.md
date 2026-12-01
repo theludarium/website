@@ -8,6 +8,8 @@ draft: false
 ---
 A phone-free game night is the single easiest upgrade you can make to any table. You need a basket, a rule, and about a week of mild discomfort. After that, the games get sharper, the conversation gets deeper, and people start to look forward to the one evening when nobody is half somewhere else. This article covers how to introduce the phone basket, why it works, and what you will notice once it does.
 
+**The quick answer:** Put phones in a basket by the door when people arrive and leave them there until the night ends. Frame it as an experiment, not a lecture, and let anyone with a real need get up and check. Games run faster and the conversation gets better.
+
 ## Why do phones wreck a game night?
 
 Everyone knows the feeling. It is your turn in [Wingspan](https://www.amazon.com/dp/B07YQ641NQ?tag=cubecommonw0a-20), and the person to your left is scrolling. You say their name twice. They look up, blink, ask what happened, and the table has to replay the last two minutes.

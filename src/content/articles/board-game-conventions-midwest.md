@@ -8,6 +8,8 @@ draft: false
 ---
 The best board game conventions in the Midwest are mostly not Gen Con. Gen Con is the biggest, and it is ours, but it is also the loudest, the most expensive, and the hardest to get a hotel for. Within a day's drive of Indianapolis there are a dozen shows that cost less, book easier, and give you more hours at a table per dollar.
 
+**The quick answer:** Origins Game Fair in Columbus is the best Midwest pick after Gen Con. For the most board gaming hours per dollar, try Geekway to the West, Buckeye Game Fest, or Gamehole Con. CincyCon is closest to Indianapolis. Check exact days on each site before you book.
+
 This guide covers eleven of them. Every convention below was confirmed on its own website, with the dates and venue as posted in October 2026. Dates shift year to year, so treat the month as reliable and check the exact days before you book.
 
 ## Why go to a smaller convention at all?

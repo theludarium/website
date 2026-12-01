@@ -9,6 +9,8 @@ draft: false
 
 The box tells you what's inside a game. It rarely tells you what an evening with it will feel like. That gap is why we built [The Ludarium Card Catalogue](/card-catalogue/): a library-style system that files every game by its form and describes it by six dimensions of feel.
 
+**The quick answer:** The Ludarium files every game on one of ten shelves by what you do when you play. Then it describes the game on six dimensions of feel: theme, chance, interaction, learning, tempo, and Table Talk. Each has three levels, so you can tell how an evening will feel.
+
 You know the moment. Four friends, one shelf, twenty minutes of debate. Someone suggests the game with the best ratings. An hour later, one person is quietly miserable, two are lost in the rules, and nobody laughed.
 
 The problem isn't the people or the games. It's the language. "Strategy," "family" and "card game" describe what's in the box. They say nothing about whether the table will be loud or silent, whether you'll fight each other or work together, or whether a new player will be lost for an hour.

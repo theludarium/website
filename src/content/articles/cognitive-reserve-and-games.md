@@ -8,6 +8,8 @@ draft: false
 ---
 Cognitive reserve is the brain's ability to keep working well despite damage or aging, and it is the idea behind nearly every claim that puzzles, games, and learning protect your mind. The concept is real and well studied. What people do with it is often a stretch. This article explains where the idea came from, what the research on games shows, and where the honest line sits between "associated with" and "proven to help."
 
+**The quick answer:** Board games are associated with better thinking and memory in later life in several long studies, but nobody has shown they build cognitive reserve. Part of the effect may simply be social contact. A weekly, in-person game with changing challenges is a reasonable habit, not a promise.
+
 If you or someone you love has concerns about memory or thinking, talk to a doctor. This is background reading, not advice.
 
 ## What is cognitive reserve, and where did the idea come from?

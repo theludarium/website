@@ -10,6 +10,8 @@ Ask anyone about the benefits of playing board games with friends and they will 
 
 Call it the memory dividend. You pay in Thursday nights. It pays out in the stories that hold a group of people together long after the games are back on the shelf.
 
+**The quick answer:** Playing board games with friends builds shared stories that last for years. Game moments are tense, surprising, witnessed by everyone, and retold often, which helps memory. Play weekly with the same people and keep phones off the table, and you will collect more of them.
+
 ## Why do game night memories last longer than other memories?
 
 Most of an adult week is forgettable by design. Meetings blend. Dinners blend. Even vacations compress into a few images. A game night, done right, produces moments that resist that compression, and there are a few reasons why.

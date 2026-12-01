@@ -8,6 +8,8 @@ draft: false
 ---
 Togethering is a word we use at the Ludarium for something that doesn't have a good name: people coming together, usually in person, to share life. Not networking, not an event, not a meeting with an agenda. Just the repeated act of being in a room with people you know, doing something together, over years. The tabletop game is the medium we use to start it and guide it. But the game is not the thing. The togethering is.
 
+**The quick answer:** Togethering is the practice of regularly coming together in person with the same people to share life, usually around an activity. Research on social connection and lifespan supports treating it like sleep or movement. A game is the easiest way in, because it gives the gathering something to do.
+
 This article makes the case that togethering belongs on the same list as sleep, movement, and diet, and that the longevity research supports putting it there. It also explains why we think a game is the easiest way into it for most adults.
 
 ## What is togethering, and why does it need a word?

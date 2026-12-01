@@ -8,6 +8,8 @@ draft: false
 ---
 Lifelong play is the idea that play is something you keep doing on purpose, across your whole life, the way you keep sleeping and eating, rather than something children do and adults grow out of. Most adults have absorbed the opposite assumption without ever examining it. Play was for before. Now there is work, and family, and later, maybe, rest.
 
+**The quick answer:** Lifelong play means treating play as a practice, not a phase. Pick a standing time, keep a format that scales down in busy weeks, let the games change with your life, and keep an open chair. The research is mostly correlational but points toward better mood, thinking, and connection.
+
 This article argues the assumption is wrong, that the research on adult play and aging supports treating it as a practice, and that the practical difference between a phase and a practice comes down to a few habits anyone can build.
 
 ## Why do most adults stop playing?

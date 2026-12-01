@@ -8,6 +8,8 @@ draft: false
 ---
 A game lounge membership is a monthly or annual fee that gives you unlimited access to a venue's tables, library, and events, the way a gym membership gives you access to the weights. Instead of paying a cover each night, you pay for belonging. This article explains how the model works, what a membership typically includes, and why it is better for both the player and the place than the cover charge most board game cafes rely on.
 
+**The quick answer:** A game lounge membership is a monthly fee for unlimited table time, library access, reservations, and member events, instead of paying a cover each night. It beats a cover charge once you visit a little more than weekly. It also gives the lounge steady income, so it can serve regulars well.
+
 ## What does a game lounge membership usually include?
 
 Memberships vary by venue, but the core bundle looks similar wherever the model has taken hold.

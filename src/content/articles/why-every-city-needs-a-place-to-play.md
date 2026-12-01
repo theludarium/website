@@ -8,6 +8,8 @@ draft: false
 ---
 The benefits of board game cafes are usually described as entertainment: a fun night out, a good first date, something to do that is not a bar. Those are real. But the stronger case is civic. A city with a place to play has a piece of social infrastructure that most cities have been losing for fifty years, and the cost of that loss shows up in loneliness data, in public health, and in how little neighbors know one another. This article makes that case.
 
+**The quick answer:** Board game cafes give a city a third place, the kind of spot most cities have been losing. They welcome people bars leave out, help with loneliness, keep weeknight storefronts lit, and support a local game ecosystem. The health research is about social connection, not cafes themselves.
+
 ## What does a city lose when it has nowhere to play?
 
 Sociologist Ray Oldenburg called them third places: the cafe, the pub, the barbershop, the diner, the spots that are neither home nor work where people gather without an appointment and are known by name. He argued in [*The Great Good Place*](https://www.pps.org/article/roldenburg) that they are the heart of a community's social vitality, and that without them life shrinks to a home-to-work-and-back shuttle.

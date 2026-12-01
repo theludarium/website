@@ -8,6 +8,8 @@ draft: false
 ---
 Social activities after losing a spouse are hard to start for a reason nobody says out loud: most of them were built for two. The dinner party, the couples' trip, the Sunday visit. When one person is gone, the invitations keep coming for a while, then quietly stop, and the person left behind is expected to rebuild a social life from scratch at the worst possible time.
 
+**The quick answer:** A standing game group is one of the gentlest social activities after losing a spouse. It needs no invitation, gives you something to do besides talk, and welcomes one person. Look at libraries, senior centers, and places of worship, give it three visits, and see a doctor if grief is not easing.
+
 This article is about one specific kind of activity that is easier than most, a standing game with the same people, and about how to find one without forcing anything. It is written gently and without a timeline, because grief does not keep one.
 
 ## Why is it so hard to be social after losing a spouse?

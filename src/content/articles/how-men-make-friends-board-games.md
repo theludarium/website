@@ -8,6 +8,8 @@ draft: false
 ---
 If you are searching for how to make friends as an adult man, you are not alone, and the problem is not you. Most men do not build friendships by sitting across from someone and talking. They build them by doing something next to someone, repeatedly, until the talking happens on its own. A game table is one of the best places to do that, and this article explains why and how.
 
+**The quick answer:** Men tend to bond side by side, not face to face, so a game table is an easy on-ramp to friendship. Invite two people to a specific game on a specific night, keep it light, and set the next date before anyone leaves. Repetition over many hours turns acquaintances into friends.
+
 ## Why is it so hard for men to make friends after 30?
 
 The numbers are stark. The [Survey Center on American Life](https://www.americansurveycenter.org/commentary/american-men-suffer-a-friendship-recession/) found that the share of men reporting no close friends rose from 3 percent in 1990 to 15 percent in 2021. Men were also far less likely than women to say they had received emotional support from a friend in the past week: [21 percent of men versus 41 percent of women](https://www.americansurveycenter.org/research/the-state-of-american-friendship-change-challenges-and-loss/).

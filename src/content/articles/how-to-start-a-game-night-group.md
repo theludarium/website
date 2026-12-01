@@ -8,6 +8,8 @@ draft: false
 ---
 If you want to know how to start a board game group, the answer is less about games and more about calendars. Pick a night. Make it the same night every time. Play whatever shows up. Groups that last are not built on a great first session. They are built on the twentieth ordinary one.
 
+**The quick answer:** To start a board game group that lasts, pick one fixed night and hold it every week. Play even if only two people show, skip RSVPs, and end on time. Favor frequency over intensity, with short games that teach fast. Grow slowly by invitation.
+
 That sounds too simple to be the whole answer. It nearly is. Most game nights die for one reason: nobody knows when the next one is. The host waits until everyone is free, which is never, and six weeks later the group is a memory. The fix is a standing night, and the rest of this article is about how to run one.
 
 ## Why do most game nights fade out after three sessions?

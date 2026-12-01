@@ -8,6 +8,8 @@ draft: false
 ---
 The board game lounge business has a model problem. For forty years, the place you went to play games was the hobby shop, and the hobby shop made its money selling boxes. The tables in the back were a cost. Coworking, which arrived around the same time as the modern board game boom, made the opposite bet: the room is the product, and people will pay monthly to belong to it. This article looks at what coworking understood, where game stores went wrong, and what a lounge built on the better model looks like.
 
+**The quick answer:** A board game lounge should copy coworking, not the hobby shop. Game stores earn money selling boxes and give the room away. Coworking sold the room through monthly membership. A lounge built that way charges for belonging, designs for regulars, and keeps revenue steady enough to invest in the space.
+
 ## How does the traditional game store make money?
 
 A friendly local game store is a retailer. Revenue comes from selling board games, Magic: The Gathering product, miniatures, paint, and dice. Play space exists to drive sales: you come for Friday Night Magic, you buy a booster box.

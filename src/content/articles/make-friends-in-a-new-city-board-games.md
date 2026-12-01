@@ -8,6 +8,8 @@ draft: false
 ---
 If you are trying to figure out how to make friends in a new city, the fastest route runs through a table with a board on it. Find the nearest game store or open game night, show up on the same night three weeks in a row, and say yes to whatever is being taught. Within a month you will know a dozen names. Within three, a few of them will be friends.
 
+**The quick answer:** Find a local game store or open game night and show up on the same night three weeks in a row. Say yes to whatever is being taught. Then follow the 90-day plan: be a reliable face, learn names, meet outside the group, and host your own table.
+
 That is a strong claim. Here is why it holds up better than the usual advice about joining a gym or saying yes to things.
 
 ## Why is making friends in a new city so hard as an adult?

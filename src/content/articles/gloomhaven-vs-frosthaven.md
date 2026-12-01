@@ -9,7 +9,9 @@ draft: false
 ---
 [Gloomhaven](https://www.amazon.com/dp/B01LZXVN4P?tag=cubecommonw0a-20) vs Frosthaven is a comparison between two of the biggest boxes in the hobby, and anyone asking it should add a third name: [Jaws of the Lion](https://www.amazon.com/dp/B088QSDB7S?tag=cubecommonw0a-20). All three are Isaac Childres' tactical campaign games, published by Cephalofair, with the same core system of card-driven combat and a story that unfolds over dozens of sessions. They differ in size, price, difficulty, and how kindly they treat a new player.
 
-The short answer is that almost everyone should start with Jaws of the Lion. The rest of this article explains why, when the bigger boxes are the right call, and what you are committing to with each.
+**The quick answer:** Start with Jaws of the Lion. It teaches the rules as you play, sets up fast, and has a 25-scenario campaign a group can finish. Buy Gloomhaven or Frosthaven second, once your group has finished a campaign and wants a longer story.
+
+The rest of this article explains why almost everyone should start there, when the bigger boxes are the right call, and what you are committing to with each.
 
 ## How does the Gloomhaven system work?
 

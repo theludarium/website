@@ -8,6 +8,8 @@ draft: false
 ---
 Social fitness is a simple idea with an uncomfortable implication. Relationships, like muscles, weaken when you stop using them, and most adults have been skipping the workout for years. The term comes from Robert Waldinger and Marc Schulz, the director and associate director of the Harvard Study of Adult Development, who used it to describe what more than 85 years of data kept showing: the people who aged best were the ones who kept actively tending their relationships, not the ones who happened to have good ones at 30.
 
+**The quick answer:** Social fitness means actively tending your relationships, the way you train a muscle. A weekly game night is one of the best routines for it, because it gives you the same people, a fixed time, repeated contact, and something to do together.
+
 This article explains what social fitness means, what the research suggests about why it matters, and why a weekly game night is one of the best training programs available. It is not a replacement for a therapist or a doctor. It is a way of thinking about friendship that makes it easier to keep.
 
 ## What is social fitness, and where does the idea come from?

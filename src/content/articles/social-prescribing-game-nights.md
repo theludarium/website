@@ -8,6 +8,8 @@ draft: false
 ---
 In parts of the United Kingdom, a patient who visits a general practitioner feeling low, isolated, or stuck can leave with a referral not to a specialist but to a gardening club, a walking group, or a weekly board game session at the library. The practice is called social prescribing, and it has gone from a fringe idea to a formal part of the National Health Service in about a decade. The United States is starting to catch up.
 
+**The quick answer:** Social prescribing is when a doctor or health professional refers a patient to a community activity, such as a walking group, choir, or game club, instead of only a medicine. Game groups are easy to join alone and give newcomers something to do. The evidence is promising but not settled.
+
 This article explains what social prescribing is, what the evidence suggests about it, and why game nights keep showing up on the list of things doctors recommend. It is not medical advice. If you are struggling, see a doctor; the whole point of social prescribing is that a doctor is in the loop.
 
 ## What is social prescribing?

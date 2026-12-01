@@ -8,6 +8,8 @@ draft: false
 ---
 Most new hire onboarding activities fail at the one thing that predicts whether someone stays: helping them know people. The welcome lunch is awkward. The buddy program depends on the buddy. The all-hands introduction lasts eleven seconds. A game night, done right, gives a new hire an hour of real conversation with a dozen colleagues before the end of week one.
 
+**The quick answer:** Yes. Run a game night near the end of the first week, with tenured colleagues outnumbering new hires, tables of four to six, and rotation between games. Pick easy, talkative games like Just One, Wavelength, and Codenames. Skip heavy strategy and anything with elimination.
+
 This is a guide for HR leads and hiring managers who want to add a game night to onboarding, with enough structure that it works for the shy hire as well as the outgoing one.
 
 ## Why does a game night work for onboarding?

@@ -8,6 +8,8 @@ draft: false
 ---
 The benefits of tabletop RPGs are easy to miss from the outside, because from the outside it looks like six adults in a dining room arguing about an imaginary door. From the inside, it is three hours of full attention, shared decision-making, and the kind of laughter that only happens when people have stopped protecting themselves.
 
+**The quick answer:** Tabletop RPGs give adults hours of shared attention, decisions made with friends, and a reason to meet every week. The table is a low-stakes place to practice listening, speaking up, and seeing other views. Research on social skills is promising but small. The firmest benefit is steady time with friends.
+
 This article is for the person who is curious but a little embarrassed, and for the partner or friend of a player who wants to know why the Thursday game is non-negotiable. The short answer is that pretend is not the opposite of serious. It is one of the oldest ways people have of practicing being people.
 
 ## Why does playing pretend feel embarrassing for adults?

@@ -8,6 +8,8 @@ draft: false
 ---
 A board game cafe library is the shelf customers see first and the thing owners get wrong most often. The instinct is to own everything. The reality is that a few hundred well-chosen games, each one teachable in five minutes by every person on staff, will outperform a wall of three thousand every night of the week. This article is about how to build that shelf, what belongs on it, and how to keep it from quietly falling apart.
 
+**The quick answer:** Build a board game cafe library of a few hundred curated games, not thousands. Pick games for the jobs your room needs filled, and choose ones staff can teach in five minutes. Keep pieces from vanishing with a component card in every box, a check at every return, and spare copies of the top titles.
+
 ## Why is a bigger board game library not better?
 
 Three reasons, and they compound.

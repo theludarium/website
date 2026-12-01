@@ -8,6 +8,8 @@ draft: false
 ---
 Every Gen Con survival guide tells you to drink water. This one tells you why Saturday afternoon is when people fall apart, and how to arrange Thursday and Friday so you do not. Gen Con is four days, [more than 74,000 people](https://boardgamewire.com/index.php/2026/08/05/gen-con-tops-74000-attendees-as-record-breaking-show-preps-for-much-needed-venue-hotel-expansion/), two connected buildings the size of several city blocks, and a downtown that runs on convention time. Your schedule is a plan. Your body is the constraint. This guide is about the constraint.
 
+**The quick answer:** Wear broken-in shoes, eat off-peak, carry snacks, and aim for six hours of sleep. Work the Exhibit Hall in three passes: look Thursday, demo Friday or Saturday, buy Sunday. Take an early night and keep Saturday afternoon open, because that is when most people crash.
+
 The logistics below reflect the 2026 show (July 30 to August 2) at the Indiana Convention Center and Lucas Oil Stadium; the next show is [August 5 to 8, 2027](https://www.gencon.com/). Hours and policies can change year to year.
 
 ## How much walking is Gen Con, really?

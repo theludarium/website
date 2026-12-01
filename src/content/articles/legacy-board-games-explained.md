@@ -8,6 +8,8 @@ draft: false
 ---
 Legacy board games are games you permanently alter as you play. You tear up cards. You put stickers on the board. You open sealed boxes when the rules tell you to. After a dozen sessions, your copy is unlike anyone else's, and you cannot play it again from the start.
 
+**The quick answer:** A legacy board game is one you change for good as you play, by tearing up cards, adding stickers, and opening sealed boxes. A campaign runs about ten to twenty sessions. Pandemic Legacy: Season 1 is the standard first pick. The real cost is getting the same group together every time.
+
 That idea offends some people and thrills others. This article explains how legacy games work, why designers took the risk, which ones are worth your group's time, and what it takes to finish one.
 
 ## What is a legacy board game?

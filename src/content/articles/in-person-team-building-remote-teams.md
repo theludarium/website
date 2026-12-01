@@ -8,6 +8,8 @@ draft: false
 ---
 In-person team building for remote teams has a constraint no office team faces: you get one day, maybe two, and then everyone flies home to a grid of video tiles. Whatever happens in that room has to last six or twelve months. That changes what the day is for. The goal is not a productive meeting. The goal is that the next Slack message from a colleague lands as a message from a person you know.
 
+**The quick answer:** Spend the day rebuilding what video calls cannot: faces to names, a shared memory, and a reason to reach out. Keep the morning for real work, then use a long mixed-table lunch and short games like Just One, Wavelength, and Codenames. One strong shared activity beats two diluted ones.
+
 This guide is for managers and people leads planning a distributed team's gathering. It covers what to prioritize, what to cut, and how to structure the hours so they stick.
 
 ## What does a remote team actually need from a day together?

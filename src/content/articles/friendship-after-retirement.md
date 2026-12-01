@@ -8,6 +8,8 @@ draft: false
 ---
 For a lot of men, the last day of work is also the last day of their social life, and they don't find out for about a year. Friendship after retirement is not a topic most people plan for. They plan the finances, maybe the travel. They do not plan for the fact that the twelve people they spoke to every day are about to disappear at once, and that nothing will replace them unless they build it.
 
+**The quick answer:** Many men lose friends after retirement because work was the shared activity holding those friendships together. A standing weekly game with two or three people rebuilds that structure. It gives the same people, a shared task, and built-in table talk, with no one having to ask for a heart to heart.
+
 This article is about why the cliff exists, what the research suggests it does to health, and how a standing game with a few other men is one of the most reliable ways to climb back up. It is not medical advice. It is a description of a pattern and a practical answer to it.
 
 ## Why do men lose friends after retirement?

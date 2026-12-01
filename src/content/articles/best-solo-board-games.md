@@ -8,6 +8,8 @@ draft: false
 ---
 Solo board games have gone from an afterthought to a design priority. Most new strategy games now ship with a solo mode, and a growing number are built for one player first. This guide covers the best of them, sorted by how much time you have, and it takes on the question underneath the search: whether playing alone is a retreat from people or a way back toward them.
 
+**The quick answer:** The best solo game depends on your time. Try Friday or Onirim for 15 to 20 minutes, Cascadia or Wingspan for 30 to 45, and Spirit Island or Mage Knight for a full evening. Use solo play between game nights, not instead of them.
+
 The short answer is that it depends on how you use it. A solo game at the kitchen table is a different thing from a solo game that replaces every invitation. The games below are good either way. The last section is about keeping them on the right side of that line.
 
 ## Why play a board game alone at all?

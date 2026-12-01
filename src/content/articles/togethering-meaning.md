@@ -9,6 +9,8 @@ draft: false
 ---
 The togethering meaning we use is this: people coming together, usually in person, to share life. The tabletop game is the medium that gets everyone to the table and gives the time a shape. The time together is the point. We put the word on everything The Ludarium makes, and people ask about it often enough that it deserves its own explanation, including why none of the existing words would do.
 
+**The quick answer:** Togethering means people coming together, usually in person, to share life. The game is the medium that gets everyone to the table and gives the time a shape. The people are the point. We needed a new word because socializing, networking, and community each carry the wrong weight.
+
 ## What does togethering mean?
 
 Togethering is a noun. It names the thing that happens when a few people sit down in the same room, on purpose, for a few hours, and come out knowing each other better than when they went in.

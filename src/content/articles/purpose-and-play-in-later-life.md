@@ -8,6 +8,8 @@ draft: false
 ---
 Purpose in retirement is usually discussed as a problem to solve with a project: a second career, a nonprofit board, a book. Those work for some people. For many, they replace one kind of obligation with another and miss what was actually lost. What most people lose at retirement is not a mission. It is a place to be expected, people who notice when they are gone, and a role that is theirs.
 
+**The quick answer:** Play can supply purpose in retirement because it gives back what work provided: a schedule, people who expect you, a role, and something to look forward to. Join one standing weekly group and take a job in it, like keeping score or teaching newcomers.
+
 This article makes the case that play, done as a practice with the same people, supplies those things, and that the research on purpose and aging supports taking it seriously. It is not an argument against the second career. It is an argument that the Tuesday table counts too.
 
 ## What does "purpose" actually mean in the research?

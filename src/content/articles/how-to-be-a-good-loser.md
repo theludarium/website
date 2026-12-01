@@ -8,6 +8,8 @@ draft: false
 ---
 Learning how to be a good loser at games comes down to one habit: separate the result from the relationship. You lost the game. You did not lose the people at the table. Say "good game" and mean it, ask what the winner saw that you missed, and be the first to reach for the box to reset. Everything else follows from that.
 
+**The quick answer:** Be a good loser by separating the result from the relationship. Name the winner, ask one real question, play to the end at full effort, and keep your hands busy. Caring about winning is fine. Just keep the sting off the people around you.
+
 It sounds small. It is not. A board game is one of the few places an adult loses in public, in front of friends, several times a week if they play often. That makes the table a training ground for a skill most of us never practice anywhere else.
 
 ## Why is losing at a board game so hard?

@@ -8,6 +8,8 @@ draft: false
 ---
 A workplace game club is the cheapest culture program most companies never run. It costs a shelf of short games and one hour a week. It needs no budget approval beyond a few hundred dollars and no facilitator beyond whoever is willing to send the first calendar invite. And it does what expensive programs struggle to do: it gets people from different teams talking to each other, on purpose, every week.
 
+**The quick answer:** To run a workplace game club, book one lunch hour a week, stock five to eight short games, and send a recurring optional invite. Teach in under five minutes, end on time, and invite people one by one. Someone reliable has to show up every week.
+
 This guide is for HR leads, office managers, and the employee who wants to start one. It covers the format, the games, the pitfalls, and how to keep a club alive after the first month.
 
 ## Why a lunch hour, and not after work?

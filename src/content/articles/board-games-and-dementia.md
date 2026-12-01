@@ -8,6 +8,8 @@ draft: false
 ---
 The short answer is no, nothing has been shown to prevent dementia, and board games are no exception. The longer and more interesting answer is that the research on board games and dementia keeps pointing the same direction: people who play games regularly through middle and later life tend to show slower cognitive decline than people who don't. That is an association, not a cure. But it is a consistent one, and it is worth understanding.
 
+**The quick answer:** Play anyway, for the right reason. A regular game with friends is a sensible habit, and part of any benefit may come from the company at the table. Just do not count on it to prevent dementia.
+
 This article walks through what the main studies found, why researchers are careful about how they phrase it, and what a reasonable person might do with the information. If you or someone you love has concerns about memory or thinking, talk to a doctor. This is background reading, not advice.
 
 ## What have the big studies found about board games and dementia?

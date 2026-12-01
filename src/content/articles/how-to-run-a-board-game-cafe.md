@@ -8,6 +8,8 @@ draft: false
 ---
 Learning how to run a board game cafe mostly means learning what not to do, and the owners who have lasted tend to repeat the same handful of lessons. This article collects twelve of them, drawn from the common experience of people who have opened cafes, kept them open, and in some cases closed them. None of this is a business plan. It is the stuff that does not show up in one.
 
+**The quick answer:** To run a board game cafe well, treat it as a hospitality business first. Hire for warmth, make the teach your product, keep a curated library of about 300 games, and fill weeknights with regulars. Open small, because owners who closed most often say their lease was too big.
+
 ## Lesson 1: You are a hospitality business, not a game business
 
 The games get you in the door. Hospitality keeps the lights on. Owners who come from the hobby often spend their first year curating the perfect library and their second year realizing that the dishwasher, the point-of-sale system, and the Friday night staffing schedule are the real job.

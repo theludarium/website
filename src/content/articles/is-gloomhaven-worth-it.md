@@ -9,7 +9,9 @@ draft: false
 ---
 Is Gloomhaven worth it? For most busy adults, the answer is: the smaller version is, and the big one usually is not. Gloomhaven is a brilliant game that asks for a hundred-plus hours and a group that shows up every time. [Jaws of the Lion](https://www.amazon.com/dp/B088QSDB7S?tag=cubecommonw0a-20) gives you most of the experience in a quarter of the box and a fraction of the commitment.
 
-That is the short answer. The rest of this article explains how Gloomhaven works, what it costs in time and money, who it fits, and how to decide without buying a twenty-pound box first.
+**The quick answer:** For most busy adults, Jaws of the Lion is worth it and the full Gloomhaven usually is not. Gloomhaven asks for a hundred-plus hours and a group that shows up every time. Jaws of the Lion uses the same system in a smaller box. Buy the big one after you finish it.
+
+The rest of this article explains how Gloomhaven works, what it costs in time and money, who it fits, and how to decide without buying a twenty-pound box first.
 
 ## What is Gloomhaven, in plain terms?
 
