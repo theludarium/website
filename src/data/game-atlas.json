@@ -6494,34 +6494,6 @@
         },
         {
           "rank": 2,
-          "slug": "pok-deng",
-          "name": "Pok deng",
-          "localName": "ป๊อกเด้ง",
-          "why": "A fast Thai banking game with a standard deck that is widely played among friends and family, and the one traditional card game named in reporting on Thailand's national survey of card play.",
-          "confidence": "medium",
-          "evidence": [
-            {
-              "url": "https://www.pagat.com/national/thailand.html",
-              "title": "Card games in Thailand",
-              "publisher": "Pagat",
-              "supports": "Lists pok deng among the card games played in Thailand: a banking game where \"the best hands are 8 (Pok Pad) or 9 (Pok Gao) in two cards.\""
-            },
-            {
-              "url": "https://www.pptvhd36.com/news/%E0%B8%AA%E0%B8%B1%E0%B8%87%E0%B8%84%E0%B8%A1/176883",
-              "title": "ปี 64 ไทยมีนักพนันหน้าใหม่ เกือบ 8 แสนคน บ่อนออนไลน์โตเป็นประวัติการณ์",
-              "publisher": "PPTV HD36",
-              "supports": "Reporting the Center for Gambling Studies 2021 survey, names \"บาคาร่า/ป๊อกเด้ง\" (baccarat and pok deng) as the most played games in the online card category."
-            },
-            {
-              "url": "https://www.brandbuffet.in.th/?p=127390",
-              "title": "คนไทยครึ่งประเทศเล่นพนัน มีทั้ง 'นักพนันฟันน้ำนม' เริ่มเล่นตั้งแต่ 7 ขวบ จนถึงวัยเก๋า (17 October 2019)",
-              "publisher": "Brand Buffet",
-              "supports": "Card play (\"เล่นไพ่\") had about 4.4 million players in 2019 in a survey of 44,050 Thais aged 15 and over; the survey does not split card play by game."
-            }
-          ]
-        },
-        {
-          "rank": 3,
           "slug": "dummy",
           "name": "Dummy (Thai rummy)",
           "localName": "ดัมมี่",
@@ -6543,7 +6515,7 @@
           ]
         },
         {
-          "rank": 4,
+          "rank": 3,
           "slug": "checkers",
           "name": "Mak-hot (Thai checkers)",
           "localName": "หมากฮอส",
@@ -6565,7 +6537,7 @@
           ]
         },
         {
-          "rank": 5,
+          "rank": 4,
           "slug": "president",
           "name": "Slave (President)",
           "localName": "ไพ่สลาฟ",
@@ -8153,10 +8125,6 @@
     "pisti": {
       "slug": "pisti",
       "name": "Pishti"
-    },
-    "pok-deng": {
-      "slug": "pok-deng",
-      "name": "Pok deng"
     },
     "pokemon-tcg": {
       "slug": "pokemon-tcg",

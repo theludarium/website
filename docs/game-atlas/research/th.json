@@ -12,66 +12,96 @@
       "kind": "board",
       "why": "The chess of Thailand, known by millions and played far more than international chess; it was a medal sport when Thailand hosted the 2025 SEA Games.",
       "evidence": [
-        { "url": "https://static.chessvariants.org/oriental.dir/thai.html", "title": "Makruk: Thai Chess", "publisher": "The Chess Variant Pages", "supports": "Cites Pritchard's estimate that about two million Thais at least know the rules of makruk, and says the game is much more common than chess in Thailand and Cambodia." },
-        { "url": "https://en.wikipedia.org/wiki/Thailand_at_the_2025_SEA_Games", "title": "Thailand at the 2025 SEA Games", "publisher": "Wikipedia", "supports": "Lists a Thai gold medal in \"Makruk Blitz Men's Triples\" on 10 December, in the chess program of the Games Thailand hosted." },
-        { "url": "https://en.wikipedia.org/wiki/Thai_traditional_games", "title": "Thai traditional games", "publisher": "Wikipedia", "supports": "Describes makruk as \"a popular pastime among locals\" that \"has gained popularity both domestically and internationally.\"" }
+        {
+          "url": "https://static.chessvariants.org/oriental.dir/thai.html",
+          "title": "Makruk: Thai Chess",
+          "publisher": "The Chess Variant Pages",
+          "supports": "Cites Pritchard's estimate that about two million Thais at least know the rules of makruk, and says the game is much more common than chess in Thailand and Cambodia."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Thailand_at_the_2025_SEA_Games",
+          "title": "Thailand at the 2025 SEA Games",
+          "publisher": "Wikipedia",
+          "supports": "Lists a Thai gold medal in \"Makruk Blitz Men's Triples\" on 10 December, in the chess program of the Games Thailand hosted."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Thai_traditional_games",
+          "title": "Thai traditional games",
+          "publisher": "Wikipedia",
+          "supports": "Describes makruk as \"a popular pastime among locals\" that \"has gained popularity both domestically and internationally.\""
+        }
       ],
       "confidence": "medium",
       "notes": "The two million figure is an old estimate repeated across chess variant sources, not a survey. Separate slug from chess because makruk is its own game."
     },
     {
       "rank": 2,
-      "name": "Pok deng",
-      "localName": "ป๊อกเด้ง",
-      "slug": "pok-deng",
-      "kind": "card",
-      "why": "A fast Thai banking game with a standard deck that is widely played among friends and family, and the one traditional card game named in reporting on Thailand's national survey of card play.",
-      "evidence": [
-        { "url": "https://www.pagat.com/national/thailand.html", "title": "Card games in Thailand", "publisher": "Pagat", "supports": "Lists pok deng among the card games played in Thailand: a banking game where \"the best hands are 8 (Pok Pad) or 9 (Pok Gao) in two cards.\"" },
-        { "url": "https://www.pptvhd36.com/news/%E0%B8%AA%E0%B8%B1%E0%B8%87%E0%B8%84%E0%B8%A1/176883", "title": "ปี 64 ไทยมีนักพนันหน้าใหม่ เกือบ 8 แสนคน บ่อนออนไลน์โตเป็นประวัติการณ์", "publisher": "PPTV HD36", "supports": "Reporting the Center for Gambling Studies 2021 survey, names \"บาคาร่า/ป๊อกเด้ง\" (baccarat and pok deng) as the most played games in the online card category." },
-        { "url": "https://www.brandbuffet.in.th/?p=127390", "title": "คนไทยครึ่งประเทศเล่นพนัน มีทั้ง 'นักพนันฟันน้ำนม' เริ่มเล่นตั้งแต่ 7 ขวบ จนถึงวัยเก๋า (17 October 2019)", "publisher": "Brand Buffet", "supports": "Card play (\"เล่นไพ่\") had about 4.4 million players in 2019 in a survey of 44,050 Thais aged 15 and over; the survey does not split card play by game." }
-      ],
-      "confidence": "medium",
-      "notes": "No source counts pok deng players on their own. Ranked above dummy because it is the card game named in national survey reporting. Written about here as a game played at home among friends."
-    },
-    {
-      "rank": 3,
       "name": "Dummy (Thai rummy)",
       "localName": "ดัมมี่",
       "slug": "dummy",
       "kind": "card",
       "why": "Thailand's own rummy game, built more on reading the table than on luck, and a fixture of Thai card nights and card apps.",
       "evidence": [
-        { "url": "https://www.pagat.com/national/thailand.html", "title": "Card games in Thailand", "publisher": "Pagat", "supports": "Describes dummy as a rummy game related to 500 Rum, with \"high values for the 2 of clubs and queen of spades, which are known as spetro.\"" },
-        { "url": "https://apps.apple.com/mx/app/%E0%B8%94-%E0%B8%A1%E0%B8%A1-%E0%B8%97-%E0%B8%A2-%E0%B9%84%E0%B8%9E-%E0%B9%81%E0%B8%84%E0%B8%87-%E0%B8%A3%E0%B8%A7%E0%B8%A1%E0%B9%80%E0%B8%81%E0%B8%A1%E0%B9%84%E0%B8%9E-%E0%B9%84%E0%B8%97%E0%B8%A2/id892454570", "title": "Dummy Thailand app listing", "publisher": "Apple App Store (developer description)", "supports": "The developer describes dummy as a card game that is popular with most Thais (\"ได้รับความนิยมจากคนไทยโดยมาก\")." }
+        {
+          "url": "https://www.pagat.com/national/thailand.html",
+          "title": "Card games in Thailand",
+          "publisher": "Pagat",
+          "supports": "Describes dummy as a rummy game related to 500 Rum, with \"high values for the 2 of clubs and queen of spades, which are known as spetro.\""
+        },
+        {
+          "url": "https://apps.apple.com/mx/app/%E0%B8%94-%E0%B8%A1%E0%B8%A1-%E0%B8%97-%E0%B8%A2-%E0%B9%84%E0%B8%9E-%E0%B9%81%E0%B8%84%E0%B8%87-%E0%B8%A3%E0%B8%A7%E0%B8%A1%E0%B9%80%E0%B8%81%E0%B8%A1%E0%B9%84%E0%B8%9E-%E0%B9%84%E0%B8%97%E0%B8%A2/id892454570",
+          "title": "Dummy Thailand app listing",
+          "publisher": "Apple App Store (developer description)",
+          "supports": "The developer describes dummy as a card game that is popular with most Thais (\"ได้รับความนิยมจากคนไทยโดยมาก\")."
+        }
       ],
       "confidence": "low",
       "notes": "Evidence is a rules reference plus a developer's own claim. Kept a separate slug from rummy because it is a distinct national variant."
     },
     {
-      "rank": 4,
+      "rank": 3,
       "name": "Mak-hot (Thai checkers)",
       "localName": "หมากฮอส",
       "slug": "checkers",
       "kind": "board",
       "why": "Thailand's draughts game, played by children and elders alike and often described as the country's second board game after makruk.",
       "evidence": [
-        { "url": "https://th.wikipedia.org/wiki/%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%81%E0%B8%AE%E0%B8%AD%E0%B8%AA", "title": "หมากฮอส", "publisher": "Wikipedia (Thai)", "supports": "Says Thai mak-hot has spread across the whole country, \"ไม่ว่าจะเป็นเด็กเยาวชน จนกระทั่งผู้สูงอายุก็ตาม\" (from youth to the elderly), especially in the northeast, and is spreading through schools." },
-        { "url": "https://en.wikipedia.org/wiki/Thai_traditional_games", "title": "Thai traditional games", "publisher": "Wikipedia", "supports": "Lists makhos as the Thai version of checkers on an 8x8 board." }
+        {
+          "url": "https://th.wikipedia.org/wiki/%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%81%E0%B8%AE%E0%B8%AD%E0%B8%AA",
+          "title": "หมากฮอส",
+          "publisher": "Wikipedia (Thai)",
+          "supports": "Says Thai mak-hot has spread across the whole country, \"ไม่ว่าจะเป็นเด็กเยาวชน จนกระทั่งผู้สูงอายุก็ตาม\" (from youth to the elderly), especially in the northeast, and is spreading through schools."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Thai_traditional_games",
+          "title": "Thai traditional games",
+          "publisher": "Wikipedia",
+          "supports": "Lists makhos as the Thai version of checkers on an 8x8 board."
+        }
       ],
       "confidence": "low",
       "notes": "Uses the shared checkers slug; mak-hot is the Thai draughts variant with eight pieces a side. The Thai Wikipedia passage is tagged as needing citations."
     },
     {
-      "rank": 5,
+      "rank": 4,
       "name": "Slave (President)",
       "localName": "ไพ่สลาฟ",
       "slug": "president",
       "kind": "card",
       "why": "A climbing card game where finishing order sets who is king and who is slave next hand; a common game among Thai students and friends.",
       "evidence": [
-        { "url": "https://www.pagat.com/national/thailand.html", "title": "Card games in Thailand", "publisher": "Pagat", "supports": "Lists Slave as a Thai climbing game similar to President, where \"single cards can be beaten by pairs of any rank, pairs by triplets and triplets by quads.\"" },
-        { "url": "https://apps.apple.com/app/id6747152182", "title": "ไพ่สลาฟ - King Slave", "publisher": "Apple App Store (developer description)", "supports": "Describes the Thai rules: 52 cards, 13 each, the first player out becomes king, then queen, commoner, and slave last." }
+        {
+          "url": "https://www.pagat.com/national/thailand.html",
+          "title": "Card games in Thailand",
+          "publisher": "Pagat",
+          "supports": "Lists Slave as a Thai climbing game similar to President, where \"single cards can be beaten by pairs of any rank, pairs by triplets and triplets by quads.\""
+        },
+        {
+          "url": "https://apps.apple.com/app/id6747152182",
+          "title": "ไพ่สลาฟ - King Slave",
+          "publisher": "Apple App Store (developer description)",
+          "supports": "Describes the Thai rules: 52 cards, 13 each, the first player out becomes king, then queen, commoner, and slave last."
+        }
       ],
       "confidence": "low",
       "notes": "Best judgment. Kang (ไพ่แคง) is a close alternative for this spot; no independent source ranks either."
@@ -86,8 +116,18 @@
       "kind": "board",
       "why": "Promoted like a sport in Thai schools, with clubs in most schools and the world's largest Scrabble tournament held in Bangkok every year.",
       "evidence": [
-        { "url": "https://en.wikipedia.org/wiki/Brand%27s_Crossword_Game_King%27s_Cup", "title": "Brand's Crossword Game King's Cup", "publisher": "Wikipedia", "supports": "\"It is the largest Scrabble tournament in the world, in terms of the number of players, drawing as many as 8,000 players.\" Also: \"In Thailand, Scrabble is promoted like a sport and as a way to learn English.\"" },
-        { "url": "https://www.thestar.com.my/news/regional/2016/07/02/thais-master-scrabble-without-english", "title": "Thais master Scrabble without English", "publisher": "The Star (AFP)", "supports": "\"With some 6,000 players set to attend, the King's Cup is the globe's biggest Scrabble competition.\" A Thai Scrabble association founder says \"today nearly three-quarters of schools have Scrabble clubs.\"" }
+        {
+          "url": "https://en.wikipedia.org/wiki/Brand%27s_Crossword_Game_King%27s_Cup",
+          "title": "Brand's Crossword Game King's Cup",
+          "publisher": "Wikipedia",
+          "supports": "\"It is the largest Scrabble tournament in the world, in terms of the number of players, drawing as many as 8,000 players.\" Also: \"In Thailand, Scrabble is promoted like a sport and as a way to learn English.\""
+        },
+        {
+          "url": "https://www.thestar.com.my/news/regional/2016/07/02/thais-master-scrabble-without-english",
+          "title": "Thais master Scrabble without English",
+          "publisher": "The Star (AFP)",
+          "supports": "\"With some 6,000 players set to attend, the King's Cup is the globe's biggest Scrabble competition.\" A Thai Scrabble association founder says \"today nearly three-quarters of schools have Scrabble clubs.\""
+        }
       ],
       "confidence": "high",
       "notes": "In Thailand the game is usually called Crossword Game, and the King's Cup has been renamed the Bangkok International Crossword Game Championship."
@@ -100,7 +140,12 @@
       "kind": "card",
       "why": "The best known commercial card game in Thailand, sold widely and played by families and students.",
       "evidence": [
-        { "url": "https://www.pagat.com/national/thailand.html", "title": "Card games in Thailand", "publisher": "Pagat", "supports": "Names Uno and similar games first among the \"popular commercial and trading card games in Thailand.\"" }
+        {
+          "url": "https://www.pagat.com/national/thailand.html",
+          "title": "Card games in Thailand",
+          "publisher": "Pagat",
+          "supports": "Names Uno and similar games first among the \"popular commercial and trading card games in Thailand.\""
+        }
       ],
       "confidence": "low",
       "notes": "Only one source; no Thai sales data found."
@@ -113,7 +158,12 @@
       "kind": "board",
       "why": "Known in Thailand as the millionaire game, it is the standard example of a family board game in Thai market coverage.",
       "evidence": [
-        { "url": "https://marketeeronline.co/archives/373799", "title": "ตลาดบอร์ดเกมยิ่งเล่นยิ่งเติบโตสนุก", "publisher": "Marketeer Online", "supports": "Uses \"เกมเศรษฐี\" as the example of a family game in the Thai board game market (2 September 2024)." }
+        {
+          "url": "https://marketeeronline.co/archives/373799",
+          "title": "ตลาดบอร์ดเกมยิ่งเล่นยิ่งเติบโตสนุก",
+          "publisher": "Marketeer Online",
+          "supports": "Uses \"เกมเศรษฐี\" as the example of a family game in the Thai board game market (2 September 2024)."
+        }
       ],
       "confidence": "low",
       "notes": "เกมเศรษฐี is used in Thailand both for licensed Monopoly and for local look-alike sets; no sales figures found."
@@ -126,8 +176,18 @@
       "kind": "card",
       "why": "Released in an official Thai edition, with national leagues and a permanent Pokémon Center opening in Bangkok in 2026.",
       "evidence": [
-        { "url": "https://www.bangkokbiznews.com/biz2u/254061", "title": "กลุ่มทรู เผยโฉม “การ์ดเกมโปเกมอนเวอร์ชั่นภาษาไทย”", "publisher": "Bangkok Biznews", "supports": "True Group, the exclusive Pokémon licensee in Thailand, launched \"การ์ดเกมโปเกมอน\" in a Thai language version for the first time, with a launch tournament at Thailand E-Sports Arena." },
-        { "url": "https://bulbapedia.bulbagarden.net/wiki/2025%E2%80%9326_Thailand_Master_Ball_League", "title": "2025-26 Thailand Master Ball League", "publisher": "Bulbapedia", "supports": "Describes the third Thailand Master Ball League, with tournaments in both Pokémon Champions and the Pokémon Trading Card Game." }
+        {
+          "url": "https://www.bangkokbiznews.com/biz2u/254061",
+          "title": "กลุ่มทรู เผยโฉม “การ์ดเกมโปเกมอนเวอร์ชั่นภาษาไทย”",
+          "publisher": "Bangkok Biznews",
+          "supports": "True Group, the exclusive Pokémon licensee in Thailand, launched \"การ์ดเกมโปเกมอน\" in a Thai language version for the first time, with a launch tournament at Thailand E-Sports Arena."
+        },
+        {
+          "url": "https://bulbapedia.bulbagarden.net/wiki/2025%E2%80%9326_Thailand_Master_Ball_League",
+          "title": "2025-26 Thailand Master Ball League",
+          "publisher": "Bulbapedia",
+          "supports": "Describes the third Thailand Master Ball League, with tournaments in both Pokémon Champions and the Pokémon Trading Card Game."
+        }
       ],
       "confidence": "medium",
       "notes": "A 2021 Thairath interview (https://www.thairath.co.th/news/local/2038637) estimated no more than 500,000 trading card players in all of Thailand (\"ไม่เกิน 5 แสนคน\") and named Buddyfight and Vanguard as that company's best sellers then; Pokémon has grown since the Thai edition."
@@ -140,12 +200,22 @@
       "kind": "board",
       "why": "A crossword-style number game used across Thai schools, with year-round provincial, regional, and national championships.",
       "evidence": [
-        { "url": "https://www.thaipr.net/?p=3386863", "title": "EduPLOYS ส่งเกมต่อเลขคำนวณคณิตศาสตร์ 'ครอสเวิร์ดเกม' เกมต่อศัพท์ภาษาอังกฤษ-ไทย", "publisher": "ThaiPR.NET", "supports": "EduPLOYS runs the \"ครอสเวิร์ดเกม เอแม็ท คำคม และซูโดกุ ชิงแชมป์ประเทศไทย\" championships \"ตลอดทั้งปี\" (all year) at provincial, regional, and national levels (21 September 2023)." },
-        { "url": "https://www.thaipr.net/?p=3453777", "title": "EduPLOYS ร่วมกับ ม.ศรีปทุม และสมาคมเกมกระดานฯ ยกระดับการแข่งขัน เอแม็ท, คำคมและครอสเวิร์ดเกม", "publisher": "ThaiPR.NET", "supports": "A national A-Math, Kham Khom, and Crossword Game championship offers six university scholarships worth over 1.2 million baht (15 March 2024)." }
+        {
+          "url": "https://www.thaipr.net/?p=3386863",
+          "title": "EduPLOYS ส่งเกมต่อเลขคำนวณคณิตศาสตร์ 'ครอสเวิร์ดเกม' เกมต่อศัพท์ภาษาอังกฤษ-ไทย",
+          "publisher": "ThaiPR.NET",
+          "supports": "EduPLOYS runs the \"ครอสเวิร์ดเกม เอแม็ท คำคม และซูโดกุ ชิงแชมป์ประเทศไทย\" championships \"ตลอดทั้งปี\" (all year) at provincial, regional, and national levels (21 September 2023)."
+        },
+        {
+          "url": "https://www.thaipr.net/?p=3453777",
+          "title": "EduPLOYS ร่วมกับ ม.ศรีปทุม และสมาคมเกมกระดานฯ ยกระดับการแข่งขัน เอแม็ท, คำคมและครอสเวิร์ดเกม",
+          "publisher": "ThaiPR.NET",
+          "supports": "A national A-Math, Kham Khom, and Crossword Game championship offers six university scholarships worth over 1.2 million baht (15 March 2024)."
+        }
       ],
       "confidence": "low",
       "notes": "Both sources are press releases from the game's publisher. Counted as modern because it is a published, owned game. Werewolf and Exploding Kittens were also named as Thai party game favorites by Marketeer but with no player data."
     }
   ],
-  "openQuestions": "No national survey splits Thai card play by game, so the order of pok deng, dummy, slave, and kang is judgment. No Thai sales data was found for UNO, Monopoly, or Jenga. The size of the Thai Pokémon TCG player base today is unknown."
+  "openQuestions": "No national survey splits Thai card play by game, so the order of pok deng, dummy, slave, and kang is judgment. No Thai sales data was found for UNO, Monopoly, or Jenga. The size of the Thai Pokémon TCG player base today is unknown. Pok deng was removed on 2026-11-30: it is played against a banker, which the rulebook excludes as a house game, so the traditional list stands at four until a fifth game is sourced."
 }
