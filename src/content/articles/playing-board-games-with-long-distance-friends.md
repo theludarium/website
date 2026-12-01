@@ -54,7 +54,7 @@ Not every game works remotely. The ones that do tend to share a profile: limited
 - **Codenames**: the online version is free and the game is all talking anyway.
 - **Wavelength**: opinions and arguments translate perfectly.
 - **[Just One](https://www.amazon.com/dp/B07GJ7NDZQ?tag=cubecommonw0a-20)**: everyone writes a clue on paper and holds it to the camera.
-- **[Decrypto](https://www.amazon.com/dp/B07BB4ND6J?tag=cubecommonw0a-20)**: a team word game that works with each team on its own call.
+- **Decrypto**: a team word game that works with each team on its own call.
 
 **Best for turn-based over days:**
 - Anything on BGA with a turn-based option. A game of Carcassonne that takes a week, one move at breakfast, is a strange and pleasant way to stay in touch.

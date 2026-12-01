@@ -173,7 +173,7 @@ If your group likes JinxO, these hit a similar spot:
 | [Just One](https://www.amazon.com/dp/B07GJ7NDZQ?tag=cubecommonw0a-20)  | 3 to 7 | The mirror image: a cooperative clue game where matching clues cancel out. Spiel des Jahres 2019. |
 | [Codenames](https://www.amazon.com/dp/B014Q1XX9S?tag=cubecommonw0a-20)  | 2 to 8+ | Team word association with one clue-giver per side. Spiel des Jahres 2016. |
 | [Wavelength](https://www.amazon.com/dp/B07T446163?tag=cubecommonw0a-20)  | 2 to 12 | Guess where a clue lands on a spectrum. Same "how does my friend think?" joy. |
-| [Decrypto](https://www.amazon.com/dp/B07BB4ND6J?tag=cubecommonw0a-20)  | 3 to 8 | Team clue-giving with an interception twist, for groups who want more bite. |
+| Decrypto  | 3 to 8 | Team clue-giving with an interception twist, for groups who want more bite. |
 
 Codenames has its own course: start with [how to play Codenames](/academy/codenames/how-to-play-codenames/). For how Codenames and Decrypto differ, read [Codenames vs Decrypto](/articles/codenames-vs-decrypto/). And if your group cannot decide what to play, [Game Night Madness](/game-night-madness/) runs a quick bracket vote from everyone's phones.
 

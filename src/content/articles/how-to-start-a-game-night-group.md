@@ -53,7 +53,7 @@ A small shelf covers most nights. Something like this:
 | 2 | [Patchwork](https://www.amazon.com/dp/B0FPXTLZ21?tag=cubecommonw0a-20), Jaipur, 7 Wonders Duel | 5 min |
 | 3 to 4 | [Azul](https://www.amazon.com/dp/B077MZ2MPW?tag=cubecommonw0a-20), [Wingspan](https://www.amazon.com/dp/B07YQ641NQ?tag=cubecommonw0a-20), The Crew, [Cascadia](https://www.amazon.com/dp/B093H8RGXX?tag=cubecommonw0a-20) | 5 to 15 min |
 | 5 to 6 | Codenames, [Wavelength](https://www.amazon.com/dp/B07T446163?tag=cubecommonw0a-20), [Just One](https://www.amazon.com/dp/B07GJ7NDZQ?tag=cubecommonw0a-20), Ticket to Ride | 5 min |
-| 7+ | Codenames, Wavelength, [Decrypto](https://www.amazon.com/dp/B07BB4ND6J?tag=cubecommonw0a-20), [Skull](https://www.amazon.com/dp/B08R2BPLSN?tag=cubecommonw0a-20) | 5 min |
+| 7+ | Codenames, Wavelength, Decrypto, [Skull](https://www.amazon.com/dp/B08R2BPLSN?tag=cubecommonw0a-20) | 5 min |
 
 Notice what is missing. No four-hour games. Nothing with a forty-minute rules teach. Those have a place, but not on the recurring night. Save the big boxes for a scheduled Saturday once the group has proven it exists.
 

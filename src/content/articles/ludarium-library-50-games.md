@@ -52,7 +52,7 @@ For eight or more, or for a group that came to be loud.
 | Game | Players | Time | Why it is here |
 |---|---|---|---|
 | [Monikers](https://www.amazon.com/dp/B00M07OQ1U?tag=cubecommonw0a-20) | 4 to 16 | 30 to 60 min | Celebrity with compounding jokes |
-| [Decrypto](https://www.amazon.com/dp/B07BB4ND6J?tag=cubecommonw0a-20) | 3 to 8 | 30 min | Codenames for people who want more |
+| Decrypto | 3 to 8 | 30 min | Codenames for people who want more |
 | [One Night Ultimate Werewolf](https://www.amazon.com/dp/B00HS7GG5G?tag=cubecommonw0a-20) | 3 to 10 | 10 min | Hidden roles, no moderator, no elimination |
 | [The Resistance: Avalon](https://www.amazon.com/dp/B009SAAV0C?tag=cubecommonw0a-20) | 5 to 10 | 30 min | Structured traitor hunting |
 | [Spyfall](https://www.amazon.com/dp/B00Y4TYRT8?tag=cubecommonw0a-20) | 3 to 8 | 10 min | Find the one who does not know where they are |

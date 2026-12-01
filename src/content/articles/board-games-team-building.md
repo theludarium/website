@@ -50,7 +50,7 @@ Not all of them. A game that takes forty minutes to teach or lets one person dom
 | [Wavelength](https://www.amazon.com/dp/B07T446163?tag=cubecommonw0a-20) | 4 to 12 | 30 min | Empathy, how well people model each other's thinking |
 | [Just One](https://www.amazon.com/dp/B07GJ7NDZQ?tag=cubecommonw0a-20) | 3 to 7 | 20 min | Collaboration without duplication, humility |
 | [Captain Sonar](https://www.amazon.com/dp/B0BM5CQ192?tag=cubecommonw0a-20) | 8 | 45 min | Real-time roles, information flow between functions |
-| [Decrypto](https://www.amazon.com/dp/B07BB4ND6J?tag=cubecommonw0a-20) | 4 to 8 | 30 min | Encoding and decoding, communication clarity |
+| Decrypto | 4 to 8 | 30 min | Encoding and decoding, communication clarity |
 | [Catan](https://www.amazon.com/dp/B0DYK1ZH2D?tag=cubecommonw0a-20) or [Ticket to Ride](https://www.amazon.com/dp/0975277324?tag=cubecommonw0a-20) | 3 to 5 per copy | 60 to 90 min | Negotiation, competing for scarce resources |
 
 A practical note on structure. Cooperative games first, competitive games second. Starting with a game where colleagues beat each other can set an edge. Starting with one where they lose together to the game sets the opposite. Shared failure is one of the fastest known routes to trust, and losing a game of Pandemic as a group gets a team there in about an hour.

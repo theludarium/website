@@ -35,7 +35,7 @@ These are openers. They work with mixed seniority and with people who have never
 3. **[Just One](https://www.amazon.com/dp/B07GJ7NDZQ?tag=cubecommonw0a-20)** (3 to 7). Everyone writes a one-word clue for the guesser; duplicate clues are thrown out. It quietly punishes the obvious answer and rewards thinking about what others will say.
 4. **[Telestrations](https://www.amazon.com/dp/B0F699VTB2?tag=cubecommonw0a-20)** (4 to 8). Telephone, but with drawings. It is impossible to be bad at this in a way that matters, and it produces the loudest laughs of any game on this list.
 5. **[So Clover!](https://www.amazon.com/dp/B0941TJHXX?tag=cubecommonw0a-20)** (3 to 6). Each player writes four clue words linking pairs of cards; the group then reconstructs the arrangement. Short, cooperative, and surprisingly thoughtful.
-6. **[Decrypto](https://www.amazon.com/dp/B07BB4ND6J?tag=cubecommonw0a-20)** (4 to 8). Teams pass coded messages while the other team tries to intercept. More cerebral than Codenames and good for engineering or analytics groups.
+6. **Decrypto** (4 to 8). Teams pass coded messages while the other team tries to intercept. More cerebral than Codenames and good for engineering or analytics groups.
 
 ## Which games build real cooperation?
 

@@ -41,7 +41,7 @@ Group size changes everything. Here is a plan for the three most common Friendsg
 
 | Group size | Opener | Main event | Closer |
 |---|---|---|---|
-| 6 people | Just One | [Sushi Go Party!](https://www.amazon.com/dp/B01CETNKE2?tag=cubecommonw0a-20) or [Decrypto](https://www.amazon.com/dp/B07BB4ND6J?tag=cubecommonw0a-20) | Skull |
+| 6 people | Just One | [Sushi Go Party!](https://www.amazon.com/dp/B01CETNKE2?tag=cubecommonw0a-20) or Decrypto | Skull |
 | 8 to 10 people | Herd Mentality | Codenames or Wavelength | Telestrations |
 | 10 to 12 people | Herd Mentality | Wavelength or [Monikers](https://www.amazon.com/dp/B00M07OQ1U?tag=cubecommonw0a-20) | Telestrations with the 12-player Party Pack |
 

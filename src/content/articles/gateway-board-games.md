@@ -49,7 +49,7 @@ Leads to: longer route games and anything with set collection. Many players move
 
 Two spymasters, two teams, one grid of words. The spymaster gives a one-word clue and a number. The team guesses. It plays with almost any count and it works with people who have had a drink.
 
-Leads to: [Decrypto](https://www.amazon.com/dp/B07BB4ND6J?tag=cubecommonw0a-20), [Wavelength](https://www.amazon.com/dp/B07T446163?tag=cubecommonw0a-20), and the whole world of party word games. It also makes people comfortable with the idea of game night itself.
+Leads to: Decrypto, [Wavelength](https://www.amazon.com/dp/B07T446163?tag=cubecommonw0a-20), and the whole world of party word games. It also makes people comfortable with the idea of game night itself.
 
 ### Azul
 

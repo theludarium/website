@@ -7,7 +7,7 @@ games: [codenames]
 tags: ["Codenames vs Decrypto", "best word party game", "Decrypto or Codenames", "team word games for adults", "Codenames alternatives", "word games for game night", "Comparisons"]
 draft: false
 ---
-[Codenames](https://www.amazon.com/dp/B014Q1XX9S?tag=cubecommonw0a-20) vs [Decrypto](https://www.amazon.com/dp/B07BB4ND6J?tag=cubecommonw0a-20) looks like a coin flip from the outside. Both are team word games. Both ask one person to give a clue that their teammates will understand and the other team will not. Both come in small boxes, teach fast, and are beloved by people who otherwise dislike party games.
+[Codenames](https://www.amazon.com/dp/B014Q1XX9S?tag=cubecommonw0a-20) vs Decrypto looks like a coin flip from the outside. Both are team word games. Both ask one person to give a clue that their teammates will understand and the other team will not. Both come in small boxes, teach fast, and are beloved by people who otherwise dislike party games.
 
 But they produce different rooms. Codenames is a party game that happens to be clever. Decrypto is a deduction game that happens to be played with words. The right one for you depends on whether you want a loose, loud table or a quiet, leaning-in one.
 

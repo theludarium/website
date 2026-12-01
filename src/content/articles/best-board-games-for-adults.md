@@ -65,7 +65,7 @@ The last point matters most. Adults want to feel smart. A game that lets a first
 | [Skull](https://www.amazon.com/dp/B08R2BPLSN?tag=cubecommonw0a-20) | 3 to 6 | 15 to 30 min | A night with drinks | Pure bluffing with four discs each |
 | [Cascadia](https://www.amazon.com/dp/B093H8RGXX?tag=cubecommonw0a-20) | 1 to 4 | 30 to 45 min | People who hate conflict | Calm tile placement, nature theme, no conflict |
 | [Patchwork](https://www.amazon.com/dp/B0FPXTLZ21?tag=cubecommonw0a-20) | 2 | 20 to 30 min | Couples | A two-player quilt puzzle with real tension |
-| [Decrypto](https://www.amazon.com/dp/B07BB4ND6J?tag=cubecommonw0a-20) | 3 to 8 | 30 min | Codenames fans | Codenames for people who want to think harder |
+| Decrypto | 3 to 8 | 30 min | Codenames fans | Codenames for people who want to think harder |
 
 Every game name in the table links to Amazon. Prices move a lot in November and December, so check the listing on the day you buy.
 
