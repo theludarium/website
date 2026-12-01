@@ -1,55 +1,52 @@
 # The Game Atlas: research status
 
-First pass ran 2026-11-30. The shared web search limit (200 per turn, across all researchers) ran out partway, so some files need a second pass with search.
+Live since 2026-11-30. Two research passes done; every pick has at least one source. Sorted by low-confidence picks, most first: these are the next to strengthen.
 
-| Country | State | Needs |
-| --- | --- | --- |
-| United States | done | well sourced (6 high) |
-| Canada | done | mostly medium; no pollster data found |
-| Mexico | thin | built without search; 9 low; check chess and poker |
-| Brazil | done | 6 medium, 4 low; UNO and Detetive likely top 5 but unsourced |
-| Colombia | missing | leads: parqués, Tío Rico, dominó (es.wikipedia) |
-| Spain | missing | traditional nearly sourced (mus, chess, parchís, chinchón, tute, brisca); modern nothing yet |
-| India | done | modern 4 and 5 (Scotland Yard, Othello) weak; rummy and teen patti data predates the 2025 ban |
-| Pakistan | thin | modern has 1 (Scrabble); try UNO, Business sets, Jenga, Cluedo |
-| Bangladesh | thin | modern has 4; 5 low |
-| Germany | done | 6 high; recheck the Kniffel 90 million figure before quoting |
-| Poland | thin | 6 low; modern leans on one Empik page |
-| Russia | thin | 6 low; look for VCIOM or FOM surveys |
-| United Kingdom | done | 5 high; poker (#5) rests on a gambling-company poll |
-| France | done | 4 high; UNO has no French figure |
-| Italy | thin | 5 low; no Italian searches; UNO unsourced |
-| Thailand | done | 6 low; card game order is judgment |
-| Australia | thin | 9 low; Flip 7 is a placeholder; needs Roy Morgan or Circana data |
-| Iran | thin | modern has 3; agent says ir.json changed after its last write, check it |
-| Japan | done | 8 high (Leisure White Paper 2026) |
-| China | thin | 7 low; UNO and Monopoly are placeholders |
-| South Korea | thin | 8 low; Da Vinci Code is a placeholder; try the national leisure survey |
-| Nigeria | done | modern list has 3; try for 5 |
-| Kenya | missing | full research |
-| South Africa | missing | full research |
-| Turkey | done | modern list has 4; 5 low-confidence picks to firm up |
-| Egypt | thin | modern has 3; most picks low; Arabic searches |
-| Ethiopia | thin | never searched; traditional has 4, modern none |
-| Indonesia | done | 6 low picks to firm up |
-| Philippines | thin | modern has 3; confirm the 2008 chess survey source |
-| Vietnam | thin | researched without search; modern has 3 |
-| Iran (note) | to fix | Mench now uses the ludo slug but sits in Iran's modern list; move it to traditional or replace it |
+| Country | Traditional | Modern | High | Medium | Low |
+| --- | --- | --- | --- | --- | --- |
+| South Korea | 5 | 5 | 3 | 0 | 7 |
+| Indonesia | 5 | 5 | 0 | 4 | 6 |
+| Thailand | 4 | 5 | 1 | 2 | 6 |
+| Philippines | 5 | 5 | 1 | 4 | 5 |
+| Turkey | 5 | 5 | 1 | 4 | 5 |
+| Australia | 5 | 5 | 2 | 4 | 4 |
+| Bangladesh | 5 | 5 | 1 | 5 | 4 |
+| Brazil | 5 | 5 | 0 | 6 | 4 |
+| Colombia | 4 | 5 | 0 | 5 | 4 |
+| Egypt | 5 | 5 | 0 | 6 | 4 |
+| Iran | 5 | 5 | 0 | 6 | 4 |
+| South Africa | 5 | 5 | 1 | 5 | 4 |
+| Vietnam | 5 | 5 | 0 | 6 | 4 |
+| Canada | 5 | 5 | 0 | 7 | 3 |
+| Ethiopia | 5 | 0 | 0 | 2 | 3 |
+| Mexico | 5 | 5 | 1 | 6 | 3 |
+| Nigeria | 5 | 5 | 1 | 6 | 3 |
+| Pakistan | 5 | 5 | 2 | 5 | 3 |
+| Germany | 5 | 5 | 5 | 3 | 2 |
+| India | 5 | 5 | 3 | 5 | 2 |
+| Kenya | 5 | 3 | 2 | 4 | 2 |
+| Russia | 5 | 5 | 4 | 4 | 2 |
+| China | 5 | 5 | 4 | 5 | 1 |
+| France | 5 | 5 | 4 | 5 | 1 |
+| Italy | 5 | 5 | 5 | 4 | 1 |
+| Poland | 5 | 5 | 1 | 8 | 1 |
+| United Kingdom | 5 | 5 | 5 | 4 | 1 |
+| Japan | 5 | 5 | 7 | 3 | 0 |
+| Spain | 5 | 5 | 2 | 8 | 0 |
+| United States | 5 | 5 | 6 | 4 | 0 |
 
-Slug decisions (made 2026-11-30, logged in DECISIONS.md):
-- Mafia and Werewolf are one game, slug `mafia`.
-- Mensch ärgere Dich nicht counts as `ludo`; chińczyk too.
-- Parchís and parqués keep their own slugs (`parchis`, `parques`).
-- Each mancala game keeps its own slug (`ayo`, `gebeta`, `congklak`, `sungka`, `bao`).
-- Capsa banting is a note under `big-two`.
-- Bầu cua is a banker dice game, which the rulebook excludes as a house game: replace it in the Vietnam second pass.
+## Short lists
 
-## Article follow-ups
+- Colombia and Thailand traditional: 4 each, after removing banker games (veintiuna, pok deng).
+- Kenya modern: 3. Ethiopia modern: none. No source showed wider play; the pages say so.
 
-- First 40 intro articles fact-checked 2026-11-30 by four independent reviewers: about 25 small fixes, no invented games or origins found. Country counts removed from Monopoly, UNO, Scrabble, Ludo, and Carrom.
-- After the second research pass, recheck every article's "Where the world plays it" country list against the final data.
-- Colombia: veintiuna (21) is a banker game like blackjack, which the rulebook excludes, the same call as bầu cua. Replace it with the next best-supported traditional game.
-- UI: when a country's list is empty or short (Ethiopia has no modern games), the card and country page should say we have not found solid evidence yet, not 'No list yet.'
-- Da Vinci Code article cites a BoardGameFYI page built on BGG data: remove that source (no BGG data rule).
-- Scotland Yard: article says Mister X surfaces on move 24 but the game lasts 22 rounds; check the edition rules.
-- Ultraman cards: link label should be 'About Ultraman cards', not 'How to play'.
+## Rules settled
+
+- Banker games played against a dealer are excluded as house games: bầu cua, veintiuna, pok deng.
+- Mafia and Werewolf share `mafia`; Mensch ärgere Dich nicht and chińczyk count as `ludo`; parchís, parqués, and each mancala game keep their own slugs.
+- No BoardGameGeek data, no Amazon pages, no SEO listicles as primary evidence.
+
+## Next
+
+- Third research pass on the countries at the top of the table.
+- Next wave of countries: DR Congo, Tanzania, Myanmar, Sudan first (they were swapped out of the first 30).

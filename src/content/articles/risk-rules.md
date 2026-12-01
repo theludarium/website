@@ -143,6 +143,10 @@ If your group wants the conquest feel without the hours, our guide to [area cont
 
 Risk is also a great teaching game for thinking in probabilities and planning several turns ahead. If you are the person who always explains the rules, our [guide to teaching a board game](/articles/how-to-teach-a-board-game/) will help the first game go smoothly.
 
+## Where the world plays it
+
+Risk ranks among the most popular modern games on The Game Atlas in [Brazil](/world/brazil/), where its local edition is called War, in [Italy](/world/italy/), where it is RisiKo!, and in [Egypt](/world/egypt/). Explore every country on [The Game Atlas](/world/).
+
 ## FAQ
 
 ### How many armies do you start with in Risk?

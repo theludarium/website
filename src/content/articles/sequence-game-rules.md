@@ -116,6 +116,10 @@ Two-player games are more tactical than team games because you control every chi
 6. **Think about the shared chip.** In a two-sequence game, plan your first row so it can extend into a second one through a shared end chip.
 7. **Turn in dead cards early.** A dead card is a wasted slot in your hand. Swap it the first turn you can.
 
+## Where the world plays it
+
+Sequence ranks among the most popular modern games in [Pakistan](/world/pakistan/) on The Game Atlas, where it sold alongside ludo and carrom as a lockdown favorite in Karachi. Explore every country on [The Game Atlas](/world/).
+
 ## FAQ
 
 ### How many players can play Sequence?
