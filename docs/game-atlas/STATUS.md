@@ -50,3 +50,6 @@ Slug decisions (made 2026-11-30, logged in DECISIONS.md):
 - After the second research pass, recheck every article's "Where the world plays it" country list against the final data.
 - Colombia: veintiuna (21) is a banker game like blackjack, which the rulebook excludes, the same call as bầu cua. Replace it with the next best-supported traditional game.
 - UI: when a country's list is empty or short (Ethiopia has no modern games), the card and country page should say we have not found solid evidence yet, not 'No list yet.'
+- Da Vinci Code article cites a BoardGameFYI page built on BGG data: remove that source (no BGG data rule).
+- Scotland Yard: article says Mister X surfaces on move 24 but the game lasts 22 rounds; check the edition rules.
+- Ultraman cards: link label should be 'About Ultraman cards', not 'How to play'.

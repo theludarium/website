@@ -7726,19 +7726,27 @@
   "games": {
     "2ool-ameme": {
       "slug": "2ool-ameme",
-      "name": "2ool Ameme"
+      "name": "2ool Ameme",
+      "href": "/articles/how-to-play-2ool-ameme/",
+      "linkLabel": "How to play 2ool Ameme"
     },
     "30-seconds": {
       "slug": "30-seconds",
-      "name": "30 Seconds"
+      "name": "30 Seconds",
+      "href": "/articles/how-to-play-30-seconds/",
+      "linkLabel": "How to play 30 Seconds"
     },
     "a-math": {
       "slug": "a-math",
-      "name": "A-Math"
+      "name": "A-Math",
+      "href": "/articles/how-to-play-a-math/",
+      "linkLabel": "How to play A-Math"
     },
     "ayo": {
       "slug": "ayo",
-      "name": "Ayo"
+      "name": "Ayo",
+      "href": "/articles/how-to-play-ayo/",
+      "linkLabel": "How to play Ayo"
     },
     "backgammon": {
       "slug": "backgammon",
@@ -7748,23 +7756,33 @@
     },
     "bang": {
       "slug": "bang",
-      "name": "Bang!"
+      "name": "Bang!",
+      "href": "/articles/how-to-play-bang/",
+      "linkLabel": "How to play Bang!"
     },
     "bao": {
       "slug": "bao",
-      "name": "Bao"
+      "name": "Bao",
+      "href": "/articles/how-to-play-bao/",
+      "linkLabel": "How to play Bao"
     },
     "basra": {
       "slug": "basra",
-      "name": "Basra"
+      "name": "Basra",
+      "href": "/articles/how-to-play-basra/",
+      "linkLabel": "How to play Basra"
     },
     "basta": {
       "slug": "basta",
-      "name": "Basta"
+      "name": "Basta",
+      "href": "/articles/how-to-play-basta/",
+      "linkLabel": "How to play Basta"
     },
     "batak": {
       "slug": "batak",
-      "name": "Batak"
+      "name": "Batak",
+      "href": "/articles/how-to-play-batak/",
+      "linkLabel": "How to play Batak"
     },
     "belote": {
       "slug": "belote",
@@ -7774,15 +7792,21 @@
     },
     "big-two": {
       "slug": "big-two",
-      "name": "Pusoy Dos"
+      "name": "Pusoy Dos",
+      "href": "/articles/how-to-play-big-two/",
+      "linkLabel": "How to play Pusoy Dos"
     },
     "blood-on-the-clocktower": {
       "slug": "blood-on-the-clocktower",
-      "name": "Blood on the Clocktower"
+      "name": "Blood on the Clocktower",
+      "href": "/articles/how-to-play-blood-on-the-clocktower/",
+      "linkLabel": "How to play Blood on the Clocktower"
     },
     "blue-marble": {
       "slug": "blue-marble",
-      "name": "Blue Marble"
+      "name": "Blue Marble",
+      "href": "/articles/how-to-play-blue-marble/",
+      "linkLabel": "How to play Blue Marble"
     },
     "bridge": {
       "slug": "bridge",
@@ -7792,7 +7816,9 @@
     },
     "brisca": {
       "slug": "brisca",
-      "name": "Brisca"
+      "name": "Brisca",
+      "href": "/articles/how-to-play-brisca/",
+      "linkLabel": "How to play Brisca"
     },
     "briscola": {
       "slug": "briscola",
@@ -7802,23 +7828,33 @@
     },
     "buraco": {
       "slug": "buraco",
-      "name": "Buraco"
+      "name": "Buraco",
+      "href": "/articles/how-to-play-buraco/",
+      "linkLabel": "How to play Buraco"
     },
     "burraco": {
       "slug": "burraco",
-      "name": "Burraco"
+      "name": "Burraco",
+      "href": "/articles/how-to-play-burraco/",
+      "linkLabel": "How to play Burraco"
     },
     "business-rummy": {
       "slug": "business-rummy",
-      "name": "Business"
+      "name": "Business",
+      "href": "/articles/how-to-play-business-rummy/",
+      "linkLabel": "How to play Business"
     },
     "call-bridge": {
       "slug": "call-bridge",
-      "name": "Call Bridge"
+      "name": "Call Bridge",
+      "href": "/articles/how-to-play-call-bridge/",
+      "linkLabel": "How to play Call Bridge"
     },
     "cangkul": {
       "slug": "cangkul",
-      "name": "Cangkul"
+      "name": "Cangkul",
+      "href": "/articles/how-to-play-cangkul/",
+      "linkLabel": "How to play Cangkul"
     },
     "carcassonne": {
       "slug": "carcassonne",
@@ -7858,19 +7894,27 @@
     },
     "congklak": {
       "slug": "congklak",
-      "name": "Congklak"
+      "name": "Congklak",
+      "href": "/articles/how-to-play-congklak/",
+      "linkLabel": "How to play Congklak"
     },
     "connect-four": {
       "slug": "connect-four",
-      "name": "Connect Four"
+      "name": "Connect Four",
+      "href": "/articles/how-to-play-connect-four/",
+      "linkLabel": "How to play Connect Four"
     },
     "conquian": {
       "slug": "conquian",
-      "name": "Conquián"
+      "name": "Conquián",
+      "href": "/articles/how-to-play-conquian/",
+      "linkLabel": "How to play Conquián"
     },
     "court-piece": {
       "slug": "court-piece",
-      "name": "Rung"
+      "name": "Rung",
+      "href": "/articles/how-to-play-court-piece/",
+      "linkLabel": "How to play Rung"
     },
     "cribbage": {
       "slug": "cribbage",
@@ -7886,7 +7930,9 @@
     },
     "da-vinci-code": {
       "slug": "da-vinci-code",
-      "name": "The Da Vinci Code"
+      "name": "The Da Vinci Code",
+      "href": "/articles/how-to-play-da-vinci-code/",
+      "linkLabel": "How to play The Da Vinci Code"
     },
     "daifugo": {
       "slug": "daifugo",
@@ -7896,15 +7942,21 @@
     },
     "dead-mans-draw": {
       "slug": "dead-mans-draw",
-      "name": "Zir Khaki"
+      "name": "Zir Khaki",
+      "href": "/articles/how-to-play-dead-mans-draw/",
+      "linkLabel": "How to play Zir Khaki"
     },
     "dixit": {
       "slug": "dixit",
-      "name": "Dixit"
+      "name": "Dixit",
+      "href": "/articles/how-to-play-dixit/",
+      "linkLabel": "How to play Dixit"
     },
     "dobble": {
       "slug": "dobble",
-      "name": "Dobble"
+      "name": "Dobble",
+      "href": "/articles/how-to-play-dobble/",
+      "linkLabel": "How to play Dobble"
     },
     "dominoes": {
       "slug": "dominoes",
@@ -7926,7 +7978,9 @@
     },
     "dummy": {
       "slug": "dummy",
-      "name": "Dummy"
+      "name": "Dummy",
+      "href": "/articles/how-to-play-dummy/",
+      "linkLabel": "How to play Dummy"
     },
     "dungeons-and-dragons": {
       "slug": "dungeons-and-dragons",
@@ -7942,7 +7996,9 @@
     },
     "estimation": {
       "slug": "estimation",
-      "name": "Estimation"
+      "name": "Estimation",
+      "href": "/articles/how-to-play-estimation/",
+      "linkLabel": "How to play Estimation"
     },
     "euchre": {
       "slug": "euchre",
@@ -7952,7 +8008,9 @@
     },
     "exploding-kittens": {
       "slug": "exploding-kittens",
-      "name": "Exploding Kittens"
+      "name": "Exploding Kittens",
+      "href": "/articles/how-to-play-exploding-kittens/",
+      "linkLabel": "How to play Exploding Kittens"
     },
     "five-hundred": {
       "slug": "five-hundred",
@@ -7968,11 +8026,15 @@
     },
     "game-of-the-generals": {
       "slug": "game-of-the-generals",
-      "name": "Game of the Generals"
+      "name": "Game of the Generals",
+      "href": "/articles/how-to-play-game-of-the-generals/",
+      "linkLabel": "How to play Game of the Generals"
     },
     "gebeta": {
       "slug": "gebeta",
-      "name": "Gebeta"
+      "name": "Gebeta",
+      "href": "/articles/how-to-play-gebeta/",
+      "linkLabel": "How to play Gebeta"
     },
     "go": {
       "slug": "go",
@@ -7988,27 +8050,39 @@
     },
     "gomoku": {
       "slug": "gomoku",
-      "name": "Omok"
+      "name": "Omok",
+      "href": "/articles/how-to-play-gomoku/",
+      "linkLabel": "How to play Omok"
     },
     "guandan": {
       "slug": "guandan",
-      "name": "Guandan"
+      "name": "Guandan",
+      "href": "/articles/how-to-play-guandan/",
+      "linkLabel": "How to play Guandan"
     },
     "halli-galli": {
       "slug": "halli-galli",
-      "name": "Halli Galli"
+      "name": "Halli Galli",
+      "href": "/articles/how-to-play-halli-galli/",
+      "linkLabel": "How to play Halli Galli"
     },
     "hokm": {
       "slug": "hokm",
-      "name": "Hokm"
+      "name": "Hokm",
+      "href": "/articles/how-to-play-hokm/",
+      "linkLabel": "How to play Hokm"
     },
     "imagem-e-acao": {
       "slug": "imagem-e-acao",
-      "name": "Imagem & Ação"
+      "name": "Imagem & Ação",
+      "href": "/articles/how-to-play-imagem-e-acao/",
+      "linkLabel": "How to play Imagem & Ação"
     },
     "imaginarium": {
       "slug": "imaginarium",
-      "name": "Imaginarium"
+      "name": "Imaginarium",
+      "href": "/articles/how-to-play-imaginarium/",
+      "linkLabel": "How to play Imaginarium"
     },
     "janggi": {
       "slug": "janggi",
@@ -8024,15 +8098,21 @@
     },
     "kadi": {
       "slug": "kadi",
-      "name": "Kadi"
+      "name": "Kadi",
+      "href": "/articles/how-to-play-kadi/",
+      "linkLabel": "How to play Kadi"
     },
     "loteria": {
       "slug": "loteria",
-      "name": "Lotería"
+      "name": "Lotería",
+      "href": "/articles/how-to-play-loteria/",
+      "linkLabel": "How to play Lotería"
     },
     "lotto": {
       "slug": "lotto",
-      "name": "Russian lotto"
+      "name": "Russian lotto",
+      "href": "/articles/how-to-play-lotto/",
+      "linkLabel": "How to play Russian lotto"
     },
     "ludo": {
       "slug": "ludo",
@@ -8060,11 +8140,15 @@
     },
     "makruk": {
       "slug": "makruk",
-      "name": "Makruk"
+      "name": "Makruk",
+      "href": "/articles/how-to-play-makruk/",
+      "linkLabel": "How to play Makruk"
     },
     "maraton": {
       "slug": "maraton",
-      "name": "Maratón"
+      "name": "Maratón",
+      "href": "/articles/how-to-play-maraton/",
+      "linkLabel": "How to play Maratón"
     },
     "monopoly": {
       "slug": "monopoly",
@@ -8074,11 +8158,15 @@
     },
     "morabaraba": {
       "slug": "morabaraba",
-      "name": "Morabaraba"
+      "name": "Morabaraba",
+      "href": "/articles/how-to-play-morabaraba/",
+      "linkLabel": "How to play Morabaraba"
     },
     "mus": {
       "slug": "mus",
-      "name": "Mus"
+      "name": "Mus",
+      "href": "/articles/how-to-play-mus/",
+      "linkLabel": "How to play Mus"
     },
     "okey": {
       "slug": "okey",
@@ -8088,7 +8176,9 @@
     },
     "old-maid": {
       "slug": "old-maid",
-      "name": "Babanuki"
+      "name": "Babanuki",
+      "href": "/articles/how-to-play-old-maid/",
+      "linkLabel": "How to play Babanuki"
     },
     "one-piece-card-game": {
       "slug": "one-piece-card-game",
@@ -8104,27 +8194,39 @@
     },
     "parchis": {
       "slug": "parchis",
-      "name": "Parchís"
+      "name": "Parchís",
+      "href": "/articles/how-to-play-parchis/",
+      "linkLabel": "How to play Parchís"
     },
     "parques": {
       "slug": "parques",
-      "name": "Parqués"
+      "name": "Parqués",
+      "href": "/articles/how-to-play-parques/",
+      "linkLabel": "How to play Parqués"
     },
     "pasur": {
       "slug": "pasur",
-      "name": "Pasur"
+      "name": "Pasur",
+      "href": "/articles/how-to-play-pasur/",
+      "linkLabel": "How to play Pasur"
     },
     "perfil": {
       "slug": "perfil",
-      "name": "Perfil"
+      "name": "Perfil",
+      "href": "/articles/how-to-play-perfil/",
+      "linkLabel": "How to play Perfil"
     },
     "phom": {
       "slug": "phom",
-      "name": "Phom"
+      "name": "Phom",
+      "href": "/articles/how-to-play-phom/",
+      "linkLabel": "How to play Phom"
     },
     "pisti": {
       "slug": "pisti",
-      "name": "Pishti"
+      "name": "Pishti",
+      "href": "/articles/how-to-play-pisti/",
+      "linkLabel": "How to play Pishti"
     },
     "pokemon-tcg": {
       "slug": "pokemon-tcg",
@@ -8140,7 +8242,9 @@
     },
     "president": {
       "slug": "president",
-      "name": "Slave"
+      "name": "Slave",
+      "href": "/articles/how-to-play-president/",
+      "linkLabel": "How to play Slave"
     },
     "risk": {
       "slug": "risk",
@@ -8150,7 +8254,9 @@
     },
     "rummikub": {
       "slug": "rummikub",
-      "name": "Rummikub"
+      "name": "Rummikub",
+      "href": "/articles/how-to-play-rummikub/",
+      "linkLabel": "How to play Rummikub"
     },
     "rummy": {
       "slug": "rummy",
@@ -8160,11 +8266,15 @@
     },
     "sanguosha": {
       "slug": "sanguosha",
-      "name": "Sanguosha"
+      "name": "Sanguosha",
+      "href": "/articles/how-to-play-sanguosha/",
+      "linkLabel": "How to play Sanguosha"
     },
     "scarabeo": {
       "slug": "scarabeo",
-      "name": "Scarabeo"
+      "name": "Scarabeo",
+      "href": "/articles/how-to-play-scarabeo/",
+      "linkLabel": "How to play Scarabeo"
     },
     "scopa": {
       "slug": "scopa",
@@ -8174,7 +8284,9 @@
     },
     "scotland-yard": {
       "slug": "scotland-yard",
-      "name": "Scotland Yard"
+      "name": "Scotland Yard",
+      "href": "/articles/how-to-play-scotland-yard/",
+      "linkLabel": "How to play Scotland Yard"
     },
     "scrabble": {
       "slug": "scrabble",
@@ -8184,11 +8296,15 @@
     },
     "seep": {
       "slug": "seep",
-      "name": "Seep"
+      "name": "Seep",
+      "href": "/articles/how-to-play-seep/",
+      "linkLabel": "How to play Seep"
     },
     "seka-ethiopia": {
       "slug": "seka-ethiopia",
-      "name": "Seka"
+      "name": "Seka",
+      "href": "/articles/how-to-play-seka/",
+      "linkLabel": "How to play Seka"
     },
     "sequence": {
       "slug": "sequence",
@@ -8198,7 +8314,9 @@
     },
     "shelem": {
       "slug": "shelem",
-      "name": "Shelem"
+      "name": "Shelem",
+      "href": "/articles/how-to-play-shelem/",
+      "linkLabel": "How to play Shelem"
     },
     "shogi": {
       "slug": "shogi",
@@ -8232,11 +8350,15 @@
     },
     "sungka": {
       "slug": "sungka",
-      "name": "Sungka"
+      "name": "Sungka",
+      "href": "/articles/how-to-play-sungka/",
+      "linkLabel": "How to play Sungka"
     },
     "taboo": {
       "slug": "taboo",
-      "name": "Taboo"
+      "name": "Taboo",
+      "href": "/articles/how-to-play-taboo/",
+      "linkLabel": "How to play Taboo"
     },
     "teen-patti": {
       "slug": "teen-patti",
@@ -8252,7 +8374,9 @@
     },
     "thunee": {
       "slug": "thunee",
-      "name": "Thunee"
+      "name": "Thunee",
+      "href": "/articles/how-to-play-thunee/",
+      "linkLabel": "How to play Thunee"
     },
     "ticket-to-ride": {
       "slug": "ticket-to-ride",
@@ -8262,19 +8386,27 @@
     },
     "tien-len": {
       "slug": "tien-len",
-      "name": "Tien len"
+      "name": "Tien len",
+      "href": "/articles/how-to-play-tien-len/",
+      "linkLabel": "How to play Tien len"
     },
     "tio-rico": {
       "slug": "tio-rico",
-      "name": "Tío Rico Mc. Pato"
+      "name": "Tío Rico Mc. Pato",
+      "href": "/articles/how-to-play-tio-rico/",
+      "linkLabel": "How to play Tío Rico Mc. Pato"
     },
     "tong-its": {
       "slug": "tong-its",
-      "name": "Tong-its"
+      "name": "Tong-its",
+      "href": "/articles/how-to-play-tong-its/",
+      "linkLabel": "How to play Tong-its"
     },
     "tressette": {
       "slug": "tressette",
-      "name": "Tressette"
+      "name": "Tressette",
+      "href": "/articles/how-to-play-tressette/",
+      "linkLabel": "How to play Tressette"
     },
     "trivial-pursuit": {
       "slug": "trivial-pursuit",
@@ -8290,23 +8422,33 @@
     },
     "turista": {
       "slug": "turista",
-      "name": "Turista"
+      "name": "Turista",
+      "href": "/articles/how-to-play-turista/",
+      "linkLabel": "How to play Turista"
     },
     "tute": {
       "slug": "tute",
-      "name": "Tute"
+      "name": "Tute",
+      "href": "/articles/how-to-play-tute/",
+      "linkLabel": "How to play Tute"
     },
     "twenty-nine": {
       "slug": "twenty-nine",
-      "name": "Twenty-nine"
+      "name": "Twenty-nine",
+      "href": "/articles/how-to-play-twenty-nine/",
+      "linkLabel": "How to play Twenty-nine"
     },
     "tysiac": {
       "slug": "tysiac",
-      "name": "Tysiąc"
+      "name": "Tysiąc",
+      "href": "/articles/how-to-play-tysiac/",
+      "linkLabel": "How to play Tysiąc"
     },
     "ultraman-cards": {
       "slug": "ultraman-cards",
-      "name": "Ultraman cards"
+      "name": "Ultraman cards",
+      "href": "/articles/how-to-play-ultraman-cards/",
+      "linkLabel": "About Ultraman cards"
     },
     "uno": {
       "slug": "uno",
@@ -8316,15 +8458,21 @@
     },
     "virus": {
       "slug": "virus",
-      "name": "Virus!"
+      "name": "Virus!",
+      "href": "/articles/how-to-play-virus/",
+      "linkLabel": "How to play Virus!"
     },
     "war": {
       "slug": "war",
-      "name": "War"
+      "name": "War",
+      "href": "/articles/how-to-play-war/",
+      "linkLabel": "How to play War"
     },
     "whot": {
       "slug": "whot",
-      "name": "Whot"
+      "name": "Whot",
+      "href": "/articles/how-to-play-whot/",
+      "linkLabel": "How to play Whot"
     },
     "xiangqi": {
       "slug": "xiangqi",
