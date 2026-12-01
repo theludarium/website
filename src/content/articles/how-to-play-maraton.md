@@ -82,7 +82,7 @@ The first player or team to reach the 42 km finish line wins. The race is also a
 
 ## Where the world plays it
 
-Maratón appears in the rankings of [Mexico](/world/mexico/) on The Game Atlas, where Mexican media name it alongside Turista and Pictionary among the games everyone knows. Explore more countries on [The Game Atlas](/world/).
+Maratón appears in the rankings of [Mexico](/world/mexico/) on The Game Atlas. Explore more countries on [The Game Atlas](/world/).
 
 ## Sources
 

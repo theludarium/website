@@ -4,7 +4,7 @@ seoTitle: "How to Play 30 Seconds: Rules and Setup"
 description: "How to play 30 Seconds, South Africa's favourite party game: describe five names in 30 seconds, roll the 0, 1, 2 die, move your team, and race to the finish."
 pubDate: 2026-11-30
 category: How to Play
-tags: ["how to play 30 seconds", "30 seconds rules", "30 seconds board game", "30 sekondes", "south african games", "party games for teams"]
+tags: ["how to play 30 seconds", "30 seconds rules", "30 seconds board game", "south african games", "party games for teams"]
 games: ["30-seconds"]
 draft: false
 ---

@@ -8,7 +8,7 @@ tags: ["how to play scarabeo", "scarabeo rules", "scarabeo vs scrabble", "regole
 games: ["scarabeo"]
 draft: false
 ---
-Scarabeo is Italy's own crossword board game, and for many Italian families it simply is the word game in the box. Two to four players draw letter tiles, build words on a grid, and chase the special squares that multiply their score. It looks a lot like Scrabble at first glance, but the board is bigger, the racks hold more letters, and its blank tiles are little scarab beetles that are worth real points. It was first published in 1954 by Aldo Pasetti in Milan and is now made by Editrice Giochi, which owns the name. People love it for the slow, satisfying build of a full board and the argument over whether that last word really counts.
+Scarabeo is Italy's own crossword board game, and for many Italian families it simply is the word game in the box. Two to four players draw letter tiles, build words on a grid, and chase the special squares that multiply their score. It looks a lot like Scrabble at first glance, but the board is bigger, the racks hold more letters, and its blank tiles are little scarab beetles that are worth real points. It was first published in 1954 by Aldo Pasetti in Milan, who later sold it to Editrice Giochi. Spin Master bought the Editrice Giochi games library, Scarabeo included, in 2016, and the game is still sold under the Editrice Giochi name. People love it for the slow, satisfying build of a full board and the argument over whether that last word really counts.
 
 **The quick answer:** each player keeps a rack of **eight letter tiles**. On your turn, place tiles in a line across or down to make a word that **crosses a word already on the board**. Score the letter values, multiplied by any special squares you use, plus bonuses for laying down many tiles at once. Refill your rack from the bag. The **scarabeo** tiles act as jokers. The player with the most points at the end wins.
 
@@ -96,3 +96,5 @@ Scarabeo appears in the rankings of [Italy](/world/italy/) on The Game Atlas. A 
 - [Scarabeo (Editrice Giochi product page): box contents and number of players](https://editricegiochi.it/scarabeo/)
 - [Scarabeo (gioco), Wikipedia in Italian: history, tile counts, rules and differences from Scrabble](https://it.wikipedia.org/wiki/Scarabeo_(gioco))
 - [Scarabeo Digital review (Multiplayer.it): crossing words, letter values, time limit](https://multiplayer.it/recensioni/scarabeo-digital-a-caccia-di-parole.html)
+- [L'intramontabile fascino dei giochi (YouGov Italia, 2025)](https://yougov.com/it-it/articoli/51764-lintramontabile-fascino-dei-giochi-tendenze-e-preferenze-degli-italiani)
+- [Spin Master expands games portfolio with Editrice Giochi purchase (Newswire, 2016)](https://www.newswire.ca/news-releases/spin-master-expands-games-portfolio-with-editrice-giochi-purchase-566692201.html)

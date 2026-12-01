@@ -37,13 +37,13 @@ Egyptian Streets sums up the game's idea as matching the statements with the mem
 
 ## How do you win 2ool Ameme?
 
-The sources we could check describe how a round is won but not exactly how the game ends or how the judge role moves around the table. Your box rules settle both. If you are playing without them, a fair way to run it is to pass the judge role to the left after each round, keep the caption card you win as a point, and play to an agreed number of points.
+The sources we could check describe how a round is won but not exactly how the game ends or how the judge role moves around the table. Your box rules settle both. If you are playing without them, agree on a house rule before you start. One simple option is to pass the judge role to the left after each round, keep the caption card you win as a point, and play to an agreed number of points.
 
 ## Are there variations of 2ool Ameme?
 
 According to Egyptian Streets, the game can be played in **four different modes**. One of them is a **charades mode**, where players try to guess the memes. We could not confirm the rules for the other modes, so we have left them out.
 
-The same company has gone on to make other party games, including **2ool aw E3mel**, which Egyptian Streets reported was built partly from more than 5,000 card ideas sent in by players. These are separate games with their own rules.
+The same company has gone on to make other party games, including **2ool aw E3mel**, its take on truth or dare. These are separate games with their own rules.
 
 ## Tips for your first game of 2ool Ameme
 

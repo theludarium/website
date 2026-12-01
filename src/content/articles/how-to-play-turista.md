@@ -54,7 +54,7 @@ Countries come in **blocks of three**, linked by region or continent. Once you o
 
 Some properties can be bought but never built on:
 
-- **Airlines.** There are four, one per side of the board. The more airlines you own, the more each one charges: double, triple or quadruple rent for two, three or four.
+- **Airlines.** There are four, one per continent or world region (one per region of the country in Turista Mexicano). The more airlines you own, the more each one charges: double, triple or quadruple rent for two, three or four.
 - **The Embassy and the Consulate.** Own both and their rent doubles. In Turista Mexicano these are the Museum and the Archaeological Zone.
 
 ## What do the special spaces do?

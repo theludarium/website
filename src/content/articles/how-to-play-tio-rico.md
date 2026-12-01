@@ -8,7 +8,7 @@ tags: ["how to play tio rico", "tio rico rules", "tío rico mc pato", "reglas ti
 games: ["tio-rico"]
 draft: false
 ---
-Tío Rico Mc. Pato is Colombia's own property game, starring Scrooge McDuck, who is called Tío Rico in Spanish. Players roll dice around a board of Disney lands, buy properties, build houses and castles, and charge rent to everyone who stops on them. The Bogotá toy maker Ronda licensed the character from Disney in 1972 for this game, and Spanish Wikipedia, citing Ronda, calls it one of Colombia's most popular board games and Monopoly's direct rival in the region. The rule sheet sets the goal plainly: become as rich as Tío Rico, or richer. People love it for the deals, the castles, and the moment a rival lands on a fully built street.
+Tío Rico Mc. Pato is Colombia's own property game, starring Scrooge McDuck, who is called Tío Rico in Spanish. Players roll dice around a board of Disney lands, buy properties, build houses and castles, and charge rent to everyone who stops on them. The Bogotá toy maker Ronda licensed the character from Disney in 1972 for this game, and Spanish Wikipedia, citing Ronda, calls it one of Colombia's most popular board games and Monopoly's direct rival in the region. The rule sheet sets the goal plainly: be the richest player by buying, selling and renting properties. People love it for the deals, the castles, and the moment a rival lands on a fully built street.
 
 **The quick answer:** everyone starts at Estación Santa Fe with three bills of each denomination. Roll the dice and move. Land on an unowned property and you may buy it; if you do not, the Bank auctions it. Land on someone else's property and pay the rent on its deed. Own a whole color group to charge double rent, then build up to three houses and a castle on each property. Collect $2,000 each time you pass the start. Go broke and you are out. The last player left wins.
 
@@ -43,7 +43,7 @@ Roll the dice and move your token. Doubles give you another roll. Then the space
 
 ### An unowned property
 
-You may buy it from the Bank at the printed price. If you do not, the Bank auctions it to the highest bidder.
+You may buy it from the Bank at the printed price. If you do not, the Bank auctions it to the highest bidder, starting from its price minus $200.
 
 ### Someone else's property
 
@@ -74,7 +74,7 @@ Every time your token lands on or passes the start, from a dice roll or a card, 
 
 When you run short of cash, you can **mortgage** properties, houses and castles to the Bank for half their total price. Keep the deed, turned facedown. While a property is mortgaged you cannot build on it, but the official rules say you keep collecting its rent. To lift a mortgage, pay the Bank the mortgaged amount plus $200.
 
-You can sell properties, houses and castles to other players based on their purchase price, or their mortgage value if they are mortgaged, in which case the buyer takes on the mortgage. Players may not lend each other money. If you need cash, you sell or mortgage.
+You can sell properties, houses and castles to other players based on their purchase price, or their mortgage value if they are mortgaged, in which case the buyer takes on the mortgage. The rule sheet also charges a $200 fee on each property, house or castle sold. Players may not lend each other money. If you need cash, you sell or mortgage.
 
 ## How do you win Tío Rico?
 
@@ -95,7 +95,7 @@ The last player left wins.
 
 ## Where the world plays it
 
-Tío Rico appears in the rankings of [Colombia](/world/colombia/) on The Game Atlas, where the Colombian press names it alongside Monopoly as one of the country's default family board games. Explore more countries on [The Game Atlas](/world/).
+Tío Rico appears in the rankings of [Colombia](/world/colombia/) on The Game Atlas. Explore more countries on [The Game Atlas](/world/).
 
 ## Sources
 
