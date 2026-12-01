@@ -151,8 +151,9 @@ export const MAIN_NAV: NavItem[] = [
   {
     href: '/services/',
     label: 'Services',
+    topLink: true,
     children: [
-      { href: '/services/', label: 'All services', description: 'Ways to work with The Ludarium.' },
+      { href: '/services/', label: 'Everything in Services', description: 'Every way to work with The Ludarium.' },
       ...SERVICES.map((s) => ({ href: s.href, label: s.name, description: s.menuLine })),
     ],
   },

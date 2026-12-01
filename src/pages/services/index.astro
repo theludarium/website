@@ -1,5 +1,7 @@
 ---
-// The Services hub: one card per service from src/lib/services.ts.
+// The Services landing page, where "Services" in the main menu goes: a row of
+// tabs and one card per service, both from src/lib/services.ts (which also fills
+// the Services menu), so a new service shows up in all three places.
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import PageIntro from '@/components/PageIntro.astro';
 import { MARK_PATH, MARK_VIEWBOX } from '@/lib/brand';
@@ -8,13 +10,27 @@ import { SERVICES } from '@/lib/services';
 
 <BaseLayout
   title="Services"
-  description="Work with The Ludarium. Leadership and team training taught through tabletop games, with more services for players and designers on the way."
+  description="Work with The Ludarium: team and leadership training and game theory workshops, taught through tabletop games. Pick a service and get in touch."
 >
   <PageIntro
     eyebrow="Services"
     title="Work with The Ludarium"
     lede="The same games we write about, put to work for you. Pick a service to see how it runs and get in touch."
-  />
+  >
+    <nav class="service-tabs" aria-label="Everything in Services">
+      <ul>
+        {
+          SERVICES.map((s) => (
+            <li>
+              <a class="service-tab" href={s.href}>
+                {s.name}
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </nav>
+  </PageIntro>
 
   <section class="container service-list">
     {
@@ -46,6 +62,36 @@ import { SERVICES } from '@/lib/services';
 </BaseLayout>
 
 <style>
+  .service-tabs ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+    margin: var(--space-6) 0 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .service-tab {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0 var(--space-4);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-pill);
+    background: var(--color-surface);
+    color: var(--color-text);
+    font-size: var(--text-sm);
+    text-decoration: none;
+    transition:
+      border-color var(--transition),
+      color var(--transition);
+  }
+
+  .service-tab:hover {
+    border-color: var(--color-primary);
+    color: var(--color-primary);
+  }
+
   .service-list {
     display: grid;
     gap: var(--space-5);
