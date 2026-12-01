@@ -88,7 +88,7 @@ One popular app that Pagat links plays the five-deal game with 0.1 point for eac
 
 ## Where the world plays it
 
-Call bridge ranks fifth among traditional games on our page for [Bangladesh](/world/bangladesh/), next to [twenty-nine](/articles/how-to-play-twenty-nine/). Pagat describes it as popular in Bangladesh, India, and Nepal, and lists it among the card games played in Bangladesh as a four-player game played without partners. Explore what the rest of the world plays on [The Game Atlas](/world/).
+Call bridge ranks fifth among traditional games on our page for [Bangladesh](/world/bangladesh/), next to [twenty-nine](/articles/how-to-play-twenty-nine/). Pagat describes it as popular in Bangladesh, India, and Nepal, and lists it among the card games played in Bangladesh as a four-player game played without partners. The Atlas also ranks it in [Nepal](/world/nepal/). Explore what the rest of the world plays on [The Game Atlas](/world/).
 
 ## Sources
 

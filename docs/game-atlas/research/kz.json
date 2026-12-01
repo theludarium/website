@@ -1,0 +1,233 @@
+{
+  "iso2": "KZ",
+  "country": "Kazakhstan",
+  "researchedOn": "2026-12-01",
+  "summary": "Kazakhstan's own game is togyz kumalak, a nine hole mancala with 162 stones that UNESCO listed as shared heritage in 2020; its federation counts more than 200,000 regular players in clubs across the country, and it is played in school and teacher sports days. Chess is the other national passion, a compulsory primary school subject since 2023 with world champions such as Bibisara Assaubayeva, and nardy, durak and shashki carry on the shared post-Soviet table tradition. In the anticafés and game clubs of Almaty and Astana, Mafia and Monopoly are the games everyone knows, with Catan, UNO and Codenames among the newer favorites.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Togyz kumalak",
+      "localName": "Тоғызқұмалақ (Togyzqumalaq) / Тогызкумалак",
+      "slug": "togyz-kumalak",
+      "kind": "board",
+      "why": "The Kazakh national mancala game has a federation reporting 207,000 regular players in 6,856 clubs, a UNESCO heritage listing, world championships hosted in Kazakhstan, and a place in school and teacher sports days.",
+      "evidence": [
+        {
+          "url": "https://inbusiness.kz/ru/news/pererozhdenie-togyzkumalaka-uvlekatelnaya-igra-zavoevyvaet-serdca-kazahstancev",
+          "title": "Перерождение тогызкумалака: увлекательная игра завоевывает сердца казахстанцев",
+          "publisher": "Inbusiness.kz",
+          "supports": "February 29, 2024: \"В Казахстане насчитывается 6856 кружков по тогызкумалаку, в которых регулярно занимаются 207 тысяч человек.\" The federation head (\"Я возглавляю Республиканскую федерацию тогызкумалака с 2003 года\") reports \"150 мастеров спорта и более 40 мастеров спорта международного класса\"; \"в один момент на одной площади сыграли в тогызкумалак 2028 школьников\"."
+        },
+        {
+          "url": "https://ich.unesco.org/en/RL/traditional-intelligence-and-strategy-game-togiz-kumalak-toguz-korgool-mangala-gocurme-01597",
+          "title": "Traditional intelligence and strategy game: Togyzqumalaq, Toguz Korgool, Mangala/Göçürme",
+          "publisher": "UNESCO Intangible Cultural Heritage",
+          "supports": "Inscribed in 2020 on the Representative List (Kazakhstan, Kyrgyzstan, Türkiye): a traditional game \"which can be played on special boards or improvised ones such as pits on the ground\"; \"It is transmitted both informally and through formal education.\""
+        },
+        {
+          "url": "https://24.kz/ru/news/sport/740230-chempionat-mira-po-togyzkumalaku-projdet-v-almaty",
+          "title": "Чемпионат мира по тогызкумалаку пройдет в Алматы",
+          "publisher": "24.kz (Khabar)",
+          "supports": "November 14, 2025: \"С 17 по 23 ноября в Алматы пройдёт II чемпионат мира по тогызкумалаку\" for schoolchildren, with \"более 200 спортсменов в возрасте от 15 до 17 лет из 20 стран\"."
+        },
+        {
+          "url": "https://rus.azattyq-ruhy.kz/sport/118625-pedagogi-almaty-stali-pobediteliami-vi-respublikanskoi-spartakiady-uchitelei-kazakhstana/amp",
+          "title": "Педагоги Алматы стали победителями VI Республиканской спартакиады учителей Казахстана",
+          "publisher": "Azattyq Ruhy",
+          "supports": "The national teachers' games in Almaty, 25 October to 1 November 2026, with \"около 1 300 педагогов\": \"В программу спартакиады вошли волейбол, футбол, баскетбол 3×3, настольный теннис, тогызкумалак, бес асык и асык ату.\""
+        },
+        {
+          "url": "https://astanatimes.com/2020/12/unesco-lists-kazakh-togyz-kumalak-board-game-on-its-intangible-cultural-heritage-list/",
+          "title": "UNESCO Lists Kazakh Togyz Kumalak Board Game On Its Intangible Cultural Heritage List",
+          "publisher": "The Astana Times",
+          "supports": "December 20, 2020: \"the game gained popularity among Kazakh school children during the past few years\"; \"The players play with a total of 162 stones.\""
+        }
+      ],
+      "confidence": "high",
+      "notes": "Its own slug, as each mancala game keeps its own (Kyrgyz toguz korgool is the same game under the Kyrgyz name and should share this slug). The 207,000 figure comes from the federation and is not independently audited. Ranked above chess because its reported organized play (207,000 in clubs) is far larger than any chess figure found, though chess is probably as widely known."
+    },
+    {
+      "rank": 2,
+      "name": "Chess",
+      "localName": "Шахмат / Шахматы",
+      "slug": "chess",
+      "kind": "board",
+      "why": "Chess became a compulsory subject in grades 1 to 4 in 2023, Kazakhstan has more than 20,000 FIDE registered players, and its players hold world titles.",
+      "evidence": [
+        {
+          "url": "https://www.nur.kz/sport/other-sports/2276292-ot-shkolnyh-part-do-mirovyh-pedestalov-shahmaty-uverenno-nabirayut-populyarnost-v-kazahstane/",
+          "title": "От школьных парт до мировых пьедесталов: шахматы уверенно набирают популярность в Казахстане",
+          "publisher": "Nur.kz",
+          "supports": "\"По состоянию на 12 августа 2025 года, в ней числится 20 462 казахстанских игрока\" in the FIDE database, up from 16,790 on 14 October 2024; the school program \"за один только 2024-25 учебный год она охватила более 20 тыс. учеников первых классов в 550 школах\"."
+        },
+        {
+          "url": "https://informburo.kz/stati/tri-goda-proryva-kak-kazaxstan-perepisyvaet-istoriiu-mirovyx-i-nacionalnyx-saxmat",
+          "title": "Три года прорыва. Как Казахстан переписывает историю мировых и национальных шахмат",
+          "publisher": "Informburo.kz",
+          "supports": "May 4, 2026: since autumn 2023, chess became a new compulsory subject (\"новый обязательный предмет\") for grades 1 to 4; Darmen Sadvakasov: \"Более 60 тысяч детей сегодня занимаются шахматами как предметом в 1500 школах по всей стране\"; \"21-летняя Бибисара Асаубаева стала трёхкратной чемпионкой мира по блицу\"."
+        }
+      ],
+      "confidence": "high",
+      "notes": "The two sources give different school figures (20,000 first graders in 550 schools in 2024-25; more than 60,000 children in 1,500 schools by 2026), reflecting the program's expansion. Togyz kumalak and chess are often scheduled side by side in state sports days (for example the Defence Ministry spartakiad, per gov.kz)."
+    },
+    {
+      "rank": 3,
+      "name": "Nardy (backgammon)",
+      "localName": "Нарды",
+      "slug": "backgammon",
+      "kind": "board",
+      "why": "Nardy is named among the games popular in Central Asia, Kazakhstan included, as part of the shared post-Soviet and Eastern table tradition.",
+      "evidence": [
+        {
+          "url": "https://ru.wikipedia.org/wiki/Нарды",
+          "title": "Нарды",
+          "publisher": "Wikipedia (Russian)",
+          "supports": "Lists \"Средней Азии (Казахстан, Узбекистан, Таджикистан, Туркменистан)\" among the regions where nardy is popular."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Shared backgammon slug; the long form (длинные нарды) is the usual Russian-language game. No Kazakh federation, national championship or Kazakhstan-specific press coverage of nardy was found in several Russian and Kazakh searches, so this rank rests on regional tradition and one encyclopedia line."
+    },
+    {
+      "rank": 4,
+      "name": "International draughts (doiby)",
+      "localName": "Дойбы / Шашки",
+      "slug": "international-draughts",
+      "kind": "board",
+      "why": "Draughts has organized play in Kazakhstan, with a national championship in the 100-square international game held in Astana that selects the national team.",
+      "evidence": [
+        {
+          "url": "https://www.gov.kz/memleket/entities/karaganda/press/news/details/1247587?lang=ru",
+          "title": "Карагандинские спортсмены завоевали шесть медалей чемпионата Казахстана по шашкам и вошли в состав сборной страны",
+          "publisher": "Akimat of Karaganda Region (gov.kz)",
+          "supports": "June 25, 2026: Karaganda players won six medals \"на чемпионате Казахстана по шашкам-100\"; \"Турнир прошёл в Астане\"; the region has its own draughts federation."
+        }
+      ],
+      "confidence": "low",
+      "notes": "The cited championship is in 100-square international draughts, so this pick uses that slug. The Russian 64-square form is likely common casually, but no Kazakh source for it was found. No player counts."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "Mafia",
+      "localName": "Мафия",
+      "slug": "mafia",
+      "kind": "party",
+      "why": "Mafia is the board game everyone in Kazakhstan knows, played in anticafés in Astana and Almaty and organized as a sport with a national federation and championship.",
+      "evidence": [
+        {
+          "url": "https://ru.sputnik.kz/20190331/mafiya-sport-chempionat-aktau-9702924.html",
+          "title": "Казахстанская мафия устроила турнир в Актау",
+          "publisher": "Sputnik Kazakhstan",
+          "supports": "March 31, 2019: the national championship of sports Mafia \"собрал 50 лучших игроков страны\"; \"Спортивный вариант игры набирает популярность в Казахстане\"; clubs from eight cities belong to the federation."
+        },
+        {
+          "url": "https://www.weproject.media/articles/detail/v-kakie-igry-krome-monopolii-i-mafii-mozhno-sygrat-bolshoy-kompaniey/",
+          "title": "В какие игры кроме «Монополии» и «Мафии» можно сыграть большой компанией",
+          "publisher": "WeProject",
+          "supports": "January 6, 2019, by a Meloman trade marketer: \"Все знают такие избитые игры, как «Монополия» и «Мафия», и они уже достаточно скучные.\""
+        },
+        {
+          "url": "https://sxodim.com/astana/article/4-mest-mozhno-poigrat-v-igry-v-astane",
+          "title": "Где поиграть в настольные игры в Астане",
+          "publisher": "Sxodim",
+          "supports": "July 11, 2024: Mafia is offered at the Hobby Games club and at EZHUB anticafé (\"поиграть в мафию, настольный теннис, PS5 и в другие настольные игры\")."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Shares the mafia slug with Werewolf; credited designer (Dimitry Davidoff), so filed as modern as in other countries. No player counts or survey data; the federation figures date from 2019."
+    },
+    {
+      "rank": 2,
+      "name": "Monopoly",
+      "localName": "Монополия",
+      "slug": "monopoly",
+      "kind": "board",
+      "why": "Monopoly is the other game that a Kazakh retailer says everyone knows, it is stocked at bars and cafés in Astana, and the best known Kazakh-made game is described as Monopoly-like.",
+      "evidence": [
+        {
+          "url": "https://www.weproject.media/articles/detail/v-kakie-igry-krome-monopolii-i-mafii-mozhno-sygrat-bolshoy-kompaniey/",
+          "title": "В какие игры кроме «Монополии» и «Мафии» можно сыграть большой компанией",
+          "publisher": "WeProject",
+          "supports": "January 6, 2019: \"Все знают такие избитые игры, как «Монополия» и «Мафия»\"."
+        },
+        {
+          "url": "https://sxodim.com/astana/article/4-mest-mozhno-poigrat-v-igry-v-astane",
+          "title": "Где поиграть в настольные игры в Астане",
+          "publisher": "Sxodim",
+          "supports": "July 11, 2024: at Fest 425, \"Тут можно поиграть в настольный футбол, Монополию, UNO и дженгу\"; at Manhattan, \"Здесь можно поиграть в Монополию, UNO, дженгу, шахматы и другие игры.\""
+        },
+        {
+          "url": "https://qazinform.com/news/international-tabletop-day-discovering-the-board-game-culture-in-kazakhstan-d9c283",
+          "title": "International Tabletop Day: Discovering the board game culture in Kazakhstan",
+          "publisher": "Kazinform (Qazinform)",
+          "supports": "June 1, 2024: among the few Kazakhstani-made games, \"The most popular game is 'Kazakh Khanate'\", whose concept is reminiscent of Monopoly."
+        }
+      ],
+      "confidence": "low",
+      "notes": "No Kazakh sales data; shops sell Russian-market editions. Kazakh Khanate (Казахское ханство, 2017, by Almaty entrepreneur Koblandy Zhanabekuly) is a local property and clan game that could be its own entry if more evidence appears."
+    },
+    {
+      "rank": 3,
+      "name": "Catan",
+      "localName": "Колонизаторы (CATAN)",
+      "slug": "catan",
+      "kind": "board",
+      "why": "An Astana game store expert names Catan among the long-standing popular games for beginners, and it is stocked at Astana game clubs and family venues.",
+      "evidence": [
+        {
+          "url": "https://qazinform.com/news/international-tabletop-day-discovering-the-board-game-culture-in-kazakhstan-d9c283",
+          "title": "International Tabletop Day: Discovering the board game culture in Kazakhstan",
+          "publisher": "Kazinform (Qazinform)",
+          "supports": "June 1, 2024: Vyacheslav Onishchenko of a large Astana board game store recommends Carcassonne, Ticket to Ride, Catan and 7 Wonders to beginners as games that \"have been around for a long time and are popular.\""
+        },
+        {
+          "url": "https://sxodim.com/astana/article/4-mest-mozhno-poigrat-v-igry-v-astane",
+          "title": "Где поиграть в настольные игры в Астане",
+          "publisher": "Sxodim",
+          "supports": "July 11, 2024: Hobby Games stocks \"Колонизаторы, Каркассон, Манчкин, Мафия\" and others; Family Avenue offers \"Экивоки, Фауна, CATAN колонизаторы\"."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Sold in Kazakhstan under its Russian title Колонизаторы. Neither source measures play."
+    },
+    {
+      "rank": 4,
+      "name": "UNO",
+      "localName": "UNO",
+      "slug": "uno",
+      "kind": "card",
+      "why": "UNO is one of the standard games stocked at bars and cafés in Astana alongside Monopoly and Jenga.",
+      "evidence": [
+        {
+          "url": "https://sxodim.com/astana/article/4-mest-mozhno-poigrat-v-igry-v-astane",
+          "title": "Где поиграть в настольные игры в Астане",
+          "publisher": "Sxodim",
+          "supports": "July 11, 2024: UNO is named at two Astana venues, Fest 425 and Manhattan, with Monopoly and Jenga."
+        }
+      ],
+      "confidence": "low",
+      "notes": "One city guide; it shows availability, not how many play. Jenga appears at the same venues and is an equal alternative."
+    },
+    {
+      "rank": 5,
+      "name": "Codenames",
+      "localName": "Кодовые имена (Codenames)",
+      "slug": "codenames",
+      "kind": "party",
+      "why": "An Astana board game store expert says Codenames is widely popular thanks to its simple rules.",
+      "evidence": [
+        {
+          "url": "https://qazinform.com/news/international-tabletop-day-discovering-the-board-game-culture-in-kazakhstan-d9c283",
+          "title": "International Tabletop Day: Discovering the board game culture in Kazakhstan",
+          "publisher": "Kazinform (Qazinform)",
+          "supports": "June 1, 2024: \"Equivocy\" (Экивоки) and \"Codenames\" \"are widely popular due to their simple rules and interesting concept\", according to an Astana store consultant; Crocodile \"has become a true classic\" of word games."
+        }
+      ],
+      "confidence": "low",
+      "notes": "One store consultant's view. Ekivoki (Экивоки, a Russian party game, also stocked at Family Avenue in Astana) has the same support and could take this place; Jenga and Imaginarium are other contenders."
+    }
+  ],
+  "openQuestions": "Asyk (asyk atu, bes asyk), the knucklebone game played in the teachers' games and across the country, is excluded because it is a throwing game played on the ground, not a tabletop game. No Kazakh survey or sales ranking of board games was found; a Kursiv piece on the Kazakh board game market (around 2020) and a Kazakhstanskaya Pravda piece on board games could not be read (loader page and 403). Nardy, durak and Russian 64 square shashki are almost certainly widely played but no current Kazakh source covering them directly was found, so their ranks and confidence are low; the order among them is a judgment call. Russian lotto and dominoes are likely household games too, but no Kazakh source was found. Go has a national championship and cup in Astana (Bes.media), not enough to rank. The modern list rests on 2019 to 2024 city guides and one store consultant; Kaspi or Hobby Games Kazakhstan bestseller data would settle ranks 2 to 5. Durak was dropped on review: the only Kazakhstan-specific source was an unsourced card game reference site, and the Wikipedia line does not name Kazakhstan."
+}

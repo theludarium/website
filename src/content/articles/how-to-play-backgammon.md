@@ -145,7 +145,7 @@ Looking for another classic for two? Learn [how to play checkers](/articles/how-
 
 ## Where the world plays it
 
-Backgammon ranks among the most popular traditional games on The Game Atlas in [Egypt](/world/egypt/) and [Iran](/world/iran/), where it is called tawla and takhte nard, and in [Russia](/world/russia/), [South Africa](/world/south-africa/), and [Turkey](/world/turkey/), where it is tavla. The Atlas also ranks it in [Iraq](/world/iraq/), [Ukraine](/world/ukraine/), and [Uzbekistan](/world/uzbekistan/). Explore every country on [The Game Atlas](/world/).
+Backgammon ranks among the most popular traditional games on The Game Atlas in [Egypt](/world/egypt/) and [Iran](/world/iran/), where it is called tawla and takhte nard, and in [Russia](/world/russia/), [South Africa](/world/south-africa/), and [Turkey](/world/turkey/), where it is tavla. The Atlas also ranks it in [Iraq](/world/iraq/), [Kazakhstan](/world/kazakhstan/), [Ukraine](/world/ukraine/), and [Uzbekistan](/world/uzbekistan/). Explore every country on [The Game Atlas](/world/).
 
 ## FAQ
 

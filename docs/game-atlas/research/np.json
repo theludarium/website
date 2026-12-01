@@ -1,0 +1,233 @@
+{
+  "iso2": "NP",
+  "country": "Nepal",
+  "researchedOn": "2026-12-01",
+  "summary": "In Nepal the table games most people play come in a deck of cards or on a ludo board. Card sessions are a fixture of Dashain and Tihar, when marriage, flush and UNO come out at family gatherings, and ludo has moved from the paper board to the phone. Chess has an organised national scene in every district, while bagh chal, the tiger and goats game born in Nepal, is cherished but fading, and modern published games remain a small Kathmandu niche.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Ludo",
+      "localName": "लुडो (Ludo)",
+      "slug": "ludo",
+      "kind": "board",
+      "why": "Ludo is the board game Nepalis grew up with at home and among friends, and it is now played on phones in tea stalls and eateries across the country.",
+      "evidence": [
+        {
+          "url": "https://theannapurnaexpress.com/story/18357",
+          "title": "Ludo continues to delight people in its digital avatar",
+          "publisher": "The Annapurna Express, by Nishan Khatiwada (12 July 2020)",
+          "supports": "\"Until a few years ago, Ludo was considered a largely family board-game or a pastime for close friends.\" Describes small groups of young people playing ludo on phones at tea stalls and eateries. App evidence, supporting only."
+        },
+        {
+          "url": "https://kathmandupost.com/miscellaneous/2017/11/04/one-board-to-rule-them-all",
+          "title": "One board to rule them all",
+          "publisher": "The Kathmandu Post, by Abha Dhital (4 November 2017)",
+          "supports": "Says that when millennials in Nepal think of board games, they think first of \"Ludo and Snakes and Ladders\", and that the lack of a wider board game culture \"primarily stemmed from lack of resources.\""
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Traditional_games_of_Nepal",
+          "title": "Traditional games of Nepal",
+          "publisher": "Wikipedia",
+          "supports": "\"Ludo, snakes and ladders and carrom are popular pastimes.\""
+        },
+        {
+          "url": "https://ekantipur.com/en/feature/2024/06/02/yarsas-ludo-entertaining-20-crores-17-01.html",
+          "title": "Yarsa's Ludo Entertaining 20 Crores",
+          "publisher": "Kantipur, by Sajana Baral (Jestha 20, 2081, about 2 June 2024)",
+          "supports": "App evidence, supporting only: \"Among the mobile apps made in Nepal, there are only two apps with more than 100 million users so far\", Yarsa Labs' Ludo and Callbreak. Users are worldwide, not only in Nepal."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Traditional: a renamed form of pachisi with no owner. No survey of home play was found. Snakes and ladders is named next to ludo in the same sources and was the main alternative for a slot."
+    },
+    {
+      "rank": 2,
+      "name": "Marriage (Nepali rummy)",
+      "localName": "म्यारिज (Marriage)",
+      "slug": "marriage",
+      "kind": "card",
+      "why": "Marriage, a three-deck rummy game played in Nepal and by Nepalis abroad, is the card game most tied to Dashain and Tihar gatherings.",
+      "evidence": [
+        {
+          "url": "https://english.onlinekhabar.com/popular-card-games-dashain.html",
+          "title": "7 popular card games to play during Dashain",
+          "publisher": "Onlinekhabar (12 October 2023)",
+          "supports": "Calls Marriage \"a staple during Dashain festivities\"; three decks are shuffled together and each player gets 21 cards."
+        },
+        {
+          "url": "https://myrepublica.nagariknetwork.com/news/juwako-khaal",
+          "title": "Juwako khaal",
+          "publisher": "Republica (undated)",
+          "supports": "\"Shishir Bhattarai, a Chartered Accountant, considers playing cards the best part of Tihar.\" \"He takes the card game of Marriage as a unique combination of brains and luck and enjoys it thoroughly.\""
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Marriage_(card_game)",
+          "title": "Marriage (card game)",
+          "publisher": "Wikipedia",
+          "supports": "\"Marriage is a matching card game played with three decks of cards in Nepal, Bhutan, Banthara and by the Nepali diaspora.\""
+        },
+        {
+          "url": "https://catsatcards.com/By_Locale/Nepal.html",
+          "title": "Card Games in Nepal",
+          "publisher": "Cats at Cards (reference site, no named author)",
+          "supports": "Its summary gives Nepal's most popular card game as \"Indian Marriage (Rummy)\"."
+        },
+        {
+          "url": "https://kathmandupost.com/money/2026/10/18/nepal-imports-2-million-packs-of-playing-cards-in-two-months",
+          "title": "Nepal imports 2 million packs of playing cards in two months",
+          "publisher": "The Kathmandu Post, by Seema Tamang (18 October 2026)",
+          "supports": "Card play in general, supporting only: \"Demand for playing cards tends to rise in Nepal during the festive season, particularly around Dashain and Tihar.\" \"The country brought in 1,992,265 packs of cards\" in mid-July to mid-September. Names no specific game."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Traditional: a folk rummy game played with standard decks and no owner. New slug `marriage` for the Nepali three-deck rummy; it is not the European trick-taking game also called marriage. Tihar card play is often for small stakes; it is written about here as a game."
+    },
+    {
+      "rank": 3,
+      "name": "Chess",
+      "localName": "बुद्धिचाल (Buddhichal)",
+      "slug": "chess",
+      "kind": "board",
+      "why": "Chess is played in every district, with a national federation and a men's national championship held since 1979 that reached its 25th edition in 2025.",
+      "evidence": [
+        {
+          "url": "https://kathmandupost.com/sports/2025/05/03/for-nepal-global-chess-is-no-child-s-play",
+          "title": "For Nepal, Global Chess is no child's play",
+          "publisher": "The Kathmandu Post, by Nayak Paudel (3 May 2025)",
+          "supports": "\"There is not a single district in the country without chess players.\" \"Modern Nepal's first national championship, for men, took place in 1979, but women had to wait until 2008.\" The federation president notes many casual players but few professionals."
+        },
+        {
+          "url": "https://ekantipur.com/sports/2025/01/20/rashtriya-buddhichal-from-jan-13-at-hetaunda-03-47.html",
+          "title": "राष्ट्रिय बुद्धिचाल माघ १३ देखि हेटौंडामा (National chess from Magh 13 in Hetauda)",
+          "publisher": "Kantipur (Magh 7, 2081, about 20 January 2025)",
+          "supports": "Federation event: \"२५ औं पुरुष र १० औं महिला राष्ट्रिय बुद्धिचाल प्रतियोगिता\" (25th men's and 10th women's national chess championship), organised by the Nepal Chess Federation (नेपाल बुद्धिचाल महासंघ)."
+        },
+        {
+          "url": "https://kathmandupost.com/valley/2019/05/31/from-military-advisers-to-priests-a-chess-park-welcomes-everyone",
+          "title": "From military advisers to priests, a chess park welcomes everyone",
+          "publisher": "The Kathmandu Post, by Anup Ojha (31 May 2019)",
+          "supports": "\"According to the Nepal Chess Association, there are around 30 chess clubs across the country, but many are inactive.\" Kathmandu's Thapathali Chess Park offers 30 free boards for about 60 players daily."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Federation structure and press agree, but no current count of rated or registered players was confirmed from a primary source, so it stays medium."
+    },
+    {
+      "rank": 4,
+      "name": "Flush (fanash, three-card)",
+      "localName": "Flush, Fanash",
+      "slug": "teen-patti",
+      "kind": "card",
+      "why": "The three-card game Nepalis call flush or fanash is described as one of the most common card games at Dashain and a regular part of Tihar card sessions.",
+      "evidence": [
+        {
+          "url": "https://english.onlinekhabar.com/popular-card-games-dashain.html",
+          "title": "7 popular card games to play during Dashain",
+          "publisher": "Onlinekhabar (12 October 2023)",
+          "supports": "Fanash is \"probably one of the most common and popular card games played during Dashain\"; each player gets three face-down cards and the highest combination wins; described as simple and suitable for the whole family."
+        },
+        {
+          "url": "https://myrepublica.nagariknetwork.com/news/juwako-khaal",
+          "title": "Juwako khaal",
+          "publisher": "Republica (undated)",
+          "supports": "Names flush among Tihar card games: \"The three-card Flush tests your own daring and in-between shows how lucky you are,\""
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Matched to the `teen-patti` slug because the rules described (three cards, highest combination wins) are the same game as Indian teen patti. Treating fanash and flush as one game is a judgment: the two sources use different names. Usually played for small stakes among family and friends; listed as a game."
+    },
+    {
+      "rank": 5,
+      "name": "Callbreak (call bridge)",
+      "localName": "कलब्रेक (Callbreak)",
+      "slug": "call-bridge",
+      "kind": "card",
+      "why": "Callbreak, a four-player spades-like game without partners, is a standard Nepali card game, and a Nepal-made Callbreak app is one of only two Nepali apps with more than 100 million users.",
+      "evidence": [
+        {
+          "url": "https://www.pagat.com/national/nepal.html",
+          "title": "Card Games in Nepal",
+          "publisher": "Pagat (John McLeod)",
+          "supports": "Lists Call Bridge / Call Break among Nepal's card games: it \"is a four-player game similar to the American game Spades, but played without partners.\""
+        },
+        {
+          "url": "https://ekantipur.com/en/feature/2024/06/02/yarsas-ludo-entertaining-20-crores-17-01.html",
+          "title": "Yarsa's Ludo Entertaining 20 Crores",
+          "publisher": "Kantipur, by Sajana Baral (Jestha 20, 2081, about 2 June 2024)",
+          "supports": "App evidence, supporting only: the Callbreak app made by Tesla Tech of Lalitpur is one of the only two Nepal-made apps \"with more than 100 million users so far\". Users are worldwide, many likely in India."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Same game as the call bridge (call break) of Bangladesh and India, so it reuses `call-bridge`. Onlinekhabar's 2023 Dashain list does not include it, and no press source ranks it; one general card games site calls it Nepal's most popular card game, which was not used as evidence. Carrom and bagh chal were the alternatives for this slot (see openQuestions)."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "UNO",
+      "localName": "UNO",
+      "slug": "uno",
+      "kind": "card",
+      "why": "UNO is the one published game in Onlinekhabar's guide to popular Dashain card games, where it is played especially by younger family members.",
+      "evidence": [
+        {
+          "url": "https://english.onlinekhabar.com/popular-card-games-dashain.html",
+          "title": "7 popular card games to play during Dashain",
+          "publisher": "Onlinekhabar (12 October 2023)",
+          "supports": "Describes UNO as \"a beloved and one of the popular card games that is played during Dashain gatherings\", \"especially among the young members of the family.\""
+        }
+      ],
+      "confidence": "low",
+      "notes": "A single national source and no sales data."
+    },
+    {
+      "rank": 2,
+      "name": "Monopoly",
+      "localName": "Monopoly",
+      "slug": "monopoly",
+      "kind": "board",
+      "why": "Monopoly is one of the five board games the Kathmandu Post names as the most popular in Nepal in the 1990s.",
+      "evidence": [
+        {
+          "url": "https://kathmandupost.com/art-culture/2019/12/19/going-back-to-board-games",
+          "title": "Going back to board games",
+          "publisher": "The Kathmandu Post, by Srizu Bajracharya (19 December 2019)",
+          "supports": "\"the most popular board games in the 90s were chess, ludo, snakes and ladder, Scrabble and Monopoly.\" The article adds that these games have \"become almost obsolete\" as tabletop play makes a comeback."
+        }
+      ],
+      "confidence": "low",
+      "notes": "The source describes the 1990s, not today. No Nepal edition, sales figure or current source was found."
+    },
+    {
+      "rank": 3,
+      "name": "Scrabble",
+      "localName": "Scrabble",
+      "slug": "scrabble",
+      "kind": "tile",
+      "why": "Scrabble was one of Nepal's most popular board games in the 1990s and has a small organised scene of clubs and school players today.",
+      "evidence": [
+        {
+          "url": "https://kathmandupost.com/art-culture/2019/12/19/going-back-to-board-games",
+          "title": "Going back to board games",
+          "publisher": "The Kathmandu Post, by Srizu Bajracharya (19 December 2019)",
+          "supports": "\"the most popular board games in the 90s were chess, ludo, snakes and ladder, Scrabble and Monopoly.\""
+        },
+        {
+          "url": "https://www.thedailystar.net/node/1727002",
+          "title": "Lalmonirhat school organises 1st int'l Scrabble competition",
+          "publisher": "The Daily Star, Bangladesh (8 April 2019)",
+          "supports": "At a school Scrabble championship in Bangladesh, \"Among the participants, 10 were students from nine schools in Nepal, while 66 were students from 32 schools in Bangladesh.\""
+        },
+        {
+          "url": "https://republicaorigin.nagariknetwork.com/news/the-love-for-words-through-scrabble",
+          "title": "The love for words through Scrabble",
+          "publisher": "Republica (undated)",
+          "supports": "The page could not be opened; from the search result: describes the Nepal Scrabble Club in Kathmandu as the first and only Scrabble club in Nepal, whose first official meet drew school students, artists, musicians and businessmen."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Organised play exists but is small. WESPA player records found in search mention a 4th Nepal International Scrabble Championship in January 2024, but those pages could not be opened."
+    }
+  ],
+  "openQuestions": "No survey or sales data on what Nepalis play was found, so both lists rest on press and reference sources. Carrom is called a popular pastime by Wikipedia and is shown in a Republica photo of village players, but no federation, league or press evidence of its scale turned up, so it was left off. Bagh chal, Nepal's own tiger and goats game, is described by Wikipedia as \"still popular today\", but the Kathmandu Post (2021) calls it a game \"on the brink of extinction\" and quotes a stallholder saying \"No Nepali buys the Bagh Chal board. Only foreigners buy it.\", and The Annapurna Express (November 2025) says it is \"fading into obscurity\"; it belongs on the page as heritage but not in a popularity top five on this evidence. Callbreak versus carrom or bagh chal for fifth is a judgment. Other Nepali card games: jhyap (dhumbal), kitty, jutpatti, 29 and 3-2-5; langur burja (crown and anchor) and kauda (cowries) are Tihar staples but are gambling games and are excluded. Only four modern games could be defended: no current source on Monopoly, Scrabble or board game cafes was found. The Nepali-made game Samrajya sold a first edition of 200 and a second of 500 copies (B360, 2018), too few for a top-five place, though its maker Alchi now runs over 60 retail stores (Kathmandu Post, January 2026). Catan was dropped on review: its only evidence is one Kathmandu hobby group of 20 to 30 people (2017 to 2019 coverage), which shows a niche, not national play."
+}

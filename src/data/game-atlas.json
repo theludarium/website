@@ -1417,7 +1417,7 @@
       "traditional": [
         {
           "rank": 1,
-          "slug": "checkers",
+          "slug": "international-draughts",
           "name": "Draughts (international draughts)",
           "localName": "Jeu de dames / dames",
           "why": "Draughts is the street and club game of DR Congo, with a state-recognized federation, 136 clubs in 11 provinces, national championships, and a place in popular culture.",
@@ -1538,6 +1538,613 @@
               "title": "La RDC remporte la phase classique du tournoi de scrabble devant la France",
               "publisher": "ACP (Agence Congolaise de Presse)",
               "supports": "30 July 2023: at the Scrabble tournament held alongside the 9th Jeux de la Francophonie in Kinshasa, the DRC won the classic phase ahead of France, 180 points to 110; seven of the 16 players were Congolese."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "iso2": "CI",
+      "slug": "ivory-coast",
+      "name": "Ivory Coast",
+      "numericId": "384",
+      "focus": [
+        -5.6,
+        7.6
+      ],
+      "zoom": 4.4,
+      "summary": "Ivory Coast is the home of awale, the name French speakers worldwide use for oware, and the tourism and leisure ministry calls it one of the country's best-known games among more than 428 traditional games and variants it has recorded. Draughts (les dames) has a national federation, hosted a world championship in Abidjan in 2018 and won the African title in 2026, and chess is a smaller but growing federation sport. Among modern games, French-language Scrabble stands out: the national team won the francophone world inter-nations title in 2023 and the African championship in 2025 and 2026.",
+      "researchedOn": "2026-12-01",
+      "traditional": [
+        {
+          "rank": 1,
+          "slug": "oware",
+          "name": "Awale (oware, mancala)",
+          "localName": "Awalé",
+          "why": "Awale is the traditional game most tied to Ivorian identity: the ministry in charge of leisure calls it one of the best-known Ivorian games, and it has had Abidjan tournaments and a national championship launched with the sports ministry.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.fratmat.info/article/207117/culture/jeux-traditionnels-tourisme-et-loisirs-comment-sauver-95-du-patrimoine-ludique-ancestral-ivoirien-",
+              "title": "Jeux traditionnels, tourisme et loisirs: Comment sauver 95% du patrimoine ludique ancestral ivoirien ?",
+              "publisher": "Fraternite Matin (Dircom Mintour et Loisirs), 5 August 2020",
+              "supports": "A ministry study names \"l'awalé\" as \"l'un des jeux les plus connus\" among Ivorian traditional games. The lead sociologist, Dr Roland Bini, warns that \"95% des jeux traditionnels de l'ordre de 50 en moyenne, par aire géographique et culturelle du pays tendent à disparaître.\""
+            },
+            {
+              "url": "https://news.abidjan.net/articles/692018/cote-divoire-lancement-du-premier-championnat-national-dawale",
+              "title": "Cote d'Ivoire: lancement du premier championnat national d'Awale",
+              "publisher": "Abidjan.net, 11 May 2021",
+              "supports": "The first national awale championship, \"L'Awalé d'Or\", was launched on 8 May 2021 in Angre (Abidjan-Cocody) with a representative of the sports minister present; its initiator, journalist André Silver Konan, aimed to \"créer une économie sportive autour du jeu de l'Awalé\" and called the game a \"patrimoine incroyable de la culture ivoirienne et africaine.\""
+            },
+            {
+              "url": "https://www.fratmat.info/article/75313/Sports/jeux-de-la-francophonie-vers-linscription-de-lawale-aux-prochaines-editions",
+              "title": "Jeux de la francophonie : Vers l'inscription de l'awale aux prochaines editions",
+              "publisher": "Fraternite Matin (Dircom D.A.A.), 17 May 2017",
+              "supports": "An awale tournament in Cocody, Abidjan, held its final \"sur une participation de 65 joueurs\"; the organizing committee's president said the game has gained \"une reconnaissance nationale\" in Ivory Coast."
+            },
+            {
+              "url": "https://www.afrik.com/les-secrets-de-l-awale",
+              "title": "Les secrets de l'awale",
+              "publisher": "Afrik.com (Olivia Marsaud), 28 August 2003",
+              "supports": "Says that in Ivory Coast there is \"pas une famille qui ne possède le sien\" (hardly a family without its own board), and calls awale \"le jeu de tactique le plus répandu sur le continent, notamment en Afrique de l'Ouest.\""
+            },
+            {
+              "url": "https://www.fratmat.info/article/2645763/culture/jeux-traditionnels-ivoiriens-428-tresors-pour-reinventer-les-loisirs-de-demain",
+              "title": "Jeux traditionnels ivoiriens : 428 tresors pour reinventer les loisirs de demain",
+              "publisher": "Fraternite Matin (Salif D. Cheickna), 10 November 2026",
+              "supports": "The tourism and leisure ministry has recorded \"plus de 428 jeux et variantes\"; the article names \"L'Awalé\" first among them, alongside Kpe, Kikouri, Fohr, Guiho and Assoa."
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "international-draughts",
+          "name": "International draughts",
+          "localName": "Dames, jeu de dames",
+          "why": "Draughts has a national federation, hosted a world championship in Abidjan, produces African champions, and still gathers neighbourhood players in Abidjan.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.fratmat.info/index.php/sports/jeu-de-dames-le-championnat-du-monde-a-abidjan",
+              "title": "Jeu de dames: Le championnat du monde a Abidjan",
+              "publisher": "Fraternite Matin (Celeste Kolia), 5 February 2018",
+              "supports": "The Federation ivoirienne de jeu de dames (president Goue Bi Basile) was to host a world championship in Abidjan from 23 to 30 April 2018, with about 500 athletes from 20 countries expected; it was called \"une grande première en Côte d'Ivoire et en Afrique.\""
+            },
+            {
+              "url": "https://www.fratmat.info/article/2641358/sports/scrabble-et-jeux-de-dames-la-cote-divoire-sur-le-toit-de-lafrique-en-2026",
+              "title": "Scrabble et jeux de dames: la Cote d'Ivoire sur le toit de l'Afrique en 2026",
+              "publisher": "Fraternite Matin (Salif D. Cheickna), 17 April 2026",
+              "supports": "In draughts, Ivory Coast \"a décroché le titre de champion d'Afrique 2026\"."
+            },
+            {
+              "url": "https://www.aip.ci/cote-divoire-aip-le-jeu-de-dames-rassemble-les-habitants-autour-de-la-memoire-et-du-vivre-ensemble-a-koumassi/",
+              "title": "Cote d'Ivoire-AIP/ Le jeu de dames rassemble les habitants autour de la memoire et du vivre ensemble a Koumassi",
+              "publisher": "Agence Ivoirienne de Presse (Kamongnin Sylla), 13 September 2026",
+              "supports": "At a neighbourhood tournament final in Koumassi, Abidjan, the organizer said \"près d'une soixantaine de personnes se retrouve régulièrement autour du jeu de dames\"; the winner called it \"un jeu d'amusement, d'harmonie et de rassemblement.\""
+            },
+            {
+              "url": "https://news.abidjan.net/articles/332272/championnat-dafrique-des-nations-de-jeux-de-dames-2009-la-cote-divoire-abrite-les-competitions",
+              "title": "Championnat d'Afrique des nations de jeux de dames 2009: la Cote d'Ivoire abrite les competitions",
+              "publisher": "Abidjan.net (L'intelligent d'Abidjan, J.P.B), 28 May 2009",
+              "supports": "The FIJD (Federation ivoirienne de jeu de dames) organized the African nations championship in Abidjan, 18 May to 3 June 2009; \"Ce sont au total cinq(5) pays qui participent à ce championnat\", with Ivory Coast fielding two teams."
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "slug": "chess",
+          "name": "Chess",
+          "localName": "Échecs",
+          "why": "Chess has an active FIDE federation with national rapid, blitz and classical championships and school academies, and Ivorian press describes it as growing, though it is a smaller scene than draughts.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://www.fratmat.info/article/2639624/sports/federation-ivoirienne-des-echecs-la-saison-ouverte-sous-de-meilleurs-auspices",
+              "title": "Federation ivoirienne des echecs: la saison ouverte sous de meilleurs auspices",
+              "publisher": "Fraternite Matin (Paul Bagnini), 27 January 2026",
+              "supports": "More than 100 players took part in the 2025-2026 season opening; \"le jeu d'échecs est en train de prendre des proportions plus importantes en Côte d'Ivoire\" and \"Les écoles ou académies également rivalisent pour sortir les meilleurs joueurs du pays\"."
+            },
+            {
+              "url": "https://fr.allafrica.com/stories/202512020253.html",
+              "title": "Cote d'Ivoire: Federation ivoirienne des echecs - Hermann Yobouet, champion de Cote d'Ivoire",
+              "publisher": "AllAfrica, republishing Fraternite Matin (Paul Bagnini), 2 December 2025",
+              "supports": "Reports the 2024-2025 national finals at the Universite internationale d'Abidjan and describes the federation as one \"qui monte en puissance au fil des années\"; the president promised \"une enveloppe de 1 million au champion\" next season."
+            }
+          ]
+        }
+      ],
+      "modern": [
+        {
+          "rank": 1,
+          "slug": "scrabble",
+          "name": "Scrabble (French)",
+          "localName": "Scrabble",
+          "why": "Ivory Coast is one of the strongest countries in francophone Scrabble, with a national federation, clubs, school programs and a junior championship, a 2023 world inter-nations title and African titles in 2025 and 2026.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.fratmat.info/article/2633630/sports/scrabble-francophone-2025-la-cote-divoire-sacree-championne-dafrique-au-congo-",
+              "title": "Scrabble francophone 2025: la Cote d'Ivoire sacree championne d'Afrique au Congo",
+              "publisher": "Fraternite Matin (Salif D. Cheickna), 5 May 2025",
+              "supports": "At the 9th African championship in DR Congo, 24 April to 3 May 2025, the Ivorian team \"ont décroché le prestigieux titre de champion d'Afrique\", winning gold in the Elite and Inter-Nations events; the win \"confirme également la montée en puissance du scrabble ivoirien.\""
+            },
+            {
+              "url": "https://www.fratmat.info/article/2641358/sports/scrabble-et-jeux-de-dames-la-cote-divoire-sur-le-toit-de-lafrique-en-2026",
+              "title": "Scrabble et jeux de dames: la Cote d'Ivoire sur le toit de l'Afrique en 2026",
+              "publisher": "Fraternite Matin (Salif D. Cheickna), 17 April 2026",
+              "supports": "Ivory Coast \"est sacrée championne d'Afrique de Scrabble francophone 2026\" in Burkina Faso, with gold and silver in the classic event."
+            },
+            {
+              "url": "https://www.koaci.com/article/2023/07/25/cote-divoire/societe/cote-divoire-championnat-du-monde-de-scrabble-les-elephants-decrochent-lor-en-suisse_171073.html",
+              "title": "Cote d'Ivoire: Championnat du monde de scrabble, les Elephants decrochent l'or en Suisse",
+              "publisher": "Koaci, 25 July 2023",
+              "supports": "\"La Côte d'Ivoire championne du monde de scrabble !\" at the 2023 francophone inter-nations world championship in Bulle (spelled Bulles in the article), Switzerland, won by a five-player team \"sans moyens quasiment\"."
+            },
+            {
+              "url": "https://www.aip.ci/cote-divoire-aip-scrabble-beda-fabiola-laura-sacree-championne-nationale-junior-et-qualifiee-pour-le-mondial-2026/",
+              "title": "Cote d'Ivoire-AIP/ Scrabble: Beda Fabiola Laura sacree championne nationale junior et qualifiee pour le mondial 2026",
+              "publisher": "Agence Ivoirienne de Presse (AIP Bingerville), 30 March 2026",
+              "supports": "A junior national champion from the club \"Scrabbivores\" was crowned at the 2026 youth simultaneous event in Treichville; the deputy mayor announced \"l'ouverture prochaine de plusieurs cellules de scrabble dans les établissements scolaires de la commune\"; the Federation ivoirienne de scrabble (FIS) supports her."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "iso2": "CL",
+      "slug": "chile",
+      "name": "Chile",
+      "numericId": "152",
+      "focus": [
+        -71,
+        -33
+      ],
+      "zoom": 2.4,
+      "summary": "Chile plays cards at the sobremesa: carioca, a rummy game played with two English decks, is named the country's favorite, and brisca and escoba keep the 40 card Spanish deck in daily use, with brisca clubs of older adults meeting every day in Valparaíso and Villa Alemana. Chess has a century old national club and a busy youth circuit, and truco survives in the far south. On the modern side Chile grew its own collectible card game, Mitos y Leyendas, which claimed some 300,000 players in 2004 and is back in print, while Catan has run a national championship for years and mass market games such as Monopoly and UNO fill family shelves.",
+      "researchedOn": "2026-12-01",
+      "traditional": [
+        {
+          "rank": 1,
+          "slug": "carioca",
+          "name": "Carioca",
+          "localName": "Carioca",
+          "why": "Carioca, a Chilean rummy game of tríos and escalas played over nine rounds with two English decks, is reported as the most popular card game in Chile and is a standing event in senior card tournaments.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.pagat.com/national/chile.html",
+              "title": "Card games in Chile",
+              "publisher": "Pagat (John McLeod)",
+              "supports": "\"Alonso Tapia tells me that the most popular game is Carioca.\" \"Other popular card games in Chile are Canasta, Poker and to some extent Bridge.\""
+            },
+            {
+              "url": "https://es.wikipedia.org/wiki/Carioca_(juego)",
+              "title": "Carioca (juego)",
+              "publisher": "Wikipedia (Spanish)",
+              "supports": "\"Se halla extendido en todo el Cono Sur, y particularmente en Chile.\" The game is spread by word of mouth with no governing body; the standard game has 9 rounds, each requiring set numbers of tríos or escalas."
+            },
+            {
+              "url": "https://www.24horas.cl/regiones/austral/magallanes-no-importa-la-edad-para-jugar-1322218",
+              "title": "Magallanes: no importa la edad para jugar",
+              "publisher": "24 Horas (TVN)",
+              "supports": "July 9, 2014: Punta Arenas senior tournament of \"juegos de salón\" where \"carioca, rummi, escoba y dominó son las modalidades\"; \"juegos como el carioca, la escoba y el dominó siguen más vigentes que nunca\"; the event drew \"más de 200 adultos mayores de Punta Arenas\" (the piece also says \"más de 150 jugadores\")."
+            },
+            {
+              "url": "https://www.pauta.cl/dato-en-pauta/2026/10/21/de-la-baraja-de-sobremesa-al-poker-online-como-evoluciono-el-juego-de-cartas-en-chile.html",
+              "title": "De la baraja de sobremesa al póker online: cómo evolucionó el juego de cartas en Chile",
+              "publisher": "Radio Pauta (Dato en Pauta)",
+              "supports": "October 21, 2026: \"La carioca, muy extendida en el país, se juega armando escalas y tríos con paciencia.\""
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "brisca",
+          "name": "Brisca (Chilean brisca)",
+          "localName": "Brisca",
+          "why": "Brisca is named with escoba as the most popular Spanish deck game in Chile, has northern and southern local variants, and supports daily clubs and regional tournaments of older players.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.pagat.com/national/chile.html",
+              "title": "Card games in Chile",
+              "publisher": "Pagat (John McLeod)",
+              "supports": "Games with Spanish packs of 40 cards \"are also very popular: the most popular are Brisca and Escoba\"; also describes Brisca Rematada, a Chilean three player game with a 32 card pack."
+            },
+            {
+              "url": "https://g5noticias.cl/?p=924423",
+              "title": "Quinto Torneo Regional de Brisca \"Centenario Teatro Pompeya\"",
+              "publisher": "G5 Noticias",
+              "supports": "October 18, 2026: the fifth regional brisca tournament in Villa Alemana, \"organizado por el Club de Adulto Mayor de Brisca de Villa Alemana\", drew \"40 parejas provenientes de distintas comunas de la región\"; a councilman says the club is \"parte del atractivo turístico y patrimonial de la comuna\"."
+            },
+            {
+              "url": "https://eldesconcierto.cl/arte/brisca-valparaiso-las-cartas-que-mantienen-viva-una-comunidad-n5463028",
+              "title": "Brisca en Valparaíso: las cartas que mantienen viva una comunidad",
+              "publisher": "El Desconcierto",
+              "supports": "\"Cerca de 20 adultos mayores se reúnen en una esquina de Valparaíso para jugar brisca\" daily; the club has played with a Spanish deck since 2002."
+            },
+            {
+              "url": "https://www.pauta.cl/dato-en-pauta/2026/10/21/de-la-baraja-de-sobremesa-al-poker-online-como-evoluciono-el-juego-de-cartas-en-chile.html",
+              "title": "De la baraja de sobremesa al póker online: cómo evolucionó el juego de cartas en Chile",
+              "publisher": "Radio Pauta (Dato en Pauta)",
+              "supports": "\"La brisca y la escoba, de baraja española, ponen a prueba la memoria y el cálculo\"; \"la brisca tiene incluso variantes locales, la del norte y la del sur\"."
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "slug": "chess",
+          "name": "Chess",
+          "localName": "Ajedrez",
+          "why": "Chess has a national federation running school and youth championships, a national club founded in 1924, and new international opens in Santiago, but no player count was found.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.13.cl/c/programas/espacio-13c/club-ajedrez-de-chile-celebra-su-primer-centenario-con-clases-talleres",
+              "title": "Club de Ajedrez de Chile celebra su primer centenario con clases y talleres",
+              "publisher": "Canal 13",
+              "supports": "June 27, 2025: on 27 September 1924 President Arturo Alessandri \"cortaba la cinta del Club de Ajedrez de Chile\"; a Santiago municipal agreement will bring chess to \"varios establecimientos educacionales de la comuna\"."
+            },
+            {
+              "url": "https://www.emol.com/noticias/Deportes/2026/02/03/1190524/chess-open-santiago-jorge-elias.html",
+              "title": "Chess Open Santiago",
+              "publisher": "Emol",
+              "supports": "February 3, 2026: the first Chess Open Santiago at the Club de Ajedrez de Chile drew \"casi 150 inscritos de más de 10 nacionalidades\"; GM Rodrigo Vásquez: \"Me encontré a un montón de jóvenes que están jugando súper bien.\""
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Chilean_Chess_Championship",
+              "title": "Chilean Chess Championship",
+              "publisher": "Wikipedia",
+              "supports": "The national chess championship of Chile, organised by the national federation (FENACH)."
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "slug": "escoba",
+          "name": "Escoba",
+          "localName": "Escoba",
+          "why": "Escoba, the fishing game where captures add up to 15, is named beside brisca as Chile's most popular Spanish deck game and appears in senior card tournaments.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://www.pagat.com/national/chile.html",
+              "title": "Card games in Chile",
+              "publisher": "Pagat (John McLeod)",
+              "supports": "Of the Spanish deck games, \"the most popular are Brisca and Escoba\", played the same way as in Spain."
+            },
+            {
+              "url": "https://www.24horas.cl/regiones/austral/magallanes-no-importa-la-edad-para-jugar-1322218",
+              "title": "Magallanes: no importa la edad para jugar",
+              "publisher": "24 Horas (TVN)",
+              "supports": "July 9, 2014: escoba is one of the four disciplines of the Punta Arenas senior tournament, with carioca, rummi and dominó."
+            },
+            {
+              "url": "https://www.pauta.cl/dato-en-pauta/2026/10/21/de-la-baraja-de-sobremesa-al-poker-online-como-evoluciono-el-juego-de-cartas-en-chile.html",
+              "title": "De la baraja de sobremesa al póker online: cómo evolucionó el juego de cartas en Chile",
+              "publisher": "Radio Pauta (Dato en Pauta)",
+              "supports": "Names la escoba with la brisca as the Spanish deck games that test memory and calculation."
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "slug": "truco",
+          "name": "Truco (Chilean truco)",
+          "localName": "Truco",
+          "why": "Truco is played mainly in southern Chile, with rules somewhat different from Argentina's, and is rooted enough in Magallanes for the regional culture council to run a truco championship.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://www.pagat.com/national/chile.html",
+              "title": "Card games in Chile",
+              "publisher": "Pagat (John McLeod)",
+              "supports": "\"In the south, Truco is played, with somewhat different rules from those used in Argentina\"; the card ranking is the same as in Argentina."
+            },
+            {
+              "url": "https://www.cultura.gob.cl/agendacultural/las-cartas-estan-echadas-segunda-edicion-del-campeonato-regional-de-truco/",
+              "title": "Las cartas están echadas: segunda edición del Campeonato Regional de Truco",
+              "publisher": "Ministerio de las Culturas, las Artes y el Patrimonio",
+              "supports": "October 16, 2015: the regional culture council held \"la segunda versión del Campeonato de Truco\" in Punta Arenas; truco is \"arraigada entre los magallánicos\" and \"Llegó a la región a comienzos del siglo XIX de la mano europeos.\""
+            }
+          ]
+        }
+      ],
+      "modern": [
+        {
+          "rank": 1,
+          "slug": "mitos-y-leyendas",
+          "name": "Mitos y Leyendas",
+          "localName": "Mitos y Leyendas (MyL)",
+          "why": "Chile's own collectible card game, sold in kiosks since 2000, claimed a community of some 300,000 players by 2004 and is back with reprints, national tournaments and record prize events.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.emol.com/noticias/magazine/2004/03/05/140657/mitos-y-leyendas-lanza-manana-su-decima-edicion.html",
+              "title": "Mitos y Leyendas lanza mañana su décima edición",
+              "publisher": "Emol",
+              "supports": "March 5, 2004: \"En Chile, la comunidad bordea los 300 mil jugadores y destaca por su diversidad de edades y transversalidad socioeconómica.\" \"Más de mil jugadores se reunirán este sábado 6 de marzo\" at a Santiago mall."
+            },
+            {
+              "url": "https://www.biobiochile.cl/noticias/sociedad/curiosidades/2024/06/14/anuncian-torneo-de-mitos-y-leyendas-con-un-premio-mayor-a-un-millon-de-pesos.shtml",
+              "title": "Anuncian torneo de Mitos y Leyendas con un premio mayor a un millón de pesos",
+              "publisher": "BioBioChile",
+              "supports": "June 14, 2024: the game \"se ha mantenido como uno de los favoritos entre los jugadores de TCG del país\" and is \"experimentando un renacimiento\" with the reprint of its first block; \"Acudirán aproximadamente 350 competidores de todo el país\"."
+            },
+            {
+              "url": "https://www.encancha.cl/enlahora/tendencias/2025/07/05/te-imaginas-ganar-mas-de-30000000-por-jugar-cartas-el-impresionante-mundo-financiero-de-los-torneos-de-tcg/",
+              "title": "¿Te imaginas ganar más de 30.000.000 por jugar cartas?",
+              "publisher": "En Cancha",
+              "supports": "July 5, 2025: 25 years since the cards first went on sale on June 30, 2000 in Salo kiosks; apart from a 2010 to 2014 hiatus the game has had \"campeonatos de alta competitividad\", the most prized being the Torneo Nacional."
+            },
+            {
+              "url": "https://radio.uchile.cl/?p=872232",
+              "title": "Centro Cultural La Moneda celebra el Mes del Diseño con inédita exposición sobre los juegos de mesa en Chile",
+              "publisher": "Radio Universidad de Chile",
+              "supports": "October 2025: the exhibition \"Mesa compartida: el juego de mesa en Chile\" features local productions of 2000 to 2010 \"como las cartas Mitos y Leyendas\"."
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "catan",
+          "name": "Catan",
+          "localName": "Catan",
+          "why": "Catan has had a Chilean national championship run by its local publisher for years, with high turnout and a direct place at the world championship for the winner.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.radioagricultura.cl/entretencion/ingeniera-civil-se-corona-campeona-nacional-de-catan-2026_20260830/",
+              "title": "Ingeniera civil se corona campeona nacional de Catan 2026",
+              "publisher": "Radio Agricultura",
+              "supports": "August 30, 2026: the tournament was \"la competencia organizada por Devir Chile\"; Devir Chile's marketing head: \"El torneo de Catán se ha transformado en una hermosa tradición\"; the champion earned \"un cupo directo\" to the 2027 world championship."
+            },
+            {
+              "url": "https://www.24horas.cl/tendencias/ocio/catan-camila-ogaz-chilena-mundial-",
+              "title": "Camila Ogaz, la chilena que irá al Mundial de Catan",
+              "publisher": "24 Horas (TVN)",
+              "supports": "September 3, 2026: \"En una jornada marcada por la alta convocatoria y un exigente nivel competitivo\"; Devir Chile: \"Estamos profundamente felices con la alta participación.\""
+            },
+            {
+              "url": "https://www.radioagricultura.cl/tendencias/dia-del-nino-juegos-de-mesa-ganan-terreno-como-alternativa-a-las-pantallas_20260808/",
+              "title": "Día del Niño: juegos de mesa ganan terreno como alternativa a las pantallas",
+              "publisher": "Radio Agricultura",
+              "supports": "August 8, 2026: Devir's Chilean recommendations open with Catan Junior, a \"versión adaptada del clásico juego de estrategia\"; demand for games rises in Chile around Día del Niño."
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "slug": "monopoly",
+          "name": "Monopoly",
+          "localName": "Monopoly",
+          "why": "Monopoly has a Chilean edition whose cities and landscapes were chosen by popular vote, and it is stocked by every major Chilean retailer.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://www.levelup.com/noticias/conoce-la-nueva-edicion-del-85-cumpleanos-de-monopoly/",
+              "title": "Conoce la nueva edición del 85 cumpleaños de Monopoly",
+              "publisher": "LevelUp",
+              "supports": "October 28, 2020: \"Chile también se hace presente con Monopoly Chile\", with \"representativas ciudades y paisajes que fueron elegidas por votación popular\"."
+            },
+            {
+              "url": "https://simple.ripley.cl/juego-de-mesa-monopoly-chile-nuevo-2000367794534p",
+              "title": "Juego de mesa Monopoly Chile Nuevo",
+              "publisher": "Ripley Chile (retailer listing)",
+              "supports": "Hasbro's Monopoly Chile, a board \"personalizado con las localidades más importantes de Chile\", on sale at a national department store."
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "slug": "uno",
+          "name": "UNO",
+          "localName": "UNO",
+          "why": "Chilean national news explains UNO's rules for a wide audience and calls it a deck that has captured many players' attention.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://www.24horas.cl/tendencias/ocio/uno-y-la-regla-del-2-asi-funciona",
+              "title": "UNO y la regla del 2: así funciona",
+              "publisher": "24 Horas (TVN)",
+              "supports": "December 5, 2023: UNO \"se ha vuelto popular con el paso de los años\", \"una baraja que ha capturado la atención de muchos\"."
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "slug": "que-dice-chile",
+          "name": "¡Qué dice Chile! (TV quiz board game)",
+          "localName": "¡Qué dice Chile!",
+          "why": "The board game of the television quiz show was one of the surprise best sellers at a leading Chilean toy chain for Día del Niño 2023.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://www.t13.cl/noticia/nacional/juego-mesa-dice-chile-destaca-entre-juguetes-mas-populares-para-dia-del-nino-27-7-2023",
+              "title": "Juego de mesa \"Qué dice Chile\" destaca entre juguetes más populares para el Día del Niño",
+              "publisher": "T13",
+              "supports": "July 27, 2023: Claudio Ansaldo of the Ansaldo toy chain: \"Una de las grandes sorpresas en ventas ha sido el juego de mesa 'Qué dice Chile'\"; it ranks fifth in the chain's top ten best selling toys; \"Llegan muchos preguntando por el juego ya que lo conocen por el programa de televisión.\""
+            },
+            {
+              "url": "https://simple.ripley.cl/juego-de-mesa-que-dice-chile-2000395599156p",
+              "title": "Juego de mesa Qué dice Chile",
+              "publisher": "Ripley Chile (retailer listing)",
+              "supports": "Sold by Ripley; the listing says the game is inspired by the popular television program of the same name."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "iso2": "CM",
+      "slug": "cameroon",
+      "name": "Cameroon",
+      "numericId": "120",
+      "focus": [
+        12.5,
+        6
+      ],
+      "zoom": 3.8,
+      "summary": "Cameroon plays draughts (le jeu de dames) on the 100-square international board in every region, has a federation with grandmasters and world blitz titles, and hosted the 2025 world championship in Yaounde. Songo, the seed-sowing game of the Beti and wider Ekang peoples, is the country's signature heritage game, now promoted together with Gabon and Equatorial Guinea. Ludo and cards fill family evenings and neighbourhood corners, while French-language Scrabble is the modern game with a national federation and a world champion.",
+      "researchedOn": "2026-12-01",
+      "traditional": [
+        {
+          "rank": 1,
+          "slug": "international-draughts",
+          "name": "International draughts",
+          "localName": "Jeu de dames, dames",
+          "why": "Draughts is played in every region of Cameroon on the 100-square board, with a federation that runs national championships, has produced world blitz champions, and hosted the 2025 world championship in Yaounde.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://cameroon-tribune.cm/article.html/50920/fr.html/details_2",
+              "title": "Interview : « nous avons pris contact avec des etablissements scolaires »",
+              "publisher": "Cameroon Tribune (Elizabeth Mosima), 8 September 2022",
+              "supports": "Federation (Fecadames) president Claude Ngondiep: \"Le jeu de dames se joue dans toutes les régions et jusqu'aux plus petits recoins du Cameroun.\" \"Toutefois, il se pratique davantage en dilettante beaucoup plus comme un loisir ou un passe-temps.\" Competitive play is currently in six regions (Adamaoua, Centre, Est, Littoral, Ouest and Sud)."
+            },
+            {
+              "url": "https://www.cameroon-tribune.cm/article.html/50921/en.html/details_2",
+              "title": "Draughts : Board Game Gaining International Fame",
+              "publisher": "Cameroon Tribune (Elizabeth Mosima), 8 September 2022",
+              "supports": "\"The sports discipline is attracting many young Cameroonians during the past few years.\" \"At the individual level Cameroon has won five African titles.\" \"The most widespread form in Cameroon is that which is played on a draught board with 100 cases with 20 black pieces.\" A competition drew \"some 66 draughts players\"."
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/2025_World_Draughts_Championship",
+              "title": "2025 World Draughts Championship",
+              "publisher": "Wikipedia",
+              "supports": "Held at the Yaounde Multipurpose Sports Complex, Yaounde, Cameroon, \"from 6 to 23 June, 2025\"; \"Forty players competed in the tournament.\""
+            },
+            {
+              "url": "https://cameroon-tribune.cm/article.html/81443/fr.html/details_2",
+              "title": "Jeu de dames: Boris Kamdem, champion du Cameroun",
+              "publisher": "Cameroon Tribune, 8 October 2026",
+              "supports": "The 5th national individual senior championship was played in Douala, 27 September to 4 October 2026, on the \"modèle 100 cases, international\"; Boris Kamdem of the Yaounde club Le Graal won."
+            },
+            {
+              "url": "https://cameroon-tribune.cm/article.html/77489/fr.html/details_2",
+              "title": "Jeu de dames : Ca cogite",
+              "publisher": "Cameroon Tribune (MATIA), 9 June 2026",
+              "supports": "The federation's Yaounde World Cup 2026 \"oppose 53 joueurs venus de 11 pays africains et européens\"; Cameroonian grandmasters Jean-Marc Ndjofang and Leopold Kouogue and others \"ont tous été champions du monde 2022 des parties blitz\"; the hosts wanted to make up for \"des championnats du monde décevants en 2025 à la maison.\""
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "songo",
+          "name": "Songo (mancala)",
+          "localName": "Songo, Songo'o",
+          "why": "Songo is the heritage strategy game of the Ekang (Beti and Fang) peoples of the forest regions, with fan associations and competitions in Yaounde and a regional heritage drive with Gabon and Equatorial Guinea.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://afrique.le360.ma/societe/cameroun-songoo-un-jeu-de-strategie-qui-dame-le-pion-aux-siecles_OLWFTQK2SVALRJGIS5PTRYQOWE/",
+              "title": "Cameroun: Songo'o, un jeu de strategie qui dame le pion aux siecles",
+              "publisher": "Le360 Afrique (Jean-Paul Mbia, Yaounde), 19 September 2023",
+              "supports": "Calls songo'o \"un jeu de stratégie prisé des peuples de la forêt\", \"pratiqué en grande partie par le peuple Ekang\", with an Eton variant; \"ce jeu s'est démocratisé au point où tout individu peut désormais s'en procurer.\" Fan associations such as \"Songo'o kulu du quartier Mokolo\" in Yaounde, and groups that \"organisent régulièrement des compétitions nationales et internationales.\""
+            },
+            {
+              "url": "https://fr.journalducameroun.com/songo-memoire-vivante-dafrique-centrale-en-quete-dun-destin-commun/",
+              "title": "Songo, memoire vivante d'Afrique centrale en quete d'un destin commun",
+              "publisher": "Journal du Cameroun (Dimitri Mebenga), 18 May 2026",
+              "supports": "Calls songo \"le célèbre jeu traditionnel d'Afrique centrale\", traditionally played in \"aux cours familiales et aux places publiques\"; a Commission sous-regionale du Songo held workshops in Yaounde, 11 to 14 May 2026, with delegations from Cameroon, Gabon and Equatorial Guinea to harmonize rules and write the game into the region's cultural and education policies."
+            },
+            {
+              "url": "https://cameroon-tribune.cm/article.html/79956/fr.html/details_2",
+              "title": "Patrimoine culturel: Le songo a l'honneur",
+              "publisher": "Cameroon Tribune (Lionel Ayie), 25 August 2026",
+              "supports": "At a four-day mind-games competition at the Musee national de Yaounde, songo was among the \"disciplines en compétition\" and \"s'est particulièrement distingué\"; a UNESCO representative said its heritage value \"mérite d'être davantage valorisée\"."
+            },
+            {
+              "url": "https://www.memoireonline.com/02/22/12681/m_Jeux-d-argent-et-changement-social-a-Yaounde20.html",
+              "title": "Jeux d'argent et changement social a Yaounde",
+              "publisher": "Memoire Online (Badel Essala, master's thesis in sociology, Universite de Yaounde I, 2018)",
+              "supports": "Observes adults playing \"le Ludo et le Songo, déguisés en de simples jeux de société dans différents lieux public\" in Yaounde neighbourhoods."
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "slug": "ludo",
+          "name": "Ludo",
+          "localName": "Ludo",
+          "why": "Ludo appears in Cameroonian accounts of family game time and is played in neighbourhood corners in Yaounde and Douala, though no source measures how widely.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://www.237online.com/a-quoi-jouaient-les-camerounais-autrefois-et-aujourdhui-et-ce-que-cela-revele-sur-levolution-sociale/",
+              "title": "A quoi jouaient les Camerounais autrefois et aujourd'hui, et ce que cela revele sur l'evolution sociale",
+              "publisher": "237online (Rodrigue Batag), 11 June 2026",
+              "supports": "\"Les familles jouaient aux cartes, aux dames, au ludo et à des jeux de société\" \"pendant les vacances, les coupures de courant, les jours de pluie et les visites.\""
+            },
+            {
+              "url": "https://www.memoireonline.com/02/22/12681/m_Jeux-d-argent-et-changement-social-a-Yaounde20.html",
+              "title": "Jeux d'argent et changement social a Yaounde",
+              "publisher": "Memoire Online (Badel Essala, master's thesis in sociology, Universite de Yaounde I, 2018)",
+              "supports": "Says \"le Ludo, le Songo ou même la Carte, ont la particularité de captiver toute l'attention de ceux qui s'y adonnent\", with a photo of a ludo game at a drinks depot in Melen, Yaounde."
+            },
+            {
+              "url": "https://www.camer.be/88661/11:1/cameroun-addiction-au-jeu-un-technicien-de-douala-perd-ses-economies-et-tente-de-recuperer-sa-mise-cameroon.html",
+              "title": "Cameroun - Addiction au jeu: un technicien de Douala perd ses economies et tente de recuperer sa mise",
+              "publisher": "Camer.be, republishing Cameroon Tribune, 17 March 2025",
+              "supports": "Describes Bas peuple in Douala as \"un quartier de Douala où se retrouvent les passionnés de jeux d'argent comme les cartes et le ludo.\""
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "slug": "chess",
+          "name": "Chess",
+          "localName": "Échecs",
+          "why": "Chess has a FIDE federation that sends a national team to the Olympiad and runs open tournaments of about 120 players in Yaounde, a modest scene compared with draughts.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://cameroon-tribune.cm/article.html/77347/fr.html/details_2",
+              "title": "Cameroon Chess Federation: Sports Season Launched",
+              "publisher": "Cameroon Tribune (Dilian Welleng), 4 June 2026",
+              "supports": "The federation (FECADE) launched its 2026 season on 30 May 2026 at the Yaounde Multipurpose Sports Complex with a Unity Tournament of \"approximately 120 players from Cameroon and abroad\", organised \"to further popularise the discipline.\""
+            },
+            {
+              "url": "https://cameroon-tribune.cm/article.html/80697/fr.html/details_2",
+              "title": "46e Olympiade d'echecs: 10 Camerounais sur l'echiquier",
+              "publisher": "Cameroon Tribune (Ines Kouna Nomo), 16 September 2026",
+              "supports": "\"Ils sont 10 joueurs à défendre les couleurs nationales\" at the 46th Chess Olympiad in Samarkand; federation president Didier Benjamin Banlock: \"C'est la meilleure équipe que le Cameroun ait jamais eue.\""
+            }
+          ]
+        }
+      ],
+      "modern": [
+        {
+          "rank": 1,
+          "slug": "scrabble",
+          "name": "Scrabble (French)",
+          "localName": "Scrabble",
+          "why": "French-language Scrabble has a national federation backed by the sports ministry, a Cameroonian world champion (2021) and repeated African titles, and Cameroon now hosts an international Super Masters event.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://cameroon-tribune.cm/article.html/43308/fr.html/details_2",
+              "title": "Championnats du monde de scrabble : le temps des honneurs",
+              "publisher": "Cameroon Tribune (Yannick Zanga), 5 November 2021",
+              "supports": "Cameroon \"a décroché pour la première fois le titre mondial de scrabble francophone\": Eric Salvador Tchouyo \"est devenu champion du monde le 26 octobre dernier à Aix-les-Bains en France\", beating compatriot Amedee Assomo, president of the Federation camerounaise de scrabble; Cameroon had already been \"sacré à trois reprises sur le plan continental.\""
+            },
+            {
+              "url": "https://www.cameroon-tribune.cm/article.html/75554/fr.html/details_2",
+              "title": "Super Masters de scrabble 2026: La mobilisation a commence",
+              "publisher": "Cameroon Tribune (Jovelle Tchuisseu), 3 March 2026",
+              "supports": "The sports minister chaired preparations for the 2nd Super Masters (11 to 15 March 2026, Nkam, Littoral), calling it \"un rendez-vous incontournable de l'univers sportif camerounais\", and asked the Cameroonian Scrabble Federation to arrange it with the ministry."
+            },
+            {
+              "url": "https://cameroon-tribune.cm/article.html/48256/fr.html/details_2",
+              "title": "African Scrabble Championship : Cameroon Grabs Six Medals",
+              "publisher": "Cameroon Tribune (Elizabeth Mosima), 19 May 2022",
+              "supports": "At the African championship of \"Some 80 athletes from 14 countries\", \"Cameroon fielded ten players\" and won six medals."
+            },
+            {
+              "url": "https://cameroon-tribune.cm/article.html/80303/fr.html/details_2",
+              "title": "Jeux de scrabble: Le souffle des langues locales",
+              "publisher": "Cameroon Tribune (Alexandra Tchuileu N.), 4 September 2026",
+              "supports": "Describes Elomban, a Duala-language version of Scrabble that \"peut donc être joué par six personnes, contrairement aux quatre personnes maximum du jeu classique.\""
             }
           ]
         }
@@ -6043,6 +6650,450 @@
       ]
     },
     {
+      "iso2": "KZ",
+      "slug": "kazakhstan",
+      "name": "Kazakhstan",
+      "numericId": "398",
+      "focus": [
+        67,
+        48
+      ],
+      "zoom": 2.4,
+      "summary": "Kazakhstan's own game is togyz kumalak, a nine hole mancala with 162 stones that UNESCO listed as shared heritage in 2020; its federation counts more than 200,000 regular players in clubs across the country, and it is played in school and teacher sports days. Chess is the other national passion, a compulsory primary school subject since 2023 with world champions such as Bibisara Assaubayeva, and nardy, durak and shashki carry on the shared post-Soviet table tradition. In the anticafés and game clubs of Almaty and Astana, Mafia and Monopoly are the games everyone knows, with Catan, UNO and Codenames among the newer favorites.",
+      "researchedOn": "2026-12-01",
+      "traditional": [
+        {
+          "rank": 1,
+          "slug": "togyz-kumalak",
+          "name": "Togyz kumalak",
+          "localName": "Тоғызқұмалақ (Togyzqumalaq) / Тогызкумалак",
+          "why": "The Kazakh national mancala game has a federation reporting 207,000 regular players in 6,856 clubs, a UNESCO heritage listing, world championships hosted in Kazakhstan, and a place in school and teacher sports days.",
+          "confidence": "high",
+          "evidence": [
+            {
+              "url": "https://inbusiness.kz/ru/news/pererozhdenie-togyzkumalaka-uvlekatelnaya-igra-zavoevyvaet-serdca-kazahstancev",
+              "title": "Перерождение тогызкумалака: увлекательная игра завоевывает сердца казахстанцев",
+              "publisher": "Inbusiness.kz",
+              "supports": "February 29, 2024: \"В Казахстане насчитывается 6856 кружков по тогызкумалаку, в которых регулярно занимаются 207 тысяч человек.\" The federation head (\"Я возглавляю Республиканскую федерацию тогызкумалака с 2003 года\") reports \"150 мастеров спорта и более 40 мастеров спорта международного класса\"; \"в один момент на одной площади сыграли в тогызкумалак 2028 школьников\"."
+            },
+            {
+              "url": "https://ich.unesco.org/en/RL/traditional-intelligence-and-strategy-game-togiz-kumalak-toguz-korgool-mangala-gocurme-01597",
+              "title": "Traditional intelligence and strategy game: Togyzqumalaq, Toguz Korgool, Mangala/Göçürme",
+              "publisher": "UNESCO Intangible Cultural Heritage",
+              "supports": "Inscribed in 2020 on the Representative List (Kazakhstan, Kyrgyzstan, Türkiye): a traditional game \"which can be played on special boards or improvised ones such as pits on the ground\"; \"It is transmitted both informally and through formal education.\""
+            },
+            {
+              "url": "https://24.kz/ru/news/sport/740230-chempionat-mira-po-togyzkumalaku-projdet-v-almaty",
+              "title": "Чемпионат мира по тогызкумалаку пройдет в Алматы",
+              "publisher": "24.kz (Khabar)",
+              "supports": "November 14, 2025: \"С 17 по 23 ноября в Алматы пройдёт II чемпионат мира по тогызкумалаку\" for schoolchildren, with \"более 200 спортсменов в возрасте от 15 до 17 лет из 20 стран\"."
+            },
+            {
+              "url": "https://rus.azattyq-ruhy.kz/sport/118625-pedagogi-almaty-stali-pobediteliami-vi-respublikanskoi-spartakiady-uchitelei-kazakhstana/amp",
+              "title": "Педагоги Алматы стали победителями VI Республиканской спартакиады учителей Казахстана",
+              "publisher": "Azattyq Ruhy",
+              "supports": "The national teachers' games in Almaty, 25 October to 1 November 2026, with \"около 1 300 педагогов\": \"В программу спартакиады вошли волейбол, футбол, баскетбол 3×3, настольный теннис, тогызкумалак, бес асык и асык ату.\""
+            },
+            {
+              "url": "https://astanatimes.com/2020/12/unesco-lists-kazakh-togyz-kumalak-board-game-on-its-intangible-cultural-heritage-list/",
+              "title": "UNESCO Lists Kazakh Togyz Kumalak Board Game On Its Intangible Cultural Heritage List",
+              "publisher": "The Astana Times",
+              "supports": "December 20, 2020: \"the game gained popularity among Kazakh school children during the past few years\"; \"The players play with a total of 162 stones.\""
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "chess",
+          "name": "Chess",
+          "localName": "Шахмат / Шахматы",
+          "why": "Chess became a compulsory subject in grades 1 to 4 in 2023, Kazakhstan has more than 20,000 FIDE registered players, and its players hold world titles.",
+          "confidence": "high",
+          "evidence": [
+            {
+              "url": "https://www.nur.kz/sport/other-sports/2276292-ot-shkolnyh-part-do-mirovyh-pedestalov-shahmaty-uverenno-nabirayut-populyarnost-v-kazahstane/",
+              "title": "От школьных парт до мировых пьедесталов: шахматы уверенно набирают популярность в Казахстане",
+              "publisher": "Nur.kz",
+              "supports": "\"По состоянию на 12 августа 2025 года, в ней числится 20 462 казахстанских игрока\" in the FIDE database, up from 16,790 on 14 October 2024; the school program \"за один только 2024-25 учебный год она охватила более 20 тыс. учеников первых классов в 550 школах\"."
+            },
+            {
+              "url": "https://informburo.kz/stati/tri-goda-proryva-kak-kazaxstan-perepisyvaet-istoriiu-mirovyx-i-nacionalnyx-saxmat",
+              "title": "Три года прорыва. Как Казахстан переписывает историю мировых и национальных шахмат",
+              "publisher": "Informburo.kz",
+              "supports": "May 4, 2026: since autumn 2023, chess became a new compulsory subject (\"новый обязательный предмет\") for grades 1 to 4; Darmen Sadvakasov: \"Более 60 тысяч детей сегодня занимаются шахматами как предметом в 1500 школах по всей стране\"; \"21-летняя Бибисара Асаубаева стала трёхкратной чемпионкой мира по блицу\"."
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "slug": "backgammon",
+          "name": "Nardy (backgammon)",
+          "localName": "Нарды",
+          "why": "Nardy is named among the games popular in Central Asia, Kazakhstan included, as part of the shared post-Soviet and Eastern table tradition.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://ru.wikipedia.org/wiki/Нарды",
+              "title": "Нарды",
+              "publisher": "Wikipedia (Russian)",
+              "supports": "Lists \"Средней Азии (Казахстан, Узбекистан, Таджикистан, Туркменистан)\" among the regions where nardy is popular."
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "slug": "international-draughts",
+          "name": "International draughts (doiby)",
+          "localName": "Дойбы / Шашки",
+          "why": "Draughts has organized play in Kazakhstan, with a national championship in the 100-square international game held in Astana that selects the national team.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://www.gov.kz/memleket/entities/karaganda/press/news/details/1247587?lang=ru",
+              "title": "Карагандинские спортсмены завоевали шесть медалей чемпионата Казахстана по шашкам и вошли в состав сборной страны",
+              "publisher": "Akimat of Karaganda Region (gov.kz)",
+              "supports": "June 25, 2026: Karaganda players won six medals \"на чемпионате Казахстана по шашкам-100\"; \"Турнир прошёл в Астане\"; the region has its own draughts federation."
+            }
+          ]
+        }
+      ],
+      "modern": [
+        {
+          "rank": 1,
+          "slug": "mafia",
+          "name": "Mafia",
+          "localName": "Мафия",
+          "why": "Mafia is the board game everyone in Kazakhstan knows, played in anticafés in Astana and Almaty and organized as a sport with a national federation and championship.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://ru.sputnik.kz/20190331/mafiya-sport-chempionat-aktau-9702924.html",
+              "title": "Казахстанская мафия устроила турнир в Актау",
+              "publisher": "Sputnik Kazakhstan",
+              "supports": "March 31, 2019: the national championship of sports Mafia \"собрал 50 лучших игроков страны\"; \"Спортивный вариант игры набирает популярность в Казахстане\"; clubs from eight cities belong to the federation."
+            },
+            {
+              "url": "https://www.weproject.media/articles/detail/v-kakie-igry-krome-monopolii-i-mafii-mozhno-sygrat-bolshoy-kompaniey/",
+              "title": "В какие игры кроме «Монополии» и «Мафии» можно сыграть большой компанией",
+              "publisher": "WeProject",
+              "supports": "January 6, 2019, by a Meloman trade marketer: \"Все знают такие избитые игры, как «Монополия» и «Мафия», и они уже достаточно скучные.\""
+            },
+            {
+              "url": "https://sxodim.com/astana/article/4-mest-mozhno-poigrat-v-igry-v-astane",
+              "title": "Где поиграть в настольные игры в Астане",
+              "publisher": "Sxodim",
+              "supports": "July 11, 2024: Mafia is offered at the Hobby Games club and at EZHUB anticafé (\"поиграть в мафию, настольный теннис, PS5 и в другие настольные игры\")."
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "monopoly",
+          "name": "Monopoly",
+          "localName": "Монополия",
+          "why": "Monopoly is the other game that a Kazakh retailer says everyone knows, it is stocked at bars and cafés in Astana, and the best known Kazakh-made game is described as Monopoly-like.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://www.weproject.media/articles/detail/v-kakie-igry-krome-monopolii-i-mafii-mozhno-sygrat-bolshoy-kompaniey/",
+              "title": "В какие игры кроме «Монополии» и «Мафии» можно сыграть большой компанией",
+              "publisher": "WeProject",
+              "supports": "January 6, 2019: \"Все знают такие избитые игры, как «Монополия» и «Мафия»\"."
+            },
+            {
+              "url": "https://sxodim.com/astana/article/4-mest-mozhno-poigrat-v-igry-v-astane",
+              "title": "Где поиграть в настольные игры в Астане",
+              "publisher": "Sxodim",
+              "supports": "July 11, 2024: at Fest 425, \"Тут можно поиграть в настольный футбол, Монополию, UNO и дженгу\"; at Manhattan, \"Здесь можно поиграть в Монополию, UNO, дженгу, шахматы и другие игры.\""
+            },
+            {
+              "url": "https://qazinform.com/news/international-tabletop-day-discovering-the-board-game-culture-in-kazakhstan-d9c283",
+              "title": "International Tabletop Day: Discovering the board game culture in Kazakhstan",
+              "publisher": "Kazinform (Qazinform)",
+              "supports": "June 1, 2024: among the few Kazakhstani-made games, \"The most popular game is 'Kazakh Khanate'\", whose concept is reminiscent of Monopoly."
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "slug": "catan",
+          "name": "Catan",
+          "localName": "Колонизаторы (CATAN)",
+          "why": "An Astana game store expert names Catan among the long-standing popular games for beginners, and it is stocked at Astana game clubs and family venues.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://qazinform.com/news/international-tabletop-day-discovering-the-board-game-culture-in-kazakhstan-d9c283",
+              "title": "International Tabletop Day: Discovering the board game culture in Kazakhstan",
+              "publisher": "Kazinform (Qazinform)",
+              "supports": "June 1, 2024: Vyacheslav Onishchenko of a large Astana board game store recommends Carcassonne, Ticket to Ride, Catan and 7 Wonders to beginners as games that \"have been around for a long time and are popular.\""
+            },
+            {
+              "url": "https://sxodim.com/astana/article/4-mest-mozhno-poigrat-v-igry-v-astane",
+              "title": "Где поиграть в настольные игры в Астане",
+              "publisher": "Sxodim",
+              "supports": "July 11, 2024: Hobby Games stocks \"Колонизаторы, Каркассон, Манчкин, Мафия\" and others; Family Avenue offers \"Экивоки, Фауна, CATAN колонизаторы\"."
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "slug": "uno",
+          "name": "UNO",
+          "localName": "UNO",
+          "why": "UNO is one of the standard games stocked at bars and cafés in Astana alongside Monopoly and Jenga.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://sxodim.com/astana/article/4-mest-mozhno-poigrat-v-igry-v-astane",
+              "title": "Где поиграть в настольные игры в Астане",
+              "publisher": "Sxodim",
+              "supports": "July 11, 2024: UNO is named at two Astana venues, Fest 425 and Manhattan, with Monopoly and Jenga."
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "slug": "codenames",
+          "name": "Codenames",
+          "localName": "Кодовые имена (Codenames)",
+          "why": "An Astana board game store expert says Codenames is widely popular thanks to its simple rules.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://qazinform.com/news/international-tabletop-day-discovering-the-board-game-culture-in-kazakhstan-d9c283",
+              "title": "International Tabletop Day: Discovering the board game culture in Kazakhstan",
+              "publisher": "Kazinform (Qazinform)",
+              "supports": "June 1, 2024: \"Equivocy\" (Экивоки) and \"Codenames\" \"are widely popular due to their simple rules and interesting concept\", according to an Astana store consultant; Crocodile \"has become a true classic\" of word games."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "iso2": "LK",
+      "slug": "sri-lanka",
+      "name": "Sri Lanka",
+      "numericId": "144",
+      "focus": [
+        80.7,
+        7.8
+      ],
+      "zoom": 6,
+      "summary": "Sri Lanka is a carrom power, with a national championship held for more than fifty years and world titles to its name, and chess and Scrabble thrive in its schools. At home, card games like omi and 304 are the everyday favourites, while olinda keliya and pancha keliya come out for the Sinhala and Tamil New Year. Published games are a smaller scene led by school Scrabble, Monopoly and a young trading card and board game community in Colombo.",
+      "researchedOn": "2026-12-01",
+      "traditional": [
+        {
+          "rank": 1,
+          "slug": "carrom",
+          "name": "Carrom",
+          "localName": "කැරම් (Carrom)",
+          "why": "Carrom has a national federation whose championship has run for more than fifty editions with hundreds of players, and Sri Lanka has won carrom world titles.",
+          "confidence": "high",
+          "evidence": [
+            {
+              "url": "https://www.airforce.lk/news.php?news=6571",
+              "title": "SLAF victorious at the 54th National Carrom Championship",
+              "publisher": "Sri Lanka Air Force (11 March 2024)",
+              "supports": "Federation event: \"The Sri Lanka Carrom Federation hosted the 54th National Carrom Championship from 17 February 2024 to 10 March 2024.\""
+            },
+            {
+              "url": "https://www.ft.lk/Sports/52nd-National-Carrom-Championship-2020/23-697322",
+              "title": "52nd National Carrom Championship 2020",
+              "publisher": "Daily FT (12 March 2020)",
+              "supports": "The 52nd national championship was held at the Carrom Federation headquarters \"with the participation over 400 players islandwide\"."
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Nishantha_Fernando_(carrom_player)",
+              "title": "Nishantha Fernando (carrom player)",
+              "publisher": "Wikipedia",
+              "supports": "Fernando \"became a Carrom World champion in Men's singles event in 2012\" and was \"the first Sri Lankan to win Carrom World Championship title\"; he was a key member of the Sri Lankan team that won the 2016 Carrom World Championship in England."
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "chess",
+          "name": "Chess",
+          "localName": "චෙස් (Chess)",
+          "why": "Chess is a long-standing indoor game in Sri Lanka with large school and youth tournaments that draw more than 500 players.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://en.chessbase.com/newsroom/post/12-dhamso-international-chess-festival-in-sri-lanka?page=0",
+              "title": "12. Dhamso International Chess Festival in Sri Lanka",
+              "publisher": "ChessBase newsroom (17 July 2025)",
+              "supports": "\"Chess is very popular in Sri Lanka.\" The festival in Ambalangoda drew a \"record participation of 536 players\"."
+            },
+            {
+              "url": "https://www.nsbm.ac.lk/nsbm-chess-festival-2026-draws-over-500-players-in-a-grand-celebration-of-chess/",
+              "title": "NSBM Chess Festival 2026 Draws Over 500 Players in a Grand Celebration of Chess",
+              "publisher": "NSBM Green University (August 2026)",
+              "supports": "\"more than 500 chess players\" over two days, with 80 school teams in the Inter-School Championship and 19 university teams."
+            },
+            {
+              "url": "https://dailymirror.lk/News-Features/Let-the-Avurudu-games-begin/131-127224",
+              "title": "Let the Avurudu games begin",
+              "publisher": "Daily Mirror (13 April 2017)",
+              "supports": "Lists chess among traditional New Year indoor games: \"Chess, Gal Keteema, Nerenci and the games of liquorices and cowries are a few of the many indoor games.\""
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "slug": "omi",
+          "name": "Omi",
+          "localName": "ඕමි (Omi), also Oombi",
+          "why": "Omi, a four-player partnership trick-taking game with a 32-card deck, is called famous and loved by Sri Lankans young and old.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://pagat.com/whist/omi.html",
+              "title": "Omi",
+              "publisher": "Pagat (John McLeod)",
+              "supports": "Calls Omi a popular card game played in Sri Lanka, known in some regions as Oombi; a whist-type partnership game."
+            },
+            {
+              "url": "https://www.sundaytimes.lk/180128/magazine/lankan-omi-app-introduces-a-local-game-to-a-new-generation-card-game-app-278305.html",
+              "title": "Lankan 'omi' app: Introduces a local game to a new generation card game app?",
+              "publisher": "The Sunday Times Sri Lanka, by Raj Moorthy (28 January 2018)",
+              "supports": "Refers to \"the famous OMI card game\", traditionally started by running to the neighbours' house to find three other players; the app had \"around 45,000 downloads\"."
+            },
+            {
+              "url": "https://www.sundaytimes.lk/180610/magazine/ohme-band-silent-approach-but-big-in-the-music-industry-296976.html",
+              "title": "OHME band: Silent approach but big in the music industry",
+              "publisher": "The Sunday Times Sri Lanka (10 June 2018)",
+              "supports": "\"One such group goes by the name OHME, and yes, it's the ever so popular card game that is also pretty loved by many Sri Lankans, young and old.\""
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "slug": "304",
+          "name": "304 (three-nought-four)",
+          "localName": "304",
+          "why": "304, a four-player partnership point-trick game with bidding, is named by reference sources as popular in Sri Lanka and is the other card game Sri Lankan press mentions next to omi.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/304_(card_game)",
+              "title": "304 (card game)",
+              "publisher": "Wikipedia",
+              "supports": "Describes 304 as \"popular in Sri Lanka, coastal Karnataka, Tamil Nadu and Maharashtra, in the Indian subcontinent\"."
+            },
+            {
+              "url": "https://pagat.com/national/sri_lanka.html",
+              "title": "Card games in Sri Lanka",
+              "publisher": "Pagat (John McLeod)",
+              "supports": "Lists 304 among Sri Lanka's card games: a game of the Jass family, likely the ancestor of the Indian games 28, 29 and 56."
+            },
+            {
+              "url": "https://www.sundaytimes.lk/180128/magazine/lankan-omi-app-introduces-a-local-game-to-a-new-generation-card-game-app-278305.html",
+              "title": "Lankan 'omi' app: Introduces a local game to a new generation card game app?",
+              "publisher": "The Sunday Times Sri Lanka, by Raj Moorthy (28 January 2018)",
+              "supports": "The omi app developer names \"304\", \"another challenging card game\", as his next project."
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "slug": "olinda-keliya",
+          "name": "Olinda keliya (Sri Lankan mancala)",
+          "localName": "ඔළිඳ කෙළිය (Olinda keliya)",
+          "why": "Olinda keliya, a mancala played with olinda seeds on a wooden board, is the chief board game of the Sinhala and Tamil New Year, though it is now mostly seasonal.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://sundaytimes.lk/210411/plus/vanishing-avurudu-board-games-439404.html",
+              "title": "Vanishing Avurudu board games",
+              "publisher": "The Sunday Times Sri Lanka, by Yomal Senerath-Yapa (11 April 2021)",
+              "supports": "\"Chief among these games was Olinda Keliya.\" \"The board has nine holes on either side and four seeds go into each hole.\" The headline frames these games as fading."
+            },
+            {
+              "url": "https://www.sundaytimes.lk/170409/funday-times/avurudu-games-236003.html",
+              "title": "Avurudu games",
+              "publisher": "The Sunday Times Sri Lanka, Funday Times, by Shakya Wickramanayake (9 April 2017)",
+              "supports": "Olinda keliya \"is played using olinda seeds on a wooden board\"; \"Many families and communities still celebrate the New Year with these traditional games.\""
+            },
+            {
+              "url": "https://www.themorning.lk/not-just-sports-take-a-look-at-olinda-keliya/",
+              "title": "Not just sports: Take a look at Olinda Keliya",
+              "publisher": "The Morning (19 September 2021)",
+              "supports": "\"Olinda Keliya is mainly played by the women of the house.\""
+            }
+          ]
+        }
+      ],
+      "modern": [
+        {
+          "rank": 1,
+          "slug": "scrabble",
+          "name": "Scrabble",
+          "localName": "Scrabble",
+          "why": "Scrabble has a national federation whose junior championship drew more than 600 school players in 2026, and Sri Lankan youth teams lead the world.",
+          "confidence": "high",
+          "evidence": [
+            {
+              "url": "https://www.dailymirror.lk/sports/Three-winners-as-national-scrabble-attracts-over-600/244-347889",
+              "title": "Three winners as national scrabble attracts over 600",
+              "publisher": "Daily Mirror (11 August 2026)",
+              "supports": "Federation data: \"This year's championship attracted over 600 participants in the Under 12, Under 15 and Under 20 age categories according to the organisers.\" Organised by the Scrabble Federation of Sri Lanka, which cites \"the increasing popularity of competitive scrabble among Sri Lankan schools.\""
+            },
+            {
+              "url": "https://www.adaderana.lk/news/95364/sri-lanka-dominates-at-world-youth-scrabble-championship-2023",
+              "title": "Sri Lanka dominates at World Youth Scrabble Championship 2023",
+              "publisher": "Ada Derana (3 December 2023)",
+              "supports": "\"Sri Lanka's Youth Scrabble team has won the 'Best Team' title for the second consecutive year at the WESPA Youth Cup 2023\", the \"first ever country to clinch all three top places in the tournament's history.\""
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "monopoly",
+          "name": "Monopoly",
+          "localName": "Monopoly",
+          "why": "Monopoly is the published game Sri Lankan writers name among the childhood classics, and a Sri Lankanised version was made locally.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://www.sundaytimes.lk/230910/magazine/board-games-going-back-in-time-but-with-a-twist-531640.html",
+              "title": "Board games: Going back in time but with a twist",
+              "publisher": "The Sunday Times Sri Lanka, by Gajendraraj Moorthy (10 September 2023)",
+              "supports": "Recalls snakes and ladders, ludo, chess, monopoly and checkers as the games of the writer's youth before mobile phones."
+            },
+            {
+              "url": "https://archive.roar.media/?p=98470",
+              "title": "Just Go Men",
+              "publisher": "Roar Media (2018)",
+              "supports": "The archive page could not be opened; from the search result: \"'Just Go Men' is a Sri Lankanised version of the classic Monopoly\", with properties named after Colombo, Negombo and Kandy, first on sale in February 2018."
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "slug": "pokemon-tcg",
+          "name": "Pokémon Trading Card Game",
+          "localName": "Pokémon TCG",
+          "why": "Pokémon leads a fast-growing but still small trading card scene in Colombo, named first among the games at the country's first collector convention.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://www.themorning.lk/articles/LCNSiWtcR2U8asJDTEOC",
+              "title": "From Passion Project to Cultural Phenomenon: The Rise of Lanka Collector Con",
+              "publisher": "The Morning, by Muaard Razick (24 March 2026)",
+              "supports": "Organisers were surprised \"that a dedicated TCG (Trading Card Game) event hadn't yet materialised in Sri Lanka\"; most attendees were focused on \"TCGs like Pokémon, Magic: The Gathering, and Yu-Gi-Oh!\", with live auctions for Pokémon cards."
+            },
+            {
+              "url": "https://echelon.lk/the-rise-of-pokemon-cards-as-an-alternative-asset/",
+              "title": "The Rise Of Pokémon Cards As An Alternative Asset",
+              "publisher": "Echelon (6 May 2026)",
+              "supports": "\"The local market today is in the enthusiast phase,\" a Colombo shop processes \"over 100 Pokémon transactions a month\", and about ten vendor booths sold cards at the latest Lanka Comic Con against one two years earlier."
+            }
+          ]
+        }
+      ]
+    },
+    {
       "iso2": "MA",
       "slug": "morocco",
       "name": "Morocco",
@@ -7428,7 +8479,7 @@
         },
         {
           "rank": 5,
-          "slug": "checkers",
+          "slug": "international-draughts",
           "name": "International draughts",
           "localName": "Dammen",
           "why": "The Netherlands is a historic home of international draughts on the 100-square board, with a national federation and a long line of Dutch world champions.",
@@ -7563,6 +8614,229 @@
               "title": "Xbox? Nee, bordspellen zijn booming",
               "publisher": "NOS (29 May 2015)",
               "supports": "999 Games director Michael Bruinsma names Kolonisten van Catan and 30 Seconds as examples of modern games that sell well."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "iso2": "NP",
+      "slug": "nepal",
+      "name": "Nepal",
+      "numericId": "524",
+      "focus": [
+        84,
+        28.3
+      ],
+      "zoom": 5,
+      "summary": "In Nepal the table games most people play come in a deck of cards or on a ludo board. Card sessions are a fixture of Dashain and Tihar, when marriage, flush and UNO come out at family gatherings, and ludo has moved from the paper board to the phone. Chess has an organised national scene in every district, while bagh chal, the tiger and goats game born in Nepal, is cherished but fading, and modern published games remain a small Kathmandu niche.",
+      "researchedOn": "2026-12-01",
+      "traditional": [
+        {
+          "rank": 1,
+          "slug": "ludo",
+          "name": "Ludo",
+          "localName": "लुडो (Ludo)",
+          "why": "Ludo is the board game Nepalis grew up with at home and among friends, and it is now played on phones in tea stalls and eateries across the country.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://theannapurnaexpress.com/story/18357",
+              "title": "Ludo continues to delight people in its digital avatar",
+              "publisher": "The Annapurna Express, by Nishan Khatiwada (12 July 2020)",
+              "supports": "\"Until a few years ago, Ludo was considered a largely family board-game or a pastime for close friends.\" Describes small groups of young people playing ludo on phones at tea stalls and eateries. App evidence, supporting only."
+            },
+            {
+              "url": "https://kathmandupost.com/miscellaneous/2017/11/04/one-board-to-rule-them-all",
+              "title": "One board to rule them all",
+              "publisher": "The Kathmandu Post, by Abha Dhital (4 November 2017)",
+              "supports": "Says that when millennials in Nepal think of board games, they think first of \"Ludo and Snakes and Ladders\", and that the lack of a wider board game culture \"primarily stemmed from lack of resources.\""
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Traditional_games_of_Nepal",
+              "title": "Traditional games of Nepal",
+              "publisher": "Wikipedia",
+              "supports": "\"Ludo, snakes and ladders and carrom are popular pastimes.\""
+            },
+            {
+              "url": "https://ekantipur.com/en/feature/2024/06/02/yarsas-ludo-entertaining-20-crores-17-01.html",
+              "title": "Yarsa's Ludo Entertaining 20 Crores",
+              "publisher": "Kantipur, by Sajana Baral (Jestha 20, 2081, about 2 June 2024)",
+              "supports": "App evidence, supporting only: \"Among the mobile apps made in Nepal, there are only two apps with more than 100 million users so far\", Yarsa Labs' Ludo and Callbreak. Users are worldwide, not only in Nepal."
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "marriage",
+          "name": "Marriage (Nepali rummy)",
+          "localName": "म्यारिज (Marriage)",
+          "why": "Marriage, a three-deck rummy game played in Nepal and by Nepalis abroad, is the card game most tied to Dashain and Tihar gatherings.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://english.onlinekhabar.com/popular-card-games-dashain.html",
+              "title": "7 popular card games to play during Dashain",
+              "publisher": "Onlinekhabar (12 October 2023)",
+              "supports": "Calls Marriage \"a staple during Dashain festivities\"; three decks are shuffled together and each player gets 21 cards."
+            },
+            {
+              "url": "https://myrepublica.nagariknetwork.com/news/juwako-khaal",
+              "title": "Juwako khaal",
+              "publisher": "Republica (undated)",
+              "supports": "\"Shishir Bhattarai, a Chartered Accountant, considers playing cards the best part of Tihar.\" \"He takes the card game of Marriage as a unique combination of brains and luck and enjoys it thoroughly.\""
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Marriage_(card_game)",
+              "title": "Marriage (card game)",
+              "publisher": "Wikipedia",
+              "supports": "\"Marriage is a matching card game played with three decks of cards in Nepal, Bhutan, Banthara and by the Nepali diaspora.\""
+            },
+            {
+              "url": "https://catsatcards.com/By_Locale/Nepal.html",
+              "title": "Card Games in Nepal",
+              "publisher": "Cats at Cards (reference site, no named author)",
+              "supports": "Its summary gives Nepal's most popular card game as \"Indian Marriage (Rummy)\"."
+            },
+            {
+              "url": "https://kathmandupost.com/money/2026/10/18/nepal-imports-2-million-packs-of-playing-cards-in-two-months",
+              "title": "Nepal imports 2 million packs of playing cards in two months",
+              "publisher": "The Kathmandu Post, by Seema Tamang (18 October 2026)",
+              "supports": "Card play in general, supporting only: \"Demand for playing cards tends to rise in Nepal during the festive season, particularly around Dashain and Tihar.\" \"The country brought in 1,992,265 packs of cards\" in mid-July to mid-September. Names no specific game."
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "slug": "chess",
+          "name": "Chess",
+          "localName": "बुद्धिचाल (Buddhichal)",
+          "why": "Chess is played in every district, with a national federation and a men's national championship held since 1979 that reached its 25th edition in 2025.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://kathmandupost.com/sports/2025/05/03/for-nepal-global-chess-is-no-child-s-play",
+              "title": "For Nepal, Global Chess is no child's play",
+              "publisher": "The Kathmandu Post, by Nayak Paudel (3 May 2025)",
+              "supports": "\"There is not a single district in the country without chess players.\" \"Modern Nepal's first national championship, for men, took place in 1979, but women had to wait until 2008.\" The federation president notes many casual players but few professionals."
+            },
+            {
+              "url": "https://ekantipur.com/sports/2025/01/20/rashtriya-buddhichal-from-jan-13-at-hetaunda-03-47.html",
+              "title": "राष्ट्रिय बुद्धिचाल माघ १३ देखि हेटौंडामा (National chess from Magh 13 in Hetauda)",
+              "publisher": "Kantipur (Magh 7, 2081, about 20 January 2025)",
+              "supports": "Federation event: \"२५ औं पुरुष र १० औं महिला राष्ट्रिय बुद्धिचाल प्रतियोगिता\" (25th men's and 10th women's national chess championship), organised by the Nepal Chess Federation (नेपाल बुद्धिचाल महासंघ)."
+            },
+            {
+              "url": "https://kathmandupost.com/valley/2019/05/31/from-military-advisers-to-priests-a-chess-park-welcomes-everyone",
+              "title": "From military advisers to priests, a chess park welcomes everyone",
+              "publisher": "The Kathmandu Post, by Anup Ojha (31 May 2019)",
+              "supports": "\"According to the Nepal Chess Association, there are around 30 chess clubs across the country, but many are inactive.\" Kathmandu's Thapathali Chess Park offers 30 free boards for about 60 players daily."
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "slug": "teen-patti",
+          "name": "Flush (fanash, three-card)",
+          "localName": "Flush, Fanash",
+          "why": "The three-card game Nepalis call flush or fanash is described as one of the most common card games at Dashain and a regular part of Tihar card sessions.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://english.onlinekhabar.com/popular-card-games-dashain.html",
+              "title": "7 popular card games to play during Dashain",
+              "publisher": "Onlinekhabar (12 October 2023)",
+              "supports": "Fanash is \"probably one of the most common and popular card games played during Dashain\"; each player gets three face-down cards and the highest combination wins; described as simple and suitable for the whole family."
+            },
+            {
+              "url": "https://myrepublica.nagariknetwork.com/news/juwako-khaal",
+              "title": "Juwako khaal",
+              "publisher": "Republica (undated)",
+              "supports": "Names flush among Tihar card games: \"The three-card Flush tests your own daring and in-between shows how lucky you are,\""
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "slug": "call-bridge",
+          "name": "Callbreak (call bridge)",
+          "localName": "कलब्रेक (Callbreak)",
+          "why": "Callbreak, a four-player spades-like game without partners, is a standard Nepali card game, and a Nepal-made Callbreak app is one of only two Nepali apps with more than 100 million users.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://www.pagat.com/national/nepal.html",
+              "title": "Card Games in Nepal",
+              "publisher": "Pagat (John McLeod)",
+              "supports": "Lists Call Bridge / Call Break among Nepal's card games: it \"is a four-player game similar to the American game Spades, but played without partners.\""
+            },
+            {
+              "url": "https://ekantipur.com/en/feature/2024/06/02/yarsas-ludo-entertaining-20-crores-17-01.html",
+              "title": "Yarsa's Ludo Entertaining 20 Crores",
+              "publisher": "Kantipur, by Sajana Baral (Jestha 20, 2081, about 2 June 2024)",
+              "supports": "App evidence, supporting only: the Callbreak app made by Tesla Tech of Lalitpur is one of the only two Nepal-made apps \"with more than 100 million users so far\". Users are worldwide, many likely in India."
+            }
+          ]
+        }
+      ],
+      "modern": [
+        {
+          "rank": 1,
+          "slug": "uno",
+          "name": "UNO",
+          "localName": "UNO",
+          "why": "UNO is the one published game in Onlinekhabar's guide to popular Dashain card games, where it is played especially by younger family members.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://english.onlinekhabar.com/popular-card-games-dashain.html",
+              "title": "7 popular card games to play during Dashain",
+              "publisher": "Onlinekhabar (12 October 2023)",
+              "supports": "Describes UNO as \"a beloved and one of the popular card games that is played during Dashain gatherings\", \"especially among the young members of the family.\""
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "monopoly",
+          "name": "Monopoly",
+          "localName": "Monopoly",
+          "why": "Monopoly is one of the five board games the Kathmandu Post names as the most popular in Nepal in the 1990s.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://kathmandupost.com/art-culture/2019/12/19/going-back-to-board-games",
+              "title": "Going back to board games",
+              "publisher": "The Kathmandu Post, by Srizu Bajracharya (19 December 2019)",
+              "supports": "\"the most popular board games in the 90s were chess, ludo, snakes and ladder, Scrabble and Monopoly.\" The article adds that these games have \"become almost obsolete\" as tabletop play makes a comeback."
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "slug": "scrabble",
+          "name": "Scrabble",
+          "localName": "Scrabble",
+          "why": "Scrabble was one of Nepal's most popular board games in the 1990s and has a small organised scene of clubs and school players today.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://kathmandupost.com/art-culture/2019/12/19/going-back-to-board-games",
+              "title": "Going back to board games",
+              "publisher": "The Kathmandu Post, by Srizu Bajracharya (19 December 2019)",
+              "supports": "\"the most popular board games in the 90s were chess, ludo, snakes and ladder, Scrabble and Monopoly.\""
+            },
+            {
+              "url": "https://www.thedailystar.net/node/1727002",
+              "title": "Lalmonirhat school organises 1st int'l Scrabble competition",
+              "publisher": "The Daily Star, Bangladesh (8 April 2019)",
+              "supports": "At a school Scrabble championship in Bangladesh, \"Among the participants, 10 were students from nine schools in Nepal, while 66 were students from 32 schools in Bangladesh.\""
+            },
+            {
+              "url": "https://republicaorigin.nagariknetwork.com/news/the-love-for-words-through-scrabble",
+              "title": "The love for words through Scrabble",
+              "publisher": "Republica (undated)",
+              "supports": "The page could not be opened; from the search result: describes the Nepal Scrabble Club in Kathmandu as the first and only Scrabble club in Nepal, whose first official meet drew school students, artists, musicians and businessmen."
             }
           ]
         }
@@ -11560,6 +12834,12 @@
     }
   ],
   "games": {
+    "304": {
+      "slug": "304",
+      "name": "304",
+      "href": "/articles/how-to-play-304/",
+      "linkLabel": "How to play 304"
+    },
     "2ool-ameme": {
       "slug": "2ool-ameme",
       "name": "2ool Ameme",
@@ -11709,6 +12989,12 @@
       "name": "Carcassonne",
       "href": "/academy/carcassonne/how-to-play-carcassonne/",
       "linkLabel": "Start the Carcassonne course"
+    },
+    "carioca": {
+      "slug": "carioca",
+      "name": "Carioca",
+      "href": "/articles/how-to-play-carioca/",
+      "linkLabel": "How to play Carioca"
     },
     "carrera-de-mente": {
       "slug": "carrera-de-mente",
@@ -11962,6 +13248,12 @@
       "href": "/articles/how-to-play-imaginarium/",
       "linkLabel": "How to play Imaginarium"
     },
+    "international-draughts": {
+      "slug": "international-draughts",
+      "name": "Draughts",
+      "href": "/articles/how-to-play-international-draughts/",
+      "linkLabel": "How to play international draughts"
+    },
     "jackaroo": {
       "slug": "jackaroo",
       "name": "Jackaroo",
@@ -12064,6 +13356,18 @@
       "href": "/articles/how-to-play-maraton/",
       "linkLabel": "How to play Maratón"
     },
+    "marriage": {
+      "slug": "marriage",
+      "name": "Marriage",
+      "href": "/articles/how-to-play-marriage/",
+      "linkLabel": "How to play Marriage"
+    },
+    "mitos-y-leyendas": {
+      "slug": "mitos-y-leyendas",
+      "name": "Mitos y Leyendas",
+      "href": "/articles/how-to-play-mitos-y-leyendas/",
+      "linkLabel": "How to play Mitos y Leyendas"
+    },
     "monopoly": {
       "slug": "monopoly",
       "name": "Monopoly",
@@ -12094,6 +13398,18 @@
       "href": "/articles/how-to-play-old-maid/",
       "linkLabel": "How to play Babanuki"
     },
+    "olinda-keliya": {
+      "slug": "olinda-keliya",
+      "name": "Olinda keliya",
+      "href": "/articles/how-to-play-olinda-keliya/",
+      "linkLabel": "How to play olinda keliya"
+    },
+    "omi": {
+      "slug": "omi",
+      "name": "Omi",
+      "href": "/articles/how-to-play-omi/",
+      "linkLabel": "How to play Omi"
+    },
     "one-piece-card-game": {
       "slug": "one-piece-card-game",
       "name": "ONE PIECE Card Game",
@@ -12108,7 +13424,7 @@
     },
     "oware": {
       "slug": "oware",
-      "name": "Oware",
+      "name": "Awale",
       "href": "/articles/how-to-play-oware/",
       "linkLabel": "How to play Oware"
     },
@@ -12165,6 +13481,12 @@
       "name": "Slave",
       "href": "/articles/how-to-play-president/",
       "linkLabel": "How to play Slave"
+    },
+    "que-dice-chile": {
+      "slug": "que-dice-chile",
+      "name": "¡Qué dice Chile!",
+      "href": "/articles/how-to-play-que-dice-chile/",
+      "linkLabel": "How to play ¡Qué dice Chile!"
     },
     "risk": {
       "slug": "risk",
@@ -12298,6 +13620,12 @@
       "href": "/articles/how-to-play-solitaire/",
       "linkLabel": "How to play Solitaire"
     },
+    "songo": {
+      "slug": "songo",
+      "name": "Songo",
+      "href": "/articles/how-to-play-songo/",
+      "linkLabel": "How to play Songo"
+    },
     "spar": {
       "slug": "spar",
       "name": "Spar",
@@ -12357,6 +13685,12 @@
       "name": "Tío Rico Mc. Pato",
       "href": "/articles/how-to-play-tio-rico/",
       "linkLabel": "How to play Tío Rico Mc. Pato"
+    },
+    "togyz-kumalak": {
+      "slug": "togyz-kumalak",
+      "name": "Togyz kumalak",
+      "href": "/articles/how-to-play-togyz-kumalak/",
+      "linkLabel": "How to play togyz kumalak"
     },
     "tong-its": {
       "slug": "tong-its",

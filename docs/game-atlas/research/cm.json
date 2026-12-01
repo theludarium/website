@@ -1,0 +1,179 @@
+{
+  "iso2": "CM",
+  "country": "Cameroon",
+  "researchedOn": "2026-12-01",
+  "summary": "Cameroon plays draughts (le jeu de dames) on the 100-square international board in every region, has a federation with grandmasters and world blitz titles, and hosted the 2025 world championship in Yaounde. Songo, the seed-sowing game of the Beti and wider Ekang peoples, is the country's signature heritage game, now promoted together with Gabon and Equatorial Guinea. Ludo and cards fill family evenings and neighbourhood corners, while French-language Scrabble is the modern game with a national federation and a world champion.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "International draughts",
+      "localName": "Jeu de dames, dames",
+      "slug": "international-draughts",
+      "kind": "board",
+      "why": "Draughts is played in every region of Cameroon on the 100-square board, with a federation that runs national championships, has produced world blitz champions, and hosted the 2025 world championship in Yaounde.",
+      "evidence": [
+        {
+          "url": "https://cameroon-tribune.cm/article.html/50920/fr.html/details_2",
+          "title": "Interview : « nous avons pris contact avec des etablissements scolaires »",
+          "publisher": "Cameroon Tribune (Elizabeth Mosima), 8 September 2022",
+          "supports": "Federation (Fecadames) president Claude Ngondiep: \"Le jeu de dames se joue dans toutes les régions et jusqu'aux plus petits recoins du Cameroun.\" \"Toutefois, il se pratique davantage en dilettante beaucoup plus comme un loisir ou un passe-temps.\" Competitive play is currently in six regions (Adamaoua, Centre, Est, Littoral, Ouest and Sud)."
+        },
+        {
+          "url": "https://www.cameroon-tribune.cm/article.html/50921/en.html/details_2",
+          "title": "Draughts : Board Game Gaining International Fame",
+          "publisher": "Cameroon Tribune (Elizabeth Mosima), 8 September 2022",
+          "supports": "\"The sports discipline is attracting many young Cameroonians during the past few years.\" \"At the individual level Cameroon has won five African titles.\" \"The most widespread form in Cameroon is that which is played on a draught board with 100 cases with 20 black pieces.\" A competition drew \"some 66 draughts players\"."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/2025_World_Draughts_Championship",
+          "title": "2025 World Draughts Championship",
+          "publisher": "Wikipedia",
+          "supports": "Held at the Yaounde Multipurpose Sports Complex, Yaounde, Cameroon, \"from 6 to 23 June, 2025\"; \"Forty players competed in the tournament.\""
+        },
+        {
+          "url": "https://cameroon-tribune.cm/article.html/81443/fr.html/details_2",
+          "title": "Jeu de dames: Boris Kamdem, champion du Cameroun",
+          "publisher": "Cameroon Tribune, 8 October 2026",
+          "supports": "The 5th national individual senior championship was played in Douala, 27 September to 4 October 2026, on the \"modèle 100 cases, international\"; Boris Kamdem of the Yaounde club Le Graal won."
+        },
+        {
+          "url": "https://cameroon-tribune.cm/article.html/77489/fr.html/details_2",
+          "title": "Jeu de dames : Ca cogite",
+          "publisher": "Cameroon Tribune (MATIA), 9 June 2026",
+          "supports": "The federation's Yaounde World Cup 2026 \"oppose 53 joueurs venus de 11 pays africains et européens\"; Cameroonian grandmasters Jean-Marc Ndjofang and Leopold Kouogue and others \"ont tous été champions du monde 2022 des parties blitz\"; the hosts wanted to make up for \"des championnats du monde décevants en 2025 à la maison.\""
+        }
+      ],
+      "confidence": "medium",
+      "notes": "New slug `international-draughts` for the 10x10 game; no slug for it existed (the DR Congo and Netherlands files used `checkers`). The 'every region' claim comes from the federation president, not a survey, and no membership or club count was found. Cameroon was suspended by the world federation in 2023 over unpaid prize money (Cameroon Tribune headline seen in search results, not opened), so organized play has had setbacks. The federation's acronym appears as Fecadames and FCJDAMES."
+    },
+    {
+      "rank": 2,
+      "name": "Songo (mancala)",
+      "localName": "Songo, Songo'o",
+      "slug": "songo",
+      "kind": "board",
+      "why": "Songo is the heritage strategy game of the Ekang (Beti and Fang) peoples of the forest regions, with fan associations and competitions in Yaounde and a regional heritage drive with Gabon and Equatorial Guinea.",
+      "evidence": [
+        {
+          "url": "https://afrique.le360.ma/societe/cameroun-songoo-un-jeu-de-strategie-qui-dame-le-pion-aux-siecles_OLWFTQK2SVALRJGIS5PTRYQOWE/",
+          "title": "Cameroun: Songo'o, un jeu de strategie qui dame le pion aux siecles",
+          "publisher": "Le360 Afrique (Jean-Paul Mbia, Yaounde), 19 September 2023",
+          "supports": "Calls songo'o \"un jeu de stratégie prisé des peuples de la forêt\", \"pratiqué en grande partie par le peuple Ekang\", with an Eton variant; \"ce jeu s'est démocratisé au point où tout individu peut désormais s'en procurer.\" Fan associations such as \"Songo'o kulu du quartier Mokolo\" in Yaounde, and groups that \"organisent régulièrement des compétitions nationales et internationales.\""
+        },
+        {
+          "url": "https://fr.journalducameroun.com/songo-memoire-vivante-dafrique-centrale-en-quete-dun-destin-commun/",
+          "title": "Songo, memoire vivante d'Afrique centrale en quete d'un destin commun",
+          "publisher": "Journal du Cameroun (Dimitri Mebenga), 18 May 2026",
+          "supports": "Calls songo \"le célèbre jeu traditionnel d'Afrique centrale\", traditionally played in \"aux cours familiales et aux places publiques\"; a Commission sous-regionale du Songo held workshops in Yaounde, 11 to 14 May 2026, with delegations from Cameroon, Gabon and Equatorial Guinea to harmonize rules and write the game into the region's cultural and education policies."
+        },
+        {
+          "url": "https://cameroon-tribune.cm/article.html/79956/fr.html/details_2",
+          "title": "Patrimoine culturel: Le songo a l'honneur",
+          "publisher": "Cameroon Tribune (Lionel Ayie), 25 August 2026",
+          "supports": "At a four-day mind-games competition at the Musee national de Yaounde, songo was among the \"disciplines en compétition\" and \"s'est particulièrement distingué\"; a UNESCO representative said its heritage value \"mérite d'être davantage valorisée\"."
+        },
+        {
+          "url": "https://www.memoireonline.com/02/22/12681/m_Jeux-d-argent-et-changement-social-a-Yaounde20.html",
+          "title": "Jeux d'argent et changement social a Yaounde",
+          "publisher": "Memoire Online (Badel Essala, master's thesis in sociology, Universite de Yaounde I, 2018)",
+          "supports": "Observes adults playing \"le Ludo et le Songo, déguisés en de simples jeux de société dans différents lieux public\" in Yaounde neighbourhoods."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Slug `songo` is new, following the rule that songo is its own mancala game. Its base is regional (the Ekang peoples of the Centre, South and East and neighbouring countries) rather than national, which is why it ranks below draughts. No player count or national federation was found."
+    },
+    {
+      "rank": 3,
+      "name": "Ludo",
+      "localName": "Ludo",
+      "slug": "ludo",
+      "kind": "board",
+      "why": "Ludo appears in Cameroonian accounts of family game time and is played in neighbourhood corners in Yaounde and Douala, though no source measures how widely.",
+      "evidence": [
+        {
+          "url": "https://www.237online.com/a-quoi-jouaient-les-camerounais-autrefois-et-aujourdhui-et-ce-que-cela-revele-sur-levolution-sociale/",
+          "title": "A quoi jouaient les Camerounais autrefois et aujourd'hui, et ce que cela revele sur l'evolution sociale",
+          "publisher": "237online (Rodrigue Batag), 11 June 2026",
+          "supports": "\"Les familles jouaient aux cartes, aux dames, au ludo et à des jeux de société\" \"pendant les vacances, les coupures de courant, les jours de pluie et les visites.\""
+        },
+        {
+          "url": "https://www.memoireonline.com/02/22/12681/m_Jeux-d-argent-et-changement-social-a-Yaounde20.html",
+          "title": "Jeux d'argent et changement social a Yaounde",
+          "publisher": "Memoire Online (Badel Essala, master's thesis in sociology, Universite de Yaounde I, 2018)",
+          "supports": "Says \"le Ludo, le Songo ou même la Carte, ont la particularité de captiver toute l'attention de ceux qui s'y adonnent\", with a photo of a ludo game at a drinks depot in Melen, Yaounde."
+        },
+        {
+          "url": "https://www.camer.be/88661/11:1/cameroun-addiction-au-jeu-un-technicien-de-douala-perd-ses-economies-et-tente-de-recuperer-sa-mise-cameroon.html",
+          "title": "Cameroun - Addiction au jeu: un technicien de Douala perd ses economies et tente de recuperer sa mise",
+          "publisher": "Camer.be, republishing Cameroon Tribune, 17 March 2025",
+          "supports": "Describes Bas peuple in Douala as \"un quartier de Douala où se retrouvent les passionnés de jeux d'argent comme les cartes et le ludo.\""
+        }
+      ],
+      "confidence": "low",
+      "notes": "Traditional per the rulebook (a renamed pachisi). Two of the three sources describe ludo played for stakes in public places; it is listed as a family board game, not for that. No source calls it the most popular or gives numbers."
+    },
+    {
+      "rank": 4,
+      "name": "Chess",
+      "localName": "Échecs",
+      "slug": "chess",
+      "kind": "board",
+      "why": "Chess has a FIDE federation that sends a national team to the Olympiad and runs open tournaments of about 120 players in Yaounde, a modest scene compared with draughts.",
+      "evidence": [
+        {
+          "url": "https://cameroon-tribune.cm/article.html/77347/fr.html/details_2",
+          "title": "Cameroon Chess Federation: Sports Season Launched",
+          "publisher": "Cameroon Tribune (Dilian Welleng), 4 June 2026",
+          "supports": "The federation (FECADE) launched its 2026 season on 30 May 2026 at the Yaounde Multipurpose Sports Complex with a Unity Tournament of \"approximately 120 players from Cameroon and abroad\", organised \"to further popularise the discipline.\""
+        },
+        {
+          "url": "https://cameroon-tribune.cm/article.html/80697/fr.html/details_2",
+          "title": "46e Olympiade d'echecs: 10 Camerounais sur l'echiquier",
+          "publisher": "Cameroon Tribune (Ines Kouna Nomo), 16 September 2026",
+          "supports": "\"Ils sont 10 joueurs à défendre les couleurs nationales\" at the 46th Chess Olympiad in Samarkand; federation president Didier Benjamin Banlock: \"C'est la meilleure équipe que le Cameroun ait jamais eue.\""
+        }
+      ],
+      "confidence": "low",
+      "notes": "No club or rated-player count was found; a FIDE development report (pdc.fide.com, Cameroon_final.pdf) appeared in search results but was not opened. The federation's acronym appears as FECADE, Fecade and FEC."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "Scrabble (French)",
+      "localName": "Scrabble",
+      "slug": "scrabble",
+      "kind": "board",
+      "why": "French-language Scrabble has a national federation backed by the sports ministry, a Cameroonian world champion (2021) and repeated African titles, and Cameroon now hosts an international Super Masters event.",
+      "evidence": [
+        {
+          "url": "https://cameroon-tribune.cm/article.html/43308/fr.html/details_2",
+          "title": "Championnats du monde de scrabble : le temps des honneurs",
+          "publisher": "Cameroon Tribune (Yannick Zanga), 5 November 2021",
+          "supports": "Cameroon \"a décroché pour la première fois le titre mondial de scrabble francophone\": Eric Salvador Tchouyo \"est devenu champion du monde le 26 octobre dernier à Aix-les-Bains en France\", beating compatriot Amedee Assomo, president of the Federation camerounaise de scrabble; Cameroon had already been \"sacré à trois reprises sur le plan continental.\""
+        },
+        {
+          "url": "https://www.cameroon-tribune.cm/article.html/75554/fr.html/details_2",
+          "title": "Super Masters de scrabble 2026: La mobilisation a commence",
+          "publisher": "Cameroon Tribune (Jovelle Tchuisseu), 3 March 2026",
+          "supports": "The sports minister chaired preparations for the 2nd Super Masters (11 to 15 March 2026, Nkam, Littoral), calling it \"un rendez-vous incontournable de l'univers sportif camerounais\", and asked the Cameroonian Scrabble Federation to arrange it with the ministry."
+        },
+        {
+          "url": "https://cameroon-tribune.cm/article.html/48256/fr.html/details_2",
+          "title": "African Scrabble Championship : Cameroon Grabs Six Medals",
+          "publisher": "Cameroon Tribune (Elizabeth Mosima), 19 May 2022",
+          "supports": "At the African championship of \"Some 80 athletes from 14 countries\", \"Cameroon fielded ten players\" and won six medals."
+        },
+        {
+          "url": "https://cameroon-tribune.cm/article.html/80303/fr.html/details_2",
+          "title": "Jeux de scrabble: Le souffle des langues locales",
+          "publisher": "Cameroon Tribune (Alexandra Tchuileu N.), 4 September 2026",
+          "supports": "Describes Elomban, a Duala-language version of Scrabble that \"peut donc être joué par six personnes, contrairement aux quatre personnes maximum du jeu classique.\""
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Played in French. Evidence is organized and elite play plus state backing; no licensee or club count was found. Elomban is a local adaptation, noted as a sign of the game's cultural reach, not as a separate entry."
+    }
+  ],
+  "openQuestions": "The traditional list has four games and the modern list one. Cards: families and neighbourhood venues clearly play cards (237online; a Cameroon Tribune report on a Douala card venue called a 'Ter', seen only in search results), and Pagat's Cameroon page (last updated 27 August 2011) names Kos (like Briscola), Generala (\"a popular family game\"), Dam, Huit Americain and Check (Crazy Eights versions), Cochon Grate and Jeu de Quatre Cartes, but no source ranks them or shows national reach, so no card game is listed; Kos or Huit Americain would be the first candidates with better evidence. The lead 'kolo' turned up nothing. Poker appears only in promotional gambling pages and is not used. Modern: no Cameroonian source of any weight was found for Monopoly, UNO or Jenga. Yaounde has a board game festival, Pousse-pions (5th edition in 2023 expecting \"environ 2500 personnes\"; 2026 edition with publishers Gigamic, Cocktail Games, Blackrock Editions and Arkane Azylum, per Cameroon Tribune), but the visible text names no titles. Le Ndem, launched in Yaounde on 13 July 2024 as 'the first Cameroonian board game' (Camer.be, search result only), shows no sign of wide play. Draughts versus songo for first place is a judgment call: songo has the deeper heritage among the Ekang, draughts the national spread. Search budget was shared."
+}

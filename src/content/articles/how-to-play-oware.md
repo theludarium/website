@@ -94,7 +94,7 @@ In 2002, Henri Bal and John Romein at Vrije Universiteit Amsterdam strongly solv
 
 ## Where the world plays it
 
-Oware ranks first among traditional games on our page for [Ghana](/world/ghana/). Wikipedia lists it as played across the Bono, Bono East, Ahafo, Central, Western, Eastern, and Ashanti regions, and as the national game of the Bono and Asante traditional states. The Ghana News Agency has written about how scenes of elders gathered around an oware board are giving way to phones, which is all the more reason to set up a board and teach someone. See how it ranks next to every other game on [The Game Atlas](/world/).
+Oware ranks first among traditional games on our page for [Ghana](/world/ghana/). Wikipedia lists it as played across the Bono, Bono East, Ahafo, Central, Western, Eastern, and Ashanti regions, and as the national game of the Bono and Asante traditional states. The Ghana News Agency has written about how scenes of elders gathered around an oware board are giving way to phones, which is all the more reason to set up a board and teach someone. The Atlas also ranks it in [Ivory Coast](/world/ivory-coast/). See how it ranks next to every other game on [The Game Atlas](/world/).
 
 Want another two-player classic to learn next? Try [how to play checkers](/articles/how-to-play-checkers/) or [how to play backgammon](/articles/how-to-play-backgammon/).
 

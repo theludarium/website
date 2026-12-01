@@ -1,0 +1,149 @@
+{
+  "iso2": "CI",
+  "country": "Ivory Coast",
+  "researchedOn": "2026-12-01",
+  "summary": "Ivory Coast is the home of awale, the name French speakers worldwide use for oware, and the tourism and leisure ministry calls it one of the country's best-known games among more than 428 traditional games and variants it has recorded. Draughts (les dames) has a national federation, hosted a world championship in Abidjan in 2018 and won the African title in 2026, and chess is a smaller but growing federation sport. Among modern games, French-language Scrabble stands out: the national team won the francophone world inter-nations title in 2023 and the African championship in 2025 and 2026.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Awale (oware, mancala)",
+      "localName": "Awalé",
+      "slug": "oware",
+      "kind": "board",
+      "why": "Awale is the traditional game most tied to Ivorian identity: the ministry in charge of leisure calls it one of the best-known Ivorian games, and it has had Abidjan tournaments and a national championship launched with the sports ministry.",
+      "evidence": [
+        {
+          "url": "https://www.fratmat.info/article/207117/culture/jeux-traditionnels-tourisme-et-loisirs-comment-sauver-95-du-patrimoine-ludique-ancestral-ivoirien-",
+          "title": "Jeux traditionnels, tourisme et loisirs: Comment sauver 95% du patrimoine ludique ancestral ivoirien ?",
+          "publisher": "Fraternite Matin (Dircom Mintour et Loisirs), 5 August 2020",
+          "supports": "A ministry study names \"l'awalé\" as \"l'un des jeux les plus connus\" among Ivorian traditional games. The lead sociologist, Dr Roland Bini, warns that \"95% des jeux traditionnels de l'ordre de 50 en moyenne, par aire géographique et culturelle du pays tendent à disparaître.\""
+        },
+        {
+          "url": "https://news.abidjan.net/articles/692018/cote-divoire-lancement-du-premier-championnat-national-dawale",
+          "title": "Cote d'Ivoire: lancement du premier championnat national d'Awale",
+          "publisher": "Abidjan.net, 11 May 2021",
+          "supports": "The first national awale championship, \"L'Awalé d'Or\", was launched on 8 May 2021 in Angre (Abidjan-Cocody) with a representative of the sports minister present; its initiator, journalist André Silver Konan, aimed to \"créer une économie sportive autour du jeu de l'Awalé\" and called the game a \"patrimoine incroyable de la culture ivoirienne et africaine.\""
+        },
+        {
+          "url": "https://www.fratmat.info/article/75313/Sports/jeux-de-la-francophonie-vers-linscription-de-lawale-aux-prochaines-editions",
+          "title": "Jeux de la francophonie : Vers l'inscription de l'awale aux prochaines editions",
+          "publisher": "Fraternite Matin (Dircom D.A.A.), 17 May 2017",
+          "supports": "An awale tournament in Cocody, Abidjan, held its final \"sur une participation de 65 joueurs\"; the organizing committee's president said the game has gained \"une reconnaissance nationale\" in Ivory Coast."
+        },
+        {
+          "url": "https://www.afrik.com/les-secrets-de-l-awale",
+          "title": "Les secrets de l'awale",
+          "publisher": "Afrik.com (Olivia Marsaud), 28 August 2003",
+          "supports": "Says that in Ivory Coast there is \"pas une famille qui ne possède le sien\" (hardly a family without its own board), and calls awale \"le jeu de tactique le plus répandu sur le continent, notamment en Afrique de l'Ouest.\""
+        },
+        {
+          "url": "https://www.fratmat.info/article/2645763/culture/jeux-traditionnels-ivoiriens-428-tresors-pour-reinventer-les-loisirs-de-demain",
+          "title": "Jeux traditionnels ivoiriens : 428 tresors pour reinventer les loisirs de demain",
+          "publisher": "Fraternite Matin (Salif D. Cheickna), 10 November 2026",
+          "supports": "The tourism and leisure ministry has recorded \"plus de 428 jeux et variantes\"; the article names \"L'Awalé\" first among them, alongside Kpe, Kikouri, Fohr, Guiho and Assoa."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Uses the existing `oware` slug: awale is the same game, and Wikipedia's Oware article lists \"awalé (Ivory Coast, Benin)\" among its names. No survey or player count exists; the ministry's own study says traditional games are fading, so day-to-day play may be lower than its cultural standing suggests. The Afrik.com line is from 2003. No follow-up results from the 2021 national championship were found."
+    },
+    {
+      "rank": 2,
+      "name": "International draughts",
+      "localName": "Dames, jeu de dames",
+      "slug": "international-draughts",
+      "kind": "board",
+      "why": "Draughts has a national federation, hosted a world championship in Abidjan, produces African champions, and still gathers neighbourhood players in Abidjan.",
+      "evidence": [
+        {
+          "url": "https://www.fratmat.info/index.php/sports/jeu-de-dames-le-championnat-du-monde-a-abidjan",
+          "title": "Jeu de dames: Le championnat du monde a Abidjan",
+          "publisher": "Fraternite Matin (Celeste Kolia), 5 February 2018",
+          "supports": "The Federation ivoirienne de jeu de dames (president Goue Bi Basile) was to host a world championship in Abidjan from 23 to 30 April 2018, with about 500 athletes from 20 countries expected; it was called \"une grande première en Côte d'Ivoire et en Afrique.\""
+        },
+        {
+          "url": "https://www.fratmat.info/article/2641358/sports/scrabble-et-jeux-de-dames-la-cote-divoire-sur-le-toit-de-lafrique-en-2026",
+          "title": "Scrabble et jeux de dames: la Cote d'Ivoire sur le toit de l'Afrique en 2026",
+          "publisher": "Fraternite Matin (Salif D. Cheickna), 17 April 2026",
+          "supports": "In draughts, Ivory Coast \"a décroché le titre de champion d'Afrique 2026\"."
+        },
+        {
+          "url": "https://www.aip.ci/cote-divoire-aip-le-jeu-de-dames-rassemble-les-habitants-autour-de-la-memoire-et-du-vivre-ensemble-a-koumassi/",
+          "title": "Cote d'Ivoire-AIP/ Le jeu de dames rassemble les habitants autour de la memoire et du vivre ensemble a Koumassi",
+          "publisher": "Agence Ivoirienne de Presse (Kamongnin Sylla), 13 September 2026",
+          "supports": "At a neighbourhood tournament final in Koumassi, Abidjan, the organizer said \"près d'une soixantaine de personnes se retrouve régulièrement autour du jeu de dames\"; the winner called it \"un jeu d'amusement, d'harmonie et de rassemblement.\""
+        },
+        {
+          "url": "https://news.abidjan.net/articles/332272/championnat-dafrique-des-nations-de-jeux-de-dames-2009-la-cote-divoire-abrite-les-competitions",
+          "title": "Championnat d'Afrique des nations de jeux de dames 2009: la Cote d'Ivoire abrite les competitions",
+          "publisher": "Abidjan.net (L'intelligent d'Abidjan, J.P.B), 28 May 2009",
+          "supports": "The FIJD (Federation ivoirienne de jeu de dames) organized the African nations championship in Abidjan, 18 May to 3 June 2009; \"Ce sont au total cinq(5) pays qui participent à ce championnat\", with Ivory Coast fielding two teams."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "New slug `international-draughts`: no slug for the 10x10 game existed (the DR Congo and Netherlands files filed it under `checkers`, which the caller may want to revisit). No fetched Ivorian source states the board size outright; the federation plays in African and world championships, and a June 2026 Cameroon Tribune report on the Yaounde World Cup names the Ivorian Joel Atse, African blitz champion at Ouagadougou 2024, among its players; neighbouring Cameroon's federation describes the 100-square board as standard. No federation membership or club count was found. The federation's acronym appears as FIJD and Fifd."
+    },
+    {
+      "rank": 3,
+      "name": "Chess",
+      "localName": "Échecs",
+      "slug": "chess",
+      "kind": "board",
+      "why": "Chess has an active FIDE federation with national rapid, blitz and classical championships and school academies, and Ivorian press describes it as growing, though it is a smaller scene than draughts.",
+      "evidence": [
+        {
+          "url": "https://www.fratmat.info/article/2639624/sports/federation-ivoirienne-des-echecs-la-saison-ouverte-sous-de-meilleurs-auspices",
+          "title": "Federation ivoirienne des echecs: la saison ouverte sous de meilleurs auspices",
+          "publisher": "Fraternite Matin (Paul Bagnini), 27 January 2026",
+          "supports": "More than 100 players took part in the 2025-2026 season opening; \"le jeu d'échecs est en train de prendre des proportions plus importantes en Côte d'Ivoire\" and \"Les écoles ou académies également rivalisent pour sortir les meilleurs joueurs du pays\"."
+        },
+        {
+          "url": "https://fr.allafrica.com/stories/202512020253.html",
+          "title": "Cote d'Ivoire: Federation ivoirienne des echecs - Hermann Yobouet, champion de Cote d'Ivoire",
+          "publisher": "AllAfrica, republishing Fraternite Matin (Paul Bagnini), 2 December 2025",
+          "supports": "Reports the 2024-2025 national finals at the Universite internationale d'Abidjan and describes the federation as one \"qui monte en puissance au fil des années\"; the president promised \"une enveloppe de 1 million au champion\" next season."
+        }
+      ],
+      "confidence": "low",
+      "notes": "No club or rated-player count was found. A FIDE development report for 2023 (pdc.fide.com, 2023_Cote_Ivoire_report.pdf) was downloaded but its text could not be extracted, so it is not cited."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "Scrabble (French)",
+      "localName": "Scrabble",
+      "slug": "scrabble",
+      "kind": "board",
+      "why": "Ivory Coast is one of the strongest countries in francophone Scrabble, with a national federation, clubs, school programs and a junior championship, a 2023 world inter-nations title and African titles in 2025 and 2026.",
+      "evidence": [
+        {
+          "url": "https://www.fratmat.info/article/2633630/sports/scrabble-francophone-2025-la-cote-divoire-sacree-championne-dafrique-au-congo-",
+          "title": "Scrabble francophone 2025: la Cote d'Ivoire sacree championne d'Afrique au Congo",
+          "publisher": "Fraternite Matin (Salif D. Cheickna), 5 May 2025",
+          "supports": "At the 9th African championship in DR Congo, 24 April to 3 May 2025, the Ivorian team \"ont décroché le prestigieux titre de champion d'Afrique\", winning gold in the Elite and Inter-Nations events; the win \"confirme également la montée en puissance du scrabble ivoirien.\""
+        },
+        {
+          "url": "https://www.fratmat.info/article/2641358/sports/scrabble-et-jeux-de-dames-la-cote-divoire-sur-le-toit-de-lafrique-en-2026",
+          "title": "Scrabble et jeux de dames: la Cote d'Ivoire sur le toit de l'Afrique en 2026",
+          "publisher": "Fraternite Matin (Salif D. Cheickna), 17 April 2026",
+          "supports": "Ivory Coast \"est sacrée championne d'Afrique de Scrabble francophone 2026\" in Burkina Faso, with gold and silver in the classic event."
+        },
+        {
+          "url": "https://www.koaci.com/article/2023/07/25/cote-divoire/societe/cote-divoire-championnat-du-monde-de-scrabble-les-elephants-decrochent-lor-en-suisse_171073.html",
+          "title": "Cote d'Ivoire: Championnat du monde de scrabble, les Elephants decrochent l'or en Suisse",
+          "publisher": "Koaci, 25 July 2023",
+          "supports": "\"La Côte d'Ivoire championne du monde de scrabble !\" at the 2023 francophone inter-nations world championship in Bulle (spelled Bulles in the article), Switzerland, won by a five-player team \"sans moyens quasiment\"."
+        },
+        {
+          "url": "https://www.aip.ci/cote-divoire-aip-scrabble-beda-fabiola-laura-sacree-championne-nationale-junior-et-qualifiee-pour-le-mondial-2026/",
+          "title": "Cote d'Ivoire-AIP/ Scrabble: Beda Fabiola Laura sacree championne nationale junior et qualifiee pour le mondial 2026",
+          "publisher": "Agence Ivoirienne de Presse (AIP Bingerville), 30 March 2026",
+          "supports": "A junior national champion from the club \"Scrabbivores\" was crowned at the 2026 youth simultaneous event in Treichville; the deputy mayor announced \"l'ouverture prochaine de plusieurs cellules de scrabble dans les établissements scolaires de la commune\"; the Federation ivoirienne de scrabble (FIS) supports her."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Played in French. The evidence is elite results and organized play, not casual play counts; no licensee or club total for the FIS was found. An FISF licence-numbering document, seen only in search results, reserves 5,000 numbers for Ivory Coast; that is numbering capacity, not membership, so it is not used."
+    }
+  ],
+  "openQuestions": "Both lists are short on purpose. Traditional: ludo and card games are surely played, but searches in French found no Ivorian article, study or event naming ludo (only a Jumia CI listing for a locally made board, retail only) or naming a specific popular card game; belote, and the leads kôkô, tchouk and ricoché, turned up nothing, and Pagat has no Ivory Coast page. A 2024 academic article on traditional game clubs (Koffi Roland Bini, Revue ATPS, erudit.org) may list games played but returned 403. The ministry's school clubs focus on regional games such as Fohr, Were and Assoa, which are physical or local games with no national reach shown. Whether everyday Ivorian draughts is on the 100-square board is inferred, not stated by a fetched source. Modern: Monopoly, UNO and Jenga are sold on Jumia CI, but no Ivorian article, survey, event or board game cafe was found for any of them, and no Abidjan edition of Monopoly turned up. An Ivorian educational game, 'Connais-tu mon beau pays ?' (Fratmat), and the road-safety card game 'Bon Chauffeur' (Koaci, 2024) are niche. Search budget was shared."
+}

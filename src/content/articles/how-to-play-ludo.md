@@ -76,7 +76,7 @@ Ludo also has a big family of relatives. Germany's **Mensch ärgere Dich nicht**
 
 ## Where the world plays it
 
-Ludo appears in the rankings of countries on The Game Atlas including [Bangladesh](/world/bangladesh/), [Germany](/world/germany/), the [United Kingdom](/world/united-kingdom/), [India](/world/india/), [Kenya](/world/kenya/), [Nigeria](/world/nigeria/), [Pakistan](/world/pakistan/), [Poland](/world/poland/), [Sudan](/world/sudan/) and [Vietnam](/world/vietnam/). It grew out of the Indian game pachisi and was first sold under the name Ludo in England in 1896. The Atlas also ranks it in [Ghana](/world/ghana/), the [Netherlands](/world/netherlands/), and [Peru](/world/peru/). Explore every country on [The Game Atlas](/world/).
+Ludo appears in the rankings of countries on The Game Atlas including [Bangladesh](/world/bangladesh/), [Germany](/world/germany/), the [United Kingdom](/world/united-kingdom/), [India](/world/india/), [Kenya](/world/kenya/), [Nigeria](/world/nigeria/), [Pakistan](/world/pakistan/), [Poland](/world/poland/), [Sudan](/world/sudan/) and [Vietnam](/world/vietnam/). It grew out of the Indian game pachisi and was first sold under the name Ludo in England in 1896. The Atlas also ranks it in [Cameroon](/world/cameroon/), [Ghana](/world/ghana/), [Nepal](/world/nepal/), the [Netherlands](/world/netherlands/), and [Peru](/world/peru/). Explore every country on [The Game Atlas](/world/).
 
 ## Sources
 

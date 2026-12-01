@@ -1,0 +1,299 @@
+{
+  "iso2": "CL",
+  "country": "Chile",
+  "researchedOn": "2026-12-01",
+  "summary": "Chile plays cards at the sobremesa: carioca, a rummy game played with two English decks, is named the country's favorite, and brisca and escoba keep the 40 card Spanish deck in daily use, with brisca clubs of older adults meeting every day in Valparaíso and Villa Alemana. Chess has a century old national club and a busy youth circuit, and truco survives in the far south. On the modern side Chile grew its own collectible card game, Mitos y Leyendas, which claimed some 300,000 players in 2004 and is back in print, while Catan has run a national championship for years and mass market games such as Monopoly and UNO fill family shelves.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Carioca",
+      "localName": "Carioca",
+      "slug": "carioca",
+      "kind": "card",
+      "why": "Carioca, a Chilean rummy game of tríos and escalas played over nine rounds with two English decks, is reported as the most popular card game in Chile and is a standing event in senior card tournaments.",
+      "evidence": [
+        {
+          "url": "https://www.pagat.com/national/chile.html",
+          "title": "Card games in Chile",
+          "publisher": "Pagat (John McLeod)",
+          "supports": "\"Alonso Tapia tells me that the most popular game is Carioca.\" \"Other popular card games in Chile are Canasta, Poker and to some extent Bridge.\""
+        },
+        {
+          "url": "https://es.wikipedia.org/wiki/Carioca_(juego)",
+          "title": "Carioca (juego)",
+          "publisher": "Wikipedia (Spanish)",
+          "supports": "\"Se halla extendido en todo el Cono Sur, y particularmente en Chile.\" The game is spread by word of mouth with no governing body; the standard game has 9 rounds, each requiring set numbers of tríos or escalas."
+        },
+        {
+          "url": "https://www.24horas.cl/regiones/austral/magallanes-no-importa-la-edad-para-jugar-1322218",
+          "title": "Magallanes: no importa la edad para jugar",
+          "publisher": "24 Horas (TVN)",
+          "supports": "July 9, 2014: Punta Arenas senior tournament of \"juegos de salón\" where \"carioca, rummi, escoba y dominó son las modalidades\"; \"juegos como el carioca, la escoba y el dominó siguen más vigentes que nunca\"; the event drew \"más de 200 adultos mayores de Punta Arenas\" (the piece also says \"más de 150 jugadores\")."
+        },
+        {
+          "url": "https://www.pauta.cl/dato-en-pauta/2026/10/21/de-la-baraja-de-sobremesa-al-poker-online-como-evoluciono-el-juego-de-cartas-en-chile.html",
+          "title": "De la baraja de sobremesa al póker online: cómo evolucionó el juego de cartas en Chile",
+          "publisher": "Radio Pauta (Dato en Pauta)",
+          "supports": "October 21, 2026: \"La carioca, muy extendida en el país, se juega armando escalas y tríos con paciencia.\""
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Traditional: a rummy family game with no owner. New slug, separate from the general rummy slug, because carioca has its own fixed sequence of contracts per round; it is related to the contract rummy family. Pagat's ranking rests on one Chilean informant, and the Pauta piece is in a section that also links to an online poker site, so it is supporting only. No survey of Chilean card play was found."
+    },
+    {
+      "rank": 2,
+      "name": "Brisca (Chilean brisca)",
+      "localName": "Brisca",
+      "slug": "brisca",
+      "kind": "card",
+      "why": "Brisca is named with escoba as the most popular Spanish deck game in Chile, has northern and southern local variants, and supports daily clubs and regional tournaments of older players.",
+      "evidence": [
+        {
+          "url": "https://www.pagat.com/national/chile.html",
+          "title": "Card games in Chile",
+          "publisher": "Pagat (John McLeod)",
+          "supports": "Games with Spanish packs of 40 cards \"are also very popular: the most popular are Brisca and Escoba\"; also describes Brisca Rematada, a Chilean three player game with a 32 card pack."
+        },
+        {
+          "url": "https://g5noticias.cl/?p=924423",
+          "title": "Quinto Torneo Regional de Brisca \"Centenario Teatro Pompeya\"",
+          "publisher": "G5 Noticias",
+          "supports": "October 18, 2026: the fifth regional brisca tournament in Villa Alemana, \"organizado por el Club de Adulto Mayor de Brisca de Villa Alemana\", drew \"40 parejas provenientes de distintas comunas de la región\"; a councilman says the club is \"parte del atractivo turístico y patrimonial de la comuna\"."
+        },
+        {
+          "url": "https://eldesconcierto.cl/arte/brisca-valparaiso-las-cartas-que-mantienen-viva-una-comunidad-n5463028",
+          "title": "Brisca en Valparaíso: las cartas que mantienen viva una comunidad",
+          "publisher": "El Desconcierto",
+          "supports": "\"Cerca de 20 adultos mayores se reúnen en una esquina de Valparaíso para jugar brisca\" daily; the club has played with a Spanish deck since 2002."
+        },
+        {
+          "url": "https://www.pauta.cl/dato-en-pauta/2026/10/21/de-la-baraja-de-sobremesa-al-poker-online-como-evoluciono-el-juego-de-cartas-en-chile.html",
+          "title": "De la baraja de sobremesa al póker online: cómo evolucionó el juego de cartas en Chile",
+          "publisher": "Radio Pauta (Dato en Pauta)",
+          "supports": "\"La brisca y la escoba, de baraja española, ponen a prueba la memoria y el cálculo\"; \"la brisca tiene incluso variantes locales, la del norte y la del sur\"."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Shares the brisca slug with Spain and other brisca countries. Chile plays standard brisca plus local forms (Brisca Rematada for three players; northern and southern variants). Ranked below carioca because Pagat's informant names carioca as the single most popular game."
+    },
+    {
+      "rank": 3,
+      "name": "Chess",
+      "localName": "Ajedrez",
+      "slug": "chess",
+      "kind": "board",
+      "why": "Chess has a national federation running school and youth championships, a national club founded in 1924, and new international opens in Santiago, but no player count was found.",
+      "evidence": [
+        {
+          "url": "https://www.13.cl/c/programas/espacio-13c/club-ajedrez-de-chile-celebra-su-primer-centenario-con-clases-talleres",
+          "title": "Club de Ajedrez de Chile celebra su primer centenario con clases y talleres",
+          "publisher": "Canal 13",
+          "supports": "June 27, 2025: on 27 September 1924 President Arturo Alessandri \"cortaba la cinta del Club de Ajedrez de Chile\"; a Santiago municipal agreement will bring chess to \"varios establecimientos educacionales de la comuna\"."
+        },
+        {
+          "url": "https://www.emol.com/noticias/Deportes/2026/02/03/1190524/chess-open-santiago-jorge-elias.html",
+          "title": "Chess Open Santiago",
+          "publisher": "Emol",
+          "supports": "February 3, 2026: the first Chess Open Santiago at the Club de Ajedrez de Chile drew \"casi 150 inscritos de más de 10 nacionalidades\"; GM Rodrigo Vásquez: \"Me encontré a un montón de jóvenes que están jugando súper bien.\""
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Chilean_Chess_Championship",
+          "title": "Chilean Chess Championship",
+          "publisher": "Wikipedia",
+          "supports": "The national chess championship of Chile, organised by the national federation (FENACH)."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "No count of federated or FIDE rated Chilean players was found; the federation site (ajefech.cl) lists school and youth championships but no totals. Ranked below the two card games because the card games are the everyday social games at home, while chess evidence is about organized play."
+    },
+    {
+      "rank": 4,
+      "name": "Escoba",
+      "localName": "Escoba",
+      "slug": "escoba",
+      "kind": "card",
+      "why": "Escoba, the fishing game where captures add up to 15, is named beside brisca as Chile's most popular Spanish deck game and appears in senior card tournaments.",
+      "evidence": [
+        {
+          "url": "https://www.pagat.com/national/chile.html",
+          "title": "Card games in Chile",
+          "publisher": "Pagat (John McLeod)",
+          "supports": "Of the Spanish deck games, \"the most popular are Brisca and Escoba\", played the same way as in Spain."
+        },
+        {
+          "url": "https://www.24horas.cl/regiones/austral/magallanes-no-importa-la-edad-para-jugar-1322218",
+          "title": "Magallanes: no importa la edad para jugar",
+          "publisher": "24 Horas (TVN)",
+          "supports": "July 9, 2014: escoba is one of the four disciplines of the Punta Arenas senior tournament, with carioca, rummi and dominó."
+        },
+        {
+          "url": "https://www.pauta.cl/dato-en-pauta/2026/10/21/de-la-baraja-de-sobremesa-al-poker-online-como-evoluciono-el-juego-de-cartas-en-chile.html",
+          "title": "De la baraja de sobremesa al póker online: cómo evolucionó el juego de cartas en Chile",
+          "publisher": "Radio Pauta (Dato en Pauta)",
+          "supports": "Names la escoba with la brisca as the Spanish deck games that test memory and calculation."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Shares the escoba slug with Argentina and Spain. Sources name it but none ranks it against brisca, chess or dominó; no clubs or tournaments dedicated to escoba alone were found."
+    },
+    {
+      "rank": 5,
+      "name": "Truco (Chilean truco)",
+      "localName": "Truco",
+      "slug": "truco",
+      "kind": "card",
+      "why": "Truco is played mainly in southern Chile, with rules somewhat different from Argentina's, and is rooted enough in Magallanes for the regional culture council to run a truco championship.",
+      "evidence": [
+        {
+          "url": "https://www.pagat.com/national/chile.html",
+          "title": "Card games in Chile",
+          "publisher": "Pagat (John McLeod)",
+          "supports": "\"In the south, Truco is played, with somewhat different rules from those used in Argentina\"; the card ranking is the same as in Argentina."
+        },
+        {
+          "url": "https://www.cultura.gob.cl/agendacultural/las-cartas-estan-echadas-segunda-edicion-del-campeonato-regional-de-truco/",
+          "title": "Las cartas están echadas: segunda edición del Campeonato Regional de Truco",
+          "publisher": "Ministerio de las Culturas, las Artes y el Patrimonio",
+          "supports": "October 16, 2015: the regional culture council held \"la segunda versión del Campeonato de Truco\" in Punta Arenas; truco is \"arraigada entre los magallánicos\" and \"Llegó a la región a comienzos del siglo XIX de la mano europeos.\""
+        }
+      ],
+      "confidence": "low",
+      "notes": "Shares the truco slug with Argentina, Uruguay and Brazil; the Chilean form uses the 40 card Spanish deck with the Argentine card ranking and some rule differences. Evidence is regional (the south and Magallanes), so its national rank is a judgment call. Close contenders for fifth: cacho (dice, see openQuestions) and dominó (one of the four disciplines in the Punta Arenas senior tournament, 24 Horas 2014)."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "Mitos y Leyendas",
+      "localName": "Mitos y Leyendas (MyL)",
+      "slug": "mitos-y-leyendas",
+      "kind": "card",
+      "why": "Chile's own collectible card game, sold in kiosks since 2000, claimed a community of some 300,000 players by 2004 and is back with reprints, national tournaments and record prize events.",
+      "evidence": [
+        {
+          "url": "https://www.emol.com/noticias/magazine/2004/03/05/140657/mitos-y-leyendas-lanza-manana-su-decima-edicion.html",
+          "title": "Mitos y Leyendas lanza mañana su décima edición",
+          "publisher": "Emol",
+          "supports": "March 5, 2004: \"En Chile, la comunidad bordea los 300 mil jugadores y destaca por su diversidad de edades y transversalidad socioeconómica.\" \"Más de mil jugadores se reunirán este sábado 6 de marzo\" at a Santiago mall."
+        },
+        {
+          "url": "https://www.biobiochile.cl/noticias/sociedad/curiosidades/2024/06/14/anuncian-torneo-de-mitos-y-leyendas-con-un-premio-mayor-a-un-millon-de-pesos.shtml",
+          "title": "Anuncian torneo de Mitos y Leyendas con un premio mayor a un millón de pesos",
+          "publisher": "BioBioChile",
+          "supports": "June 14, 2024: the game \"se ha mantenido como uno de los favoritos entre los jugadores de TCG del país\" and is \"experimentando un renacimiento\" with the reprint of its first block; \"Acudirán aproximadamente 350 competidores de todo el país\"."
+        },
+        {
+          "url": "https://www.encancha.cl/enlahora/tendencias/2025/07/05/te-imaginas-ganar-mas-de-30000000-por-jugar-cartas-el-impresionante-mundo-financiero-de-los-torneos-de-tcg/",
+          "title": "¿Te imaginas ganar más de 30.000.000 por jugar cartas?",
+          "publisher": "En Cancha",
+          "supports": "July 5, 2025: 25 years since the cards first went on sale on June 30, 2000 in Salo kiosks; apart from a 2010 to 2014 hiatus the game has had \"campeonatos de alta competitividad\", the most prized being the Torneo Nacional."
+        },
+        {
+          "url": "https://radio.uchile.cl/?p=872232",
+          "title": "Centro Cultural La Moneda celebra el Mes del Diseño con inédita exposición sobre los juegos de mesa en Chile",
+          "publisher": "Radio Universidad de Chile",
+          "supports": "October 2025: the exhibition \"Mesa compartida: el juego de mesa en Chile\" features local productions of 2000 to 2010 \"como las cartas Mitos y Leyendas\"."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Modern: a published, owned game (originally by Salo). New slug. The 300,000 figure is from 2004 and was given without a method; current player numbers are unknown. Ranked first because it is the only modern game with a Chilean player figure; Monopoly and UNO may have more casual players, but no Chilean data was found for either."
+    },
+    {
+      "rank": 2,
+      "name": "Catan",
+      "localName": "Catan",
+      "slug": "catan",
+      "kind": "board",
+      "why": "Catan has had a Chilean national championship run by its local publisher for years, with high turnout and a direct place at the world championship for the winner.",
+      "evidence": [
+        {
+          "url": "https://www.radioagricultura.cl/entretencion/ingeniera-civil-se-corona-campeona-nacional-de-catan-2026_20260830/",
+          "title": "Ingeniera civil se corona campeona nacional de Catan 2026",
+          "publisher": "Radio Agricultura",
+          "supports": "August 30, 2026: the tournament was \"la competencia organizada por Devir Chile\"; Devir Chile's marketing head: \"El torneo de Catán se ha transformado en una hermosa tradición\"; the champion earned \"un cupo directo\" to the 2027 world championship."
+        },
+        {
+          "url": "https://www.24horas.cl/tendencias/ocio/catan-camila-ogaz-chilena-mundial-",
+          "title": "Camila Ogaz, la chilena que irá al Mundial de Catan",
+          "publisher": "24 Horas (TVN)",
+          "supports": "September 3, 2026: \"En una jornada marcada por la alta convocatoria y un exigente nivel competitivo\"; Devir Chile: \"Estamos profundamente felices con la alta participación.\""
+        },
+        {
+          "url": "https://www.radioagricultura.cl/tendencias/dia-del-nino-juegos-de-mesa-ganan-terreno-como-alternativa-a-las-pantallas_20260808/",
+          "title": "Día del Niño: juegos de mesa ganan terreno como alternativa a las pantallas",
+          "publisher": "Radio Agricultura",
+          "supports": "August 8, 2026: Devir's Chilean recommendations open with Catan Junior, a \"versión adaptada del clásico juego de estrategia\"; demand for games rises in Chile around Día del Niño."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "No Chilean sales figure was found; the tournament reports give no participant totals. Search results (The Clinic, 2025, not opened) date the Chilean national championships to about 2017. Devir Chile also runs national Carcassonne and Cities tournaments."
+    },
+    {
+      "rank": 3,
+      "name": "Monopoly",
+      "localName": "Monopoly",
+      "slug": "monopoly",
+      "kind": "board",
+      "why": "Monopoly has a Chilean edition whose cities and landscapes were chosen by popular vote, and it is stocked by every major Chilean retailer.",
+      "evidence": [
+        {
+          "url": "https://www.levelup.com/noticias/conoce-la-nueva-edicion-del-85-cumpleanos-de-monopoly/",
+          "title": "Conoce la nueva edición del 85 cumpleaños de Monopoly",
+          "publisher": "LevelUp",
+          "supports": "October 28, 2020: \"Chile también se hace presente con Monopoly Chile\", with \"representativas ciudades y paisajes que fueron elegidas por votación popular\"."
+        },
+        {
+          "url": "https://simple.ripley.cl/juego-de-mesa-monopoly-chile-nuevo-2000367794534p",
+          "title": "Juego de mesa Monopoly Chile Nuevo",
+          "publisher": "Ripley Chile (retailer listing)",
+          "supports": "Hasbro's Monopoly Chile, a board \"personalizado con las localidades más importantes de Chile\", on sale at a national department store."
+        }
+      ],
+      "confidence": "low",
+      "notes": "No Chilean sales or survey figure was found. The retailer page is supporting only. Chile also has older local property games (Gran Capital, a 1950s classic shown in the 2025 La Moneda exhibition; Metrópoli, a city building game sold by Chilean retailers, one listing giving Chile as its country of origin), but no evidence of their current reach was found."
+    },
+    {
+      "rank": 4,
+      "name": "UNO",
+      "localName": "UNO",
+      "slug": "uno",
+      "kind": "card",
+      "why": "Chilean national news explains UNO's rules for a wide audience and calls it a deck that has captured many players' attention.",
+      "evidence": [
+        {
+          "url": "https://www.24horas.cl/tendencias/ocio/uno-y-la-regla-del-2-asi-funciona",
+          "title": "UNO y la regla del 2: así funciona",
+          "publisher": "24 Horas (TVN)",
+          "supports": "December 5, 2023: UNO \"se ha vuelto popular con el paso de los años\", \"una baraja que ha capturado la atención de muchos\"."
+        }
+      ],
+      "confidence": "low",
+      "notes": "One explainer article; it does not measure play in Chile. Jenga is an equal alternative but no Chilean source beyond retailer listings was found."
+    },
+    {
+      "rank": 5,
+      "name": "¡Qué dice Chile! (TV quiz board game)",
+      "localName": "¡Qué dice Chile!",
+      "slug": "que-dice-chile",
+      "kind": "party",
+      "why": "The board game of the television quiz show was one of the surprise best sellers at a leading Chilean toy chain for Día del Niño 2023.",
+      "evidence": [
+        {
+          "url": "https://www.t13.cl/noticia/nacional/juego-mesa-dice-chile-destaca-entre-juguetes-mas-populares-para-dia-del-nino-27-7-2023",
+          "title": "Juego de mesa \"Qué dice Chile\" destaca entre juguetes más populares para el Día del Niño",
+          "publisher": "T13",
+          "supports": "July 27, 2023: Claudio Ansaldo of the Ansaldo toy chain: \"Una de las grandes sorpresas en ventas ha sido el juego de mesa 'Qué dice Chile'\"; it ranks fifth in the chain's top ten best selling toys; \"Llegan muchos preguntando por el juego ya que lo conocen por el programa de televisión.\""
+        },
+        {
+          "url": "https://simple.ripley.cl/juego-de-mesa-que-dice-chile-2000395599156p",
+          "title": "Juego de mesa Qué dice Chile",
+          "publisher": "Ripley Chile (retailer listing)",
+          "supports": "Sold by Ripley; the listing says the game is inspired by the popular television program of the same name."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Modern: a published, licensed product tied to Canal 13's quiz show. New slug; the show follows a survey quiz format like Family Feud, so it may later merge with a family-feud slug if one is created. One chain's 2023 sales ranking, so it may be a short lived hit."
+    }
+  ],
+  "openQuestions": "No Chilean survey of which games people play was found (Cadem, Criteria and Ipsos turned up nothing on tabletop games), and no industry body publishes title rankings; LudiChile groups about 15 local publishers but gives no sales data. The carioca ranking rests on one Pagat informant plus press descriptions. Cacho, the leather cup dice game (dudo, the bidding and bluffing game known elsewhere as liar's dice, and the poker dice games described by Oreste Plath) counts as a tabletop dice game, not a guessing or gambling-only game, and is probably a strong sixth: the 2025 La Moneda exhibition shows it among Chilean classics dating from the 1950s, but no source measuring its play was found, and the Universidad de Chile Plath anthology page returned 403. Dominó (named in the Punta Arenas senior tournament) and canasta (named by Pagat) are other traditional contenders. On the modern side Monopoly, UNO and Jenga likely have more casual players than the list shows, but no Chilean sales data was found; a 2024 Ripley press release reportedly named Qué dice Chile, Monopoly Súper Banco Electrónico, Jenga and Twister as its most bought games, but the Mediabanco page behind a security check could not be opened, so it is not cited. Magic and Pokémon TCG have Chilean competitive players (a Chilean, Fernando Cifuentes, is a Pokémon world champion) but no popularity data was found. Metrópoli and Gran Capital, the older Chilean property games, lack current reach data."
+}

@@ -1,0 +1,233 @@
+{
+  "iso2": "LK",
+  "country": "Sri Lanka",
+  "researchedOn": "2026-12-01",
+  "summary": "Sri Lanka is a carrom power, with a national championship held for more than fifty years and world titles to its name, and chess and Scrabble thrive in its schools. At home, card games like omi and 304 are the everyday favourites, while olinda keliya and pancha keliya come out for the Sinhala and Tamil New Year. Published games are a smaller scene led by school Scrabble, Monopoly and a young trading card and board game community in Colombo.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Carrom",
+      "localName": "කැරම් (Carrom)",
+      "slug": "carrom",
+      "kind": "dexterity",
+      "why": "Carrom has a national federation whose championship has run for more than fifty editions with hundreds of players, and Sri Lanka has won carrom world titles.",
+      "evidence": [
+        {
+          "url": "https://www.airforce.lk/news.php?news=6571",
+          "title": "SLAF victorious at the 54th National Carrom Championship",
+          "publisher": "Sri Lanka Air Force (11 March 2024)",
+          "supports": "Federation event: \"The Sri Lanka Carrom Federation hosted the 54th National Carrom Championship from 17 February 2024 to 10 March 2024.\""
+        },
+        {
+          "url": "https://www.ft.lk/Sports/52nd-National-Carrom-Championship-2020/23-697322",
+          "title": "52nd National Carrom Championship 2020",
+          "publisher": "Daily FT (12 March 2020)",
+          "supports": "The 52nd national championship was held at the Carrom Federation headquarters \"with the participation over 400 players islandwide\"."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Nishantha_Fernando_(carrom_player)",
+          "title": "Nishantha Fernando (carrom player)",
+          "publisher": "Wikipedia",
+          "supports": "Fernando \"became a Carrom World champion in Men's singles event in 2012\" and was \"the first Sri Lankan to win Carrom World Championship title\"; he was a key member of the Sri Lankan team that won the 2016 Carrom World Championship in England."
+        }
+      ],
+      "confidence": "high",
+      "notes": "Federation data on organised play; no count of casual home players was found. A Roar Media piece describing carrom as popular with children, youth and adults appeared in search but the archive could not be opened, so it is not cited."
+    },
+    {
+      "rank": 2,
+      "name": "Chess",
+      "localName": "චෙස් (Chess)",
+      "slug": "chess",
+      "kind": "board",
+      "why": "Chess is a long-standing indoor game in Sri Lanka with large school and youth tournaments that draw more than 500 players.",
+      "evidence": [
+        {
+          "url": "https://en.chessbase.com/newsroom/post/12-dhamso-international-chess-festival-in-sri-lanka?page=0",
+          "title": "12. Dhamso International Chess Festival in Sri Lanka",
+          "publisher": "ChessBase newsroom (17 July 2025)",
+          "supports": "\"Chess is very popular in Sri Lanka.\" The festival in Ambalangoda drew a \"record participation of 536 players\"."
+        },
+        {
+          "url": "https://www.nsbm.ac.lk/nsbm-chess-festival-2026-draws-over-500-players-in-a-grand-celebration-of-chess/",
+          "title": "NSBM Chess Festival 2026 Draws Over 500 Players in a Grand Celebration of Chess",
+          "publisher": "NSBM Green University (August 2026)",
+          "supports": "\"more than 500 chess players\" over two days, with 80 school teams in the Inter-School Championship and 19 university teams."
+        },
+        {
+          "url": "https://dailymirror.lk/News-Features/Let-the-Avurudu-games-begin/131-127224",
+          "title": "Let the Avurudu games begin",
+          "publisher": "Daily Mirror (13 April 2017)",
+          "supports": "Lists chess among traditional New Year indoor games: \"Chess, Gal Keteema, Nerenci and the games of liquorices and cowries are a few of the many indoor games.\""
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Event sizes, not a national count; no Chess Federation of Sri Lanka membership figure was found."
+    },
+    {
+      "rank": 3,
+      "name": "Omi",
+      "localName": "ඕමි (Omi), also Oombi",
+      "slug": "omi",
+      "kind": "card",
+      "why": "Omi, a four-player partnership trick-taking game with a 32-card deck, is called famous and loved by Sri Lankans young and old.",
+      "evidence": [
+        {
+          "url": "https://pagat.com/whist/omi.html",
+          "title": "Omi",
+          "publisher": "Pagat (John McLeod)",
+          "supports": "Calls Omi a popular card game played in Sri Lanka, known in some regions as Oombi; a whist-type partnership game."
+        },
+        {
+          "url": "https://www.sundaytimes.lk/180128/magazine/lankan-omi-app-introduces-a-local-game-to-a-new-generation-card-game-app-278305.html",
+          "title": "Lankan 'omi' app: Introduces a local game to a new generation card game app?",
+          "publisher": "The Sunday Times Sri Lanka, by Raj Moorthy (28 January 2018)",
+          "supports": "Refers to \"the famous OMI card game\", traditionally started by running to the neighbours' house to find three other players; the app had \"around 45,000 downloads\"."
+        },
+        {
+          "url": "https://www.sundaytimes.lk/180610/magazine/ohme-band-silent-approach-but-big-in-the-music-industry-296976.html",
+          "title": "OHME band: Silent approach but big in the music industry",
+          "publisher": "The Sunday Times Sri Lanka (10 June 2018)",
+          "supports": "\"One such group goes by the name OHME, and yes, it's the ever so popular card game that is also pretty loved by many Sri Lankans, young and old.\""
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Traditional: a folk trick-taking game with a standard deck and no owner. New slug `omi`. Ranked above 304 because national press calls it famous and loved by young and old; no survey compares the two."
+    },
+    {
+      "rank": 4,
+      "name": "304 (three-nought-four)",
+      "localName": "304",
+      "slug": "304",
+      "kind": "card",
+      "why": "304, a four-player partnership point-trick game with bidding, is named by reference sources as popular in Sri Lanka and is the other card game Sri Lankan press mentions next to omi.",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/304_(card_game)",
+          "title": "304 (card game)",
+          "publisher": "Wikipedia",
+          "supports": "Describes 304 as \"popular in Sri Lanka, coastal Karnataka, Tamil Nadu and Maharashtra, in the Indian subcontinent\"."
+        },
+        {
+          "url": "https://pagat.com/national/sri_lanka.html",
+          "title": "Card games in Sri Lanka",
+          "publisher": "Pagat (John McLeod)",
+          "supports": "Lists 304 among Sri Lanka's card games: a game of the Jass family, likely the ancestor of the Indian games 28, 29 and 56."
+        },
+        {
+          "url": "https://www.sundaytimes.lk/180128/magazine/lankan-omi-app-introduces-a-local-game-to-a-new-generation-card-game-app-278305.html",
+          "title": "Lankan 'omi' app: Introduces a local game to a new generation card game app?",
+          "publisher": "The Sunday Times Sri Lanka, by Raj Moorthy (28 January 2018)",
+          "supports": "The omi app developer names \"304\", \"another challenging card game\", as his next project."
+        }
+      ],
+      "confidence": "low",
+      "notes": "New slug `304`: related to twenty-nine and twenty-eight but a distinct game with its own 32-card scoring. Reference sources agree it is popular, but no press source speaks to how widely it is played."
+    },
+    {
+      "rank": 5,
+      "name": "Olinda keliya (Sri Lankan mancala)",
+      "localName": "ඔළිඳ කෙළිය (Olinda keliya)",
+      "slug": "olinda-keliya",
+      "kind": "board",
+      "why": "Olinda keliya, a mancala played with olinda seeds on a wooden board, is the chief board game of the Sinhala and Tamil New Year, though it is now mostly seasonal.",
+      "evidence": [
+        {
+          "url": "https://sundaytimes.lk/210411/plus/vanishing-avurudu-board-games-439404.html",
+          "title": "Vanishing Avurudu board games",
+          "publisher": "The Sunday Times Sri Lanka, by Yomal Senerath-Yapa (11 April 2021)",
+          "supports": "\"Chief among these games was Olinda Keliya.\" \"The board has nine holes on either side and four seeds go into each hole.\" The headline frames these games as fading."
+        },
+        {
+          "url": "https://www.sundaytimes.lk/170409/funday-times/avurudu-games-236003.html",
+          "title": "Avurudu games",
+          "publisher": "The Sunday Times Sri Lanka, Funday Times, by Shakya Wickramanayake (9 April 2017)",
+          "supports": "Olinda keliya \"is played using olinda seeds on a wooden board\"; \"Many families and communities still celebrate the New Year with these traditional games.\""
+        },
+        {
+          "url": "https://www.themorning.lk/not-just-sports-take-a-look-at-olinda-keliya/",
+          "title": "Not just sports: Take a look at Olinda Keliya",
+          "publisher": "The Morning (19 September 2021)",
+          "supports": "\"Olinda Keliya is mainly played by the women of the house.\""
+        }
+      ],
+      "confidence": "low",
+      "notes": "A mancala game with its own slug. Strong cultural standing but no evidence of how often it is played today; the 2021 article speaks of it in the past tense. Pancha keliya, the New Year cowrie race game, was the main alternative."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "Scrabble",
+      "localName": "Scrabble",
+      "slug": "scrabble",
+      "kind": "tile",
+      "why": "Scrabble has a national federation whose junior championship drew more than 600 school players in 2026, and Sri Lankan youth teams lead the world.",
+      "evidence": [
+        {
+          "url": "https://www.dailymirror.lk/sports/Three-winners-as-national-scrabble-attracts-over-600/244-347889",
+          "title": "Three winners as national scrabble attracts over 600",
+          "publisher": "Daily Mirror (11 August 2026)",
+          "supports": "Federation data: \"This year's championship attracted over 600 participants in the Under 12, Under 15 and Under 20 age categories according to the organisers.\" Organised by the Scrabble Federation of Sri Lanka, which cites \"the increasing popularity of competitive scrabble among Sri Lankan schools.\""
+        },
+        {
+          "url": "https://www.adaderana.lk/news/95364/sri-lanka-dominates-at-world-youth-scrabble-championship-2023",
+          "title": "Sri Lanka dominates at World Youth Scrabble Championship 2023",
+          "publisher": "Ada Derana (3 December 2023)",
+          "supports": "\"Sri Lanka's Youth Scrabble team has won the 'Best Team' title for the second consecutive year at the WESPA Youth Cup 2023\", the \"first ever country to clinch all three top places in the tournament's history.\""
+        }
+      ],
+      "confidence": "high",
+      "notes": "Organised play is school-centred; two bodies appear in the press, the Scrabble Federation of Sri Lanka and the Scrabble League of Sri Lanka. No sales data."
+    },
+    {
+      "rank": 2,
+      "name": "Monopoly",
+      "localName": "Monopoly",
+      "slug": "monopoly",
+      "kind": "board",
+      "why": "Monopoly is the published game Sri Lankan writers name among the childhood classics, and a Sri Lankanised version was made locally.",
+      "evidence": [
+        {
+          "url": "https://www.sundaytimes.lk/230910/magazine/board-games-going-back-in-time-but-with-a-twist-531640.html",
+          "title": "Board games: Going back in time but with a twist",
+          "publisher": "The Sunday Times Sri Lanka, by Gajendraraj Moorthy (10 September 2023)",
+          "supports": "Recalls snakes and ladders, ludo, chess, monopoly and checkers as the games of the writer's youth before mobile phones."
+        },
+        {
+          "url": "https://archive.roar.media/?p=98470",
+          "title": "Just Go Men",
+          "publisher": "Roar Media (2018)",
+          "supports": "The archive page could not be opened; from the search result: \"'Just Go Men' is a Sri Lankanised version of the classic Monopoly\", with properties named after Colombo, Negombo and Kandy, first on sale in February 2018."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Nostalgic and indirect evidence; no sales figures. Retailer pages describe Monopoly as a household staple but are marketing copy and are not cited."
+    },
+    {
+      "rank": 3,
+      "name": "Pokémon Trading Card Game",
+      "localName": "Pokémon TCG",
+      "slug": "pokemon-tcg",
+      "kind": "card",
+      "why": "Pokémon leads a fast-growing but still small trading card scene in Colombo, named first among the games at the country's first collector convention.",
+      "evidence": [
+        {
+          "url": "https://www.themorning.lk/articles/LCNSiWtcR2U8asJDTEOC",
+          "title": "From Passion Project to Cultural Phenomenon: The Rise of Lanka Collector Con",
+          "publisher": "The Morning, by Muaard Razick (24 March 2026)",
+          "supports": "Organisers were surprised \"that a dedicated TCG (Trading Card Game) event hadn't yet materialised in Sri Lanka\"; most attendees were focused on \"TCGs like Pokémon, Magic: The Gathering, and Yu-Gi-Oh!\", with live auctions for Pokémon cards."
+        },
+        {
+          "url": "https://echelon.lk/the-rise-of-pokemon-cards-as-an-alternative-asset/",
+          "title": "The Rise Of Pokémon Cards As An Alternative Asset",
+          "publisher": "Echelon (6 May 2026)",
+          "supports": "\"The local market today is in the enthusiast phase,\" a Colombo shop processes \"over 100 Pokémon transactions a month\", and about ten vendor booths sold cards at the latest Lanka Comic Con against one two years earlier."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Mostly collecting rather than organised play; no tournaments were found. Magic and Yu-Gi-Oh! are named alongside it with no ranking between them."
+    }
+  ],
+  "openQuestions": "No survey or sales data on what Sri Lankans play was found. Omi versus 304 is a judgment, and the Pagat list also names juse, proter, 3 card, ono, hath wasi, bridge and chance. Ludo and snakes and ladders are recalled as childhood classics (Sunday Times 2023), but no source on current play turned up. Pancha keliya is described by the Daily Mirror (2017) as \"a famous indoor game, mostly played by the Southerners\" at New Year and could replace olinda keliya at fifth. Only three modern games could be defended: UNO appears only on retailer pages, and the Tabletop Sri Lanka meetup community, which \"has grown to over 400\" (Sunday Times 2023), plays hobby titles that are not sold locally. No Sinhala or Tamil language press on card games turned up."
+}

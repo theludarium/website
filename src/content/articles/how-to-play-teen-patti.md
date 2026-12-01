@@ -106,7 +106,7 @@ Teen Patti is often played for money, and many apps offer it that way. We teach 
 
 ## Where the world plays Teen Patti
 
-Teen Patti comes from [India](/world/india/), where The Game Atlas ranks it among the country's favorite games, and it is popular across South Asia. See where it ranks on the India page, or explore every country on [The Game Atlas](/world/).
+Teen Patti comes from [India](/world/india/), where The Game Atlas ranks it among the country's favorite games, and it is popular across South Asia. The Atlas also ranks it in [Nepal](/world/nepal/). See where it ranks on the India page, or explore every country on [The Game Atlas](/world/).
 
 ## Sources
 
