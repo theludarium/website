@@ -48,3 +48,4 @@ Slug decisions (made 2026-11-30, logged in DECISIONS.md):
 
 - First 40 intro articles fact-checked 2026-11-30 by four independent reviewers: about 25 small fixes, no invented games or origins found. Country counts removed from Monopoly, UNO, Scrabble, Ludo, and Carrom.
 - After the second research pass, recheck every article's "Where the world plays it" country list against the final data.
+- Colombia: veintiuna (21) is a banker game like blackjack, which the rulebook excludes, the same call as bầu cua. Replace it with the next best-supported traditional game.

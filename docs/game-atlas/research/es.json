@@ -1,0 +1,293 @@
+{
+  "iso2": "ES",
+  "country": "Spain",
+  "researchedOn": "2026-11-30",
+  "summary": "Spain plays its own deck. Mus, tute and brisca fill bars, beaches and family tables with the 40 card Spanish pack, chess has more than 34,000 federation licences, and parchís is the family board game everyone grew up with. On the modern side, Monopoly and Trivial Pursuit are the household classics, while the homegrown card game Virus! was the country's best selling tabletop game two years running.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Mus",
+      "localName": "Mus",
+      "slug": "mus",
+      "kind": "card",
+      "why": "Reference sources call mus the most played card game in Spain, with clubs (peñas) and championships across the country.",
+      "evidence": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Mus",
+          "title": "Mus",
+          "publisher": "Wikipedia (Spanish)",
+          "supports": "Es el juego de cartas más jugado en España, dando lugar a numerosas peñas o clubes de mus, así como un juego típico entre universitarios. Also: El mus se juega en toda España."
+        },
+        {
+          "url": "https://pagat.com/national/spain.html",
+          "title": "Card games in Spain",
+          "publisher": "Pagat (John McLeod)",
+          "supports": "Describes mus as a partnership game of Basque origin that \"is now played all over Spain\"."
+        },
+        {
+          "url": "https://www.deia.eus/igandea-plus/2021/07/05/5-juegos-mesa-vendidos-1945372.html",
+          "title": "Los 5 juegos de mesa más vendidos",
+          "publisher": "Deia",
+          "supports": "July 2021: En España los juegos más típicos son el tute, el mus, la escoba, la brisca o el póquer."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Mus has no official federation, so there are no licence counts to compare with chess. The ranking rests on encyclopedia and press agreement, not a survey."
+    },
+    {
+      "rank": 2,
+      "name": "Chess",
+      "localName": "Ajedrez",
+      "slug": "chess",
+      "kind": "board",
+      "why": "The Spanish Chess Federation is one of the largest in Europe, with more than 34,000 licences according to the sports ministry.",
+      "evidence": [
+        {
+          "url": "https://www.educacionfpydeportes.gob.es/prensa/actualidad/2026/06/20260601-ajedrez.html",
+          "title": "Milagros Tolón se reúne con los responsables de la Federación Española de Ajedrez",
+          "publisher": "Ministerio de Educación, Formación Profesional y Deportes",
+          "supports": "June 2026: En la actualidad, cuenta con más de 34.000 licencias federativas."
+        },
+        {
+          "url": "https://es.wikipedia.org/wiki/Ajedrez_en_Espa%C3%B1a",
+          "title": "Ajedrez en España",
+          "publisher": "Wikipedia (Spanish)",
+          "supports": "Licence table by region for 2019 totals 993 clubs and 29.826 licences; also states that through the FEDA there were 39.632 players registered with FIDE in 2016."
+        },
+        {
+          "url": "https://www.deia.eus/igandea-plus/2021/07/05/5-juegos-mesa-vendidos-1945372.html",
+          "title": "Los 5 juegos de mesa más vendidos",
+          "publisher": "Deia",
+          "supports": "Opens its list of the classic games Spaniards returned to with chess: Quién no ha jugado a este juego y quién sabe que tiene en casa uno heredado por algún abuelo."
+        }
+      ],
+      "confidence": "high",
+      "notes": "Federation data is strong. Whether more Spaniards play chess casually than mus or parchís is a judgment call; no survey of casual play was found."
+    },
+    {
+      "rank": 3,
+      "name": "Parchís (Spanish ludo)",
+      "localName": "Parchís",
+      "slug": "parchis",
+      "kind": "board",
+      "why": "Parchís is Spain's own version of the pachisi family, the classic family board game, and set a Guinness record for simultaneous players.",
+      "evidence": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Parch%C3%ADs",
+          "title": "Parchís",
+          "publisher": "Wikipedia (Spanish)",
+          "supports": "El 27 de septiembre de 2010 conseguiría el Guinness World Record con el mayor número de jugadores de parchís simultáneos (an online tournament on the Spanish portal Mundijuegos)."
+        },
+        {
+          "url": "https://www.publico.es/sociedad/juegos-mesa-viven-mejor-partida.html",
+          "title": "Los juegos de mesa viven su mejor partida",
+          "publisher": "Público",
+          "supports": "February 2021, a Barcelona game shop owner on lockdown sales: el Parchís y la Oca también se venden más."
+        },
+        {
+          "url": "https://www.neo2.com/?p=238703",
+          "title": "Los juegos de mesa más vendidos durante la cuarentena",
+          "publisher": "Neo2",
+          "supports": "Lists parchís third of five games selling in Spanish homes during lockdown, calling it uno de los juegos de mesa favoritos de las familias para ir de vacaciones. A shopping list article with no stated sales source; supporting only."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Traditional: a renamed pachisi with no owner, like ludo. Kept separate from the Colombian parqués, which has its own slug. Every source treats it as a household staple, but none measures how many people play."
+    },
+    {
+      "rank": 4,
+      "name": "Tute",
+      "localName": "Tute",
+      "slug": "tute",
+      "kind": "card",
+      "why": "Tute is the classic Spanish trick-taking game, named first among the country's typical card games and played in championships.",
+      "evidence": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Tute",
+          "title": "Tute",
+          "publisher": "Wikipedia (Spanish)",
+          "supports": "Arrived from Italy in the late 18th century and desplazó a la malilla como el juego de bazas más popular; En la actualidad, existen campeonatos y jugadores profesionales de tute, sobre todo en España."
+        },
+        {
+          "url": "https://pagat.com/national/spain.html",
+          "title": "Card games in Spain",
+          "publisher": "Pagat (John McLeod)",
+          "supports": "Lists tute and its variants such as tute subastado first among Spanish card games played with the 40 card pack."
+        },
+        {
+          "url": "https://www.deia.eus/igandea-plus/2021/07/05/5-juegos-mesa-vendidos-1945372.html",
+          "title": "Los 5 juegos de mesa más vendidos",
+          "publisher": "Deia",
+          "supports": "En España los juegos más típicos son el tute, el mus, la escoba, la brisca o el póquer."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Guiñote, the Aragonese relative, is counted separately by players but belongs to the same family. No survey compares tute with mus directly."
+    },
+    {
+      "rank": 5,
+      "name": "Brisca",
+      "localName": "Brisca",
+      "slug": "brisca",
+      "kind": "card",
+      "why": "Brisca is a quick Spanish deck trick-taking game that sources consistently list among the country's most popular card games.",
+      "evidence": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Brisca",
+          "title": "Brisca",
+          "publisher": "Wikipedia (Spanish)",
+          "supports": "La brisca se halla muy extendida en España, donde es considerada un juego tradicional."
+        },
+        {
+          "url": "https://www.xataka.com/literatura-comics-y-juegos/todo-mundo-conoce-mus-casi-nadie-sabe-jugar-correctamente-universo-variantes-subjuegos-cartas-toda-espana",
+          "title": "Todo el mundo conoce el mus, pero (casi) nadie sabe jugar correctamente",
+          "publisher": "Xataka",
+          "supports": "Otro de los juegos más populares de nuestra baraja de cartas española es la Brisca."
+        },
+        {
+          "url": "https://www.deia.eus/igandea-plus/2021/07/05/5-juegos-mesa-vendidos-1945372.html",
+          "title": "Los 5 juegos de mesa más vendidos",
+          "publisher": "Deia",
+          "supports": "Names la brisca among the most typical card games in Spain, with tute, mus, escoba and poker."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Same slug as Mexico's brisca. The fifth place is close: chinchón, escoba and dominoes (which has a Spanish federation and a national pairs championship) are strong alternatives, and no source ranks them against each other."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "Monopoly",
+      "localName": "Monopoly",
+      "slug": "monopoly",
+      "kind": "board",
+      "why": "Hasbro Spain reported Monopoly as the family favourite, with sales up 327 percent when lockdown began, and the press keeps naming it first among the classics.",
+      "evidence": [
+        {
+          "url": "https://officialpress.es/el-confinamiento-dispara-las-ventas-del-monopoly",
+          "title": "El confinamiento dispara las ventas del Monopoly",
+          "publisher": "Official Press (Europa Press data from Hasbro España)",
+          "supports": "Hasbro España ha subrayado que el Monopoly es el preferido desde que se inició el estado de alerta con un 327 por ciento más de ventas; Monopoly España, Monopoly Tramposo, Monopoly Electrónico y Monopoly Junior also appear en el top de productos del mercado."
+        },
+        {
+          "url": "https://www.publico.es/sociedad/juegos-mesa-viven-mejor-partida.html",
+          "title": "Los juegos de mesa viven su mejor partida",
+          "publisher": "Público",
+          "supports": "February 2021: among the best sellers in a boom period, los clásicos entre adultos Monopoly, Trivial Pursuit y Risk."
+        },
+        {
+          "url": "https://www.neo2.com/?p=238703",
+          "title": "Los juegos de mesa más vendidos durante la cuarentena",
+          "publisher": "Neo2",
+          "supports": "Puts Monopoly first of five games selling in Spanish homes during lockdown. Shopping list article; supporting only."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "The sales figure is Hasbro's own and covers Hasbro products only, during the 2020 lockdown. Placed above Virus! on breadth: decades of play and city editions across Spain, but the only independent sales data found (NPD, below) put Virus! ahead in 2019 and 2020."
+    },
+    {
+      "rank": 2,
+      "name": "Virus!",
+      "localName": "Virus!",
+      "slug": "virus",
+      "kind": "card",
+      "why": "This Spanish card game was the best selling tabletop game in Spain two years running according to NPD Group data.",
+      "evidence": [
+        {
+          "url": "https://fortune.com/2021/09/21/brandemic-marketing-covid-board-game-virus-tranjis-viral/",
+          "title": "Brandemic marketing 101: What to do when a game about viruses goes, ahem, viral",
+          "publisher": "Fortune",
+          "supports": "September 2021: the game became \"the most sold tabletop game in Spain for two years running, according to consumer data firm NPD Group, with more than 500,000 copies sold worldwide\"; by the end of 2019 it was \"Spain's bestselling tabletop game, beating out products from much larger rivals such as French gaming powerhouse Asmodee\"."
+        },
+        {
+          "url": "https://www.publico.es/sociedad/juegos-mesa-viven-mejor-partida.html",
+          "title": "Los juegos de mesa viven su mejor partida",
+          "publisher": "Público",
+          "supports": "A Barcelona shop owner: una de las mayores tendencias es Virus, un juego de cartas \"portátil y barato\" que ha desbancado al famoso Uno."
+        }
+      ],
+      "confidence": "high",
+      "notes": "Published by Tranjis Games of Madrid (designers Carlos López, Domingo Cabrero and Santi Santisteban). The NPD ranking covers 2019 and 2020; no newer Spanish ranking was found."
+    },
+    {
+      "rank": 3,
+      "name": "Trivial Pursuit",
+      "localName": "Trivial Pursuit",
+      "slug": "trivial-pursuit",
+      "kind": "board",
+      "why": "Trivial is Spain's classic quiz game, in Hasbro Spain's list of top sellers and in every press list of household favourites.",
+      "evidence": [
+        {
+          "url": "https://officialpress.es/el-confinamiento-dispara-las-ventas-del-monopoly",
+          "title": "El confinamiento dispara las ventas del Monopoly",
+          "publisher": "Official Press (Europa Press data from Hasbro España)",
+          "supports": "Otros productos que están en el top de ventas del mercado son Risk, Gestos, Jenga, Trivial Pursuit, Twister, Cluedo, Operación, Tragabolas, Tozudo y Quién es Quién."
+        },
+        {
+          "url": "https://www.publico.es/sociedad/juegos-mesa-viven-mejor-partida.html",
+          "title": "Los juegos de mesa viven su mejor partida",
+          "publisher": "Público",
+          "supports": "Names Trivial Pursuit with Monopoly and Risk as los clásicos entre adultos among the best sellers."
+        },
+        {
+          "url": "https://www.neo2.com/?p=238703",
+          "title": "Los juegos de mesa más vendidos durante la cuarentena",
+          "publisher": "Neo2",
+          "supports": "Fourth of five, calling it el juego de mesa por excelencia de los años 80. Supporting only."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Risk, Cluedo and Jenga appear in the same Hasbro list without an order. Diset's Party & Co, a Spanish party quiz game sold for more than 35 years, is a strong local rival, but no sales source was found for it."
+    },
+    {
+      "rank": 4,
+      "name": "Catan",
+      "localName": "Catan",
+      "slug": "catan",
+      "kind": "board",
+      "why": "Catan launched Spain's hobby game boom; with Carcassonne it still earns 30 percent of its Spanish publisher's revenue and sold out during lockdown.",
+      "evidence": [
+        {
+          "url": "https://es.ara.cat/economia/empresas/devir-semilla-catalana-gigante-juegos-mesa-trajo-catan_1_5265771.html",
+          "title": "Devir, la semilla catalana del gigante de los juegos de mesa que te trajo el Catan",
+          "publisher": "Ara",
+          "supports": "Catan y Carcassone. Dos juegos que aún hoy generan el 30% de facturación de Devir Iberia, which factura veinte millones de euros; Devir sold un millón y medio games in 2024."
+        },
+        {
+          "url": "https://www.publico.es/sociedad/juegos-mesa-viven-mejor-partida.html",
+          "title": "Los juegos de mesa viven su mejor partida",
+          "publisher": "Público",
+          "supports": "el popular Catán se agotó durante el confinamiento, and Catan and Carcassonne were much requested Christmas gifts."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "The revenue share is shared with Carcassonne and covers Spain and Portugal. Codenames (Código Secreto) is close behind: 3Cat reported in May 2025 that it outsold Catan and Carcassonne for the first time the previous year, in Devir's sales."
+    },
+    {
+      "rank": 5,
+      "name": "Pokémon Trading Card Game",
+      "localName": "Cartas Pokémon (JCC Pokémon)",
+      "slug": "pokemon-tcg",
+      "kind": "card",
+      "why": "Pokémon reached its best ever yearly position in Spain's toy market in Circana data, and its card releases sell out in Spanish shops.",
+      "evidence": [
+        {
+          "url": "https://www.interempresas.net/Licencias/589496-Pokemon-presenta-sus-resultados-anuales-en-los-principales-mercados-europeos.html",
+          "title": "Pokémon cierra otro año positivo en juguetes y cartas coleccionables",
+          "publisher": "Interempresas",
+          "supports": "On 2024 results in toys and trading cards: en España (es la primera vez que se informa sobre ese territorio) ha subido del puesto nº 8 del año pasado al nº 6, según las cifras registradas por Circana."
+        },
+        {
+          "url": "https://www.elespanol.com/sociedad/20261004/asier-propietario-tienda-cartas-pokemon-criptomonedas-quiera-hacer-dinero-puede/1003744401889_0.html",
+          "title": "Asier, propietario de una tienda de cartas Pokémon",
+          "publisher": "El Español",
+          "supports": "October 2026: the Spanish card shop CardZone agotó su colección del 30 aniversario en dos minutos, con más de 1.500 pedidos."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "The Circana rank covers all Pokémon toys and cards together, not the card game alone. Part of the demand is collecting and resale rather than play."
+    }
+  ],
+  "openQuestions": "No Spanish survey of which games people play was found, and Circana Spain's board game data was only available as category growth, not a title ranking. The modern list leans on publisher data (Hasbro, Devir, Pokémon) and one NPD ranking from 2019 and 2020. Contenders without enough Spain-specific evidence: UNO (said to be displaced by Virus! in one shop), Party & Co (Diset), Dixit, Exploding Kittens and Dobble (named in an Asmodee report of the games Spaniards chose most in 2023, reported by Deia, but that list covers Asmodee titles only), Codenames, Hitster, Risk and Cluedo. On the traditional side, the order of mus, chess and parchís is a judgment call, and chinchón, escoba, guiñote and dominoes all have a claim on fifth place."
+}

@@ -1,0 +1,293 @@
+{
+  "iso2": "ZA",
+  "country": "South Africa",
+  "researchedOn": "2026-11-30",
+  "summary": "South Africa treats board games as sport: morabaraba, draughts and backgammon are national sports under Mind Sports South Africa, and Chess South Africa counted a record 27,697 active players in 2024. Morabaraba, the cattle-herding strategy game, is played from rural pastures to township street corners, and in Durban's Indian community thunee is the family card game. At home, the homegrown party game 30 Seconds and Monopoly, which got a Mzansi edition in 2016, are the family favourites.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Chess",
+      "localName": "Chess / skaak",
+      "slug": "chess",
+      "kind": "board",
+      "why": "Chess has by far the largest organized play of any tabletop game in South Africa, with a record active player count driven by juniors.",
+      "evidence": [
+        {
+          "url": "https://chessa.co.za/downloads/articles/Record numbers for chess in south Africa_250118_160052.pdf",
+          "title": "Record numbers for chess in South Africa",
+          "publisher": "Chess South Africa (CHESSA)",
+          "supports": "Per the search result excerpt of this January 2025 circular: \"The total number of active players has increased by 10.55%, rising from 25,052 in 2023 to an impressive 27,697 this year\", and 85% of players are juniors. The PDF returned 404 when fetched, so the figures come from the excerpt."
+        },
+        {
+          "url": "https://www.citizen.co.za/african-reporter/news-headlines/2024/02/02/chess-is-for-all-of-us/",
+          "title": "Chess is for all of us",
+          "publisher": "The Citizen (African Reporter)",
+          "supports": "February 2024: the Alexforbes Battle Boards schools tournament features \"A total of 128 high schools and 1 280 players from Gauteng, KwaZulu-Natal, North-West, and Western Cape\"."
+        },
+        {
+          "url": "https://static.pmg.org.za/docs/2004/appendices/040127chesssa.htm",
+          "title": "Chess South Africa submission to the Parliamentary Portfolio Committee on Sport",
+          "publisher": "Chess South Africa, via Parliamentary Monitoring Group",
+          "supports": "2004: \"Chess is played in all communities in South Africa\" and is \"represented in all nine provinces of the country.\""
+        }
+      ],
+      "confidence": "high",
+      "notes": "CHESSA is affiliated with FIDE and SASCOC (Wikipedia, Chess South Africa)."
+    },
+    {
+      "rank": 2,
+      "name": "Morabaraba",
+      "localName": "Morabaraba / umlabalaba / mlabalaba",
+      "slug": "morabaraba",
+      "kind": "board",
+      "why": "Morabaraba is South Africa's own strategy board game, recognised as a national sport, played in a government indigenous games festival, and still played with bottle tops on township streets.",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Morabaraba",
+          "title": "Morabaraba",
+          "publisher": "Wikipedia",
+          "supports": "Played \"in South Africa and Botswana\"; it \"is today most popular amongst rural African youth in Southern Africa\", \"particularly popular amongst youth who herd cattle\"; MSSA, recognised by the Department of Sport and Recreation and SASCOC, \"has developed amateur leagues, using different regional versions of the game, throughout the country.\""
+        },
+        {
+          "url": "https://www.gov.za/speeches/sport-and-recreation-south-africa-hosts-annual-indigenous-games-festival-20-24-sept-17-sep",
+          "title": "Sport and Recreation South Africa hosts annual Indigenous Games Festival, 20 to 24 Sept",
+          "publisher": "South African Government",
+          "supports": "2015: morabaraba is one of the codes at the \"10th Annual Indigenous Games Festival (IG 2015)\", described as \"a board game played with 12 tokens (also known as 'cows') each per player\"."
+        },
+        {
+          "url": "https://news.nwu.ac.za/nwu-dominates-national-morabaraba-ranking",
+          "title": "NWU dominates national Morabaraba ranking",
+          "publisher": "North-West University",
+          "supports": "June 2018: \"Mind Sports South Africa (MSSA) recently released their official national ranking for the game of Marabaraba\"."
+        },
+        {
+          "url": "https://citizen.co.za/northcliff-melville-times/news-headlines/2017/07/14/upcycling-as-easy-as-twisting-a-cap-off-a-bottle",
+          "title": "Upcycling as easy as twisting a cap off a bottle",
+          "publisher": "The Citizen (Northcliff Melville Times)",
+          "supports": "July 2017: \"SOPHIATOWN: In Edward Road, a group of men play draughts and morabaraba with bottle cap pieces.\""
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Not a mancala game: a twelve men's morris type game, so it gets its own slug. Government recognition and national rankings are strong cultural evidence, but no player count was found, so medium rather than high."
+    },
+    {
+      "rank": 3,
+      "name": "Draughts (checkers)",
+      "localName": "Draughts / dambord",
+      "slug": "checkers",
+      "kind": "board",
+      "why": "Draughts is a recognised national sport played in townships and street corners, and South Africa produced Africa's first world draughts champion.",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mind_Sports_South_Africa",
+          "title": "Mind Sports South Africa",
+          "publisher": "Wikipedia",
+          "supports": "MSSA \"is recognised by Act of Parliament as the national controlling body for mind sports in South Africa\" and governs draughts (Anglo-American, pool checkers and international), alongside morabaraba and backgammon; 105 member clubs."
+        },
+        {
+          "url": "https://groundup.news/article/lubabalo-kondlo-world-draughts-champion-he-struggling-make-ends-meet",
+          "title": "Lubabalo Kondlo is the world draughts champion, but he is struggling to make ends meet",
+          "publisher": "GroundUp",
+          "supports": "May 2019: \"Lubabalo Kondlo is the world champion at the game of draughts.\" He teaches \"university students and township children\" and \"has also helped establish draughts clubs in New Brighton.\""
+        },
+        {
+          "url": "https://citizen.co.za/northcliff-melville-times/news-headlines/2017/07/14/upcycling-as-easy-as-twisting-a-cap-off-a-bottle",
+          "title": "Upcycling as easy as twisting a cap off a bottle",
+          "publisher": "The Citizen (Northcliff Melville Times)",
+          "supports": "July 2017: men in Sophiatown \"play draughts and morabaraba with bottle cap pieces.\""
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Kondlo himself has said he is not well known at home, so organized draughts is small even if casual play is common. Ranked below morabaraba because morabaraba has more government and school recognition; the two are close."
+    },
+    {
+      "rank": 4,
+      "name": "Thunee",
+      "localName": "Thunee",
+      "slug": "thunee",
+      "kind": "card",
+      "why": "Thunee, a trick-taking card game born in Durban, is the family and tournament card game of Indian South Africans and has spread somewhat beyond that community.",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Thunee",
+          "title": "Thunee",
+          "publisher": "Wikipedia",
+          "supports": "The game \"originated in Durban, South Africa\", is \"very popular as a family game and in fund-raising tournaments\", is \"enjoyed by both young and older generation amongst the Indian community\", and \"to some extent it has spread to other South Africans.\""
+        },
+        {
+          "url": "https://pagat.com/jass/thunee.html",
+          "title": "Thunee",
+          "publisher": "Pagat (John McLeod)",
+          "supports": "Thunee \"is a card game played by the Indian community in South Africa, especially in Durban\", and by Indian South African emigrants abroad."
+        },
+        {
+          "url": "https://www.citizen.co.za/south-coast-herald/south-coast-fever/2026/05/13/durban-teams-rule-yet-again-at-thunee-competition/",
+          "title": "Durban teams rule yet again at thunee competition",
+          "publisher": "South Coast Fever (The Citizen)",
+          "supports": "May 2026: \"Some 100 teams took part in the tournament\" at the Wild Coast Sun, a competition in its 14th year that draws players from across the country."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Traditional: a jack-nine family game with no owner, played with a standard deck. Popular mainly within one community, so it ranks below the national board games."
+    },
+    {
+      "rank": 5,
+      "name": "Backgammon",
+      "localName": "Backgammon / tryktrak",
+      "slug": "backgammon",
+      "kind": "board",
+      "why": "Backgammon is a recognised mind sport in South Africa and a remembered family favourite, but evidence of how widely it is played is thin.",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mind_Sports_South_Africa",
+          "title": "Mind Sports South Africa",
+          "publisher": "Wikipedia",
+          "supports": "Backgammon is one of the board games governed by MSSA, the national controlling body recognised by Act of Parliament."
+        },
+        {
+          "url": "https://www.finglobal.com/2015/12/23/south-african-holiday-games-we-love/",
+          "title": "South African holiday games we love",
+          "publisher": "FinGlobal (Wilna Calitz)",
+          "supports": "December 2015: \"One of our top board games is undoubtedly backgammon.\""
+        }
+      ],
+      "confidence": "low",
+      "notes": "Picked over South African kalooki (rummy), klawerjas and call card, which Pagat and Sun International describe as popular within particular communities, because backgammon has national-body recognition. A judgment call."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "30 Seconds",
+      "localName": "30 Seconds / 30 Sekondes",
+      "slug": "30-seconds",
+      "kind": "board",
+      "why": "30 Seconds, a South African party game first published in 1998, beat Monopoly by a wide margin in a 2025 Gauteng poll and is sold in English and Afrikaans in mainstream supermarkets.",
+      "evidence": [
+        {
+          "url": "https://hot1027.co.za/on-air/warm-up-this-winter-with-gautengs-favourite-boardgames/",
+          "title": "Warm up this winter with Gauteng's favourite boardgames",
+          "publisher": "Hot 102.7FM",
+          "supports": "12 May 2025, a poll on X asking locals to vote from a short list of four games: 30 Seconds 59.3%, Monopoly 22.3%, Cards Against Humanity 3.7%, Watch Ya Mouth 3.7%."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/30_Seconds_(game)",
+          "title": "30 Seconds (game)",
+          "publisher": "Wikipedia",
+          "supports": "\"created by Calie Esterhuyse and first published in South Africa in 1998\"; published by Calco Games. Esterhuyse: \"a game needs to be exceptional to succeed in the small South African game market.\""
+        },
+        {
+          "url": "https://www.ewn.co.za/2026/02/16/south-africans-share-favourite-tv-classics-as-dstv-launches-new-30-seconds-edition",
+          "title": "South Africans share favourite TV classics as DStv launches new 30 Seconds edition",
+          "publisher": "Eyewitness News (EWN)",
+          "supports": "16 February 2026: DStv launched a 30th-anniversary edition, and the launch \"prompted many to rediscover that 30 Seconds is, in fact, a proudly South African creation.\""
+        }
+      ],
+      "confidence": "medium",
+      "notes": "The poll is an informal social media vote among four games, so it supports the ranking but is not a survey. Ranked first because it is the only head-to-head comparison found. Also sold at Checkers supermarkets in English and Afrikaans editions (checkers.co.za listings). No South African sales figures found."
+    },
+    {
+      "rank": 2,
+      "name": "Monopoly",
+      "localName": "Monopoly",
+      "slug": "monopoly",
+      "kind": "board",
+      "why": "South Africans have played Monopoly since the 1960s, and the 2016 Monopoly Mzansi edition put over 300,000 sets on the market.",
+      "evidence": [
+        {
+          "url": "https://citizen.co.za/north-glen-news/?p=95700",
+          "title": "Get on 'board'! Mzanzi Monopoly is here",
+          "publisher": "The Citizen (North Glen News)",
+          "supports": "28 October 2016: \"So far over 300 000 sets have been released.\""
+        },
+        {
+          "url": "https://www.voanews.com/a/classic-american-game-gets-south-african-update/3594894.html",
+          "title": "Classic American game gets South African update",
+          "publisher": "Voice of America",
+          "supports": "November 2016: \"South Africans have been playing Monopoly since the early 1960s.\" A Hamley's manager on the new edition: \"Everybody's enjoying it and it's been a great success.\""
+        },
+        {
+          "url": "https://hot1027.co.za/on-air/warm-up-this-winter-with-gautengs-favourite-boardgames/",
+          "title": "Warm up this winter with Gauteng's favourite boardgames",
+          "publisher": "Hot 102.7FM",
+          "supports": "May 2025 poll on X: Monopoly 22.3%, second of four games."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "The 300 000 figure is sets released at launch, not sales. An earlier Cape Town edition launched in 2015."
+    },
+    {
+      "rank": 3,
+      "name": "UNO",
+      "localName": "UNO",
+      "slug": "uno",
+      "kind": "card",
+      "why": "UNO is described as a household card game in South Africa for decades, but the sources are light.",
+      "evidence": [
+        {
+          "url": "https://allafrica.com/stories/202109140843.html",
+          "title": "3 Card Games that South African Expats Love to Play",
+          "publisher": "InfoWire, via AllAfrica",
+          "supports": "September 2021: \"In South Africa, the game has been played in households across the country for decades and is still being played.\""
+        },
+        {
+          "url": "https://www.finglobal.com/2015/12/23/south-african-holiday-games-we-love/",
+          "title": "South African holiday games we love",
+          "publisher": "FinGlobal (Wilna Calitz)",
+          "supports": "December 2015: UNO is one of the holiday games South Africans love, with Monopoly, Scrabble and Cluedo."
+        }
+      ],
+      "confidence": "low",
+      "notes": "The AllAfrica piece is partner content, so it counts as thin. Sold at Checkers supermarkets (checkers.co.za)."
+    },
+    {
+      "rank": 4,
+      "name": "Pokémon Trading Card Game",
+      "localName": "Pokémon TCG",
+      "slug": "pokemon-tcg",
+      "kind": "card",
+      "why": "Pokémon TCG has a national distributor, regular store tournaments in the main cities, and official special events, making it the most organized modern hobby game in South Africa.",
+      "evidence": [
+        {
+          "url": "https://pressportal.co.za/leisure-and-entertainment/story/x8vbvehk0vku1owfqkwd-20260218.html",
+          "title": "Pokémon TCG press release (Solarpop)",
+          "publisher": "PressPortal (Twiga Communications for Solarpop)",
+          "supports": "18 February 2026: \"in South Africa, the hobby is growing\"; \"Local game stores across South Africa host regular tournaments, pre-release events and community meet-ups.\""
+        },
+        {
+          "url": "https://www.quicket.co.za/events/325789-south-africa-pokmon-special-event",
+          "title": "South Africa Pokémon Special Event",
+          "publisher": "Quicket (ticketing)",
+          "supports": "Ticket listing for an official Pokémon Special Event tournament in South Africa; shows organized play exists, not its size."
+        }
+      ],
+      "confidence": "low",
+      "notes": "BusinessTech reported a South African trading card market worth up to R1.5 billion, but the page was blocked (403) and the figure covers all TCGs, so it is not cited. The press release is from the distributor."
+    },
+    {
+      "rank": 5,
+      "name": "Scrabble",
+      "localName": "Scrabble",
+      "slug": "scrabble",
+      "kind": "board",
+      "why": "Scrabble is a familiar family game in South Africa with a small national federation, but organized play is modest.",
+      "evidence": [
+        {
+          "url": "https://www.timeslive.co.za/news/south-africa/2019-10-21-nigeria-is-the-worlds-best-team-at-scrabble-sa-aims-to-attract-young-players-to-the-game/",
+          "title": "Nigeria is the world's best team at Scrabble: SA aims to attract young players to the game",
+          "publisher": "TimesLIVE",
+          "supports": "October 2019: \"In SA, there are about 10 clubs playing in the Cape and Gauteng.\""
+        },
+        {
+          "url": "https://www.finglobal.com/2015/12/23/south-african-holiday-games-we-love/",
+          "title": "South African holiday games we love",
+          "publisher": "FinGlobal (Wilna Calitz)",
+          "supports": "December 2015: Scrabble is listed among the holiday games South Africans love."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Unlike Nigeria and Kenya, South African competitive Scrabble is small (about 10 clubs; fifty players at the 2019 nationals, per the search excerpt of wespa.org/news/zafchamps19.shtml). Picked for household familiarity rather than organized play."
+    }
+  ],
+  "openQuestions": "No national survey of tabletop play exists for South Africa; the only head-to-head data is a four-game radio poll on X, so the modern ranking leans on it plus a 2016 Monopoly launch figure. CHESSA's 27,697 figure comes from a search excerpt because the PDF returned 404 on fetch. Morabaraba and draughts lack player counts; MSSA lists 105 member clubs across all its disciplines. Card games played within particular communities (thunee, South African kalooki, klawerjas in Afrikaans Cape Town, call card in KwaZulu-Natal townships) are hard to rank against national games; only thunee made the list. Cluedo, Cards Against Humanity (which has a South African edition) and Watch Ya Mouth were considered for the modern list but evidence was thinner than for Scrabble. The southafrica.info page on morabaraba now redirects to an unrelated site and was not used. A BusinessTech piece on the trading card market and a News24 piece on local board games were blocked (403)."
+}

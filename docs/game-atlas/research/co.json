@@ -1,0 +1,263 @@
+{
+  "iso2": "CO",
+  "country": "Colombia",
+  "researchedOn": "2026-11-30",
+  "summary": "Colombia's family table is built on parqués, its own take on the pachisi family, and on team dominoes, which is a way of life on the Caribbean coast. Chess is growing fast through free school tournaments, and the card table runs on folk games like 21 and tute. The modern shelf is led by Monopoly and Tío Rico Mc. Pato, the Colombian made property game that has competed with it since the 1970s.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Parqués (Colombian ludo)",
+      "localName": "Parqués",
+      "slug": "parques",
+      "kind": "board",
+      "why": "Parqués is Colombia's own version of the pachisi family, played in every region by children and adults, with tournaments across the country.",
+      "evidence": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Parqu%C3%A9s",
+          "title": "Parqués",
+          "publisher": "Wikipedia (Spanish)",
+          "supports": "En Colombia, personas de todas las regiones del país participan en este juego y hay variaciones locales del mismo. Es muy popular; jugado por niños y adultos. Incluso se celebran torneos en todo el país."
+        },
+        {
+          "url": "https://canaltrece.com.co/noticias/juegos-de-mesa-colombia-populares-clasicos-espanol/",
+          "title": "Los juegos de mesa de los colombianos",
+          "publisher": "Canal Trece (Colombian public regional TV)",
+          "supports": "April 2020: Es un hecho que este juego de mesa fue el rey en la infancia de muchos de nosotros."
+        },
+        {
+          "url": "https://www.lafm.com.co/programas/en-los-originales-pasatiempos-desempolvados",
+          "title": "En los originales, pasatiempos desempolvados",
+          "publisher": "La FM",
+          "supports": "National radio segment on old pastimes people dusted off during lockdown, giving as examples parqués, monopolio, ajedréz."
+        },
+        {
+          "url": "https://www.elpais.com.co/entretenimiento/volver-a-los-juegos-de-mesa-una-opcion-para-descansar-de-la-tecnologia-en-la-cuarentena.html",
+          "title": "Volver a los juegos de mesa: una opción para descansar de la tecnología en la cuarentena",
+          "publisher": "El País (Cali)",
+          "supports": "Names among the old games many families still keep algunos tradicionales como las damas chinas, el parqués, bingo y dominó."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Traditional: a pachisi descendant with no owner, like ludo, but with its own Colombian board and rules, so it gets its own slug rather than ludo or Spain's parchís. Many sources agree; none measures how many people play."
+    },
+    {
+      "rank": 2,
+      "name": "Dominoes",
+      "localName": "Dominó",
+      "slug": "dominoes",
+      "kind": "tile",
+      "why": "Team dominoes is played in most of Colombia's departments and is part of daily social life on the Caribbean coast.",
+      "evidence": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Domin%C3%B3",
+          "title": "Dominó",
+          "publisher": "Wikipedia (Spanish)",
+          "supports": "Describes a Dominó colombiano as the Modalidad de juego en la mayoría de los departamentos del país, played by dos equipos de 2 jugadores generalmente, and lists Colombia among the Caribbean countries where dominoes is very popular."
+        },
+        {
+          "url": "https://www.radionacional.co/noticia/actualidad/caribe-colombianos-domino-juegos-tradicionales",
+          "title": "El dominó, un juego de tertulia e identidad en el Caribe colombiano",
+          "publisher": "Radio Nacional de Colombia",
+          "supports": "December 2020: En la costa Caribe el juego de mesa es de importancia y tiene una incidencia vital en las familias; quotes the Fundación Full Dominó Colombia."
+        },
+        {
+          "url": "https://www.elpais.com.co/entretenimiento/volver-a-los-juegos-de-mesa-una-opcion-para-descansar-de-la-tecnologia-en-la-cuarentena.html",
+          "title": "Volver a los juegos de mesa: una opción para descansar de la tecnología en la cuarentena",
+          "publisher": "El País (Cali)",
+          "supports": "Lists dominó with parqués, damas chinas and bingo as traditional games many families still keep."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Strongest on the Caribbean coast. No federation membership count was found."
+    },
+    {
+      "rank": 3,
+      "name": "Chess",
+      "localName": "Ajedrez",
+      "slug": "chess",
+      "kind": "board",
+      "why": "Chess has a national federation with leagues in most departments, and one free youth tournament alone drew more than 7,000 entries in 2026.",
+      "evidence": [
+        {
+          "url": "https://www.eluniversal.com.co/deportes/2026/09/02/cartagena-y-barranquilla-mandan-en-el-ajedrez-19-jovenes-avanzaron-a-la-gran-final/",
+          "title": "Cartagena y Barranquilla mandan en el ajedrez: 19 jóvenes avanzaron a la gran final",
+          "publisher": "El Universal (Cartagena)",
+          "supports": "September 2026, on the Torneo de Ajedrez del Caribe a la Rueda Rueda: La edición 2026 del torneo ha alcanzado cifras que muestran su crecimiento: 7.087 inscritos, procedentes de 28 departamentos de Colombia y 11 países. El 73 % pertenece a instituciones educativas oficiales."
+        },
+        {
+          "url": "https://www.lafm.com.co/programas/en-los-originales-pasatiempos-desempolvados",
+          "title": "En los originales, pasatiempos desempolvados",
+          "publisher": "La FM",
+          "supports": "Names ajedréz with parqués and monopolio as the old pastimes Colombians dusted off during lockdown."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "No membership total for the Federación Colombiana de Ajedrez (FECODAZ) was found. The tournament figure counts youth entries, not regular adult players."
+    },
+    {
+      "rank": 4,
+      "name": "Veintiuna (Twenty-one)",
+      "localName": "La 21 (veintiuna)",
+      "slug": "twenty-one",
+      "kind": "card",
+      "why": "Colombian sources name 21 first among the country's popular card games, played at home and on trips with the family deck.",
+      "evidence": [
+        {
+          "url": "https://canaltrece.com.co/noticias/juegos-de-mesa-colombia-populares-clasicos-espanol/",
+          "title": "Los juegos de mesa de los colombianos",
+          "publisher": "Canal Trece (Colombian public regional TV)",
+          "supports": "La '21', 'El tute', el popular 'Ni mierda' y 'Tríos' son algunos de los juegos de cartas más populares de Colombia."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Only one source. Played among friends and family as a folk banking game, not the casino version against a house. If another country file uses a blackjack slug for the same home game, merge them."
+    },
+    {
+      "rank": 5,
+      "name": "Tute",
+      "localName": "Tute",
+      "slug": "tute",
+      "kind": "card",
+      "why": "Tute came with the Spanish deck and is still named among Colombia's most popular card games, with roots in Bogotá's card tables.",
+      "evidence": [
+        {
+          "url": "https://canaltrece.com.co/noticias/juegos-de-mesa-colombia-populares-clasicos-espanol/",
+          "title": "Los juegos de mesa de los colombianos",
+          "publisher": "Canal Trece (Colombian public regional TV)",
+          "supports": "Lists El tute among los juegos de cartas más populares de Colombia, and quotes historian Jorge Orlando Melo on el consumo de naipes en Bogotá, para jugar tresillo o tute."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Only one source, and it lists games without ranking them. Same slug as Spain's tute. Ni mierda and Tríos (named in the same source), damas chinas (Chinese checkers, named by El País) and poker are alternatives for fourth and fifth."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "Monopoly",
+      "localName": "Monopolio",
+      "slug": "monopoly",
+      "kind": "board",
+      "why": "Monopoly is the best known modern board game in Colombia and Hasbro's most sought brand when board game sales tripled during the pandemic.",
+      "evidence": [
+        {
+          "url": "https://www.valoraanalitik.com/hasbro-supero-en-ventas-de-juegos-de-mesa-durante-pandemia/",
+          "title": "Hasbro superó en más de 100 % ventas de juegos de mesa durante la pandemia",
+          "publisher": "Valora Analitik",
+          "supports": "September 2021, on Hasbro's pandemic sales: las ventas de juegos de mesa crecieron a triple dígito, siendo Monopoly la marca más codiciada por los consumidores."
+        },
+        {
+          "url": "https://www.larepublica.co/ocio/los-10-juegos-de-mesa-que-mas-se-cotizaron-en-pandemia-por-los-confinamientos-3161913",
+          "title": "Los 10 juegos de mesa que más se cotizaron en pandemia por los confinamientos",
+          "publisher": "La República",
+          "supports": "April 2021: El confinamiento está precipitando la fama de otros juegos de mesa más allá del tío rico o el Monopolio, treating the two as Colombia's default board games."
+        },
+        {
+          "url": "https://www.elpais.com.co/entretenimiento/volver-a-los-juegos-de-mesa-una-opcion-para-descansar-de-la-tecnologia-en-la-cuarentena.html",
+          "title": "Volver a los juegos de mesa: una opción para descansar de la tecnología en la cuarentena",
+          "publisher": "El País (Cali)",
+          "supports": "Monopoly cumple 85 años convertido en uno de los juegos de mesa más populares de hoy, por cuenta del confinamiento."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "The Hasbro figure may cover more than Colombia (Portafolio reported the same month that Monopoly triplicó sus ventas en Latinoamérica). Ranked above Tío Rico because it has the only sales evidence; the two are close."
+    },
+    {
+      "rank": 2,
+      "name": "Tío Rico Mc. Pato (Uncle Scrooge property game)",
+      "localName": "Tío Rico Mc. Pato",
+      "slug": "tio-rico",
+      "kind": "board",
+      "why": "Ronda's Scrooge McDuck property game, made in Colombia since the 1970s, is the country's homegrown rival to Monopoly and a named classic in the press.",
+      "evidence": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Scrooge_McDuck",
+          "title": "Scrooge McDuck",
+          "publisher": "Wikipedia (Spanish)",
+          "supports": "En 1972, Grupo Ronda S.A. adquirió la licencia para utilizar el personaje ... para su juego de mesa Tío Rico Mc. Pato. A día de hoy, es uno de los juegos de mesa más populares en Colombia y el competidor directo de Monopoly en la región. (The claim cites Ronda's own website.)"
+        },
+        {
+          "url": "https://www.larepublica.co/ocio/los-10-juegos-de-mesa-que-mas-se-cotizaron-en-pandemia-por-los-confinamientos-3161913",
+          "title": "Los 10 juegos de mesa que más se cotizaron en pandemia por los confinamientos",
+          "publisher": "La República",
+          "supports": "Names el tío rico with Monopolio as the familiar board games that newer titles were moving beyond."
+        },
+        {
+          "url": "https://repositorio.uniremington.edu.co/bitstreams/62ed71d4-d864-4c42-9e45-a57d22f1e927/download",
+          "title": "El Juego es un Lenguaje Universal (trabajo de grado)",
+          "publisher": "Corporación Universitaria Remington",
+          "supports": "2026 design thesis proposes a financial education game modeled on clásicos como el Tío Rico y el Monopoly."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Modern: an owned, published game (Ronda S.A., Bogotá, under a Disney licence). Gets its own slug like Mexico's Turista, since it is a different product from Monopoly. The Wikipedia popularity claim rests on the publisher's site."
+    },
+    {
+      "rank": 3,
+      "name": "UNO",
+      "localName": "UNO",
+      "slug": "uno",
+      "kind": "card",
+      "why": "UNO is named among the family classics by Colombian press and Colombia's largest retailer.",
+      "evidence": [
+        {
+          "url": "https://www.elpais.com.co/entretenimiento/volver-a-los-juegos-de-mesa-una-opcion-para-descansar-de-la-tecnologia-en-la-cuarentena.html",
+          "title": "Volver a los juegos de mesa: una opción para descansar de la tecnología en la cuarentena",
+          "publisher": "El País (Cali)",
+          "supports": "Lists UNO among the classic games to play at home: Es una opción divertida, y más apta que los naipes, para jugar con niños."
+        },
+        {
+          "url": "https://www.exito.com/juguetes-y-juegos/juegos-de-mesa/juegos-de-mesa-y-cartas",
+          "title": "Juegos de mesa y juegos de cartas para toda la familia",
+          "publisher": "Éxito (retailer)",
+          "supports": "Category text names UNO, Monopoly, Tio Rico, Jenga o Basta as classics que se adaptan a todas las edades. Seen in a search result snippet; the page blocked automated fetching, so the wording could not be checked in full."
+        }
+      ],
+      "confidence": "low",
+      "notes": "No Colombian sales or survey data found. Its place rests on recommendation lists."
+    },
+    {
+      "rank": 4,
+      "name": "Jenga",
+      "localName": "Jenga",
+      "slug": "jenga",
+      "kind": "dexterity",
+      "why": "Jenga appears in Hasbro's list of popular board games in the pandemic boom and in Colombian lists of family classics.",
+      "evidence": [
+        {
+          "url": "https://www.portafolio.co/negocios/empresas/los-juegos-triplicaron-sus-ventas-en-la-pandemia-556204",
+          "title": "Los juegos triplicaron sus ventas en la pandemia",
+          "publisher": "Portafolio",
+          "supports": "September 2021 report on Hasbro, which has operated directly in Colombia for 11 years: Los juegos de mesa como el Monopoly, Adivina quién, Battleship, Operando o el Jenga."
+        },
+        {
+          "url": "https://www.elpais.com.co/entretenimiento/volver-a-los-juegos-de-mesa-una-opcion-para-descansar-de-la-tecnologia-en-la-cuarentena.html",
+          "title": "Volver a los juegos de mesa: una opción para descansar de la tecnología en la cuarentena",
+          "publisher": "El País (Cali)",
+          "supports": "Lists Jenga among the classic games for families at home."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Neither source ranks it. Pictionary appears in the same El País list and is an alternative."
+    },
+    {
+      "rank": 5,
+      "name": "Pokémon Trading Card Game",
+      "localName": "Cartas Pokémon",
+      "slug": "pokemon-tcg",
+      "kind": "card",
+      "why": "Colombia hosts official Pokémon championships in Bogotá, the clearest sign of organized modern card game play found.",
+      "evidence": [
+        {
+          "url": "https://victoryroad.pro/2025-bogota/",
+          "title": "2025 Bogotá Special Championships",
+          "publisher": "Victory Road",
+          "supports": "The Bogotá Special Championships is an official TPCi Regional-level event for Pokémon VGC, TCG and Pokémon GO, held 7 and 8 December 2024; notes that Colombia has hosted multiple major events."
+        }
+      ],
+      "confidence": "low",
+      "notes": "One source, and the attendance figure it gives (61 Masters players) is for the video game side, not the card game. Magic: The Gathering is an equal candidate; no Colombian figures were found for either."
+    }
+  ],
+  "openQuestions": "No Colombian survey of games played and no Colombian toy market data by title were found; Fenalco reported only that board game sales rose 80 percent in the first month of lockdown (El Tiempo). The modern list after Monopoly and Tío Rico rests on recommendation lists, and fifth place is a placeholder for collectible card games. The card game picks (21, tute) rest on one Canal Trece article; Ni mierda, Tríos, poker and rummy are all plausible. Damas chinas (Chinese checkers) is named as a family tradition by El País and may belong on the traditional list. No membership figure was found for the Colombian chess federation or for organized dominoes."
+}
