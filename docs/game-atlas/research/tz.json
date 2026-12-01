@@ -1,0 +1,203 @@
+{
+  "iso2": "TZ",
+  "country": "Tanzania",
+  "researchedOn": "2026-12-01",
+  "summary": "Tanzania plays its own draughts, drafti, with a flying king and a national federation, and organizers in Arusha claim most of the city plays it. It is also the heartland of bao la kiswahili, the Swahili mancala that President Nyerere loved and the National Sports Council is working to revive, and both games turn up side by side at community sports days. Chess is growing fast in Dar es Salaam schools, while modern games have only a thin trail: a small Scrabble association and Monopoly sets in the shops.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Tanzanian draughts (drafti)",
+      "localName": "Drafti / draft",
+      "slug": "checkers",
+      "kind": "board",
+      "why": "Drafti, Tanzania's own draughts variant, is played informally across the country, has a national federation and regional associations, and is a standard event at community sports bonanzas.",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tanzanian_draughts",
+          "title": "Tanzanian draughts",
+          "publisher": "Wikipedia",
+          "supports": "A variant of draughts \"played in Tanzania\", known in Swahili as Drafti; the Tanzania Draughts Federation (TDF) \"regulates standard rules and competitions.\""
+        },
+        {
+          "url": "https://hakipensheni.blogspot.com/2020/07/tanzania-arusha-plans-to-introduce.html",
+          "title": "Arusha plans to introduce draughts leagues, checkers festivals",
+          "publisher": "HakiPensheni blog (repost of a Tanzanian news report by Yasinta Amos)",
+          "supports": "2 July 2020: the newly registered Arusha Regional Draft Association (Chama Cha Drafti Mkoa wa Arusha) plans a festival and leagues. Organizers claim \"more than 80 percent of Arusha residents have been playing it with abandon\", and interim chairman Benedict Mlawa says \"checkers board games are played practically everywhere in the country.\""
+        },
+        {
+          "url": "https://www.africa-press.net/tanzania/?p=11413",
+          "title": "Arusha plans to introduce drought leagues, checkers festivals",
+          "publisher": "AfricaPress Tanzania",
+          "supports": "The same 2020 report, found in search (the page returned 403 when fetched); its excerpt repeats that more than 80 percent of Arusha residents play draughts."
+        },
+        {
+          "url": "https://habarileo.co.tz/ngajilo-bonanza-2025-yazinduliwa-mjini-iringa/",
+          "title": "Ngajilo Bonanza 2025 yazinduliwa mjini Iringa",
+          "publisher": "HabariLeo",
+          "supports": "27 December 2025: the Iringa bonanza of \"michezo zaidi ya 20 tofauti\" includes \"mpira wa miguu, rede, bao, draft, riadha, masumbwi\"."
+        },
+        {
+          "url": "https://dailynews.co.tz/elimu-yetu-bonanza-nurtures-sports-talent/",
+          "title": "Elimu Yetu Bonanza nurtures sports talent",
+          "publisher": "Daily News (Tanzania)",
+          "supports": "17 September 2026: \"MORE than 400 children\" took part in the Arusha bonanza, whose events included \"chess, tug-of-war, sprinting, Bao, draft, chicken pursuing, card games\"."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Shares the `checkers` slug with all draughts. The 80 percent figure is an organizer's claim, not a survey, and the original Daily News report could not be found; the repost's image is hosted on the Tanzania Standard Newspapers server (apps.tsn.go.tz). No membership figures for the TDF were found. The order of drafti and bao is a judgment call: drafti looks more widely played day to day, bao has the deeper cultural standing."
+    },
+    {
+      "rank": 2,
+      "name": "Bao la kiswahili (mancala)",
+      "localName": "Bao; Bao la kiswahili",
+      "slug": "bao",
+      "kind": "board",
+      "why": "Tanzania is the heartland of bao, the Swahili four-row mancala: bao masters are honored, bao societies have run tournaments since 1966, and the National Sports Council promotes it as a national heritage game.",
+      "evidence": [
+        {
+          "url": "https://dailynews.co.tz/nation-revives-mwalimus-loved-bao/",
+          "title": "Nation revives Mwalimu's loved Bao",
+          "publisher": "Daily News (Tanzania)",
+          "supports": "9 December 2024: the National Sports Council is promoting Bao, \"a popular board game that has been cherished for generations\", which \"has found a renewed place in the national spotlight\"; its executive secretary says Nyerere \"was a strong proponent of this game\"."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Bao_(game)",
+          "title": "Bao (game)",
+          "publisher": "Wikipedia",
+          "supports": "\"It is most popular among the Swahili people of Tanzania and Kenya\"; \"In Tanzania, and especially Zanzibar, a 'bao master' ... is held in high respect\"; official tournaments are held in Tanzania and Zanzibar, and both have bao societies, \"such as the Chama cha Bao founded in 1966.\" The main version, Bao la kiswahili, is \"the most complex and most appreciated\"."
+        },
+        {
+          "url": "https://dailynews.co.tz/elimu-yetu-bonanza-nurtures-sports-talent/",
+          "title": "Elimu Yetu Bonanza nurtures sports talent",
+          "publisher": "Daily News (Tanzania)",
+          "supports": "17 September 2026: \"For the first time, the bonanza also featured Bao, a traditional board game commonly associated with elders.\""
+        },
+        {
+          "url": "https://carolanande.blogspot.com/2021/06/revamping-indigenous-tanzanian-games.html",
+          "title": "Revamping indigenous Tanzanian games",
+          "publisher": "Caroline Uliwa, blog repost of a Tanzanian newspaper article",
+          "supports": "June 2021: the indigenous sports association Chamijata has written rules for eight indigenous sports, including Swahili Bao, to meet international standards; \"The late president Nyerere was an avid player of the Swahili Bao.\""
+        },
+        {
+          "url": "https://africa.com/tanzania-women-play-mancala-board-game-to-strengthen-ties",
+          "title": "Tanzania women play mancala board game to strengthen ties",
+          "publisher": "Africa.com (from a DW report)",
+          "supports": "20 January 2025: bao, \"traditionally played by men\", is drawing growing numbers of Tanzanian women."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Uses the existing `bao` slug from Kenya. Strongest on the coast and in Zanzibar, where the Arabic-influenced bao la kiarabu is also played. No player counts or tournament sizes were found; recent coverage frames bao as an elders' game being revived."
+    },
+    {
+      "rank": 3,
+      "name": "Chess",
+      "localName": "Chess",
+      "slug": "chess",
+      "kind": "board",
+      "why": "Chess has the most active organized play of any tabletop game in Tanzania, with annual national championships and a federation push into schools, though it is still concentrated in Dar es Salaam and other cities.",
+      "evidence": [
+        {
+          "url": "https://dailynews.co.tz/louis-shah-crowned-2025-national-chess-champions/",
+          "title": "Louis, Shah crowned 2025 national chess champions",
+          "publisher": "Daily News (Tanzania)",
+          "supports": "10 July 2025: the Tanzania Chess Association's secretary-general says chess has grown steadily but remains concentrated mainly in urban areas, particularly Dar es Salaam: \"We want to see chess thriving in every corner of Tanzania.\""
+        },
+        {
+          "url": "https://dailynews.co.tz/taca-to-expand-chess-drive-in-shools/",
+          "title": "TACA to expand chess drive in shools",
+          "publisher": "Daily News (Tanzania)",
+          "supports": "20 July 2026: TACA will give chessboards to five schools in every region; organized chess has gained momentum in Dar es Salaam, Mbeya and Arusha; an Arusha open drew more than 150 players, the most for a single chess event in the city."
+        },
+        {
+          "url": "https://dailynews.co.tz/chess-set-to-make-debut-at-african-chipkizi-cup-2026/",
+          "title": "Chess set to make debut at African Chipkizi Cup 2026",
+          "publisher": "Daily News (Tanzania)",
+          "supports": "22 September 2026: \"OVER 200 chess players have been registered\" for the youth event in Arusha; an organizer calls chess \"among the fastest-growing sports in Tanzania and abroad.\""
+        },
+        {
+          "url": "https://www.thecitizen.co.tz/tanzania/sports/poland-embassy-hosts-chess-tournament-as-tanzania-s-interest-in-the-game-grows-5351680",
+          "title": "Poland Embassy hosts Chess tournament as Tanzania's interest in the game grows",
+          "publisher": "The Citizen (Tanzania)",
+          "supports": "9 February 2026: a two-day embassy tournament drew players \"from different places in Tanzania\"; the ambassador said \"I didn't know that there was so much interest in chess here\"."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Event sizes (150 to 200 players) are far smaller than Kenya's school championships, and no count of registered players was found, so chess sits below the two street games."
+    },
+    {
+      "rank": 4,
+      "name": "Albastini",
+      "localName": "Albastini",
+      "slug": "albastini",
+      "kind": "card",
+      "why": "Albastini, a point-trick game with a 36-card deck and Swahili card names, is the one card game documented as Tanzanian.",
+      "evidence": [
+        {
+          "url": "https://pagat.com/aceten/albastini.html",
+          "title": "Albastini",
+          "publisher": "Pagat.com (John McLeod)",
+          "supports": "A card game \"played in Tanzania, East Africa\", probably descended from the Portuguese game Bisca, with Kiswahili terms such as Dume (Ace), Jike (Seven), Mzungu (King) and kula for winning a trick; rules explained by a Tanzanian contributor, Augustino Mponzi."
+        },
+        {
+          "url": "https://catsatcards.com/By_Locale/Tanzania.html",
+          "title": "Card Games in Tanzania (United Republic of Tanzania)",
+          "publisher": "Cats at Cards",
+          "supports": "Lists Albastini as Tanzania's \"Most Popular Card Game\", with no source given."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Traditional: a standard-deck game with no owner. Thin: one rules site and one unsourced hobby page. Tanzanian sources mention 'card games' (karata) at community events without naming them, and Kenya's kadi was not found in any Tanzanian source. New slug `albastini`."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "Scrabble",
+      "localName": "Scrabble",
+      "slug": "scrabble",
+      "kind": "board",
+      "why": "Scrabble is the only modern game with organized play in Tanzania: a national association that has hosted the East, Central and Southern Africa championship and a list of WESPA-rated players.",
+      "evidence": [
+        {
+          "url": "https://wespa.org/news/ecasa2017.shtml",
+          "title": "East, Central and Southern Africa Scrabble Championship 2017",
+          "publisher": "World English Scrabble Players Association (WESPA)",
+          "supports": "Per search result excerpts (the page returned 404 when fetched): the regional championship was conceived in 2002 and \"Tanzania offered to host the inaugural tournament\" at a Dar es Salaam hotel; the Tanzania Scrabble association (TASPA) hosted again in 2008 and welcomed the 2017 edition."
+        },
+        {
+          "url": "https://wespa.org/aardvark/html/rankings/TZA.html",
+          "title": "WESPA ratings: Tanzania",
+          "publisher": "World English Scrabble Players Association (WESPA)",
+          "supports": "Per search result excerpts (404 when fetched): lists rated Tanzanian players led by Isaac Lango (1668) and Mushtak Esmail (1354), last games April 2023, most recent event the 17th East, Central and Southern Africa championship."
+        }
+      ],
+      "confidence": "low",
+      "notes": "The scene looks small and possibly dormant: the latest rated games found are from April 2023, and no Tanzanian press coverage of Scrabble turned up. Both WESPA pages could only be read through search excerpts."
+    },
+    {
+      "rank": 2,
+      "name": "Monopoly",
+      "localName": "Monopoly / Monopoli",
+      "slug": "monopoly",
+      "kind": "board",
+      "why": "Monopoly sets are sold across Tanzania, and a Dar es Salaam publisher once made a bilingual Tanzanian property game in its image, but there is no direct evidence of how many people play.",
+      "evidence": [
+        {
+          "url": "https://worldofmonopoly.com/albert/tanzania_uk.htm",
+          "title": "Tanzania",
+          "publisher": "World of Monopoly (Albert Veldhuis collector catalogue)",
+          "supports": "Records one Tanzanian version, Safari Tanzania, published by Moraf Ltd in Dar es Salaam in 1988, bilingual in Swahili and English: \"a game of adventure, enterprise, planning and luck in a Tanzanian setting\"."
+        },
+        {
+          "url": "https://jiji.co.tz/36-monopoly-games",
+          "title": "Monopoly games (classified listings)",
+          "publisher": "Jiji Tanzania",
+          "supports": "Found in search (the page returned 403 when fetched): a classifieds category for Monopoly games in Tanzania, with listings alongside Scrabble Junior and UNO Family; shows availability only."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Safari Tanzania is an unlicensed local property game, not Monopoly itself, and no evidence it is still played; it is cited only to show the format reached Tanzania. No Tanzanian news, retailer statement or survey names Monopoly."
+    }
+  ],
+  "openQuestions": "Both lists are short rather than padded. Traditional: ludo shows up only in Jiji classified listings (page blocked, seen in search), with no news or cultural source, so it is left off; the Swahili card games that people mean by 'karata' are not named in any Tanzanian source found, so Albastini rests on Pagat alone. The order of drafti and bao is a judgment call. Modern: UNO, Jenga and Scrabble Junior appear only in Jiji listings; no Tanzanian board game cafe or game night was found in Dar es Salaam; 'The Brain Game', a Tanzanian educational board game profiled by the Daily News, had not launched widely. Tanzanian press coverage of 'games' is dominated by PlayStation betting and sports betting. No national survey, toy-trade data or federation membership counts exist for any of these games; the Tanzania Draughts Federation, Chama cha Bao and TASPA all lack public figures."
+}

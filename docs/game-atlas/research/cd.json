@@ -1,0 +1,143 @@
+{
+  "iso2": "CD",
+  "country": "DR Congo",
+  "researchedOn": "2026-12-01",
+  "summary": "In DR Congo, draughts (le jeu de dames, on the 100-square international board) is the table game with the deepest roots and the largest organized base: a federation recognized by the state in 1993 reports 136 clubs, and in the cites every move is famously answered with shouting. Scrabble in French is a serious passion, with provincial leagues, a federation described as the first recognized in sub-Saharan Africa, and a Congolese African champion in 2025. Mancala games such as mangola and kisolo are spread across the regions, but sources on card games, ludo and mass market games are almost absent, so both lists are short.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Draughts (international draughts)",
+      "localName": "Jeu de dames / dames",
+      "slug": "checkers",
+      "kind": "board",
+      "why": "Draughts is the street and club game of DR Congo, with a state-recognized federation, 136 clubs in 11 provinces, national championships, and a place in popular culture.",
+      "evidence": [
+        {
+          "url": "https://7sur7.cd/2024/07/13/la-4e-edition-du-championnat-national-de-jeu-de-dames-demarre-le-27-juillet-kinshasa",
+          "title": "La 4e edition du championnat national de jeu de dames demarre le 27 juillet a Kinshasa",
+          "publisher": "7sur7.cd",
+          "supports": "13 July 2024: the Federation de jeu de dames de la RDC (FJD RDC) announces the 4th national senior individual championship, Kinshasa, 27 July to 4 August 2024, after editions in 2015, 2017 and 2022. The federation counts 136 clubs organized into ententes and leagues, works in 11 provinces through provincial leagues, and was recognized by the Congolese state in 1993. It complains that the DRC is represented abroad by only \"2 athletes faute de moyens financiers.\""
+        },
+        {
+          "url": "https://results.fmjd.org/tournaments/2024/f_946",
+          "title": "Championnat National 2024 de la RD CONGO",
+          "publisher": "FMJD (World Draughts Federation) results site",
+          "supports": "Lists the DR Congo national championship, Kinshasa, 27 July to 4 August 2024, played as classic draughts on the 100-square board under FMJD rules."
+        },
+        {
+          "url": "https://7sur7.cd/2025/05/27/rdc-la-federation-de-jeu-de-dames-appelle-au-soutien-sa-participation-au-championnat",
+          "title": "RDC : La Federation de jeu de dames appelle au soutien a sa participation au championnat mondial a Yaounde",
+          "publisher": "7sur7.cd",
+          "supports": "27 May 2025: the federation seeks sponsors to send Riga Lutete Mukendi to the world championship in Yaounde; the game \"a ete officiellement reconnu par l'Etat congolais en 1993\" and is \"place en RDC dans la categorie de 'Loisir'\"."
+        },
+        {
+          "url": "https://www.festival-douarnenez.com/films/le-damier-papa-national-oye/",
+          "title": "Le Damier, Papa national oye !",
+          "publisher": "Festival de cinema de Douarnenez",
+          "supports": "Describes Balufu Bakupa-Kanyinda's 1996 Congolese film in which the president-for-life plays draughts with a man of the street said to be the popular champion, and notes that in the cites tradition holds that each piece played is followed by shouting (\"vociferations\") at the opponent."
+        },
+        {
+          "url": "https://7sur7.cd/dans-un-contexte-de-misere-les-jeux-du-hasard-source-des-revenus-pour-les-jeunes-congolais",
+          "title": "Dans un contexte de misere les jeux du hasard, source des revenus pour les jeunes congolais",
+          "publisher": "7sur7.cd",
+          "supports": "5 February 2016: among the games young Congolese play for stakes it lists \"les jeux de carte et dame ou la somme d'argent ainsi pariee revient au vainqueur.\""
+        }
+      ],
+      "confidence": "high",
+      "notes": "The DRC plays international draughts on the 10x10 board (FMJD), not the 8x8 game; it shares the `checkers` slug used for all draughts. Federation figures (136 clubs, 11 provinces) come from the federation itself via the press, not an audit. No count of casual players exists."
+    },
+    {
+      "rank": 2,
+      "name": "Mangola (mancala)",
+      "localName": "Mangola; also called Angola in Kinshasa",
+      "slug": "mangola",
+      "kind": "board",
+      "why": "Mangola, a four-row count-and-capture game, is described by mancala researchers as the most widely played mancala in DR Congo in recent decades, from the Virunga mountains to the Sudanese border.",
+      "evidence": [
+        {
+          "url": "https://mancala.fandom.com/wiki/Mangola_(traditional)",
+          "title": "Mangola (traditional)",
+          "publisher": "Mancala World (wiki)",
+          "supports": "Per search result excerpts (the page refused fetching with a 402): \"Mangola has become in recent decades the most popular Mancala game played in the Democratic Republic of Congo. It is known from the Virunga mountains to the Sudanese border.\" Rules were reported from Kinshasa by Suzanne Comhaire-Sylvain in 1952 (four rows of eight holes, two seeds each); the name may be the plural of \"Angola\", \"a name also used for this game in Kinshasa\"; the entry cites ethnologist Philip Townshend that it developed after 1911 and is replacing older games."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Kisolo",
+          "title": "Kisolo",
+          "publisher": "Wikipedia",
+          "supports": "A related four-row mancala, kisolo, is \"played by the Luba, Lulua and Songye peoples of DR Congo, Zambia and Zimbabwe\"; the 4x8 board \"is played in the northwestern region of Democratic Republic of Congo.\" Shows that four-row mancala play is widespread in the country."
+        },
+        {
+          "url": "https://sk.sagepub.com/ency/edvol/embed/play/chpt/congo-democratic-republic",
+          "title": "Congo, Democratic Republic (Encyclopedia of Play in Today's Society)",
+          "publisher": "SAGE",
+          "supports": "The visible excerpt (the rest is behind a sign-in) says \"There have been many traditional games in the country, and perhaps the best-known is Mankata\", a game of placing stones around an opponent's. It is not clear whether this is mangola, so it is supporting context only."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Each mancala game keeps its own slug, so this entry is mangola alone; kisolo (Luba, Lulua, Songye), mbelele (around Kisangani) and awale (photographed in North Kivu by Global Press Journal, not opened) are related games with no popularity evidence of their own. The main evidence is a secondary wiki drawing on Townshend's 1977 survey of mancala in Zaire (urem.ulb.be PDF, which would not load). No current Congolese press source on mangola was found."
+    },
+    {
+      "rank": 3,
+      "name": "Chess",
+      "localName": "Echecs",
+      "slug": "chess",
+      "kind": "board",
+      "why": "Chess has a FIDE-affiliated federation and clubs in Kinshasa and several provinces, but Congolese press describes it as little known, so it ranks well behind draughts.",
+      "evidence": [
+        {
+          "url": "https://actualite.cd/2023/07/30/rdc-apres-david-nigel-short-patrick-van-hoolandt-apporte-son-soutien-la-fecojec",
+          "title": "RDC: Apres David Nigel Short, Patrick Van Hoolandt apporte son soutien a la Fecojec",
+          "publisher": "Actualite.cd",
+          "supports": "30 July 2023: chess is \"pas tres connue du monde du sport et du loisir en RDC\"; \"Les clubs d'echecs ont commence a se creer et aujourd'hui ils sont presents a Kinshasa et dans quelques provinces\", including an academy in Kongo Central and clubs in greater Katanga and North and South Kivu."
+        },
+        {
+          "url": "https://pdc.fide.com/wp-content/uploads/2021/09/DRCongo-2020-final-report.pdf",
+          "title": "DR Congo 2020 final report (FIDE development programme)",
+          "publisher": "FIDE Planning and Development Commission",
+          "supports": "September 2021 report by the Federation Congolaise des Jeux d'Echecs (FECOJEC): tournaments in Kinshasa, Kongo Central and an orphanage club in Goma; the federation says that with 26 provinces it needs equipment, trainers and funding \"to properly popularize the practice of chess in Clubs, Schools and Universities\"."
+        },
+        {
+          "url": "https://www.bostonglobe.com/2024/08/10/world/chess-club-kids-thrives-congo-refugee-camp-its-about-more-than-game/",
+          "title": "A chess club for kids thrives in a Congo refugee camp. It's about more than the game",
+          "publisher": "Boston Globe (Associated Press photo and wire)",
+          "supports": "August 2024: the Soga club in the Kanyaruchinya displacement camp near Goma \"has around 100 children signed up to its club\"."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Included because it is the third best documented traditional game, not because it is widely played; the press itself calls it little known. No count of registered or rated Congolese players was found."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "Scrabble (French)",
+      "localName": "Scrabble",
+      "slug": "scrabble",
+      "kind": "board",
+      "why": "French-language Scrabble is organized nationwide through a long-standing federation and provincial leagues, is described as fairly widespread in Kinshasa and the east, and Congolese players win continental titles.",
+      "evidence": [
+        {
+          "url": "https://fr.allafrica.com/stories/202411290109.html",
+          "title": "Congo-Kinshasa: A Goma, la passion du Scrabble illustre le gout des Congolais pour ce jeu",
+          "publisher": "AllAfrica (republishing an RFI report)",
+          "supports": "Per search result excerpts (the page returned 403 when fetched), November 2024: \"En RDC, le Scrabble est une activite assez repandue, notamment a Kinshasa, ainsi qu'a l'est du pays.\" \"Des joueurs de tout age sont organises en clubs et en ligues provinciales\". \"La Federation congolaise de Scrabble est d'ailleurs la premiere d'Afrique sub-saharienne reconnue il y a 40 ans.\" About ten players meet daily on avenue Walikale in Goma ahead of the national competition on 30 November."
+        },
+        {
+          "url": "https://acp.cd/culture/un-scrabbleur-congolais-remporte-la-9eme-edition-des-championnats-dafrique-de-scrabble-francophone/",
+          "title": "Un scrabbleur congolais remporte la 9eme edition des Championnats d'Afrique de Scrabble francophone",
+          "publisher": "ACP (Agence Congolaise de Presse)",
+          "supports": "4 May 2025: Junior Indombe of the DRC won the 9th African francophone Scrabble championships (Champas) in Pointe-Noire, 3-0 in the final; he coaches Scrabble at a Kinshasa high school as part of the provincial league's school Scrabble drive, and says the game is still \"plus amateur et local que professionnel\"."
+        },
+        {
+          "url": "https://acp.cd/sports/la-rdc-remporte-la-phase-classique-du-tournoi-de-scrabble-devant-la-france/",
+          "title": "La RDC remporte la phase classique du tournoi de scrabble devant la France",
+          "publisher": "ACP (Agence Congolaise de Presse)",
+          "supports": "30 July 2023: at the Scrabble tournament held alongside the 9th Jeux de la Francophonie in Kinshasa, the DRC won the classic phase ahead of France, 180 points to 110; seven of the 16 players were Congolese."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Played in French. No count of licensed players or clubs was found, so this stays medium despite the federation and results. The '40 years' and 'first in sub-Saharan Africa' claims come from the RFI report and were not checked against the federation."
+    }
+  ],
+  "openQuestions": "Both lists are short on purpose. Traditional: card games are clearly played (7sur7.cd, 2016, mentions young Kinois playing cards and dames for stakes), but no source names a specific Congolese card game, its rules, or its reach, and Pagat has no DR Congo page; ludo turned up in no Congolese source at all. Kisolo, mbelele and awale are documented as played but have no evidence of how widely, so they are not listed. Mangola rests on a secondary mancala wiki citing Townshend's 1977 survey; a current field source would help. Modern: no Congolese source of any kind was found for Monopoly, UNO, Jenga or hobby games, no board game cafe or game night in Kinshasa, and the only toy-retail lead was a directory listing; the Kinshasa ludotheque projects (ACP, infos.cd, 2024 and 2025) name no titles. An African educational board game, Orthografrique, by a Congolese inventor, Olivier Kayomo (Pressenza, 2017; which Congo is not stated), exists but shows no sign of wide play. Search budget was shared, and Radio Okapi produced nothing on table games."
+}

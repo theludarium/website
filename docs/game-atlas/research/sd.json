@@ -1,0 +1,191 @@
+{
+  "iso2": "SD",
+  "country": "Sudan",
+  "researchedOn": "2026-12-01",
+  "summary": "In northern Sudan, game life follows the wider Arab world: dominoes, which Sudanese call domanah, and card games are the mainstays, and Sudanese communities abroad keep gathering most nights to play them. Sudan has its own rummy-style card game, hareeg (also called concan 14), plus a fishing game, shlla'at, and a chess federation that has sent teams to the Chess Olympiad since 1986. Published box games are a small niche; a Khartoum magazine wrote in 2018 that card games such as UNO were more popular than board games.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Dominoes",
+      "localName": "الدومنة (domanah)",
+      "slug": "dominoes",
+      "kind": "tile",
+      "why": "Dominoes is the game most often named in accounts of Sudanese social life, at home in the north and in Sudanese clubs and cafes abroad.",
+      "evidence": [
+        {
+          "url": "https://sk.sagepub.com/ency/edvol/embed/play/chpt/sudan",
+          "title": "Sudan",
+          "publisher": "Encyclopedia of Play in Today's Society, SAGE (ed. Rodney P. Carlisle, 2009)",
+          "supports": "\"In the north of the country, many of the games that are played are closely linked to those in Egypt and the Arab world. This has included playing Backgammon and card games, as well as Dominoes.\""
+        },
+        {
+          "url": "https://www.pagat.com/national/sudan.html",
+          "title": "National and regional card games: Sudan",
+          "publisher": "Pagat (updated 31 December 2022)",
+          "supports": "Lists a domino game for Sudan, \"played as described on the Partnership Dominoes page.\""
+        },
+        {
+          "url": "https://origin-weekendamerica.publicradio.org/standard/display/slideshow.php%3Fftrv_id=60339&slide=2.html",
+          "title": "Weekend America Photo Gallery: From Sudan to Omaha",
+          "publisher": "Weekend America, American Public Media (about 2008)",
+          "supports": "\"Any night of the week, 50 to 60 Sudanese men gather at the Sudanese Center of Omaha to play dominoes and cards.\""
+        },
+        {
+          "url": "https://www.elwatannews.com/news/details/3619786",
+          "title": "مقاهى «حارة الصوفى» بوسط البلد ترفع شعار الوحدة العربية",
+          "publisher": "El Watan News (Egypt)",
+          "supports": "A downtown Cairo cafe owner says his Sudanese customers prefer ludo and dominoes most, and that he stopped offering both because Sudanese players are so competitive that games led to quarrels."
+        },
+        {
+          "url": "https://apps.apple.com/my/app/domanah/id1632188479",
+          "title": "Domanah",
+          "publisher": "Apple App Store (developer description)",
+          "supports": "Subtitle \"The best Sudanese Dominoes app\"; the developer calls it \"the first Sudanese Dominoes game.\""
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Most evidence describes northern Sudan or Sudanese communities abroad (Omaha, Cairo, Beirut); no source from inside Sudan counts players. The SAGE text sits behind a sign-in and was read from search excerpts; the El Watan page refuses automated readers and is paraphrased from a search excerpt, with no date confirmed."
+    },
+    {
+      "rank": 2,
+      "name": "Hareeg (concan 14)",
+      "localName": "حريق",
+      "slug": "hareeg",
+      "kind": "card",
+      "why": "Sudan's own rummy-style elimination game, played with two decks and 14 cards each, is the card game most often described as Sudanese.",
+      "evidence": [
+        {
+          "url": "https://www.pagat.com/national/sudan.html",
+          "title": "National and regional card games: Sudan",
+          "publisher": "Pagat (updated 31 December 2022)",
+          "supports": "Describes \"fourteen\" as \"a rummy game for 2-5 players with 14 cards dealt to each player from a double deck of 104 cards\", and says Herik (meaning burning) is a Sudanese game similar to 14 with a few differences."
+        },
+        {
+          "url": "https://repository.sustech.edu/handle/123456789/15450",
+          "title": "Repository record on a Hareeg card game (full title not retrieved)",
+          "publisher": "Sudan University of Science and Technology repository",
+          "supports": "\"We developed a Sudanese traditional card game called (Hareeg) using Unity3D Game Engine.\""
+        },
+        {
+          "url": "https://apps.apple.com/us/app/hareeg-14/id1590211710?l=en",
+          "title": "Hareeg 14",
+          "publisher": "Apple App Store (developer description)",
+          "supports": "Subtitle \"The Best Sudanese Cards Game\"; the developer claims \"OVER A MILLION players\" and offers a \"Fourteen (14)\" mode."
+        },
+        {
+          "url": "https://gamebrain.co/game/7areeg-concan-14-online-rummy",
+          "title": "7areeg Concan 14 Online Rummy",
+          "publisher": "GameBrain",
+          "supports": "\"7areeg Concan 14 Online Rummy is a digital adaptation of the traditional Sudanese card game Concan 14.\""
+        },
+        {
+          "url": "https://500wordsmag.com/education/doma-a-card-game-testing-your-knowledge-of-sudan/",
+          "title": "DOMA: A Card Game Testing Your Knowledge of Sudan",
+          "publisher": "500 Words Magazine (Khartoum, 2018)",
+          "supports": "Says that in Sudan \"card games such as UNO, Blackjack, Solitaire, Kalooki (or Conan) are more popular than board games.\""
+        }
+      ],
+      "confidence": "low",
+      "notes": "Hareeg, fourteen and concan 14 are treated as one family of Sudanese 14-card rummy; Pagat lists fourteen and herik as close relatives with small rule differences. The player figure is the app developer's own claim. The university repository was unreachable when checked, and the 500 Words Magazine page no longer loads; both quotes come from search excerpts. Kept separate from conquian (Mexico) and rummy because it is a distinct national game."
+    },
+    {
+      "rank": 3,
+      "name": "Chess",
+      "localName": "شطرنج",
+      "slug": "chess",
+      "kind": "board",
+      "why": "Chess has Sudan's best documented organized play: a national federation with more than 1,600 FIDE-registered players, Olympiad teams since 1986, and the 2023 Arab Chess Championship held in Khartoum.",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Geography_of_chess",
+          "title": "Geography of chess",
+          "publisher": "Wikipedia (federation table citing the FIDE ratings database)",
+          "supports": "Lists the Sudan Chess Federation with 0 grandmasters and 1,664 players, in a table of players registered for each federation in the FIDE database as of January 2024."
+        },
+        {
+          "url": "https://www.olimpbase.org/teams/sud_tea.html",
+          "title": "Sudan team record, Chess Olympiads",
+          "publisher": "OlimpBase",
+          "supports": "Sudan's Olympiad participation is listed as \"1986-1990, 1994, 2002, 2006, 2012-2026\" (the 2002 entry is marked as did not start)."
+        },
+        {
+          "url": "https://www.fide.com/?p=5498",
+          "title": "FIDE delegation visits Sudan",
+          "publisher": "FIDE (6 March 2023)",
+          "supports": "\"The Arab Chess Championship brought almost 70 players from 19 countries to Sudan\"; the Ministry of Education showed interest in introducing chess in education."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Organized play is well documented, but no source says how many Sudanese play chess casually. The SAGE encyclopedia notes that Khartoum's social clubs under British rule offered chess, checkers and card games."
+    },
+    {
+      "rank": 4,
+      "name": "Ludo",
+      "localName": "ليدو",
+      "slug": "ludo",
+      "kind": "board",
+      "why": "Ludo is named, with dominoes, as the favorite game of Sudanese cafe-goers in Cairo, and Sudanese pilgrims playing it made regional news in 2017.",
+      "evidence": [
+        {
+          "url": "https://www.elwatannews.com/news/details/3619786",
+          "title": "مقاهى «حارة الصوفى» بوسط البلد ترفع شعار الوحدة العربية",
+          "publisher": "El Watan News (Egypt)",
+          "supports": "A downtown Cairo cafe owner says his Sudanese customers prefer ludo and dominoes most, and that he stopped offering both because games led to quarrels."
+        },
+        {
+          "url": "https://slaati.com/2017/06/27/p810588.html",
+          "title": "صورة لـ«سودانيون» يلعبون «الليدو» بساحات المسجد النبوي تثير غضب النشطاء",
+          "publisher": "Slaati (27 June 2017)",
+          "supports": "\"تداول نشطاء بمواقع التواصل الاجتماعي صورة لمجموعة من المعتمرين السودانيين يلعبون لعبة الليدو\" (activists shared a photo of a group of Sudanese pilgrims playing ludo in a courtyard of the Prophet's Mosque)."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Both sources describe Sudanese people outside Sudan. The El Watan page refuses automated readers, so its content is paraphrased from a search excerpt."
+    },
+    {
+      "rank": 5,
+      "name": "Shlla'at",
+      "localName": "شَلَّعَت",
+      "slug": "shllaat",
+      "kind": "card",
+      "why": "A fishing card game that may have started in Sudan and was very popular there in the early 2000s.",
+      "evidence": [
+        {
+          "url": "https://www.pagat.com/fishing/shllaat.html",
+          "title": "Shlla'at",
+          "publisher": "Pagat",
+          "supports": "\"This game may well have originated in Sudan, and was very popular there in early years of the 21st century.\" The page is based on information from Ali Hassan."
+        },
+        {
+          "url": "https://www.pagat.com/national/sudan.html",
+          "title": "National and regional card games: Sudan",
+          "publisher": "Pagat (updated 31 December 2022)",
+          "supports": "Lists Shlla'at as \"an unusual fishing game in which a player who makes a capture draws a new card from the deck and takes another turn.\""
+        }
+      ],
+      "confidence": "low",
+      "notes": "One informant via one site; no Sudanese source found. Backgammon (tawla) is the main alternative for this spot: SAGE names it among northern Sudan's games, but no other Sudan source was found."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "UNO",
+      "localName": "أونو",
+      "slug": "uno",
+      "kind": "card",
+      "why": "A Khartoum culture magazine named UNO first among the card games it said were more popular in Sudan than board games.",
+      "evidence": [
+        {
+          "url": "https://500wordsmag.com/education/doma-a-card-game-testing-your-knowledge-of-sudan/",
+          "title": "DOMA: A Card Game Testing Your Knowledge of Sudan",
+          "publisher": "500 Words Magazine (Khartoum, 2018)",
+          "supports": "Says that in Sudan \"card games such as UNO, Blackjack, Solitaire, Kalooki (or Conan) are more popular than board games.\""
+        }
+      ],
+      "confidence": "low",
+      "notes": "Single source, now offline; the quote comes from search excerpts of the page. No Sudanese sales or retail data was found."
+    }
+  ],
+  "openQuestions": "Only one modern game could be defended. The same 2018 500 Words Magazine piece names Pictionary, Monopoly, Scrabble, chess and snakes and ladders as board games people bring out for screen-free time, but the line reads as general rather than about Sudan, so none was listed. A Sudanese Monopoly-style game, Bank Elhaz (بنك الحظ), appears only in hobby game databases that mirror BoardGameGeek data, so it was not used. DOMA, a Sudanese trivia card game sold in Khartoum around 2018, has no evidence of wide play. Recent sources from inside Sudan are scarce because of the current conflict, and most evidence describes Sudanese communities in Egypt, Lebanon and the United States; dates are given where known. Backgammon (tawla) rests only on the 2009 SAGE encyclopedia entry. Mancala games (um el bagara or mangala among the Baggara, andot among the Beja in the Red Sea Hills) and the alignment game dala are documented in ethnographies from the 1920s and 1930s but not as current mass pastimes. Basra and kotshina were searched for Sudan with no result; kotshina is the general word for playing cards rather than one game. Banker games such as blackjack are excluded. Next steps: Sudanese Arabic outlets (Alrakoba, Sudan Tribune Arabic, Al Sudani), Sudanese community centers in Cairo, and the Sudan Chess Federation. New slugs: hareeg, shllaat."
+}

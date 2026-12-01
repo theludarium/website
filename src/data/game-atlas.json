@@ -1076,6 +1076,147 @@
       ]
     },
     {
+      "iso2": "CD",
+      "slug": "dr-congo",
+      "name": "DR Congo",
+      "numericId": "180",
+      "focus": [
+        23,
+        -2.5
+      ],
+      "zoom": 2.6,
+      "summary": "In DR Congo, draughts (le jeu de dames, on the 100-square international board) is the table game with the deepest roots and the largest organized base: a federation recognized by the state in 1993 reports 136 clubs, and in the cites every move is famously answered with shouting. Scrabble in French is a serious passion, with provincial leagues, a federation described as the first recognized in sub-Saharan Africa, and a Congolese African champion in 2025. Mancala games such as mangola and kisolo are spread across the regions, but sources on card games, ludo and mass market games are almost absent, so both lists are short.",
+      "researchedOn": "2026-12-01",
+      "traditional": [
+        {
+          "rank": 1,
+          "slug": "checkers",
+          "name": "Draughts (international draughts)",
+          "localName": "Jeu de dames / dames",
+          "why": "Draughts is the street and club game of DR Congo, with a state-recognized federation, 136 clubs in 11 provinces, national championships, and a place in popular culture.",
+          "confidence": "high",
+          "evidence": [
+            {
+              "url": "https://7sur7.cd/2024/07/13/la-4e-edition-du-championnat-national-de-jeu-de-dames-demarre-le-27-juillet-kinshasa",
+              "title": "La 4e edition du championnat national de jeu de dames demarre le 27 juillet a Kinshasa",
+              "publisher": "7sur7.cd",
+              "supports": "13 July 2024: the Federation de jeu de dames de la RDC (FJD RDC) announces the 4th national senior individual championship, Kinshasa, 27 July to 4 August 2024, after editions in 2015, 2017 and 2022. The federation counts 136 clubs organized into ententes and leagues, works in 11 provinces through provincial leagues, and was recognized by the Congolese state in 1993. It complains that the DRC is represented abroad by only \"2 athletes faute de moyens financiers.\""
+            },
+            {
+              "url": "https://results.fmjd.org/tournaments/2024/f_946",
+              "title": "Championnat National 2024 de la RD CONGO",
+              "publisher": "FMJD (World Draughts Federation) results site",
+              "supports": "Lists the DR Congo national championship, Kinshasa, 27 July to 4 August 2024, played as classic draughts on the 100-square board under FMJD rules."
+            },
+            {
+              "url": "https://7sur7.cd/2025/05/27/rdc-la-federation-de-jeu-de-dames-appelle-au-soutien-sa-participation-au-championnat",
+              "title": "RDC : La Federation de jeu de dames appelle au soutien a sa participation au championnat mondial a Yaounde",
+              "publisher": "7sur7.cd",
+              "supports": "27 May 2025: the federation seeks sponsors to send Riga Lutete Mukendi to the world championship in Yaounde; the game \"a ete officiellement reconnu par l'Etat congolais en 1993\" and is \"place en RDC dans la categorie de 'Loisir'\"."
+            },
+            {
+              "url": "https://www.festival-douarnenez.com/films/le-damier-papa-national-oye/",
+              "title": "Le Damier, Papa national oye !",
+              "publisher": "Festival de cinema de Douarnenez",
+              "supports": "Describes Balufu Bakupa-Kanyinda's 1996 Congolese film in which the president-for-life plays draughts with a man of the street said to be the popular champion, and notes that in the cites tradition holds that each piece played is followed by shouting (\"vociferations\") at the opponent."
+            },
+            {
+              "url": "https://7sur7.cd/dans-un-contexte-de-misere-les-jeux-du-hasard-source-des-revenus-pour-les-jeunes-congolais",
+              "title": "Dans un contexte de misere les jeux du hasard, source des revenus pour les jeunes congolais",
+              "publisher": "7sur7.cd",
+              "supports": "5 February 2016: among the games young Congolese play for stakes it lists \"les jeux de carte et dame ou la somme d'argent ainsi pariee revient au vainqueur.\""
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "mangola",
+          "name": "Mangola (mancala)",
+          "localName": "Mangola; also called Angola in Kinshasa",
+          "why": "Mangola, a four-row count-and-capture game, is described by mancala researchers as the most widely played mancala in DR Congo in recent decades, from the Virunga mountains to the Sudanese border.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://mancala.fandom.com/wiki/Mangola_(traditional)",
+              "title": "Mangola (traditional)",
+              "publisher": "Mancala World (wiki)",
+              "supports": "Per search result excerpts (the page refused fetching with a 402): \"Mangola has become in recent decades the most popular Mancala game played in the Democratic Republic of Congo. It is known from the Virunga mountains to the Sudanese border.\" Rules were reported from Kinshasa by Suzanne Comhaire-Sylvain in 1952 (four rows of eight holes, two seeds each); the name may be the plural of \"Angola\", \"a name also used for this game in Kinshasa\"; the entry cites ethnologist Philip Townshend that it developed after 1911 and is replacing older games."
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Kisolo",
+              "title": "Kisolo",
+              "publisher": "Wikipedia",
+              "supports": "A related four-row mancala, kisolo, is \"played by the Luba, Lulua and Songye peoples of DR Congo, Zambia and Zimbabwe\"; the 4x8 board \"is played in the northwestern region of Democratic Republic of Congo.\" Shows that four-row mancala play is widespread in the country."
+            },
+            {
+              "url": "https://sk.sagepub.com/ency/edvol/embed/play/chpt/congo-democratic-republic",
+              "title": "Congo, Democratic Republic (Encyclopedia of Play in Today's Society)",
+              "publisher": "SAGE",
+              "supports": "The visible excerpt (the rest is behind a sign-in) says \"There have been many traditional games in the country, and perhaps the best-known is Mankata\", a game of placing stones around an opponent's. It is not clear whether this is mangola, so it is supporting context only."
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "slug": "chess",
+          "name": "Chess",
+          "localName": "Echecs",
+          "why": "Chess has a FIDE-affiliated federation and clubs in Kinshasa and several provinces, but Congolese press describes it as little known, so it ranks well behind draughts.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://actualite.cd/2023/07/30/rdc-apres-david-nigel-short-patrick-van-hoolandt-apporte-son-soutien-la-fecojec",
+              "title": "RDC: Apres David Nigel Short, Patrick Van Hoolandt apporte son soutien a la Fecojec",
+              "publisher": "Actualite.cd",
+              "supports": "30 July 2023: chess is \"pas tres connue du monde du sport et du loisir en RDC\"; \"Les clubs d'echecs ont commence a se creer et aujourd'hui ils sont presents a Kinshasa et dans quelques provinces\", including an academy in Kongo Central and clubs in greater Katanga and North and South Kivu."
+            },
+            {
+              "url": "https://pdc.fide.com/wp-content/uploads/2021/09/DRCongo-2020-final-report.pdf",
+              "title": "DR Congo 2020 final report (FIDE development programme)",
+              "publisher": "FIDE Planning and Development Commission",
+              "supports": "September 2021 report by the Federation Congolaise des Jeux d'Echecs (FECOJEC): tournaments in Kinshasa, Kongo Central and an orphanage club in Goma; the federation says that with 26 provinces it needs equipment, trainers and funding \"to properly popularize the practice of chess in Clubs, Schools and Universities\"."
+            },
+            {
+              "url": "https://www.bostonglobe.com/2024/08/10/world/chess-club-kids-thrives-congo-refugee-camp-its-about-more-than-game/",
+              "title": "A chess club for kids thrives in a Congo refugee camp. It's about more than the game",
+              "publisher": "Boston Globe (Associated Press photo and wire)",
+              "supports": "August 2024: the Soga club in the Kanyaruchinya displacement camp near Goma \"has around 100 children signed up to its club\"."
+            }
+          ]
+        }
+      ],
+      "modern": [
+        {
+          "rank": 1,
+          "slug": "scrabble",
+          "name": "Scrabble (French)",
+          "localName": "Scrabble",
+          "why": "French-language Scrabble is organized nationwide through a long-standing federation and provincial leagues, is described as fairly widespread in Kinshasa and the east, and Congolese players win continental titles.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://fr.allafrica.com/stories/202411290109.html",
+              "title": "Congo-Kinshasa: A Goma, la passion du Scrabble illustre le gout des Congolais pour ce jeu",
+              "publisher": "AllAfrica (republishing an RFI report)",
+              "supports": "Per search result excerpts (the page returned 403 when fetched), November 2024: \"En RDC, le Scrabble est une activite assez repandue, notamment a Kinshasa, ainsi qu'a l'est du pays.\" \"Des joueurs de tout age sont organises en clubs et en ligues provinciales\". \"La Federation congolaise de Scrabble est d'ailleurs la premiere d'Afrique sub-saharienne reconnue il y a 40 ans.\" About ten players meet daily on avenue Walikale in Goma ahead of the national competition on 30 November."
+            },
+            {
+              "url": "https://acp.cd/culture/un-scrabbleur-congolais-remporte-la-9eme-edition-des-championnats-dafrique-de-scrabble-francophone/",
+              "title": "Un scrabbleur congolais remporte la 9eme edition des Championnats d'Afrique de Scrabble francophone",
+              "publisher": "ACP (Agence Congolaise de Presse)",
+              "supports": "4 May 2025: Junior Indombe of the DRC won the 9th African francophone Scrabble championships (Champas) in Pointe-Noire, 3-0 in the final; he coaches Scrabble at a Kinshasa high school as part of the provincial league's school Scrabble drive, and says the game is still \"plus amateur et local que professionnel\"."
+            },
+            {
+              "url": "https://acp.cd/sports/la-rdc-remporte-la-phase-classique-du-tournoi-de-scrabble-devant-la-france/",
+              "title": "La RDC remporte la phase classique du tournoi de scrabble devant la France",
+              "publisher": "ACP (Agence Congolaise de Presse)",
+              "supports": "30 July 2023: at the Scrabble tournament held alongside the 9th Jeux de la Francophonie in Kinshasa, the DRC won the classic phase ahead of France, 180 points to 110; seven of the 16 players were Congolese."
+            }
+          ]
+        }
+      ]
+    },
+    {
       "iso2": "CN",
       "slug": "china",
       "name": "China",
@@ -4990,6 +5131,275 @@
       ]
     },
     {
+      "iso2": "MM",
+      "slug": "myanmar",
+      "name": "Myanmar",
+      "numericId": "104",
+      "focus": [
+        96,
+        20
+      ],
+      "zoom": 3.2,
+      "summary": "Myanmar's everyday tabletop play happens on the street and in teashops, where carrom boards are a common sight and men play checkers with bottle caps. International chess has a national federation and a championship held since 1974, and it has largely replaced sittuyin, the old Burmese chess, which survives through a small group of devoted players. Monopoly, snakes and ladders, checkers and chess are the games many children grow up with, and since the late 2010s a handful of Yangon board game cafes have introduced hobby games such as Catan.",
+      "researchedOn": "2026-12-01",
+      "traditional": [
+        {
+          "rank": 1,
+          "slug": "chess",
+          "name": "Chess",
+          "localName": "စစ်တုရင် (international rules)",
+          "why": "Chess has Myanmar's largest organized game community, with more than 2,000 FIDE-registered players and a national championship held almost every year since 1974, and it is one of the games Myanmar children grow up with.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Geography_of_chess",
+              "title": "Geography of chess",
+              "publisher": "Wikipedia (federation table citing the FIDE ratings database)",
+              "supports": "Lists the Myanmar Chess Federation with 0 grandmasters and 2,354 players, in a table of the number of grandmasters and players registered for each federation in the FIDE database as of January 2024."
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Myanmar_National_Chess_Championship",
+              "title": "Myanmar National Chess Championship",
+              "publisher": "Wikipedia",
+              "supports": "\"With the exception of a hiatus in 1977, the tournament has been held annually since 1974\"; organized by the Myanmar Chess Federation."
+            },
+            {
+              "url": "https://myyangon.com.mm/en/article/space-17-board-game-hub-in-yangon",
+              "title": "SPACE 17 - Board Game Hub in Yangon",
+              "publisher": "MyYangon (14 August 2023)",
+              "supports": "\"မိုနိုပိုလီ၊ မြွေလှေကား၊ ကျားကွက်နဲ့ စစ်တုရင်ဆိုရင် မြန်မာပြည်က ကလေးအတော်များများ ငယ်ငယ်ကတည်းက ရင်းနှီးပြီးသား\" (Monopoly, snakes and ladders, checkers and chess are games many children in Myanmar have known since they were young)."
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Chess_at_the_2013_SEA_Games",
+              "title": "Chess at the 2013 SEA Games",
+              "publisher": "Wikipedia",
+              "supports": "When Myanmar hosted the 2013 SEA Games, the chess program included international, ASEAN and traditional events; Myanmar won 4 gold, 1 silver and 3 bronze medals, including bronze in the men's ASEAN Standard."
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "carrom",
+          "name": "Carrom",
+          "localName": "ကာရမ်",
+          "why": "Carrom boards are a fixture of Myanmar's teashops and bazaars, and a local version, kitty card carrom, is one of the country's best known street games.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.frontiermyanmar.net/en/traditional-myanmar-street-games-explained/",
+              "title": "Traditional Myanmar street games explained",
+              "publisher": "Frontier Myanmar",
+              "supports": "Describes carrom, played with small discs on a polished wooden table, as a common sight in bazaars throughout Southeast Asia and in Myanmar's teashops, and describes kitty card carrom, a version that adds playing cards and numbered pucks and is \"a bit more random and a bit more cutthroat.\""
+            },
+            {
+              "url": "https://www.pressreader.com/uk/tabletop-gaming/20210723/281552293877740",
+              "title": "Around the World in 80 Plays",
+              "publisher": "Tabletop Gaming magazine, via PressReader (23 July 2021)",
+              "supports": "Names Kitty Card Carrom and the ludo-like Shell Throw among popular street games in Myanmar."
+            },
+            {
+              "url": "https://i-discoverasia.com/walks/circular-railway/locations/kyeemindaing-station",
+              "title": "Kyeemindaing Station",
+              "publisher": "i-Discover Asia (Yangon Circular Railway walking guide)",
+              "supports": "\"They're playing Carrom, a locally popular Burmese game.\""
+            },
+            {
+              "url": "https://www.minordiversion.com/tag/carom",
+              "title": "Games People Play in Myanmar",
+              "publisher": "Minor Diversion (travel blog, 9 March 2012)",
+              "supports": "\"While in Inle Lake, our boat driver settled into a game of carom while we ate our lunch on the water.\""
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "slug": "checkers",
+          "name": "Checkers (draughts)",
+          "localName": "ကျား (kya)",
+          "why": "Checkers is played on Yangon's streets with bottle caps for pieces and is one of the games Myanmar children know from a young age.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://holeinthedonut.com/?p=36473",
+              "title": "PHOTO: Afternoon Tea and Checkers in Myanmar",
+              "publisher": "Hole in the Donut (travel blog, 18 March 2016)",
+              "supports": "\"The game of Checkers is a popular pastime throughout Myanmar\"; men around Scott Market in Yangon play on low plastic stools, using bottle caps because most cannot afford proper pieces."
+            },
+            {
+              "url": "https://myyangon.com.mm/en/article/space-17-board-game-hub-in-yangon",
+              "title": "SPACE 17 - Board Game Hub in Yangon",
+              "publisher": "MyYangon (14 August 2023)",
+              "supports": "Names ကျားကွက် (the checkers board game) with Monopoly, snakes and ladders and chess as games many Myanmar children have known since they were young."
+            },
+            {
+              "url": "https://www.minordiversion.com/tag/carom",
+              "title": "Games People Play in Myanmar",
+              "publisher": "Minor Diversion (travel blog, 9 March 2012)",
+              "supports": "\"In the alleys of Yangon's Chinatown we found this group of men playing checkers\", using beer bottle caps as pieces."
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "slug": "snakes-and-ladders",
+          "name": "Snakes and ladders",
+          "localName": "မြွေလှေကား",
+          "why": "Snakes and ladders is a childhood staple in Myanmar and is named in local coverage among the few board games most people already know.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://myyangon.com.mm/en/article/space-17-board-game-hub-in-yangon",
+              "title": "SPACE 17 - Board Game Hub in Yangon",
+              "publisher": "MyYangon (14 August 2023)",
+              "supports": "Names မြွေလှေကား (snakes and ladders) with Monopoly, checkers and chess as games many Myanmar children have known since they were young."
+            },
+            {
+              "url": "https://www.frontiermyanmar.net/en/global-board-game-boom-comes-to-yangon",
+              "title": "Global board game boom comes to Yangon",
+              "publisher": "Frontier Myanmar",
+              "supports": "Reports that many people in Yangon have mainly played chess, checkers, snakes and ladders, Monopoly and perhaps a little Uno before discovering hobby games."
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "slug": "sittuyin",
+          "name": "Sittuyin (Burmese chess)",
+          "localName": "စစ်တုရင်",
+          "why": "Myanmar's own chess is a point of national heritage and was a medal event when Myanmar hosted the 2013 SEA Games, but only a small circle still plays it in tournaments.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Chess_at_the_2013_SEA_Games",
+              "title": "Chess at the 2013 SEA Games",
+              "publisher": "Wikipedia",
+              "supports": "The program included men's \"Traditional\" standard, rapid and blitz events (linked to Sittuyin) and a women's traditional rapid team event; Myanmar's Wynn Zaw Htun won gold in the men's Traditional Rapid and Traditional Blitz, and Myanmar's women won the Traditional Rapid team gold."
+            },
+            {
+              "url": "https://www.khaleejtimes.com/lifestyle/is-it-checkmate-for-sittuyin",
+              "title": "Is it checkmate for Sittuyin?",
+              "publisher": "Khaleej Times (AFP, 4 June 2016)",
+              "supports": "Says \"just under 100 players actively attend tournaments\"; \"Cheap plastic pieces and a rule book, in both Burmese and English, are now on the market\"; a mobile version \"has since been downloaded up to 200,000 times.\""
+            },
+            {
+              "url": "https://www.thestar.com.my/news/regional/2016/05/29/checkmate-purists-fight-to-revive-myanmars-ancient-chess",
+              "title": "Checkmate? Purists fight to revive Myanmar's ancient chess",
+              "publisher": "The Star (AFP, 29 May 2016)",
+              "supports": "\"Sittuyin has retreated into the sporting wilderness\"; quotes Win Aung, vice chairman of the Myanmar Chess Federation, and notes new carved sets cost around $300."
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Sittuyin",
+              "title": "Sittuyin",
+              "publisher": "Wikipedia",
+              "supports": "Says the game is largely overshadowed by international chess but \"remains popular in the northwestern regions.\""
+            }
+          ]
+        }
+      ],
+      "modern": [
+        {
+          "rank": 1,
+          "slug": "monopoly",
+          "name": "Monopoly",
+          "localName": "မိုနိုပိုလီ",
+          "why": "Monopoly is the commercial board game most people in Myanmar already know, named by local coverage as a childhood game and stocked by every Yangon board game cafe.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://myyangon.com.mm/en/article/space-17-board-game-hub-in-yangon",
+              "title": "SPACE 17 - Board Game Hub in Yangon",
+              "publisher": "MyYangon (14 August 2023)",
+              "supports": "\"မိုနိုပိုလီ၊ မြွေလှေကား၊ ကျားကွက်နဲ့ စစ်တုရင်ဆိုရင် မြန်မာပြည်က ကလေးအတော်များများ ငယ်ငယ်ကတည်းက ရင်းနှီးပြီးသား\" (Monopoly, snakes and ladders, checkers and chess are games many children in Myanmar have known since they were young)."
+            },
+            {
+              "url": "https://www.frontiermyanmar.net/en/global-board-game-boom-comes-to-yangon",
+              "title": "Global board game boom comes to Yangon",
+              "publisher": "Frontier Myanmar",
+              "supports": "Reports that many people in Yangon have mainly played chess, checkers, snakes and ladders, Monopoly and perhaps a little Uno."
+            },
+            {
+              "url": "https://coconuts.co/?p=941344",
+              "title": "Yangon's best themed cafés: Vintage vibes, board games, LGBT-centric, and more",
+              "publisher": "Coconuts Yangon (22 August 2018)",
+              "supports": "House Rules Board Game Café stocks games \"From classics such as Monopoly, Uno, and Jenga to popular themed games like Battleship.\""
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "uno",
+          "name": "UNO",
+          "localName": "UNO",
+          "why": "UNO is the commercial card game that Yangon coverage names alongside Monopoly as what most people know before hobby games.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://www.frontiermyanmar.net/en/global-board-game-boom-comes-to-yangon",
+              "title": "Global board game boom comes to Yangon",
+              "publisher": "Frontier Myanmar",
+              "supports": "Reports that many people in Yangon have mainly played chess, checkers, snakes and ladders, Monopoly and perhaps a little Uno."
+            },
+            {
+              "url": "https://coconuts.co/?p=941344",
+              "title": "Yangon's best themed cafés: Vintage vibes, board games, LGBT-centric, and more",
+              "publisher": "Coconuts Yangon (22 August 2018)",
+              "supports": "Lists Uno among the classics at House Rules Board Game Café: \"From classics such as Monopoly, Uno, and Jenga.\""
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "slug": "catan",
+          "name": "Catan",
+          "localName": "Catan",
+          "why": "Catan is the hobby game that started Yangon's board game cafe scene, the most popular game at its first cafe, and the subject of a national tournament in 2019.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://www.frontiermyanmar.net/en/global-board-game-boom-comes-to-yangon",
+              "title": "Global board game boom comes to Yangon",
+              "publisher": "Frontier Myanmar",
+              "supports": "Reports that the founder of House Rules, Yangon's first board game cafe, got hooked on Catan while studying in the United States, and that Settlers of Catan is the cafe's most popular game."
+            },
+            {
+              "url": "https://www.myanmore.com/2020/02/a-guide-to-board-game-cafes/",
+              "title": "A Guide to Board Game Cafes",
+              "publisher": "Myanmore (23 February 2020)",
+              "supports": "\"The most popular games at the cafe are Exploding Kittens, Catan and The Resistance\" (House Rules); Space 17 hosted a \"Myanmar Catan Tournament 2019.\""
+            },
+            {
+              "url": "https://bananaevents.wordpress.com/2020/06/05/board-game-cafes-in-yangon/",
+              "title": "Board Game Cafes in Yangon",
+              "publisher": "Banana Events (blog, 5 June 2020)",
+              "supports": "At House Rules, \"most popular games are Secret Hitler, Exploding Kittens, Catan, Splendor, The Resistance, Game of Thrones and Battleship.\""
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "slug": "exploding-kittens",
+          "name": "Exploding Kittens",
+          "localName": "Exploding Kittens",
+          "why": "Named first among the most popular games at House Rules, Yangon's first board game cafe, in two separate 2020 guides.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://www.myanmore.com/2020/02/a-guide-to-board-game-cafes/",
+              "title": "A Guide to Board Game Cafes",
+              "publisher": "Myanmore (23 February 2020)",
+              "supports": "\"The most popular games at the cafe are Exploding Kittens, Catan and The Resistance.\""
+            },
+            {
+              "url": "https://bananaevents.wordpress.com/2020/06/05/board-game-cafes-in-yangon/",
+              "title": "Board Game Cafes in Yangon",
+              "publisher": "Banana Events (blog, 5 June 2020)",
+              "supports": "Lists Exploding Kittens among the most popular games at House Rules Board Game Café."
+            }
+          ]
+        }
+      ]
+    },
+    {
       "iso2": "MX",
       "slug": "mexico",
       "name": "Mexico",
@@ -6682,6 +7092,191 @@
       ]
     },
     {
+      "iso2": "SD",
+      "slug": "sudan",
+      "name": "Sudan",
+      "numericId": "729",
+      "focus": [
+        30,
+        15
+      ],
+      "zoom": 2.8,
+      "summary": "In northern Sudan, game life follows the wider Arab world: dominoes, which Sudanese call domanah, and card games are the mainstays, and Sudanese communities abroad keep gathering most nights to play them. Sudan has its own rummy-style card game, hareeg (also called concan 14), plus a fishing game, shlla'at, and a chess federation that has sent teams to the Chess Olympiad since 1986. Published box games are a small niche; a Khartoum magazine wrote in 2018 that card games such as UNO were more popular than board games.",
+      "researchedOn": "2026-12-01",
+      "traditional": [
+        {
+          "rank": 1,
+          "slug": "dominoes",
+          "name": "Dominoes",
+          "localName": "الدومنة (domanah)",
+          "why": "Dominoes is the game most often named in accounts of Sudanese social life, at home in the north and in Sudanese clubs and cafes abroad.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://sk.sagepub.com/ency/edvol/embed/play/chpt/sudan",
+              "title": "Sudan",
+              "publisher": "Encyclopedia of Play in Today's Society, SAGE (ed. Rodney P. Carlisle, 2009)",
+              "supports": "\"In the north of the country, many of the games that are played are closely linked to those in Egypt and the Arab world. This has included playing Backgammon and card games, as well as Dominoes.\""
+            },
+            {
+              "url": "https://www.pagat.com/national/sudan.html",
+              "title": "National and regional card games: Sudan",
+              "publisher": "Pagat (updated 31 December 2022)",
+              "supports": "Lists a domino game for Sudan, \"played as described on the Partnership Dominoes page.\""
+            },
+            {
+              "url": "https://origin-weekendamerica.publicradio.org/standard/display/slideshow.php%3Fftrv_id=60339&slide=2.html",
+              "title": "Weekend America Photo Gallery: From Sudan to Omaha",
+              "publisher": "Weekend America, American Public Media (about 2008)",
+              "supports": "\"Any night of the week, 50 to 60 Sudanese men gather at the Sudanese Center of Omaha to play dominoes and cards.\""
+            },
+            {
+              "url": "https://www.elwatannews.com/news/details/3619786",
+              "title": "مقاهى «حارة الصوفى» بوسط البلد ترفع شعار الوحدة العربية",
+              "publisher": "El Watan News (Egypt)",
+              "supports": "A downtown Cairo cafe owner says his Sudanese customers prefer ludo and dominoes most, and that he stopped offering both because Sudanese players are so competitive that games led to quarrels."
+            },
+            {
+              "url": "https://apps.apple.com/my/app/domanah/id1632188479",
+              "title": "Domanah",
+              "publisher": "Apple App Store (developer description)",
+              "supports": "Subtitle \"The best Sudanese Dominoes app\"; the developer calls it \"the first Sudanese Dominoes game.\""
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "hareeg",
+          "name": "Hareeg (concan 14)",
+          "localName": "حريق",
+          "why": "Sudan's own rummy-style elimination game, played with two decks and 14 cards each, is the card game most often described as Sudanese.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://www.pagat.com/national/sudan.html",
+              "title": "National and regional card games: Sudan",
+              "publisher": "Pagat (updated 31 December 2022)",
+              "supports": "Describes \"fourteen\" as \"a rummy game for 2-5 players with 14 cards dealt to each player from a double deck of 104 cards\", and says Herik (meaning burning) is a Sudanese game similar to 14 with a few differences."
+            },
+            {
+              "url": "https://repository.sustech.edu/handle/123456789/15450",
+              "title": "Repository record on a Hareeg card game (full title not retrieved)",
+              "publisher": "Sudan University of Science and Technology repository",
+              "supports": "\"We developed a Sudanese traditional card game called (Hareeg) using Unity3D Game Engine.\""
+            },
+            {
+              "url": "https://apps.apple.com/us/app/hareeg-14/id1590211710?l=en",
+              "title": "Hareeg 14",
+              "publisher": "Apple App Store (developer description)",
+              "supports": "Subtitle \"The Best Sudanese Cards Game\"; the developer claims \"OVER A MILLION players\" and offers a \"Fourteen (14)\" mode."
+            },
+            {
+              "url": "https://gamebrain.co/game/7areeg-concan-14-online-rummy",
+              "title": "7areeg Concan 14 Online Rummy",
+              "publisher": "GameBrain",
+              "supports": "\"7areeg Concan 14 Online Rummy is a digital adaptation of the traditional Sudanese card game Concan 14.\""
+            },
+            {
+              "url": "https://500wordsmag.com/education/doma-a-card-game-testing-your-knowledge-of-sudan/",
+              "title": "DOMA: A Card Game Testing Your Knowledge of Sudan",
+              "publisher": "500 Words Magazine (Khartoum, 2018)",
+              "supports": "Says that in Sudan \"card games such as UNO, Blackjack, Solitaire, Kalooki (or Conan) are more popular than board games.\""
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "slug": "chess",
+          "name": "Chess",
+          "localName": "شطرنج",
+          "why": "Chess has Sudan's best documented organized play: a national federation with more than 1,600 FIDE-registered players, Olympiad teams since 1986, and the 2023 Arab Chess Championship held in Khartoum.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Geography_of_chess",
+              "title": "Geography of chess",
+              "publisher": "Wikipedia (federation table citing the FIDE ratings database)",
+              "supports": "Lists the Sudan Chess Federation with 0 grandmasters and 1,664 players, in a table of players registered for each federation in the FIDE database as of January 2024."
+            },
+            {
+              "url": "https://www.olimpbase.org/teams/sud_tea.html",
+              "title": "Sudan team record, Chess Olympiads",
+              "publisher": "OlimpBase",
+              "supports": "Sudan's Olympiad participation is listed as \"1986-1990, 1994, 2002, 2006, 2012-2026\" (the 2002 entry is marked as did not start)."
+            },
+            {
+              "url": "https://www.fide.com/?p=5498",
+              "title": "FIDE delegation visits Sudan",
+              "publisher": "FIDE (6 March 2023)",
+              "supports": "\"The Arab Chess Championship brought almost 70 players from 19 countries to Sudan\"; the Ministry of Education showed interest in introducing chess in education."
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "slug": "ludo",
+          "name": "Ludo",
+          "localName": "ليدو",
+          "why": "Ludo is named, with dominoes, as the favorite game of Sudanese cafe-goers in Cairo, and Sudanese pilgrims playing it made regional news in 2017.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://www.elwatannews.com/news/details/3619786",
+              "title": "مقاهى «حارة الصوفى» بوسط البلد ترفع شعار الوحدة العربية",
+              "publisher": "El Watan News (Egypt)",
+              "supports": "A downtown Cairo cafe owner says his Sudanese customers prefer ludo and dominoes most, and that he stopped offering both because games led to quarrels."
+            },
+            {
+              "url": "https://slaati.com/2017/06/27/p810588.html",
+              "title": "صورة لـ«سودانيون» يلعبون «الليدو» بساحات المسجد النبوي تثير غضب النشطاء",
+              "publisher": "Slaati (27 June 2017)",
+              "supports": "\"تداول نشطاء بمواقع التواصل الاجتماعي صورة لمجموعة من المعتمرين السودانيين يلعبون لعبة الليدو\" (activists shared a photo of a group of Sudanese pilgrims playing ludo in a courtyard of the Prophet's Mosque)."
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "slug": "shllaat",
+          "name": "Shlla'at",
+          "localName": "شَلَّعَت",
+          "why": "A fishing card game that may have started in Sudan and was very popular there in the early 2000s.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://www.pagat.com/fishing/shllaat.html",
+              "title": "Shlla'at",
+              "publisher": "Pagat",
+              "supports": "\"This game may well have originated in Sudan, and was very popular there in early years of the 21st century.\" The page is based on information from Ali Hassan."
+            },
+            {
+              "url": "https://www.pagat.com/national/sudan.html",
+              "title": "National and regional card games: Sudan",
+              "publisher": "Pagat (updated 31 December 2022)",
+              "supports": "Lists Shlla'at as \"an unusual fishing game in which a player who makes a capture draws a new card from the deck and takes another turn.\""
+            }
+          ]
+        }
+      ],
+      "modern": [
+        {
+          "rank": 1,
+          "slug": "uno",
+          "name": "UNO",
+          "localName": "أونو",
+          "why": "A Khartoum culture magazine named UNO first among the card games it said were more popular in Sudan than board games.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://500wordsmag.com/education/doma-a-card-game-testing-your-knowledge-of-sudan/",
+              "title": "DOMA: A Card Game Testing Your Knowledge of Sudan",
+              "publisher": "500 Words Magazine (Khartoum, 2018)",
+              "supports": "Says that in Sudan \"card games such as UNO, Blackjack, Solitaire, Kalooki (or Conan) are more popular than board games.\""
+            }
+          ]
+        }
+      ]
+    },
+    {
       "iso2": "TH",
       "slug": "thailand",
       "name": "Thailand",
@@ -7234,6 +7829,203 @@
               "title": "Büyüklere oyunlar",
               "publisher": "Hürriyet (21 November 1999)",
               "supports": "In a piece on the Turkish box game market: Scrabble \"Kutu oyunları arasında farklı bir ünü var\" and \"O kadar popüler ki turnuvaları bile düzenleniyor\" (the tournament line is general, not specific to Turkey)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "iso2": "TZ",
+      "slug": "tanzania",
+      "name": "Tanzania",
+      "numericId": "834",
+      "focus": [
+        35,
+        -6.3
+      ],
+      "zoom": 3.2,
+      "summary": "Tanzania plays its own draughts, drafti, with a flying king and a national federation, and organizers in Arusha claim most of the city plays it. It is also the heartland of bao la kiswahili, the Swahili mancala that President Nyerere loved and the National Sports Council is working to revive, and both games turn up side by side at community sports days. Chess is growing fast in Dar es Salaam schools, while modern games have only a thin trail: a small Scrabble association and Monopoly sets in the shops.",
+      "researchedOn": "2026-12-01",
+      "traditional": [
+        {
+          "rank": 1,
+          "slug": "checkers",
+          "name": "Tanzanian draughts (drafti)",
+          "localName": "Drafti / draft",
+          "why": "Drafti, Tanzania's own draughts variant, is played informally across the country, has a national federation and regional associations, and is a standard event at community sports bonanzas.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Tanzanian_draughts",
+              "title": "Tanzanian draughts",
+              "publisher": "Wikipedia",
+              "supports": "A variant of draughts \"played in Tanzania\", known in Swahili as Drafti; the Tanzania Draughts Federation (TDF) \"regulates standard rules and competitions.\""
+            },
+            {
+              "url": "https://hakipensheni.blogspot.com/2020/07/tanzania-arusha-plans-to-introduce.html",
+              "title": "Arusha plans to introduce draughts leagues, checkers festivals",
+              "publisher": "HakiPensheni blog (repost of a Tanzanian news report by Yasinta Amos)",
+              "supports": "2 July 2020: the newly registered Arusha Regional Draft Association (Chama Cha Drafti Mkoa wa Arusha) plans a festival and leagues. Organizers claim \"more than 80 percent of Arusha residents have been playing it with abandon\", and interim chairman Benedict Mlawa says \"checkers board games are played practically everywhere in the country.\""
+            },
+            {
+              "url": "https://www.africa-press.net/tanzania/?p=11413",
+              "title": "Arusha plans to introduce drought leagues, checkers festivals",
+              "publisher": "AfricaPress Tanzania",
+              "supports": "The same 2020 report, found in search (the page returned 403 when fetched); its excerpt repeats that more than 80 percent of Arusha residents play draughts."
+            },
+            {
+              "url": "https://habarileo.co.tz/ngajilo-bonanza-2025-yazinduliwa-mjini-iringa/",
+              "title": "Ngajilo Bonanza 2025 yazinduliwa mjini Iringa",
+              "publisher": "HabariLeo",
+              "supports": "27 December 2025: the Iringa bonanza of \"michezo zaidi ya 20 tofauti\" includes \"mpira wa miguu, rede, bao, draft, riadha, masumbwi\"."
+            },
+            {
+              "url": "https://dailynews.co.tz/elimu-yetu-bonanza-nurtures-sports-talent/",
+              "title": "Elimu Yetu Bonanza nurtures sports talent",
+              "publisher": "Daily News (Tanzania)",
+              "supports": "17 September 2026: \"MORE than 400 children\" took part in the Arusha bonanza, whose events included \"chess, tug-of-war, sprinting, Bao, draft, chicken pursuing, card games\"."
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "bao",
+          "name": "Bao la kiswahili (mancala)",
+          "localName": "Bao; Bao la kiswahili",
+          "why": "Tanzania is the heartland of bao, the Swahili four-row mancala: bao masters are honored, bao societies have run tournaments since 1966, and the National Sports Council promotes it as a national heritage game.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://dailynews.co.tz/nation-revives-mwalimus-loved-bao/",
+              "title": "Nation revives Mwalimu's loved Bao",
+              "publisher": "Daily News (Tanzania)",
+              "supports": "9 December 2024: the National Sports Council is promoting Bao, \"a popular board game that has been cherished for generations\", which \"has found a renewed place in the national spotlight\"; its executive secretary says Nyerere \"was a strong proponent of this game\"."
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Bao_(game)",
+              "title": "Bao (game)",
+              "publisher": "Wikipedia",
+              "supports": "\"It is most popular among the Swahili people of Tanzania and Kenya\"; \"In Tanzania, and especially Zanzibar, a 'bao master' ... is held in high respect\"; official tournaments are held in Tanzania and Zanzibar, and both have bao societies, \"such as the Chama cha Bao founded in 1966.\" The main version, Bao la kiswahili, is \"the most complex and most appreciated\"."
+            },
+            {
+              "url": "https://dailynews.co.tz/elimu-yetu-bonanza-nurtures-sports-talent/",
+              "title": "Elimu Yetu Bonanza nurtures sports talent",
+              "publisher": "Daily News (Tanzania)",
+              "supports": "17 September 2026: \"For the first time, the bonanza also featured Bao, a traditional board game commonly associated with elders.\""
+            },
+            {
+              "url": "https://carolanande.blogspot.com/2021/06/revamping-indigenous-tanzanian-games.html",
+              "title": "Revamping indigenous Tanzanian games",
+              "publisher": "Caroline Uliwa, blog repost of a Tanzanian newspaper article",
+              "supports": "June 2021: the indigenous sports association Chamijata has written rules for eight indigenous sports, including Swahili Bao, to meet international standards; \"The late president Nyerere was an avid player of the Swahili Bao.\""
+            },
+            {
+              "url": "https://africa.com/tanzania-women-play-mancala-board-game-to-strengthen-ties",
+              "title": "Tanzania women play mancala board game to strengthen ties",
+              "publisher": "Africa.com (from a DW report)",
+              "supports": "20 January 2025: bao, \"traditionally played by men\", is drawing growing numbers of Tanzanian women."
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "slug": "chess",
+          "name": "Chess",
+          "localName": "Chess",
+          "why": "Chess has the most active organized play of any tabletop game in Tanzania, with annual national championships and a federation push into schools, though it is still concentrated in Dar es Salaam and other cities.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://dailynews.co.tz/louis-shah-crowned-2025-national-chess-champions/",
+              "title": "Louis, Shah crowned 2025 national chess champions",
+              "publisher": "Daily News (Tanzania)",
+              "supports": "10 July 2025: the Tanzania Chess Association's secretary-general says chess has grown steadily but remains concentrated mainly in urban areas, particularly Dar es Salaam: \"We want to see chess thriving in every corner of Tanzania.\""
+            },
+            {
+              "url": "https://dailynews.co.tz/taca-to-expand-chess-drive-in-shools/",
+              "title": "TACA to expand chess drive in shools",
+              "publisher": "Daily News (Tanzania)",
+              "supports": "20 July 2026: TACA will give chessboards to five schools in every region; organized chess has gained momentum in Dar es Salaam, Mbeya and Arusha; an Arusha open drew more than 150 players, the most for a single chess event in the city."
+            },
+            {
+              "url": "https://dailynews.co.tz/chess-set-to-make-debut-at-african-chipkizi-cup-2026/",
+              "title": "Chess set to make debut at African Chipkizi Cup 2026",
+              "publisher": "Daily News (Tanzania)",
+              "supports": "22 September 2026: \"OVER 200 chess players have been registered\" for the youth event in Arusha; an organizer calls chess \"among the fastest-growing sports in Tanzania and abroad.\""
+            },
+            {
+              "url": "https://www.thecitizen.co.tz/tanzania/sports/poland-embassy-hosts-chess-tournament-as-tanzania-s-interest-in-the-game-grows-5351680",
+              "title": "Poland Embassy hosts Chess tournament as Tanzania's interest in the game grows",
+              "publisher": "The Citizen (Tanzania)",
+              "supports": "9 February 2026: a two-day embassy tournament drew players \"from different places in Tanzania\"; the ambassador said \"I didn't know that there was so much interest in chess here\"."
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "slug": "albastini",
+          "name": "Albastini",
+          "localName": "Albastini",
+          "why": "Albastini, a point-trick game with a 36-card deck and Swahili card names, is the one card game documented as Tanzanian.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://pagat.com/aceten/albastini.html",
+              "title": "Albastini",
+              "publisher": "Pagat.com (John McLeod)",
+              "supports": "A card game \"played in Tanzania, East Africa\", probably descended from the Portuguese game Bisca, with Kiswahili terms such as Dume (Ace), Jike (Seven), Mzungu (King) and kula for winning a trick; rules explained by a Tanzanian contributor, Augustino Mponzi."
+            },
+            {
+              "url": "https://catsatcards.com/By_Locale/Tanzania.html",
+              "title": "Card Games in Tanzania (United Republic of Tanzania)",
+              "publisher": "Cats at Cards",
+              "supports": "Lists Albastini as Tanzania's \"Most Popular Card Game\", with no source given."
+            }
+          ]
+        }
+      ],
+      "modern": [
+        {
+          "rank": 1,
+          "slug": "scrabble",
+          "name": "Scrabble",
+          "localName": "Scrabble",
+          "why": "Scrabble is the only modern game with organized play in Tanzania: a national association that has hosted the East, Central and Southern Africa championship and a list of WESPA-rated players.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://wespa.org/news/ecasa2017.shtml",
+              "title": "East, Central and Southern Africa Scrabble Championship 2017",
+              "publisher": "World English Scrabble Players Association (WESPA)",
+              "supports": "Per search result excerpts (the page returned 404 when fetched): the regional championship was conceived in 2002 and \"Tanzania offered to host the inaugural tournament\" at a Dar es Salaam hotel; the Tanzania Scrabble association (TASPA) hosted again in 2008 and welcomed the 2017 edition."
+            },
+            {
+              "url": "https://wespa.org/aardvark/html/rankings/TZA.html",
+              "title": "WESPA ratings: Tanzania",
+              "publisher": "World English Scrabble Players Association (WESPA)",
+              "supports": "Per search result excerpts (404 when fetched): lists rated Tanzanian players led by Isaac Lango (1668) and Mushtak Esmail (1354), last games April 2023, most recent event the 17th East, Central and Southern Africa championship."
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "monopoly",
+          "name": "Monopoly",
+          "localName": "Monopoly / Monopoli",
+          "why": "Monopoly sets are sold across Tanzania, and a Dar es Salaam publisher once made a bilingual Tanzanian property game in its image, but there is no direct evidence of how many people play.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://worldofmonopoly.com/albert/tanzania_uk.htm",
+              "title": "Tanzania",
+              "publisher": "World of Monopoly (Albert Veldhuis collector catalogue)",
+              "supports": "Records one Tanzanian version, Safari Tanzania, published by Moraf Ltd in Dar es Salaam in 1988, bilingual in Swahili and English: \"a game of adventure, enterprise, planning and luck in a Tanzanian setting\"."
+            },
+            {
+              "url": "https://jiji.co.tz/36-monopoly-games",
+              "title": "Monopoly games (classified listings)",
+              "publisher": "Jiji Tanzania",
+              "supports": "Found in search (the page returned 403 when fetched): a classifieds category for Monopoly games in Tanzania, with listings alongside Scrabble Junior and UNO Family; shows availability only."
             }
           ]
         }
@@ -8042,6 +8834,12 @@
       "href": "/articles/how-to-play-a-math/",
       "linkLabel": "How to play A-Math"
     },
+    "albastini": {
+      "slug": "albastini",
+      "name": "Albastini",
+      "href": "/articles/how-to-play-albastini/",
+      "linkLabel": "How to play Albastini"
+    },
     "ayo": {
       "slug": "ayo",
       "name": "Ayo",
@@ -8366,6 +9164,12 @@
       "href": "/articles/how-to-play-halli-galli/",
       "linkLabel": "How to play Halli Galli"
     },
+    "hareeg": {
+      "slug": "hareeg",
+      "name": "Hareeg",
+      "href": "/articles/how-to-play-hareeg/",
+      "linkLabel": "How to play Hareeg"
+    },
     "hokm": {
       "slug": "hokm",
       "name": "Hokm",
@@ -8449,6 +9253,12 @@
       "name": "Makruk",
       "href": "/articles/how-to-play-makruk/",
       "linkLabel": "How to play Makruk"
+    },
+    "mangola": {
+      "slug": "mangola",
+      "name": "Mangola",
+      "href": "/articles/how-to-play-mangola/",
+      "linkLabel": "How to play Mangola"
     },
     "maraton": {
       "slug": "maraton",
@@ -8618,11 +9428,23 @@
       "href": "/articles/how-to-play-shelem/",
       "linkLabel": "How to play Shelem"
     },
+    "shllaat": {
+      "slug": "shllaat",
+      "name": "Shlla'at",
+      "href": "/articles/how-to-play-shllaat/",
+      "linkLabel": "How to play Shlla'at"
+    },
     "shogi": {
       "slug": "shogi",
       "name": "Shogi",
       "href": "/articles/how-to-play-shogi/",
       "linkLabel": "How to play Shogi"
+    },
+    "sittuyin": {
+      "slug": "sittuyin",
+      "name": "Sittuyin",
+      "href": "/articles/how-to-play-sittuyin/",
+      "linkLabel": "How to play Sittuyin"
     },
     "skat": {
       "slug": "skat",

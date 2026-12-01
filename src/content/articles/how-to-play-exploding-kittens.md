@@ -118,7 +118,7 @@ The publisher also makes many other editions and expansions, each with its own r
 
 ## Where the world plays it
 
-Exploding Kittens has spread to tables around the world, and in [Vietnam](/world/vietnam/) it is known by its own local names, including Mèo Nổ. It turns up as a pick for Tết get-togethers with friends and classmates. See what else Vietnam plays, and explore the rest of the world, on [The Game Atlas](/world/).
+Exploding Kittens has spread to tables around the world, and in [Vietnam](/world/vietnam/) it is known by its own local names, including Mèo Nổ. It turns up as a pick for Tết get-togethers with friends and classmates, and it ranks among the modern games in [Myanmar](/world/myanmar/) too. See what else Vietnam plays, and explore the rest of the world, on [The Game Atlas](/world/).
 
 ## Sources
 

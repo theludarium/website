@@ -91,7 +91,7 @@ The exact handling of the nyumba varies a little between written sources. If you
 
 ## Where the world plays it
 
-Bao ranks among the traditional games on The Game Atlas in [Kenya](/world/kenya/), where it is strongest on the coast. The Smithsonian Folklife Festival notes that carved bao boards remain part of daily life in Old Lamu. See how it ranks next to every other game on [The Game Atlas](/world/).
+Bao ranks among the traditional games on The Game Atlas in [Kenya](/world/kenya/), where it is strongest on the coast, and in [Tanzania](/world/tanzania/), where the bao association Chama cha Bao has organized play since 1966. The Smithsonian Folklife Festival notes that carved bao boards remain part of daily life in Old Lamu. See how it ranks next to every other game on [The Game Atlas](/world/).
 
 If you like games of pure calculation, try [how to play Go](/articles/how-to-play-go/) next.
 

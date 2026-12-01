@@ -11,6 +11,10 @@
     "href": "/articles/how-to-play-a-math/",
     "label": "How to play A-Math"
   },
+  "albastini": {
+    "href": "/articles/how-to-play-albastini/",
+    "label": "How to play Albastini"
+  },
   "ayo": {
     "href": "/articles/how-to-play-ayo/",
     "label": "How to play Ayo"
@@ -239,6 +243,10 @@
     "href": "/articles/how-to-play-halli-galli/",
     "label": "How to play Halli Galli"
   },
+  "hareeg": {
+    "href": "/articles/how-to-play-hareeg/",
+    "label": "How to play Hareeg"
+  },
   "hokm": {
     "href": "/articles/how-to-play-hokm/",
     "label": "How to play Hokm"
@@ -296,6 +304,10 @@
   "makruk": {
     "href": "/articles/how-to-play-makruk/",
     "label": "How to play Makruk"
+  },
+  "mangola": {
+    "href": "/articles/how-to-play-mangola/",
+    "label": "How to play Mangola"
   },
   "maraton": {
     "href": "/articles/how-to-play-maraton/",
@@ -413,9 +425,17 @@
     "href": "/articles/how-to-play-shelem/",
     "label": "How to play Shelem"
   },
+  "shllaat": {
+    "href": "/articles/how-to-play-shllaat/",
+    "label": "How to play Shlla'at"
+  },
   "shogi": {
     "href": "/articles/how-to-play-shogi/",
     "label": "How to play Shogi"
+  },
+  "sittuyin": {
+    "href": "/articles/how-to-play-sittuyin/",
+    "label": "How to play Sittuyin"
   },
   "skat": {
     "href": "/articles/how-to-play-skat/",

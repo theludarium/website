@@ -5,6 +5,7 @@ Live since 2026-11-30. Three research passes done (the third on 2026-12-01, for 
 | Country | Traditional | Modern | High | Medium | Low |
 | --- | --- | --- | --- | --- | --- |
 | Indonesia | 5 | 5 | 1 | 3 | 6 |
+| Myanmar | 5 | 4 | 0 | 3 | 6 |
 | Thailand | 5 | 5 | 1 | 3 | 6 |
 | Australia | 5 | 5 | 2 | 4 | 4 |
 | Bangladesh | 5 | 5 | 1 | 5 | 4 |
@@ -13,6 +14,7 @@ Live since 2026-11-30. Three research passes done (the third on 2026-12-01, for 
 | Iran | 5 | 5 | 0 | 6 | 4 |
 | Philippines | 5 | 5 | 1 | 5 | 4 |
 | South Africa | 5 | 5 | 1 | 5 | 4 |
+| Sudan | 5 | 1 | 0 | 2 | 4 |
 | Turkey | 5 | 5 | 1 | 5 | 4 |
 | Vietnam | 5 | 5 | 0 | 6 | 4 |
 | Canada | 5 | 5 | 0 | 7 | 3 |
@@ -20,7 +22,9 @@ Live since 2026-11-30. Three research passes done (the third on 2026-12-01, for 
 | Mexico | 5 | 5 | 1 | 6 | 3 |
 | Nigeria | 5 | 5 | 1 | 6 | 3 |
 | Pakistan | 5 | 5 | 2 | 5 | 3 |
+| Tanzania | 4 | 2 | 0 | 3 | 3 |
 | Brazil | 5 | 5 | 0 | 8 | 2 |
+| DR Congo | 3 | 1 | 1 | 1 | 2 |
 | Germany | 5 | 5 | 5 | 3 | 2 |
 | India | 5 | 5 | 3 | 5 | 2 |
 | Russia | 5 | 5 | 4 | 4 | 2 |
@@ -37,7 +41,7 @@ Live since 2026-11-30. Three research passes done (the third on 2026-12-01, for 
 
 ## Short lists
 
-- Kenya modern: 4. Ethiopia modern: none. No source showed wider play; the pages say so.
+- Kenya modern: 4. Ethiopia modern: none. DR Congo: 3 traditional, 1 modern. Tanzania: 4 and 2. Myanmar modern: 4. Sudan modern: 1. No source showed wider play; the pages say so.
 
 ## Rules settled
 
@@ -48,4 +52,4 @@ Live since 2026-11-30. Three research passes done (the third on 2026-12-01, for 
 ## Next
 
 - Third research pass on the countries at the top of the table.
-- Next wave of countries: DR Congo, Tanzania, Myanmar, Sudan first (they were swapped out of the first 30).
+- Wave 2 (DR Congo, Tanzania, Myanmar, Sudan) added 2026-12-01 with short lists where sources ran out. Next candidates: Argentina, Netherlands, Ukraine, Saudi Arabia, Malaysia, Peru.

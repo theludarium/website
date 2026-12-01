@@ -71,7 +71,7 @@ The game began in India, where it was known as Moksha Patam. It carried a moral 
 
 ## Where the world plays it
 
-Snakes and Ladders ranks among the most-played games on The Game Atlas in the [United Kingdom](/world/united-kingdom/) and [Nigeria](/world/nigeria/). See where it falls next to every other game on [The Game Atlas](/world/).
+Snakes and Ladders ranks among the most-played games on The Game Atlas in the [United Kingdom](/world/united-kingdom/), [Nigeria](/world/nigeria/), and [Myanmar](/world/myanmar/). See where it falls next to every other game on [The Game Atlas](/world/).
 
 ## Sources
 

@@ -1,0 +1,281 @@
+{
+  "iso2": "MM",
+  "country": "Myanmar",
+  "researchedOn": "2026-12-01",
+  "summary": "Myanmar's everyday tabletop play happens on the street and in teashops, where carrom boards are a common sight and men play checkers with bottle caps. International chess has a national federation and a championship held since 1974, and it has largely replaced sittuyin, the old Burmese chess, which survives through a small group of devoted players. Monopoly, snakes and ladders, checkers and chess are the games many children grow up with, and since the late 2010s a handful of Yangon board game cafes have introduced hobby games such as Catan.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Chess",
+      "localName": "စစ်တုရင် (international rules)",
+      "slug": "chess",
+      "kind": "board",
+      "why": "Chess has Myanmar's largest organized game community, with more than 2,000 FIDE-registered players and a national championship held almost every year since 1974, and it is one of the games Myanmar children grow up with.",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Geography_of_chess",
+          "title": "Geography of chess",
+          "publisher": "Wikipedia (federation table citing the FIDE ratings database)",
+          "supports": "Lists the Myanmar Chess Federation with 0 grandmasters and 2,354 players, in a table of the number of grandmasters and players registered for each federation in the FIDE database as of January 2024."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Myanmar_National_Chess_Championship",
+          "title": "Myanmar National Chess Championship",
+          "publisher": "Wikipedia",
+          "supports": "\"With the exception of a hiatus in 1977, the tournament has been held annually since 1974\"; organized by the Myanmar Chess Federation."
+        },
+        {
+          "url": "https://myyangon.com.mm/en/article/space-17-board-game-hub-in-yangon",
+          "title": "SPACE 17 - Board Game Hub in Yangon",
+          "publisher": "MyYangon (14 August 2023)",
+          "supports": "\"မိုနိုပိုလီ၊ မြွေလှေကား၊ ကျားကွက်နဲ့ စစ်တုရင်ဆိုရင် မြန်မာပြည်က ကလေးအတော်များများ ငယ်ငယ်ကတည်းက ရင်းနှီးပြီးသား\" (Monopoly, snakes and ladders, checkers and chess are games many children in Myanmar have known since they were young)."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Chess_at_the_2013_SEA_Games",
+          "title": "Chess at the 2013 SEA Games",
+          "publisher": "Wikipedia",
+          "supports": "When Myanmar hosted the 2013 SEA Games, the chess program included international, ASEAN and traditional events; Myanmar won 4 gold, 1 silver and 3 bronze medals, including bronze in the men's ASEAN Standard."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "In Burmese the word စစ်တုရင် covers both international chess and sittuyin; the MyYangon passage does not say which it means, so it is cited here only as support. The FIDE count measures rated players, not casual players."
+    },
+    {
+      "rank": 2,
+      "name": "Carrom",
+      "localName": "ကာရမ်",
+      "slug": "carrom",
+      "kind": "dexterity",
+      "why": "Carrom boards are a fixture of Myanmar's teashops and bazaars, and a local version, kitty card carrom, is one of the country's best known street games.",
+      "evidence": [
+        {
+          "url": "https://www.frontiermyanmar.net/en/traditional-myanmar-street-games-explained/",
+          "title": "Traditional Myanmar street games explained",
+          "publisher": "Frontier Myanmar",
+          "supports": "Describes carrom, played with small discs on a polished wooden table, as a common sight in bazaars throughout Southeast Asia and in Myanmar's teashops, and describes kitty card carrom, a version that adds playing cards and numbered pucks and is \"a bit more random and a bit more cutthroat.\""
+        },
+        {
+          "url": "https://www.pressreader.com/uk/tabletop-gaming/20210723/281552293877740",
+          "title": "Around the World in 80 Plays",
+          "publisher": "Tabletop Gaming magazine, via PressReader (23 July 2021)",
+          "supports": "Names Kitty Card Carrom and the ludo-like Shell Throw among popular street games in Myanmar."
+        },
+        {
+          "url": "https://i-discoverasia.com/walks/circular-railway/locations/kyeemindaing-station",
+          "title": "Kyeemindaing Station",
+          "publisher": "i-Discover Asia (Yangon Circular Railway walking guide)",
+          "supports": "\"They're playing Carrom, a locally popular Burmese game.\""
+        },
+        {
+          "url": "https://www.minordiversion.com/tag/carom",
+          "title": "Games People Play in Myanmar",
+          "publisher": "Minor Diversion (travel blog, 9 March 2012)",
+          "supports": "\"While in Inle Lake, our boat driver settled into a game of carom while we ate our lunch on the water.\""
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Frontier Myanmar and PressReader refuse automated readers, so their wording here is taken from search excerpts and closely paraphrased; the Frontier article's date was not confirmed. No Myanmar carrom federation or tournament data was found."
+    },
+    {
+      "rank": 3,
+      "name": "Checkers (draughts)",
+      "localName": "ကျား (kya)",
+      "slug": "checkers",
+      "kind": "board",
+      "why": "Checkers is played on Yangon's streets with bottle caps for pieces and is one of the games Myanmar children know from a young age.",
+      "evidence": [
+        {
+          "url": "https://holeinthedonut.com/?p=36473",
+          "title": "PHOTO: Afternoon Tea and Checkers in Myanmar",
+          "publisher": "Hole in the Donut (travel blog, 18 March 2016)",
+          "supports": "\"The game of Checkers is a popular pastime throughout Myanmar\"; men around Scott Market in Yangon play on low plastic stools, using bottle caps because most cannot afford proper pieces."
+        },
+        {
+          "url": "https://myyangon.com.mm/en/article/space-17-board-game-hub-in-yangon",
+          "title": "SPACE 17 - Board Game Hub in Yangon",
+          "publisher": "MyYangon (14 August 2023)",
+          "supports": "Names ကျားကွက် (the checkers board game) with Monopoly, snakes and ladders and chess as games many Myanmar children have known since they were young."
+        },
+        {
+          "url": "https://www.minordiversion.com/tag/carom",
+          "title": "Games People Play in Myanmar",
+          "publisher": "Minor Diversion (travel blog, 9 March 2012)",
+          "supports": "\"In the alleys of Yangon's Chinatown we found this group of men playing checkers\", using beer bottle caps as pieces."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Two of the three sources are travel blogs. The Burmese name ကျား for checkers comes from a personal checkers reference page (hlamin.com) seen in search results; that page no longer loads. Uses the shared slug checkers."
+    },
+    {
+      "rank": 4,
+      "name": "Snakes and ladders",
+      "localName": "မြွေလှေကား",
+      "slug": "snakes-and-ladders",
+      "kind": "board",
+      "why": "Snakes and ladders is a childhood staple in Myanmar and is named in local coverage among the few board games most people already know.",
+      "evidence": [
+        {
+          "url": "https://myyangon.com.mm/en/article/space-17-board-game-hub-in-yangon",
+          "title": "SPACE 17 - Board Game Hub in Yangon",
+          "publisher": "MyYangon (14 August 2023)",
+          "supports": "Names မြွေလှေကား (snakes and ladders) with Monopoly, checkers and chess as games many Myanmar children have known since they were young."
+        },
+        {
+          "url": "https://www.frontiermyanmar.net/en/global-board-game-boom-comes-to-yangon",
+          "title": "Global board game boom comes to Yangon",
+          "publisher": "Frontier Myanmar",
+          "supports": "Reports that many people in Yangon have mainly played chess, checkers, snakes and ladders, Monopoly and perhaps a little Uno before discovering hobby games."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Frontier Myanmar refuses automated readers, so its wording is paraphrased from search excerpts and the article's date was not confirmed. Counted as traditional because it has no owner or credited designer."
+    },
+    {
+      "rank": 5,
+      "name": "Sittuyin (Burmese chess)",
+      "localName": "စစ်တုရင်",
+      "slug": "sittuyin",
+      "kind": "board",
+      "why": "Myanmar's own chess is a point of national heritage and was a medal event when Myanmar hosted the 2013 SEA Games, but only a small circle still plays it in tournaments.",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Chess_at_the_2013_SEA_Games",
+          "title": "Chess at the 2013 SEA Games",
+          "publisher": "Wikipedia",
+          "supports": "The program included men's \"Traditional\" standard, rapid and blitz events (linked to Sittuyin) and a women's traditional rapid team event; Myanmar's Wynn Zaw Htun won gold in the men's Traditional Rapid and Traditional Blitz, and Myanmar's women won the Traditional Rapid team gold."
+        },
+        {
+          "url": "https://www.khaleejtimes.com/lifestyle/is-it-checkmate-for-sittuyin",
+          "title": "Is it checkmate for Sittuyin?",
+          "publisher": "Khaleej Times (AFP, 4 June 2016)",
+          "supports": "Says \"just under 100 players actively attend tournaments\"; \"Cheap plastic pieces and a rule book, in both Burmese and English, are now on the market\"; a mobile version \"has since been downloaded up to 200,000 times.\""
+        },
+        {
+          "url": "https://www.thestar.com.my/news/regional/2016/05/29/checkmate-purists-fight-to-revive-myanmars-ancient-chess",
+          "title": "Checkmate? Purists fight to revive Myanmar's ancient chess",
+          "publisher": "The Star (AFP, 29 May 2016)",
+          "supports": "\"Sittuyin has retreated into the sporting wilderness\"; quotes Win Aung, vice chairman of the Myanmar Chess Federation, and notes new carved sets cost around $300."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Sittuyin",
+          "title": "Sittuyin",
+          "publisher": "Wikipedia",
+          "supports": "Says the game is largely overshadowed by international chess but \"remains popular in the northwestern regions.\""
+        }
+      ],
+      "confidence": "low",
+      "notes": "Placed last because the sources describe a declining game; it ranks above other candidates because its organized play is the best documented. Kept as its own slug, like makruk for Thailand. Shell Throw (kyway pyit, a pachisi-style race game thrown with cowrie shells) is the strongest alternative for this spot."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "Monopoly",
+      "localName": "မိုနိုပိုလီ",
+      "slug": "monopoly",
+      "kind": "board",
+      "why": "Monopoly is the commercial board game most people in Myanmar already know, named by local coverage as a childhood game and stocked by every Yangon board game cafe.",
+      "evidence": [
+        {
+          "url": "https://myyangon.com.mm/en/article/space-17-board-game-hub-in-yangon",
+          "title": "SPACE 17 - Board Game Hub in Yangon",
+          "publisher": "MyYangon (14 August 2023)",
+          "supports": "\"မိုနိုပိုလီ၊ မြွေလှေကား၊ ကျားကွက်နဲ့ စစ်တုရင်ဆိုရင် မြန်မာပြည်က ကလေးအတော်များများ ငယ်ငယ်ကတည်းက ရင်းနှီးပြီးသား\" (Monopoly, snakes and ladders, checkers and chess are games many children in Myanmar have known since they were young)."
+        },
+        {
+          "url": "https://www.frontiermyanmar.net/en/global-board-game-boom-comes-to-yangon",
+          "title": "Global board game boom comes to Yangon",
+          "publisher": "Frontier Myanmar",
+          "supports": "Reports that many people in Yangon have mainly played chess, checkers, snakes and ladders, Monopoly and perhaps a little Uno."
+        },
+        {
+          "url": "https://coconuts.co/?p=941344",
+          "title": "Yangon's best themed cafés: Vintage vibes, board games, LGBT-centric, and more",
+          "publisher": "Coconuts Yangon (22 August 2018)",
+          "supports": "House Rules Board Game Café stocks games \"From classics such as Monopoly, Uno, and Jenga to popular themed games like Battleship.\""
+        }
+      ],
+      "confidence": "medium",
+      "notes": "No Myanmar sales data was found. Frontier's wording is paraphrased from search excerpts because the site refuses automated readers."
+    },
+    {
+      "rank": 2,
+      "name": "UNO",
+      "localName": "UNO",
+      "slug": "uno",
+      "kind": "card",
+      "why": "UNO is the commercial card game that Yangon coverage names alongside Monopoly as what most people know before hobby games.",
+      "evidence": [
+        {
+          "url": "https://www.frontiermyanmar.net/en/global-board-game-boom-comes-to-yangon",
+          "title": "Global board game boom comes to Yangon",
+          "publisher": "Frontier Myanmar",
+          "supports": "Reports that many people in Yangon have mainly played chess, checkers, snakes and ladders, Monopoly and perhaps a little Uno."
+        },
+        {
+          "url": "https://coconuts.co/?p=941344",
+          "title": "Yangon's best themed cafés: Vintage vibes, board games, LGBT-centric, and more",
+          "publisher": "Coconuts Yangon (22 August 2018)",
+          "supports": "Lists Uno among the classics at House Rules Board Game Café: \"From classics such as Monopoly, Uno, and Jenga.\""
+        }
+      ],
+      "confidence": "low",
+      "notes": "Both sources are about Yangon's cafe scene; nothing was found on UNO outside Yangon."
+    },
+    {
+      "rank": 3,
+      "name": "Catan",
+      "localName": "Catan",
+      "slug": "catan",
+      "kind": "board",
+      "why": "Catan is the hobby game that started Yangon's board game cafe scene, the most popular game at its first cafe, and the subject of a national tournament in 2019.",
+      "evidence": [
+        {
+          "url": "https://www.frontiermyanmar.net/en/global-board-game-boom-comes-to-yangon",
+          "title": "Global board game boom comes to Yangon",
+          "publisher": "Frontier Myanmar",
+          "supports": "Reports that the founder of House Rules, Yangon's first board game cafe, got hooked on Catan while studying in the United States, and that Settlers of Catan is the cafe's most popular game."
+        },
+        {
+          "url": "https://www.myanmore.com/2020/02/a-guide-to-board-game-cafes/",
+          "title": "A Guide to Board Game Cafes",
+          "publisher": "Myanmore (23 February 2020)",
+          "supports": "\"The most popular games at the cafe are Exploding Kittens, Catan and The Resistance\" (House Rules); Space 17 hosted a \"Myanmar Catan Tournament 2019.\""
+        },
+        {
+          "url": "https://bananaevents.wordpress.com/2020/06/05/board-game-cafes-in-yangon/",
+          "title": "Board Game Cafes in Yangon",
+          "publisher": "Banana Events (blog, 5 June 2020)",
+          "supports": "At House Rules, \"most popular games are Secret Hitler, Exploding Kittens, Catan, Splendor, The Resistance, Game of Thrones and Battleship.\""
+        }
+      ],
+      "confidence": "low",
+      "notes": "All evidence comes from a small Yangon cafe scene of four or so venues around 2020; Catan is likely unknown to most of the country."
+    },
+    {
+      "rank": 4,
+      "name": "Exploding Kittens",
+      "localName": "Exploding Kittens",
+      "slug": "exploding-kittens",
+      "kind": "card",
+      "why": "Named first among the most popular games at House Rules, Yangon's first board game cafe, in two separate 2020 guides.",
+      "evidence": [
+        {
+          "url": "https://www.myanmore.com/2020/02/a-guide-to-board-game-cafes/",
+          "title": "A Guide to Board Game Cafes",
+          "publisher": "Myanmore (23 February 2020)",
+          "supports": "\"The most popular games at the cafe are Exploding Kittens, Catan and The Resistance.\""
+        },
+        {
+          "url": "https://bananaevents.wordpress.com/2020/06/05/board-game-cafes-in-yangon/",
+          "title": "Board Game Cafes in Yangon",
+          "publisher": "Banana Events (blog, 5 June 2020)",
+          "supports": "Lists Exploding Kittens among the most popular games at House Rules Board Game Café."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Evidence is one cafe's popular games as reported by two guides; it may partly repeat the same cafe information."
+    }
+  ],
+  "openQuestions": "Only four modern games are listed: a fifth (Jenga, The Resistance or Codenames) would rest on nothing more than a cafe shelf list. Frontier Myanmar and PressReader refused automated readers, so their claims are taken from search excerpts and their dates are unconfirmed. No card game is listed: card play is a known part of all-night funeral wakes, but the card games most often named for Myanmar (Shan Koe Mee and Bu Gyi) are banker games played against a dealer, which the atlas excludes, and the sources naming them are gambling and app sites; Frontier also notes that playing cards are technically illegal in Myanmar under gambling law. Shell Throw (kyway pyit), a pachisi-style race game thrown with cowrie shells that Frontier calls about as traditional as Myanmar games get, could replace sittuyin with better evidence. Ludo is likely played but no Myanmar source was found. No sales, survey or federation numbers were found for any game except chess. Chinlone was excluded as a sport. Next steps: Burmese-language outlets (Myanmar Times, The Irrawaddy Burmese, Global New Light of Myanmar), the 2023 FIDE development report on Myanmar, and Yangon toy retailers. New slugs: sittuyin."
+}
