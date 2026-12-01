@@ -17,7 +17,7 @@ This guide teaches the official rules with **Trouble Brewing**, the first of the
 ## What do you need to play Blood on the Clocktower?
 
 - **Players:** 5 to 15, plus a Storyteller. Trouble Brewing works from five players; the other editions need at least seven. Above 15, extra players can join as **Travellers**, a special character type for late arrivals and early leavers.
-- **The game:** the **Grimoire** (the Storyteller's hidden board of tokens), the character tokens, the **Town Square** board with life and vote tokens, and the edition's character and night sheets.
+- **[The game](https://www.amazon.com/dp/B0BRSTMP2V?tag=cubecommonw0a-20):** the **Grimoire** (the Storyteller's hidden board of tokens), the character tokens, the **Town Square** board with life and vote tokens, and the edition's character and night sheets.
 - **A circle of chairs,** with a gap so the Storyteller can walk in and out.
 
 If you have played [Mafia](/articles/how-to-play-mafia/), the shape will feel familiar: a hidden evil team, kills at night, and votes by day. The differences are that every player has an ability, and the dead stay in the game.

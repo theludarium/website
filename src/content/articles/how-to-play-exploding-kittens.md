@@ -16,7 +16,7 @@ This guide follows the official rules sheet for the Original Edition from Explod
 
 ## What do you need to play Exploding Kittens?
 
-The Original Edition box holds **56 cards**:
+The [Original Edition box](https://www.amazon.com/dp/B010TQY7A8?tag=cubecommonw0a-20) holds **56 cards**:
 
 - **4 Exploding Kittens**
 - **6 Defuse** cards

@@ -14,7 +14,7 @@ Dominoes is a family of games played with small rectangular tiles, each marked w
 
 ## What do you need to play dominoes?
 
-The standard set is called **double-six**. It has 28 tiles, and each tile shows two ends with between zero (a blank) and six spots, called **pips**. Every pairing of two numbers appears exactly once, from blank-blank up to six-six.
+The standard set is called **double-six**, so check the label before you [buy a set](https://www.amazon.com/dp/B0007OWJ62?tag=cubecommonw0a-20). It has 28 tiles, and each tile shows two ends with between zero (a blank) and six spots, called **pips**. Every pairing of two numbers appears exactly once, from blank-blank up to six-six.
 
 - **Doubles** are the seven tiles with the same number on both ends, like 3-3 or 6-6.
 - Each number appears on seven tiles in a double-six set, counting its double. That fact matters later.

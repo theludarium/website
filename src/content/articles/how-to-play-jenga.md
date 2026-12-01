@@ -18,7 +18,7 @@ British designer Leslie Scott launched Jenga at the London Toy Fair in January 1
 
 ## What do you need to play Jenga?
 
-A Classic Jenga set from Hasbro contains:
+A Classic [Jenga set](https://www.amazon.com/dp/B09TBG3G5L?tag=cubecommonw0a-20) from Hasbro contains:
 
 - **54 hardwood blocks.** Each one is three times as long as it is wide. The blocks vary very slightly in size, which is exactly why some slide out easily and others will not budge.
 - **A stacking sleeve** that helps you build a neat tower.

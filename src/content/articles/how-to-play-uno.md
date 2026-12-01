@@ -14,7 +14,7 @@ UNO is the card game of matching colors and numbers, shouting one word, and ruin
 
 ## What do you need to play UNO?
 
-Just an UNO deck. Current decks from Mattel hold 112 cards:
+Just an [UNO deck](https://www.amazon.com/dp/B07P6MZPK3?tag=cubecommonw0a-20). Current decks from Mattel hold 112 cards:
 
 - **76 number cards**: in each of red, yellow, green and blue, one 0 and two each of 1 through 9.
 - **24 action cards**: two **Skip**, two **Reverse** and two **Draw Two** cards in each color.

@@ -13,7 +13,8 @@ Every game on The Game Atlas links to an introduction. When the game has no Acad
 ## House style
 
 - No em dashes anywhere. Plain words, short sentences. Warm, smart, a little playful. Never gatekeepy.
-- Never say "non-gamers". No prices. No affiliate links in these articles.
+- Never say "non-gamers". No prices.
+- Affiliate links: at most one Amazon link, on the first mention of the product in "What you need", and only with an ASIN already on the site (the morning Amazon check watches those). Never open Amazon pages to find one.
 - Bold the key terms the first time they appear.
 - Sentence-case headings phrased as the question a searcher asks: "How do you set up a carrom board?"
 

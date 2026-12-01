@@ -21,7 +21,7 @@ The classic Hasbro box contains:
 - **10 bonus chips**, for extra Yahtzees
 - **A score pad**
 
-Yahtzee is played by **one or more players**. You also need a pencil.
+[Yahtzee](https://www.amazon.com/dp/B00TLEMRKM?tag=cubecommonw0a-20) is played by **one or more players**. You also need a pencil.
 
 ## How do you set up Yahtzee?
 

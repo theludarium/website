@@ -20,7 +20,7 @@ The classic game has:
 
 - **55 cards**, each with **8 symbols**.
 
-The publisher describes Dobble as a game for **2 to 8 players**. You need a table, or a patch of floor, and fast eyes.
+The publisher describes [Dobble](https://www.amazon.com/dp/B095CR8CNF?tag=cubecommonw0a-20) as a game for **2 to 8 players**. You need a table, or a patch of floor, and fast eyes.
 
 ## What is the one rule of Dobble?
 

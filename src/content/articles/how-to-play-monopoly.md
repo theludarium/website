@@ -14,7 +14,7 @@ Monopoly is the property trading game nearly everyone has met at least once. Two
 
 ## What do you need to play Monopoly?
 
-A standard set has:
+A standard [Monopoly set](https://www.amazon.com/dp/B00CV5PN2W?tag=cubecommonw0a-20) has:
 
 - **A board** of 40 spaces. Twenty-eight are properties: 22 streets in 8 **color groups**, 4 railroads, and 2 utilities. The rest are GO, Jail, Free Parking, Go to Jail, the tax spaces, and the Chance and Community Chest spaces.
 - **Two dice** (newer sets add a third, the Speed Die, for a faster optional game).

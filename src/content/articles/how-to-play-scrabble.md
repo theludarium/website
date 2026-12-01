@@ -14,7 +14,7 @@ Scrabble is the crossword game you play against other people. Two to four player
 
 ## What do you need to play Scrabble?
 
-A Scrabble set has:
+A [Scrabble set](https://www.amazon.com/dp/B00IFWSO94?tag=cubecommonw0a-20) has:
 
 - **A board** of 15 by 15 squares, with **premium squares** scattered across it.
 - **100 letter tiles**, including **2 blank tiles**. Each lettered tile shows its point value. Common letters such as vowels, L, N, R, S and T are worth 1 point; Q and Z are worth 10. Blanks are worth nothing.

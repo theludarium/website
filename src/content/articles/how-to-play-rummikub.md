@@ -16,7 +16,7 @@ This guide follows the official Rummikub rules published on rummikub.com, the br
 
 ## What do you need to play Rummikub?
 
-A standard Rummikub set has:
+A standard [Rummikub set](https://www.amazon.com/dp/B00000IZJB?tag=cubecommonw0a-20) has:
 
 - **106 tiles:** numbers **1 to 13 in four colors**, two of each tile (8 sets in all), plus **2 jokers**. The examples in the rules use black, red, blue, and orange.
 - **4 racks** to hide your tiles from the other players.

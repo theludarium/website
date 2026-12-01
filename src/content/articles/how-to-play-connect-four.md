@@ -16,7 +16,7 @@ This guide follows Hasbro's official instructions for the classic game, plus the
 
 ## What do you need to play Connect Four?
 
-The classic Hasbro set includes:
+The classic [Hasbro set](https://www.amazon.com/dp/B00D8STBHY?tag=cubecommonw0a-20) includes:
 
 - **A grid** with seven columns and six rows
 - **2 legs** that hold the grid upright
