@@ -501,7 +501,18 @@ function start(root: HTMLElement, data: Payload) {
         item.querySelectorAll('a').forEach((a) => a.addEventListener('click', () => track('atlas_game', { country: c.slug, game: p.slug })));
         list.append(item);
       }
-      if (!c[tab].length) list.append(el('li', { class: 'atlas-pick' }, 'No list yet.'));
+      if (c[tab].length < 5) {
+        const none = !c[tab].length;
+        list.append(
+          el(
+            'li',
+            { class: 'atlas-pick atlas-pick--note' },
+            none
+              ? `We have not found solid evidence yet for which ${tab} games are most played in ${c.name}, so we are leaving this list empty rather than guessing.`
+              : `We could only find solid evidence for ${c[tab].length} ${tab} games in ${c.name}, so the list stops there rather than guessing.`,
+          ),
+        );
+      }
     };
     fill();
     card.append(
