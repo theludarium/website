@@ -74,7 +74,7 @@ Wikipedia notes that endodoi, played by the Maasai of Kenya and Tanzania, uses t
 
 - How a stuck endgame is settled.
 - Whether a move that captures every enemy seed is allowed.
-- The local name. Wikipedia's mancala article names ncho as the Igbo relative of Ayo, so ask what your opponent calls it.
+- The local name. Wikipedia lists ncho as the Igbo name for the same oware-family game, so ask what your opponent calls it.
 
 ## Tips for your first game of Ayo
 

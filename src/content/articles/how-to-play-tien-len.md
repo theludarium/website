@@ -18,7 +18,7 @@ Tiến lên is often called Vietnam's national card game. Its name means "go for
 - **Four players** is the standard game. Two or three can play too, and bigger groups shuffle two decks together.
 - Paper and pencil if you want to keep score across hands.
 
-Tiến lên has strong regional styles. This page teaches the **Southern style** (miền Nam), which Vietnamese Wikipedia describes as the main rules, played from Lâm Đồng southward. Northern rules are listed further down.
+Tiến lên has strong regional styles. This page teaches the **Southern style** (miền Nam), which Vietnamese Wikipedia places from Lâm Đồng southward. Northern rules are listed further down.
 
 ## How do the cards rank in Tiến lên?
 
@@ -34,8 +34,8 @@ So the 2 of hearts is the best card in the game, and the 3 of spades is the weak
 
 ## How do you set up a game of Tiến lên?
 
-1. Pick the first dealer at random. After that, the loser of each hand deals.
-2. Deal all 52 cards clockwise, one at a time, so each of four players gets 13.
+1. Pick the first dealer at random. After that, Pagat has the loser of each hand deal, while Vietnamese Wikipedia says the last winner usually deals.
+2. Deal all 52 cards one at a time, so each of four players gets 13. Pagat deals and plays clockwise; Vietnamese Wikipedia says tables in Vietnam usually go counterclockwise.
 3. In the first hand, the player with the **3 of spades** leads, and the lead must include that card. In later hands, the winner of the last hand leads anything.
 
 ## What can you play in Tiến lên?
@@ -67,7 +67,7 @@ You can chop a 2 even after you have passed. Bombs only work against 2s and othe
 
 ## How do you score and win at Tiến lên?
 
-Players drop out as they run out of cards. The first one out wins, and play continues until one player is left holding cards. That player loses and deals the next hand. The rules set no running score, so if you want one, agree on it before you start, such as a penalty point for every last place.
+Players drop out as they run out of cards. The first one out wins, and play continues until one player is left holding cards. That player loses and, in Pagat's version, deals the next hand. The rules set no running score, so if you want one, agree on it before you start, such as a penalty point for every last place.
 
 The Southern style adds three more rules:
 
@@ -93,7 +93,7 @@ The Southern style adds three more rules:
 
 ## Where the world plays Tiến lên
 
-Tiến lên ranks among the top traditional games in [Vietnam](/world/vietnam/), where it took off around the 1980s and is now a standard at family gatherings. See it beside xiangqi and the country's other favorites on the Vietnam page, or explore every country on [The Game Atlas](/world/). Its cousin [Pusoy Dos (Big Two)](/articles/how-to-play-big-two/) is a favorite in the Philippines.
+Tiến lên ranks among the top traditional games in [Vietnam](/world/vietnam/), where it is said to have caught on around the 1980s and is now a standard at family gatherings. See it beside xiangqi and the country's other favorites on the Vietnam page, or explore every country on [The Game Atlas](/world/). Its cousin [Pusoy Dos (Big Two)](/articles/how-to-play-big-two/) is a favorite in the Philippines.
 
 ## Sources
 

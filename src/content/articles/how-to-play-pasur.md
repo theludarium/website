@@ -8,7 +8,7 @@ tags: ["how to play pasur", "pasur rules", "chahar barg", "haft khaj", "iranian 
 games: ["pasur"]
 draft: false
 ---
-Pasur is a fishing game widely played in Iran. You play one card at a time to capture cards from the table, and the trick is that your card does not match what it takes. It completes it: a number card captures cards that add up with it to **eleven**. Its Persian names say a lot. **Chahar barg** means "four cards," for the four-card deals, and **Haft Khaj**, "seven clubs," names its biggest prize. It is usually played by two, and it rewards anyone who can add to eleven fast and remember what has gone.
+Pasur is a fishing game widely played in Iran. You play one card at a time to capture cards from the table, and the trick is that your card does not match what it takes. It completes it: a number card captures cards that add up with it to **eleven**. Its Persian names say a lot. **Chahar barg** means "four cards," and **Haft Khaj**, "seven clubs," names its biggest prize. It is usually played by two, and it rewards anyone who can add to eleven fast and remember what has gone.
 
 **The quick answer:** deal four cards to each player and four face up to the table. On your turn, play one card. A number card captures any table cards that add up with it to 11. A king takes a king, a queen takes a queen, and a jack takes every number card and jack on the table. Clear the table with a non-jack card for a **sur** (5 points). After all 52 cards are played, score 7 for the most clubs, 1 for each ace and jack, 2 for the two of clubs, and 3 for the ten of diamonds. First to 62 wins.
 
@@ -72,7 +72,7 @@ That is 20 points a hand, plus 5 for every sur. Count clubs first, then surs, th
 
 ### How do you win?
 
-Add each hand to a running total. The first player or team to reach **62 or more** wins. If more than one side passes 62, the higher score wins, and a tie means you keep playing. A player who believes their captures have reached 62 can stop the game by saying **"per shodam."** If they are right, they win. If not, the call fails and the game goes on.
+Add each hand to a running total. The first player or team to reach **62 or more** wins. If more than one side passes 62, the higher score wins, and a tie means you keep playing. A player who believes their captures have reached 62 can stop the game by saying **"per shodam."** The points are counted, and the side with the most points wins if it has at least 62. If nobody has 62, the game goes on.
 
 ## What are the common pasur variations?
 
@@ -85,7 +85,7 @@ Add each hand to a running total. The first player or team to reach **62 or more
 ## Tips for your first game of pasur
 
 - **Think in elevens.** Before every turn, add each pool card to 11 and check your hand. The 10 and the ace are partners; so are the 9 and the 2.
-- **Count your clubs.** Seven clubs is worth more than all the aces and jacks combined, so a capture that includes a club usually beats one that does not.
+- **Count your clubs.** Seven clubs is worth 7, the biggest prize in the count, so a capture that includes a club usually beats one that does not.
 - **Hold a jack for a crowded pool.** It takes every number card at once, so it is strongest late in a deal.
 - **Watch the pool total.** A pool of number cards that adds up to 10 or less can be swept by one card. Do not leave that for your opponent.
 - **Mind the 50 mark.** Once you pass it, surs stop counting for you, so go after clubs and the big cards instead.

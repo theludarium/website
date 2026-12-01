@@ -22,7 +22,7 @@ Parchís is the race game Spain grew up with. Two to four players each move four
 
 Each player picks a color and puts all four tokens in that color's home. Nothing starts on the track.
 
-Everyone rolls the die. The highest roll goes first, and ties roll again. Tokens travel counterclockwise around the board. In most homes the turn then passes to the left, though some families pass it to the right.
+Everyone rolls the die. The highest roll goes first, and ties roll again. Tokens travel counterclockwise around the board. Rule sets disagree on which way the turn passes: some say to the left, others to the right. Pick one before you start.
 
 ## How does a turn work in parchís?
 
@@ -69,8 +69,8 @@ The first player to get all four tokens into the goal wins. Many families keep p
 ## What are the common parchís variations?
 
 - **Pairs.** Four players can play in two teams, with partners sitting opposite each other. The first team to get all eight tokens home wins. When one partner finishes, they use their rolls to help the other.
-- **Two dice.** A popular online version uses two dice and moves two tokens a turn, one for each die. Rules about sixes apply to doubles instead, and a token comes out when the two dice add up to five.
-- **Counting twelve.** Some families count twelve, or let the player choose six or twelve, when a six is rolled with no tokens left at home.
+- **Two dice.** A popular online version uses two dice, and you can move two tokens a turn, one for each die. Rules about sixes apply to doubles instead, and a token comes out when the two dice add up to five.
+- **Counting twelve.** Some regions count twelve instead of seven when a six is rolled with no tokens left at home.
 - **Counting twenty-one.** A few tables count twenty-one, not twenty, after a capture.
 - **Bigger boards.** Boards with more colors let more than four people play.
 
@@ -86,7 +86,7 @@ Parchís has relatives all over the world. Colombia plays [parqués](/articles/h
 
 ## Where the world plays it
 
-Parchís appears in the rankings for [Spain](/world/spain/) on The Game Atlas, where it is the family board game nearly everyone grows up with. On 27 September 2010 an online parchís tournament set a Guinness World Record for the most people playing at the same time. Its name comes from the Hindi word for twenty-five, the top score in the original Indian game. Explore every country on [The Game Atlas](/world/).
+Parchís appears in the rankings for [Spain](/world/spain/) on The Game Atlas, where it is a family classic. On 27 September 2010 an online parchís tournament set a Guinness World Record for the most people playing at the same time. Its name comes from the Hindi word for twenty-five, the top score in the original Indian game. Explore every country on [The Game Atlas](/world/).
 
 ## Sources
 

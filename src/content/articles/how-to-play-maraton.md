@@ -8,7 +8,7 @@ tags: ["how to play maraton", "maraton rules", "maratón juego de mesa", "reglas
 games: ["maraton"]
 draft: false
 ---
-Maratón is Mexico's trivia board game, built as a footrace. Every right answer moves your token a kilometer or two closer to the 42 km finish line of a marathon. Every question nobody can answer moves someone else forward: a black token called **la Ignorancia**, Ignorance itself. Sergio Schaar Chabat dreamed it up in the 1970s as a family pastime that would pass on school knowledge, and it went on sale in 1985. It was popular enough that Televisa built a children's TV show on it in 1987, and it has come out in more than a dozen versions since. People love it because the whole table is racing two opponents at once: each other, and not knowing.
+Maratón is Mexico's trivia board game, built as a footrace. Every right answer moves your token a kilometer or two closer to the 42 km finish line of a marathon. Every question nobody can answer moves someone else forward: a black token called **la Ignorancia**, Ignorance itself. Sergio Schaar Chabat dreamed it up in the 1970s as a family pastime that would pass on school knowledge, and it went on sale in 1985. It was popular enough that Televisa built a TV show, Corre GC Corre, on its format in 1987, and it has come out in more than a dozen versions since. People love it because the whole table is racing two opponents at once: each other, and not knowing.
 
 **The quick answer:** one person acts as referee and reads the questions. Players (or teams) answer in strict order around the table. Roll the die to choose the topic. The first player to answer correctly moves their token forward; if nobody can, the black Ignorance token moves instead. The first player to reach the 42 km finish wins.
 
@@ -46,7 +46,7 @@ Maratón Clásico swaps topic 1 for **Mexico**.
 
 ## How does a turn work in Maratón?
 
-The first player in line for a question calls out a topic and rolls the die to pick it. If the die lands on the number they called, they get two questions from that topic all to themselves.
+The first player in line for a question calls out a topic and rolls the die to pick it. The rule sheets then say that if the player "acierta" (gets it right), they get two exclusive questions of that topic, and the original edition adds that neither can be a closest-guess question. The Maratón Clásico sheet says "si acierta a su número," which points to the die landing on the topic the player called. The word can also mean answering correctly, so agree on your reading before you start.
 
 The referee reads one question from the card, aloud and up to twice. What happens next depends on the kind of question:
 
@@ -77,7 +77,7 @@ The first player or team to reach the 42 km finish line wins. The race is also a
 - **Pick a good referee.** A clear, fair reader keeps the game moving and settles arguments fast.
 - **Answer fast.** Ten seconds goes quickly, and passing is allowed.
 - **Never whisper the answer to a friend.** Answering out of turn costs you 2 km.
-- **Call your strongest topic.** If the die matches, you get two questions to yourself.
+- **Call your strongest topic.** If you play the matching-die reading, a hit gives you two questions to yourself.
 - **Mix teams by age.** Teams let younger players and grandparents race together.
 
 ## Where the world plays it

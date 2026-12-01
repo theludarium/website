@@ -18,7 +18,7 @@ Taboo is for four or more players, ages 12 and up. The 1999 Hasbro edition comes
 
 - **504 cards**, printed on both sides. Each side shows one guess word and five Taboo words.
 - **A card holder** that keeps the deck where the clue-giver and the other team can see it, but the guessers cannot.
-- **A buzzer.** Older and newer editions use a squeaker instead.
+- **A buzzer.** Many other editions use a squeaker instead.
 - **A sand timer.** Wikipedia describes it as a one-minute hourglass. Some recent editions use an electronic timer instead.
 - **A scorepad.**
 
@@ -72,7 +72,6 @@ If the score is tied, each team picks its best clue-giver for one more turn each
 - **Taboo Junior.** A version with easier words for younger players.
 - **The game-changing die.** The 2011 and 2013 editions added a die that changes the rules for a turn.
 - **Extra word packs.** Hasbro sold packs of additional cards in 1990; they are no longer made.
-- **Electronic Tabu.** In Turkey, an electronic edition sells alongside the classic box.
 
 ## Tips for your first game of Taboo
 
@@ -85,7 +84,7 @@ If the score is tied, each team picks its best clue-giver for one more turn each
 
 ## Where the world plays it
 
-Taboo appears in the rankings of [Turkey](/world/turkey/) on The Game Atlas, where it is sold as Tabu. Hürriyet introduced it to Turkish readers in 1999, and the Turkish press now names it alongside Monopoly as a game-night classic. Explore more countries on [The Game Atlas](/world/).
+Taboo appears in the rankings of [Turkey](/world/turkey/) on The Game Atlas, where it is sold as Tabu. Explore more countries on [The Game Atlas](/world/).
 
 ## Sources
 

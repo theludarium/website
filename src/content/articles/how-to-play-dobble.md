@@ -8,7 +8,7 @@ tags: ["how to play dobble", "dobble rules", "spot it rules", "dobble mini games
 games: ["dobble"]
 draft: false
 ---
-Dobble is a speed game built on a beautiful bit of math. Every card carries eight pictures, and **any two cards in the deck share exactly one picture**, never more and never less. Your job is to spot that one match before anyone else and shout its name. It sounds easy until you are staring at a carrot, a clock, and a cactus while someone across the table yells "Snowman!" The game comes in a small tin, teaches in seconds, and plays 2 to 8 people, so it travels everywhere. In North America the same game is sold as **Spot It!**
+Dobble is a speed game built on a beautiful bit of math. Every card carries eight pictures, and **any two cards in the deck share exactly one picture**, never more and never less. Your job is to spot that one match before anyone else and shout its name. It sounds easy until you are staring at a carrot, a clock, and a cactus while someone across the table yells "Snowman!" The game is small, teaches in seconds, and plays 2 to 8 people, so it travels everywhere. In North America the same game is sold as **Spot It!**
 
 **The quick answer:** every pair of Dobble cards shares one symbol, matched in shape and color. The game is a set of quick mini-games, and they all work the same way at heart: compare two cards, find the shared symbol, call it out loud, and move a card. The first player to call the right match wins the card or gets rid of theirs, depending on the mini-game. Play a few rounds of each and see which one your table likes best.
 
@@ -16,7 +16,7 @@ This guide follows the official Dobble rules as published by Asmodee UK, the gam
 
 ## What do you need to play Dobble?
 
-Everything is in the tin:
+The classic game has:
 
 - **55 cards**, each with **8 symbols**.
 
@@ -91,7 +91,7 @@ If players tie at the end of a mini-game, they play a **duel**. Each tied player
 
 ## Are there variations of Dobble?
 
-The five mini-games are the variations, and you can invent your own using the one-match rule. Asmodee also publishes many themed Dobble editions, such as Dobble Asterix and Dobble DC Comics, with different pictures and their own rules sheets. With two players the rules stay the same; it simply becomes a straight race against one opponent.
+The five mini-games are the variations, and you can invent your own using the one-match rule. Asmodee also publishes many themed Dobble editions, such as Dobble Harry Potter and Dobble Disney. Most use the same rules with different pictures. With two players the rules stay the same; it simply becomes a straight race against one opponent.
 
 ## Tips for your first game of Dobble
 

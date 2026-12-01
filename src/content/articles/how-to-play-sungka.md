@@ -8,7 +8,7 @@ tags: ["how to play sungka", "sungka rules", "filipino games", "philippine tradi
 games: ["sungka"]
 draft: false
 ---
-Sungka is the best-known traditional board game of the Philippines, a mancala played with shells on a long carved board. It is played at home and by Filipino families abroad, and Filipino migration carried it as far as the Mariana Islands and Taiwan. Two players move shells around the board one at a time, and a single turn can run on and on as each handful lands on another. The opening is unusual: both players start at the same moment, racing each other. People love it for that rush at the start and for the long, swinging turns that follow.
+Sungka is one of the best-known traditional board games of the Philippines, a mancala played with shells on a long carved board. It is played at home and by Filipino families abroad, its relative chongka is played in the Mariana Islands, and Filipino migration carried it to Taiwan. Two players move shells around the board one at a time, and a single turn can run on and on as each handful lands on another. The opening is unusual: both players start at the same moment, racing each other. People love it for that rush at the start and for the long, swinging turns that follow.
 
 **The quick answer:** put seven shells in each of the fourteen small houses. Both players scoop a house on their side and start sowing at once; after that, take turns. Sow clockwise, one shell per hole, into your own big store but never your opponent's. If your last shell lands in a house with shells in it, scoop those up and keep going. Land in your own store and you move again. Land in an empty house on your side and you capture the shells across from it. When the small houses run dry, the player with more shells wins.
 

@@ -39,7 +39,7 @@ That makes 76 points per suit and **304** in the pack.
 
 ### How does calling for trumps work?
 
-Before the trump card is turned, other players can **call** for the right to make trumps.
+Before the trump card is turned, a member of the dealer's team can **call** for the right to make trumps, and the other team can call higher.
 
 - **Calls go up in tens:** 10, 20, 30, and so on up to 100, then 104 as the final call.
 - **Turns alternate between the teams.** Either opponent of the last caller may call higher.
@@ -71,7 +71,7 @@ A **jodi** (also spelled jodhi or jorie) is a king and queen of the same suit, w
 | K, Q, and J of another suit | 30 |
 | K and Q of another suit | 20 |
 
-You may only call a jodi right after your team wins its first or third trick. Calling one you do not hold, or at the wrong time, is penalized.
+You may only call a jodi right after your team wins its first or third trick. Calling one you do not hold is penalized, and a call at the wrong time can be blocked by the opponents.
 
 ### What is a thunee call?
 
@@ -115,13 +115,13 @@ The standard penalty for a mistake, such as not following suit when you could, p
 - **Royals:** a thunee-style call with the card order turned upside down: queen high, then K, 10, A, 9, jack low.
 - **Blind thunee:** calling thunee after seeing only four cards, for extra balls.
 - **Six players:** two teams of three, with four cards each.
-- **Two players:** two rounds of six tricks each, played with the same trumps.
+- **Two players:** one version plays two rounds of six tricks each with the same trumps; another deals each player a row of face-up cards to play from.
 
 ## Tips for your first game of thunee
 
 - **Learn the order first.** Jack, nine, ace, ten. A new player who leads an ace expecting it to win often loses it to a nine.
 - **Count to 105.** Keep a rough tally of the points your team has taken. Knowing whether you are close changes how you play the last tricks.
-- **Fight for the last trick.** It swings 10 points, which is often the whole hand.
+- **Fight for the last trick.** It is worth 10 points, which can decide a close hand.
 - **Call jodis on time.** Only after your team's first or third trick. Miss the moment and the points are gone.
 - **Save thunee for a sure thing.** It is worth 4 balls either way, so a failed thunee hands the opponents a third of a game.
 

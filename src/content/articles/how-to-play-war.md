@@ -46,7 +46,7 @@ Wars are where the big cards change hands. In the standard rules an ace can only
 
 ### What if you run out of cards in a war?
 
-Most descriptions of War skip this, so agree on one rule before you start. Pagat gives two common choices:
+Most descriptions of War skip this, so agree on one rule before you start. Pagat gives two possibilities:
 
 - **You lose.** If you do not have enough cards to finish the war, the game is over and your opponent wins. If both players run out at the same time, it is a draw.
 - **Your last card fights.** If you run out, your last card is turned face up and stands in for you for the rest of that war.
@@ -63,14 +63,14 @@ Be warned: Pagat notes that a game of War can take a long time, so start when no
 
 Pagat describes this version:
 
-- Deal as many cards as you can so that everyone has the same number: **17 each** for three players, **13 each** for four. Set any extra cards aside.
+- Deal as many cards as you can so that everyone has the same number: **17 each** for three players, **13 each** for four. Pagat does not say what to do with a leftover card; setting it aside is the simple fix.
 - Everyone flips at once. The highest card takes all the cards turned up.
 - If two or more players tie for highest, **everyone** joins the war, not just the tied players. Each plays one card face down and one face up, and the highest new card takes the lot.
 - A player who runs out of cards drops out. The last player with cards wins.
 
 ## What are the common War variations?
 
-- **Three cards face down:** many English-speaking players put three cards face down in a war instead of one, often spelling out "W-A-R" as they go, then flip a fourth.
+- **Three cards face down:** many players put three cards face down in a war instead of one, sometimes spelling out "W-A-R" as they go, then flip a fourth.
 - **No face-down card:** in a war, each player simply flips the next card face up. French Wikipedia calls this the oldest known form of bataille, found in rule books of the 1800s.
 - **Jokers:** add two jokers as the highest cards. Some give each player one joker at the start so neither gets both.
 - **Open bataille (bataille ouverte):** each player holds their cards in hand and chooses which one to play. This adds memory and a little risk-taking.
@@ -82,12 +82,12 @@ Pagat describes this version:
 - **Use it to teach card ranks.** Pagat says the only skill the game needs is knowing which card is higher, which makes it a gentle first card game for young children.
 - **Say the call together.** Shouting "War!" or "Bataille!" at the same moment is half the fun.
 - **Settle the out-of-cards rule first.** It is the one thing players argue about.
-- **Mind how you stack your winnings.** French Wikipedia notes that the order in which you put won cards under your pile can make a real difference for players who track their cards.
+- **Mind how you stack your winnings.** French Wikipedia notes that players who track where their cards sit in the pile can improve their chances.
 - **Try open bataille next.** When the luck-only version wears thin, letting players choose their card turns it into a small game of memory and bluff.
 
 ## Where the world plays it
 
-War ranks fourth among traditional games on our page for [France](/world/france/). A 2016 survey reported by Tendance Ouest named belote France's favorite card game, ahead of tarot and la bataille. Learn the top two with [how to play belote](/articles/how-to-play-belote/) and [how to play French tarot](/articles/how-to-play-french-tarot/), then see what the rest of the world plays on [The Game Atlas](/world/).
+War ranks fourth among traditional games on our page for [France](/world/france/). A survey reported by Tendance Ouest in 2016 named belote France's favorite card game, ahead of tarot and la bataille. Learn the top two with [how to play belote](/articles/how-to-play-belote/) and [how to play French tarot](/articles/how-to-play-french-tarot/), then see what the rest of the world plays on [The Game Atlas](/world/).
 
 ## Sources
 

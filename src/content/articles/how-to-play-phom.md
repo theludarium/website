@@ -99,7 +99,7 @@ Groups change these numbers freely. Agree on them before the first deal.
 
 ## Where the world plays Phỏm
 
-Phỏm is the main rummy game of northern [Vietnam](/world/vietnam/) and appears among the country's traditional favorites on The Game Atlas. See it beside tiến lên and xiangqi on the Vietnam page, or explore every country on [The Game Atlas](/world/). If you are new to rummy, [how to play rummy](/articles/how-to-play-rummy/) covers the basics.
+Phỏm is a rummy game best known in northern [Vietnam](/world/vietnam/) and appears among the country's traditional favorites on The Game Atlas. See it beside tiến lên and xiangqi on the Vietnam page, or explore every country on [The Game Atlas](/world/). If you are new to rummy, [how to play rummy](/articles/how-to-play-rummy/) covers the basics.
 
 ## Sources
 

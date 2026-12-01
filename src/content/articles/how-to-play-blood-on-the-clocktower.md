@@ -93,7 +93,7 @@ Want more games like this? See our list of the [best social deduction games](/ar
 
 ## Where the world plays it
 
-Blood on the Clocktower ranks among the most-played games on The Game Atlas in [China](/world/china/), where it is known as **血染钟楼** (Xue Ran Zhong Lou). In 2022 it swept the country's board game bars and murder mystery shops, and the business press called it an advanced version of Werewolf. See how it compares with every other game on [The Game Atlas](/world/).
+Blood on the Clocktower ranks among the most-played games on The Game Atlas in [China](/world/china/), where it is known as **血染钟楼** (Xue Ran Zhong Lou). In 2022 it became the new favorite of the country's murder mystery game shops, and the business press called it an advanced version of Werewolf. See how it compares with every other game on [The Game Atlas](/world/).
 
 ## Sources
 

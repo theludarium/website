@@ -93,10 +93,11 @@ The rulebook includes several official modes:
 
 ## Where the world plays it
 
-In [Iran](/world/iran/), Dead Man's Draw is sold in a licensed Persian edition called **Zir Khaki** (زیرخاکی), a word for things dug up from under the ground. Iranian game media have described it as one of the country's popular card games. See what else Iran plays, and explore the rest of the world, on [The Game Atlas](/world/).
+In [Iran](/world/iran/), Dead Man's Draw is sold in a licensed Persian edition called **Zir Khaki** (زیرخاکی), a word for things dug up from under the ground. An Iranian games site has described it as a popular, addictive card game. See what else Iran plays, and explore the rest of the world, on [The Game Atlas](/world/).
 
 ## Sources
 
+- [Dead Man's Draw rulebook (Mayday Games)](https://cdn.shopify.com/s/files/1/1098/0948/files/DMD_Rulebook.pdf)
 - [Dead Man's Draw rulebook (Mayday Games), on RulesPal](https://rulespal.com/dead-mans-draw/rulebook)
 - [Dead Man's Draw, Wikipedia](https://en.wikipedia.org/wiki/Dead_Man%27s_Draw)
 - [Affordable tabletop games buying guide, Zoomg (in Persian)](https://www.zoomg.ir/learning/314976-best-tabletop-games-you-can-buy-right-now/)

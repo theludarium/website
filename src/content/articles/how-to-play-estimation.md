@@ -90,7 +90,7 @@ A game is **18 hands**. The first 13 use the full bidding. The last five are **s
 
 ## Where the world plays it
 
-Estimation ranks fifth among traditional games on our page for [Egypt](/world/egypt/). Pagat lists it among the card games played in Egypt, and Egyptian Streets named it alongside El Shayeb and Tarneeb in a 2020 roundup of classic family games. Explore Egypt's capture game with [how to play basra](/articles/how-to-play-basra/), then see what the rest of the world plays on [The Game Atlas](/world/).
+Estimation ranks fifth among traditional games on our page for [Egypt](/world/egypt/). Pagat lists it among the card games played in Egypt, and Egyptian Streets listed it alongside El Shayeb and Tarneeb as an honorable mention in a 2020 roundup of classic family games. Explore Egypt's capture game with [how to play basra](/articles/how-to-play-basra/), then see what the rest of the world plays on [The Game Atlas](/world/).
 
 ## Sources
 

@@ -8,7 +8,7 @@ tags: ["how to play basra", "basra rules", "bastra", "egyptian card games", "fis
 games: ["basra"]
 draft: false
 ---
-Basra is a fishing game: you play one card at a time to capture cards from the middle of the table. Match a card, or match a group that adds up to your card, and you take them. Clear the table completely and you score a **basra**, worth a big 10-point bonus. Pagat describes it as widely played in coffee houses across the Middle East, and it is a family and cafe standard in Egypt. It takes minutes to learn, and the fun is in watching the table and timing your jacks.
+Basra is a fishing game: you play one card at a time to capture cards from the middle of the table. Match a card, or match a group that adds up to your card, and you take them. Clear the table completely and you score a **basra**, worth a big 10-point bonus. One of Pagat's sources, who learned it from an Egyptian, says it is widely played in coffee houses across the Middle East. It takes minutes to learn, and the fun is in watching the table and timing your jacks.
 
 **The quick answer:** deal four cards to each player and four face up to the table. On your turn, play one card. It captures any table card of the same rank, and a number card also captures groups of number cards that add up to it. A **jack** sweeps the whole table. Clear the table with a normal capture and you score a **basra** (10 points). When the pack runs out, score 30 for the most cards, 1 for each jack and ace, 2 for the two of clubs, and 3 for the ten of diamonds. First to 101 wins.
 
@@ -103,3 +103,4 @@ Basra ranks fourth among traditional games on our page for [Egypt](/world/egypt/
 - [Basra (Pagat, John McLeod)](https://www.pagat.com/fishing/basra.html)
 - [Card games in Egypt (Pagat)](https://www.pagat.com/national/egypt.html)
 - [Basra and Ethiopian Basra (Cats At Cards)](https://catsatcards.com/Games/Basra.html)
+- [Card games in Ethiopia (Cats At Cards)](https://catsatcards.com/By_Locale/Ethiopia.html)

@@ -78,7 +78,7 @@ The count does not start at one. It starts from a number based on how many piece
 
 ## What are the common makruk variations?
 
-- **Informal opening rules.** Thai players have casual variants such as **Sut Met**, the most popular in informal play, that change the opening. They are not part of the formal game.
+- **Informal opening rules.** Thai players have casual variants such as **Sut Met** that change the opening. They are not part of the formal game.
 - **Ouk chatrang.** Cambodia's traditional chess, often called ouk, is a close relative of makruk, and Cambodia brought it to the 2023 SEA Games.
 - **Sittuyin.** Myanmar's traditional chess is related too, with half the pawns starting a row further forward.
 

@@ -57,7 +57,7 @@ The detectives talk it over and move in any order. Each detective spends one tic
 
 ### Surfacing
 
-Mister X must surface after the **3rd, 8th, 13th, 18th and 24th** moves; the travel log marks these spots. Mister X records the move as usual, then places the transparent piece on the board so everyone can see it. On the next turn, Mister X vanishes again.
+Mister X must surface after the **3rd, 8th, 13th, 18th and 24th** moves; the travel log marks these spots. Moves and rounds are not the same thing: the travel log has 24 boxes, but the current rules play only 22 rounds, and each double move fills two boxes. So the last surfacing comes up only if Mister X has used double moves. Mister X records the move as usual, then places the transparent piece on the board so everyone can see it. On the next turn, Mister X vanishes again.
 
 ### Black tickets
 
@@ -77,7 +77,7 @@ With a **double-move ticket**, Mister X moves twice in one turn, using any valid
 
 - **Two players.** One player runs four pieces against Mister X: two detectives, who share 22 taxi, 16 bus and 8 underground tickets, plus two police.
 - **Beginner game.** The current box also includes a shorter version for younger detectives: 13 rounds, taxi and bus only, a fixed start, and Mister X visible except in rounds 3, 8 and 13.
-- **Older editions.** Earlier boxes differ in ticket counts and some details. In the edition Milton Bradley sold in the United States, five detectives were always on the board, and some could be **bobbies** who move without tickets. Follow the rules in your own box.
+- **Older editions.** Earlier boxes differ in ticket counts and some details. In the edition Milton Bradley sold in the United States, five detectives were always on the board, so some players ran more than one. Follow the rules in your own box.
 
 ## Tips for your first game of Scotland Yard
 

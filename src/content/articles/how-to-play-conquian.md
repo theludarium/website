@@ -8,7 +8,7 @@ tags: ["how to play conquian", "conquian rules", "conquián", "mexican card game
 games: ["conquian"]
 draft: false
 ---
-Conquián is a Mexican card game for two or three players, and the game historian David Parlett calls it an ancestor of all modern rummy games. Like rummy, it is about building sets and runs. Unlike rummy, you can never take a card into your hand: every card you pick up must go straight onto the table in a meld. That one rule makes conquián a tight, tense game of timing, where your opponent can even force cards on you to wreck your plans. It has been played in Mexico since the mid 1800s, and from there it crossed the border and grew into the rummy games played around the world today.
+Conquián is a Mexican card game for two or three players, and the game historian David Parlett calls it an ancestor of all modern rummy games. Like rummy, it is about building sets and runs. Unlike rummy, you can never take a card into your hand: every card you pick up must go straight onto the table in a meld. That one rule makes conquián a tight, tense game of timing, where your opponent can even force cards on you to wreck your plans. It has been played in Mexico since the mid 1800s, and from there it crossed the border; in Parlett's account, it grew into the rummy games played around the world today.
 
 **The quick answer:** deal eight cards each from a 40-card Spanish deck. On your turn, look at the face-up card in the center. If you can use it, take it and lay it down at once in a set or run with cards from your hand, then discard. If not, pass it up and turn a new card from the stock. You may never keep the center card in your hand. Sets are three or four of a rank; runs are three or more in a row in one suit. You win by melding nine cards: all eight of yours plus one center card.
 
@@ -21,7 +21,7 @@ If you only have a standard 52-card deck, take out the 8s, 9s and 10s. Then 7 si
 
 ## How do you set up conquián?
 
-1. Shuffle and deal **eight cards** to each player, one at a time. (Some descriptions of the two-player game deal nine.)
+1. Shuffle and deal **eight cards** to each player, one at a time. (Pagat's separate notes on the two-player game deal nine each instead.)
 2. Put the rest face down in the middle as the **stock**.
 3. Each player picks one unwanted card and passes it face down to the player on their right. Choose your card before you look at the one you receive.
 
@@ -74,7 +74,7 @@ If the stock runs out and nobody has gone out, the game is a draw, called *tabla
 
 ## Where the world plays it
 
-Conquián appears in the rankings for [Mexico](/world/mexico/) on The Game Atlas. The first known reference to it comes from Mexico City in 1857. It reached Texas by the 1860s, and in 1897 the card writer R. F. Foster called it a great favorite in Mexico and the American states along its border. From there it grew into the rummy family. If you like it, try [rummy](/articles/how-to-play-rummy/), its most famous descendant. Explore every country on [The Game Atlas](/world/).
+Conquián appears in the rankings for [Mexico](/world/mexico/) on The Game Atlas. The first known reference to it comes from Mexico City in 1857. It reached Texas by the 1860s, and in 1897 the card writer R. F. Foster called it a great favorite in Mexico and the American states along its border. Parlett sees it as the root of the rummy family. If you like it, try [rummy](/articles/how-to-play-rummy/), its most famous descendant. Explore every country on [The Game Atlas](/world/).
 
 ## Sources
 

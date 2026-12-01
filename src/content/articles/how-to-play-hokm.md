@@ -8,7 +8,7 @@ tags: ["how to play hokm", "hokm rules", "hakem", "court piece", "iranian card g
 games: ["hokm"]
 draft: false
 ---
-Hokm is one of the most popular card games in Iran. Four players in two teams race to win seven tricks before the other side does. One player, the **hakem**, looks at just five cards and names the trump suit, and everyone lives with that choice for the whole hand. The rules fit on an index card. The fun is in reading your partner, counting trumps, and the thrill when one team wins all seven tricks in a row. The word *hokm* means "trump" in Persian.
+Hokm is one of the most popular card games in Iran. Four players in two teams race to win seven tricks before the other side does. One player, the **hakem**, looks at just five cards and names the trump suit, and everyone lives with that choice for the whole hand. The rules fit on an index card. The fun is in reading your partner, counting trumps, and the thrill when one team wins all seven tricks in a row. The word *hokm* literally means "command," and at the card table it is the Persian word for the trump suit.
 
 **The quick answer:** four players in two partnerships, partners opposite. The **hakem** gets five cards and names trumps, then everyone gets the rest of their 13 cards. The hakem leads. You must follow suit if you can; if you cannot, play any card, including a trump. The highest trump wins the trick, or the highest card of the suit led if no trump was played. The first team to win **7 tricks** wins the hand and scores 1 point, or more for a sweep. First team to **7 points** wins.
 
@@ -32,7 +32,7 @@ Deal cards face up, one at a time, around the table. The first player to get an 
 
 1. The hakem's partner may cut.
 2. The dealer gives **five cards** to each player, starting with the hakem.
-3. The deal pauses. The hakem looks at those five cards and names the **trump suit**.
+3. The deal pauses before the hakem's partner gets any cards, so the partner cannot signal. The hakem looks at those five cards and names the **trump suit**.
 4. The dealer finishes the deal, four cards at a time in two more rounds, so everyone holds 13.
 
 The hakem's choice is based only on those first five cards. That is the gamble at the heart of hokm.
@@ -73,7 +73,7 @@ The first team to reach **7 points** wins the game.
 ## What are the common hokm variations?
 
 - **Three players:** take out one 2 to leave 51 cards and deal 17 each, five first, then the rest in fours. There are no partners. The hand ends when one player has more tricks than anyone else could still match. If two players tie, the third player wins the hand.
-- **Two players:** each player gets 5 cards, and the rest form a stock. After discards, players take turns drawing: look at the top card and keep it, or discard it face down and keep the next one. When the stock is gone, each holds 13 and play is as usual.
+- **Two players:** each player gets 5 cards, and the rest form a stock. After discards, players take turns drawing: look at the top card and keep it, then discard the next one face down; or discard the first and keep the next one. When the stock is gone, each holds 13 and play is as usual.
 - **Different deal batches:** in some places the rest of the hand is dealt in other batch sizes after the first five.
 - **Court piece and its relatives:** the same family of game is played across Pakistan and India as [Court Piece](/articles/how-to-play-court-piece/) or Rang, and in Suriname and the Netherlands as Troefcall, with their own scoring.
 
@@ -87,7 +87,7 @@ The first team to reach **7 points** wins the game.
 
 ## Where the world plays it
 
-Hokm ranks second among traditional games on our page for [Iran](/world/iran/). Persian Wikipedia calls it very popular with Iranians, and Pagat lists it first among the card games played in Iran today. When you are ready for bidding, try its Iranian neighbor with [how to play shelem](/articles/how-to-play-shelem/), then see what the rest of the world plays on [The Game Atlas](/world/).
+Hokm ranks second among traditional games on our page for [Iran](/world/iran/). Persian Wikipedia calls it very popular with Iranians, and Pagat calls it the most popular card game in Iran. When you are ready for bidding, try its Iranian neighbor with [how to play shelem](/articles/how-to-play-shelem/), then see what the rest of the world plays on [The Game Atlas](/world/).
 
 ## Sources
 

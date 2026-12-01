@@ -16,7 +16,7 @@ This guide teaches the standard identity mode (身份局), the classic multiplay
 
 ## Where does Sanguosha come from?
 
-Sanguosha was designed by Huang Kai (KayaK) and published by YOKA Games (游卡) in China, with the first edition dated 2008. Its basic rules are very close to the Italian card game *Bang!*, while its heroes come straight from the Three Kingdoms story. Chinese Wikipedia calls its online version the first commercial online tabletop game in mainland China.
+Sanguosha was designed by Huang Kai (KayaK), Han Xu, and others, and published by YOKA Games (游卡) in China, with the first edition dated 2008. Its basic rules are very close to the Italian card game *Bang!*, while its heroes come straight from the Three Kingdoms story. Chinese Wikipedia calls its online version the first commercial online tabletop game in mainland China.
 
 ## What do you need to play Sanguosha?
 
@@ -37,13 +37,13 @@ How many of each role? Use this table.
 | 9 | 1 | 3 | 4 | 1 |
 | 10 | 1 | 3 | 4 | 2 |
 
-For six players, rulebooks list two splits: one Minister, three Rebels, and one Turncoat, or one Minister, two Rebels, and two Turncoats. Pick one before you deal.
+For six players, rulebooks list two splits: one Minister, three Rebels, and one Turncoat, or one Minister, two Rebels, and two Turncoats. The English rulebook also allows eight players to use two Ministers, three Rebels, and two Turncoats. Pick one before you deal.
 
 ## How do you set up a game of Sanguosha?
 
 1. **Deal the roles** face down. The Monarch turns theirs face up. Everyone else looks at theirs in secret.
 2. **Choose heroes.** Each player takes a hero card and places it face up. Heroes in the base game have 3 or 4 health.
-3. **Set health.** In a standard game the Monarch gets one extra health point on top of their hero's total.
+3. **Set health.** The Monarch gets one extra health point on top of their hero's total. Chinese rule summaries apply this in games of five or more players.
 4. **Deal four cards** from the shuffled deck to each player.
 5. **The Monarch takes the first turn,** and play continues around the table counterclockwise.
 
@@ -92,7 +92,7 @@ The game ends the moment the Monarch dies or the last Rebel and Turncoat fall.
 
 ## What are the common Sanguosha variations?
 
-- **1 vs 1 and 3 vs 3 modes.** The rulebook includes these smaller modes, each with its own way of picking heroes and its own rewards.
+- **1 vs 1 and 3 vs 3 modes.** The English rulebook includes these smaller modes, each with its own way of picking heroes and its own rewards. The 3 vs 3 mode uses its own expansion pack.
 - **Expansions.** Many official expansions add new heroes. The powerful **demi-gods** (神武将) arrived with the first one, and plenty of groups leave them out.
 - **More basic cards.** Some editions add basic cards beyond the three above, such as **Wine** (酒).
 - **Online play.** Sanguosha also has an official online version.

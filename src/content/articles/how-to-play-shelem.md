@@ -10,7 +10,7 @@ draft: false
 ---
 Shelem is an Iranian partnership game that builds on Hokm. You still play tricks in teams of two, but now the cards are worth points, and before each hand the teams bid on how many points they can take. The winning bidder picks up four hidden cards, buries four, and names trumps by leading. It is also called **Rok**. The name comes from the French *chelem*, a slam, which is the dream of every bidder: taking every trick.
 
-**The quick answer:** four players in two partnerships. Deal 12 cards each and 4 face down as the **widow**. Players bid in steps of 5, starting at 100, for how many of the hand's 165 points their team will take. The highest bidder takes the widow, discards 4, and leads; the suit of that first card is trumps. Follow suit if you can. Aces and tens are worth 10, fives are worth 5, and every trick is worth 5. Make your bid and you score it; fall short and you lose it.
+**The quick answer:** four players in two partnerships. Deal 12 cards each and 4 face down as the **widow**. Players bid in steps of 5, starting at 100, for how many of the hand's 165 points their team will take. The highest bidder takes the widow, discards 4, and leads; the suit of that first card is trumps. Follow suit if you can. Aces and tens are worth 10, fives are worth 5, and every trick is worth 5. Fall short of your bid and you lose it; make it, and tables differ on whether you score the bid or the points you took.
 
 ## What do you need to play shelem?
 
@@ -27,7 +27,7 @@ Shelem is an Iranian partnership game that builds on Hokm. You still play tricks
 | Each five | 5 |
 | Each trick won | 5 |
 
-Four aces, four tens, and four fives make 100 points. Thirteen tricks at 5 each add 65. That is **165 points** in every hand.
+Four aces, four tens, and four fives make 100 points. Only 12 tricks are played, but the hakem's four discards count as a 13th trick, so tricks add 65. That is **165 points** in every hand.
 
 ## How do you set up shelem?
 
@@ -41,11 +41,11 @@ Bidding starts with the player to the dealer's right and goes around the table.
 - **The minimum bid is 100.** Each bid must be higher than the last, in steps of 5: 100, 105, 110, and so on.
 - **Passing is final.** Once you pass, you cannot bid again that hand.
 - **Bidding ends** when three players have passed. The last bidder becomes the **hakem** (declarer), and that bid is the team's contract.
-- **Shelem.** A bid to take every trick is a bid for a shelem, the biggest call in the game.
+- **Shelem.** A bid to take every trick is a bid for a shelem. Persian Wikipedia places it above 165 in the bidding, and some groups allow even bigger calls by agreement.
 
 ### What happens with the widow?
 
-The hakem picks up the four widow cards, then puts any four cards face down. Those discards count for the hakem's team, so burying a ten or a five banks its points.
+The hakem picks up the four widow cards, then puts any four cards face down. In most accounts those discards count as a trick won by the hakem's team, so burying a ten or a five banks its points. English Wikipedia leaves open whether they go to the winner of the last trick instead, as in the American game Rook.
 
 ## How does a turn work in shelem?
 
@@ -59,20 +59,20 @@ Partners combine their tricks. At the end, each team counts its aces, tens, and 
 
 ## How do you score shelem?
 
-- **The bidding team makes its contract:** it scores the amount it bid. Taking extra points earns nothing more.
+- **The bidding team makes its contract:** tables differ here. English Wikipedia says the team scores all the points it took, with no cap at the bid. Persian Wikipedia gives both methods: score the points you took, or score only the amount you bid. Agree on one before you start.
 - **The bidding team falls short:** it loses the amount it bid.
 - **The defending team** always scores the points it actually took.
 - **Shelem:** a team that bids and takes every trick scores **330**, double the whole hand. Fail, and it loses 330.
 
 ### How do you win?
 
-Teams agree on a target score before they start, and the first team to reach it wins. Persian sources give more than one target, so settle yours at the table.
+Teams agree on a target score before they start, and the first team to reach it wins. Persian Wikipedia gives 660 or 1200 as common targets, so settle yours at the table.
 
 ## What are the common shelem variations?
 
 - **Jokers:** add a red joker worth 20 and a black joker worth 15, bringing the hand to 200 points.
 - **Heavier aces:** each ace is worth 15, for a 185-point hand.
-- **Harsher failure:** in some groups, a bidding team that fails and also took fewer points than its opponents loses double its bid.
+- **Harsher failure:** English Wikipedia says a bidding team that fails and also took fewer points than its opponents loses double its bid; some double the loss only when the team took less than half its bid. Persian Wikipedia simply subtracts the bid.
 - **Shelem bonus:** some score a successful shelem as twice the bid instead of 330.
 - **Other contracts:** instead of naming trumps with the first lead, the hakem may call **Nares** (card order reversed, no trumps), **Ace-Nares** (reversed, but aces stay high), or **Sarres** (normal order, no trumps).
 - **Two players:** Persian Wikipedia describes a two-player version where cards on the table stand in for partners.
@@ -83,7 +83,7 @@ Teams agree on a target score before they start, and the first team to reach it 
 - **Bid with your partner in mind.** You only need to make the contract as a team, so leave room for what your partner probably holds.
 - **Bury points in the widow discard.** If you are the hakem, a ten or a five you cannot protect is safest in your discards.
 - **Feed your partner points.** When your partner is sure to win a trick, throw a five or a ten onto it.
-- **Remember the tricks count too.** At 5 points each, the 13 tricks are worth 65, more than a third of the hand.
+- **Remember the tricks count too.** At 5 points each, the 12 tricks played plus the hakem's discards are worth 65, more than a third of the hand.
 
 ## Where the world plays it
 

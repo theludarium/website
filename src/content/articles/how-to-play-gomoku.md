@@ -60,7 +60,7 @@ Sources do not agree on every detail, such as whether these limits apply to both
 
 ### Renju
 
-**Renju** is the tournament form of five in a row, governed by the **Renju International Federation**. It exists because the first player has a big advantage in plain gomoku, so it limits Black only:
+**Renju** is a tournament form of five in a row, governed by the **Renju International Federation**. It exists because the first player has a big advantage in plain gomoku, so it limits Black only:
 
 - Black may not make a **double three**, a **double four**, or an **overline**. If Black does, without making five at the same moment, Black **loses**, provided White points it out.
 - Black's one allowed fork is the **four-three**: a four and an open three made by the same stone.
@@ -84,7 +84,7 @@ Because Black is too strong. In 1994, the researcher L. Victor Allis proved that
 
 ## Where the world plays it
 
-Omok ranks among the traditional games on The Game Atlas in [South Korea](/world/south-korea/), where five in a row on a baduk board is the first board game many children learn. See how it ranks next to every other game on [The Game Atlas](/world/).
+Omok ranks among the traditional games on The Game Atlas in [South Korea](/world/south-korea/), where five in a row is often played casually on a baduk board. See how it ranks next to every other game on [The Game Atlas](/world/).
 
 Same stones, deeper game: learn [how to play Go](/articles/how-to-play-go/). For another line-up game, try [how to play Connect Four](/articles/how-to-play-connect-four/).
 

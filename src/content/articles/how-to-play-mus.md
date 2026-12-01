@@ -8,7 +8,7 @@ tags: ["how to play mus", "mus rules", "mus card game", "spanish card games", "Ã
 games: ["mus"]
 draft: false
 ---
-Mus is the card game of Spanish bars, student flats, and family tables. Four players in two teams each hold just four cards, and they bet on who holds the best hand in four different ways. It is a betting game played for no money, which makes it rare, and the bluffing is half the fun. Partners are even allowed to tell each other what they hold, using a set of faces everyone at the table knows. Pagat traces the game to the Basque Country and says it is now played all over Spain.
+Mus is the card game of Spanish bars, student flats, and family tables. Four players in two teams each hold just four cards, and they bet on who holds the best hand in four different ways. It is a betting game that is usually played for no money at all, and the bluffing is half the fun. Partners are even allowed to tell each other what they hold, using a set of faces everyone at the table knows. Pagat traces the game to the Basque Country and says it is now played all over Spain.
 
 **The quick answer:** four players in two teams get four cards each from a 40-card Spanish deck. If everyone says **mus**, players swap unwanted cards for new ones; if anyone refuses, the bidding begins. Teams then bet on four contests in order: **grande** (the highest hand), **chica** (the lowest hand), **pares** (pairs), and **juego** (a card total of 31 or more). You can pass, bet, raise, or bet the whole game with **Ã³rdago**. Points are counted with stones, and the first team to 40 wins the game.
 

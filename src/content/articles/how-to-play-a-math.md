@@ -12,7 +12,7 @@ A-Math is a crossword game where the words are **equations**. Players draw tiles
 
 **The quick answer:** each player draws eight tiles. On your turn, place tiles in one line across or down to make a true equation that connects to the board (the first one covers the center star). Score the points on your tiles, using any bonus squares you covered, then draw back up to eight. Use all eight tiles in one turn for a 40-point bonus. When the bag is empty and someone plays out, the game ends and the highest score wins.
 
-A note on sources: A-Math's full rules are published mainly in Thai. This guide follows the rules as set out on Thai Wikipedia, which are written for two players. If you play in a league or school competition, its rules sheet comes first.
+A note on sources: A-Math's full rules are published mainly in Thai. This guide follows the rules as set out on Thai Wikipedia, which are written for two sides. If you play in a league or school competition, its rules sheet comes first.
 
 ## What do you need to play A-Math?
 
@@ -104,7 +104,7 @@ If you think your opponent's equation is wrong, you can **challenge** it. If the
 
 - **Casual timing.** Friendly games often give each turn a limit of about three minutes.
 - **Competition timing.** National competitions use a chess clock with 22 minutes per player for the whole game, and every minute over costs 10 points.
-- **More players.** Sets are listed for two to four players, but the rules above, including the end-game bonus, are written for two.
+- **Teams.** The Thai rules are written for two sides, and each side can be one player or a pair playing as a team.
 
 ## Tips for your first game of A-Math
 
@@ -119,11 +119,10 @@ If you enjoy the board and bag side of A-Math, see our guide on [how to play Scr
 
 ## Where the world plays it
 
-In [Thailand](/world/thailand/), A-Math is played as a mind sport for students. EduPLOYS, the Thai company that publishes it, runs A-Math championships all year at provincial, regional, and national levels, and in 2024 it partnered with Sripatum University and a Thai association for educational board games to offer university scholarships to national champions. See what else Thailand plays, and explore the rest of the world, on [The Game Atlas](/world/).
+In [Thailand](/world/thailand/), A-Math is played as a mind sport for students. EduPLOYS, the Thai company that markets it as its flagship educational board game, runs A-Math championships all year at provincial, regional, and national levels, and in 2024 it partnered with Sripatum University and a Thai association for educational board games to offer university scholarships to national champions. See what else Thailand plays, and explore the rest of the world, on [The Game Atlas](/world/).
 
 ## Sources
 
 - [A-MATH (เอแม็ท), Thai Wikipedia](https://th.wikipedia.org/wiki/เอแม็ท)
 - [EduPLOYS championship announcement, ThaiPR.NET (21 September 2023, in Thai)](https://www.thaipr.net/?p=3386863)
 - [EduPLOYS, Sripatum University, and the educational board games association national championship, ThaiPR.NET (15 March 2024, in Thai)](https://www.thaipr.net/?p=3453777)
-- [A-Math listing, Board Game Oracle](https://www.boardgameoracle.com/boardgame/price/qnzG0tKBIO/a-math)

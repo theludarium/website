@@ -47,7 +47,7 @@ The Star names the special cards as the 2, 3, 8, Q, A, K, and J. Their usual rol
 
 ### How do you dodge a pick-up card?
 
-If a 2 or 3 is played at you, you can often pass the penalty along by playing a pick-up card of your own, so the next player faces it instead. Some groups also let an ace block a pick-up. If you cannot pass it on, pick up the cards.
+If a 2 or 3 is played at you, you can often pass the penalty along by playing a pick-up card of the same number (some groups also accept one of the same suit), so the next player faces it instead. Some groups also let an ace block a pick-up. If you cannot pass it on, pick up the cards.
 
 ### How do question cards work?
 
@@ -55,7 +55,7 @@ A queen or an 8 is a **question**. When you play one, you must cover it with an 
 
 ## How do you win at Kadi?
 
-1. **Call "Niko Kadi."** When you know you can go out on your next turn, announce it. In the common rules, if you do not call it, you cannot win.
+1. **Call "Niko Kadi."** When you know you can go out on your next turn, announce it. In the written rules that cover it, if you do not call it, you cannot win.
 2. **Go out in one move.** On your next turn, play all your remaining cards at once.
 3. **Finish on ordinary cards.** You cannot win by playing out a pick-up, jump, kickback, or a question with no answer. Your last cards must be ordinary **answer** cards, or a question followed by its answer.
 

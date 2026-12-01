@@ -10,7 +10,7 @@ draft: false
 ---
 Tong-its is the Philippines' own rummy game, made for exactly three players. You draw, build sets and runs, and race to either use every card in your hand or catch your opponents holding more points than you. What makes it special is the bluff at the heart of it: at the start of your turn you can call a **Draw** and dare the others to show their hands. Add **sapaw**, laying your cards on someone else's melds to block them, and you get a game that is equal parts patience and nerve.
 
-**The quick answer:** deal 12 cards each to three players, 13 to the dealer. On your turn, draw from the stock (or take the last discard if it makes a meld), lay down sets and runs if you like, add cards to any melds on the table, and discard. Win by melding every card (Tong-its), by calling a Draw and having the lowest points, or by having the lowest points when the stock runs out.
+**The quick answer:** deal 13 cards to the dealer and 12 to each of the other two players. On your turn, draw from the stock (or take the last discard if it makes a meld), lay down sets and runs if you like, add cards to any melds on the table, and discard. Win by melding every card (Tong-its), by calling a Draw and having the lowest points, or by having the lowest points when the stock runs out.
 
 ## What do you need to play Tong-its?
 
@@ -93,7 +93,7 @@ Some groups also keep a side pot, which goes to anyone who wins two hands in a r
 
 - **Two instead of three**: some groups pay 2 points rather than 3 for Tong-its, secret fours, and a challenged Draw.
 - **Long runs**: some pay an extra 3 points for a run of five or more cards.
-- **Jokers**: Wikipedia notes a mode with two jokers added, mostly seen in apps.
+- **Jokers**: Wikipedia describes a Joker mode that adds the two jokers to the deck.
 
 Agree on your bonuses before the deal.
 
@@ -107,7 +107,7 @@ Agree on your bonuses before the deal.
 
 ## Where the world plays Tong-its
 
-Tong-its is one of the signature traditional games of the [Philippines](/world/philippines/), where it gained popularity in Luzon in the 1990s and now has many phone app versions too. See where it ranks on the Philippines page, or explore every country on [The Game Atlas](/world/). New to rummy games in general? Start with [how to play rummy](/articles/how-to-play-rummy/).
+Tong-its is one of the signature traditional games of the [Philippines](/world/philippines/), where Pagat says it appeared in the late 20th century and caught on in the north of the country. It now has many phone app versions too. See where it ranks on the Philippines page, or explore every country on [The Game Atlas](/world/). New to rummy games in general? Start with [how to play rummy](/articles/how-to-play-rummy/).
 
 ## Sources
 

@@ -98,9 +98,10 @@ At home, plenty of tables drop the timer or simply keep a running point total ac
 
 ## Where the world plays it
 
-Rummikub is a family staple in many countries, and [South Korea](/world/south-korea/) is one of its strongholds. It won a Best Game Award in Korea in 2005, and in the first half of 2026 Rummikub Classic was the second best-selling family game at Korea Boardgames, its local publisher. See what else South Korea plays, and explore the rest of the world, on [The Game Atlas](/world/).
+Rummikub is a family staple in many countries, and [South Korea](/world/south-korea/) is one of its strongholds. In the first half of 2026 Rummikub Classic was the second best-selling family game at Korea Boardgames, its local publisher. See what else South Korea plays, and explore the rest of the world, on [The Game Atlas](/world/).
 
 ## Sources
 
 - [Rummikub official rules, English (rummikub.com)](https://rummikub.com/wp-content/uploads/2019/12/2600-English-1.pdf)
 - [Rummikub rules page with editions and languages (rummikub.com)](https://rummikub.com/rules/)
+- [Korea Boardgames bestseller ranking, first half of 2026](https://www.koreaboardgames.com/plan/planDetail?boardCd=specialEx&postNo=167)

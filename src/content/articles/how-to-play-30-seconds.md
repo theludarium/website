@@ -74,7 +74,7 @@ The rulebook itself suggests a few:
 - **Easier cards for children.** Younger players may choose which side of the card to describe, whatever colour square they are on.
 - **Three players.** One person describes for the whole game, alternating between the other two, who each play as their own team.
 
-Many tables also play the clue rules more loosely than the rulebook, which keeps the game moving. If you do, agree on it first. **30 Seconds Junior** is a separate version for younger players.
+If your group wants to play the clue rules more loosely than the rulebook, agree on it first. **30 Seconds Junior** is a separate version for younger players.
 
 ## Tips for your first game of 30 Seconds
 
@@ -86,7 +86,7 @@ Many tables also play the clue rules more loosely than the rulebook, which keeps
 
 ## Where the world plays it
 
-[South Africa](/world/south-africa/) is home to 30 Seconds, and it remains the family favourite there. In a 2025 poll on X run by Gauteng radio station Hot 102.7FM, voters picked it from a short list of four games, well ahead of Monopoly: 59.3 percent to 22.3 percent. It is sold in mainstream supermarkets in English and in Afrikaans as **30 Sekondes**, and it has also been published in Ireland and translated for other countries. See what else South Africa plays, from morabaraba to thunee, and explore the rest of the world on [The Game Atlas](/world/).
+[South Africa](/world/south-africa/) is home to 30 Seconds, and it remains the family favourite there. In a 2025 poll on X run by Gauteng radio station Hot 102.7FM, voters picked it from a short list of four games, well ahead of Monopoly: 59.3 percent to 22.3 percent. It is sold in English and in an Afrikaans edition, and it has also been published in Ireland and translated for other countries. See what else South Africa plays, from morabaraba to thunee, and explore the rest of the world on [The Game Atlas](/world/).
 
 ## Sources
 

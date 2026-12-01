@@ -44,7 +44,7 @@ In most written rules, the winning bidder leads the first trick. After that, the
 - **If someone has already trumped,** play a higher trump if you can.
 - **If you have no card of the suit and no trump,** play anything.
 
-**Trumps cannot be led** until a trump has been played to an earlier trick. Once one has, anyone may lead them.
+In most written rules, **trumps cannot be led** until a trump has been played to an earlier trick. Once one has, anyone may lead them. Turkish Wikipedia words it differently: the opening lead cannot be a trump unless the leader holds the ace, king, and queen of trumps and plays them one after another.
 
 The highest trump wins the trick. If no trump was played, the highest card of the suit led wins.
 
@@ -54,7 +54,7 @@ This is where tables differ most. The most common pattern in the sources:
 
 - **If the bidder makes the contract,** they score. One common formula is 10 points for each trick bid, plus 1 for each extra trick.
 - **If the bidder fails,** they lose points: either the size of the bid, or ten times the bid, depending on the source. Hürriyet's rules also sink a bidder who takes three or more tricks above the bid.
-- **The other players** score for the tricks they take. Hürriyet's rules add that each of them must take at least one trick, or they lose points too.
+- **The other players** generally score for the tricks they take, though the sources give no single formula. Hürriyet's rules add that each of them must take at least one trick, or they lose points too.
 
 Turkish rules say a player who fails *batar*, from the verb meaning "to sink." Players agree on a target before starting. Hürriyet gives 51 as the usual one.
 

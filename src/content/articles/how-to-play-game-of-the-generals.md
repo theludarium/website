@@ -52,7 +52,7 @@ On your turn, move one piece one square **forward, backward or sideways**. Piece
 
 ### Challenging
 
-Move a piece onto a square holding an enemy piece and you make a **challenge**. The arbiter looks at both pieces privately and removes the loser, handing it back to its owner face down, so neither player learns the other's rank. The arbiter must not give away any information about the pieces.
+Move a piece onto a square holding an enemy piece and you make a **challenge**. The arbiter looks at both pieces privately and removes the loser and hands it back to its owner without showing it, so neither player learns the other's rank. The arbiter must not give away any information about the pieces.
 
 These are the challenge rules:
 
@@ -60,7 +60,7 @@ These are the challenge rules:
 - **Equal ranks:** both pieces are removed. Players call this a **split**.
 - **Spy:** a spy beats every officer, from the sergeant all the way up to the 5-star general.
 - **Private:** a private beats a spy, and loses to every officer.
-- **Flag:** any piece that challenges the flag captures it, even the other player's flag.
+- **Flag:** any piece that challenges the flag captures it, even your own flag.
 
 That circle of spy, general and private is the heart of the game. Your spies are the only answer to the enemy generals, and a lowly private is the only answer to a spy.
 
@@ -91,7 +91,7 @@ When the game ends, it is good manners to let your opponent look at your survivi
 
 ## Where the world plays it
 
-Game of the Generals appears in the rankings for the [Philippines](/world/philippines/) on The Game Atlas. Sofronio H. Pasola Jr. invented it in the Philippines in 1970, inspired by his son Ronnie, who suggested the spies. The game was released to the public on 28 February 1973. It became a campus craze: the University of Santo Tomas opened its first Game of the Generals tournament on 7 July 1974, and universities across Metro Manila took part in an annual inter-school meet. Explore every country on [The Game Atlas](/world/).
+Game of the Generals appears in the rankings for the [Philippines](/world/philippines/) on The Game Atlas. Sofronio H. Pasola Jr. invented it in the Philippines in 1970, inspired by his son Ronnie, who suggested the spies. The game was released to the public on 28 February 1973. It became a campus craze: a Game of the Generals tournament at the University of Santo Tomas opened on 7 July 1974, and an inter-school meet was held every year. Explore every country on [The Game Atlas](/world/).
 
 ## Sources
 

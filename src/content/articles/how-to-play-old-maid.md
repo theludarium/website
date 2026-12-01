@@ -59,7 +59,7 @@ A related version, **Jiji-baba-nuki**, keeps the joker in the deck and also remo
 
 ## Where the world plays Old Maid
 
-Babanuki is one of the best-loved traditional card games in [Japan](/world/japan/), and it sits at or near the top of the country's favorite card game surveys. Japanese Wikipedia notes it appeared in Japan in 1907 under the name お婆抜き. See it beside Daifugo on the Japan page, or explore every country on [The Game Atlas](/world/). Ready for the next step up? Try [how to play Daifugo](/articles/how-to-play-daifugo/).
+Babanuki is one of the best-loved traditional card games in [Japan](/world/japan/), and it topped a 2014 Mynavi News survey of women's favorite card games. Japanese Wikipedia notes it appeared in Japan in 1907 under the name お婆抜き. See it beside Daifugo on the Japan page, or explore every country on [The Game Atlas](/world/). Ready for the next step up? Try [how to play Daifugo](/articles/how-to-play-daifugo/).
 
 ## Sources
 

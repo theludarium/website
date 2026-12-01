@@ -8,7 +8,7 @@ tags: ["how to play morabaraba", "morabaraba rules", "umlabalaba", "south africa
 games: ["morabaraba"]
 draft: false
 ---
-Morabaraba is South Africa's own strategy board game, a two-player battle of lines and position. Each player has 12 pieces called **cows**, and the goal is to line up three in a row, a **mill**, so you can **shoot** one of your opponent's cows off the board. It is played everywhere from championship halls to street corners, where boards are scratched on the ground and bottle tops stand in for cows. Its fans love it because the rules take five minutes, but the strategy runs deep. It is also known as **umlabalaba**, **mlabalaba**, and **mmela** in Setswana, among other names.
+Morabaraba is South Africa's own strategy board game, a two-player battle of lines and position. Each player has 12 pieces called **cows**, and the goal is to line up three in a row, a **mill**, so you can **shoot** one of your opponent's cows off the board. Its fans love it because the rules take five minutes, but the strategy runs deep. It is also known as **umlabalaba**, **mlabalaba**, and **mmela** in Setswana, among other names.
 
 **The quick answer:** take turns placing your 12 cows on the 24 points of the board. Whenever you make a row of three on a line, a mill, shoot one of your opponent's cows. Once everyone is placed, take turns sliding a cow along a line to a neighboring empty point, still making mills and shooting. When you are down to three cows, you may fly to any empty point. Reduce your opponent to two cows, or leave them with no move, and you win.
 
@@ -84,7 +84,7 @@ Morabaraba belongs to the morris family of games. Compared with **nine men's mor
 
 ## Where the world plays it
 
-Morabaraba ranks among the traditional games on The Game Atlas in [South Africa](/world/south-africa/), where it is a recognized national sport, part of the government's Indigenous Games Festival, and played with bottle caps on township streets. See how it ranks next to every other game on [The Game Atlas](/world/).
+Morabaraba ranks among the traditional games on The Game Atlas in [South Africa](/world/south-africa/), where it is a recognized national sport, and part of the government's Indigenous Games Festival. See how it ranks next to every other game on [The Game Atlas](/world/).
 
 If you like a game where every piece matters, try [how to play checkers](/articles/how-to-play-checkers/) or [how to play chess](/articles/how-to-play-chess/).
 

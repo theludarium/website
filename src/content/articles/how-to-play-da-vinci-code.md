@@ -8,19 +8,19 @@ tags: ["how to play da vinci code", "da vinci code board game rules", "coda game
 games: ["da-vinci-code"]
 draft: false
 ---
-The Da Vinci Code, known in many countries as **Coda**, is a small deduction game about cracking the other players' secret numbers. Everyone keeps a row of hidden number tiles, always sorted from low to high, and takes turns pointing at an opponent's tile and guessing what it is. Every correct guess gives away a little more of the puzzle, and every wrong one gives away a little of yours. It plays 2 to 4 people in about 15 minutes, and the click of a tile flipping face up is the whole drama. Despite the name, it is not the board game based on the novel, which is a separate game.
+The Da Vinci Code, also sold as **Coda**, is a small deduction game about cracking the other players' secret numbers. Everyone keeps a row of hidden number tiles, always sorted from low to high, and takes turns pointing at an opponent's tile and guessing what it is. Every correct guess gives away a little more of the puzzle, and every wrong one gives away a little of yours. It plays 2 to 4 people, a game is short, and the click of a tile flipping face up is the whole drama. Despite the name, it is not the board game based on the novel, which is a separate game.
 
 **The quick answer:** each player draws a few hidden tiles and stands them in a row in number order, lowest on the left. On your turn, draw a tile, then point to one of an opponent's hidden tiles and guess its number. If you are right, their tile is turned face up, and you may guess again or stop and add your new tile to your row, still hidden. If you are wrong, you add your new tile to your row face up, for everyone to see. The last player with any hidden tiles left wins.
 
 ## A note on the rules in this guide
 
-The Da Vinci Code is printed by many publishers around the world, including Korea Boardgames in South Korea, and editions differ in their tiles and extra rules. We could not get a copy of an official publisher rules sheet for this guide. So this is a short introduction covering only the core game, where the sources we could check agree. If your box includes a rules sheet, follow it, especially for any special tiles.
+The Da Vinci Code has more than one edition, including Korea Boardgames' in South Korea, and editions differ in their tiles and extra rules. We could not get a copy of an official publisher rules sheet for this guide. So this is a short introduction covering only the core game, where the sources we could check agree. If your box includes a rules sheet, follow it, especially for any special tiles.
 
 ## What do you need to play The Da Vinci Code?
 
 The classic set has number tiles in two colors, **black and white**, with each color numbered **0 to 11**. The tiles stand on edge so only their owner can see the numbers. Some editions add a special **dash tile** in each color, and newer editions have changed the set further, so check what is in your box.
 
-The game plays **2 to 4 players**, ages 8 and up.
+The core rules cover **2 to 4 players**. Check your box for the age range.
 
 ## How do you set up The Da Vinci Code?
 
@@ -60,6 +60,5 @@ When all of your tiles are face up, you are out. The game continues until only o
 
 ## Sources
 
-- [Coda (Da Vinci Code) game page with box description, BoardGameFYI](https://boardgamefyi.com/games/coda/)
 - [Coda rules summary, Lehi Innovation board game rules project](https://lehi-innovation.github.io/boardgame-rules/rules/coda/)
 - [2026 first-half best seller rankings (Korea Boardgames)](https://www.koreaboardgames.com/plan/planDetail?boardCd=specialEx&postNo=167)

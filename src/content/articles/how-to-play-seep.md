@@ -1,7 +1,7 @@
 ---
 title: "How to Play Seep: Rules, Houses, and Sweeps"
 seoTitle: "How to Play Seep: Rules and Setup"
-description: "How to play seep, the partnership fishing game of Punjab: the bid, capturing cards, building and breaking houses, sweeps, spade scoring, and the 30-point game."
+description: "How to play seep, the partnership fishing game of Punjab: the bid, capturing cards, building and breaking houses, sweeps, spade scoring, and the 100-point game."
 pubDate: 2026-11-30
 category: How to Play
 tags: ["how to play seep", "seep rules", "sweep card game", "seep card game", "pakistan card games", "punjab card games", "fishing card games"]
@@ -86,7 +86,7 @@ Players decide in advance how many baazis to play. The next deal is made by a me
 
 ## How is seep scored in Punjab and Pakistan?
 
-Pagat records an older **30-point version** played in the Punjab, both in India and in Pakistan. Play is the same, with different scoring:
+Pagat records another, possibly older **30-point version** played in the Punjab, both in India and in Pakistan. Play is the same, with different scoring:
 
 | Card | Points |
 | --- | --- |

@@ -28,7 +28,7 @@ Suits break ties between cards of the same rank. In the Philippines, according t
 
 **diamonds, hearts, spades, clubs**
 
-So the 2 of diamonds is the strongest card, and the 3 of clubs is the weakest. (The Hong Kong game ranks suits differently; see the variations below.)
+So the 2 of diamonds is the strongest card, and the 3 of clubs is the weakest. (Standard Big Two ranks suits differently; see the variations below.)
 
 ## How do you set up a game of Pusoy Dos?
 
@@ -73,13 +73,13 @@ The standard Big Two count works the other way: the winner scores nothing, and e
 Big Two is of Cantonese origin and, as Wikipedia puts it, is popular across East and Southeast Asia. A few names you will meet:
 
 - **Pusoy Dos** in the Philippines. Do not mix it up with plain **Pusoy**, a different game where you split 13 cards into three poker hands.
-- **Choi dai di** in Cantonese, and **cap sa** in Hokkien, a name also commonly used in Indonesia.
+- **Chor dai di** in Cantonese, and **cap sa** in Hokkien, a name also commonly used in Indonesia.
 - **Capsa banting** in Indonesia, which Pagat describes as related to Big Two but letting four of a kind or a straight flush be played as a bomb on a single 2.
 - **Tiến lên** in Vietnam is a cousin with its own rules. See [how to play Tiến lên](/articles/how-to-play-tien-len/).
 
 ## What are the common Big Two variations?
 
-- **Suit order**: the Hong Kong game ranks spades, hearts, clubs, diamonds, and the 3 of diamonds leads. Taiwan swaps clubs and diamonds.
+- **Suit order**: standard Big Two ranks spades, hearts, clubs, diamonds, and the 3 of diamonds leads. Some players in Taiwan and Hong Kong swap clubs and diamonds, so the 3 of clubs leads.
 - **Twos in straights**: groups disagree on whether straights like 2-3-4-5-6 or J-Q-K-A-2 are allowed and where they rank. Settle it before you deal.
 - **No playing after a pass**: in Indonesia, a player who passes cannot rejoin until the cards are cleared.
 - **Last-card warning**: some groups make you announce when you have one card left.
@@ -94,7 +94,7 @@ Big Two is of Cantonese origin and, as Wikipedia puts it, is popular across East
 
 ## Where the world plays Pusoy Dos
 
-Pusoy Dos ranks among the traditional favorites of the [Philippines](/world/philippines/), often named next to tong-its at family gatherings. See where it ranks on the Philippines page, or explore every country on [The Game Atlas](/world/).
+Pusoy Dos ranks among the traditional favorites of the [Philippines](/world/philippines/), where it is played alongside tong-its. See where it ranks on the Philippines page, or explore every country on [The Game Atlas](/world/).
 
 ## Sources
 

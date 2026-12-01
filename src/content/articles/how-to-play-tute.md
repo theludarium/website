@@ -81,8 +81,8 @@ Tute has many versions. These are the best known:
 - **The tute itself:** in some games, a player holding all four kings or all four horses can declare it after winning a trick and win at once. This is a variation, not part of the basic partnership game.
 - **Tute for two (tute corriente):** six cards each, with a face-up trump and a stock. While the stock lasts, you need not follow suit. You may swap the face-up trump for the seven of trumps (if it is an ace, three, or picture) or for the two (if it is a 4 to 7). You need 101 points to win.
 - **Tute habanero and tute americano:** two-player versions with eight cards each.
-- **Tute arrastrado:** for three or four players, thirteen cards each.
-- **Tute subastado:** for three or four, with the twos removed. Players bid for the right to name trumps and play alone against the others.
+- **Tute arrastrado:** for three players, thirteen cards each. Four can play, with the dealer sitting out each hand.
+- **Tute subastado:** for three (or four, with the dealer sitting out), with the twos removed. Players bid for the right to name trumps and play alone against the others.
 - **Tute cabrero:** three to six players, who drop out after losing four times.
 - **Guiñote:** a close relative. The jack ranks above the horse and is worth 3 (the horse is worth 2), and you sing a king with a jack.
 
@@ -96,7 +96,7 @@ Tute has many versions. These are the best known:
 
 ## Where the world plays it
 
-Tute ranks fourth among traditional games on our pages for [Spain](/world/spain/) and [Colombia](/world/colombia/). Spanish Wikipedia says it arrived from Italy in the late 18th century and replaced malilla as Spain's most popular trick-taking game, and that tute championships and professional players exist today, above all in Spain. In Colombia, it came with the Spanish deck and is still named among the country's most popular card games. Explore more on [The Game Atlas](/world/).
+Tute ranks fourth among traditional games on our pages for [Spain](/world/spain/) and [Colombia](/world/colombia/). Spanish Wikipedia says it arrived from Italy in the late 18th century and replaced malilla as Spain's most popular trick-taking game, and that tute championships and professional players exist today, above all in Spain and Morocco. In Colombia, it is still named among the country's most popular card games. Explore more on [The Game Atlas](/world/).
 
 ## Sources
 

@@ -45,7 +45,7 @@ Dummy (ดัมมี่) is Thailand's own rummy game. You draw, meld sets and
 2. **Meld and lay off** as you like.
 3. **Discard** one card face up.
 
-Your first take from the discard pile is a big moment, called **เกิด** (koet), "being born." Until then you are said to be "dark."
+Your first take from the discard pile is a big moment, called **เกิด** (koet), "being born." Knocking without ever having done this is a dark knock (below).
 
 ## How does a hand of Dummy end?
 
@@ -64,12 +64,12 @@ If nobody knocks before the stock runs out, the hand ends and the scores are cou
 
 ## How do you score Dummy?
 
-If someone knocks, the knocker wins the hand. If the stock runs out first, the player with the highest score wins. Cards you have melded (including the head and any speto) count for you, and the points still in your hand count against you.
+If someone knocks, the knocker wins the hand. If the stock runs out first, the hand is settled on the count below, and groups differ on the details. Cards you have melded (including the head and any speto) count for you, and the points still in your hand count against you.
 
 Pagat lists the main bonuses and penalties:
 
 - **Going out dark** earns a bonus: the dark knock above.
-- **Never melding** costs you. In Dummyland's rules, a player who was never "born" loses double.
+- **Never melding** costs you. In Dummyland's rules, a player who has melded nothing by the end loses double the points left in hand.
 - **Feeding a knock**: if you discard the card that lets the next player knock, you pay a penalty.
 - **Giving away a speto**: Dummyland takes 50 points off whoever discards one. The Dummy Club makes you pay if an opponent picks it up within a round.
 

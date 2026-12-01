@@ -112,7 +112,7 @@ The game is usually played to **3,000**. When a team reaches it, the higher scor
 
 ## How is buraco related to Italian burraco?
 
-Pagat treats them as related games in the canasta family, but they are not the same game. Pagat says buraco is related to canasta, began in South America probably in the 1940s, and that Italy's burraco has been very popular since the 1990s. Portuguese Wikipedia places the game's birth in Uruguay in the 1940s.
+Pagat treats them as related games, but they are not the same game. Pagat says buraco is related to canasta, began in South America probably in the 1940s, and that Italy's burraco has been very popular since the 1990s. Portuguese Wikipedia places the game's birth in Uruguay in the 1940s.
 
 Comparing Pagat's rules for the two, they share the 108-card deck, eleven-card hands, and a second eleven-card hand for each team (the morto in Brazil, the pozzetto in Italy). They differ in the details:
 

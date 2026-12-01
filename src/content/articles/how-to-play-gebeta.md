@@ -12,7 +12,7 @@ Gebeta (ገበጣ, also spelled gabata) is the mancala of Ethiopia and Eritrea, 
 
 **The quick answer:** dig or carve two rows of six holes and put four seeds in each. On your turn, lift all the seeds from one of your holes and sow them one by one, anticlockwise. Where your last seed lands in a hole with seeds, lift that hole and keep sowing; when it lands in an empty hole, your turn ends. A hole that reaches four seeds is a **home**, and homes are what you are fighting for. Hold more homes than your opponent, or all of them, and you win.
 
-An honest note before you start: **gebeta is a name for a family of games, not one fixed rule set.** Boards with two rows and with three rows are both used, and rules change from region to region. This guide teaches the two-row version filmed and described in a 2024 study of Ethiopian players, which is the most detailed recent account we could confirm. It also names the other documented versions, without inventing rules for them.
+An honest note before you start: **gebeta is a name for a family of games, not one fixed rule set.** Boards with two rows and with three rows are both used, and rules change from region to region. This guide teaches the 12-hole version described in a 2024 study of Ethiopian players, which is the most detailed recent account we could confirm. It also names the other documented versions, without inventing rules for them.
 
 ## What do you need to play gebeta?
 
@@ -64,7 +64,7 @@ Gebeta is played in **rounds**. Play continues until one player has lost some or
 
 ## Where the world plays it
 
-Gebeta ranks first among traditional games on The Game Atlas in [Ethiopia](/world/ethiopia/), where it is played in towns and rural areas alike and holds official cultural sport status. See how it ranks next to every other game on [The Game Atlas](/world/).
+Gebeta ranks first among traditional games on The Game Atlas in [Ethiopia](/world/ethiopia/), where it holds official cultural sport status. See how it ranks next to every other game on [The Game Atlas](/world/).
 
 If you enjoy games with no dice and no hidden information, try [how to play Go](/articles/how-to-play-go/) next.
 

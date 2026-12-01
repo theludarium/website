@@ -8,7 +8,7 @@ tags: ["how to play congklak", "congklak rules", "dakon", "congkak", "indonesian
 games: ["congklak"]
 draft: false
 ---
-Congklak is Indonesia's best-known traditional board game, a mancala played with shells or seeds on a long wooden board. In Java it is often called **dakon**, and Indonesia's museums and encyclopedias list many more regional names. Two players sow seeds around the board, one by one, and a single move can chain on and on as you pick up handful after handful. The small holes are called "fields" and the big end holes "granaries," so the whole game feels like a harvest you are trying to bring home. People love it because it is lively, easy to learn, and full of surprise turns that look impossible until you count them.
+Congklak is one of Indonesia's best-known traditional board games, a mancala played with shells or seeds on a long wooden board. In Java it is often called **dakon**, and Indonesia's museums and encyclopedias list many more regional names. Two players sow seeds around the board, one by one, and a single move can chain on and on as you pick up handful after handful. The small holes are called "fields" and the big end holes "granaries," so the whole game feels like a harvest you are trying to bring home. People love it because it is lively, easy to learn, and full of surprise turns that look impossible until you count them.
 
 **The quick answer:** put seven seeds in each of the fourteen small holes. On your turn, scoop all the seeds from one hole on your side and sow them one at a time, clockwise, into the holes that follow, including your own big store but never your opponent's. If your last seed lands in a hole with seeds in it, scoop those up and keep going. If it lands in your own store, take another turn. If it lands in an empty hole on your side, capture the seeds directly across. Most seeds in your store wins.
 
@@ -66,7 +66,7 @@ The game ends when one player cannot fill even a single hole, or concedes.
 
 - **Board size.** Seven holes a side is standard. Some Indonesian boards have nine a side, and other sizes are found across Southeast Asia.
 - **Opening.** Whether both players make the first move together varies from source to source, so settle it before you begin.
-- **Regional names and rules.** Indonesia has the widest variety of mancala games in the region, and local rules can change details such as the capture. In Malaysia and Brunei the game is **congkak**, and in the Philippines it is **sungka**, with rules that are almost the same. See [how to play sungka](/articles/how-to-play-sungka/).
+- **Regional names and rules.** Indonesia has the widest variety of mancala games in the region, and local rules can change details such as the capture. In Malaysia the game is **congkak**, and in the Philippines it is **sungka**, with rules that are almost the same. See [how to play sungka](/articles/how-to-play-sungka/).
 
 ## Tips for your first game of congklak
 
@@ -78,7 +78,7 @@ The game ends when one player cannot fill even a single hole, or concedes.
 
 ## Where the world plays it
 
-Congklak ranks among the traditional games on The Game Atlas in [Indonesia](/world/indonesia/), where Museum Sonobudoyo in Yogyakarta lists names from dakon in Java to dentuman lamban in Lampung. Today it is played most by children and at cultural events. See how it ranks next to every other game on [The Game Atlas](/world/).
+Congklak ranks among the traditional games on The Game Atlas in [Indonesia](/world/indonesia/), where Museum Sonobudoyo in Yogyakarta lists names from dakon in Java to dentuman lamban in Lampung. Today it is often used to teach children counting and is valued as part of Indonesia's cultural identity. See how it ranks next to every other game on [The Game Atlas](/world/).
 
 Looking for another game with no luck at all? Try [how to play Go](/articles/how-to-play-go/).
 

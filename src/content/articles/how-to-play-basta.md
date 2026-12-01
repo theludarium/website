@@ -61,7 +61,7 @@ When answers are disputed, the group decides. Agree before you start whether a m
 - **Basta numérica.** A numbers version described in Mexico's school materials: once a number is chosen, each player fills columns such as the number plus 1, minus 1, plus 10, and minus 10, then the total, and the first to finish shouts "basta."
 - **The boxed edition.** In Mexico, the toy company **Fotorama** sells a boxed game called **Basta!**, an electronic word game: you press a letter key as you give an answer, then hit the center button as fast as you can. It plays differently from the paper game, so follow its own instructions.
 
-The same family of games is played around the world under other names, including Stadt, Land, Fluss in Germany and petit bac in France. Parker Brothers turned the idea into the boxed game Scattergories in 1988.
+The same family of games is played around the world under other names, including Stadt, Land, Fluss in Germany and petit bac in France. In 1988 the idea became a boxed game in the United States, Scattergories.
 
 ## Tips for your first game of Basta
 

@@ -88,3 +88,4 @@ Halli Galli is played in many countries, and [South Korea](/world/south-korea/) 
 
 - [Halli Galli multilingual rules, including English (Amigo)](https://blog.amigo-spiele.de/content/ap/rule/01700-ES-AmigoRule.pdf)
 - [Halli Galli (German Wikipedia), for the four fruits and the spin-off games](https://de.wikipedia.org/wiki/Halli_Galli)
+- [Korea Boardgames bestseller ranking, first half of 2026](https://www.koreaboardgames.com/plan/planDetail?boardCd=specialEx&postNo=167)

@@ -60,7 +60,7 @@ Without a marriage, 120 is the most you can possibly take, so some tables do not
 
 The declarer turns the musik face up for all to see, adds it to their hand, and then gives **one unwanted card face down to each opponent**. Everyone now holds eight cards. Having seen the musik, the declarer may raise the bid, but never lower it.
 
-**Bomba:** many Polish tables let the declarer give up after seeing the musik instead of playing. Each opponent scores 60, and the declarer scores nothing. Groups limit how often you can do this, often to twice a game, and some ban it.
+**Bomba:** many Polish tables let the declarer give up after seeing the musik instead of playing. Each opponent scores 60, and the declarer scores nothing. Groups limit how often you can do this, usually to once or twice a game, and some ban it.
 
 ## How does a turn work in tysiąc?
 
@@ -101,7 +101,7 @@ Agree on your group's rule before you start.
 - **Four players:** Polish Wikipedia calls this the most popular and best-known version. One player sits out each hand, scoring the cards in the musik (50 for each ace, plus any marriage in it), while the other three play as normal.
 - **Two players:** ten cards each, and two musiks of two cards. The bidder takes one musik.
 - **Tysiąc dobierany:** a two-player game with six cards each and a stock, with no bidding.
-- **Four aces:** some players count all four aces as a 200-point declaration.
+- **Four aces:** some Russian versions count all four aces as a 200-point declaration.
 - **Redeal:** a player holding all four nines may ask for a new deal.
 - **Southern Poland:** Polish Wikipedia describes a partnership version with five cards each, played especially in the south.
 

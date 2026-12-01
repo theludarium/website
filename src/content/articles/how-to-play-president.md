@@ -1,14 +1,14 @@
 ---
 title: "How to Play President: Rules, Card Swaps, and Thailand's Slave"
 seoTitle: "How to Play President (Slave): Rules and Setup"
-description: "How to play President, the card game called Slave in Thailand: deal, card ranks, beating plays, clearing the pile, finishing titles, card swap, and scoring."
+description: "How to play President and its Thai cousin Slave: the deal, card ranks, beating plays, clearing the pile, finishing titles, the card swap, and scoring."
 pubDate: 2026-11-30
 category: How to Play
 tags: ["how to play president", "president card game rules", "slave card game", "ไพ่สลาฟ", "thai card games", "climbing card games"]
 games: ["president"]
 draft: false
 ---
-President is the card game where the table has a pecking order. Everyone races to get rid of their cards, and the order you finish in becomes your rank for the next hand: first out is the **President**, last out is at the bottom, and the bottom player has to hand their best card to the top. It goes by dozens of names around the world, from Scum to Rich Man Poor Man, and in Thailand it is **Slave** (ไพ่สลาฟ), where the winner is the King and the loser is the Slave. The rules take two minutes to learn. Climbing out of the bottom seat takes a lot longer.
+President is the card game where the table has a pecking order. Everyone races to get rid of their cards, and the order you finish in becomes your rank for the next hand: first out is the **President**, last out is at the bottom, and the bottom player has to hand their best card to the top. It goes by dozens of names around the world, from Scum to Rich Man Poor Man, and in Thailand a close relative is played as **Slave** (ไพ่สลาฟ). The rules take two minutes to learn. Climbing out of the bottom seat takes a lot longer.
 
 **The quick answer:** deal out a 52-card deck. The leader plays a single card or a set of equal cards. Each player in turn beats it with a higher set of the same size, or passes. When everyone passes, the last player clears the pile and leads again. The first player out becomes President and the last becomes the bottom rank, who gives their best card to the President next hand.
 
@@ -46,7 +46,7 @@ When everyone passes on a play, the cards are turned face down and set aside. Th
 
 ## What are the titles in President?
 
-Play continues until everyone but one player is out of cards. The finishing order gives everyone a title for the next hand. In the United States:
+Play continues until everyone but one player is out of cards. The finishing order gives everyone a title for the next hand. In Pagat's version:
 
 - First out: **President**
 - Second out: **Vice-President**
@@ -68,16 +68,16 @@ You can play just for the titles. If you want a score, Pagat suggests 2 points f
 
 ## How is Slave played in Thailand?
 
-Slave (สลาฟ) is the Thai member of the family. Pagat describes two key differences from basic President:
+Pagat describes Slave (สลาฟ) as a climbing game similar to President and gives two differences:
 
 - **Suits count for single cards**: spades are highest, then diamonds, hearts, and clubs. The 2 of spades is the top single and the 3 of clubs the lowest.
 - **Bigger sets beat smaller ones**: a single can be beaten by a pair of any rank, a pair by any three of a kind, and three of a kind by four of a kind.
 
-One Thai card app deals 13 cards each from a 52-card deck and names the finishers, in order, **King**, **Queen**, **Commoner**, and **Slave**, and it also lets players beat with runs. The sources for this page do not spell out how the Thai card swap works, so use the President swap above or your group's own rule, and agree on it before the deal.
+Pagat does not give the Thai deal, finishing titles, or card swap, so use the President rules above or your group's own, and agree on them before the deal.
 
 ## How is President related to Daifugo?
 
-Pagat says President is probably of Chinese origin and that its immediate ancestor is perhaps the Japanese game **Dai Hin Min**, better known today as Daifugo. The two still share the same heart: climb out of your hand, earn a title, and trade cards by rank. Daifugo adds runs, a joker, and famous local rules like the revolution. Read [how to play Daifugo](/articles/how-to-play-daifugo/) to compare.
+Pagat says President is probably of Chinese origin and that its immediate ancestor is perhaps the Japanese game **Dai Hin Min**, also called Daifugo. Both games have you climb out of your hand, earn a title, and trade cards by rank. Daifugo also uses runs, a joker, and local rules like the revolution. Read [how to play Daifugo](/articles/how-to-play-daifugo/) to compare.
 
 ## What are the common President variations?
 
@@ -99,10 +99,9 @@ President has a long list of house rules. A few you will meet:
 
 ## Where the world plays President
 
-As Slave, President ranks among the traditional favorites of [Thailand](/world/thailand/), a common game among Thai students and friends. See where it ranks on the Thailand page, or explore every country on [The Game Atlas](/world/).
+Slave, President's Thai cousin, appears among the traditional favorites of [Thailand](/world/thailand/). See where it ranks on the Thailand page, or explore every country on [The Game Atlas](/world/).
 
 ## Sources
 
 - [President (Pagat)](https://www.pagat.com/climbing/president.html)
 - [Card games in Thailand (Pagat)](https://www.pagat.com/national/thailand.html)
-- [ไพ่สลาฟ - King Slave (App Store description)](https://apps.apple.com/app/id6747152182)

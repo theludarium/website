@@ -28,7 +28,7 @@ Bao is a cousin of the two-row games many people know. Our guide on [how to play
 
 **For the beginner's game (Bao la kujifunza):** put **two seeds in every pit**, all 64 on the board. There are no seeds in hand, and the nyumba has no special powers.
 
-**For the full game (Bao la Kiswahili):** each player puts **6 seeds in the nyumba** and **2 seeds in each of the two pits to its right**. That is 10 on the board. The other **22 seeds stay in hand**. In Malawi, 8 seeds go in the nyumba instead, leaving 20 in hand.
+**For the full game (Bao la Kiswahili):** each player puts **6 seeds in the nyumba** and **2 seeds in each of the two pits to its right**. That is 10 on the board. The other **22 seeds stay in hand**. In Malawi, 8 seeds go in the nyumba instead, and sources differ on the rest of the setup.
 
 ## How does a turn work in Bao?
 
@@ -91,7 +91,7 @@ The exact handling of the nyumba varies a little between written sources. If you
 
 ## Where the world plays it
 
-Bao ranks among the traditional games on The Game Atlas in [Kenya](/world/kenya/), where it is strongest on the coast. The Smithsonian Folklife Festival notes that bao boards remain part of daily life in Old Lamu, and Lamu is one of the places that holds official tournaments. See how it ranks next to every other game on [The Game Atlas](/world/).
+Bao ranks among the traditional games on The Game Atlas in [Kenya](/world/kenya/), where it is strongest on the coast. The Smithsonian Folklife Festival notes that carved bao boards remain part of daily life in Old Lamu. See how it ranks next to every other game on [The Game Atlas](/world/).
 
 If you like games of pure calculation, try [how to play Go](/articles/how-to-play-go/) next.
 

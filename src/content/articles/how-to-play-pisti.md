@@ -1,7 +1,7 @@
 ---
 title: "How to Play Pishti (Pişti): Rules, Captures, and Scoring"
 seoTitle: "How to Play Pishti (Pişti): Rules and Setup"
-description: "How to play pishti, the Turkish card game of captures: the deal, matching the top card, jacks that take the pile, the 10-point pişti, card points, and the goal."
+description: "How to play pishti, the Turkish card game of captures: dealing, matching the top card, jacks that take the pile, the 10-point pişti, card points, and the goal."
 pubDate: 2026-11-30
 category: How to Play
 tags: ["how to play pishti", "pisti rules", "pişti", "pishti card game", "turkish card games", "fishing card games"]

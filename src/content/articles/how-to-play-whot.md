@@ -64,7 +64,7 @@ The special cards are what make Nigerian Whot so lively. Their exact effects var
 
 - **Stacking:** pick two and pick three can be passed on. If several players in a row play 2s, the first player who does not play a 2 draws two cards **for each** 2 played. Fives work the same way, with three cards for each 5.
 - **After hold on or suspension,** the next card still has to follow the normal rules: match the shape or number, or play a Whot.
-- **Where tables differ:** Pagat reports that some groups swap the meanings of 1 and 8 when more than two people play. Some play that a star 8 makes the next two players miss a turn. Wikipedia's description says the player of a general market also plays again.
+- **Where tables differ:** Pagat reports that with more than two players, some play that hold on only makes the next player miss a turn, while suspension lets the player of the 8 play again. Pagat's rules also make a star 8 skip the next two players. Wikipedia's description says the player of a general market also plays again.
 
 ### What do you have to say out loud?
 

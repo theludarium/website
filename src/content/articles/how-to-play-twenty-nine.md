@@ -85,14 +85,14 @@ Each team traditionally keeps score with its **red six and black six**. Red pips
 The rules of 29 differ from place to place, and Pagat says outright that the descriptions it has seen disagree in many details. These are some of the variations it records:
 
 - **Minimum bid of 16** instead of 15.
-- **Seventh card:** a bidder who cannot pick a suit from four cards can call for their seventh card to set trumps.
+- **Seventh card:** a bidder who does not want to pick a suit from four cards can call for their seventh card to set trumps.
 - **Double and redouble:** an opponent who thinks the bid will fail can double it, making the deal worth 2 game points. The bidding side may redouble to 4.
 - **Single hand:** after the full deal, a player with a very strong hand can try to win all eight tricks alone, with no trumps, for 3 game points won or lost.
 - **No trumps:** some add a joker to each player's indicators so the bidder can choose no trumps.
 
 ### How is twenty-nine played in Bangladesh?
 
-Pagat records a Bangladesh version from a player there:
+Pagat records this version, reported as played in Bangladesh:
 
 - Play is **counter-clockwise**, and the player to the dealer's right bids first, at least **16**.
 - The first two players bid against each other. The earlier bidder can stay in by saying **"ditto"** to match the last bid. When one passes, their partner can take over the bidding for the team.
