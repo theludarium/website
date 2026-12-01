@@ -1,0 +1,209 @@
+{
+  "iso2": "IQ",
+  "country": "Iraq",
+  "researchedOn": "2026-12-01",
+  "summary": "Iraq's game life centers on the teahouse: in Baghdad and across the country men slap down dominoes and roll dice over tawli, the local name for backgammon, while in the Kurdistan Region the chaikhanas of Erbil, Duhok and Sulaimani keep dama, a Turkish-style draughts game, alive with annual tournaments. Chess has a federation of around 10,000 players, and families play rummy late into the evening. Modern published games are a small scene so far, led by local editions of Monopoly and a new wave of Iraqi designers making games from Mesopotamian and Kurdish history.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Dominoes (domna)",
+      "localName": "الدومينو / الدومنة",
+      "slug": "dominoes",
+      "kind": "tile",
+      "why": "The signature game of the Iraqi teahouse, played by men of every age, with neighborhood tournaments in Baghdad and a national app championship with a live final in the capital.",
+      "evidence": [
+        {
+          "url": "https://al-monitor.com/pulse/originals/2019/10/iraqi-boardgames-reclaim-cultural-heritage-and-create-common.html",
+          "title": "New Iraqi board games revisit cultural heritage, create common ground",
+          "publisher": "Al-Monitor",
+          "supports": "\"In every teahouse, one finds men of all ages slapping down domino pieces or praying for doubles over a backgammon board.\" (Joshua Levkowitz, 27 October 2019)"
+        },
+        {
+          "url": "https://shafaq.com/en/society/Chess-struggles-for-popularity-in-Iraq-despite-youth-push",
+          "title": "Chess struggles for popularity in Iraq despite youth push",
+          "publisher": "Shafaq News",
+          "supports": "A chess coach says \"Iraqi cafes tend to favor interactive and social games like dominoes, while chess requires silence and concentration.\" (2 May 2026)"
+        },
+        {
+          "url": "https://www.aljazeera.net/lifestyle/2022/2/5/مقاهي-بغداد-بين-الحفاظ-على-التراث",
+          "title": "مقاهي بغداد بين الحفاظ على التراث وتحديات الحداثة",
+          "publisher": "Al Jazeera (Arabic)",
+          "supports": "Describes the noisy atmosphere of Baghdad's traditional cafés \"المصاحبة للألعاب التقليدية مثل الطاولي والدومنة\" (that goes with traditional games such as tawli and domna). (February 2022)"
+        },
+        {
+          "url": "https://en.964media.com/3353/",
+          "title": "In response to the youth desire",
+          "publisher": "964media",
+          "supports": "A Baghdad hall held a domino tournament \"in response to the desire of young people who love this popular and ancient game\"; eleven teams from several districts took part. (15 October 2023)"
+        },
+        {
+          "url": "https://blog.jawaker.com/en/dc-terms-en/",
+          "title": "The King of Domino Championship",
+          "publisher": "Jawaker",
+          "supports": "A domino championship open only to \"real individuals residing in Iraq,\" run in three online rounds in May and June 2023, with a grand finale ceremony in Baghdad on 16 June 2023."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "No survey or federation count found. The Jawaker event is an app tournament, cited here only as a sign of how widely the game is played in Iraq. Some heritage cafés, including Baghdad's Shabandar and a Karbala café reported by Al Jazeera, ban dominoes and backgammon to keep space for talk, which itself shows how standard these games are elsewhere."
+    },
+    {
+      "rank": 2,
+      "name": "Tawli (backgammon)",
+      "localName": "الطاولي / النرد",
+      "slug": "backgammon",
+      "kind": "board",
+      "why": "The other pillar of the teahouse, played from Baghdad's heritage cafés to the famous People's Teahouse in Sulaimani.",
+      "evidence": [
+        {
+          "url": "https://al-monitor.com/pulse/originals/2019/10/iraqi-boardgames-reclaim-cultural-heritage-and-create-common.html",
+          "title": "New Iraqi board games revisit cultural heritage, create common ground",
+          "publisher": "Al-Monitor",
+          "supports": "Men of all ages in every teahouse are found \"praying for doubles over a backgammon board.\" (27 October 2019)"
+        },
+        {
+          "url": "https://www.aljazeera.net/lifestyle/2022/2/5/مقاهي-بغداد-بين-الحفاظ-على-التراث",
+          "title": "مقاهي بغداد بين الحفاظ على التراث وتحديات الحداثة",
+          "publisher": "Al Jazeera (Arabic)",
+          "supports": "Names \"الطاولي\" (tawli) with domna as the traditional games heard in Baghdad's heritage cafés. (February 2022)"
+        },
+        {
+          "url": "https://www.aljazeera.com/features/2015/10/25/the-democratic-republic-of-the-peoples-teahouse",
+          "title": "The democratic republic of The People's Teahouse",
+          "publisher": "Al Jazeera",
+          "supports": "In Sulaimani's Chaikhana Shaab, \"the bounce of backgammon dice echo loudly\"; a photo caption reads \"Men play backgammon at Chaikhana Shaab.\" (25 October 2015)"
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Shared backgammon slug; Iraqis call the game tawli. Placed below dominoes because the Shafaq and 964media sources single out dominoes, but the two are close and could swap."
+    },
+    {
+      "rank": 3,
+      "name": "Dama (Turkish draughts)",
+      "localName": "الدامة / dame (Kurdish)",
+      "slug": "turkish-draughts",
+      "kind": "board",
+      "why": "An orthogonal draughts game played by merchants in Baghdad and in the chaikhanas of the Kurdistan Region, which holds an annual tournament in Erbil.",
+      "evidence": [
+        {
+          "url": "https://www.kurdistan24.net/en/story/877046",
+          "title": "From Chaikhana Tables to Timed Matches, Kurdish Board Game 'Dama' Tries to Reinvent Itself",
+          "publisher": "Kurdistan24",
+          "supports": "Says the game's arena has been the chaikhana, \"the beating heart of male social life in cities like Duhok, Erbil, and Sulaimani\"; pieces move \"straight forward or sideways, never diagonally,\" and \"the game itself is technically identical to Turkish Draughts.\" (23 November 2025)"
+        },
+        {
+          "url": "https://www.rudaw.net/english/kurdistan/050320241",
+          "title": "Erbil hosts seventh annual checkers tournament",
+          "publisher": "Rudaw",
+          "supports": "\"Forty players from all over the Kurdistan Region gathered in Erbil\" for \"the seventh annual checkers competition\"; the organizer wants more young people to play. (5 March 2024)"
+        },
+        {
+          "url": "https://en.964media.com/?p=35609",
+          "title": "Local draughts variant is a daily ritual of focus and friendship",
+          "publisher": "964media",
+          "supports": "\"elderly men in Erbil often gather outside mosques to play draughts,\" a game \"known locally in Kurdish as dame.\" (9 May 2025)"
+        },
+        {
+          "url": "https://al-monitor.com/pulse/originals/2019/10/iraqi-boardgames-reclaim-cultural-heritage-and-create-common.html",
+          "title": "New Iraqi board games revisit cultural heritage, create common ground",
+          "publisher": "Al-Monitor",
+          "supports": "\"Merchants take breaks from their establishments to play a few rounds of dama, a variant of checkers.\" (27 October 2019)"
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2019/01/iraqs-dama-board-game-struggles-survive-digital-era-190104133543223.html",
+          "title": "Iraq's dama board game struggles to survive in digital era",
+          "publisher": "Al Jazeera",
+          "supports": "Dama \"used to bring people out to watch street tournaments in Erbil\" but \"is failing to get the attention of youth who are growing up with video games.\" (4 January 2019)"
+        }
+      ],
+      "confidence": "medium",
+      "notes": "New slug `dama` rather than `checkers`, because Kurdistan24 describes the rules as Turkish draughts (orthogonal moves, 16 pieces each), a distinct game from diagonal checkers. Kurdistan24 also reports a tournament in Bokan, which is in Iran, so its player counts are not used here. Coverage leans toward older men; Al Jazeera says young people are drifting away."
+    },
+    {
+      "rank": 4,
+      "name": "Chess (shatranj)",
+      "localName": "الشطرنج",
+      "slug": "chess",
+      "kind": "board",
+      "why": "Iraq's chess federation reports around 10,000 players, though coaches say the café crowd prefers louder, more social games.",
+      "evidence": [
+        {
+          "url": "https://shafaq.com/en/society/Chess-struggles-for-popularity-in-Iraq-despite-youth-push",
+          "title": "Chess struggles for popularity in Iraq despite youth push",
+          "publisher": "Shafaq News",
+          "supports": "A federation member says the Iraqi Chess Federation has \"around 10,000 players across different age groups, in addition to referees and coaches\"; the federation's ministry budget \"covers only about three months of activities.\" (2 May 2026)"
+        }
+      ],
+      "confidence": "medium",
+      "notes": "One source, but it carries a federation figure. The same article's headline says chess struggles for popularity, which is why it sits below the café games."
+    },
+    {
+      "rank": 5,
+      "name": "Rummy",
+      "localName": "",
+      "slug": "rummy",
+      "kind": "card",
+      "why": "The family card game of Iraqi evenings, named by Al-Monitor as what households play late into the night.",
+      "evidence": [
+        {
+          "url": "https://al-monitor.com/pulse/originals/2019/10/iraqi-boardgames-reclaim-cultural-heritage-and-create-common.html",
+          "title": "New Iraqi board games revisit cultural heritage, create common ground",
+          "publisher": "Al-Monitor",
+          "supports": "\"In the evenings, families play the card game rummy into the wee hours.\" (27 October 2019)"
+        },
+        {
+          "url": "https://thenationalnews.com/lifestyle/the-suhour-shuffle-1.516902",
+          "title": "The suhour shuffle",
+          "publisher": "The National",
+          "supports": "An Iraqi-Canadian interviewee recalls that during the Gulf War \"my family, along with our neighbours, would play a game called 51.\" Another Iraqi interviewee says \"Playing cards is part of our culture.\" (undated)"
+        }
+      ],
+      "confidence": "low",
+      "notes": "51 is likely a rummy game, but neither source says so, so the second source supports card play in Iraqi families more than rummy itself. Iraq's card scene is the weakest documented part of this file: the same National article has two Iraqi interviewees naming Tarneeb as their passion, and the Catsatcards locale page lists 400 (a Tarneeb relative) as Iraq's most popular card game without a source. Tarneeb could replace rummy with one Iraq-based source."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "Monopoly (Baghdad Game)",
+      "localName": "مونوبولي / لعبة بغداد",
+      "slug": "monopoly",
+      "kind": "board",
+      "why": "Monopoly has been made in Iraq under the name Baghdad Game since at least 1986, and it inspired Erbil's best known homegrown board game.",
+      "evidence": [
+        {
+          "url": "https://worldofmonopoly.com/albert/iraq.htm",
+          "title": "Iraq",
+          "publisher": "World of Monopoly",
+          "supports": "Documents two Iraqi editions titled Baghdad Game, one by Doudabdulrahim Works in 1986 and one dated about 1989 that \"was bought in 1989 by a Daily Telegraph Middle East correspondent in Baghdad\"; notes there \"has never been issued a Parker Brothers/Hasbro \"authorized\" edition in this country.\""
+        },
+        {
+          "url": "https://www.kurdistanchronicle.com/babat/3262",
+          "title": "Kurdish Board Game Teaches Geography, Strategy, and Culture",
+          "publisher": "Kurdistan Chronicle",
+          "supports": "The designer of Kurdistan Railways says he made it after seeing Monopoly: \"When I saw Monopoly and decided to create a Kurdish version.\" (29 July 2024)"
+        }
+      ],
+      "confidence": "low",
+      "notes": "Shows long local presence, not current play. No Iraqi sales or survey data found."
+    },
+    {
+      "rank": 2,
+      "name": "Kurdistan Railways",
+      "localName": "",
+      "slug": "kurdistan-railways",
+      "kind": "board",
+      "why": "A railway-route board game of Kurdish cities by designer Alan Salah, which Kurdistan Chronicle found in most libraries and some Erbil cafés.",
+      "evidence": [
+        {
+          "url": "https://www.kurdistanchronicle.com/babat/3262",
+          "title": "Kurdish Board Game Teaches Geography, Strategy, and Culture",
+          "publisher": "Kurdistan Chronicle",
+          "supports": "Calls it \"a five-player strategy board game similar to Monopoly\"; \"young people are enjoying the game in some cafeterias in Erbil,\" and it is available in most libraries; the designer printed 500 copies of the first run at his own expense. (29 July 2024)"
+        }
+      ],
+      "confidence": "low",
+      "notes": "New slug. One source and a small print run, so this marks Iraq's local design scene rather than a mass hit. No local-language title was found, so localName is blank."
+    }
+  ],
+  "openQuestions": "The modern list has two entries because no Iraq-specific evidence was found for UNO, Jenga, Scrabble, Mafia, or any other mass market title, even though they are sold through Iraqi marketplaces; an Iraqi game café report (The Mind cafés in Baghdad were mentioned by IraqiNews, but the page could not be opened) or retailer data would fill it. Urbilum: The Assyrian Empire, an Iraqi strategy game shown in Al-Monitor's 2019 article on new Iraqi designers, was left out for lack of any play or sales evidence. Ludo is played mainly as the Ludo Star app: Shafaq News (16 October 2025) calls it one of the most common electronic games among young people, which does not show tabletop play, so it was not listed. Card games need an Iraq-based source: Tarneeb and 400 have only diaspora interviews and a locale table behind them. Excluded by rule: mheibes (المحيبس), the Ramadan ring-hunting game played in teams in cafés, is a guessing game, not a tabletop game; Kirkuk's Sinya (Sini Zerf), a Ramadan team game of finding a ring hidden under one of 11 copper cups on a tray (UN Iraq, 8 April 2023), is the same kind of guessing game and was also left out, though it is played on a tray. Searches ran close to the shared limit."
+}

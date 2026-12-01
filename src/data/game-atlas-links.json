@@ -593,5 +593,37 @@
   "yunnori": {
     "href": "/articles/how-to-play-yunnori/",
     "label": "How to play Yunnori"
+  },
+  "oware": {
+    "href": "/articles/how-to-play-oware/",
+    "label": "How to play Oware"
+  },
+  "spar": {
+    "href": "/articles/how-to-play-spar/",
+    "label": "How to play Spar"
+  },
+  "telefunken": {
+    "href": "/articles/how-to-play-telefunken/",
+    "label": "How to play Telefunken"
+  },
+  "kharbga": {
+    "href": "/articles/how-to-play-kharbga/",
+    "label": "How to play Kharbga"
+  },
+  "ronda": {
+    "href": "/articles/how-to-play-ronda/",
+    "label": "How to play Ronda"
+  },
+  "touti": {
+    "href": "/articles/how-to-play-touti/",
+    "label": "How to play Touti"
+  },
+  "turkish-draughts": {
+    "href": "/articles/how-to-play-turkish-draughts/",
+    "label": "How to play Turkish draughts"
+  },
+  "kurdistan-railways": {
+    "href": "/articles/how-to-play-kurdistan-railways/",
+    "label": "How to play Kurdistan Railways"
   }
 }

@@ -1,0 +1,191 @@
+{
+  "iso2": "MA",
+  "country": "Morocco",
+  "researchedOn": "2026-12-01",
+  "summary": "Morocco plays its cards with the old Spanish 40-card deck, and ronda is the first card game most Moroccans learn, with rami and touti the other staples of Ramadan nights at home and in cafes. In the north, parchis fills cafe evenings in Tetouan, Tangier and Chefchaouen, and chess has an organized scene of 31 clubs and 4,879 players in the FIDE database. Modern games are a family niche led by Monopoly, which got its own Moroccan edition, and board game tables are now part of a wave of theme cafes in Casablanca.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Ronda",
+      "localName": "الروندا (Ronda)",
+      "slug": "ronda",
+      "kind": "card",
+      "why": "Ronda, a fishing game for two or four played with the Spanish deck, is called Morocco's most popular card game and is one of the first games children learn.",
+      "evidence": [
+        {
+          "url": "https://www.pagat.com/national/morocco.html",
+          "title": "Card games in Morocco",
+          "publisher": "Pagat.com (John McLeod)",
+          "supports": "\"The most popular game is Ronda\", a fishing game for two players or four in partnership."
+        },
+        {
+          "url": "https://h24info.ma/?p=468031",
+          "title": "6 jeux incontournables pour occuper ses soirées ramadanesques",
+          "publisher": "H24info (24 April 2021)",
+          "supports": "Lists Ronda among six essential games for Ramadan evenings: \"C'est l'un des premiers jeux que l'on apprend enfant.\""
+        },
+        {
+          "url": "https://fr.hespress.com/257346-soirees-ramadanesques-la-fondation-ali-zaoua-devoile-son-programme-culturel.html",
+          "title": "Soirées ramadanesques : La Fondation Ali Zaoua dévoile son programme culturel",
+          "publisher": "Hespress FR (8 April 2022)",
+          "supports": "Refers to \"Les célèbres cartes de jeux Ronda\", redesigned by young artists for a Ramadan cultural program."
+        },
+        {
+          "url": "https://www.wopc.co.uk/morocco/index",
+          "title": "Playing cards in Morocco",
+          "publisher": "The World of Playing Cards",
+          "supports": "Says Morocco \"is now one of the last remaining countries to use the old Spanish National pattern\", the deck ronda is played with."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Traditional: a folk fishing game with no owner, played with the Spanish-suited deck. New slug ronda. Also recorded around Ouargla in Algeria. No survey data."
+    },
+    {
+      "rank": 2,
+      "name": "Rami (rummy)",
+      "localName": "الرامي (Rami)",
+      "slug": "rummy",
+      "kind": "card",
+      "why": "Rami is the French-deck card game described as very popular across Morocco, with house rules that change by region and family.",
+      "evidence": [
+        {
+          "url": "https://h24info.ma/?p=468031",
+          "title": "6 jeux incontournables pour occuper ses soirées ramadanesques",
+          "publisher": "H24info (24 April 2021)",
+          "supports": "\"Très populaire au Maroc, les règles diffèrent selon les régions et les habitudes familiales.\""
+        }
+      ],
+      "confidence": "low",
+      "notes": "Only one source names rami specifically. Aujourd'hui le Maroc (2005) says playing card and board games \"est devenu une véritable tradition durant le mois du Ramadan\" in Morocco, without ranking games. Could swap places with touti or parchis."
+    },
+    {
+      "rank": 3,
+      "name": "Parchis",
+      "localName": "البارتشي (Partchi), parchís",
+      "slug": "parchis",
+      "kind": "board",
+      "why": "Parchis, the Spanish cross-and-circle race game, fills cafe evenings in northern Morocco and has spread among young people nationwide.",
+      "evidence": [
+        {
+          "url": "https://www.hespress.com/%D8%A7%D9%84%D8%A8%D8%A7%D8%B1%D8%AA%D8%B4%D9%8A-%D9%84%D8%B9%D8%A8%D8%A9-%D8%B4%D8%B9%D8%A8%D9%8A%D8%A9-%D8%AA%D8%A4%D8%AB%D8%AB-%D8%B3%D9%87%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D9%82%D8%A7-1713903.html",
+          "title": "\"البارتشي\" .. لعبة شعبية تؤثث سهرات المقاهي في مدن شمال المغرب",
+          "publisher": "Hespress (13 March 2026)",
+          "supports": "Calls partchi \"من أشهر الألعاب الشعبية التي عرفت وانتشرت في مدن شمال المغرب\" (one of the best known folk games in northern Moroccan cities), played by young and old \"في مدن مثل تطوان وطنجة وشفشاون\" (in cities such as Tetouan, Tangier and Chefchaouen), more popular in Ramadan, with cafe competitions that draw \"عدد كبير من اللاعبين\" (a large number of players)."
+        },
+        {
+          "url": "https://h24info.ma/?p=468031",
+          "title": "6 jeux incontournables pour occuper ses soirées ramadanesques",
+          "publisher": "H24info (24 April 2021)",
+          "supports": "On parchi: \"Depuis quelques années, il est démocratisé chez les jeunes dans toutes les régions du royaume.\""
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Uses the shared parchis slug (the Spanish form of pachisi), not ludo. Strongest in the formerly Spanish north."
+    },
+    {
+      "rank": 4,
+      "name": "Touti",
+      "localName": "التوتي (Touti)",
+      "slug": "touti",
+      "kind": "card",
+      "why": "Touti, a partnership bidding game with the Spanish deck, is called the Ramadan card game par excellence and is handed down in Fez families.",
+      "evidence": [
+        {
+          "url": "https://h24info.ma/?p=468031",
+          "title": "6 jeux incontournables pour occuper ses soirées ramadanesques",
+          "publisher": "H24info (24 April 2021)",
+          "supports": "\"C'est le jeu par excellence du Ramadan.\""
+        },
+        {
+          "url": "https://aujourdhui.ma/?p=134468",
+          "title": "Touti : la belote Fassie",
+          "publisher": "Aujourd'hui le Maroc (12 October 2005)",
+          "supports": "Calls touti \"Ce jeu de cartes que les familles fassies jouent de génération en génération\" and describes Ramadan competitions between families."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Traditional: a folk partnership game on the Spanish deck, nicknamed the belote of Fez. New slug touti. Sources tie it to Ramadan and to Fez more than to everyday play nationwide."
+    },
+    {
+      "rank": 5,
+      "name": "Chess",
+      "localName": "الشطرنج (Echecs)",
+      "slug": "chess",
+      "kind": "board",
+      "why": "Chess is Morocco's best organized board game, with a royal federation, 31 affiliated clubs and 4,879 players in the FIDE database.",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Geography_of_chess",
+          "title": "Geography of chess",
+          "publisher": "Wikipedia (federation table citing the FIDE ratings database)",
+          "supports": "Lists the Fed. Royale Marocaine des Echecs with 1 grandmaster and 4,879 registered players, from figures in the FIDE database \"as of January 2024.\""
+        },
+        {
+          "url": "https://lematin.ma/sports/la-frme-presente-sa-strategie-pour-la-promotion-du-jeu-dechecs-au-maroc/265020",
+          "title": "La FRME présente sa stratégie pour la promotion du jeu d'échecs au Maroc",
+          "publisher": "Le Matin (19 February 2025)",
+          "supports": "The federation \"comptait 31 clubs et associations affiliées, en plus de sept Ligues régionales\", and for the first time has a league for the Sahara provinces."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Moroccan_Chess_Championship",
+          "title": "Moroccan Chess Championship",
+          "publisher": "Wikipedia",
+          "supports": "Lists \"the official winners of the national Moroccan Chess Championships from 1965 to date.\""
+        }
+      ],
+      "confidence": "medium",
+      "notes": "The 4,879 figure is everyone registered in the FIDE database, not active players. Ranked on organized play; dama (draughts) may be as widely played but has thinner sourcing."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "Monopoly",
+      "localName": "Monopoly / مونوبولي",
+      "slug": "monopoly",
+      "kind": "board",
+      "why": "Monopoly is the family board game Moroccan media treat as a household institution, and its Moroccan edition sold out at launch in Casablanca.",
+      "evidence": [
+        {
+          "url": "https://www.yabiladi.com/article-culture-899.html",
+          "title": "Jeux: Le Maroc a sa version du Monopoly",
+          "publisher": "Yabiladi (Farida Lamrani, undated, around 2009)",
+          "supports": "\"le Monopoly Maroc Edition est sorti dans les grands magasins spécialisés en jouets du royaume\" and \"a connu un énorme succès durant les fêtes de fin d'année\", with a Casablanca toy store out of stock."
+        },
+        {
+          "url": "https://h24info.ma/?p=468031",
+          "title": "6 jeux incontournables pour occuper ses soirées ramadanesques",
+          "publisher": "H24info (24 April 2021)",
+          "supports": "Lists Monopoly among six essential Ramadan evening games: \"Le Monopoly est devenu une institution, chaque foyer en conserve un.\""
+        },
+        {
+          "url": "https://fr.le360.ma/societe/cafes-a-theme-la-nouvelle-tendance-pour-sortir-et-se-divertir-a-casablanca_AHCXXLFZSVBJRB5MBJMOOFBYKE/",
+          "title": "Cafés à thème: la nouvelle tendance pour sortir et se divertir à Casablanca",
+          "publisher": "Le360 (23 November 2025)",
+          "supports": "In Casablanca's fast-growing theme cafes, customers come to \"disputer un Monopoly en famille\" at \"tables de jeux de société\"; the only board game the article names."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "No Moroccan sales figures. The Yabiladi article gives no date; it mentions Monopoly turning 74 and a 2008 Hasbro vote, which places it around 2009."
+    },
+    {
+      "rank": 2,
+      "name": "Scrabble",
+      "localName": "Scrabble",
+      "slug": "scrabble",
+      "kind": "board",
+      "why": "Morocco is a member of francophone competitive Scrabble and has twice hosted the French World Scrabble Championships.",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/French_World_Scrabble_Championships",
+          "title": "French World Scrabble Championships",
+          "publisher": "Wikipedia",
+          "supports": "Lists Marrakesh as host in 2004 and Agadir as host of both the Elite and Classique championships in 2016."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Hosting shows an organized scene but not how many Moroccans play; no Moroccan membership figures were found. Scrabble also appears in Monopoly and UNO bundles sold by Moroccan retailers, which is supporting evidence only and not cited."
+    }
+  ],
+  "openQuestions": "Only two modern games could be defended. UNO is sold everywhere in Morocco (Marjane Mall lists it, often bundled with Monopoly), but no Moroccan article, survey or sales figure naming it was found, and a retailer listing alone does not meet the rule. Homegrown games exist but have no evidence of wide play: L3ayba, a Darija board game launched in 2025 at 249 DH that Le Matin says \"suscite déjà un grand engouement\" among Moroccans abroad, and 1001 questions sur le Maroc, printed in 5,000 copies per Le360 (2026). No Moroccan coverage of Pokemon, Magic or Yu-Gi-Oh organized play was found. In the traditional list, rami, parchis and touti are ordered by judgment; dama (Ddamma, draughts) is named as universal \"dans les maisons comme dans la rue\" by H24info (2021) and Le Matin (2005) gives its regional names, but no other Moroccan source was found, so it sits just outside the five behind chess. Dominoes and kharbga (sija) turned up in no Moroccan source found, though kharbga is part of the 2026 joint Arab UNESCO file led by Algeria (Morocco's participation was not confirmed). Pagat also lists Sotta, Ch'kamba and El Bazga as Moroccan card games, with no popularity data. New slugs: ronda, touti."
+}

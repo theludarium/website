@@ -102,7 +102,7 @@ Stacking is a fine house rule. Just agree on it before the first card is dealt.
 
 ## Where the world plays it
 
-UNO appears in the rankings of countries all over The Game Atlas, from the [United States](/world/united-states/) and [Mexico](/world/mexico/) to [Japan](/world/japan/), [South Korea](/world/south-korea/), [India](/world/india/), [Turkey](/world/turkey/), [Egypt](/world/egypt/), [Poland](/world/poland/) and the [United Kingdom](/world/united-kingdom/). Merle Robbins created it in Ohio in 1971, and Mattel has owned it since 1992. The Atlas also ranks it in [Argentina](/world/argentina/), [Peru](/world/peru/), [Saudi Arabia](/world/saudi-arabia/), and [Ukraine](/world/ukraine/). See every country on [The Game Atlas](/world/).
+UNO appears in the rankings of countries all over The Game Atlas, from the [United States](/world/united-states/) and [Mexico](/world/mexico/) to [Japan](/world/japan/), [South Korea](/world/south-korea/), [India](/world/india/), [Turkey](/world/turkey/), [Egypt](/world/egypt/), [Poland](/world/poland/) and the [United Kingdom](/world/united-kingdom/). Merle Robbins created it in Ohio in 1971, and Mattel has owned it since 1992. The Atlas also ranks it in [Argentina](/world/argentina/), [Peru](/world/peru/), [Saudi Arabia](/world/saudi-arabia/), [Ukraine](/world/ukraine/), and [Uzbekistan](/world/uzbekistan/). See every country on [The Game Atlas](/world/).
 
 ## Sources
 

@@ -92,7 +92,7 @@ Want more games like this? See our list of the [best social deduction games](/ar
 
 ## Where the world plays it
 
-Mafia and Werewolf rank among the most-played games on The Game Atlas in [China](/world/china/), where Werewolf is **langrensha**, [Indonesia](/world/indonesia/), [Iran](/world/iran/), [Russia](/world/russia/), where the game began, and [Vietnam](/world/vietnam/), where it is **ma sói**. The Atlas also ranks it in [Ukraine](/world/ukraine/). See how it compares with every other game on [The Game Atlas](/world/).
+Mafia and Werewolf rank among the most-played games on The Game Atlas in [China](/world/china/), where Werewolf is **langrensha**, [Indonesia](/world/indonesia/), [Iran](/world/iran/), [Russia](/world/russia/), where the game began, and [Vietnam](/world/vietnam/), where it is **ma sói**. The Atlas also ranks it in [Ukraine](/world/ukraine/) and [Uzbekistan](/world/uzbekistan/). See how it compares with every other game on [The Game Atlas](/world/).
 
 ## Sources
 

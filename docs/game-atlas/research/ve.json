@@ -1,0 +1,173 @@
+{
+  "iso2": "VE",
+  "country": "Venezuela",
+  "researchedOn": "2026-12-01",
+  "summary": "Dominoes is Venezuela's great table game: it is played in pairs at family gatherings, parties, bars and pensioners' clubs, and the national federation's president estimates that 70 to 75 percent of Venezuelans have played it. Truco, in its own Venezuelan form with the 40-card Spanish deck, is the loud, talkative classic of the card table, and chess has held a national championship nearly every year since 1951. Modern games are less documented, but Monopoly is familiar enough to inspire local editions, and Venezuelan players have won the Spanish-language Scrabble world title five times.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Dominoes",
+      "localName": "Dominó",
+      "slug": "dominoes",
+      "kind": "tile",
+      "why": "The Venezuelan Dominoes Federation's president estimates that 70 to 75 percent of Venezuelans have played, the game has four national titles a year, and Venezuela won the world team title in 2023.",
+      "evidence": [
+        {
+          "url": "https://www.digitaljournal.com/life/dominoes-the-game-for-everyone-in-venezuela/article",
+          "title": "Dominoes the game for everyone in Venezuela",
+          "publisher": "AFP via Digital Journal, 15 March 2022",
+          "supports": "Federation president Efrain Velazquez says \"70 to 75 percent\" of the country's 30 million people play the game. It is played in pairs, in bars, in a Petare pensioners' club every afternoon, and at a national title tournament in Valencia with about 300 players; four national titles are held each year."
+        },
+        {
+          "url": "https://www.vozdeamerica.com/a/judazmin-mata-la-venezolana-que-gano-el-campeonato-mundial-de-domino/7365538.html",
+          "title": "Judazmin Mata, la venezolana que ganó el campeonato mundial de dominó",
+          "publisher": "Voz de América (Fabiana Rondón), 23 November 2023",
+          "supports": "Velázquez: \"entre 70-75 % de los venezolanos han practicado en algún momento de sus vidas este juego.\" Venezuela's team won the world title for the first time in Barranquilla in October 2023, at an event with 426 participants from 15 countries."
+        },
+        {
+          "url": "https://matadornetwork.com/es/formas-extranas-de-venezolanos-para-divertirnos/",
+          "title": "13 formas de lo más extrañas que tenemos los venezolanos para divertirnos",
+          "publisher": "Matador Network en Español (Maholy Rossell), 24 March 2017",
+          "supports": "\"El dominó es un juego que se practica en muchos países\" \"pero ninguno como el que se juega en Venezuela\", describing the custom of losers wearing clothes pegs until the evening ends."
+        },
+        {
+          "url": "https://human.libretexts.org/Courses/Franklin_and_Marshall_College/Puertas_y_Puentes_-_Introductory_Spanish_II_2e/04%3A_El_tiempo_libre/4.13%3A_Seccion_2_-_Juegos_tradicionales_de_Venezuela",
+          "title": "Juegos tradicionales de Venezuela (Puertas y Puentes, Introductory Spanish II)",
+          "publisher": "LibreTexts (Franklin and Marshall College course text)",
+          "supports": "\"Desde entonces, el dominó se juega en todo tipo de fiestas y reuniones, incluso en velorios\"; Venezuelans usually play \"en parejas, no de forma individual.\""
+        }
+      ],
+      "confidence": "high",
+      "notes": "The 70 to 75 percent figure is the federation president's estimate, not a survey; AFP reports it as people who play, Voz de América as people who have played at some point in their lives. Quoted as each source gives it."
+    },
+    {
+      "rank": 2,
+      "name": "Truco (Venezuelan truco)",
+      "localName": "Truco venezolano",
+      "slug": "truco",
+      "kind": "card",
+      "why": "Truco, played two against two with the Spanish deck under Venezuelan rules, is studied as a rooted part of everyday Venezuelan popular culture.",
+      "evidence": [
+        {
+          "url": "https://saber.ucv.ve/jspui/handle/10872/1788",
+          "title": "Formas alternativas de comunicación en la preservación y difusión de la cultura popular. Estudio de caso: El juego de Truco.",
+          "publisher": "Universidad Central de Venezuela (Carlos Piña, undergraduate thesis), 2012",
+          "supports": "Abstract looks at truco and \"su condición de arraigo en la cotidianidad del pueblo venezolano\", and says it manages to \"mantenerse vivo, aún cuando no recibe promoción ni difusión, de manera sistemática y coordinada.\""
+        },
+        {
+          "url": "https://pagat.com/national/venezuela.html",
+          "title": "Card games in Venezuela",
+          "publisher": "Pagat.com (John McLeod), last updated 22 March 2007",
+          "supports": "\"The 40 card Spanish pack is used to play Truco.\" Notes that Venezuelan rules differ from Argentina's, with the caballo and sota of the turned-up suit becoming the highest cards."
+        },
+        {
+          "url": "https://caracaschronicles.com/2017/02/14/truco-tropical-poker/",
+          "title": "Truco: Tropical Poker",
+          "publisher": "Caracas Chronicles (Carlos Hernández), 14 February 2017",
+          "supports": "Describes Venezuelan truco as a partnership game of bluffing, shouted calls and constant talk, with teams across the table \"just like in dominoes\"; also says the game \"gets no respect at all\" and its cards are sold in liquor stores."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Shares the 'truco' slug with Argentina, Uruguay and others; the Venezuelan form has its own card ranking. No league, tournament or player count was found. Caracas Chronicles is a commentary site, used for description, not numbers."
+    },
+    {
+      "rank": 3,
+      "name": "Chess",
+      "localName": "Ajedrez",
+      "slug": "chess",
+      "kind": "board",
+      "why": "The Venezuelan Chess Federation runs a national championship held almost every year since 1951, and a 2008 community festival in the Caracas Metro drew 2,111 players.",
+      "evidence": [
+        {
+          "url": "https://prensamercosur.org/2026/04/26/abril-de-ajedrez-en-venezuela/",
+          "title": "Abril de ajedrez en Venezuela",
+          "publisher": "Prensa Mercosur (Gabriel Eduardo), 26 April 2026",
+          "supports": "Says chess is \"en fase de masificación y crecimiento en 2025-2026\", is \"impulsado por la Federación Venezolana de Ajedrez (FVA)\", and that the national championship has been held \"con frecuencia anual desde 1951\"."
+        },
+        {
+          "url": "https://efdeportes.com/efd123/primer-festival-de-ajedrez-comunitario-en-el-metro-de-caracas.htm",
+          "title": "Primer Festival de Ajedrez Comunitario en el Metro de Caracas, con nuevo record mundial de participantes",
+          "publisher": "EFDeportes.com (Lázaro Bueno Pérez), August 2008",
+          "supports": "\"Un grupo de 2111 jugadores\" played the first round on 12 July 2008 \"en 20 estaciones del sistema Metro de Caracas\"."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "No count of federated players was found. The Metro figure is from one event in 2008, and its world record claim is the author's own. FVA documents show a national school chess festival (Puerto Ordaz, May 2025) but give no participant total."
+    },
+    {
+      "rank": 4,
+      "name": "Telefunken (contract rummy)",
+      "localName": "Telefunken",
+      "slug": "telefunken",
+      "kind": "card",
+      "why": "Telefunken is a contract rummy game played especially in Venezuela and neighboring Andean countries, and Pagat describes the Venezuelan form first.",
+      "evidence": [
+        {
+          "url": "https://pagat.com/rummy/telefunken.html",
+          "title": "Telefunken",
+          "publisher": "Pagat.com (John McLeod), last updated 30 December 2019",
+          "supports": "Says Telefunken is \"played in certain South American countries, especially in Venezuela, Ecuador, Peru and Bolivia\" and \"I first describe a form of Telefunken that is played in Venezuela.\""
+        },
+        {
+          "url": "https://pagat.com/national/venezuela.html",
+          "title": "Card games in Venezuela",
+          "publisher": "Pagat.com (John McLeod), last updated 22 March 2007",
+          "supports": "\"Telefunken is a version of Contract Rummy played in Venezuela, Peru, Ecuador, Colombia\", using a double deck with four jokers."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Slug 'telefunken' is new. Traditional: a folk rummy game with no owner, played with standard decks (the name is borrowed from the German electronics brand, which does not own the game). Both sources are the same reference site and neither ranks its popularity; no Venezuelan press source was found."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "Monopoly",
+      "localName": "Monopolio",
+      "slug": "monopoly",
+      "kind": "board",
+      "why": "Monopoly is familiar enough in Venezuela to inspire local editions: a Caracas version sold well in the 1980s, and Maracaibo's Marapolio sold out its first 500 sets within a month in 2021.",
+      "evidence": [
+        {
+          "url": "https://www.vozdeamerica.com/a/venezuela_marapolio-un-tablero-de-monopolio-inspirado-en-maracaibo/6072292.html",
+          "title": "Marapolio: un tablero de Monopolio inspirado en Maracaibo",
+          "publisher": "Voz de América (José Pernalete), 14 March 2021",
+          "supports": "\"Todos hemos jugado alguna vez el popular Monopolio.\" The newest Marapolio edition distributed 500 units."
+        },
+        {
+          "url": "https://caracaschronicles.com/2021/02/07/marapolio-monopoly-with-a-maracucho-twist/",
+          "title": "Marapolio: Monopoly with a Maracucho Twist",
+          "publisher": "Caracas Chronicles (Antonio Matheus), 7 February 2021",
+          "supports": "Recalls \"another version, so “Venezuelan” that all streets were from Caracas, was made and sold with success in the ‘80s\"; Marapolio sold \"all 500 game sets\" \"within the first month of release.\""
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Marapolio is a Monopoly-style board made in Maracaibo, not a licensed Monopoly product; it is cited as evidence that Monopoly itself is widely known. No Venezuelan sales figures for Monopoly were found."
+    },
+    {
+      "rank": 2,
+      "name": "Scrabble (Spanish-language)",
+      "localName": "Scrabble",
+      "slug": "scrabble",
+      "kind": "board",
+      "why": "Venezuela is one of the strongest nations in Spanish-language Scrabble, with five world champions and a national circuit, though the competitive scene is small.",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Spanish_World_Scrabble_Championship",
+          "title": "Spanish World Scrabble Championship",
+          "publisher": "Wikipedia",
+          "supports": "Lists Venezuelan champions in 2001 (Benjamín Olaizola), 2002 (Carlos González), 2007 (Olaizola), 2013 and 2015 (Airán Pérez); the championship was held in Caracas in 1999 and on Isla Margarita in 2009."
+        },
+        {
+          "url": "https://news.cgtn.com/news/784d544e356b7a6333566d54/index.html",
+          "title": "Venezuelans sharpen their skills before Spanish Scrabble World Championship",
+          "publisher": "CGTN, 19 April 2018",
+          "supports": "Calls Venezuela \"a powerhouse in a game\"; 60 contestants took part in the year's first national competition, and casual weekly games are played in a public park in Caracas."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Strong elite results but a small organized base (60 players at a national event in 2018) and no evidence on casual home play. Wikipedia lists Olaizola's 2023 title under Argentina."
+    }
+  ],
+  "openQuestions": "Only four traditional and two modern games could be defended. Parchís or ludo is likely played in Venezuelan homes, but no Venezuelan source was found. Ajilei, suggested as a Venezuelan card game, returned no results under any spelling tried (ajilei, ajiley), so it is not listed. UNO and Jenga turned up only in non-Venezuelan retail and press; Mercado Libre Venezuela blocked fetching. Venezolario, a 2025 Venezuelan word game with \"más de cuatro millones de descargas\" (EFE via 24horas.cl, 11 September 2025), is a phone game, not tabletop. Mete la mano is a card game made by a Venezuelan living abroad, with no evidence of play in Venezuela. No board game café or hobby game coverage for Caracas was found in El Nacional, El Universal, Últimas Noticias or Efecto Cocuyo; the only Venezuelan hobby community found was a BoardGameGeek guild, which the rulebook excludes. No Venezuelan sales data or survey of games played was found. The order between truco and chess is a judgment call. A La Patilla report on the first 2023 national Olympic-rules dominoes tournament blocked fetching. The web search budget was shared and was used up during this pass."
+}

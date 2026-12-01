@@ -55,6 +55,13 @@ const COUNTRIES = {
   SA: { slug: 'saudi-arabia', numericId: '682', focus: [45, 24], zoom: 2.6 },
   MY: { slug: 'malaysia', numericId: '458', focus: [109, 4], zoom: 3.2 },
   PE: { slug: 'peru', numericId: '604', focus: [-75, -9.5], zoom: 2.8 },
+  // Wave 4
+  DZ: { slug: 'algeria', numericId: '012', focus: [2.6, 28], zoom: 2.4 },
+  MA: { slug: 'morocco', numericId: '504', focus: [-6.5, 31.5], zoom: 3.4 },
+  IQ: { slug: 'iraq', numericId: '368', focus: [43.8, 33], zoom: 3.6 },
+  UZ: { slug: 'uzbekistan', numericId: '860', focus: [63.5, 41.5], zoom: 3.6 },
+  GH: { slug: 'ghana', numericId: '288', focus: [-1.2, 7.9], zoom: 4.4 },
+  VE: { slug: 'venezuela', numericId: '862', focus: [-66.2, 7.1], zoom: 3.2 },
 };
 
 const RESEARCH = 'docs/game-atlas/research';

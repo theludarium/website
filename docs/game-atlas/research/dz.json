@@ -1,0 +1,179 @@
+{
+  "iso2": "DZ",
+  "country": "Algeria",
+  "researchedOn": "2026-12-01",
+  "summary": "Algeria's game life centers on the neighborhood cafe, where dominoes have long been the signature game of Ramadan nights and cards and dames are never far away. Chess has the largest organized community, with 6,376 players in the FIDE database as of January 2024, and in 2026 Algeria led a joint file with 13 Arab countries asking UNESCO to recognize traditional board games including kharbga and dama. Modern box games get almost no coverage in the Algerian press; Monopoly is the only one that turns up in reporting on how families spend their evenings.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Dominoes",
+      "localName": "الدومينو (Domino)",
+      "slug": "dominoes",
+      "kind": "tile",
+      "why": "Dominoes is the game Algerian press ties most closely to cafe life and Ramadan nights, described as the one game all Algerians shared.",
+      "evidence": [
+        {
+          "url": "https://www.echoroukonline.com/%d8%a7%d9%84%d8%b3%d9%88%d8%b4%d9%8a%d8%a7%d9%84-%d9%85%d9%8a%d8%af%d9%8a%d8%a7-%d8%aa%d8%b2%d9%8a%d8%ad-%d8%a7%d9%84%d8%af%d9%88%d9%85%d9%8a%d9%86%d9%88-%d9%85%d9%86-%d8%b9%d8%b1%d8%b4-%d8%a7/amp",
+          "title": "\"السوشيال ميديا\" تزيح \"الدومينو\" من عرش السهرات الرمضانية",
+          "publisher": "Echorouk Online (20 April 2021)",
+          "supports": "Says dominoes \"كانت هذه اللعبة الوحيدة التي يشترك فيها كل الجزائريين على اختلاف عاداتهم وتقاليدهم\" (was the only game all Algerians shared, whatever their customs), while arguing that social media and televised football have pushed it from its throne as the Ramadan evening game."
+        },
+        {
+          "url": "https://www.echoroukonline.com/شبان-يُفضلونالدّومينو-على-التراويح-و",
+          "title": "شبان يُفضلون\"الدّومينو\" على التراويح وقراءة القرآن",
+          "publisher": "Echorouk Online (10 July 2014)",
+          "supports": "\"انتشرت وبقوة لعبة الدومينو عبر الأحياء والمقاهي في ليالي الشهر الفضيل\" (dominoes spread strongly through neighborhoods and cafes on the nights of the holy month), with all tables filled with young people playing."
+        },
+        {
+          "url": "https://lepetitjournal.com/alger/ramadan-en-algerie-episode-2-un-quotidien-qui-change-304182",
+          "title": "Ramadan en Algérie, Episode 2 : Un quotidien qui change",
+          "publisher": "Le Petit Journal Alger (1 May 2021)",
+          "supports": "Describes people who \"jouer au jeu de dominos toute la soirée dans les nombreux cafés que compte chaque ville du pays\", and a caption calls dominoes \"un des jeux préférés des Algériens pendant le Ramadan en soirée.\""
+        },
+        {
+          "url": "https://www.algerie360.com/soirees-ramadhanesques-le-domino-pour-tuer-le-temps/",
+          "title": "Soirées ramadhanesques : Le Domino pour… tuer le temps",
+          "publisher": "Algérie 360 (24 August 2010)",
+          "supports": "\"Il est inconcevable de passer un mois de carême sans les retrouvailles entre amis et copains du quartier\" around dominoes, and \"Tout le monde s'y adonne\"; adds that the old Moorish cafes that rented out the pieces are disappearing."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "No player counts or survey exist. Echorouk (2021) argues the game is in decline among the young since social media and the pandemic, so its lead may be narrowing."
+    },
+    {
+      "rank": 2,
+      "name": "Dama (draughts)",
+      "localName": "الضامة / الداما (Dama), jeu de dames",
+      "slug": "checkers",
+      "kind": "board",
+      "why": "Dama is the board game of older Algerian men in cafe and Ramadan coverage, and Algeria named it in its 2026 UNESCO heritage file.",
+      "evidence": [
+        {
+          "url": "https://www.algerie360.com/premieres-soirees-du-ramadhanentre-emplettes-visites-familiales-et-passe-temps/",
+          "title": "Premières soirées du Ramadhan : Entre emplettes, visites familiales et passe-temps",
+          "publisher": "Algérie 360 (16 August 2010)",
+          "supports": "\"Chez les plus vieux, c'est surtout le jeu de dames, qui est plus utilisé\", while younger men play cards or dominoes in the cafes."
+        },
+        {
+          "url": "https://arabicpost.net/%d9%85%d9%86%d9%88%d8%b9%d8%a7%d8%aa/2023/03/25/%d8%a7%d9%84%d8%a3%d9%84%d8%b9%d8%a7%d8%a8-%d8%a7%d9%84%d8%aa%d9%82%d9%84%d9%8a%d8%af%d9%8a%d8%a9-%d8%a7%d9%84%d8%b1%d9%85%d8%b6%d8%a7%d9%86%d9%8a%d8%a9/",
+          "title": "أبرزها \"السيق\" و\"الضامة\".. 4 ألعاب تقليدية ارتبطت برمضان عند الجزائريين",
+          "publisher": "Arabic Post (25 March 2023)",
+          "supports": "Says dama \"تبرز بشكلٍ كبيرٍ في رمضان بالجزائر\" (stands out strongly during Ramadan in Algeria), with Algerians, especially older men, gathering in circles in the evening to watch two players."
+        },
+        {
+          "url": "https://news.radioalgerie.dz/ar/node/82816",
+          "title": "الجزائر تودع ملف \"البلوزة\" وعناصر تراثية أخرى لدى منظمة اليونسكو",
+          "publisher": "Radio Algérienne (1 April 2026)",
+          "supports": "Algeria filed \"الألعاب الذهنية التقليدية على الرقعة (الخربقة/السيجة، الدامة والمنقلة)\" (traditional board mind games: kharbga/sija, dama and mancala) with UNESCO as \"ملف مشترك تقوده الجزائر مع 13 دولة عربية\" (a joint file led by Algeria with 13 Arab countries)."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Counted under the shared checkers (draughts) slug: Maghreb dama is a draughts game on a chequered board with jumping captures. Le Matin (2005) gives its regional names in Morocco and Algeria as Ddamma, ddammet or tadamt. Ranked above cards on the strength of three separate sources; cards may well be played by more people."
+    },
+    {
+      "rank": 3,
+      "name": "Rami (rummy)",
+      "localName": "Rami / الرامي",
+      "slug": "rummy",
+      "kind": "card",
+      "why": "Rami is the card game named most often in Algerian coverage of cafe and family evenings, next to belote.",
+      "evidence": [
+        {
+          "url": "https://www.algerie360.com/premieres-soirees-du-ramadhanentre-emplettes-visites-familiales-et-passe-temps/",
+          "title": "Premières soirées du Ramadhan : Entre emplettes, visites familiales et passe-temps",
+          "publisher": "Algérie 360 (16 August 2010)",
+          "supports": "In popular neighborhoods young and old play \"parties de cartes ou de dominos\" late into the night, and of women at home: \"Certaines jouent au Monopoly ou même aux cartes et dominos lorsque ce n'est pas au rami.\""
+        },
+        {
+          "url": "https://observalgerie.com/2023/03/24/voyage/tourisme-activites-algerie/",
+          "title": "Faire du tourisme et explorer les richesses de l'Algérie : histoire, nature et détente",
+          "publisher": "ObservAlgérie (24 March 2023)",
+          "supports": "Says card games are very popular in Algeria, \"avec des jeux traditionnels tels que la belote ou le rami\", and that friends and families also play \"les échecs, les dames, les dominos ou encore le tarot.\""
+        }
+      ],
+      "confidence": "low",
+      "notes": "Cards as a whole are clearly a core cafe pastime, but no Algerian source ranks individual card games. Belote is the strongest alternative (named beside rami by ObservAlgérie). Pagat cites a 1990 study of the Ouargla area where men play ronda, bezga, qezzet, nufi and chkoubba (a scopa game) with Spanish-suited cards."
+    },
+    {
+      "rank": 4,
+      "name": "Chess",
+      "localName": "الشطرنج (Echecs)",
+      "slug": "chess",
+      "kind": "board",
+      "why": "Chess has Algeria's largest organized game community, with a federation since 1973 and 6,376 players in the FIDE database.",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Geography_of_chess",
+          "title": "Geography of chess",
+          "publisher": "Wikipedia (federation table citing the FIDE ratings database)",
+          "supports": "Lists the Fédération Algérienne des échecs with 3 grandmasters and 6,376 registered players, from figures in the FIDE database \"as of January 2024.\""
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Algerian_Chess_Championship",
+          "title": "Algerian Chess Championship",
+          "publisher": "Wikipedia",
+          "supports": "FADE, the Algerian Chess Federation, was \"established in 1973\", \"joined FIDE in 1974\" and \"held the first national championships in 1975.\""
+        },
+        {
+          "url": "https://observalgerie.com/2023/03/24/voyage/tourisme-activites-algerie/",
+          "title": "Faire du tourisme et explorer les richesses de l'Algérie : histoire, nature et détente",
+          "publisher": "ObservAlgérie (24 March 2023)",
+          "supports": "Lists chess first among the games families and friends gather to play: \"les échecs, les dames, les dominos ou encore le tarot.\""
+        }
+      ],
+      "confidence": "medium",
+      "notes": "The 6,376 figure is everyone registered in the FIDE database, not a count of active players. Chess gets far less cafe and Ramadan coverage than dominoes or dama."
+    },
+    {
+      "rank": 5,
+      "name": "Kharbga",
+      "localName": "الخربقة (Kharbga), also السيجة (Sija)",
+      "slug": "kharbga",
+      "kind": "board",
+      "why": "Kharbga, a Maghreb capture game played with stones on a grid, is the folk board game Algeria put first in its 2026 UNESCO file and is still a favorite of older players.",
+      "evidence": [
+        {
+          "url": "https://news.radioalgerie.dz/ar/node/82816",
+          "title": "الجزائر تودع ملف \"البلوزة\" وعناصر تراثية أخرى لدى منظمة اليونسكو",
+          "publisher": "Radio Algérienne (1 April 2026)",
+          "supports": "Names the joint UNESCO file \"الألعاب الذهنية التقليدية على الرقعة (الخربقة/السيجة، الدامة والمنقلة)\", led by Algeria with 13 Arab countries."
+        },
+        {
+          "url": "https://www.algerie360.com/un-patrimoine-retrouve/",
+          "title": "Un patrimoine retrouvé",
+          "publisher": "Algérie 360 (24 May 2016)",
+          "supports": "Describes kharbga as \"un jeu populaire ressemblant au jeu d'échecs qui est pratiqué sur le sol à l'aide de petites pierres\" and says of the Aurès: \"il n'y a que kharbga qui a résisté au temps et demeure le jeu favoris des vieux des Aurès.\""
+        },
+        {
+          "url": "https://arabicpost.net/%d9%85%d9%86%d9%88%d8%b9%d8%a7%d8%aa/2023/03/25/%d8%a7%d9%84%d8%a3%d9%84%d8%b9%d8%a7%d8%a8-%d8%a7%d9%84%d8%aa%d9%82%d9%84%d9%8a%d8%af%d9%8a%d8%a9-%d8%a7%d9%84%d8%b1%d9%85%d8%b6%d8%a7%d9%86%d9%8a%d8%a9/",
+          "title": "أبرزها \"السيق\" و\"الضامة\".. 4 ألعاب تقليدية ارتبطت برمضان عند الجزائريين",
+          "publisher": "Arabic Post (25 March 2023)",
+          "supports": "Lists kharbga among four traditional games tied to Ramadan in Algeria, \"تشبه لعبة الشطرنج إلى حدٍ كبير\" (closely resembling chess), played by two players or two teams."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Its own game, not a dama variant: a custodian capture game of the seega family, played with stones on a grid scratched in the ground or on a board. New slug kharbga. Coverage frames it as heritage played mostly by older men, especially in the Aurès; no source says how many play it. Belote is an equally defensible fifth pick on popularity but has thinner sourcing."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "Monopoly",
+      "localName": "Monopoly / مونوبولي",
+      "slug": "monopoly",
+      "kind": "board",
+      "why": "Monopoly is the only modern box game that appears in Algerian reporting on how families spend Ramadan evenings.",
+      "evidence": [
+        {
+          "url": "https://www.algerie360.com/premieres-soirees-du-ramadhanentre-emplettes-visites-familiales-et-passe-temps/",
+          "title": "Premières soirées du Ramadhan : Entre emplettes, visites familiales et passe-temps",
+          "publisher": "Algérie 360 (16 August 2010)",
+          "supports": "Of women's evenings at home: \"Certaines jouent au Monopoly ou même aux cartes et dominos lorsque ce n'est pas au rami.\""
+        }
+      ],
+      "confidence": "low",
+      "notes": "One source, and an old one. No Algerian sales data, edition, or board game cafe coverage naming games was found."
+    }
+  ],
+  "openQuestions": "Only one modern game could be defended, so the modern list is short on purpose. Searches in French and Arabic across Algérie 360, Echorouk, Ennahar, APS, ObservAlgérie and Al Jazeera found no Algerian coverage naming UNO, Scrabble, Jenga, Ludo apps, collectible card games or any homegrown modern game; an APS feature on board games (2 July 2025) names no specific game. An Association algérienne de Scrabble held a first sanctioned tournament in Algiers in 2011 per an FISF report that search engines index, but the report returned 404 when opened, so it is not cited; Algerian organized Scrabble appears to be small. In the traditional list, rami against belote is unsettled, and Algerian sources on Spanish-deck games (ronda, chkobba) are limited to a 1990 Ouargla study cited by Pagat. Dama ranks above rami and chess on breadth of coverage, not data. The 2026 UNESCO file also includes mancala (منقلة), but no Algerian source describing current mancala play was found. Sig (السيق), a Ramadan team game with throwing sticks, and bouqala, a women's poetry divination game, are popular Ramadan pastimes but were left out as not clearly tabletop games. New slug: kharbga."
+}

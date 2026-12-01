@@ -138,7 +138,7 @@ It is also a pure strategy game: no dice, no cards, no hidden information. If yo
 
 ## Where the world plays it
 
-Checkers, or draughts, ranks among the most popular traditional games on The Game Atlas in [Canada](/world/canada/), [DR Congo](/world/dr-congo/), [Kenya](/world/kenya/), [Myanmar](/world/myanmar/), [Nigeria](/world/nigeria/), [Poland](/world/poland/), [Russia](/world/russia/), [South Africa](/world/south-africa/), [Tanzania](/world/tanzania/), [Thailand](/world/thailand/), and the [United States](/world/united-states/). Many of those countries play their own version on a bigger board or with different capture rules, so ask which rules your table uses. The Atlas also ranks it in [Malaysia](/world/malaysia/), the [Netherlands](/world/netherlands/), [Peru](/world/peru/), and [Ukraine](/world/ukraine/). Explore every country on [The Game Atlas](/world/).
+Checkers, or draughts, ranks among the most popular traditional games on The Game Atlas in [Canada](/world/canada/), [DR Congo](/world/dr-congo/), [Kenya](/world/kenya/), [Myanmar](/world/myanmar/), [Nigeria](/world/nigeria/), [Poland](/world/poland/), [Russia](/world/russia/), [South Africa](/world/south-africa/), [Tanzania](/world/tanzania/), [Thailand](/world/thailand/), and the [United States](/world/united-states/). Many of those countries play their own version on a bigger board or with different capture rules, so ask which rules your table uses. The Atlas also ranks it in [Algeria](/world/algeria/), [Ghana](/world/ghana/), [Malaysia](/world/malaysia/), the [Netherlands](/world/netherlands/), [Peru](/world/peru/), [Ukraine](/world/ukraine/), and [Uzbekistan](/world/uzbekistan/). Explore every country on [The Game Atlas](/world/).
 
 ## FAQ
 

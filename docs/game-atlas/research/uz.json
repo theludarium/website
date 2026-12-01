@@ -1,0 +1,233 @@
+{
+  "iso2": "UZ",
+  "country": "Uzbekistan",
+  "researchedOn": "2026-12-01",
+  "summary": "Uzbekistan is in the middle of a chess boom: the state put chess into schools, the men's team won the Olympiad in 2022 and again on home soil in Samarkand in 2026, and players now call it the national sport. In the chaikhana, the traditional teahouse, men play nard (backgammon) and chess side by side, and card play follows the post-Soviet pattern with durak at its center. Among modern games, Mafia leads, with club nights in Tashkent restaurants and a place on every local list of table games, followed by Monopoly and UNO.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Chess (shaxmat)",
+      "localName": "Shaxmat / Шахматы",
+      "slug": "chess",
+      "kind": "board",
+      "why": "Uzbekistan has made chess a national project, with a presidential decree, school chess programs, and two Olympiad titles, and the teahouse keeps sets on every table.",
+      "evidence": [
+        {
+          "url": "https://fide.com/news/902",
+          "title": "President of Uzbekistan issues chess decree",
+          "publisher": "FIDE",
+          "supports": "The 14 January 2021 decree \"On measures for the further development and popularization of chess\" sets targets including \"Increasing the number of permanently studying chess to 3 percent by the year 2025\" and \"the target of 10,500 children involved in chess.\""
+        },
+        {
+          "url": "https://gov.uz/en/yoshlar/news/view/225001",
+          "title": "Uzbekistan: Two-Time Chess Olympiad Champions",
+          "publisher": "Youth Affairs Agency of Uzbekistan (gov.uz)",
+          "supports": "The men's team \"repeated its historic success from 2022 in Samarkand,\" becoming Olympiad champions for the second time; \"Nearly 500,000 spectators visited fan zones organized across the regions.\" (28 September 2026)"
+        },
+        {
+          "url": "https://timesca.com/?p=42839",
+          "title": "\"We Are Contenders\": Uzbekistan's Chess Talents Aim High",
+          "publisher": "The Times of Central Asia",
+          "supports": "A national team player says \"Chess has become our 'national sport'\"; Tashkent hosted a national championship for children under six. (28 January 2026)"
+        },
+        {
+          "url": "https://en.chessbase.com/post/chess-in-the-caravansaray",
+          "title": "Chess in the caravansaray",
+          "publisher": "ChessBase",
+          "supports": "Uzbek writer Jamshid Begmatov on the chayhana: \"In any chayhana, there are always several chess sets and players of different levels.\" (May 2020)"
+        }
+      ],
+      "confidence": "high",
+      "notes": "Rated high on the government decree targets, organized play, and several independent sources. No count of active players was confirmed; the decree's 3 percent figure is a target, not a measured result."
+    },
+    {
+      "rank": 2,
+      "name": "Nard (backgammon)",
+      "localName": "Nard / Нарды",
+      "slug": "backgammon",
+      "kind": "board",
+      "why": "The classic teahouse game of Uzbekistan and Central Asia, and Tashkent now hosts one of the largest international backgammon events.",
+      "evidence": [
+        {
+          "url": "https://en.chessbase.com/post/chess-in-the-caravansaray",
+          "title": "Chess in the caravansaray",
+          "publisher": "ChessBase",
+          "supports": "In an Uzbek chayhana, \"One group will be playing backgammon, another group loudly discussing news of the day.\" (May 2020)"
+        },
+        {
+          "url": "https://www.centralasia-travel.com/en/publication/chaikhana",
+          "title": "Choyxona (Teahouse). Traditional culture of tea drinking in Central Asia",
+          "publisher": "Central Asia Travel",
+          "supports": "Describes the teahouse as a place where people could \"play backgammon with neighbors.\""
+        },
+        {
+          "url": "https://ru.wikipedia.org/wiki/Нарды",
+          "title": "Нарды",
+          "publisher": "Wikipedia (Russian)",
+          "supports": "Lists \"Средней Азии (Казахстан, Узбекистан, Таджикистан, Туркменистан)\" (Central Asia: Kazakhstan, Uzbekistan, Tajikistan, Turkmenistan) among the regions where nardy is popular."
+        },
+        {
+          "url": "https://gov.uz/ru/uzbektourism/news/view/144981",
+          "title": "\"Asian Grand Prix 2026\": ещё один шаг в развитии MICE-туризма Узбекистана",
+          "publisher": "Tourism Committee of Uzbekistan (gov.uz)",
+          "supports": "The international backgammon tournament in Tashkent, 23 to 29 March 2026, drew \"более 700 игроков и иностранных гостей из более чем 60 стран\" (more than 700 players and foreign guests from more than 60 countries)."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Shared backgammon slug; Uzbeks call it nard or nardy, and the Russian long and short forms are both played (the Asian Grand Prix program had both). The tournament shows Tashkent as a host, not how many Uzbeks play. No Uzbek federation data found."
+    },
+    {
+      "rank": 3,
+      "name": "Durak",
+      "localName": "Durak / Дурак",
+      "slug": "durak",
+      "kind": "card",
+      "why": "The shedding game shared across the former Soviet Union, reported as one of the two popular card games of Uzbekistan.",
+      "evidence": [
+        {
+          "url": "https://www.pagat.com/national/uzbekistan.html",
+          "title": "Card games in Uzbekistan",
+          "publisher": "Pagat",
+          "supports": "Citing Jeffrey Olson's article in the August 1999 issue of Games magazine, which \"mentions two card games that are popular in Uzebkistan\" [sic]: Durak and Pirra."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Durak",
+          "title": "Durak",
+          "publisher": "Wikipedia",
+          "supports": "\"a traditional Russian card game that is popular in many post-Soviet states.\""
+        }
+      ],
+      "confidence": "low",
+      "notes": "The only Uzbekistan-specific source is a 1999 magazine article reported by Pagat; the Wikipedia line does not name Uzbekistan. Durak is very likely more widely played than this rank and confidence suggest, but no current Uzbek source was found."
+    },
+    {
+      "rank": 4,
+      "name": "Shashki (Russian draughts)",
+      "localName": "Shashka / Шашки",
+      "slug": "checkers",
+      "kind": "board",
+      "why": "Draughts-64 has organized play in Uzbekistan, with Tashkent hosting the international federation's World Cup, and it sits beside chess on local lists of table games.",
+      "evidence": [
+        {
+          "url": "https://anhor.uz/ru/news/shashkam",
+          "title": "В Ташкенте завершился Кубок мира по шашкам",
+          "publisher": "Anhor.uz",
+          "supports": "\"В Ташкенте подвели итоги Кубка мира по шашкам-64\" (the Draughts-64 World Cup concluded in Tashkent), held 11 to 18 May under the international federation in classical, rapid and blitz. (19 May 2024)"
+        },
+        {
+          "url": "https://www.afisha.uz/uz/znaniya/2025/11/20/table-games",
+          "title": "Kim? Nima? Qayerda? Stol o'yinlari jamlanmasi",
+          "publisher": "Afisha.uz",
+          "supports": "Lists Shashka second, after chess, in its roundup of table games. (20 November 2025)"
+        }
+      ],
+      "confidence": "low",
+      "notes": "Shared checkers slug, as Uzbekistan plays the Russian draughts-64 form. The International Draughts Federation's 2022 and 2026 World Cup invitations for Tashkent were found but their text could not be extracted, so the national federation's role is not cited. No player counts."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "Mafia",
+      "localName": "Mafia / Мафия",
+      "slug": "mafia",
+      "kind": "party",
+      "why": "The best known party game in Uzbekistan, run as club nights in Tashkent restaurants and stocked in the city's game cafés since the first one opened.",
+      "evidence": [
+        {
+          "url": "https://www.afisha.uz/uz/znaniya/2025/11/20/table-games",
+          "title": "Kim? Nima? Qayerda? Stol o'yinlari jamlanmasi",
+          "publisher": "Afisha.uz",
+          "supports": "\"Ko'pchilikka allaqachon tanish bo'lgan Mafia o'yini\" (the Mafia game, already familiar to most people), \"eng mashhur stol o'yinlaridan biri\" (one of the most popular table games). (20 November 2025)"
+        },
+        {
+          "url": "https://www.afisha.uz/clubs/2020/11/02/igra-mafiya-vhyatt-regency",
+          "title": "Игра «Мафия» в Hyatt Regency",
+          "publisher": "Afisha.uz",
+          "supports": "Announces \"популярная интелектуально-психологическая игра «Мафия»\" (the popular intellectual and psychological game Mafia) by The First Mafia Club at a Tashkent restaurant, with ten sessions from 7 November 2020 to 8 April 2021."
+        },
+        {
+          "url": "https://anhor.uz/society/v-tashkente-otkrilosy-pervoe-antikafe-foto/",
+          "title": "В Ташкенте открылось первое антикафе (фото)",
+          "publisher": "Anhor.uz",
+          "supports": "At Tashkent's first anticafé, \"В игровой зоне для любителей настольных игр есть «Мафия», «Скраббл» и «Монополия».\" (17 March 2014)"
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Credited designer (Dimitry Davidoff, 1986), so filed as modern, as in other countries. No player counts or survey data."
+    },
+    {
+      "rank": 2,
+      "name": "Monopoly (Monopoliya)",
+      "localName": "Monopoliya / Монополия",
+      "slug": "monopoly",
+      "kind": "board",
+      "why": "Called one of the popular table games by Uzbek city media, on the shelves of many Tashkent shops, and part of the city's first game café.",
+      "evidence": [
+        {
+          "url": "https://www.afisha.uz/uz/znaniya/2025/11/20/table-games",
+          "title": "Kim? Nima? Qayerda? Stol o'yinlari jamlanmasi",
+          "publisher": "Afisha.uz",
+          "supports": "Introduces Monopoliya as \"Yana bir ommabop o'yinlardan biri\" (another of the popular games). (20 November 2025)"
+        },
+        {
+          "url": "https://anhor.uz/society/v-tashkente-otkrilosy-pervoe-antikafe-foto/",
+          "title": "В Ташкенте открылось первое антикафе (фото)",
+          "publisher": "Anhor.uz",
+          "supports": "Monopoly is one of the three board games in the game zone of Tashkent's first anticafé. (17 March 2014)"
+        },
+        {
+          "url": "https://glotr.uz/nastolnie-igri-v-tashkente/",
+          "title": "Настольные игры в Ташкенте",
+          "publisher": "Glotr.uz",
+          "supports": "\"«Монополия» в Ташкенте можно увидеть на прилавках многих магазинов\" (Monopoly can be seen on the shelves of many shops in Tashkent)."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Glotr.uz is a Tashkent shop catalog, so it is supporting only. No Uzbek edition or sales data found; shops sell Russian-market editions."
+    },
+    {
+      "rank": 3,
+      "name": "UNO",
+      "localName": "UNO",
+      "slug": "uno",
+      "kind": "card",
+      "why": "Uzbek city media call UNO one of children's favorite games.",
+      "evidence": [
+        {
+          "url": "https://www.afisha.uz/uz/znaniya/2025/11/20/table-games",
+          "title": "Kim? Nima? Qayerda? Stol o'yinlari jamlanmasi",
+          "publisher": "Afisha.uz",
+          "supports": "\"Bolalarning sevimli o'yinlarida biri bo'lgan UNO\" (UNO, one of children's favorite games), which it says is \"juda mashhur\" (very popular) as a game. (20 November 2025)"
+        }
+      ],
+      "confidence": "low",
+      "notes": "One local guide; it does not measure play."
+    },
+    {
+      "rank": 4,
+      "name": "Scrabble",
+      "localName": "Skrebbl / Скрабл",
+      "slug": "scrabble",
+      "kind": "board",
+      "why": "One of the three board games chosen for Tashkent's first game café, and included by Kun.uz among eight classic table games.",
+      "evidence": [
+        {
+          "url": "https://anhor.uz/society/v-tashkente-otkrilosy-pervoe-antikafe-foto/",
+          "title": "В Ташкенте открылось первое антикафе (фото)",
+          "publisher": "Anhor.uz",
+          "supports": "Lists «Скраббл» with Mafia and Monopoly in the café's board game zone. (17 March 2014)"
+        },
+        {
+          "url": "https://kun.uz/news/2018/09/08/intellektni-rivozlantiradigan-8-ta-klassik-stol-ujini",
+          "title": "Intellektni rivojlantiradigan 8 ta klassik stol öyini",
+          "publisher": "Kun.uz",
+          "supports": "Includes Skrebbl among eight classic table games that develop the intellect, alongside chess, checkers and nard; it makes no claim about popularity in Uzbekistan. (8 September 2018)"
+        }
+      ],
+      "confidence": "low",
+      "notes": "Thin: neither source measures play. Jenga (named without comment in the 2025 Afisha.uz roundup) and Imaginarium (stocked at Mosigra's Tashkent shop, per Afisha.uz in 2018) are the alternatives."
+    }
+  ],
+  "openQuestions": "The modern list has four entries: beyond Mafia, Monopoly and UNO, no source showed which hobby games Uzbeks play most. The 2025 Afisha.uz roundup also names Jenga, Catan (popular \"mainly in foreign countries\"), Guess Who, Twister, Noma'lum abonent and Bunker; a Tashkent anticafé report (Bujoy is the board game anticafé Afisha.uz named in April 2024) or Uzum and Mosigra Tashkent bestseller data would settle ranks 3 to 5. Card games rest on a 1999 magazine article reported by Pagat; current Uzbek or Russian-language coverage of durak, and of the Uzbek games Besh ko'tar and Gulchinor that Pagat also lists, was not found. Russian lotto and dominoes are likely played but no Uzbek source was found for either. Kun.uz, Gazeta.uz and Daryo pages could not be reached or did not cover games directly; Daryo's October 2026 piece on Javokhir Sindarov and the growing popularity of chess returned 403. Searches ran close to the shared limit. Pirra, a fishing card game that the same 1999 article named with durak, was dropped from the list on review: no source gives its rules or any current sign of play, so the Atlas could not link a real introduction."
+}

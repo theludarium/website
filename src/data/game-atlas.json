@@ -2369,6 +2369,179 @@
       ]
     },
     {
+      "iso2": "DZ",
+      "slug": "algeria",
+      "name": "Algeria",
+      "numericId": "012",
+      "focus": [
+        2.6,
+        28
+      ],
+      "zoom": 2.4,
+      "summary": "Algeria's game life centers on the neighborhood cafe, where dominoes have long been the signature game of Ramadan nights and cards and dames are never far away. Chess has the largest organized community, with 6,376 players in the FIDE database as of January 2024, and in 2026 Algeria led a joint file with 13 Arab countries asking UNESCO to recognize traditional board games including kharbga and dama. Modern box games get almost no coverage in the Algerian press; Monopoly is the only one that turns up in reporting on how families spend their evenings.",
+      "researchedOn": "2026-12-01",
+      "traditional": [
+        {
+          "rank": 1,
+          "slug": "dominoes",
+          "name": "Dominoes",
+          "localName": "الدومينو (Domino)",
+          "why": "Dominoes is the game Algerian press ties most closely to cafe life and Ramadan nights, described as the one game all Algerians shared.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.echoroukonline.com/%d8%a7%d9%84%d8%b3%d9%88%d8%b4%d9%8a%d8%a7%d9%84-%d9%85%d9%8a%d8%af%d9%8a%d8%a7-%d8%aa%d8%b2%d9%8a%d8%ad-%d8%a7%d9%84%d8%af%d9%88%d9%85%d9%8a%d9%86%d9%88-%d9%85%d9%86-%d8%b9%d8%b1%d8%b4-%d8%a7/amp",
+              "title": "\"السوشيال ميديا\" تزيح \"الدومينو\" من عرش السهرات الرمضانية",
+              "publisher": "Echorouk Online (20 April 2021)",
+              "supports": "Says dominoes \"كانت هذه اللعبة الوحيدة التي يشترك فيها كل الجزائريين على اختلاف عاداتهم وتقاليدهم\" (was the only game all Algerians shared, whatever their customs), while arguing that social media and televised football have pushed it from its throne as the Ramadan evening game."
+            },
+            {
+              "url": "https://www.echoroukonline.com/شبان-يُفضلونالدّومينو-على-التراويح-و",
+              "title": "شبان يُفضلون\"الدّومينو\" على التراويح وقراءة القرآن",
+              "publisher": "Echorouk Online (10 July 2014)",
+              "supports": "\"انتشرت وبقوة لعبة الدومينو عبر الأحياء والمقاهي في ليالي الشهر الفضيل\" (dominoes spread strongly through neighborhoods and cafes on the nights of the holy month), with all tables filled with young people playing."
+            },
+            {
+              "url": "https://lepetitjournal.com/alger/ramadan-en-algerie-episode-2-un-quotidien-qui-change-304182",
+              "title": "Ramadan en Algérie, Episode 2 : Un quotidien qui change",
+              "publisher": "Le Petit Journal Alger (1 May 2021)",
+              "supports": "Describes people who \"jouer au jeu de dominos toute la soirée dans les nombreux cafés que compte chaque ville du pays\", and a caption calls dominoes \"un des jeux préférés des Algériens pendant le Ramadan en soirée.\""
+            },
+            {
+              "url": "https://www.algerie360.com/soirees-ramadhanesques-le-domino-pour-tuer-le-temps/",
+              "title": "Soirées ramadhanesques : Le Domino pour… tuer le temps",
+              "publisher": "Algérie 360 (24 August 2010)",
+              "supports": "\"Il est inconcevable de passer un mois de carême sans les retrouvailles entre amis et copains du quartier\" around dominoes, and \"Tout le monde s'y adonne\"; adds that the old Moorish cafes that rented out the pieces are disappearing."
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "checkers",
+          "name": "Dama (draughts)",
+          "localName": "الضامة / الداما (Dama), jeu de dames",
+          "why": "Dama is the board game of older Algerian men in cafe and Ramadan coverage, and Algeria named it in its 2026 UNESCO heritage file.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.algerie360.com/premieres-soirees-du-ramadhanentre-emplettes-visites-familiales-et-passe-temps/",
+              "title": "Premières soirées du Ramadhan : Entre emplettes, visites familiales et passe-temps",
+              "publisher": "Algérie 360 (16 August 2010)",
+              "supports": "\"Chez les plus vieux, c'est surtout le jeu de dames, qui est plus utilisé\", while younger men play cards or dominoes in the cafes."
+            },
+            {
+              "url": "https://arabicpost.net/%d9%85%d9%86%d9%88%d8%b9%d8%a7%d8%aa/2023/03/25/%d8%a7%d9%84%d8%a3%d9%84%d8%b9%d8%a7%d8%a8-%d8%a7%d9%84%d8%aa%d9%82%d9%84%d9%8a%d8%af%d9%8a%d8%a9-%d8%a7%d9%84%d8%b1%d9%85%d8%b6%d8%a7%d9%86%d9%8a%d8%a9/",
+              "title": "أبرزها \"السيق\" و\"الضامة\".. 4 ألعاب تقليدية ارتبطت برمضان عند الجزائريين",
+              "publisher": "Arabic Post (25 March 2023)",
+              "supports": "Says dama \"تبرز بشكلٍ كبيرٍ في رمضان بالجزائر\" (stands out strongly during Ramadan in Algeria), with Algerians, especially older men, gathering in circles in the evening to watch two players."
+            },
+            {
+              "url": "https://news.radioalgerie.dz/ar/node/82816",
+              "title": "الجزائر تودع ملف \"البلوزة\" وعناصر تراثية أخرى لدى منظمة اليونسكو",
+              "publisher": "Radio Algérienne (1 April 2026)",
+              "supports": "Algeria filed \"الألعاب الذهنية التقليدية على الرقعة (الخربقة/السيجة، الدامة والمنقلة)\" (traditional board mind games: kharbga/sija, dama and mancala) with UNESCO as \"ملف مشترك تقوده الجزائر مع 13 دولة عربية\" (a joint file led by Algeria with 13 Arab countries)."
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "slug": "rummy",
+          "name": "Rami (rummy)",
+          "localName": "Rami / الرامي",
+          "why": "Rami is the card game named most often in Algerian coverage of cafe and family evenings, next to belote.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://www.algerie360.com/premieres-soirees-du-ramadhanentre-emplettes-visites-familiales-et-passe-temps/",
+              "title": "Premières soirées du Ramadhan : Entre emplettes, visites familiales et passe-temps",
+              "publisher": "Algérie 360 (16 August 2010)",
+              "supports": "In popular neighborhoods young and old play \"parties de cartes ou de dominos\" late into the night, and of women at home: \"Certaines jouent au Monopoly ou même aux cartes et dominos lorsque ce n'est pas au rami.\""
+            },
+            {
+              "url": "https://observalgerie.com/2023/03/24/voyage/tourisme-activites-algerie/",
+              "title": "Faire du tourisme et explorer les richesses de l'Algérie : histoire, nature et détente",
+              "publisher": "ObservAlgérie (24 March 2023)",
+              "supports": "Says card games are very popular in Algeria, \"avec des jeux traditionnels tels que la belote ou le rami\", and that friends and families also play \"les échecs, les dames, les dominos ou encore le tarot.\""
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "slug": "chess",
+          "name": "Chess",
+          "localName": "الشطرنج (Echecs)",
+          "why": "Chess has Algeria's largest organized game community, with a federation since 1973 and 6,376 players in the FIDE database.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Geography_of_chess",
+              "title": "Geography of chess",
+              "publisher": "Wikipedia (federation table citing the FIDE ratings database)",
+              "supports": "Lists the Fédération Algérienne des échecs with 3 grandmasters and 6,376 registered players, from figures in the FIDE database \"as of January 2024.\""
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Algerian_Chess_Championship",
+              "title": "Algerian Chess Championship",
+              "publisher": "Wikipedia",
+              "supports": "FADE, the Algerian Chess Federation, was \"established in 1973\", \"joined FIDE in 1974\" and \"held the first national championships in 1975.\""
+            },
+            {
+              "url": "https://observalgerie.com/2023/03/24/voyage/tourisme-activites-algerie/",
+              "title": "Faire du tourisme et explorer les richesses de l'Algérie : histoire, nature et détente",
+              "publisher": "ObservAlgérie (24 March 2023)",
+              "supports": "Lists chess first among the games families and friends gather to play: \"les échecs, les dames, les dominos ou encore le tarot.\""
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "slug": "kharbga",
+          "name": "Kharbga",
+          "localName": "الخربقة (Kharbga), also السيجة (Sija)",
+          "why": "Kharbga, a Maghreb capture game played with stones on a grid, is the folk board game Algeria put first in its 2026 UNESCO file and is still a favorite of older players.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://news.radioalgerie.dz/ar/node/82816",
+              "title": "الجزائر تودع ملف \"البلوزة\" وعناصر تراثية أخرى لدى منظمة اليونسكو",
+              "publisher": "Radio Algérienne (1 April 2026)",
+              "supports": "Names the joint UNESCO file \"الألعاب الذهنية التقليدية على الرقعة (الخربقة/السيجة، الدامة والمنقلة)\", led by Algeria with 13 Arab countries."
+            },
+            {
+              "url": "https://www.algerie360.com/un-patrimoine-retrouve/",
+              "title": "Un patrimoine retrouvé",
+              "publisher": "Algérie 360 (24 May 2016)",
+              "supports": "Describes kharbga as \"un jeu populaire ressemblant au jeu d'échecs qui est pratiqué sur le sol à l'aide de petites pierres\" and says of the Aurès: \"il n'y a que kharbga qui a résisté au temps et demeure le jeu favoris des vieux des Aurès.\""
+            },
+            {
+              "url": "https://arabicpost.net/%d9%85%d9%86%d9%88%d8%b9%d8%a7%d8%aa/2023/03/25/%d8%a7%d9%84%d8%a3%d9%84%d8%b9%d8%a7%d8%a8-%d8%a7%d9%84%d8%aa%d9%82%d9%84%d9%8a%d8%af%d9%8a%d8%a9-%d8%a7%d9%84%d8%b1%d9%85%d8%b6%d8%a7%d9%86%d9%8a%d8%a9/",
+              "title": "أبرزها \"السيق\" و\"الضامة\".. 4 ألعاب تقليدية ارتبطت برمضان عند الجزائريين",
+              "publisher": "Arabic Post (25 March 2023)",
+              "supports": "Lists kharbga among four traditional games tied to Ramadan in Algeria, \"تشبه لعبة الشطرنج إلى حدٍ كبير\" (closely resembling chess), played by two players or two teams."
+            }
+          ]
+        }
+      ],
+      "modern": [
+        {
+          "rank": 1,
+          "slug": "monopoly",
+          "name": "Monopoly",
+          "localName": "Monopoly / مونوبولي",
+          "why": "Monopoly is the only modern box game that appears in Algerian reporting on how families spend Ramadan evenings.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://www.algerie360.com/premieres-soirees-du-ramadhanentre-emplettes-visites-familiales-et-passe-temps/",
+              "title": "Premières soirées du Ramadhan : Entre emplettes, visites familiales et passe-temps",
+              "publisher": "Algérie 360 (16 August 2010)",
+              "supports": "Of women's evenings at home: \"Certaines jouent au Monopoly ou même aux cartes et dominos lorsque ce n'est pas au rami.\""
+            }
+          ]
+        }
+      ]
+    },
+    {
       "iso2": "EG",
       "slug": "egypt",
       "name": "Egypt",
@@ -3527,6 +3700,219 @@
       ]
     },
     {
+      "iso2": "GH",
+      "slug": "ghana",
+      "name": "Ghana",
+      "numericId": "288",
+      "focus": [
+        -1.2,
+        7.9
+      ],
+      "zoom": 4.4,
+      "summary": "Ghana is a heartland of oware, the mancala game widely believed to come from the Asante, and of draughts, known in Twi as dame, which now has a national association and a championship hosted at the Asantehene's palace. Ludo is the family board game everyone remembers from childhood, and spar, a trick-taking game played with a short 36-card pack, is the classic card table game. Among modern games, Scrabble has the strongest organized scene: Accra hosted the world championships in 2025.",
+      "researchedOn": "2026-12-01",
+      "traditional": [
+        {
+          "rank": 1,
+          "slug": "oware",
+          "name": "Oware (mancala)",
+          "localName": "Oware (Twi), awale (Ga)",
+          "why": "Oware is widely believed to be of Asante origin, is played across several Ghanaian regions, and is named first in Ghanaian press pieces about the country's own games.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Oware",
+              "title": "Oware",
+              "publisher": "Wikipedia",
+              "supports": "Says oware is \"widely believed to be of Ashanti origin\" and is \"Considered the national game of Bono State, Ashanti City-State, and Antigua & Barbuda\"; lists Ghana's Bono, Bono East, Ahafo, Central, Western, Eastern and Ashanti regions as places it is played; gives awale as the Ga name."
+            },
+            {
+              "url": "https://www.pulse.com.gh/story/8-memorable-ghanaian-childhood-games-that-gen-z-might-not-know-about-2025040820424984719",
+              "title": "8 Memorable Ghanaian childhood games that Gen Z might not know about",
+              "publisher": "Pulse Ghana, 9 April 2025",
+              "supports": "\"Oware, also called Mancala, is a strategy game played with seeds or small stones and a wooden board with pits.\""
+            },
+            {
+              "url": "https://gna.org.gh/2026/03/traditional-games-evolving-in-the-modern-era/",
+              "title": "Traditional games evolving in the modern era",
+              "publisher": "Ghana News Agency (Christine Naadu Lartey), 30 March 2026",
+              "supports": "A Tema resident recalls: \"People used to sit together to play ludo or oware.\" The piece says scenes of elders gathered around an oware board are increasingly replaced by phones and online games."
+            },
+            {
+              "url": "https://www.graphic.com.gh/features/opinion/ghana-news-reviving-ghanas-play-heritage.html",
+              "title": "Reviving Ghana's play heritage",
+              "publisher": "Graphic Online (opinion, Dr Nana Esi Gaisie-Tetteh), 18 March 2026",
+              "supports": "\"There were also board games, such as the strategic Oware and Ludo...\""
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "checkers",
+          "name": "Draughts (checkers)",
+          "localName": "Dame (Twi), draft",
+          "why": "Draughts has a national association, a national championship hosted at Manhyia Palace with players from across the regions, and many clubs in the Ashanti and Greater Accra regions.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.myjoyonline.com/ghana-month-the-love-for-the-game-of-draughts/",
+              "title": "Ghana Month: The love for the game of draughts",
+              "publisher": "MyJoyOnline (Kelvin Owusu Ansah), 11 March 2021",
+              "supports": "\"It is a dominant source of entertainment for all ages, but predominantly middle-aged men in most areas of Kumasi.\" \"There are many draughts clubs in Ashanti and Greater Accra regions with many players.\" Says \"draughts is growing from a domestic to a national competitive game\" and that the National Sports Authority recently recognized it as a sport."
+            },
+            {
+              "url": "https://starrfm.com.gh/otumfuo-graces-eagle-national-draughts-championship/",
+              "title": "Otumfuo graces Eagle National Draughts Championship",
+              "publisher": "Starr FM (Isaac Dzidzoamenu), 3 December 2024",
+              "supports": "The Ghana Draughts Association and Accra Breweries hosted the 2024 Otumfuo National Draughts Championship at the Manhyia Palace forecourts with \"Players representing their respective regions across the country.\" Association chairman George A. Nii Quaye: \"We have been on a triangular tour across the country and I can say we are gaining grounds.\""
+            },
+            {
+              "url": "https://www.myjoyonline.com/abu-national-wins-maiden-dame-akansie/",
+              "title": "Abu National wins maiden 'Dame Akansie'",
+              "publisher": "MyJoyOnline, 7 July 2021",
+              "supports": "A tournament run by the Ashanti Draught Association and sponsored by the Asantehene; his representative said \"He wants the game to become a national pride.\""
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "slug": "ludo",
+          "name": "Ludo",
+          "localName": "Ludo (sometimes spelled Ludu)",
+          "why": "Ludo is named alongside oware in nearly every Ghanaian piece on the games people grew up with, and Pulse Ghana calls it much loved.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.pulse.com.gh/story/8-memorable-ghanaian-childhood-games-that-gen-z-might-not-know-about-2025040820424984719",
+              "title": "8 Memorable Ghanaian childhood games that Gen Z might not know about",
+              "publisher": "Pulse Ghana, 9 April 2025",
+              "supports": "Calls Ludo \"a much-loved board game in Ghana.\""
+            },
+            {
+              "url": "https://gna.org.gh/2026/03/traditional-games-evolving-in-the-modern-era/",
+              "title": "Traditional games evolving in the modern era",
+              "publisher": "Ghana News Agency (Christine Naadu Lartey), 30 March 2026",
+              "supports": "\"People used to sit together to play ludo or oware.\""
+            },
+            {
+              "url": "https://www.myjoyonline.com/maarif-international-school-celebrates-sports-week-to-revive-turkish-and-local-ghanaian-games",
+              "title": "Maarif International School celebrates sports week to revive Turkish and local Ghanaian games",
+              "publisher": "MyJoyOnline, 9 October 2023",
+              "supports": "Lists Oware and Ludo among Ghanaian traditional games and says that growing up in Ghana a child was likely introduced to games \"like draft, oware or Ludu.\""
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "slug": "spar",
+          "name": "Spar",
+          "localName": "Spar or spa",
+          "why": "Pagat twice calls spar Ghana's most popular card game, and Ghanaian press describes it as an Asante card game that people know well.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://pagat.com/national/ghana.html",
+              "title": "Card games in Ghana",
+              "publisher": "Pagat.com (John McLeod), last updated 16 March 2007",
+              "supports": "\"The most popular card game is Spar, which is played with a 36 cards\" (sic)."
+            },
+            {
+              "url": "https://pagat.com/last/spar.html",
+              "title": "Spar",
+              "publisher": "Pagat.com (John McLeod), last updated 1 March 2012",
+              "supports": "\"Spar is the most popular card game in Ghana.\" Notes similar games in Benin (Jeu de Carte) and Togo (Sipa)."
+            },
+            {
+              "url": "https://yen.com.gh/people/297983-ghanaian-man-creates-a-distinct-asante-spa-images-asantehene-presents-otumfuo/",
+              "title": "Ghanaian Man Creates a Distinct Asante Spa With Images of Asantehene, Presents It to Otumfuo",
+              "publisher": "YEN.com.gh (Magdalene Larnyoh), 15 January 2026",
+              "supports": "Describes \"an Asante card game popularly known as spa\" and a culturally themed deck presented to the Asantehene."
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "slug": "chess",
+          "name": "Chess",
+          "localName": "Chess",
+          "why": "Chess has an active national association, a national championship that picks the Olympiad team, and new plans for school programs, though it is a smaller scene than draughts.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://www.fide.com/?p=24692",
+              "title": "Kwabena Adu-Poku and Gertrude Banini win Ghanaian Championship 2023",
+              "publisher": "FIDE (Maxwell Kwasi Kporxah, Ghana Chess Association), 2 January 2024",
+              "supports": "The 2023 finals were two 10-player round robins, Open and Ladies, held in Accra on 26 to 30 December 2023 after qualifiers on 1 to 3 December; the top five in each section join the national team, the Golden Knights."
+            },
+            {
+              "url": "https://gna.org.gh/2026/02/christiana-ashley-elected-president-of-ghana-chess-association/",
+              "title": "Christiana Ashley elected President of Ghana Chess Association",
+              "publisher": "Ghana News Agency, 23 February 2026",
+              "supports": "The new president won \"a remarkable 83.2 per cent of the total votes cast\" and pledged to \"expand grassroots chess programmes in schools and communities.\""
+            }
+          ]
+        }
+      ],
+      "modern": [
+        {
+          "rank": 1,
+          "slug": "scrabble",
+          "name": "Scrabble",
+          "localName": "Scrabble",
+          "why": "Ghana has a long-running Scrabble association, hosted the 2025 world championships in Accra, and its sports minister has announced plans to bring Scrabble into schools and a national recreation program.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.isd.gov.gh/?p=9481",
+              "title": "Government plans to integrate Scrabble into Ghana's National Recreation and Wellness Programme-Sports Minister",
+              "publisher": "Information Services Department, Government of Ghana, 13 November 2025",
+              "supports": "Sports Minister Kofi Adams announced work with the Ministry of Education to \"entrench Scrabble into the school curriculum\", praised the Scrabble Association of Ghana for \"elevating the sport's profile nationally\", and noted Scrabble was \"a demonstration sport during the 13th African Games.\" The WESPA championship in Accra drew \"approximately 150 players from 28 countries.\""
+            },
+            {
+              "url": "https://starrfm.com.gh/?p=535109",
+              "title": "24 countries, 280 players compete in World Scrabble Championship in Ghana",
+              "publisher": "Starr FM, 13 November 2025",
+              "supports": "\"Over 280 athletes participated in Day 1 of the event\", organised in Accra by the Scrabble Association of Ghana under president Haruna Adamu."
+            },
+            {
+              "url": "https://gna.org.gh/2024/11/ghana-to-host-2025-world-scrabble-championship/",
+              "title": "Ghana to Host 2025 World Scrabble Championship",
+              "publisher": "Ghana News Agency (Rihana Adam), 5 November 2024",
+              "supports": "The Scrabble Association of Ghana (SCAG) won the right to host; Adamu: \"We are thrilled to bring the world of Scrabble to Ghana.\""
+            },
+            {
+              "url": "https://hotfmghana.com/?p=22242",
+              "title": "Scrabble Association of Ghana Set to hold World Championship in Accra.",
+              "publisher": "Hot FM Ghana, 23 September 2025",
+              "supports": "The sports minister's representative said government would engage the Ministry of Education on the plan to \"integrate Scrabble into schools.\""
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "monopoly",
+          "name": "Monopoly",
+          "localName": "Monopoly (including the Accra edition)",
+          "why": "An Accra edition of Monopoly launched in 2016 with landmarks like Makola Market, backed by a bank that promised Monopoly clubs in schools.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://www.myjoyonline.com/fidelity-bank-promotes-financial-literacy-through-monopoly/",
+              "title": "Fidelity bank promotes financial literacy through Monopoly",
+              "publisher": "MyJoyOnline, 30 January 2017",
+              "supports": "The Accra edition \"features sites and landmarks in Accra such as the Makola Market\" and Osu Oxford Street; \"Monopoly clubs will be opened in schools across the country.\""
+            },
+            {
+              "url": "https://www.jumia.com.gh/catalog/?q=monopoly",
+              "title": "Search results for monopoly",
+              "publisher": "Jumia Ghana (retailer)",
+              "supports": "Showed \"(13 products found)\" on 1 December 2026, including Monopoly Classic and Monopoly Global Village, plus at least one non-game item. Availability only."
+            }
+          ]
+        }
+      ]
+    },
+    {
       "iso2": "ID",
       "slug": "indonesia",
       "name": "Indonesia",
@@ -4049,6 +4435,205 @@
               "title": "Our proposition is to offer a wide range of quality toys: Philip Royappan, Funskool",
               "publisher": "exchange4media",
               "supports": "Interview: Othello from Mega House and Scotland Yard from Ravensburger are Funskool's best sellers and biggest board games. Undated in the result; the full page could not be opened."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "iso2": "IQ",
+      "slug": "iraq",
+      "name": "Iraq",
+      "numericId": "368",
+      "focus": [
+        43.8,
+        33
+      ],
+      "zoom": 3.6,
+      "summary": "Iraq's game life centers on the teahouse: in Baghdad and across the country men slap down dominoes and roll dice over tawli, the local name for backgammon, while in the Kurdistan Region the chaikhanas of Erbil, Duhok and Sulaimani keep dama, a Turkish-style draughts game, alive with annual tournaments. Chess has a federation of around 10,000 players, and families play rummy late into the evening. Modern published games are a small scene so far, led by local editions of Monopoly and a new wave of Iraqi designers making games from Mesopotamian and Kurdish history.",
+      "researchedOn": "2026-12-01",
+      "traditional": [
+        {
+          "rank": 1,
+          "slug": "dominoes",
+          "name": "Dominoes (domna)",
+          "localName": "الدومينو / الدومنة",
+          "why": "The signature game of the Iraqi teahouse, played by men of every age, with neighborhood tournaments in Baghdad and a national app championship with a live final in the capital.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://al-monitor.com/pulse/originals/2019/10/iraqi-boardgames-reclaim-cultural-heritage-and-create-common.html",
+              "title": "New Iraqi board games revisit cultural heritage, create common ground",
+              "publisher": "Al-Monitor",
+              "supports": "\"In every teahouse, one finds men of all ages slapping down domino pieces or praying for doubles over a backgammon board.\" (Joshua Levkowitz, 27 October 2019)"
+            },
+            {
+              "url": "https://shafaq.com/en/society/Chess-struggles-for-popularity-in-Iraq-despite-youth-push",
+              "title": "Chess struggles for popularity in Iraq despite youth push",
+              "publisher": "Shafaq News",
+              "supports": "A chess coach says \"Iraqi cafes tend to favor interactive and social games like dominoes, while chess requires silence and concentration.\" (2 May 2026)"
+            },
+            {
+              "url": "https://www.aljazeera.net/lifestyle/2022/2/5/مقاهي-بغداد-بين-الحفاظ-على-التراث",
+              "title": "مقاهي بغداد بين الحفاظ على التراث وتحديات الحداثة",
+              "publisher": "Al Jazeera (Arabic)",
+              "supports": "Describes the noisy atmosphere of Baghdad's traditional cafés \"المصاحبة للألعاب التقليدية مثل الطاولي والدومنة\" (that goes with traditional games such as tawli and domna). (February 2022)"
+            },
+            {
+              "url": "https://en.964media.com/3353/",
+              "title": "In response to the youth desire",
+              "publisher": "964media",
+              "supports": "A Baghdad hall held a domino tournament \"in response to the desire of young people who love this popular and ancient game\"; eleven teams from several districts took part. (15 October 2023)"
+            },
+            {
+              "url": "https://blog.jawaker.com/en/dc-terms-en/",
+              "title": "The King of Domino Championship",
+              "publisher": "Jawaker",
+              "supports": "A domino championship open only to \"real individuals residing in Iraq,\" run in three online rounds in May and June 2023, with a grand finale ceremony in Baghdad on 16 June 2023."
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "backgammon",
+          "name": "Tawli (backgammon)",
+          "localName": "الطاولي / النرد",
+          "why": "The other pillar of the teahouse, played from Baghdad's heritage cafés to the famous People's Teahouse in Sulaimani.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://al-monitor.com/pulse/originals/2019/10/iraqi-boardgames-reclaim-cultural-heritage-and-create-common.html",
+              "title": "New Iraqi board games revisit cultural heritage, create common ground",
+              "publisher": "Al-Monitor",
+              "supports": "Men of all ages in every teahouse are found \"praying for doubles over a backgammon board.\" (27 October 2019)"
+            },
+            {
+              "url": "https://www.aljazeera.net/lifestyle/2022/2/5/مقاهي-بغداد-بين-الحفاظ-على-التراث",
+              "title": "مقاهي بغداد بين الحفاظ على التراث وتحديات الحداثة",
+              "publisher": "Al Jazeera (Arabic)",
+              "supports": "Names \"الطاولي\" (tawli) with domna as the traditional games heard in Baghdad's heritage cafés. (February 2022)"
+            },
+            {
+              "url": "https://www.aljazeera.com/features/2015/10/25/the-democratic-republic-of-the-peoples-teahouse",
+              "title": "The democratic republic of The People's Teahouse",
+              "publisher": "Al Jazeera",
+              "supports": "In Sulaimani's Chaikhana Shaab, \"the bounce of backgammon dice echo loudly\"; a photo caption reads \"Men play backgammon at Chaikhana Shaab.\" (25 October 2015)"
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "slug": "turkish-draughts",
+          "name": "Dama (Turkish draughts)",
+          "localName": "الدامة / dame (Kurdish)",
+          "why": "An orthogonal draughts game played by merchants in Baghdad and in the chaikhanas of the Kurdistan Region, which holds an annual tournament in Erbil.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.kurdistan24.net/en/story/877046",
+              "title": "From Chaikhana Tables to Timed Matches, Kurdish Board Game 'Dama' Tries to Reinvent Itself",
+              "publisher": "Kurdistan24",
+              "supports": "Says the game's arena has been the chaikhana, \"the beating heart of male social life in cities like Duhok, Erbil, and Sulaimani\"; pieces move \"straight forward or sideways, never diagonally,\" and \"the game itself is technically identical to Turkish Draughts.\" (23 November 2025)"
+            },
+            {
+              "url": "https://www.rudaw.net/english/kurdistan/050320241",
+              "title": "Erbil hosts seventh annual checkers tournament",
+              "publisher": "Rudaw",
+              "supports": "\"Forty players from all over the Kurdistan Region gathered in Erbil\" for \"the seventh annual checkers competition\"; the organizer wants more young people to play. (5 March 2024)"
+            },
+            {
+              "url": "https://en.964media.com/?p=35609",
+              "title": "Local draughts variant is a daily ritual of focus and friendship",
+              "publisher": "964media",
+              "supports": "\"elderly men in Erbil often gather outside mosques to play draughts,\" a game \"known locally in Kurdish as dame.\" (9 May 2025)"
+            },
+            {
+              "url": "https://al-monitor.com/pulse/originals/2019/10/iraqi-boardgames-reclaim-cultural-heritage-and-create-common.html",
+              "title": "New Iraqi board games revisit cultural heritage, create common ground",
+              "publisher": "Al-Monitor",
+              "supports": "\"Merchants take breaks from their establishments to play a few rounds of dama, a variant of checkers.\" (27 October 2019)"
+            },
+            {
+              "url": "https://www.aljazeera.com/news/2019/01/iraqs-dama-board-game-struggles-survive-digital-era-190104133543223.html",
+              "title": "Iraq's dama board game struggles to survive in digital era",
+              "publisher": "Al Jazeera",
+              "supports": "Dama \"used to bring people out to watch street tournaments in Erbil\" but \"is failing to get the attention of youth who are growing up with video games.\" (4 January 2019)"
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "slug": "chess",
+          "name": "Chess (shatranj)",
+          "localName": "الشطرنج",
+          "why": "Iraq's chess federation reports around 10,000 players, though coaches say the café crowd prefers louder, more social games.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://shafaq.com/en/society/Chess-struggles-for-popularity-in-Iraq-despite-youth-push",
+              "title": "Chess struggles for popularity in Iraq despite youth push",
+              "publisher": "Shafaq News",
+              "supports": "A federation member says the Iraqi Chess Federation has \"around 10,000 players across different age groups, in addition to referees and coaches\"; the federation's ministry budget \"covers only about three months of activities.\" (2 May 2026)"
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "slug": "rummy",
+          "name": "Rummy",
+          "why": "The family card game of Iraqi evenings, named by Al-Monitor as what households play late into the night.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://al-monitor.com/pulse/originals/2019/10/iraqi-boardgames-reclaim-cultural-heritage-and-create-common.html",
+              "title": "New Iraqi board games revisit cultural heritage, create common ground",
+              "publisher": "Al-Monitor",
+              "supports": "\"In the evenings, families play the card game rummy into the wee hours.\" (27 October 2019)"
+            },
+            {
+              "url": "https://thenationalnews.com/lifestyle/the-suhour-shuffle-1.516902",
+              "title": "The suhour shuffle",
+              "publisher": "The National",
+              "supports": "An Iraqi-Canadian interviewee recalls that during the Gulf War \"my family, along with our neighbours, would play a game called 51.\" Another Iraqi interviewee says \"Playing cards is part of our culture.\" (undated)"
+            }
+          ]
+        }
+      ],
+      "modern": [
+        {
+          "rank": 1,
+          "slug": "monopoly",
+          "name": "Monopoly (Baghdad Game)",
+          "localName": "مونوبولي / لعبة بغداد",
+          "why": "Monopoly has been made in Iraq under the name Baghdad Game since at least 1986, and it inspired Erbil's best known homegrown board game.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://worldofmonopoly.com/albert/iraq.htm",
+              "title": "Iraq",
+              "publisher": "World of Monopoly",
+              "supports": "Documents two Iraqi editions titled Baghdad Game, one by Doudabdulrahim Works in 1986 and one dated about 1989 that \"was bought in 1989 by a Daily Telegraph Middle East correspondent in Baghdad\"; notes there \"has never been issued a Parker Brothers/Hasbro \"authorized\" edition in this country.\""
+            },
+            {
+              "url": "https://www.kurdistanchronicle.com/babat/3262",
+              "title": "Kurdish Board Game Teaches Geography, Strategy, and Culture",
+              "publisher": "Kurdistan Chronicle",
+              "supports": "The designer of Kurdistan Railways says he made it after seeing Monopoly: \"When I saw Monopoly and decided to create a Kurdish version.\" (29 July 2024)"
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "kurdistan-railways",
+          "name": "Kurdistan Railways",
+          "why": "A railway-route board game of Kurdish cities by designer Alan Salah, which Kurdistan Chronicle found in most libraries and some Erbil cafés.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://www.kurdistanchronicle.com/babat/3262",
+              "title": "Kurdish Board Game Teaches Geography, Strategy, and Culture",
+              "publisher": "Kurdistan Chronicle",
+              "supports": "Calls it \"a five-player strategy board game similar to Monopoly\"; \"young people are enjoying the game in some cafeterias in Erbil,\" and it is available in most libraries; the designer printed 500 copies of the first run at his own expense. (29 July 2024)"
             }
           ]
         }
@@ -5452,6 +6037,189 @@
               "title": "추억 소비에 리셀까지···포켓몬 열풍에 유통가 웃었다",
               "publisher": "Seoul Finance (서울파이낸스)",
               "supports": "October 2026: reports the same GS25 494% rise and that 세븐일레븐 sold 80% of its first stock of the 30th anniversary expansion within five days."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "iso2": "MA",
+      "slug": "morocco",
+      "name": "Morocco",
+      "numericId": "504",
+      "focus": [
+        -6.5,
+        31.5
+      ],
+      "zoom": 3.4,
+      "summary": "Morocco plays its cards with the old Spanish 40-card deck, and ronda is the first card game most Moroccans learn, with rami and touti the other staples of Ramadan nights at home and in cafes. In the north, parchis fills cafe evenings in Tetouan, Tangier and Chefchaouen, and chess has an organized scene of 31 clubs and 4,879 players in the FIDE database. Modern games are a family niche led by Monopoly, which got its own Moroccan edition, and board game tables are now part of a wave of theme cafes in Casablanca.",
+      "researchedOn": "2026-12-01",
+      "traditional": [
+        {
+          "rank": 1,
+          "slug": "ronda",
+          "name": "Ronda",
+          "localName": "الروندا (Ronda)",
+          "why": "Ronda, a fishing game for two or four played with the Spanish deck, is called Morocco's most popular card game and is one of the first games children learn.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.pagat.com/national/morocco.html",
+              "title": "Card games in Morocco",
+              "publisher": "Pagat.com (John McLeod)",
+              "supports": "\"The most popular game is Ronda\", a fishing game for two players or four in partnership."
+            },
+            {
+              "url": "https://h24info.ma/?p=468031",
+              "title": "6 jeux incontournables pour occuper ses soirées ramadanesques",
+              "publisher": "H24info (24 April 2021)",
+              "supports": "Lists Ronda among six essential games for Ramadan evenings: \"C'est l'un des premiers jeux que l'on apprend enfant.\""
+            },
+            {
+              "url": "https://fr.hespress.com/257346-soirees-ramadanesques-la-fondation-ali-zaoua-devoile-son-programme-culturel.html",
+              "title": "Soirées ramadanesques : La Fondation Ali Zaoua dévoile son programme culturel",
+              "publisher": "Hespress FR (8 April 2022)",
+              "supports": "Refers to \"Les célèbres cartes de jeux Ronda\", redesigned by young artists for a Ramadan cultural program."
+            },
+            {
+              "url": "https://www.wopc.co.uk/morocco/index",
+              "title": "Playing cards in Morocco",
+              "publisher": "The World of Playing Cards",
+              "supports": "Says Morocco \"is now one of the last remaining countries to use the old Spanish National pattern\", the deck ronda is played with."
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "rummy",
+          "name": "Rami (rummy)",
+          "localName": "الرامي (Rami)",
+          "why": "Rami is the French-deck card game described as very popular across Morocco, with house rules that change by region and family.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://h24info.ma/?p=468031",
+              "title": "6 jeux incontournables pour occuper ses soirées ramadanesques",
+              "publisher": "H24info (24 April 2021)",
+              "supports": "\"Très populaire au Maroc, les règles diffèrent selon les régions et les habitudes familiales.\""
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "slug": "parchis",
+          "name": "Parchis",
+          "localName": "البارتشي (Partchi), parchís",
+          "why": "Parchis, the Spanish cross-and-circle race game, fills cafe evenings in northern Morocco and has spread among young people nationwide.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.hespress.com/%D8%A7%D9%84%D8%A8%D8%A7%D8%B1%D8%AA%D8%B4%D9%8A-%D9%84%D8%B9%D8%A8%D8%A9-%D8%B4%D8%B9%D8%A8%D9%8A%D8%A9-%D8%AA%D8%A4%D8%AB%D8%AB-%D8%B3%D9%87%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D9%82%D8%A7-1713903.html",
+              "title": "\"البارتشي\" .. لعبة شعبية تؤثث سهرات المقاهي في مدن شمال المغرب",
+              "publisher": "Hespress (13 March 2026)",
+              "supports": "Calls partchi \"من أشهر الألعاب الشعبية التي عرفت وانتشرت في مدن شمال المغرب\" (one of the best known folk games in northern Moroccan cities), played by young and old \"في مدن مثل تطوان وطنجة وشفشاون\" (in cities such as Tetouan, Tangier and Chefchaouen), more popular in Ramadan, with cafe competitions that draw \"عدد كبير من اللاعبين\" (a large number of players)."
+            },
+            {
+              "url": "https://h24info.ma/?p=468031",
+              "title": "6 jeux incontournables pour occuper ses soirées ramadanesques",
+              "publisher": "H24info (24 April 2021)",
+              "supports": "On parchi: \"Depuis quelques années, il est démocratisé chez les jeunes dans toutes les régions du royaume.\""
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "slug": "touti",
+          "name": "Touti",
+          "localName": "التوتي (Touti)",
+          "why": "Touti, a partnership bidding game with the Spanish deck, is called the Ramadan card game par excellence and is handed down in Fez families.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://h24info.ma/?p=468031",
+              "title": "6 jeux incontournables pour occuper ses soirées ramadanesques",
+              "publisher": "H24info (24 April 2021)",
+              "supports": "\"C'est le jeu par excellence du Ramadan.\""
+            },
+            {
+              "url": "https://aujourdhui.ma/?p=134468",
+              "title": "Touti : la belote Fassie",
+              "publisher": "Aujourd'hui le Maroc (12 October 2005)",
+              "supports": "Calls touti \"Ce jeu de cartes que les familles fassies jouent de génération en génération\" and describes Ramadan competitions between families."
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "slug": "chess",
+          "name": "Chess",
+          "localName": "الشطرنج (Echecs)",
+          "why": "Chess is Morocco's best organized board game, with a royal federation, 31 affiliated clubs and 4,879 players in the FIDE database.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Geography_of_chess",
+              "title": "Geography of chess",
+              "publisher": "Wikipedia (federation table citing the FIDE ratings database)",
+              "supports": "Lists the Fed. Royale Marocaine des Echecs with 1 grandmaster and 4,879 registered players, from figures in the FIDE database \"as of January 2024.\""
+            },
+            {
+              "url": "https://lematin.ma/sports/la-frme-presente-sa-strategie-pour-la-promotion-du-jeu-dechecs-au-maroc/265020",
+              "title": "La FRME présente sa stratégie pour la promotion du jeu d'échecs au Maroc",
+              "publisher": "Le Matin (19 February 2025)",
+              "supports": "The federation \"comptait 31 clubs et associations affiliées, en plus de sept Ligues régionales\", and for the first time has a league for the Sahara provinces."
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Moroccan_Chess_Championship",
+              "title": "Moroccan Chess Championship",
+              "publisher": "Wikipedia",
+              "supports": "Lists \"the official winners of the national Moroccan Chess Championships from 1965 to date.\""
+            }
+          ]
+        }
+      ],
+      "modern": [
+        {
+          "rank": 1,
+          "slug": "monopoly",
+          "name": "Monopoly",
+          "localName": "Monopoly / مونوبولي",
+          "why": "Monopoly is the family board game Moroccan media treat as a household institution, and its Moroccan edition sold out at launch in Casablanca.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.yabiladi.com/article-culture-899.html",
+              "title": "Jeux: Le Maroc a sa version du Monopoly",
+              "publisher": "Yabiladi (Farida Lamrani, undated, around 2009)",
+              "supports": "\"le Monopoly Maroc Edition est sorti dans les grands magasins spécialisés en jouets du royaume\" and \"a connu un énorme succès durant les fêtes de fin d'année\", with a Casablanca toy store out of stock."
+            },
+            {
+              "url": "https://h24info.ma/?p=468031",
+              "title": "6 jeux incontournables pour occuper ses soirées ramadanesques",
+              "publisher": "H24info (24 April 2021)",
+              "supports": "Lists Monopoly among six essential Ramadan evening games: \"Le Monopoly est devenu une institution, chaque foyer en conserve un.\""
+            },
+            {
+              "url": "https://fr.le360.ma/societe/cafes-a-theme-la-nouvelle-tendance-pour-sortir-et-se-divertir-a-casablanca_AHCXXLFZSVBJRB5MBJMOOFBYKE/",
+              "title": "Cafés à thème: la nouvelle tendance pour sortir et se divertir à Casablanca",
+              "publisher": "Le360 (23 November 2025)",
+              "supports": "In Casablanca's fast-growing theme cafes, customers come to \"disputer un Monopoly en famille\" at \"tables de jeux de société\"; the only board game the article names."
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "scrabble",
+          "name": "Scrabble",
+          "localName": "Scrabble",
+          "why": "Morocco is a member of francophone competitive Scrabble and has twice hosted the French World Scrabble Championships.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/French_World_Scrabble_Championships",
+              "title": "French World Scrabble Championships",
+              "publisher": "Wikipedia",
+              "supports": "Lists Marrakesh as host in 2004 and Agadir as host of both the Elite and Classique championships in 2016."
             }
           ]
         }
@@ -9849,6 +10617,396 @@
       ]
     },
     {
+      "iso2": "UZ",
+      "slug": "uzbekistan",
+      "name": "Uzbekistan",
+      "numericId": "860",
+      "focus": [
+        63.5,
+        41.5
+      ],
+      "zoom": 3.6,
+      "summary": "Uzbekistan is in the middle of a chess boom: the state put chess into schools, the men's team won the Olympiad in 2022 and again on home soil in Samarkand in 2026, and players now call it the national sport. In the chaikhana, the traditional teahouse, men play nard (backgammon) and chess side by side, and card play follows the post-Soviet pattern with durak at its center. Among modern games, Mafia leads, with club nights in Tashkent restaurants and a place on every local list of table games, followed by Monopoly and UNO.",
+      "researchedOn": "2026-12-01",
+      "traditional": [
+        {
+          "rank": 1,
+          "slug": "chess",
+          "name": "Chess (shaxmat)",
+          "localName": "Shaxmat / Шахматы",
+          "why": "Uzbekistan has made chess a national project, with a presidential decree, school chess programs, and two Olympiad titles, and the teahouse keeps sets on every table.",
+          "confidence": "high",
+          "evidence": [
+            {
+              "url": "https://fide.com/news/902",
+              "title": "President of Uzbekistan issues chess decree",
+              "publisher": "FIDE",
+              "supports": "The 14 January 2021 decree \"On measures for the further development and popularization of chess\" sets targets including \"Increasing the number of permanently studying chess to 3 percent by the year 2025\" and \"the target of 10,500 children involved in chess.\""
+            },
+            {
+              "url": "https://gov.uz/en/yoshlar/news/view/225001",
+              "title": "Uzbekistan: Two-Time Chess Olympiad Champions",
+              "publisher": "Youth Affairs Agency of Uzbekistan (gov.uz)",
+              "supports": "The men's team \"repeated its historic success from 2022 in Samarkand,\" becoming Olympiad champions for the second time; \"Nearly 500,000 spectators visited fan zones organized across the regions.\" (28 September 2026)"
+            },
+            {
+              "url": "https://timesca.com/?p=42839",
+              "title": "\"We Are Contenders\": Uzbekistan's Chess Talents Aim High",
+              "publisher": "The Times of Central Asia",
+              "supports": "A national team player says \"Chess has become our 'national sport'\"; Tashkent hosted a national championship for children under six. (28 January 2026)"
+            },
+            {
+              "url": "https://en.chessbase.com/post/chess-in-the-caravansaray",
+              "title": "Chess in the caravansaray",
+              "publisher": "ChessBase",
+              "supports": "Uzbek writer Jamshid Begmatov on the chayhana: \"In any chayhana, there are always several chess sets and players of different levels.\" (May 2020)"
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "backgammon",
+          "name": "Nard (backgammon)",
+          "localName": "Nard / Нарды",
+          "why": "The classic teahouse game of Uzbekistan and Central Asia, and Tashkent now hosts one of the largest international backgammon events.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://en.chessbase.com/post/chess-in-the-caravansaray",
+              "title": "Chess in the caravansaray",
+              "publisher": "ChessBase",
+              "supports": "In an Uzbek chayhana, \"One group will be playing backgammon, another group loudly discussing news of the day.\" (May 2020)"
+            },
+            {
+              "url": "https://www.centralasia-travel.com/en/publication/chaikhana",
+              "title": "Choyxona (Teahouse). Traditional culture of tea drinking in Central Asia",
+              "publisher": "Central Asia Travel",
+              "supports": "Describes the teahouse as a place where people could \"play backgammon with neighbors.\""
+            },
+            {
+              "url": "https://ru.wikipedia.org/wiki/Нарды",
+              "title": "Нарды",
+              "publisher": "Wikipedia (Russian)",
+              "supports": "Lists \"Средней Азии (Казахстан, Узбекистан, Таджикистан, Туркменистан)\" (Central Asia: Kazakhstan, Uzbekistan, Tajikistan, Turkmenistan) among the regions where nardy is popular."
+            },
+            {
+              "url": "https://gov.uz/ru/uzbektourism/news/view/144981",
+              "title": "\"Asian Grand Prix 2026\": ещё один шаг в развитии MICE-туризма Узбекистана",
+              "publisher": "Tourism Committee of Uzbekistan (gov.uz)",
+              "supports": "The international backgammon tournament in Tashkent, 23 to 29 March 2026, drew \"более 700 игроков и иностранных гостей из более чем 60 стран\" (more than 700 players and foreign guests from more than 60 countries)."
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "slug": "durak",
+          "name": "Durak",
+          "localName": "Durak / Дурак",
+          "why": "The shedding game shared across the former Soviet Union, reported as one of the two popular card games of Uzbekistan.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://www.pagat.com/national/uzbekistan.html",
+              "title": "Card games in Uzbekistan",
+              "publisher": "Pagat",
+              "supports": "Citing Jeffrey Olson's article in the August 1999 issue of Games magazine, which \"mentions two card games that are popular in Uzebkistan\" [sic]: Durak and Pirra."
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Durak",
+              "title": "Durak",
+              "publisher": "Wikipedia",
+              "supports": "\"a traditional Russian card game that is popular in many post-Soviet states.\""
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "slug": "checkers",
+          "name": "Shashki (Russian draughts)",
+          "localName": "Shashka / Шашки",
+          "why": "Draughts-64 has organized play in Uzbekistan, with Tashkent hosting the international federation's World Cup, and it sits beside chess on local lists of table games.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://anhor.uz/ru/news/shashkam",
+              "title": "В Ташкенте завершился Кубок мира по шашкам",
+              "publisher": "Anhor.uz",
+              "supports": "\"В Ташкенте подвели итоги Кубка мира по шашкам-64\" (the Draughts-64 World Cup concluded in Tashkent), held 11 to 18 May under the international federation in classical, rapid and blitz. (19 May 2024)"
+            },
+            {
+              "url": "https://www.afisha.uz/uz/znaniya/2025/11/20/table-games",
+              "title": "Kim? Nima? Qayerda? Stol o'yinlari jamlanmasi",
+              "publisher": "Afisha.uz",
+              "supports": "Lists Shashka second, after chess, in its roundup of table games. (20 November 2025)"
+            }
+          ]
+        }
+      ],
+      "modern": [
+        {
+          "rank": 1,
+          "slug": "mafia",
+          "name": "Mafia",
+          "localName": "Mafia / Мафия",
+          "why": "The best known party game in Uzbekistan, run as club nights in Tashkent restaurants and stocked in the city's game cafés since the first one opened.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.afisha.uz/uz/znaniya/2025/11/20/table-games",
+              "title": "Kim? Nima? Qayerda? Stol o'yinlari jamlanmasi",
+              "publisher": "Afisha.uz",
+              "supports": "\"Ko'pchilikka allaqachon tanish bo'lgan Mafia o'yini\" (the Mafia game, already familiar to most people), \"eng mashhur stol o'yinlaridan biri\" (one of the most popular table games). (20 November 2025)"
+            },
+            {
+              "url": "https://www.afisha.uz/clubs/2020/11/02/igra-mafiya-vhyatt-regency",
+              "title": "Игра «Мафия» в Hyatt Regency",
+              "publisher": "Afisha.uz",
+              "supports": "Announces \"популярная интелектуально-психологическая игра «Мафия»\" (the popular intellectual and psychological game Mafia) by The First Mafia Club at a Tashkent restaurant, with ten sessions from 7 November 2020 to 8 April 2021."
+            },
+            {
+              "url": "https://anhor.uz/society/v-tashkente-otkrilosy-pervoe-antikafe-foto/",
+              "title": "В Ташкенте открылось первое антикафе (фото)",
+              "publisher": "Anhor.uz",
+              "supports": "At Tashkent's first anticafé, \"В игровой зоне для любителей настольных игр есть «Мафия», «Скраббл» и «Монополия».\" (17 March 2014)"
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "monopoly",
+          "name": "Monopoly (Monopoliya)",
+          "localName": "Monopoliya / Монополия",
+          "why": "Called one of the popular table games by Uzbek city media, on the shelves of many Tashkent shops, and part of the city's first game café.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://www.afisha.uz/uz/znaniya/2025/11/20/table-games",
+              "title": "Kim? Nima? Qayerda? Stol o'yinlari jamlanmasi",
+              "publisher": "Afisha.uz",
+              "supports": "Introduces Monopoliya as \"Yana bir ommabop o'yinlardan biri\" (another of the popular games). (20 November 2025)"
+            },
+            {
+              "url": "https://anhor.uz/society/v-tashkente-otkrilosy-pervoe-antikafe-foto/",
+              "title": "В Ташкенте открылось первое антикафе (фото)",
+              "publisher": "Anhor.uz",
+              "supports": "Monopoly is one of the three board games in the game zone of Tashkent's first anticafé. (17 March 2014)"
+            },
+            {
+              "url": "https://glotr.uz/nastolnie-igri-v-tashkente/",
+              "title": "Настольные игры в Ташкенте",
+              "publisher": "Glotr.uz",
+              "supports": "\"«Монополия» в Ташкенте можно увидеть на прилавках многих магазинов\" (Monopoly can be seen on the shelves of many shops in Tashkent)."
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "slug": "uno",
+          "name": "UNO",
+          "localName": "UNO",
+          "why": "Uzbek city media call UNO one of children's favorite games.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://www.afisha.uz/uz/znaniya/2025/11/20/table-games",
+              "title": "Kim? Nima? Qayerda? Stol o'yinlari jamlanmasi",
+              "publisher": "Afisha.uz",
+              "supports": "\"Bolalarning sevimli o'yinlarida biri bo'lgan UNO\" (UNO, one of children's favorite games), which it says is \"juda mashhur\" (very popular) as a game. (20 November 2025)"
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "slug": "scrabble",
+          "name": "Scrabble",
+          "localName": "Skrebbl / Скрабл",
+          "why": "One of the three board games chosen for Tashkent's first game café, and included by Kun.uz among eight classic table games.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://anhor.uz/society/v-tashkente-otkrilosy-pervoe-antikafe-foto/",
+              "title": "В Ташкенте открылось первое антикафе (фото)",
+              "publisher": "Anhor.uz",
+              "supports": "Lists «Скраббл» with Mafia and Monopoly in the café's board game zone. (17 March 2014)"
+            },
+            {
+              "url": "https://kun.uz/news/2018/09/08/intellektni-rivozlantiradigan-8-ta-klassik-stol-ujini",
+              "title": "Intellektni rivojlantiradigan 8 ta klassik stol öyini",
+              "publisher": "Kun.uz",
+              "supports": "Includes Skrebbl among eight classic table games that develop the intellect, alongside chess, checkers and nard; it makes no claim about popularity in Uzbekistan. (8 September 2018)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "iso2": "VE",
+      "slug": "venezuela",
+      "name": "Venezuela",
+      "numericId": "862",
+      "focus": [
+        -66.2,
+        7.1
+      ],
+      "zoom": 3.2,
+      "summary": "Dominoes is Venezuela's great table game: it is played in pairs at family gatherings, parties, bars and pensioners' clubs, and the national federation's president estimates that 70 to 75 percent of Venezuelans have played it. Truco, in its own Venezuelan form with the 40-card Spanish deck, is the loud, talkative classic of the card table, and chess has held a national championship nearly every year since 1951. Modern games are less documented, but Monopoly is familiar enough to inspire local editions, and Venezuelan players have won the Spanish-language Scrabble world title five times.",
+      "researchedOn": "2026-12-01",
+      "traditional": [
+        {
+          "rank": 1,
+          "slug": "dominoes",
+          "name": "Dominoes",
+          "localName": "Dominó",
+          "why": "The Venezuelan Dominoes Federation's president estimates that 70 to 75 percent of Venezuelans have played, the game has four national titles a year, and Venezuela won the world team title in 2023.",
+          "confidence": "high",
+          "evidence": [
+            {
+              "url": "https://www.digitaljournal.com/life/dominoes-the-game-for-everyone-in-venezuela/article",
+              "title": "Dominoes the game for everyone in Venezuela",
+              "publisher": "AFP via Digital Journal, 15 March 2022",
+              "supports": "Federation president Efrain Velazquez says \"70 to 75 percent\" of the country's 30 million people play the game. It is played in pairs, in bars, in a Petare pensioners' club every afternoon, and at a national title tournament in Valencia with about 300 players; four national titles are held each year."
+            },
+            {
+              "url": "https://www.vozdeamerica.com/a/judazmin-mata-la-venezolana-que-gano-el-campeonato-mundial-de-domino/7365538.html",
+              "title": "Judazmin Mata, la venezolana que ganó el campeonato mundial de dominó",
+              "publisher": "Voz de América (Fabiana Rondón), 23 November 2023",
+              "supports": "Velázquez: \"entre 70-75 % de los venezolanos han practicado en algún momento de sus vidas este juego.\" Venezuela's team won the world title for the first time in Barranquilla in October 2023, at an event with 426 participants from 15 countries."
+            },
+            {
+              "url": "https://matadornetwork.com/es/formas-extranas-de-venezolanos-para-divertirnos/",
+              "title": "13 formas de lo más extrañas que tenemos los venezolanos para divertirnos",
+              "publisher": "Matador Network en Español (Maholy Rossell), 24 March 2017",
+              "supports": "\"El dominó es un juego que se practica en muchos países\" \"pero ninguno como el que se juega en Venezuela\", describing the custom of losers wearing clothes pegs until the evening ends."
+            },
+            {
+              "url": "https://human.libretexts.org/Courses/Franklin_and_Marshall_College/Puertas_y_Puentes_-_Introductory_Spanish_II_2e/04%3A_El_tiempo_libre/4.13%3A_Seccion_2_-_Juegos_tradicionales_de_Venezuela",
+              "title": "Juegos tradicionales de Venezuela (Puertas y Puentes, Introductory Spanish II)",
+              "publisher": "LibreTexts (Franklin and Marshall College course text)",
+              "supports": "\"Desde entonces, el dominó se juega en todo tipo de fiestas y reuniones, incluso en velorios\"; Venezuelans usually play \"en parejas, no de forma individual.\""
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "truco",
+          "name": "Truco (Venezuelan truco)",
+          "localName": "Truco venezolano",
+          "why": "Truco, played two against two with the Spanish deck under Venezuelan rules, is studied as a rooted part of everyday Venezuelan popular culture.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://saber.ucv.ve/jspui/handle/10872/1788",
+              "title": "Formas alternativas de comunicación en la preservación y difusión de la cultura popular. Estudio de caso: El juego de Truco.",
+              "publisher": "Universidad Central de Venezuela (Carlos Piña, undergraduate thesis), 2012",
+              "supports": "Abstract looks at truco and \"su condición de arraigo en la cotidianidad del pueblo venezolano\", and says it manages to \"mantenerse vivo, aún cuando no recibe promoción ni difusión, de manera sistemática y coordinada.\""
+            },
+            {
+              "url": "https://pagat.com/national/venezuela.html",
+              "title": "Card games in Venezuela",
+              "publisher": "Pagat.com (John McLeod), last updated 22 March 2007",
+              "supports": "\"The 40 card Spanish pack is used to play Truco.\" Notes that Venezuelan rules differ from Argentina's, with the caballo and sota of the turned-up suit becoming the highest cards."
+            },
+            {
+              "url": "https://caracaschronicles.com/2017/02/14/truco-tropical-poker/",
+              "title": "Truco: Tropical Poker",
+              "publisher": "Caracas Chronicles (Carlos Hernández), 14 February 2017",
+              "supports": "Describes Venezuelan truco as a partnership game of bluffing, shouted calls and constant talk, with teams across the table \"just like in dominoes\"; also says the game \"gets no respect at all\" and its cards are sold in liquor stores."
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "slug": "chess",
+          "name": "Chess",
+          "localName": "Ajedrez",
+          "why": "The Venezuelan Chess Federation runs a national championship held almost every year since 1951, and a 2008 community festival in the Caracas Metro drew 2,111 players.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://prensamercosur.org/2026/04/26/abril-de-ajedrez-en-venezuela/",
+              "title": "Abril de ajedrez en Venezuela",
+              "publisher": "Prensa Mercosur (Gabriel Eduardo), 26 April 2026",
+              "supports": "Says chess is \"en fase de masificación y crecimiento en 2025-2026\", is \"impulsado por la Federación Venezolana de Ajedrez (FVA)\", and that the national championship has been held \"con frecuencia anual desde 1951\"."
+            },
+            {
+              "url": "https://efdeportes.com/efd123/primer-festival-de-ajedrez-comunitario-en-el-metro-de-caracas.htm",
+              "title": "Primer Festival de Ajedrez Comunitario en el Metro de Caracas, con nuevo record mundial de participantes",
+              "publisher": "EFDeportes.com (Lázaro Bueno Pérez), August 2008",
+              "supports": "\"Un grupo de 2111 jugadores\" played the first round on 12 July 2008 \"en 20 estaciones del sistema Metro de Caracas\"."
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "slug": "telefunken",
+          "name": "Telefunken (contract rummy)",
+          "localName": "Telefunken",
+          "why": "Telefunken is a contract rummy game played especially in Venezuela and neighboring Andean countries, and Pagat describes the Venezuelan form first.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://pagat.com/rummy/telefunken.html",
+              "title": "Telefunken",
+              "publisher": "Pagat.com (John McLeod), last updated 30 December 2019",
+              "supports": "Says Telefunken is \"played in certain South American countries, especially in Venezuela, Ecuador, Peru and Bolivia\" and \"I first describe a form of Telefunken that is played in Venezuela.\""
+            },
+            {
+              "url": "https://pagat.com/national/venezuela.html",
+              "title": "Card games in Venezuela",
+              "publisher": "Pagat.com (John McLeod), last updated 22 March 2007",
+              "supports": "\"Telefunken is a version of Contract Rummy played in Venezuela, Peru, Ecuador, Colombia\", using a double deck with four jokers."
+            }
+          ]
+        }
+      ],
+      "modern": [
+        {
+          "rank": 1,
+          "slug": "monopoly",
+          "name": "Monopoly",
+          "localName": "Monopolio",
+          "why": "Monopoly is familiar enough in Venezuela to inspire local editions: a Caracas version sold well in the 1980s, and Maracaibo's Marapolio sold out its first 500 sets within a month in 2021.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.vozdeamerica.com/a/venezuela_marapolio-un-tablero-de-monopolio-inspirado-en-maracaibo/6072292.html",
+              "title": "Marapolio: un tablero de Monopolio inspirado en Maracaibo",
+              "publisher": "Voz de América (José Pernalete), 14 March 2021",
+              "supports": "\"Todos hemos jugado alguna vez el popular Monopolio.\" The newest Marapolio edition distributed 500 units."
+            },
+            {
+              "url": "https://caracaschronicles.com/2021/02/07/marapolio-monopoly-with-a-maracucho-twist/",
+              "title": "Marapolio: Monopoly with a Maracucho Twist",
+              "publisher": "Caracas Chronicles (Antonio Matheus), 7 February 2021",
+              "supports": "Recalls \"another version, so “Venezuelan” that all streets were from Caracas, was made and sold with success in the ‘80s\"; Marapolio sold \"all 500 game sets\" \"within the first month of release.\""
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "scrabble",
+          "name": "Scrabble (Spanish-language)",
+          "localName": "Scrabble",
+          "why": "Venezuela is one of the strongest nations in Spanish-language Scrabble, with five world champions and a national circuit, though the competitive scene is small.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Spanish_World_Scrabble_Championship",
+              "title": "Spanish World Scrabble Championship",
+              "publisher": "Wikipedia",
+              "supports": "Lists Venezuelan champions in 2001 (Benjamín Olaizola), 2002 (Carlos González), 2007 (Olaizola), 2013 and 2015 (Airán Pérez); the championship was held in Caracas in 1999 and on Isla Margarita in 2009."
+            },
+            {
+              "url": "https://news.cgtn.com/news/784d544e356b7a6333566d54/index.html",
+              "title": "Venezuelans sharpen their skills before Spanish Scrabble World Championship",
+              "publisher": "CGTN, 19 April 2018",
+              "supports": "Calls Venezuela \"a powerhouse in a game\"; 60 contestants took part in the year's first national competition, and casual weekly games are played in a public park in Caracas."
+            }
+          ]
+        }
+      ]
+    },
+    {
       "iso2": "VN",
       "slug": "vietnam",
       "name": "Vietnam",
@@ -10828,6 +11986,12 @@
       "href": "/articles/how-to-play-kadi/",
       "linkLabel": "How to play Kadi"
     },
+    "kharbga": {
+      "slug": "kharbga",
+      "name": "Kharbga",
+      "href": "/articles/how-to-play-kharbga/",
+      "linkLabel": "How to play Kharbga"
+    },
     "klaverjassen": {
       "slug": "klaverjassen",
       "name": "Klaverjassen",
@@ -10839,6 +12003,12 @@
       "name": "Kumiliki",
       "href": "/articles/how-to-play-kumiliki/",
       "linkLabel": "How to play Kumiliki"
+    },
+    "kurdistan-railways": {
+      "slug": "kurdistan-railways",
+      "name": "Kurdistan Railways",
+      "href": "/articles/how-to-play-kurdistan-railways/",
+      "linkLabel": "How to play Kurdistan Railways"
     },
     "loteria": {
       "slug": "loteria",
@@ -10936,6 +12106,12 @@
       "href": "/articles/how-to-play-othello/",
       "linkLabel": "How to play Othello"
     },
+    "oware": {
+      "slug": "oware",
+      "name": "Oware",
+      "href": "/articles/how-to-play-oware/",
+      "linkLabel": "How to play Oware"
+    },
     "parchis": {
       "slug": "parchis",
       "name": "Parchís",
@@ -10995,6 +12171,12 @@
       "name": "TEG",
       "href": "/articles/risk-rules/",
       "linkLabel": "How to play Risk"
+    },
+    "ronda": {
+      "slug": "ronda",
+      "name": "Ronda",
+      "href": "/articles/how-to-play-ronda/",
+      "linkLabel": "How to play Ronda"
     },
     "rummikub": {
       "slug": "rummikub",
@@ -11116,6 +12298,12 @@
       "href": "/articles/how-to-play-solitaire/",
       "linkLabel": "How to play Solitaire"
     },
+    "spar": {
+      "slug": "spar",
+      "name": "Spar",
+      "href": "/articles/how-to-play-spar/",
+      "linkLabel": "How to play Spar"
+    },
     "sungka": {
       "slug": "sungka",
       "name": "Sungka",
@@ -11133,6 +12321,12 @@
       "name": "Teen Patti",
       "href": "/articles/how-to-play-teen-patti/",
       "linkLabel": "How to play Teen Patti"
+    },
+    "telefunken": {
+      "slug": "telefunken",
+      "name": "Telefunken",
+      "href": "/articles/how-to-play-telefunken/",
+      "linkLabel": "How to play Telefunken"
     },
     "the-game-of-life": {
       "slug": "the-game-of-life",
@@ -11170,6 +12364,12 @@
       "href": "/articles/how-to-play-tong-its/",
       "linkLabel": "How to play Tong-its"
     },
+    "touti": {
+      "slug": "touti",
+      "name": "Touti",
+      "href": "/articles/how-to-play-touti/",
+      "linkLabel": "How to play Touti"
+    },
     "tressette": {
       "slug": "tressette",
       "name": "Tressette",
@@ -11193,6 +12393,12 @@
       "name": "Turista",
       "href": "/articles/how-to-play-turista/",
       "linkLabel": "How to play Turista"
+    },
+    "turkish-draughts": {
+      "slug": "turkish-draughts",
+      "name": "Dama",
+      "href": "/articles/how-to-play-turkish-draughts/",
+      "linkLabel": "How to play Turkish draughts"
     },
     "tute": {
       "slug": "tute",

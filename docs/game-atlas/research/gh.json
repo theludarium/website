@@ -1,0 +1,221 @@
+{
+  "iso2": "GH",
+  "country": "Ghana",
+  "researchedOn": "2026-12-01",
+  "summary": "Ghana is a heartland of oware, the mancala game widely believed to come from the Asante, and of draughts, known in Twi as dame, which now has a national association and a championship hosted at the Asantehene's palace. Ludo is the family board game everyone remembers from childhood, and spar, a trick-taking game played with a short 36-card pack, is the classic card table game. Among modern games, Scrabble has the strongest organized scene: Accra hosted the world championships in 2025.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Oware (mancala)",
+      "localName": "Oware (Twi), awale (Ga)",
+      "slug": "oware",
+      "kind": "board",
+      "why": "Oware is widely believed to be of Asante origin, is played across several Ghanaian regions, and is named first in Ghanaian press pieces about the country's own games.",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Oware",
+          "title": "Oware",
+          "publisher": "Wikipedia",
+          "supports": "Says oware is \"widely believed to be of Ashanti origin\" and is \"Considered the national game of Bono State, Ashanti City-State, and Antigua & Barbuda\"; lists Ghana's Bono, Bono East, Ahafo, Central, Western, Eastern and Ashanti regions as places it is played; gives awale as the Ga name."
+        },
+        {
+          "url": "https://www.pulse.com.gh/story/8-memorable-ghanaian-childhood-games-that-gen-z-might-not-know-about-2025040820424984719",
+          "title": "8 Memorable Ghanaian childhood games that Gen Z might not know about",
+          "publisher": "Pulse Ghana, 9 April 2025",
+          "supports": "\"Oware, also called Mancala, is a strategy game played with seeds or small stones and a wooden board with pits.\""
+        },
+        {
+          "url": "https://gna.org.gh/2026/03/traditional-games-evolving-in-the-modern-era/",
+          "title": "Traditional games evolving in the modern era",
+          "publisher": "Ghana News Agency (Christine Naadu Lartey), 30 March 2026",
+          "supports": "A Tema resident recalls: \"People used to sit together to play ludo or oware.\" The piece says scenes of elders gathered around an oware board are increasingly replaced by phones and online games."
+        },
+        {
+          "url": "https://www.graphic.com.gh/features/opinion/ghana-news-reviving-ghanas-play-heritage.html",
+          "title": "Reviving Ghana's play heritage",
+          "publisher": "Graphic Online (opinion, Dr Nana Esi Gaisie-Tetteh), 18 March 2026",
+          "supports": "\"There were also board games, such as the strategic Oware and Ludo...\""
+        }
+      ],
+      "confidence": "medium",
+      "notes": "No survey or player count found. Ranked first on cultural standing: it is the game most tied to Ghanaian (especially Asante) identity. Several sources describe it as fading among children in favor of phones, so by day-to-day play draughts may now rival it. Slug 'oware' is new, following the settled rule that each mancala game keeps its own slug (not 'ayo'). Search results mention an Oware Society Ghana planning a national open tournament in 2026, but only through aggregator listings, so it is not cited. The Wikipedia national-game line refers to Bono and Ashanti traditional states, not to Ghana as a whole."
+    },
+    {
+      "rank": 2,
+      "name": "Draughts (checkers)",
+      "localName": "Dame (Twi), draft",
+      "slug": "checkers",
+      "kind": "board",
+      "why": "Draughts has a national association, a national championship hosted at Manhyia Palace with players from across the regions, and many clubs in the Ashanti and Greater Accra regions.",
+      "evidence": [
+        {
+          "url": "https://www.myjoyonline.com/ghana-month-the-love-for-the-game-of-draughts/",
+          "title": "Ghana Month: The love for the game of draughts",
+          "publisher": "MyJoyOnline (Kelvin Owusu Ansah), 11 March 2021",
+          "supports": "\"It is a dominant source of entertainment for all ages, but predominantly middle-aged men in most areas of Kumasi.\" \"There are many draughts clubs in Ashanti and Greater Accra regions with many players.\" Says \"draughts is growing from a domestic to a national competitive game\" and that the National Sports Authority recently recognized it as a sport."
+        },
+        {
+          "url": "https://starrfm.com.gh/otumfuo-graces-eagle-national-draughts-championship/",
+          "title": "Otumfuo graces Eagle National Draughts Championship",
+          "publisher": "Starr FM (Isaac Dzidzoamenu), 3 December 2024",
+          "supports": "The Ghana Draughts Association and Accra Breweries hosted the 2024 Otumfuo National Draughts Championship at the Manhyia Palace forecourts with \"Players representing their respective regions across the country.\" Association chairman George A. Nii Quaye: \"We have been on a triangular tour across the country and I can say we are gaining grounds.\""
+        },
+        {
+          "url": "https://www.myjoyonline.com/abu-national-wins-maiden-dame-akansie/",
+          "title": "Abu National wins maiden 'Dame Akansie'",
+          "publisher": "MyJoyOnline, 7 July 2021",
+          "supports": "A tournament run by the Ashanti Draught Association and sponsored by the Asantehene; his representative said \"He wants the game to become a national pride.\""
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Federation activity is clear but no membership or player count was published. The 2021 MyJoyOnline piece says the game is \"Played on a standard chessboard of 64 chequered squares\", so everyday Ghanaian play seems to be on the 8x8 board; Ghana also sends teams to African international draughts events, but no fetched source confirmed which board national championships use. The local name dame is supported by the 'Dame Akansie' tournament name. Sources use both 'Association' and 'Federation' for the national body."
+    },
+    {
+      "rank": 3,
+      "name": "Ludo",
+      "localName": "Ludo (sometimes spelled Ludu)",
+      "slug": "ludo",
+      "kind": "board",
+      "why": "Ludo is named alongside oware in nearly every Ghanaian piece on the games people grew up with, and Pulse Ghana calls it much loved.",
+      "evidence": [
+        {
+          "url": "https://www.pulse.com.gh/story/8-memorable-ghanaian-childhood-games-that-gen-z-might-not-know-about-2025040820424984719",
+          "title": "8 Memorable Ghanaian childhood games that Gen Z might not know about",
+          "publisher": "Pulse Ghana, 9 April 2025",
+          "supports": "Calls Ludo \"a much-loved board game in Ghana.\""
+        },
+        {
+          "url": "https://gna.org.gh/2026/03/traditional-games-evolving-in-the-modern-era/",
+          "title": "Traditional games evolving in the modern era",
+          "publisher": "Ghana News Agency (Christine Naadu Lartey), 30 March 2026",
+          "supports": "\"People used to sit together to play ludo or oware.\""
+        },
+        {
+          "url": "https://www.myjoyonline.com/maarif-international-school-celebrates-sports-week-to-revive-turkish-and-local-ghanaian-games",
+          "title": "Maarif International School celebrates sports week to revive Turkish and local Ghanaian games",
+          "publisher": "MyJoyOnline, 9 October 2023",
+          "supports": "Lists Oware and Ludo among Ghanaian traditional games and says that growing up in Ghana a child was likely introduced to games \"like draft, oware or Ludu.\""
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Traditional per the rulebook (a renamed pachisi). No tournament or sales figure found; ranked below draughts because draughts has organized adult play."
+    },
+    {
+      "rank": 4,
+      "name": "Spar",
+      "localName": "Spar or spa",
+      "slug": "spar",
+      "kind": "card",
+      "why": "Pagat twice calls spar Ghana's most popular card game, and Ghanaian press describes it as an Asante card game that people know well.",
+      "evidence": [
+        {
+          "url": "https://pagat.com/national/ghana.html",
+          "title": "Card games in Ghana",
+          "publisher": "Pagat.com (John McLeod), last updated 16 March 2007",
+          "supports": "\"The most popular card game is Spar, which is played with a 36 cards\" (sic)."
+        },
+        {
+          "url": "https://pagat.com/last/spar.html",
+          "title": "Spar",
+          "publisher": "Pagat.com (John McLeod), last updated 1 March 2012",
+          "supports": "\"Spar is the most popular card game in Ghana.\" Notes similar games in Benin (Jeu de Carte) and Togo (Sipa)."
+        },
+        {
+          "url": "https://yen.com.gh/people/297983-ghanaian-man-creates-a-distinct-asante-spa-images-asantehene-presents-otumfuo/",
+          "title": "Ghanaian Man Creates a Distinct Asante Spa With Images of Asantehene, Presents It to Otumfuo",
+          "publisher": "YEN.com.gh (Magdalene Larnyoh), 15 January 2026",
+          "supports": "Describes \"an Asante card game popularly known as spa\" and a culturally themed deck presented to the Asantehene."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Slug 'spar' is new. Traditional: a folk trick-taking game with no owner, played with a standard deck cut to 36 cards. The popularity claim rests on Pagat, whose Ghana pages are old; no Ghanaian survey or league was found. Accra has organized playing-card leagues (the Ayawaso Playing Cards Association, the Miksi regional competition), but none of the fetched reports name the game played, so they are not used as evidence for spar."
+    },
+    {
+      "rank": 5,
+      "name": "Chess",
+      "localName": "Chess",
+      "slug": "chess",
+      "kind": "board",
+      "why": "Chess has an active national association, a national championship that picks the Olympiad team, and new plans for school programs, though it is a smaller scene than draughts.",
+      "evidence": [
+        {
+          "url": "https://www.fide.com/?p=24692",
+          "title": "Kwabena Adu-Poku and Gertrude Banini win Ghanaian Championship 2023",
+          "publisher": "FIDE (Maxwell Kwasi Kporxah, Ghana Chess Association), 2 January 2024",
+          "supports": "The 2023 finals were two 10-player round robins, Open and Ladies, held in Accra on 26 to 30 December 2023 after qualifiers on 1 to 3 December; the top five in each section join the national team, the Golden Knights."
+        },
+        {
+          "url": "https://gna.org.gh/2026/02/christiana-ashley-elected-president-of-ghana-chess-association/",
+          "title": "Christiana Ashley elected President of Ghana Chess Association",
+          "publisher": "Ghana News Agency, 23 February 2026",
+          "supports": "The new president won \"a remarkable 83.2 per cent of the total votes cast\" and pledged to \"expand grassroots chess programmes in schools and communities.\""
+        }
+      ],
+      "confidence": "low",
+      "notes": "Organized play exists but looks small: the national finals have 10-player sections, and no club or player count was found. Search results quoted a FIDE development report listing 14 affiliated clubs, but the PDF could not be read, so the figure is not cited."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "Scrabble",
+      "localName": "Scrabble",
+      "slug": "scrabble",
+      "kind": "board",
+      "why": "Ghana has a long-running Scrabble association, hosted the 2025 world championships in Accra, and its sports minister has announced plans to bring Scrabble into schools and a national recreation program.",
+      "evidence": [
+        {
+          "url": "https://www.isd.gov.gh/?p=9481",
+          "title": "Government plans to integrate Scrabble into Ghana's National Recreation and Wellness Programme-Sports Minister",
+          "publisher": "Information Services Department, Government of Ghana, 13 November 2025",
+          "supports": "Sports Minister Kofi Adams announced work with the Ministry of Education to \"entrench Scrabble into the school curriculum\", praised the Scrabble Association of Ghana for \"elevating the sport's profile nationally\", and noted Scrabble was \"a demonstration sport during the 13th African Games.\" The WESPA championship in Accra drew \"approximately 150 players from 28 countries.\""
+        },
+        {
+          "url": "https://starrfm.com.gh/?p=535109",
+          "title": "24 countries, 280 players compete in World Scrabble Championship in Ghana",
+          "publisher": "Starr FM, 13 November 2025",
+          "supports": "\"Over 280 athletes participated in Day 1 of the event\", organised in Accra by the Scrabble Association of Ghana under president Haruna Adamu."
+        },
+        {
+          "url": "https://gna.org.gh/2024/11/ghana-to-host-2025-world-scrabble-championship/",
+          "title": "Ghana to Host 2025 World Scrabble Championship",
+          "publisher": "Ghana News Agency (Rihana Adam), 5 November 2024",
+          "supports": "The Scrabble Association of Ghana (SCAG) won the right to host; Adamu: \"We are thrilled to bring the world of Scrabble to Ghana.\""
+        },
+        {
+          "url": "https://hotfmghana.com/?p=22242",
+          "title": "Scrabble Association of Ghana Set to hold World Championship in Accra.",
+          "publisher": "Hot FM Ghana, 23 September 2025",
+          "supports": "The sports minister's representative said government would engage the Ministry of Education on the plan to \"integrate Scrabble into schools.\""
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Evidence is organized play and government backing, not casual play counts. The international player counts are for the world events, not Ghanaian players; reports disagree (about 150, over 280). No membership figure for SCAG was found. Jumia Ghana listed \"(28 products found)\" for Scrabble on 1 December 2026, the most of any modern title checked (supporting only)."
+    },
+    {
+      "rank": 2,
+      "name": "Monopoly",
+      "localName": "Monopoly (including the Accra edition)",
+      "slug": "monopoly",
+      "kind": "board",
+      "why": "An Accra edition of Monopoly launched in 2016 with landmarks like Makola Market, backed by a bank that promised Monopoly clubs in schools.",
+      "evidence": [
+        {
+          "url": "https://www.myjoyonline.com/fidelity-bank-promotes-financial-literacy-through-monopoly/",
+          "title": "Fidelity bank promotes financial literacy through Monopoly",
+          "publisher": "MyJoyOnline, 30 January 2017",
+          "supports": "The Accra edition \"features sites and landmarks in Accra such as the Makola Market\" and Osu Oxford Street; \"Monopoly clubs will be opened in schools across the country.\""
+        },
+        {
+          "url": "https://www.jumia.com.gh/catalog/?q=monopoly",
+          "title": "Search results for monopoly",
+          "publisher": "Jumia Ghana (retailer)",
+          "supports": "Showed \"(13 products found)\" on 1 December 2026, including Monopoly Classic and Monopoly Global Village, plus at least one non-game item. Availability only."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Shows that Monopoly is known and was promoted in Ghana, not how many people play it. No follow-up on the school clubs or any Ghanaian Monopoly tournament was found."
+    }
+  ],
+  "openQuestions": "The modern list has only two games because nothing else could be defended. UNO and Jenga are sold in Ghana (Jumia Ghana showed \"(6 products found)\" for UNO and \"(9 products found)\" for Jenga on 1 December 2026, and Jiji Ghana has many listings), but retail is supporting evidence only and no Ghanaian article or survey says either is widely played. An Accra pub listing reportedly runs a weekly game night with UNO and Cards Against Humanity, but the page blocked fetching. Whot is a Nigerian staple; no source shows it is common in Ghana. Ghanaian-made games (AB Card Games' 'Say Something' series, launched in Accra on 28 November 2025; the Asante spa deck; FrindoSoccer) are new or niche. Oware versus draughts for first place is a judgment call: oware has the deeper cultural standing, draughts the more active organized scene. The 64-square versus 100-square board question for Ghanaian draughts is unsettled. Accra playing-card leagues (Ayawaso, Miksi) exist but their game is never named in press reports; it may be spar or another game. No national survey of game play exists for Ghana. Some GhanaWeb, Adom Online, Lonely Planet and Jiji pages blocked fetching and are not cited. The web search budget was shared and was nearly used up."
+}
