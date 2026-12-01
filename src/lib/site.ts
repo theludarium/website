@@ -122,8 +122,9 @@ export const MAIN_NAV: NavItem[] = [
   {
     href: '/play/',
     label: 'Play',
+    topLink: true,
     children: [
-      { group: 'Play online', href: '/play/', label: 'All tools', description: 'Free tools for players and game nights.' },
+      { group: 'Play online', href: '/play/', label: 'Everything in Play', description: 'Every tool, community, and table in one place.' },
       { group: 'Play online', href: '/world/', label: 'The Game Atlas', description: 'Spin the globe. See what each country plays.' },
       { group: 'Play online', href: '/card-catalogue/', label: 'Card Catalogue', description: 'Find games by how they feel. Picks for your whole table.' },
       { group: 'Play online', href: '/rpg-demo-library/', label: 'RPG Demo Library', description: 'Try a role-playing game before you buy it.' },
