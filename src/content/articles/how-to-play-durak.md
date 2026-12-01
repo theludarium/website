@@ -93,7 +93,7 @@ There is no points table to keep. You can simply play hand after hand, or count 
 
 ## Where the world plays it
 
-Durak earns its place on our [Russia](/world/russia/) page. Explore what the rest of the world likes to play on [The Game Atlas](/world/).
+Durak earns its place on our [Russia](/world/russia/) page. The Atlas also ranks it in [Ukraine](/world/ukraine/). Explore what the rest of the world likes to play on [The Game Atlas](/world/).
 
 The game is the reason. The people are the point.
 

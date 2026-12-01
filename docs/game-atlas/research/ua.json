@@ -1,0 +1,263 @@
+{
+  "iso2": "UA",
+  "country": "Ukraine",
+  "researchedOn": "2026-12-01",
+  "summary": "Ukraine has a deep mind sports tradition: chess has its own national Chess Day voted by parliament, and Ukrainian players have won world titles in draughts. Around the home table, Durak is the card game nearly everyone knows, with Preferans and Tysiacha for more serious players. Ukraine has its own board game publishers, led by brands like TAKA MAKA and Feelindigo, while Monopoly, UNO, and the social deduction game Mafia are the modern games Ukrainians name and buy most.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Durak",
+      "localName": "Дурень (Durak)",
+      "slug": "durak",
+      "kind": "card",
+      "why": "Durak is the everyday card game of the former Soviet countries and is played in Ukraine in many variations.",
+      "evidence": [
+        {
+          "url": "https://www.pagat.com/national/ukraine.html",
+          "title": "Card games in Ukraine",
+          "publisher": "Pagat.com (John McLeod, based on information from Vladlen Zeniukov)",
+          "supports": "Lists \"Durak ( The Fool ) - played in many variations\" first among \"Some less serious games played in Ukraine\"."
+        },
+        {
+          "url": "https://uk.wikipedia.org/wiki/Дурень_(гра)",
+          "title": "Дурень (гра)",
+          "publisher": "Wikipedia (Ukrainian)",
+          "supports": "Describes Durak as a popular strategic card game (\"популярна стратегічна картярська гра\") for two to six players, \"поширена на території колишнього СРСР\" (widespread across the former USSR)."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Durak",
+          "title": "Durak",
+          "publisher": "Wikipedia",
+          "supports": "Durak became \"the most popular Soviet card game\" by the mid-20th century and is \"popular in many post-Soviet states.\""
+        }
+      ],
+      "confidence": "medium",
+      "notes": "No Ukrainian survey gives a share of people who play it; the rank rests on cultural sources that agree. Pagat files it as a casual game and lists Preference and Tysiacha as the most popular strategic games."
+    },
+    {
+      "rank": 2,
+      "name": "Chess",
+      "localName": "Шахи",
+      "slug": "chess",
+      "kind": "board",
+      "why": "Chess has state recognition in Ukraine through a national Chess Day voted by parliament, a national federation, and a long tradition of organized play.",
+      "evidence": [
+        {
+          "url": "https://uk.wikipedia.org/wiki/Шахи_в_Україні",
+          "title": "Шахи в Україні",
+          "publisher": "Wikipedia (Ukrainian)",
+          "supports": "\"У 1960-х в УРСР було близько 800 000 організованих шахістів\"; on 1 November 2011 the Verkhovna Rada adopted the resolution \"Про проголошення Дня шахів в Україні\" with 277 votes, marking Chess Day on 20 July."
+        },
+        {
+          "url": "https://www.kmu.gov.ua/news/249205423",
+          "title": "У Києві відзначили Міжнародний День шахів та День шахів в Україні",
+          "publisher": "Government Portal of Ukraine (21 July 2016)",
+          "supports": "\"А у 2011 р. Постановою Верховної Ради України 20 липня було проголошено Днем шахів в Україні.\""
+        },
+        {
+          "url": "https://dev.ua/news/nastolky-1667565453",
+          "title": "Айтішники грають у настолки. 20 класних настільних ігор",
+          "publisher": "dev.ua (5 November 2022)",
+          "supports": "\"Всім відомі шахи, нарди, «Мафія» чи «Монополія».\""
+        }
+      ],
+      "confidence": "medium",
+      "notes": "No current count of federation members or registered players was found. The 800,000 figure is historical (1960s) and is cited only for context."
+    },
+    {
+      "rank": 3,
+      "name": "Draughts",
+      "localName": "Шашки",
+      "slug": "checkers",
+      "kind": "board",
+      "why": "Both Russian (64-square) and international (100-square) draughts are widespread in Ukraine, with national championships and several Ukrainian world champions.",
+      "evidence": [
+        {
+          "url": "https://uk.wikipedia.org/wiki/Шашки",
+          "title": "Шашки",
+          "publisher": "Wikipedia (Ukrainian)",
+          "supports": "\"В Україні поширені російські і міжнародні (стоклітинкові) шашки.\" Names Ukrainian world champions including Olga Levina, Darya Tkachenko and Viktoriya Motrichko (2023 and 2025, international draughts) and Olga Reinish (Russian draughts)."
+        },
+        {
+          "url": "https://mms.gov.ua/storage/app/sites/16/Sport/Programy_navchalni/2025/programma-dlia-diuss-z-sasok-2009.pdf",
+          "title": "Шашки-64 і шашки-100. Навчальна програма для дитячо-юнацьких спортивних шкіл",
+          "publisher": "Federation of Draughts of Ukraine, hosted by the Ministry of Youth and Sports of Ukraine",
+          "supports": "The national training curriculum for draughts (both 64 and 100 square) in children's and youth sports schools, approved by the Federation of Draughts of Ukraine, showing draughts is taught as an organized sport for young players."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Uses the shared checkers slug. Ukraine's competitive scene plays both shashky-64 and shashky-100. No player counts were found."
+    },
+    {
+      "rank": 4,
+      "name": "Backgammon",
+      "localName": "Нарди",
+      "slug": "backgammon",
+      "kind": "board",
+      "why": "Nardy is named with chess as a game every Ukrainian knows, and with dominoes and chess as the example of the classic games Ukrainian players prefer.",
+      "evidence": [
+        {
+          "url": "https://dev.ua/news/nastolky-1667565453",
+          "title": "Айтішники грають у настолки. 20 класних настільних ігор",
+          "publisher": "dev.ua (5 November 2022)",
+          "supports": "\"Всім відомі шахи, нарди, «Мафія» чи «Монополія».\""
+        },
+        {
+          "url": "https://sapiens.com.ua/publications/socpol-research/191/Zvit-IS_Zelena-Hvylya_eko-igry.pdf",
+          "title": "Оцінка потреб у використанні екологічних ігор (report)",
+          "publisher": "Info Sapiens for the Zelena Khvylia ecological club (24.09.2021; online survey, n=205, ages 18 to 45, cities of 100,000+, people who play board games)",
+          "supports": "58% prefer \"Класичні настільні ігри (наприкла: Доміно, Шахмати, Нарди)\". The figure covers the whole category, not backgammon alone."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Thin: no Ukrainian source we opened measures backgammon by itself. The Info Sapiens sample is small and not representative. Dominoes has similar evidence and could take this slot."
+    },
+    {
+      "rank": 5,
+      "name": "Preferans",
+      "localName": "Преферанс",
+      "slug": "preferans",
+      "kind": "card",
+      "why": "Preferans is listed first among the most popular strategic card games in Ukraine.",
+      "evidence": [
+        {
+          "url": "https://www.pagat.com/national/ukraine.html",
+          "title": "Card games in Ukraine",
+          "publisher": "Pagat.com (John McLeod)",
+          "supports": "\"The most popular strategic card games in Ukraine are:\" Preference (\"similar to the game played in Russia\"), Deberz, King, Terz and Tysiacha."
+        },
+        {
+          "url": "https://uk.wikipedia.org/wiki/Преферанс",
+          "title": "Преферанс",
+          "publisher": "Wikipedia (Ukrainian)",
+          "supports": "Preferans \"Набула популярності у Східній Європі у середині 19 століття.\""
+        }
+      ],
+      "confidence": "low",
+      "notes": "Tysiacha (Thousand, slug tysiac) is an equally strong candidate: Pagat lists it among the most popular strategic games in Ukraine, and its Thousand page says it is \"popular in Eastern Europe: Russia, Ukraine, Belarus, Poland and the Baltic States\" (https://www.pagat.com/marriage/1000.html), with variants from South Ukraine and Lviv. Preferans was kept for this slot because Pagat lists it first; no source settles which is more widely played."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "Monopoly",
+      "localName": "Монополія",
+      "slug": "monopoly",
+      "kind": "board",
+      "why": "A 2024 toy industry study names Monopoly first among the board games Ukrainians buy most for young children, and economic games like Monopoly were the most preferred type in a 2021 player survey.",
+      "evidence": [
+        {
+          "url": "https://forbes.ua/news/nastolki-i-pazli-lideri-prodazhiv-sered-igrashok-epitsentr-u-triytsi-prodavtsiv-doslidzhennya-ukrainskoi-asotsiatsii-industrii-igrashok-16122024-25601",
+          "title": "Настолки і пазли: лідери продажів серед іграшок",
+          "publisher": "Forbes Ukraine (16.12.2024), on a Ukrainian Association of the Toy Industry study with Gradus Research (805 interviews, 15 cities)",
+          "supports": "\"Українці найчастіше купують дітям до девʼяти років грашки категорії настільні ігри (Monopoly, UNO, Vladi Toys)\"."
+        },
+        {
+          "url": "https://sapiens.com.ua/publications/socpol-research/191/Zvit-IS_Zelena-Hvylya_eko-igry.pdf",
+          "title": "Оцінка потреб у використанні екологічних ігор (report)",
+          "publisher": "Info Sapiens (24.09.2021; online, n=205, ages 18 to 45)",
+          "supports": "61% prefer \"Економічні настільні ігри (наприклад: «Монополія», «Великий бізнес», «Супер фермер»)\", the most chosen type."
+        },
+        {
+          "url": "https://dev.ua/news/nastolky-1667565453",
+          "title": "Айтішники грають у настолки. 20 класних настільних ігор",
+          "publisher": "dev.ua (5 November 2022)",
+          "supports": "\"Всім відомі шахи, нарди, «Мафія» чи «Монополія».\""
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Neither survey measures Monopoly by itself: the Gradus study names it as an example of the board game category parents buy, and the Info Sapiens figure covers all economic games, including local Monopoly-style titles."
+    },
+    {
+      "rank": 2,
+      "name": "Mafia",
+      "localName": "Мафія",
+      "slug": "mafia",
+      "kind": "party",
+      "why": "Mafia is a game every Ukrainian is said to know, with dedicated clubs in Kyiv, Odesa and other cities and Ukrainian organizations running tournaments.",
+      "evidence": [
+        {
+          "url": "https://uk.wikipedia.org/wiki/Мафія_(гра)",
+          "title": "Мафія (гра)",
+          "publisher": "Wikipedia (Ukrainian)",
+          "supports": "Specialised venues for the game appeared in the late 1990s in large cities of Russia, Ukraine and other countries, and \"маф-клуби\" spread to Kyiv and Odesa; the first Mafia master (2013) came from MafClub Kyiv; the international federation FIGM had \"понад 15 тисяч гравців та 275 маф-клубів\" by 2022; and in the 2020s \"нові українські спортивні організації з «Мафії»\" appeared."
+        },
+        {
+          "url": "https://dev.ua/news/nastolky-1667565453",
+          "title": "Айтішники грають у настолки. 20 класних настільних ігор",
+          "publisher": "dev.ua (5 November 2022)",
+          "supports": "\"Всім відомі шахи, нарди, «Мафія» чи «Монополія».\""
+        },
+        {
+          "url": "https://sapiens.com.ua/publications/socpol-research/191/Zvit-IS_Zelena-Hvylya_eko-igry.pdf",
+          "title": "Оцінка потреб у використанні екологічних ігор (report)",
+          "publisher": "Info Sapiens (24.09.2021; online, n=205, ages 18 to 45)",
+          "supports": "33% prefer \"Психологічні настільні ігри (наприклад: «Мафія»)\"."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Shares the mafia slug with Werewolf. Filed as modern because it has a credited inventor (Dmitry Davydov, 1986). The FIGM figure is international, not Ukraine only."
+    },
+    {
+      "rank": 3,
+      "name": "UNO",
+      "localName": "Уно (UNO)",
+      "slug": "uno",
+      "kind": "card",
+      "why": "UNO is named with Monopoly as a board game Ukrainians buy most for young children, and as an example of the card games nearly half of surveyed players prefer.",
+      "evidence": [
+        {
+          "url": "https://forbes.ua/news/nastolki-i-pazli-lideri-prodazhiv-sered-igrashok-epitsentr-u-triytsi-prodavtsiv-doslidzhennya-ukrainskoi-asotsiatsii-industrii-igrashok-16122024-25601",
+          "title": "Настолки і пазли: лідери продажів серед іграшок",
+          "publisher": "Forbes Ukraine (16.12.2024), on a Ukrainian Association of the Toy Industry study with Gradus Research",
+          "supports": "\"Українці найчастіше купують дітям до девʼяти років грашки категорії настільні ігри (Monopoly, UNO, Vladi Toys)\"."
+        },
+        {
+          "url": "https://sapiens.com.ua/publications/socpol-research/191/Zvit-IS_Zelena-Hvylya_eko-igry.pdf",
+          "title": "Оцінка потреб у використанні екологічних ігор (report)",
+          "publisher": "Info Sapiens (24.09.2021; online, n=205, ages 18 to 45)",
+          "supports": "48% prefer \"Карткові настільні ігри (наприклад, «Покер», «Уно», «Манчкін»)\"."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Both sources name UNO as an example of a category, not with its own figure."
+    },
+    {
+      "rank": 4,
+      "name": "Dixit",
+      "localName": "Діксіт",
+      "slug": "dixit",
+      "kind": "card",
+      "why": "A Ukrainian academic review of the national board game market singles out Dixit as the modern game in demand with the general public.",
+      "evidence": [
+        {
+          "url": "https://science.lpnu.ua/sites/default/files/journal-paper/2022/dec/29537/220972maket-248-256.pdf",
+          "title": "Ринок настільних ігор України: сучасний стан та перспективи розвитку",
+          "publisher": "O. P. Karpii, Lviv Polytechnic National University, Management and Entrepreneurship in Ukraine, No. 2 (8), 2022",
+          "supports": "After Monopoly, \"сучаснішою настільною грою, яка користується попитом у широкого загалу, є “Діксіт” (Dixit)\"."
+        }
+      ],
+      "confidence": "low",
+      "notes": "One source, and the passage discusses leaders \"в Україні та світі\" (in Ukraine and the world), so it is not Ukraine-specific data."
+    },
+    {
+      "rank": 5,
+      "name": "Catan",
+      "localName": "Колонізатори (Catan)",
+      "slug": "catan",
+      "kind": "board",
+      "why": "The same Ukrainian market review names Catan first among the leading family games played by children and adults.",
+      "evidence": [
+        {
+          "url": "https://science.lpnu.ua/sites/default/files/journal-paper/2022/dec/29537/220972maket-248-256.pdf",
+          "title": "Ринок настільних ігор України: сучасний стан та перспективи розвитку",
+          "publisher": "O. P. Karpii, Lviv Polytechnic National University, 2022",
+          "supports": "\"Лідери серед сімейних ігор, в які грають діти й дорослі: “Колонізатори” (The Settlers of Catan), “Каркассон” (Carcassonne) та “Манчкіна” (Munchkin)\"."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Thin, and not Ukraine-specific data. Close alternatives with similar evidence: Munchkin (named in the same paper and in the Info Sapiens card games example), Carcassonne, and Alias (Еліас, the Info Sapiens example for intellectual games, 28%)."
+    }
+  ],
+  "openQuestions": "No representative national survey of which games Ukrainians play was found. The Info Sapiens survey (2021) is small and limited to urban players aged 18 to 45, and it reports game types, not single games; the Gradus Research study (2024) names games only as examples of what parents buy. No sales ranking from Ukrainian retailers or publishers (Igromag, Geekach, Feelindigo) turned up, and no current player counts were found for the chess, draughts or backgammon federations. Preferans and Tysiacha are close and either could hold traditional slot 5. Imaginarium did not appear in any Ukrainian source we opened."
+}

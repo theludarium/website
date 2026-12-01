@@ -1,0 +1,293 @@
+{
+  "iso2": "MY",
+  "country": "Malaysia",
+  "researchedOn": "2026-12-01",
+  "summary": "Malaysia's game life mixes its communities: congkak and dam aji are Malay heritage games declared national heritage, mahjong and Big Two fill Chinese New Year reunions, and chess draws more than 15,000 FIDE-registered players and a national festival that began in 2004. Among modern games, Monopoly and Scrabble are the childhood staples, with Malaysian editions of Monopoly launched in 2025 and Scrabble recognised as a gazetted sport. A newer hobby scene of board game cafes and record Pokemon tournaments is growing in the Klang Valley.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Chess",
+      "localName": "Catur",
+      "slug": "chess",
+      "kind": "board",
+      "why": "Chess has Malaysia's largest organized game community, with more than 15,000 FIDE-registered players, a twenty-year national festival and international events hosted by the Malaysian Chess Federation.",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Geography_of_chess",
+          "title": "Geography of chess",
+          "publisher": "Wikipedia (federation table citing the FIDE ratings database)",
+          "supports": "Lists the Malaysian Chess Federation with 1 grandmaster and 15,533 players in the FIDE database, as of January 2024."
+        },
+        {
+          "url": "https://chessbase.in/news/Invitation-to-20th-Malaysian-Chess-Festival-2025",
+          "title": "This September, participate in a chess festival in Kuala Lumpur, Malaysia",
+          "publisher": "ChessBase India (12 August 2025)",
+          "supports": "The 20th Malaysian Chess Festival, \"which first began in 2004\", is endorsed by the Malaysian Chess Federation; \"The festival had over 1400 participants last year from nine chess events.\""
+        },
+        {
+          "url": "https://www.fide.com/commonwealth-chess-championship-2025-begins-in-kuala-lumpur-malaysia/",
+          "title": "Commonwealth Chess Championship 2025 begins in Kuala Lumpur, Malaysia",
+          "publisher": "FIDE (10 November 2025)",
+          "supports": "The Malaysian Chess Federation organized the 2025 Commonwealth Championship in Kuala Lumpur with 373 players from 16 nations."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Ranked first on organized play data, the only player count found for any Malaysian traditional game. The 15,533 figure counts everyone in the FIDE database, not active players. Casual play of mahjong or card games may well be larger."
+    },
+    {
+      "rank": 2,
+      "name": "Mahjong",
+      "localName": "Mahjong (麻将)",
+      "slug": "mahjong",
+      "kind": "tile",
+      "why": "Mahjong has been played in Malaysia for more than a century and is a must at Chinese Malaysian homes and New Year reunions, with a three-player variant common locally.",
+      "evidence": [
+        {
+          "url": "https://www.thestar.com.my/lifestyle/living/2025/06/27/malaysian-pals-create-mahjong-set-that-celebrates-local-culture-and-snacks",
+          "title": "Malaysian pals create mahjong set with local elements like kuih lapis and satay",
+          "publisher": "The Star (Sheela Chandran, 27 June 2025)",
+          "supports": "\"Mahjong has been played in Malaysia for over a century, so why is it still mostly limited to the Chinese community?\"; the makers say orders for the three-player 84 tile version are more common."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Mahjong_culture",
+          "title": "Mahjong culture",
+          "publisher": "Wikipedia",
+          "supports": "\"Mahjong remains popular among Malaysia's ethnic Chinese communities\", \"frequently played in homes, cafés, and community centers\"; \"A distinct three-player variant is also common in Malaysia.\""
+        },
+        {
+          "url": "https://hype.my/2025/449139/from-mahjong-to-board-games-5-lucky-games-to-play-at-your-chinese-new-year-reunions/",
+          "title": "From Mahjong To Board Games: 5 Lucky Games To Play At Your Chinese New Year Reunions",
+          "publisher": "Hype Malaysia (19 January 2025)",
+          "supports": "\"For many Chinese, Mahjong is a must-play during CNY reunions.\""
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Played mainly by Chinese Malaysians, which caps its national reach. No player counts found."
+    },
+    {
+      "rank": 3,
+      "name": "Congkak (mancala)",
+      "localName": "Congkak",
+      "slug": "congklak",
+      "kind": "board",
+      "why": "Congkak is the best known Malay traditional game, declared national heritage in 2009, pictured on the old 10 sen coin and still played at home and at heritage festivals.",
+      "evidence": [
+        {
+          "url": "https://www.heritage.gov.my/en/pengenalan-cawangan-adat-budaya/permainan-tradisi.html",
+          "title": "Permainan Tradisi",
+          "publisher": "Jabatan Warisan Negara (National Heritage Department)",
+          "supports": "Lists congkak among indoor games (permainan anjung), declared a National Heritage item in 2009, and notes \"pada hari ini, buah congkak telah digantikan dengan guli\" (today congkak seeds have been replaced with marbles)."
+        },
+        {
+          "url": "https://pemetaanbudaya.jkkn.gov.my/en/senibudaya/detail/1344",
+          "title": "Congkak: A Traditional Malay Seed-and-Hole Game",
+          "publisher": "Jabatan Kebudayaan dan Kesenian Negara (JKKN), cultural mapping portal",
+          "supports": "Describes congkak as strongly associated with the Malay community and still played today, also adopted by Indian Peranakan and Baba Nyonya communities in Malacca; \"the seven-hole version is the most commonly used in Malaysia\"; it is called Congklak in Indonesia."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Southeast_Asian_mancala",
+          "title": "Southeast Asian mancala",
+          "publisher": "Wikipedia",
+          "supports": "Gives \"congkak in Malaysia\" and congklak in Indonesia as cognate names, says seven-hole rules in the two countries are \"almost identical\", and notes the \"second series Malaysian Ringgit 10 sen coin\" has \"a congkak board on the reverse.\""
+        },
+        {
+          "url": "https://www.thestar.com.my/news/focus/2023/09/17/play-like-a-malaysian",
+          "title": "Play like a Malaysian",
+          "publisher": "The Star (Hariati Azizan, 17 September 2023)",
+          "supports": "\"Other permainan anjung include batu seremban and congkak.\""
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Shares the slug congklak with Indonesia: congkak and congklak are the Malay and Indonesian spellings of one game, with near-identical seven-hole rules (Wikipedia, JKKN). The Philippines' sungka keeps its own slug in the atlas; if the atlas later groups Southeast Asian mancala, all three could merge. Widely known, but how often it is played today is unmeasured."
+    },
+    {
+      "rank": 4,
+      "name": "Dam aji (Malaysian checkers)",
+      "localName": "Dam aji (Dam haji)",
+      "slug": "checkers",
+      "kind": "board",
+      "why": "Dam aji, the Malay form of draughts, is the coffee shop and village board game, declared national heritage in 2012.",
+      "evidence": [
+        {
+          "url": "https://www.heritage.gov.my/en/pengenalan-cawangan-adat-budaya/permainan-tradisi.html",
+          "title": "Permainan Tradisi",
+          "publisher": "Jabatan Warisan Negara (National Heritage Department)",
+          "supports": "Dam was declared a National Heritage item in 2012; \"Ia sering dimainkan oleh golongan lelaki semasa waktu senggang di kedai-kedai kopi\" (it is often played by men in their free time at coffee shops)."
+        },
+        {
+          "url": "https://www.thestar.com.my/news/focus/2023/09/17/play-like-a-malaysian",
+          "title": "Play like a Malaysian",
+          "publisher": "The Star (Hariati Azizan, 17 September 2023)",
+          "supports": "\"Dam aji is a traditional checkers game played in coffee shops and at home in the villages\"; villagers once drew boards on paper and used bottle tops or shells as pieces."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Uses the shared checkers slug. Local rules differ from English draughts (Malaysian and Singaporean checkers is its own variant), but it is the same family of game. No federation or player counts found."
+    },
+    {
+      "rank": 5,
+      "name": "Big Two",
+      "localName": "Cho Tai Tee / Chor Tai Ti (锄大地)",
+      "slug": "big-two",
+      "kind": "card",
+      "why": "Big Two is the card game every Chinese Malaysian child grows up with and a Chinese New Year favourite.",
+      "evidence": [
+        {
+          "url": "https://hype.my/2025/449139/from-mahjong-to-board-games-5-lucky-games-to-play-at-your-chinese-new-year-reunions/",
+          "title": "From Mahjong To Board Games: 5 Lucky Games To Play At Your Chinese New Year Reunions",
+          "publisher": "Hype Malaysia (19 January 2025)",
+          "supports": "\"Any Chinese kid growing up in Malaysia will be familiar with this card game.\""
+        },
+        {
+          "url": "https://thesmartlocal.my/cny-card-games/",
+          "title": "6 Playing Card Games For Friendly Matches During CNY Reunions If Mahjong Is Not Your Strong Suit",
+          "publisher": "TheSmartLocal Malaysia (23 January 2025)",
+          "supports": "Calls Chor Tai Ti, \"meaning \"big two\" in English\", \"Another CNY favourite.\""
+        }
+      ],
+      "confidence": "low",
+      "notes": "Lifestyle sources only. Xiangqi (Malaysia Xiang Qi Association, founded 1972, with national championships since 1975 per the Olympic Council of Malaysia and \"thousands\" of enthusiasts per an AFP report in The Star, 2022), carrom (the Malaysian Carrom Association hosted the 2022 World Carrom Championship in Langkawi) and snakes and ladders (ular tangga, named a childhood staple by The Star in 2025) are close alternatives."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "Monopoly",
+      "localName": "Monopoly",
+      "slug": "monopoly",
+      "kind": "board",
+      "why": "Monopoly is Malaysia's classic childhood board game, and in 2025 it got both a Malaysia edition and an official Kuala Lumpur edition backed by Tourism Malaysia.",
+      "evidence": [
+        {
+          "url": "https://www.thestar.com.my/lifestyle/living/2025/09/05/board-games-make-a-comeback-among-malaysians",
+          "title": "Board games make a comeback among Malaysians",
+          "publisher": "The Star (Ming Teoh, 5 September 2025)",
+          "supports": "Board games were \"Once associated with childhood staples like Monopoly, Snakes And Ladders, and Scrabble\" and memories of \"dog-eared Monopoly money and missing tokens.\""
+        },
+        {
+          "url": "https://www.thestar.com.my/metro/metro-news/2025/12/02/kl-edition-monopoly-to-feature-famous-landmarks",
+          "title": "KL edition Monopoly to feature famous landmarks",
+          "publisher": "The Star (Vijenthi Nair, 2 December 2025)",
+          "supports": "A Kuala Lumpur edition developed by Winning Moves was launched at KLIA Terminal 1, with cards such as \"paying RM50 for laksa and nasi lemak.\""
+        },
+        {
+          "url": "https://www.tourism.gov.my/media/view/tourism-malaysia-collaborates-with-winning-moves-to-bring-kuala-lumpur-to-the-iconic-board-game",
+          "title": "Tourism Malaysia Collaborates With Winning Moves to Bring Kuala Lumpur to the Iconic Board Game",
+          "publisher": "Tourism Malaysia (24 March 2025)",
+          "supports": "Announces the MONOPOLY: Kuala Lumpur Edition, tied to the Visit Malaysia 2026 campaign."
+        },
+        {
+          "url": "https://hype.my/2025/449139/from-mahjong-to-board-games-5-lucky-games-to-play-at-your-chinese-new-year-reunions/",
+          "title": "From Mahjong To Board Games: 5 Lucky Games To Play At Your Chinese New Year Reunions",
+          "publisher": "Hype Malaysia (19 January 2025)",
+          "supports": "Recommends a Chinese New Year edition of Monopoly for family reunions."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "No Malaysian sales figures. Malay Mail also reported a Hasbro Monopoly Classic Malaysia edition for the game's 90th anniversary (May 2025), but the page blocked reading. The local Monopoly-style game Saidina is a separate entry candidate (see openQuestions)."
+    },
+    {
+      "rank": 2,
+      "name": "Scrabble",
+      "localName": "Scrabble",
+      "slug": "scrabble",
+      "kind": "tile",
+      "why": "Scrabble is both a childhood staple and a competitive sport in Malaysia, recognised as a gazetted sport, with national championships of more than 200 players and the 2025 World Youth Championship held at home.",
+      "evidence": [
+        {
+          "url": "https://www.thestar.com.my/metro/metro-news/2023/09/12/good-turnout-for-scrabble-meet-to-choose-national-reps",
+          "title": "Good turnout for Scrabble meet to choose national reps",
+          "publisher": "The Star (12 September 2023)",
+          "supports": "The National Scrabble Championship co-organised with the Malaysia Scrabble Association saw \"the highest turnout since the Covid-19 pandemic with 240 players.\""
+        },
+        {
+          "url": "https://www.sinardaily.my/ampArticle/729947",
+          "title": "Malaysia hosts World Youth Scrabble Championship 2025, young talents shine on home ground",
+          "publisher": "Sinar Daily (Kousalya Selvam, 4 September 2025)",
+          "supports": "The Youth and Sports Ministry \"recognises Scrabble as one of the 103 gazetted sports in Malaysia\"; the championship \"gathered over 200 young players from more than 20 countries.\""
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Malaysia_National_Youth_Scrabble_Championship",
+          "title": "Malaysia National Youth Scrabble Championship",
+          "publisher": "Wikipedia",
+          "supports": "The youth championship \"generally attracts more than 200 players from all across Malaysia.\""
+        },
+        {
+          "url": "https://www.thestar.com.my/lifestyle/living/2025/09/05/board-games-make-a-comeback-among-malaysians",
+          "title": "Board games make a comeback among Malaysians",
+          "publisher": "The Star (Ming Teoh, 5 September 2025)",
+          "supports": "Names Scrabble with Monopoly and Snakes and Ladders as \"childhood staples.\""
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Organized play is real but small in numbers, and a 2017 NST profile quotes Malaysia's top player saying the game is \"often brushed off as a living-room game.\" Sahibba, a Malaysian word-building board game by Syarikat Permainan Malaysia, is a local cousin (theSun)."
+    },
+    {
+      "rank": 3,
+      "name": "Pokemon Trading Card Game",
+      "localName": "Pokémon TCG",
+      "slug": "pokemon-tcg",
+      "kind": "card",
+      "why": "The Pokemon TCG has Malaysia's largest documented modern game events, with a record 1,752 players in the 2025-26 Master Ball League main tournament.",
+      "evidence": [
+        {
+          "url": "https://asia-press.portal-pokemon.com/press-release/master-ball-league-2025-26-malaysia_20260427/",
+          "title": "\"2025-26 Malaysia Master Ball League\" Sets Record for Highest Attendance in Tournament History",
+          "publisher": "The Pokémon Company (press release, 27 April 2026)",
+          "supports": "\"4,280 attendees\" over two days at Sunway Pyramid Convention Centre, a 176% increase on the previous year, with 1,752 players in the main tournament and 2,528 visitors at side events."
+        },
+        {
+          "url": "https://says.com/my/tech/pokemon-masterball-league-2026",
+          "title": "Over 4,000 Pokémon Fans Gather At Sunway Pyramid For 2-Day Tournament",
+          "publisher": "SAYS (Sukhbir Cheema, 11 May 2026)",
+          "supports": "Reports a \"record-breaking 4,280 attendees\" and \"1,752 players competed in the main tournament.\""
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Organized play only; the main tournament may include video game (VGC) players as well as card players. SAYS gives the dates as 9 and 10 May 2026, the official release as 25 and 26 April 2026."
+    },
+    {
+      "rank": 4,
+      "name": "Saidina",
+      "localName": "Saidina",
+      "slug": "saidina",
+      "kind": "board",
+      "why": "Saidina, Malaysia's homegrown property trading game from Syarikat Permainan Malaysia, is a generational household icon still sold in city editions.",
+      "evidence": [
+        {
+          "url": "https://thesun.my/lifestyle/how-sahibba-and-saidina-became-malaysian-board-game-icons/",
+          "title": "How Sahibba and Saidina became Malaysian board game icons",
+          "publisher": "theSun (Qirana Nabilla Mohd Rashidi)",
+          "supports": "Syarikat Permainan Malaysia, founded in 1976, makes brands \"deeply familiar to Malaysians across generations\"; for Malaysians who grew up in the 1980s to early 2000s its games were \"staples during school holidays, family gatherings and rainy afternoons at home.\""
+        }
+      ],
+      "confidence": "low",
+      "notes": "New slug saidina. Modern: an owned brand of Syarikat Permainan Malaysia (SPM). One source; a player count circulating online comes from a game database that may mirror BoardGameGeek data, so it was not used. Toys\"R\"Us Malaysia sells a Saidina Pulau Pinang edition."
+    },
+    {
+      "rank": 5,
+      "name": "Magic: The Gathering",
+      "localName": "Magic: The Gathering",
+      "slug": "magic",
+      "kind": "card",
+      "why": "Magic: The Gathering seeded Malaysia's hobby game scene in the 1990s and is still sold and played at Klang Valley game cafes.",
+      "evidence": [
+        {
+          "url": "https://www.thestar.com.my/lifestyle/living/2025/09/05/board-games-make-a-comeback-among-malaysians",
+          "title": "Board games make a comeback among Malaysians",
+          "publisher": "The Star (Ming Teoh, 5 September 2025)",
+          "supports": "Malaysia's hobby game scene \"began in the 1990s with Magic: The Gathering, a collectible card game.\""
+        },
+        {
+          "url": "https://www.freemalaysiatoday.com/category/2023/12/28/games-and-goodies-galore-at-boards-brews",
+          "title": "Games and goodies galore at Boards & Brews",
+          "publisher": "Free Malaysia Today (Toon Kit Yi, 28 December 2023)",
+          "supports": "At the cafe, \"You can also purchase gaming cards from \"Magic: The Gathering\", \"Digimon\" and \"One Piece\"\", and the owner's favourite is Magic."
+        }
+      ],
+      "confidence": "low",
+      "notes": "No player counts. UNO is very likely played by more Malaysians, but only retailer listings were found for it, which the rulebook does not allow as sole evidence."
+    }
+  ],
+  "openQuestions": "No survey or sales data ranks games in Malaysia, so both orders are judgment. Chess leads the traditional list on organized play, but mahjong and card games are probably played more casually; no count exists for either. Rank 5 traditional is open between Big Two, xiangqi (Malaysia Xiang Qi Association since 1972), carrom (Malaysian Carrom Association, 2022 world championship host in Langkawi; searches found no grassroots coverage) and snakes and ladders. Other Chinese New Year card games were left out: Ban Luck is a banker game, excluded by the atlas rules, and Shi San Zhang (Chinese poker) had no evidence beyond one festive listicle. In the modern list, UNO has no usable Malaysian source beyond retailer pages, and Saidina rests on one article; Sahibba, Jenga and One Night Ultimate Werewolf (mafia) are other candidates. Malay Mail pages on the Monopoly Malaysia and KL editions blocked automated reading. New slug: saidina. Congkak shares the existing congklak slug."
+}

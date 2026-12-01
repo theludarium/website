@@ -94,7 +94,7 @@ Big Two is of Cantonese origin and, as Wikipedia puts it, is popular across East
 
 ## Where the world plays Pusoy Dos
 
-Pusoy Dos ranks among the traditional favorites of the [Philippines](/world/philippines/), where it is played alongside tong-its. See where it ranks on the Philippines page, or explore every country on [The Game Atlas](/world/).
+Pusoy Dos ranks among the traditional favorites of the [Philippines](/world/philippines/), where it is played alongside tong-its, and Big Two also ranks in [Malaysia](/world/malaysia/). See where it ranks on the Philippines page, or explore every country on [The Game Atlas](/world/).
 
 ## Sources
 

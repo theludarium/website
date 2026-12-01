@@ -95,7 +95,7 @@ The international laws above are the standard for clubs and tournaments. Around 
 
 ## Where the world plays it
 
-Carrom appears in the rankings of countries on The Game Atlas including [Bangladesh](/world/bangladesh/), [Indonesia](/world/indonesia/), [India](/world/india/), [Myanmar](/world/myanmar/) and [Pakistan](/world/pakistan/). The International Carrom Federation was founded in Chennai in 1988 and keeps the laws used in international play. Explore more countries on [The Game Atlas](/world/).
+Carrom appears in the rankings of countries on The Game Atlas including [Bangladesh](/world/bangladesh/), [Indonesia](/world/indonesia/), [India](/world/india/), [Myanmar](/world/myanmar/) and [Pakistan](/world/pakistan/). The International Carrom Federation was founded in Chennai in 1988 and keeps the laws used in international play. The Atlas also ranks it in [Saudi Arabia](/world/saudi-arabia/). Explore more countries on [The Game Atlas](/world/).
 
 ## Sources
 

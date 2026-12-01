@@ -1,0 +1,311 @@
+{
+  "iso2": "SA",
+  "country": "Saudi Arabia",
+  "researchedOn": "2026-12-01",
+  "summary": "Saudi game life gathers in the majlis, the istiraha rest house and the family living room, and its undisputed card game is baloot, which drew more than 140,000 registrations for a single national championship in 2018. Carrom, dominoes and the card-driven race game Jackaroo are the boards most often found at home, while chess has its own federation, founded in 2017. Modern box games are led by Monopoly and UNO, now joined by Saudi-made titles such as Saudi Deal and a growing scene of board game cafes in Jeddah and Riyadh.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Baloot",
+      "localName": "بلوت (Baloot)",
+      "slug": "baloot",
+      "kind": "card",
+      "why": "Baloot is Saudi Arabia's national card game, played everywhere from majlis gatherings to weddings, with national championships drawing tens of thousands of players.",
+      "evidence": [
+        {
+          "url": "https://www.arabnews.com/saudi-arabia/nearly-2500-compete-in-saudi-arabias-second-baloot-championship-1395036",
+          "title": "Nearly 2,500 compete in Saudi Arabia's second Baloot championship",
+          "publisher": "Arab News (Hussam Al-Mayman, 28 October 2018)",
+          "supports": "\"The 12-day tournament has had 2,480 participants\", selected by lottery from \"more than 140,000 registered\", \"all united by their love for the popular Saudi card game.\""
+        },
+        {
+          "url": "https://www.arabnews.com/saudi-arabia/outsmart-outplay-3rd-baloot-championship-begins-in-saudi-arabia-1627426",
+          "title": "Outsmart, outplay: 3rd Baloot Championship begins in Saudi Arabia",
+          "publisher": "Arab News (14 February 2020)",
+          "supports": "\"For decades, Baloot has been one of the most popular games in the Gulf, and Saudi Arabia in particular.\" The third championship had \"over 18,000 players participating\", with \"40 female groups\" taking part for the first time and a SR2 million prize."
+        },
+        {
+          "url": "https://www.arabnews.com/node/1249291",
+          "title": "Why Baloot is so popular with Saudis",
+          "publisher": "Arab News (Ruba Obaid, 19 February 2018)",
+          "supports": "A Jeddah player says \"Baloot is very popular. People play it everywhere, during friendly meetings, family gatherings, and weddings too.\" The game is said to have entered the Kingdom more than 100 years ago."
+        },
+        {
+          "url": "https://www.arabnews.com/node/1632191",
+          "title": "Traditional Saudi game jumps to the digital world",
+          "publisher": "Arab News (Fahad Al-Zahrani, 23 February 2020)",
+          "supports": "The baloot apps Kammelna and Baloot VIP are each \"reaching over 1 million downloads\", and Apple's App Store \"boasts over 30 Baloot apps.\""
+        },
+        {
+          "url": "https://pagat.com/national/saudi_arabia.html",
+          "title": "Card games in Saudi Arabia",
+          "publisher": "Pagat.com (John McLeod)",
+          "supports": "\"The most popular game is Baloot\", a close relative of the French game Belote played with a 32 card pack."
+        },
+        {
+          "url": "https://www.al-madina.com/article/305816/البلوت-لعبة-الابعاد-الحادة",
+          "title": "\"البلوت\" .. لعبة الابعاد الحادة",
+          "publisher": "Al-Madina (17 May 2014)",
+          "supports": "Says baloot \"تصدرت قائمة الألعاب الذهنية من دون منافس\" (topped the list of mind games without rival) and quotes an author calling it \"والأكثر شعبية في الوسط السعودي والخليجي\" (the most popular in Saudi and Gulf circles)."
+        },
+        {
+          "url": "https://sabq.org/article/3ckVGr6",
+          "title": "\"البلوت\".. تعرَّف على تاريخ اللعبة الأكثر شعبية بالمجالس السعودية",
+          "publisher": "Sabq",
+          "supports": "Headline calls baloot \"اللعبة الأكثر شعبية بالمجالس السعودية\" (the most popular game in Saudi majlis gatherings). The page blocked automated reading, so only the headline was checked."
+        }
+      ],
+      "confidence": "high",
+      "notes": "New slug baloot. Baloot belongs to the same Jass family as French belote (Pagat calls it a close relative), but it is its own game with its own deal, contracts (Sun and Hokm), scoring and vocabulary, and in Saudi Arabia it is a national institution with state-backed championships, so it is not merged into belote. The 2018 championships were run under the General Sports Authority; the 2020 one was organized by the Saudi Arabian Federation for Electronic and Intellectual Sports with General Entertainment Authority support. Counts of 2,000 and 12,288 for the first 2018 event appear in different outlets, so neither is used."
+    },
+    {
+      "rank": 2,
+      "name": "Carrom",
+      "localName": "كيرم (Kairam)",
+      "slug": "carrom",
+      "kind": "dexterity",
+      "why": "Carrom is a fixture of Saudi homes across generations, named among the country's best selling games and sold out nationwide during the 2020 lockdowns.",
+      "evidence": [
+        {
+          "url": "https://saudigazette.com.sa/article/512312",
+          "title": "Reviving memories: Indigenous games help bring families together",
+          "publisher": "Saudi Gazette (Shahd Alhamdan, 8 July 2017)",
+          "supports": "\"Traditional games such as the Carrom, a board game of Indian origin, Monopoly, a board game that originated in the United States, and UNO, an American card game, came back to the Saudi market and have become the best selling games in the country.\""
+        },
+        {
+          "url": "https://www.arabnews.com/saudi-arabia/carroms-coronavirus-comeback-saudis-are-turning-to-a-traditional-indian-board-game-to-escape-boredom-1655601",
+          "title": "Carrom's coronavirus comeback? Saudis are turning to a traditional Indian board game to escape boredom",
+          "publisher": "Arab News (Aseel Bashraheel and Ruba Obaid, 9 April 2020)",
+          "supports": "Carrom \"quickly sold out across the Kingdom\"; \"Demand for carrom boards has rocketed\", and \"Prices of carrom boards tripled afterwards, going up to SR300-400.\" It is popular \"especially in the coastal areas of Saudi Arabia.\""
+        },
+        {
+          "url": "https://www.arabnews.pk/saudi-arabia/saudis-are-ditching-screens-for-face-to-face-fun-2597725",
+          "title": "Saudis are ditching screens for face-to-face fun",
+          "publisher": "Arab News (Waad Hussain, 19 April 2025)",
+          "supports": "A Saudi player says \"Every Saudi home probably has either a Jackaroo or a Carrom board, especially after the (pandemic) era.\""
+        },
+        {
+          "url": "https://saudipedia.com/en/list-of-ramadan-games-in-saudi-arabia",
+          "title": "List of Ramadan Games in Saudi Arabia",
+          "publisher": "Saudipedia",
+          "supports": "Calls carrom \"A widely popular traditional game with roots in India.\""
+        },
+        {
+          "url": "https://www.arabnews.pk/saudi-arabia/the-spirit-of-ramadans-traditional-games-2594285",
+          "title": "The spirit of Ramadan's traditional games",
+          "publisher": "Arab News (Wasan Almakhlafi, 20 March 2025)",
+          "supports": "\"Another favorite was carrom, a game of precision and strategy played on a wooden board\"; the Ministry of Culture's Ramadan events feature \"traditional games such as carrom, dominos and farfirah.\""
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Arab News gives the Arabic name as kayrum; kairam and kerem are common spellings. \"Best selling\" in the Saudi Gazette is a reporter's claim with no figures, so this stays medium. Ranked above Jackaroo on its longer record across sources."
+    },
+    {
+      "rank": 3,
+      "name": "Jackaroo",
+      "localName": "جاكارو (Jakaroo)",
+      "slug": "jackaroo",
+      "kind": "board",
+      "why": "Jackaroo, a team race game moved by playing cards on a wooden board, has become a household and majlis staple that recent Saudi coverage calls a social phenomenon.",
+      "evidence": [
+        {
+          "url": "https://www.arabnews.pk/saudi-arabia/saudis-are-ditching-screens-for-face-to-face-fun-2597725",
+          "title": "Saudis are ditching screens for face-to-face fun",
+          "publisher": "Arab News (Waad Hussain, 19 April 2025)",
+          "supports": "Names \"games like Jackaroo, Sequence and locally designed options such as Saudi Deal\" as common in Saudi homes; a player says \"Every Saudi home probably has either a Jackaroo or a Carrom board\" and that \"my grandpa has a Jackaroo board in his majlis\"; another says \"with Jackaroo you see the elders team up with the young ones.\""
+        },
+        {
+          "url": "https://www.okaz.com.sa/ampArticle/2247129",
+          "title": "«جاكارو».. معركة بين العقل والحظ على طاولة واحدة",
+          "publisher": "Okaz (Jeddah, 5 May 2026)",
+          "supports": "\"لم تعد (جاكارو) مجرد لعبة عابرة، بل أصبحت ظاهرة اجتماعية\" (Jackaroo is no longer a passing game but has become a social phenomenon), established \"من الجلسات العائلية الهادئة إلى اللقاءات الشبابية الصاخبة\" (from quiet family sittings to lively youth gatherings)."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "New slug jackaroo. Traditional: it has no owner or credited designer and is played on homemade or locally made boards with a standard deck of cards; it belongs to the pachisi family of race games, like Canada's Tock. Its rise is recent (both sources describe a post-pandemic boom), so it could rank above carrom today; no counts exist."
+    },
+    {
+      "rank": 4,
+      "name": "Dominoes",
+      "localName": "دومينو (Domino)",
+      "slug": "dominoes",
+      "kind": "tile",
+      "why": "Dominoes is a long-standing Saudi pastime, named with baloot and carrom among the games of Ramadan nights and revived at Ministry of Culture events.",
+      "evidence": [
+        {
+          "url": "https://www.arabnews.pk/saudi-arabia/the-spirit-of-ramadans-traditional-games-2594285",
+          "title": "The spirit of Ramadan's traditional games",
+          "publisher": "Arab News (Wasan Almakhlafi, 20 March 2025)",
+          "supports": "\"Games such as dominos and baloot, a trick-taking card game, were also popular pastimes\"; the Ministry of Culture revives carrom, dominos and farfirah at Ramadan events."
+        },
+        {
+          "url": "https://saudipedia.com/en/list-of-ramadan-games-in-saudi-arabia",
+          "title": "List of Ramadan Games in Saudi Arabia",
+          "publisher": "Saudipedia",
+          "supports": "Calls dominoes \"A popular intellectual game consisting of twenty-eight ivory-colored rectangular pieces.\""
+        },
+        {
+          "url": "https://www.arabnews.pk/saudi-arabia/saudis-are-ditching-screens-for-face-to-face-fun-2597725",
+          "title": "Saudis are ditching screens for face-to-face fun",
+          "publisher": "Arab News (Waad Hussain, 19 April 2025)",
+          "supports": "A photo caption shows \"Casual dominos outdoors\" in a feature on Saudi game nights."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "No Saudi domino federation, league or player count was found, unlike Egypt. Sources agree it is common but none ranks it."
+    },
+    {
+      "rank": 5,
+      "name": "Chess",
+      "localName": "شطرنج (Shatranj)",
+      "slug": "chess",
+      "kind": "board",
+      "why": "Chess has the most organized structure of any Saudi board game, with local tournaments since the 1970s, a federation founded in 2017 and several thousand FIDE-registered players.",
+      "evidence": [
+        {
+          "url": "https://saudipedia.com/الشطرنج-في-السعودية",
+          "title": "الشطرنج في السعودية (Chess in Saudi Arabia)",
+          "publisher": "Saudipedia",
+          "supports": "\"بدأت أولى بطولات الشطرنج المحلية في السبعينات الميلادية\" (the first local chess tournaments began in the 1970s); \"ثم تأسس الاتحاد السعودي للشطرنج عام 1438هـ/ 2017م\" (the Saudi Chess Federation was founded in 2017); its first Kingdom Championship in 2018 had \"أكثر من 300 لاعب ولاعبة\" (more than 300 players) and its digital club reached \"600 لاعب ولاعبة\" (600 players)."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Geography_of_chess",
+          "title": "Geography of chess",
+          "publisher": "Wikipedia (federation table citing the FIDE ratings database)",
+          "supports": "Lists Saudi Arabia (Saudi Chess Association) with 0 grandmasters and 3,516 players in the FIDE database, as of January 2024."
+        },
+        {
+          "url": "https://arabnews.com/node/2570855/entertainment",
+          "title": "Review: Game Night in Riyadh",
+          "publisher": "Arab News (10 September 2024)",
+          "supports": "A Riyadh game venue runs \"a Learn Chess program for those interested in mastering the classic strategy game\" alongside its Learn Baloot program."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Organized numbers are small next to baloot. The 3,516 figure counts everyone in the FIDE database, not active players. Saudipedia notes Saudi Arabia hosted the King Salman World Chess Championship from 2017 to 2019."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "Monopoly",
+      "localName": "مونوبولي (Monopoly)",
+      "slug": "monopoly",
+      "kind": "board",
+      "why": "Monopoly is the classic Saudi family board game, reported among the best selling games in the country and now sold in an official Riyadh edition.",
+      "evidence": [
+        {
+          "url": "https://saudigazette.com.sa/article/512312",
+          "title": "Reviving memories: Indigenous games help bring families together",
+          "publisher": "Saudi Gazette (Shahd Alhamdan, 8 July 2017)",
+          "supports": "Names Carrom, Monopoly and UNO as games that \"came back to the Saudi market and have become the best selling games in the country\"; a Jeddah nurse says she plays Monopoly and UNO."
+        },
+        {
+          "url": "https://www.arabnews.pk/node/2606099/saudi-arabia",
+          "title": "Roll the dice: Monopoly Riyadh set to hit shelves this September",
+          "publisher": "Arab News (Nada Alturki, 27 June 2025)",
+          "supports": "An official Monopoly Riyadh edition featuring KAFD, Diriyah's Al-Bujairi Terrace and Olaya Street was unveiled, \"which will be on sale in September\" 2025."
+        },
+        {
+          "url": "https://www.arabnews.pk/saudi-arabia/saudis-are-ditching-screens-for-face-to-face-fun-2597725",
+          "title": "Saudis are ditching screens for face-to-face fun",
+          "publisher": "Arab News (Waad Hussain, 19 April 2025)",
+          "supports": "A Saudi player recalls \"Back when Monopoly was the trend, kids wouldn't play with elderly.\""
+        },
+        {
+          "url": "https://www.arabnews.com/saudi-arabia/saudi-store-leads-fightback-as-board-games-throw-down-the-gauntlet-to-online-rivals-1248141",
+          "title": "Saudi store leads fightback as board games throw down the gauntlet to online rivals",
+          "publisher": "Arab News (Nada Hameed, 17 February 2018)",
+          "supports": "Opens with \"Chess, Monopoly, Baloot, Snakes and Ladders\" as the familiar Saudi pastimes."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "No Saudi sales figures were found. The 2025 article suggests its peak may have passed, but it remains the best documented modern game."
+    },
+    {
+      "rank": 2,
+      "name": "UNO",
+      "localName": "أونو (Uno)",
+      "slug": "uno",
+      "kind": "card",
+      "why": "UNO is named with Monopoly and carrom as one of the best selling games in Saudi Arabia and a family gathering favorite.",
+      "evidence": [
+        {
+          "url": "https://saudigazette.com.sa/article/512312",
+          "title": "Reviving memories: Indigenous games help bring families together",
+          "publisher": "Saudi Gazette (Shahd Alhamdan, 8 July 2017)",
+          "supports": "Lists \"UNO, an American card game\" among \"the best selling games in the country\"; one player says \"I play several games but not always such as, Carrom, Uno, and Komkom because they help in gathering people.\""
+        }
+      ],
+      "confidence": "low",
+      "notes": "One solid source only. A Jeddah board game cafe guide (Destination KSA) also mentions UNO and Jenga, but that page blocked reading and was not used."
+    },
+    {
+      "rank": 3,
+      "name": "Saudi Deal",
+      "localName": "سعودي ديل (Saudi Deal)",
+      "slug": "saudi-deal",
+      "kind": "card",
+      "why": "Saudi Deal, a Saudi-themed property dealing card game, is the best known locally designed game, reported as fast growing in 2017 and still a home staple in 2025.",
+      "evidence": [
+        {
+          "url": "https://saudigazette.com.sa/article/512312",
+          "title": "Reviving memories: Indigenous games help bring families together",
+          "publisher": "Saudi Gazette (Shahd Alhamdan, 8 July 2017)",
+          "supports": "\"Darahem and Saudi Deal are games that are rapidly gaining in popularity\", available through retailers including Jarir Bookstores."
+        },
+        {
+          "url": "https://www.arabnews.pk/saudi-arabia/saudis-are-ditching-screens-for-face-to-face-fun-2597725",
+          "title": "Saudis are ditching screens for face-to-face fun",
+          "publisher": "Arab News (Waad Hussain, 19 April 2025)",
+          "supports": "Names \"locally designed options such as Saudi Deal\" alongside Jackaroo and Sequence as common in Saudi homes."
+        },
+        {
+          "url": "https://www.elwatannews.com/news/details/898282",
+          "title": "بالفيديو والصور| بنك الحظ وكونكت فور وكلودو.. من الاستيراد للصناعة المصرية الكاملة",
+          "publisher": "El Watan, Egypt (4 January 2016)",
+          "supports": "An Egyptian card factory says it prints \"سعودي ديل\" (Saudi Deal) alongside Monopoly Deal and UNO, a sign of demand for the game across the region. (Source already cited in the Egypt file.)"
+        }
+      ],
+      "confidence": "medium",
+      "notes": "New slug saudi-deal. Modern: a published, branded game in the style of Monopoly Deal with Saudi regions. Its designer and publisher were not confirmed from a usable source. No sales figures."
+    },
+    {
+      "rank": 4,
+      "name": "Sequence",
+      "localName": "سيكوينس (Sequence)",
+      "slug": "sequence",
+      "kind": "board",
+      "why": "Sequence is named with Jackaroo and Saudi Deal among the games now common in Saudi homes.",
+      "evidence": [
+        {
+          "url": "https://www.arabnews.pk/saudi-arabia/saudis-are-ditching-screens-for-face-to-face-fun-2597725",
+          "title": "Saudis are ditching screens for face-to-face fun",
+          "publisher": "Arab News (Waad Hussain, 19 April 2025)",
+          "supports": "Lists \"games like Jackaroo, Sequence and locally designed options such as Saudi Deal\" as part of the face-to-face game revival in Saudi homes."
+        }
+      ],
+      "confidence": "low",
+      "notes": "One source. Search results also showed a Jeddah cafe guide listing Sequence with Jackaroo, but that page could not be read."
+    },
+    {
+      "rank": 5,
+      "name": "Dixit",
+      "localName": "Dixit",
+      "slug": "dixit",
+      "kind": "card",
+      "why": "Dixit was reported as a top seller at Challenge Round, Jeddah's pioneering board game store, as hobby games took root in the Kingdom.",
+      "evidence": [
+        {
+          "url": "https://www.arabnews.com/saudi-arabia/saudi-store-leads-fightback-as-board-games-throw-down-the-gauntlet-to-online-rivals-1248141",
+          "title": "Saudi store leads fightback as board games throw down the gauntlet to online rivals",
+          "publisher": "Arab News (Nada Hameed, 17 February 2018)",
+          "supports": "\"Dixit, Games Magazine's best new game of 2010, is one of the store's top sellers\" at a Jeddah store offering \"more than 200 board games.\""
+        }
+      ],
+      "confidence": "low",
+      "notes": "Thin: one specialist store in 2018. Jenga, Darahem (a Saudi-made game named in the Saudi Gazette in 2017) and the Pokemon TCG are alternatives with no better evidence found."
+    }
+  ],
+  "openQuestions": "No survey or sales data ranks games in Saudi Arabia, so every order below baloot is judgment from news coverage. Carrom against Jackaroo is open: Jackaroo has grown fast since the pandemic and may now be played more. Trix (Trex), which Pagat lists as a Saudi game, and Estimation, Hand and Kout were considered for the traditional list but no Saudi news source describing their popularity was found; one of them may deserve rank 4 or 5 over dominoes or chess. Komkom, a Hejazi shell-flicking game, is mentioned by the Saudi Gazette but looks regional. The modern list is thin past Monopoly: UNO, Sequence and Dixit each rest on one source. Several useful pages (Sabq, Destination KSA, PressReader's Tabletop Gaming Saudi profile) blocked automated reading. New slugs: baloot, jackaroo, saudi-deal."
+}

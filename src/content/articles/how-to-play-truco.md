@@ -129,7 +129,7 @@ If both teams reach 11, nobody looks at their cards. Each player plays by turnin
 
 ## Where the world plays it
 
-Truco ranks first among traditional games on our page for [Brazil](/world/brazil/), where it is played in many regional forms from São Paulo to Minas Gerais to the south. In 2025 it even gained a national open tournament, Truco Masters. See which games lead in other countries on [The Game Atlas](/world/).
+Truco ranks first among traditional games on our page for [Brazil](/world/brazil/), where it is played in many regional forms from São Paulo to Minas Gerais to the south. In 2025 it even gained a national open tournament, Truco Masters. The Atlas also ranks it in [Argentina](/world/argentina/). See which games lead in other countries on [The Game Atlas](/world/).
 
 ## Sources
 

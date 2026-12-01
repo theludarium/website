@@ -1,0 +1,341 @@
+{
+  "iso2": "AR",
+  "country": "Argentina",
+  "researchedOn": "2026-12-01",
+  "summary": "Argentina plays with the 40 card Spanish deck: truco, sung with envido and flor after an asado, is the national card game, and escoba de 15 and chinchón follow it to every family table. Chess has a growing federation and a new national hero in Faustino Oro, and Buenos Aires province runs truco, chinchón, escoba, burako and chess as official events for older adults. On the modern side the country plays its own classics: the trivia game Carrera de Mente, the war game TEG and the property game Estanciero, with Catan leading the newer hobby wave.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Truco (Argentine truco)",
+      "localName": "Truco",
+      "slug": "truco",
+      "kind": "card",
+      "why": "Truco is called the most popular card game in Argentina and part of its national identity, and the national truco association estimates that a little over half of Argentines aged 12 to 70 know how to play it.",
+      "evidence": [
+        {
+          "url": "https://mercado.com.ar/protagonistas/cinzano-rescata-el-valor-de-la-presencialidad-con-salvemos-al-truco",
+          "title": "Cinzano rescata el valor de la presencialidad con \"Salvemos al truco\"",
+          "publisher": "Revista Mercado",
+          "supports": "June 21, 2022: citing the Asociación Argentina de Truco, \"poco más de la mitad de la población de entre 12 y 70 años, de ambos géneros, conoce el truco como juego de naipes\"."
+        },
+        {
+          "url": "https://www.pagat.com/national/argentina.html",
+          "title": "Card games in Argentina",
+          "publisher": "Pagat (John McLeod)",
+          "supports": "\"Perhaps the most popular game is Truco, a lively game of combinations, tricks and bluff.\""
+        },
+        {
+          "url": "https://www.lacapital.com.ar/informacion-general/como-jugar-al-truco-las-reglas-del-juego-cartas-mas-popular-la-argentina-n2626548.html/amp",
+          "title": "Cómo jugar al truco: las reglas del juego de cartas más popular de la Argentina",
+          "publisher": "La Capital (Rosario)",
+          "supports": "December 9, 2020: headline calls truco the most popular card game in Argentina and explains envido (two cards of one suit) and flor (three cards of one suit)."
+        },
+        {
+          "url": "https://www.lanacion.com.ar/economia/campo/truco-un-juego-que-unio-campo-y-ciudad-nid1400721/",
+          "title": "Truco, un juego que unió campo y ciudad",
+          "publisher": "La Nación",
+          "supports": "Subtitle: played by the gaucho and the compadrito, \"hoy es parte de la identidad nacional\"; calls it \"el juego de naipes más arraigado en nuestros usos\"."
+        },
+        {
+          "url": "https://juegos.gba.gob.ar/wp-content/uploads/2026/reglamentos/especificos/deportes_adultos_mayores/aa-todos.pdf",
+          "title": "Reglamentos específicos, deportes adultos mayores (Juegos Bonaerenses 2026)",
+          "publisher": "Provincia de Buenos Aires",
+          "supports": "The 2026 provincial games include truco in pairs and in an intergenerational category (one player under 18 with one older adult), played to 40 points with 40 Spanish cards and \"CON FLOR\". The province reported more than 500 mil inscriptos across all disciplines (gba.gob.ar, July 5, 2026)."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Shares the truco slug with Brazil. The Argentine form uses the 40 card Spanish deck, with envido and usually flor, and is the same family as Uruguay's truco. The association figure is an estimate of how many know the game, with no published method; Perfil (December 28, 2022) claimed poker leads 'según los entendidos', but every other source puts truco first among card games played at home. Rated medium on 2026-12-01: the association estimate has no published method."
+    },
+    {
+      "rank": 2,
+      "name": "Chess",
+      "localName": "Ajedrez",
+      "slug": "chess",
+      "kind": "board",
+      "why": "The Argentine Chess Federation reports federated tournament play nearly doubling in two years, and chess is an official discipline in the provincial games and a national school program.",
+      "evidence": [
+        {
+          "url": "https://federacionargentinadeajedrez.org/wp-content/uploads/2026/03/Comparativa-24-25-26.pdf",
+          "title": "Torneos FADA: comparativa febrero 2024, 2025 y 2026",
+          "publisher": "Federación Argentina de Ajedrez (FADA)",
+          "supports": "Official FIDE rated events went from 19 in February 2024 to 44 in February 2026, \"registrando un salto de 721 a 1.392 ajedrecistas federados compitiendo activamente en un solo mes\"."
+        },
+        {
+          "url": "https://www.baenegocios.com/findesemana/Dia-internacional-del-ajedrez-el-tablero-conquista-a-chicos-y-grandes-20240719-0044.html",
+          "title": "Día internacional del ajedrez: el tablero conquista a chicos y grandes",
+          "publisher": "BAE Negocios",
+          "supports": "July 19, 2024: FADA president Alejandro Sass says the pandemic \"generó un relanzamiento y auge tremendo\"; a Buenos Aires club reports \"La cantidad de alumnos crecio un 50 por ciento\"."
+        },
+        {
+          "url": "https://www.argentina.gob.ar/noticias/el-ministerio-de-capital-humano-impulsa-el-aprendizaje-del-ajedrez",
+          "title": "El Ministerio de Capital Humano impulsa el aprendizaje del ajedrez",
+          "publisher": "Gobierno de Argentina",
+          "supports": "December 2024: the ministry and FADA signed an agreement \"para incentivar el aprendizaje del ajedrez en el sistema educativo argentino\"."
+        },
+        {
+          "url": "https://juegos.gba.gob.ar/wp-content/uploads/2026/reglamentos/especificos/deportes_adultos_mayores/aa-todos.pdf",
+          "title": "Reglamentos específicos, deportes adultos mayores (Juegos Bonaerenses 2026)",
+          "publisher": "Provincia de Buenos Aires",
+          "supports": "Ajedrez is the first discipline listed for older adults, played under FIDE rules."
+        }
+      ],
+      "confidence": "high",
+      "notes": "The FADA figures count players in rated events in one month, not total membership; no total count of federated players was found. Interest rose further with Faustino Oro, who became a grandmaster in May 2026 (Infobae). Ranked below truco because chess is mostly organized play, while truco is the everyday social game."
+    },
+    {
+      "rank": 3,
+      "name": "Escoba de 15 (Escoba)",
+      "localName": "Escoba de 15",
+      "slug": "escoba",
+      "kind": "card",
+      "why": "Escoba de 15, the fishing game where cards add up to 15, is named in every list of Argentina's classic card games and is an official event in the Buenos Aires provincial games.",
+      "evidence": [
+        {
+          "url": "https://juegos.gba.gob.ar/wp-content/uploads/2026/reglamentos/especificos/deportes_adultos_mayores/aa-todos.pdf",
+          "title": "Reglamentos específicos, deportes adultos mayores (Juegos Bonaerenses 2026)",
+          "publisher": "Provincia de Buenos Aires",
+          "supports": "\"La Escoba de 15 es un juego de Barajas en parejas\", played to 30 points as a provincial competition discipline."
+        },
+        {
+          "url": "https://www.pagat.com/national/argentina.html",
+          "title": "Card games in Argentina",
+          "publisher": "Pagat (John McLeod)",
+          "supports": "Lists Escoba among the card games played in Argentina, alongside Tute Cabrero, Casita Robada and the rummy games."
+        },
+        {
+          "url": "https://www.lacapital.com.ar/informacion-general/crean-un-mazo-cartas-argento-figuras-como-ricardo-fort-fontanarrosa-gilda-y-mirtha-n2635912.html",
+          "title": "Crean un mazo de cartas \"argento\" con figuras como Ricardo Fort, Fontanarrosa, Gilda y Mirtha",
+          "publisher": "La Capital (Rosario)",
+          "supports": "January 14, 2021: with the Spanish deck \"se puede jugar al truco, chinchón, escoba del 15 o el mus, entre tantos otros\"."
+        },
+        {
+          "url": "https://www.lagaceta.com.ar/nota/418696/informacion-general/de-mesa-cada-vez-se-venden-mas.html",
+          "title": "De mesa: cada vez se venden más",
+          "publisher": "La Gaceta (Tucumán)",
+          "supports": "January 24, 2011: names Escoba al 15, La Loba, Casita robada, Chinchón, Truco and Póker as card games that remain popular."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Same game family as Spain's escoba and close to Italy's scopa, but kept as its own slug. No source ranks escoba against chinchón; their order is a judgment call."
+    },
+    {
+      "rank": 4,
+      "name": "Chinchón",
+      "localName": "Chinchón",
+      "slug": "chinchon",
+      "kind": "card",
+      "why": "Chinchón, the Spanish deck rummy game, is a standard of Argentine family card play and an official event in the Buenos Aires provincial games.",
+      "evidence": [
+        {
+          "url": "https://juegos.gba.gob.ar/wp-content/uploads/2026/reglamentos/especificos/deportes_adultos_mayores/aa-todos.pdf",
+          "title": "Reglamentos específicos, deportes adultos mayores (Juegos Bonaerenses 2026)",
+          "publisher": "Provincia de Buenos Aires",
+          "supports": "\"El Chin-Chon, es un juego de naipes donde gana el jugador que hace\" the fewest points; a seven card run is called chin-chon. Listed as a competition discipline."
+        },
+        {
+          "url": "https://www.lacapital.com.ar/informacion-general/crean-un-mazo-cartas-argento-figuras-como-ricardo-fort-fontanarrosa-gilda-y-mirtha-n2635912.html",
+          "title": "Crean un mazo de cartas \"argento\" con figuras como Ricardo Fort, Fontanarrosa, Gilda y Mirtha",
+          "publisher": "La Capital (Rosario)",
+          "supports": "Names chinchón second, after truco, among the games played with the Spanish deck."
+        },
+        {
+          "url": "https://www.lagaceta.com.ar/nota/418696/informacion-general/de-mesa-cada-vez-se-venden-mas.html",
+          "title": "De mesa: cada vez se venden más",
+          "publisher": "La Gaceta (Tucumán)",
+          "supports": "Names Chinchón among the card games that have not lost their place."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Traditional: a rummy family game with no owner, played with the Spanish deck. Pagat's Argentina page does not mention it, so its rank rests on the provincial games and press."
+    },
+    {
+      "rank": 5,
+      "name": "Burako (Burraco)",
+      "localName": "Burako",
+      "slug": "buraco",
+      "kind": "tile",
+      "why": "Burako, usually played in Argentina with numbered tiles rather than cards, is sold by toy shops as one of the most requested table games and is an official provincial competition.",
+      "evidence": [
+        {
+          "url": "https://juegos.gba.gob.ar/wp-content/uploads/2026/reglamentos/especificos/deportes_adultos_mayores/aa-todos.pdf",
+          "title": "Reglamentos específicos, deportes adultos mayores (Juegos Bonaerenses 2026)",
+          "publisher": "Provincia de Buenos Aires",
+          "supports": "\"Es un juego de fichas que se juega INDIVIDUAL cuyo objetivo es alcanzar los 1.500 puntos\"; listed as a competition discipline."
+        },
+        {
+          "url": "https://www.lavozdesanjusto.com.ar/pasa-el-tiempo-y-los-juegos-de--mesa-se-mantienen-en-las-casas-74058",
+          "title": "Pasa el tiempo y los juegos de mesa se mantienen en las casas",
+          "publisher": "La Voz de San Justo",
+          "supports": "September 24, 2019: \"la Lotería, Monopoly, TEG, Jenga, Carrera de Mente, Burako y Estanciero\" \"siguen siendo de los más solicitados\" in local toy shops."
+        },
+        {
+          "url": "https://www.pagat.com/national/argentina.html",
+          "title": "Card games in Argentina",
+          "publisher": "Pagat (John McLeod)",
+          "supports": "Lists Burako among the rummy games played in Argentina, with Loba and Carioca."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Traditional: a rummy family game of South American origin with no owner or credited designer. Uses the burraco slug shared with Italy; Brazil's buraco has its own slug, and the three may need to be merged. Fifth place is close: generala (the five dice game, named by La Gaceta in 2011 as a traditional game children still ask for), tute and poker are alternatives. Filed under `buraco` (the South American game shared with Brazil and Uruguay), not Italy's `burraco`, its descendant."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "Carrera de Mente",
+      "localName": "Carrera de Mente",
+      "slug": "carrera-de-mente",
+      "kind": "board",
+      "why": "Ruibal's trivia game is the best selling board game in Argentine history according to its maker and the toy industry chamber, at around 100,000 units a year.",
+      "evidence": [
+        {
+          "url": "https://www.iprofesional.com/negocios/376676-crearon-el-mitico-juego-carrera-de-mente-que-hace-hoy-la-empresa",
+          "title": "Crearon el mítico juego Carrera de Mente: qué hace hoy la empresa",
+          "publisher": "iProfesional",
+          "supports": "February 4, 2023: Carlos Ruibal: \"Carrera de Mente fue el juego más vendido del país\"; the game \"por año vende alrededor de 100.000 unidades\"; launched in 1985."
+        },
+        {
+          "url": "https://www.baenegocios.com/findesemana/Juegos-de-mesa-pasion-que-reune-a-los-argentinos-20230525-0047.html",
+          "title": "Juegos de mesa: pasión que reúne a los argentinos",
+          "publisher": "BAE Negocios",
+          "supports": "May 25, 2023: Emmanuel Poletto, president of the Cámara Argentina de la Industria del Juguete, names classic board games \"como el Carrera de Mente, que es el más vendido\"."
+        },
+        {
+          "url": "https://www.lavozdesanjusto.com.ar/pasa-el-tiempo-y-los-juegos-de--mesa-se-mantienen-en-las-casas-74058",
+          "title": "Pasa el tiempo y los juegos de mesa se mantienen en las casas",
+          "publisher": "La Voz de San Justo",
+          "supports": "Names Carrera de Mente among the games that \"siguen siendo de los más solicitados\"."
+        }
+      ],
+      "confidence": "high",
+      "notes": "Gets its own slug: iProfesional calls it an adaptation of Trivial Pursuit, but it is a separate product with its own questions, owned by Ruibal, like Mexico's Turista and Colombia's Tío Rico. The unit figure is the maker's own."
+    },
+    {
+      "rank": 2,
+      "name": "TEG (Argentine Risk)",
+      "localName": "T.E.G. (Plan Táctico y Estratégico de la Guerra)",
+      "slug": "risk",
+      "kind": "board",
+      "why": "TEG, the Argentine world conquest game sold since 1976, is known in every province and sold about 20,000 copies a year according to its publisher.",
+      "evidence": [
+        {
+          "url": "https://www.tiempoar.com.ar/ta_article/licencia-para-jugar/",
+          "title": "Licencia para jugar",
+          "publisher": "Tiempo Argentino",
+          "supports": "August 20, 2017: Silvia Brodsky, director of New Yetem: \"Vendemos unas 20 mil unidades al año\"; \"es un juego que se transmite de generación en generación\"; \"Es el juego número uno.\""
+        },
+        {
+          "url": "https://billiken.lat/interesante/t-e-g-el-juego-de-mesa-argentino-que-nos-hizo-conocer-kamchatka/",
+          "title": "T.E.G.: el juego de mesa argentino que nos hizo conocer Kamchatka",
+          "publisher": "Billiken",
+          "supports": "February 19, 2024: TEG is \"conocido en todas las provincias del país\" and a byword for arguments, \"incluso más que El Estanciero o Carrera de mente\"."
+        },
+        {
+          "url": "https://es.wikipedia.org/wiki/TEG",
+          "title": "TEG",
+          "publisher": "Wikipedia (Spanish)",
+          "supports": "Argentine game \"lanzado originalmente en octubre de 1976 por Yetem\"; \"Podría decirse que es un plagio del clásico y popular juego Risk, pero con el agregado de objetivos secretos\"; defence wins ties with up to three dice each side."
+        },
+        {
+          "url": "https://www.lavozdesanjusto.com.ar/pasa-el-tiempo-y-los-juegos-de--mesa-se-mantienen-en-las-casas-74058",
+          "title": "Pasa el tiempo y los juegos de mesa se mantienen en las casas",
+          "publisher": "La Voz de San Justo",
+          "supports": "Names TEG among the games that \"siguen siendo de los más solicitados\"."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Uses the shared risk slug, as Brazil's War and Italy's RisiKo! do: TEG is a Risk-derived world conquest game with its own map, secret objectives and dice rules, owned by Yetem, but players and the press treat it as Argentina's Risk. The sales figure is the publisher's own and dates from 2017."
+    },
+    {
+      "rank": 3,
+      "name": "Estanciero",
+      "localName": "El Estanciero",
+      "slug": "estanciero",
+      "kind": "board",
+      "why": "Estanciero, the Argentine property trading game set on ranches and fields, has been sold since the 1940s and is still among the most requested games in toy shops.",
+      "evidence": [
+        {
+          "url": "https://es.wikipedia.org/wiki/El_Estanciero",
+          "title": "El Estanciero",
+          "publisher": "Wikipedia (Spanish)",
+          "supports": "A board game \"basado en el Monopoly\"; \"El juego se vende en Argentina desde 1942\"; subtitle \"El tradicional juego argentino\"."
+        },
+        {
+          "url": "https://www.tiempoar.com.ar/ta_article/licencia-para-jugar/",
+          "title": "Licencia para jugar",
+          "publisher": "Tiempo Argentino",
+          "supports": "August 20, 2017: launched in 1943 as an \"émulo pampeano del Monopoly estadounidense\", now sold by ToyCo."
+        },
+        {
+          "url": "https://www.lavozdesanjusto.com.ar/pasa-el-tiempo-y-los-juegos-de--mesa-se-mantienen-en-las-casas-74058",
+          "title": "Pasa el tiempo y los juegos de mesa se mantienen en las casas",
+          "publisher": "La Voz de San Justo",
+          "supports": "Names Estanciero among the games that \"siguen siendo de los más solicitados\"."
+        },
+        {
+          "url": "https://lanacion.com.ar/lifestyle/una-historia-de-juguete-nid212059",
+          "title": "Una historia de juguete",
+          "publisher": "La Nación",
+          "supports": "August 9, 1998: \"El estanciero, una adaptación local del Monopolio\", listed among the board games that \"alcanzaron mayor fama\" in Argentina."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Modern: an owned, published game (now ToyCo). Gets its own slug like Mexico's Turista and Colombia's Tío Rico, since it is a different product from Monopoly. Sources disagree on the launch year (1942 or 1943). No sales figure was found. Placed above Catan on decades of household reach, though Catan has the only recent unit figure."
+    },
+    {
+      "rank": 4,
+      "name": "Catan",
+      "localName": "Catan",
+      "slug": "catan",
+      "kind": "board",
+      "why": "Catan leads the modern board game wave in Argentina, with its publisher projecting 30,000 copies sold in the country in 2025.",
+      "evidence": [
+        {
+          "url": "https://www.forbesargentina.com/negocios/de-editar-comics-brasil-hacerse-lugar-argentina-firma-juegos-mesa-planea-crecer-70-llegar-400-puntos-venta-n80104",
+          "title": "De editar cómics en Brasil a hacerse un lugar en Argentina: la firma de juegos de mesa que planea crecer 70%",
+          "publisher": "Forbes Argentina",
+          "supports": "October 20, 2025: \"Para este año, la compañía proyecta vender 30.000 unidades de Catan solo en Argentina.\""
+        },
+        {
+          "url": "https://mercado.com.ar/tendencias/juegos-de-mesa-modernos-casi-1-000-titulos-nuevos-en-cinco-anos-en-argentina",
+          "title": "Juegos de mesa modernos: casi 1.000 títulos nuevos en cinco años en Argentina",
+          "publisher": "Revista Mercado",
+          "supports": "May 15, 2026: Devir Argentina \"proyecta un 35% de crecimiento en ventas durante este año\", driven by Catan; almost 1,000 new modern titles launched in Argentina in five years."
+        },
+        {
+          "url": "https://www.baenegocios.com/findesemana/Juegos-de-mesa-pasion-que-reune-a-los-argentinos-20230525-0047.html",
+          "title": "Juegos de mesa: pasión que reúne a los argentinos",
+          "publisher": "BAE Negocios",
+          "supports": "A GeekOut! co-founder names Catan among the standout games of recent years, with Virus, Quién fue, Sushi Go and Carcassonne."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "The 30,000 figure is a projection reported from Devir, not an audited sale. Codenames (Código Secreto), Carcassonne and Sushi Go! are Devir's other leading titles in Argentina."
+    },
+    {
+      "rank": 5,
+      "name": "UNO",
+      "localName": "UNO",
+      "slug": "uno",
+      "kind": "card",
+      "why": "UNO is one of the few Mattel games made inside Argentina, produced under licence by Ruibal since 2017, a sign of steady local demand.",
+      "evidence": [
+        {
+          "url": "https://www.cronista.com/apertura/empresas/lo-creo-un-peluquero-de-ohio-lo-compro-mattel-por-us-40-m-y-hoy-se-fabrica-en-argentina",
+          "title": "Lo creó un peluquero de Ohio, lo compró Mattel por u$s 40 millones y hoy se fabrica en Argentina",
+          "publisher": "El Cronista (Apertura)",
+          "supports": "August 7, 2021: although Mattel imports almost all its toys and games for Argentina, \"desde 2017 el UNO se fabrica localmente en la planta de Ruibal Hermanos\"."
+        },
+        {
+          "url": "https://www.baenegocios.com/findesemana/Juegos-de-mesa-pasion-que-reune-a-los-argentinos-20230525-0047.html",
+          "title": "Juegos de mesa: pasión que reúne a los argentinos",
+          "publisher": "BAE Negocios",
+          "supports": "The toy chamber president: \"el UNO, el Pictionary, el Scrabble se fabrican en Argentina con licencia de Mattel\"."
+        }
+      ],
+      "confidence": "low",
+      "notes": "No Argentine sales figure or survey was found; local manufacture shows demand but not how many people play. Monopoly (named among the most requested games by La Voz de San Justo) and Jenga are equal alternatives; Estanciero fills much of Monopoly's place in Argentine homes."
+    }
+  ],
+  "openQuestions": "No Argentine survey of which games people play was found, and the Cámara Argentina de la Industria del Juguete publishes category trends, not title rankings. The modern list leans on makers' own figures (Ruibal, New Yetem, Devir), and the TEG figure is from 2017. Fifth place on both lists is open: generala (dice), tute, poker and mus on the traditional side, Monopoly and Jenga on the modern side. Perfil (2022) put poker first among card games 'según los entendidos', but its list mixes in blackjack and casino play, so it was not used to rank. Burako is filed under burraco, but Argentina plays it mostly with tiles, and the burraco and buraco slugs may need merging. No total count of FADA federated players was found; the federation figures count players in rated events per month."
+}

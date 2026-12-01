@@ -78,7 +78,7 @@ The game ends when one player cannot fill even a single hole, or concedes.
 
 ## Where the world plays it
 
-Congklak ranks among the traditional games on The Game Atlas in [Indonesia](/world/indonesia/), where Museum Sonobudoyo in Yogyakarta lists names from dakon in Java to dentuman lamban in Lampung. Today it is often used to teach children counting and is valued as part of Indonesia's cultural identity. See how it ranks next to every other game on [The Game Atlas](/world/).
+Congklak ranks among the traditional games on The Game Atlas in [Indonesia](/world/indonesia/), where Museum Sonobudoyo in Yogyakarta lists names from dakon in Java to dentuman lamban in Lampung. Today it is often used to teach children counting and is valued as part of Indonesia's cultural identity. The Atlas also ranks it in [Malaysia](/world/malaysia/). See how it ranks next to every other game on [The Game Atlas](/world/).
 
 Looking for another game with no luck at all? Try [how to play Go](/articles/how-to-play-go/).
 

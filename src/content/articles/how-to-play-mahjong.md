@@ -106,7 +106,7 @@ Played under the National Mah Jongg League, which publishes a new card of legal 
 
 ## Where the world plays it
 
-The Game Atlas ranks mahjong among the top games of [China](/world/china/), [Japan](/world/japan/), and the [Philippines](/world/philippines/). Each country page shows how mahjong fits among the other games people play there. Explore every country on [The Game Atlas](/world/).
+The Game Atlas ranks mahjong among the top games of [China](/world/china/), [Japan](/world/japan/), and the [Philippines](/world/philippines/). Each country page shows how mahjong fits among the other games people play there. The Atlas also ranks it in [Malaysia](/world/malaysia/). Explore every country on [The Game Atlas](/world/).
 
 Mahjong is a four-person game through and through, which makes it a natural fit for a shared table. The Ludarium is building toward a [membership game lounge in Indianapolis](/lounges/indianapolis/), a home for mahjong groups and every other kind of game club. For another classic of tiles and matching, learn [how to play dominoes](/articles/how-to-play-dominoes/).
 

@@ -2,6 +2,333 @@
   "updated": "2026-12-01",
   "countries": [
     {
+      "iso2": "AR",
+      "slug": "argentina",
+      "name": "Argentina",
+      "numericId": "032",
+      "focus": [
+        -64,
+        -36
+      ],
+      "zoom": 2,
+      "summary": "Argentina plays with the 40 card Spanish deck: truco, sung with envido and flor after an asado, is the national card game, and escoba de 15 and chinchón follow it to every family table. Chess has a growing federation and a new national hero in Faustino Oro, and Buenos Aires province runs truco, chinchón, escoba, burako and chess as official events for older adults. On the modern side the country plays its own classics: the trivia game Carrera de Mente, the war game TEG and the property game Estanciero, with Catan leading the newer hobby wave.",
+      "researchedOn": "2026-12-01",
+      "traditional": [
+        {
+          "rank": 1,
+          "slug": "truco",
+          "name": "Truco (Argentine truco)",
+          "localName": "Truco",
+          "why": "Truco is called the most popular card game in Argentina and part of its national identity, and the national truco association estimates that a little over half of Argentines aged 12 to 70 know how to play it.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://mercado.com.ar/protagonistas/cinzano-rescata-el-valor-de-la-presencialidad-con-salvemos-al-truco",
+              "title": "Cinzano rescata el valor de la presencialidad con \"Salvemos al truco\"",
+              "publisher": "Revista Mercado",
+              "supports": "June 21, 2022: citing the Asociación Argentina de Truco, \"poco más de la mitad de la población de entre 12 y 70 años, de ambos géneros, conoce el truco como juego de naipes\"."
+            },
+            {
+              "url": "https://www.pagat.com/national/argentina.html",
+              "title": "Card games in Argentina",
+              "publisher": "Pagat (John McLeod)",
+              "supports": "\"Perhaps the most popular game is Truco, a lively game of combinations, tricks and bluff.\""
+            },
+            {
+              "url": "https://www.lacapital.com.ar/informacion-general/como-jugar-al-truco-las-reglas-del-juego-cartas-mas-popular-la-argentina-n2626548.html/amp",
+              "title": "Cómo jugar al truco: las reglas del juego de cartas más popular de la Argentina",
+              "publisher": "La Capital (Rosario)",
+              "supports": "December 9, 2020: headline calls truco the most popular card game in Argentina and explains envido (two cards of one suit) and flor (three cards of one suit)."
+            },
+            {
+              "url": "https://www.lanacion.com.ar/economia/campo/truco-un-juego-que-unio-campo-y-ciudad-nid1400721/",
+              "title": "Truco, un juego que unió campo y ciudad",
+              "publisher": "La Nación",
+              "supports": "Subtitle: played by the gaucho and the compadrito, \"hoy es parte de la identidad nacional\"; calls it \"el juego de naipes más arraigado en nuestros usos\"."
+            },
+            {
+              "url": "https://juegos.gba.gob.ar/wp-content/uploads/2026/reglamentos/especificos/deportes_adultos_mayores/aa-todos.pdf",
+              "title": "Reglamentos específicos, deportes adultos mayores (Juegos Bonaerenses 2026)",
+              "publisher": "Provincia de Buenos Aires",
+              "supports": "The 2026 provincial games include truco in pairs and in an intergenerational category (one player under 18 with one older adult), played to 40 points with 40 Spanish cards and \"CON FLOR\". The province reported more than 500 mil inscriptos across all disciplines (gba.gob.ar, July 5, 2026)."
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "chess",
+          "name": "Chess",
+          "localName": "Ajedrez",
+          "why": "The Argentine Chess Federation reports federated tournament play nearly doubling in two years, and chess is an official discipline in the provincial games and a national school program.",
+          "confidence": "high",
+          "evidence": [
+            {
+              "url": "https://federacionargentinadeajedrez.org/wp-content/uploads/2026/03/Comparativa-24-25-26.pdf",
+              "title": "Torneos FADA: comparativa febrero 2024, 2025 y 2026",
+              "publisher": "Federación Argentina de Ajedrez (FADA)",
+              "supports": "Official FIDE rated events went from 19 in February 2024 to 44 in February 2026, \"registrando un salto de 721 a 1.392 ajedrecistas federados compitiendo activamente en un solo mes\"."
+            },
+            {
+              "url": "https://www.baenegocios.com/findesemana/Dia-internacional-del-ajedrez-el-tablero-conquista-a-chicos-y-grandes-20240719-0044.html",
+              "title": "Día internacional del ajedrez: el tablero conquista a chicos y grandes",
+              "publisher": "BAE Negocios",
+              "supports": "July 19, 2024: FADA president Alejandro Sass says the pandemic \"generó un relanzamiento y auge tremendo\"; a Buenos Aires club reports \"La cantidad de alumnos crecio un 50 por ciento\"."
+            },
+            {
+              "url": "https://www.argentina.gob.ar/noticias/el-ministerio-de-capital-humano-impulsa-el-aprendizaje-del-ajedrez",
+              "title": "El Ministerio de Capital Humano impulsa el aprendizaje del ajedrez",
+              "publisher": "Gobierno de Argentina",
+              "supports": "December 2024: the ministry and FADA signed an agreement \"para incentivar el aprendizaje del ajedrez en el sistema educativo argentino\"."
+            },
+            {
+              "url": "https://juegos.gba.gob.ar/wp-content/uploads/2026/reglamentos/especificos/deportes_adultos_mayores/aa-todos.pdf",
+              "title": "Reglamentos específicos, deportes adultos mayores (Juegos Bonaerenses 2026)",
+              "publisher": "Provincia de Buenos Aires",
+              "supports": "Ajedrez is the first discipline listed for older adults, played under FIDE rules."
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "slug": "escoba",
+          "name": "Escoba de 15 (Escoba)",
+          "localName": "Escoba de 15",
+          "why": "Escoba de 15, the fishing game where cards add up to 15, is named in every list of Argentina's classic card games and is an official event in the Buenos Aires provincial games.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://juegos.gba.gob.ar/wp-content/uploads/2026/reglamentos/especificos/deportes_adultos_mayores/aa-todos.pdf",
+              "title": "Reglamentos específicos, deportes adultos mayores (Juegos Bonaerenses 2026)",
+              "publisher": "Provincia de Buenos Aires",
+              "supports": "\"La Escoba de 15 es un juego de Barajas en parejas\", played to 30 points as a provincial competition discipline."
+            },
+            {
+              "url": "https://www.pagat.com/national/argentina.html",
+              "title": "Card games in Argentina",
+              "publisher": "Pagat (John McLeod)",
+              "supports": "Lists Escoba among the card games played in Argentina, alongside Tute Cabrero, Casita Robada and the rummy games."
+            },
+            {
+              "url": "https://www.lacapital.com.ar/informacion-general/crean-un-mazo-cartas-argento-figuras-como-ricardo-fort-fontanarrosa-gilda-y-mirtha-n2635912.html",
+              "title": "Crean un mazo de cartas \"argento\" con figuras como Ricardo Fort, Fontanarrosa, Gilda y Mirtha",
+              "publisher": "La Capital (Rosario)",
+              "supports": "January 14, 2021: with the Spanish deck \"se puede jugar al truco, chinchón, escoba del 15 o el mus, entre tantos otros\"."
+            },
+            {
+              "url": "https://www.lagaceta.com.ar/nota/418696/informacion-general/de-mesa-cada-vez-se-venden-mas.html",
+              "title": "De mesa: cada vez se venden más",
+              "publisher": "La Gaceta (Tucumán)",
+              "supports": "January 24, 2011: names Escoba al 15, La Loba, Casita robada, Chinchón, Truco and Póker as card games that remain popular."
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "slug": "chinchon",
+          "name": "Chinchón",
+          "localName": "Chinchón",
+          "why": "Chinchón, the Spanish deck rummy game, is a standard of Argentine family card play and an official event in the Buenos Aires provincial games.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://juegos.gba.gob.ar/wp-content/uploads/2026/reglamentos/especificos/deportes_adultos_mayores/aa-todos.pdf",
+              "title": "Reglamentos específicos, deportes adultos mayores (Juegos Bonaerenses 2026)",
+              "publisher": "Provincia de Buenos Aires",
+              "supports": "\"El Chin-Chon, es un juego de naipes donde gana el jugador que hace\" the fewest points; a seven card run is called chin-chon. Listed as a competition discipline."
+            },
+            {
+              "url": "https://www.lacapital.com.ar/informacion-general/crean-un-mazo-cartas-argento-figuras-como-ricardo-fort-fontanarrosa-gilda-y-mirtha-n2635912.html",
+              "title": "Crean un mazo de cartas \"argento\" con figuras como Ricardo Fort, Fontanarrosa, Gilda y Mirtha",
+              "publisher": "La Capital (Rosario)",
+              "supports": "Names chinchón second, after truco, among the games played with the Spanish deck."
+            },
+            {
+              "url": "https://www.lagaceta.com.ar/nota/418696/informacion-general/de-mesa-cada-vez-se-venden-mas.html",
+              "title": "De mesa: cada vez se venden más",
+              "publisher": "La Gaceta (Tucumán)",
+              "supports": "Names Chinchón among the card games that have not lost their place."
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "slug": "buraco",
+          "name": "Burako (Burraco)",
+          "localName": "Burako",
+          "why": "Burako, usually played in Argentina with numbered tiles rather than cards, is sold by toy shops as one of the most requested table games and is an official provincial competition.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://juegos.gba.gob.ar/wp-content/uploads/2026/reglamentos/especificos/deportes_adultos_mayores/aa-todos.pdf",
+              "title": "Reglamentos específicos, deportes adultos mayores (Juegos Bonaerenses 2026)",
+              "publisher": "Provincia de Buenos Aires",
+              "supports": "\"Es un juego de fichas que se juega INDIVIDUAL cuyo objetivo es alcanzar los 1.500 puntos\"; listed as a competition discipline."
+            },
+            {
+              "url": "https://www.lavozdesanjusto.com.ar/pasa-el-tiempo-y-los-juegos-de--mesa-se-mantienen-en-las-casas-74058",
+              "title": "Pasa el tiempo y los juegos de mesa se mantienen en las casas",
+              "publisher": "La Voz de San Justo",
+              "supports": "September 24, 2019: \"la Lotería, Monopoly, TEG, Jenga, Carrera de Mente, Burako y Estanciero\" \"siguen siendo de los más solicitados\" in local toy shops."
+            },
+            {
+              "url": "https://www.pagat.com/national/argentina.html",
+              "title": "Card games in Argentina",
+              "publisher": "Pagat (John McLeod)",
+              "supports": "Lists Burako among the rummy games played in Argentina, with Loba and Carioca."
+            }
+          ]
+        }
+      ],
+      "modern": [
+        {
+          "rank": 1,
+          "slug": "carrera-de-mente",
+          "name": "Carrera de Mente",
+          "localName": "Carrera de Mente",
+          "why": "Ruibal's trivia game is the best selling board game in Argentine history according to its maker and the toy industry chamber, at around 100,000 units a year.",
+          "confidence": "high",
+          "evidence": [
+            {
+              "url": "https://www.iprofesional.com/negocios/376676-crearon-el-mitico-juego-carrera-de-mente-que-hace-hoy-la-empresa",
+              "title": "Crearon el mítico juego Carrera de Mente: qué hace hoy la empresa",
+              "publisher": "iProfesional",
+              "supports": "February 4, 2023: Carlos Ruibal: \"Carrera de Mente fue el juego más vendido del país\"; the game \"por año vende alrededor de 100.000 unidades\"; launched in 1985."
+            },
+            {
+              "url": "https://www.baenegocios.com/findesemana/Juegos-de-mesa-pasion-que-reune-a-los-argentinos-20230525-0047.html",
+              "title": "Juegos de mesa: pasión que reúne a los argentinos",
+              "publisher": "BAE Negocios",
+              "supports": "May 25, 2023: Emmanuel Poletto, president of the Cámara Argentina de la Industria del Juguete, names classic board games \"como el Carrera de Mente, que es el más vendido\"."
+            },
+            {
+              "url": "https://www.lavozdesanjusto.com.ar/pasa-el-tiempo-y-los-juegos-de--mesa-se-mantienen-en-las-casas-74058",
+              "title": "Pasa el tiempo y los juegos de mesa se mantienen en las casas",
+              "publisher": "La Voz de San Justo",
+              "supports": "Names Carrera de Mente among the games that \"siguen siendo de los más solicitados\"."
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "risk",
+          "name": "TEG (Argentine Risk)",
+          "localName": "T.E.G. (Plan Táctico y Estratégico de la Guerra)",
+          "why": "TEG, the Argentine world conquest game sold since 1976, is known in every province and sold about 20,000 copies a year according to its publisher.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.tiempoar.com.ar/ta_article/licencia-para-jugar/",
+              "title": "Licencia para jugar",
+              "publisher": "Tiempo Argentino",
+              "supports": "August 20, 2017: Silvia Brodsky, director of New Yetem: \"Vendemos unas 20 mil unidades al año\"; \"es un juego que se transmite de generación en generación\"; \"Es el juego número uno.\""
+            },
+            {
+              "url": "https://billiken.lat/interesante/t-e-g-el-juego-de-mesa-argentino-que-nos-hizo-conocer-kamchatka/",
+              "title": "T.E.G.: el juego de mesa argentino que nos hizo conocer Kamchatka",
+              "publisher": "Billiken",
+              "supports": "February 19, 2024: TEG is \"conocido en todas las provincias del país\" and a byword for arguments, \"incluso más que El Estanciero o Carrera de mente\"."
+            },
+            {
+              "url": "https://es.wikipedia.org/wiki/TEG",
+              "title": "TEG",
+              "publisher": "Wikipedia (Spanish)",
+              "supports": "Argentine game \"lanzado originalmente en octubre de 1976 por Yetem\"; \"Podría decirse que es un plagio del clásico y popular juego Risk, pero con el agregado de objetivos secretos\"; defence wins ties with up to three dice each side."
+            },
+            {
+              "url": "https://www.lavozdesanjusto.com.ar/pasa-el-tiempo-y-los-juegos-de--mesa-se-mantienen-en-las-casas-74058",
+              "title": "Pasa el tiempo y los juegos de mesa se mantienen en las casas",
+              "publisher": "La Voz de San Justo",
+              "supports": "Names TEG among the games that \"siguen siendo de los más solicitados\"."
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "slug": "estanciero",
+          "name": "Estanciero",
+          "localName": "El Estanciero",
+          "why": "Estanciero, the Argentine property trading game set on ranches and fields, has been sold since the 1940s and is still among the most requested games in toy shops.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://es.wikipedia.org/wiki/El_Estanciero",
+              "title": "El Estanciero",
+              "publisher": "Wikipedia (Spanish)",
+              "supports": "A board game \"basado en el Monopoly\"; \"El juego se vende en Argentina desde 1942\"; subtitle \"El tradicional juego argentino\"."
+            },
+            {
+              "url": "https://www.tiempoar.com.ar/ta_article/licencia-para-jugar/",
+              "title": "Licencia para jugar",
+              "publisher": "Tiempo Argentino",
+              "supports": "August 20, 2017: launched in 1943 as an \"émulo pampeano del Monopoly estadounidense\", now sold by ToyCo."
+            },
+            {
+              "url": "https://www.lavozdesanjusto.com.ar/pasa-el-tiempo-y-los-juegos-de--mesa-se-mantienen-en-las-casas-74058",
+              "title": "Pasa el tiempo y los juegos de mesa se mantienen en las casas",
+              "publisher": "La Voz de San Justo",
+              "supports": "Names Estanciero among the games that \"siguen siendo de los más solicitados\"."
+            },
+            {
+              "url": "https://lanacion.com.ar/lifestyle/una-historia-de-juguete-nid212059",
+              "title": "Una historia de juguete",
+              "publisher": "La Nación",
+              "supports": "August 9, 1998: \"El estanciero, una adaptación local del Monopolio\", listed among the board games that \"alcanzaron mayor fama\" in Argentina."
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "slug": "catan",
+          "name": "Catan",
+          "localName": "Catan",
+          "why": "Catan leads the modern board game wave in Argentina, with its publisher projecting 30,000 copies sold in the country in 2025.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.forbesargentina.com/negocios/de-editar-comics-brasil-hacerse-lugar-argentina-firma-juegos-mesa-planea-crecer-70-llegar-400-puntos-venta-n80104",
+              "title": "De editar cómics en Brasil a hacerse un lugar en Argentina: la firma de juegos de mesa que planea crecer 70%",
+              "publisher": "Forbes Argentina",
+              "supports": "October 20, 2025: \"Para este año, la compañía proyecta vender 30.000 unidades de Catan solo en Argentina.\""
+            },
+            {
+              "url": "https://mercado.com.ar/tendencias/juegos-de-mesa-modernos-casi-1-000-titulos-nuevos-en-cinco-anos-en-argentina",
+              "title": "Juegos de mesa modernos: casi 1.000 títulos nuevos en cinco años en Argentina",
+              "publisher": "Revista Mercado",
+              "supports": "May 15, 2026: Devir Argentina \"proyecta un 35% de crecimiento en ventas durante este año\", driven by Catan; almost 1,000 new modern titles launched in Argentina in five years."
+            },
+            {
+              "url": "https://www.baenegocios.com/findesemana/Juegos-de-mesa-pasion-que-reune-a-los-argentinos-20230525-0047.html",
+              "title": "Juegos de mesa: pasión que reúne a los argentinos",
+              "publisher": "BAE Negocios",
+              "supports": "A GeekOut! co-founder names Catan among the standout games of recent years, with Virus, Quién fue, Sushi Go and Carcassonne."
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "slug": "uno",
+          "name": "UNO",
+          "localName": "UNO",
+          "why": "UNO is one of the few Mattel games made inside Argentina, produced under licence by Ruibal since 2017, a sign of steady local demand.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://www.cronista.com/apertura/empresas/lo-creo-un-peluquero-de-ohio-lo-compro-mattel-por-us-40-m-y-hoy-se-fabrica-en-argentina",
+              "title": "Lo creó un peluquero de Ohio, lo compró Mattel por u$s 40 millones y hoy se fabrica en Argentina",
+              "publisher": "El Cronista (Apertura)",
+              "supports": "August 7, 2021: although Mattel imports almost all its toys and games for Argentina, \"desde 2017 el UNO se fabrica localmente en la planta de Ruibal Hermanos\"."
+            },
+            {
+              "url": "https://www.baenegocios.com/findesemana/Juegos-de-mesa-pasion-que-reune-a-los-argentinos-20230525-0047.html",
+              "title": "Juegos de mesa: pasión que reúne a los argentinos",
+              "publisher": "BAE Negocios",
+              "supports": "The toy chamber president: \"el UNO, el Pictionary, el Scrabble se fabrican en Argentina con licencia de Mattel\"."
+            }
+          ]
+        }
+      ]
+    },
+    {
       "iso2": "AU",
       "slug": "australia",
       "name": "Australia",
@@ -5685,6 +6012,285 @@
       ]
     },
     {
+      "iso2": "MY",
+      "slug": "malaysia",
+      "name": "Malaysia",
+      "numericId": "458",
+      "focus": [
+        109,
+        4
+      ],
+      "zoom": 3.2,
+      "summary": "Malaysia's game life mixes its communities: congkak and dam aji are Malay heritage games declared national heritage, mahjong and Big Two fill Chinese New Year reunions, and chess draws more than 15,000 FIDE-registered players and a national festival that began in 2004. Among modern games, Monopoly and Scrabble are the childhood staples, with Malaysian editions of Monopoly launched in 2025 and Scrabble recognised as a gazetted sport. A newer hobby scene of board game cafes and record Pokemon tournaments is growing in the Klang Valley.",
+      "researchedOn": "2026-12-01",
+      "traditional": [
+        {
+          "rank": 1,
+          "slug": "chess",
+          "name": "Chess",
+          "localName": "Catur",
+          "why": "Chess has Malaysia's largest organized game community, with more than 15,000 FIDE-registered players, a twenty-year national festival and international events hosted by the Malaysian Chess Federation.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Geography_of_chess",
+              "title": "Geography of chess",
+              "publisher": "Wikipedia (federation table citing the FIDE ratings database)",
+              "supports": "Lists the Malaysian Chess Federation with 1 grandmaster and 15,533 players in the FIDE database, as of January 2024."
+            },
+            {
+              "url": "https://chessbase.in/news/Invitation-to-20th-Malaysian-Chess-Festival-2025",
+              "title": "This September, participate in a chess festival in Kuala Lumpur, Malaysia",
+              "publisher": "ChessBase India (12 August 2025)",
+              "supports": "The 20th Malaysian Chess Festival, \"which first began in 2004\", is endorsed by the Malaysian Chess Federation; \"The festival had over 1400 participants last year from nine chess events.\""
+            },
+            {
+              "url": "https://www.fide.com/commonwealth-chess-championship-2025-begins-in-kuala-lumpur-malaysia/",
+              "title": "Commonwealth Chess Championship 2025 begins in Kuala Lumpur, Malaysia",
+              "publisher": "FIDE (10 November 2025)",
+              "supports": "The Malaysian Chess Federation organized the 2025 Commonwealth Championship in Kuala Lumpur with 373 players from 16 nations."
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "mahjong",
+          "name": "Mahjong",
+          "localName": "Mahjong (麻将)",
+          "why": "Mahjong has been played in Malaysia for more than a century and is a must at Chinese Malaysian homes and New Year reunions, with a three-player variant common locally.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.thestar.com.my/lifestyle/living/2025/06/27/malaysian-pals-create-mahjong-set-that-celebrates-local-culture-and-snacks",
+              "title": "Malaysian pals create mahjong set with local elements like kuih lapis and satay",
+              "publisher": "The Star (Sheela Chandran, 27 June 2025)",
+              "supports": "\"Mahjong has been played in Malaysia for over a century, so why is it still mostly limited to the Chinese community?\"; the makers say orders for the three-player 84 tile version are more common."
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Mahjong_culture",
+              "title": "Mahjong culture",
+              "publisher": "Wikipedia",
+              "supports": "\"Mahjong remains popular among Malaysia's ethnic Chinese communities\", \"frequently played in homes, cafés, and community centers\"; \"A distinct three-player variant is also common in Malaysia.\""
+            },
+            {
+              "url": "https://hype.my/2025/449139/from-mahjong-to-board-games-5-lucky-games-to-play-at-your-chinese-new-year-reunions/",
+              "title": "From Mahjong To Board Games: 5 Lucky Games To Play At Your Chinese New Year Reunions",
+              "publisher": "Hype Malaysia (19 January 2025)",
+              "supports": "\"For many Chinese, Mahjong is a must-play during CNY reunions.\""
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "slug": "congklak",
+          "name": "Congkak (mancala)",
+          "localName": "Congkak",
+          "why": "Congkak is the best known Malay traditional game, declared national heritage in 2009, pictured on the old 10 sen coin and still played at home and at heritage festivals.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.heritage.gov.my/en/pengenalan-cawangan-adat-budaya/permainan-tradisi.html",
+              "title": "Permainan Tradisi",
+              "publisher": "Jabatan Warisan Negara (National Heritage Department)",
+              "supports": "Lists congkak among indoor games (permainan anjung), declared a National Heritage item in 2009, and notes \"pada hari ini, buah congkak telah digantikan dengan guli\" (today congkak seeds have been replaced with marbles)."
+            },
+            {
+              "url": "https://pemetaanbudaya.jkkn.gov.my/en/senibudaya/detail/1344",
+              "title": "Congkak: A Traditional Malay Seed-and-Hole Game",
+              "publisher": "Jabatan Kebudayaan dan Kesenian Negara (JKKN), cultural mapping portal",
+              "supports": "Describes congkak as strongly associated with the Malay community and still played today, also adopted by Indian Peranakan and Baba Nyonya communities in Malacca; \"the seven-hole version is the most commonly used in Malaysia\"; it is called Congklak in Indonesia."
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Southeast_Asian_mancala",
+              "title": "Southeast Asian mancala",
+              "publisher": "Wikipedia",
+              "supports": "Gives \"congkak in Malaysia\" and congklak in Indonesia as cognate names, says seven-hole rules in the two countries are \"almost identical\", and notes the \"second series Malaysian Ringgit 10 sen coin\" has \"a congkak board on the reverse.\""
+            },
+            {
+              "url": "https://www.thestar.com.my/news/focus/2023/09/17/play-like-a-malaysian",
+              "title": "Play like a Malaysian",
+              "publisher": "The Star (Hariati Azizan, 17 September 2023)",
+              "supports": "\"Other permainan anjung include batu seremban and congkak.\""
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "slug": "checkers",
+          "name": "Dam aji (Malaysian checkers)",
+          "localName": "Dam aji (Dam haji)",
+          "why": "Dam aji, the Malay form of draughts, is the coffee shop and village board game, declared national heritage in 2012.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.heritage.gov.my/en/pengenalan-cawangan-adat-budaya/permainan-tradisi.html",
+              "title": "Permainan Tradisi",
+              "publisher": "Jabatan Warisan Negara (National Heritage Department)",
+              "supports": "Dam was declared a National Heritage item in 2012; \"Ia sering dimainkan oleh golongan lelaki semasa waktu senggang di kedai-kedai kopi\" (it is often played by men in their free time at coffee shops)."
+            },
+            {
+              "url": "https://www.thestar.com.my/news/focus/2023/09/17/play-like-a-malaysian",
+              "title": "Play like a Malaysian",
+              "publisher": "The Star (Hariati Azizan, 17 September 2023)",
+              "supports": "\"Dam aji is a traditional checkers game played in coffee shops and at home in the villages\"; villagers once drew boards on paper and used bottle tops or shells as pieces."
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "slug": "big-two",
+          "name": "Big Two",
+          "localName": "Cho Tai Tee / Chor Tai Ti (锄大地)",
+          "why": "Big Two is the card game every Chinese Malaysian child grows up with and a Chinese New Year favourite.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://hype.my/2025/449139/from-mahjong-to-board-games-5-lucky-games-to-play-at-your-chinese-new-year-reunions/",
+              "title": "From Mahjong To Board Games: 5 Lucky Games To Play At Your Chinese New Year Reunions",
+              "publisher": "Hype Malaysia (19 January 2025)",
+              "supports": "\"Any Chinese kid growing up in Malaysia will be familiar with this card game.\""
+            },
+            {
+              "url": "https://thesmartlocal.my/cny-card-games/",
+              "title": "6 Playing Card Games For Friendly Matches During CNY Reunions If Mahjong Is Not Your Strong Suit",
+              "publisher": "TheSmartLocal Malaysia (23 January 2025)",
+              "supports": "Calls Chor Tai Ti, \"meaning \"big two\" in English\", \"Another CNY favourite.\""
+            }
+          ]
+        }
+      ],
+      "modern": [
+        {
+          "rank": 1,
+          "slug": "monopoly",
+          "name": "Monopoly",
+          "localName": "Monopoly",
+          "why": "Monopoly is Malaysia's classic childhood board game, and in 2025 it got both a Malaysia edition and an official Kuala Lumpur edition backed by Tourism Malaysia.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.thestar.com.my/lifestyle/living/2025/09/05/board-games-make-a-comeback-among-malaysians",
+              "title": "Board games make a comeback among Malaysians",
+              "publisher": "The Star (Ming Teoh, 5 September 2025)",
+              "supports": "Board games were \"Once associated with childhood staples like Monopoly, Snakes And Ladders, and Scrabble\" and memories of \"dog-eared Monopoly money and missing tokens.\""
+            },
+            {
+              "url": "https://www.thestar.com.my/metro/metro-news/2025/12/02/kl-edition-monopoly-to-feature-famous-landmarks",
+              "title": "KL edition Monopoly to feature famous landmarks",
+              "publisher": "The Star (Vijenthi Nair, 2 December 2025)",
+              "supports": "A Kuala Lumpur edition developed by Winning Moves was launched at KLIA Terminal 1, with cards such as \"paying RM50 for laksa and nasi lemak.\""
+            },
+            {
+              "url": "https://www.tourism.gov.my/media/view/tourism-malaysia-collaborates-with-winning-moves-to-bring-kuala-lumpur-to-the-iconic-board-game",
+              "title": "Tourism Malaysia Collaborates With Winning Moves to Bring Kuala Lumpur to the Iconic Board Game",
+              "publisher": "Tourism Malaysia (24 March 2025)",
+              "supports": "Announces the MONOPOLY: Kuala Lumpur Edition, tied to the Visit Malaysia 2026 campaign."
+            },
+            {
+              "url": "https://hype.my/2025/449139/from-mahjong-to-board-games-5-lucky-games-to-play-at-your-chinese-new-year-reunions/",
+              "title": "From Mahjong To Board Games: 5 Lucky Games To Play At Your Chinese New Year Reunions",
+              "publisher": "Hype Malaysia (19 January 2025)",
+              "supports": "Recommends a Chinese New Year edition of Monopoly for family reunions."
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "scrabble",
+          "name": "Scrabble",
+          "localName": "Scrabble",
+          "why": "Scrabble is both a childhood staple and a competitive sport in Malaysia, recognised as a gazetted sport, with national championships of more than 200 players and the 2025 World Youth Championship held at home.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.thestar.com.my/metro/metro-news/2023/09/12/good-turnout-for-scrabble-meet-to-choose-national-reps",
+              "title": "Good turnout for Scrabble meet to choose national reps",
+              "publisher": "The Star (12 September 2023)",
+              "supports": "The National Scrabble Championship co-organised with the Malaysia Scrabble Association saw \"the highest turnout since the Covid-19 pandemic with 240 players.\""
+            },
+            {
+              "url": "https://www.sinardaily.my/ampArticle/729947",
+              "title": "Malaysia hosts World Youth Scrabble Championship 2025, young talents shine on home ground",
+              "publisher": "Sinar Daily (Kousalya Selvam, 4 September 2025)",
+              "supports": "The Youth and Sports Ministry \"recognises Scrabble as one of the 103 gazetted sports in Malaysia\"; the championship \"gathered over 200 young players from more than 20 countries.\""
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Malaysia_National_Youth_Scrabble_Championship",
+              "title": "Malaysia National Youth Scrabble Championship",
+              "publisher": "Wikipedia",
+              "supports": "The youth championship \"generally attracts more than 200 players from all across Malaysia.\""
+            },
+            {
+              "url": "https://www.thestar.com.my/lifestyle/living/2025/09/05/board-games-make-a-comeback-among-malaysians",
+              "title": "Board games make a comeback among Malaysians",
+              "publisher": "The Star (Ming Teoh, 5 September 2025)",
+              "supports": "Names Scrabble with Monopoly and Snakes and Ladders as \"childhood staples.\""
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "slug": "pokemon-tcg",
+          "name": "Pokemon Trading Card Game",
+          "localName": "Pokémon TCG",
+          "why": "The Pokemon TCG has Malaysia's largest documented modern game events, with a record 1,752 players in the 2025-26 Master Ball League main tournament.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://asia-press.portal-pokemon.com/press-release/master-ball-league-2025-26-malaysia_20260427/",
+              "title": "\"2025-26 Malaysia Master Ball League\" Sets Record for Highest Attendance in Tournament History",
+              "publisher": "The Pokémon Company (press release, 27 April 2026)",
+              "supports": "\"4,280 attendees\" over two days at Sunway Pyramid Convention Centre, a 176% increase on the previous year, with 1,752 players in the main tournament and 2,528 visitors at side events."
+            },
+            {
+              "url": "https://says.com/my/tech/pokemon-masterball-league-2026",
+              "title": "Over 4,000 Pokémon Fans Gather At Sunway Pyramid For 2-Day Tournament",
+              "publisher": "SAYS (Sukhbir Cheema, 11 May 2026)",
+              "supports": "Reports a \"record-breaking 4,280 attendees\" and \"1,752 players competed in the main tournament.\""
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "slug": "saidina",
+          "name": "Saidina",
+          "localName": "Saidina",
+          "why": "Saidina, Malaysia's homegrown property trading game from Syarikat Permainan Malaysia, is a generational household icon still sold in city editions.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://thesun.my/lifestyle/how-sahibba-and-saidina-became-malaysian-board-game-icons/",
+              "title": "How Sahibba and Saidina became Malaysian board game icons",
+              "publisher": "theSun (Qirana Nabilla Mohd Rashidi)",
+              "supports": "Syarikat Permainan Malaysia, founded in 1976, makes brands \"deeply familiar to Malaysians across generations\"; for Malaysians who grew up in the 1980s to early 2000s its games were \"staples during school holidays, family gatherings and rainy afternoons at home.\""
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "slug": "magic",
+          "name": "Magic: The Gathering",
+          "localName": "Magic: The Gathering",
+          "why": "Magic: The Gathering seeded Malaysia's hobby game scene in the 1990s and is still sold and played at Klang Valley game cafes.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://www.thestar.com.my/lifestyle/living/2025/09/05/board-games-make-a-comeback-among-malaysians",
+              "title": "Board games make a comeback among Malaysians",
+              "publisher": "The Star (Ming Teoh, 5 September 2025)",
+              "supports": "Malaysia's hobby game scene \"began in the 1990s with Magic: The Gathering, a collectible card game.\""
+            },
+            {
+              "url": "https://www.freemalaysiatoday.com/category/2023/12/28/games-and-goodies-galore-at-boards-brews",
+              "title": "Games and goodies galore at Boards & Brews",
+              "publisher": "Free Malaysia Today (Toon Kit Yi, 28 December 2023)",
+              "supports": "At the cafe, \"You can also purchase gaming cards from \"Magic: The Gathering\", \"Digimon\" and \"One Piece\"\", and the owner's favourite is Magic."
+            }
+          ]
+        }
+      ]
+    },
+    {
       "iso2": "NG",
       "slug": "nigeria",
       "name": "Nigeria",
@@ -5940,6 +6546,440 @@
               "title": "Uno cards",
               "publisher": "Jumia Nigeria (retailer)",
               "supports": "Lists 11 UNO card game products on 30 November 2026, including Wild and Flip editions. Shows availability only."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "iso2": "NL",
+      "slug": "netherlands",
+      "name": "Netherlands",
+      "numericId": "528",
+      "focus": [
+        5.3,
+        52.2
+      ],
+      "zoom": 6,
+      "summary": "The Netherlands plays at the café table and the kitchen table. Klaverjassen is the Dutch national card game, bridge and chess have large federations, and the Dutch play draughts on the big 100-square board and have produced many world champions. At home, Mens erger je niet and Monopoly sit next to Catan, Scrabble, Rummikub and the party game 30 Seconds, and the Almere publisher 999 Games has made Catan a fixture in Dutch and Belgian homes.",
+      "researchedOn": "2026-12-01",
+      "traditional": [
+        {
+          "rank": 1,
+          "slug": "klaverjassen",
+          "name": "Klaverjassen",
+          "localName": "Klaverjassen",
+          "why": "Klaverjassen is the Dutch national card game, played in cafés, card clubs and at home in its Amsterdam and Rotterdam variants.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.pagat.com/national/netherlands.html",
+              "title": "Card games in the Netherlands",
+              "publisher": "Pagat.com (John McLeod)",
+              "supports": "\"The Dutch national card game is Klaverjassen,\" played with a 32-card pack."
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Klaverjas",
+              "title": "Klaverjas",
+              "publisher": "Wikipedia",
+              "supports": "Klaverjas \"is one of the most popular card games in the Netherlands, traditionally played in cafes and social clubs.\""
+            },
+            {
+              "url": "https://www.maxvandaag.nl/?p=54312",
+              "title": "Gezocht: nieuwe klaverjassers",
+              "publisher": "MAX Vandaag (Hallo Nederland, November 2017)",
+              "supports": "Calls klaverjassen \"onderdeel van de Nederlandse volkscultuur\"; reports \"ruim 1 miljoen mensen die kaartspelletjes spelen\" in the Netherlands and says the number of klaverjassers fell \"van 100.000 naar 50.000\" in about 20 years."
+            },
+            {
+              "url": "https://nl.wikipedia.org/wiki/Klaverjassen",
+              "title": "Klaverjassen",
+              "publisher": "Wikipedia (Dutch)",
+              "supports": "\"Klaverjassen wordt in huiselijke kring voornamelijk in twee varianten gespeeld\" (Amsterdams and Rotterdams); competitions are organised for prizes, and the Leiden variant is growing in secondary schools and universities."
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "ludo",
+          "name": "Ludo",
+          "localName": "Mens erger je niet",
+          "why": "Mens erger je niet, sold in the Netherlands by Jumbo since 1934, is a household classic with a national championship that has run for more than 40 editions.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://nl.wikipedia.org/wiki/Mens_erger_je_niet!",
+              "title": "Mens erger je niet!",
+              "publisher": "Wikipedia (Dutch)",
+              "supports": "\"In Nederland werd Mens erger je niet! in 1934 door Jumbo op de markt gebracht.\" Traces the game to Pachisi and Ludo by way of Joseph Friedrich Schmidt's German original."
+            },
+            {
+              "url": "https://www.hartvannederland.nl/algemeen-nieuws/artikelen/iedereen-welkom-bij-het-nk-mens-erger-je-niet",
+              "title": "Iedereen welkom bij het NK Mens erger je niet",
+              "publisher": "Hart van Nederland (27 January 2018)",
+              "supports": "The Dutch championship in Emmeloord was held \"voor maar liefst de veertigste keer\" with about 256 players, from age six upward."
+            },
+            {
+              "url": "https://www.dutchexpatshop.com/en/nieuws-blog/traditional-board-games",
+              "title": "Traditional Board Games from the Netherlands",
+              "publisher": "Dutch Expat Shop (retailer blog, undated)",
+              "supports": "\"This twist makes Mens erger je niet one of the most played games in Dutch households.\" Retailer claim, supporting only."
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "slug": "chess",
+          "name": "Chess",
+          "localName": "Schaken",
+          "why": "The Royal Dutch Chess Federation has about 18,000 members and its club membership has grown steadily since 2018, with strong youth growth.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://schaakbond.nl/wp-content/uploads/2025/11/21-Voortgangsrapportage-november-2025.pdf",
+              "title": "Voortgangsrapportage november 2025",
+              "publisher": "Koninklijke Nederlandse Schaakbond (KNSB)",
+              "supports": "\"Per 1 oktober 2025 bedroeg het aantal unieke leden 18.035 personen. Bijna 90% (16.026) zijn leden van verenigingen.\" October is the yearly low point for membership."
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "slug": "bridge",
+          "name": "Contract bridge",
+          "localName": "Bridge",
+          "why": "The Dutch Bridge Federation is one of the biggest in Europe, with far more members than the chess federation.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Dutch_Bridge_Federation",
+              "title": "Dutch Bridge Federation",
+              "publisher": "Wikipedia",
+              "supports": "The federation, \"with a 2013 membership of 85,796\", is \"the second largest nation member of the European Bridge League.\""
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "slug": "checkers",
+          "name": "International draughts",
+          "localName": "Dammen",
+          "why": "The Netherlands is a historic home of international draughts on the 100-square board, with a national federation and a long line of Dutch world champions.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://nl.wikipedia.org/wiki/Dammen",
+              "title": "Dammen",
+              "publisher": "Wikipedia (Dutch)",
+              "supports": "International draughts \"is onder meer populair in Nederland\"; \"In Nederland wordt in wedstrijdverband de internationale of Poolse dambordvariant met 100 velden gespeeld.\" Lists Dutch world champions including Piet Roozenburg and Harm Wiersma."
+            },
+            {
+              "url": "https://www.kndb.nl/wp-content/uploads/2026/03/Meerjarenbeleidsplan-MJBP-2025-2028-definitief.pdf",
+              "title": "Meerjarenbeleidsplan 2025-2028",
+              "publisher": "Koninklijke Nederlandse Dambond (KNDB)",
+              "supports": "The federation says its target of 5,000 members was not reached (\"Het aantal beoogde leden (5000) ... hebben we totaal niet gehaald\") and that recruiting youth through school draughts (schooldammen) is its traditional route to new members."
+            }
+          ]
+        }
+      ],
+      "modern": [
+        {
+          "rank": 1,
+          "slug": "monopoly",
+          "name": "Monopoly",
+          "localName": "Monopoly",
+          "why": "A bol.com survey named Monopoly first among the classics Dutch players still bring out, and Dutch media treat it as the standard family board game.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://inct.nl/news/pdf/2332",
+              "title": "Onderzoek Bol.com: Bordspelen bestand tegen opkomst digitale games",
+              "publisher": "Bol.com press release via INCT (9 October 2013)",
+              "supports": "\"Monopoly, Kolonisten van Catan en Scrabble zijn nog steeds het meest populair. Nieuwkomers als Take 5 en Boonanza worden door minder dan 1% van de ondervraagden als favoriet genoemd.\""
+            },
+            {
+              "url": "https://www.nhnieuws.nl/nieuws/320572/de-peiling-wat-is-jouw-favoriete-bordspel",
+              "title": "De Peiling: wat is jouw favoriete bordspel?",
+              "publisher": "NH Nieuws (16 June 2023)",
+              "supports": "Calls Stratego a game played \"door jong en oud, net als monopoly en ganzenbord\" and \"een klassieker ... net als Monopoly en Rummikub.\""
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "catan",
+          "name": "Catan",
+          "localName": "Kolonisten van Catan (Catan)",
+          "why": "Catan, published in Dutch by 999 Games, was the top hobby game in the bol.com survey, and its publisher says one in five Dutch and Belgian households owns a copy.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://inct.nl/news/pdf/2332",
+              "title": "Onderzoek Bol.com: Bordspelen bestand tegen opkomst digitale games",
+              "publisher": "Bol.com press release via INCT (9 October 2013)",
+              "supports": "\"Monopoly, Kolonisten van Catan en Scrabble zijn nog steeds het meest populair.\""
+            },
+            {
+              "url": "https://www.maxvandaag.nl/?p=91506",
+              "title": "De verzonnen regels van Monopoly en andere weetjes over bordspellen",
+              "publisher": "MAX Vandaag (29 July 2021)",
+              "supports": "Citing 999 Games, \"1 op de 5 huishoudens in Nederland en België een versie van Kolonisten van Catan in de kast liggen\"; Catan and 30 Seconds \"behoren nog steeds tot de best verkochte spellen van het land.\""
+            },
+            {
+              "url": "https://nos.nl/l/2038313",
+              "title": "Xbox? Nee, bordspellen zijn booming",
+              "publisher": "NOS (29 May 2015)",
+              "supports": "999 Games director Michael Bruinsma names Kolonisten van Catan and 30 Seconds as modern games that sell well."
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "slug": "scrabble",
+          "name": "Scrabble",
+          "localName": "Scrabble",
+          "why": "Scrabble was the third of the three classics the bol.com survey found most popular.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://inct.nl/news/pdf/2332",
+              "title": "Onderzoek Bol.com: Bordspelen bestand tegen opkomst digitale games",
+              "publisher": "Bol.com press release via INCT (9 October 2013)",
+              "supports": "\"Monopoly, Kolonisten van Catan en Scrabble zijn nog steeds het meest populair.\""
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "slug": "rummikub",
+          "name": "Rummikub",
+          "localName": "Rummikub",
+          "why": "Rummikub was the Dutch Game of the Year in 1983, has had a national championship in Wijk aan Zee every year since 1986, and is called a classic alongside Monopoly.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://nl.wikipedia.org/wiki/Rummikub",
+              "title": "Rummikub",
+              "publisher": "Wikipedia (Dutch)",
+              "supports": "\"Het spel werd in Nederland in 1983 gekozen tot Spel van het jaar.\" \"Vanaf 1986 wordt in Wijk aan Zee jaarlijks om het Nederlandse Kampioenschap Rummikub gespeeld.\" \"In Nederland wordt het op de markt gebracht door Goliath.\""
+            },
+            {
+              "url": "https://www.nhnieuws.nl/nieuws/320572/de-peiling-wat-is-jouw-favoriete-bordspel",
+              "title": "De Peiling: wat is jouw favoriete bordspel?",
+              "publisher": "NH Nieuws (16 June 2023)",
+              "supports": "\"Het is een klassieker geworden, net als Monopoly en Rummikub.\""
+            },
+            {
+              "url": "https://www.dutchexpatshop.com/en/nieuws-blog/traditional-board-games",
+              "title": "Traditional Board Games from the Netherlands",
+              "publisher": "Dutch Expat Shop (retailer blog, undated)",
+              "supports": "Rummikub \"has been a favorite game in Dutch households for many years.\" Retailer claim, supporting only."
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "slug": "30-seconds",
+          "name": "30 Seconds",
+          "localName": "30 Seconds",
+          "why": "The party game 30 Seconds, published in Dutch by 999 Games, is repeatedly named with Catan as one of the country's best sellers.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.maxvandaag.nl/?p=91506",
+              "title": "De verzonnen regels van Monopoly en andere weetjes over bordspellen",
+              "publisher": "MAX Vandaag (29 July 2021)",
+              "supports": "Catan and 30 Seconds \"behoren nog steeds tot de best verkochte spellen van het land.\""
+            },
+            {
+              "url": "https://nos.nl/l/2038313",
+              "title": "Xbox? Nee, bordspellen zijn booming",
+              "publisher": "NOS (29 May 2015)",
+              "supports": "999 Games director Michael Bruinsma names Kolonisten van Catan and 30 Seconds as examples of modern games that sell well."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "iso2": "PE",
+      "slug": "peru",
+      "name": "Peru",
+      "numericId": "604",
+      "focus": [
+        -75,
+        -9.5
+      ],
+      "zoom": 2.8,
+      "summary": "Chess is Peru's game: an Ipsos study found it the favourite board game of young Peruvians, and Peruvian schoolchildren often top the medal table at world school championships. Checkers, ludo and dominoes are the household classics, and cards are played as rummy games such as golpeado. Monopoly leads the modern games, with two official Peru editions, while UNO, Jenga and Pokémon cards round out what young people play.",
+      "researchedOn": "2026-12-01",
+      "traditional": [
+        {
+          "rank": 1,
+          "slug": "chess",
+          "name": "Chess",
+          "localName": "Ajedrez",
+          "why": "An Ipsos Peru study found chess the most popular board game among young people, preferred by one in three, and Peru is a leading nation in world school chess.",
+          "confidence": "high",
+          "evidence": [
+            {
+              "url": "https://www.ipsos.com/es-pe/jaque-mate",
+              "title": "Jaque Mate",
+              "publisher": "Ipsos Perú",
+              "supports": "December 6, 2016, from the study Perfil del Adolescente y el Joven (September 2016): 65% of 12 to 20 year olds have a favourite board game; chess has the most fans, \"uno de cada tres jóvenes lo prefiere\"; the men's team reached \"el décimo lugar del mundo\" at the 2016 Olympiad."
+            },
+            {
+              "url": "https://andina.pe/agencia/noticia-ajedrez-como-peru-logro-convertirse-potencia-mundial-escolar-905887.aspx",
+              "title": "BBC Mundo: ¿Cómo Perú logró convertirse en potencia mundial de ajedrez escolar?",
+              "publisher": "Andina (from BBC Mundo)",
+              "supports": "August 16, 2022: at the 2022 World School Championship in Panama, \"Perú lideró con siete medallas, tres de ellas de oro, en las once categorías en disputa\"; many Peruvian schools teach chess as a regular subject."
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "checkers",
+          "name": "Checkers (Draughts)",
+          "localName": "Damas",
+          "why": "Checkers was in the top three favourite board games of young Peruvians in the Ipsos study, with chess and Monopoly.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.ipsos.com/es-pe/jaque-mate",
+              "title": "Jaque Mate",
+              "publisher": "Ipsos Perú",
+              "supports": "After chess, \"El Monopolio y las Damas completan el Top 3\" of favourite board games among 12 to 20 year olds."
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "slug": "ludo",
+          "name": "Ludo",
+          "localName": "Ludo",
+          "why": "Ludo is named among the board games young Peruvians mention in the Ipsos study.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://www.ipsos.com/es-pe/jaque-mate",
+              "title": "Jaque Mate",
+              "publisher": "Ipsos Perú",
+              "supports": "\"Se mencionan también los Naipes, Ludo, Jenga, Bingo, Dominó y Uno.\""
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "slug": "dominoes",
+          "name": "Dominoes",
+          "localName": "Dominó",
+          "why": "Dominoes is named among the board games young Peruvians mention in the Ipsos study.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://www.ipsos.com/es-pe/jaque-mate",
+              "title": "Jaque Mate",
+              "publisher": "Ipsos Perú",
+              "supports": "Lists Dominó among the other games mentioned, with Naipes, Ludo, Jenga, Bingo and Uno."
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "slug": "rummy",
+          "name": "Rummy (Golpeado)",
+          "localName": "Golpeado",
+          "why": "Golpeado, a basic rummy game, is described as one of the most popular card games in Peru, and cards (naipes) are among the games young Peruvians name.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://www.pagat.com/national/peru.html",
+              "title": "Card games in Peru",
+              "publisher": "Pagat (John McLeod)",
+              "supports": "\"One of the most popular games is Golpeado, a version of Basic Rummy for 2 or more players.\" Also notes the contract rummy game Telefunken, and that rocambor survives in Bolivia and Peru."
+            },
+            {
+              "url": "https://www.ipsos.com/es-pe/jaque-mate",
+              "title": "Jaque Mate",
+              "publisher": "Ipsos Perú",
+              "supports": "Naipes (cards) are listed first among the other games young people mention, without naming a card game."
+            }
+          ]
+        }
+      ],
+      "modern": [
+        {
+          "rank": 1,
+          "slug": "monopoly",
+          "name": "Monopoly",
+          "localName": "Monopolio",
+          "why": "Monopoly is in the top three favourite board games of young Peruvians, and its Peru edition drew more than 200,000 votes to choose the board's places.",
+          "confidence": "high",
+          "evidence": [
+            {
+              "url": "https://www.ipsos.com/es-pe/jaque-mate",
+              "title": "Jaque Mate",
+              "publisher": "Ipsos Perú",
+              "supports": "\"El Monopolio y las Damas completan el Top 3\" of favourite board games among 12 to 20 year olds, after chess."
+            },
+            {
+              "url": "https://rpp.pe/economia/negocios/lanzan-oficialmente-el-juego-monopoly-edicion-peru-noticia-298154",
+              "title": "Lanzan oficialmente el juego Monopoly edición Perú",
+              "publisher": "RPP",
+              "supports": "September 2010: Hasbro Peru reports the online vote for the Peru edition's places, \"superando más de 200 000 votos\"."
+            },
+            {
+              "url": "https://www.peru-retail.com/sepa-cuales-juguetes-demandados-para-navidad/",
+              "title": "Sepa cuáles son los juguetes más demandados para Navidad",
+              "publisher": "Perú Retail",
+              "supports": "December 15, 2016: among classic toys, from the online store Linio's list, \"el regalo que ocupa el primer lugar es el tradicional Monopolio\"."
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "jenga",
+          "name": "Jenga",
+          "localName": "Jenga",
+          "why": "Jenga is named among the games young Peruvians mention in the Ipsos study.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://www.ipsos.com/es-pe/jaque-mate",
+              "title": "Jaque Mate",
+              "publisher": "Ipsos Perú",
+              "supports": "\"Se mencionan también los Naipes, Ludo, Jenga, Bingo, Dominó y Uno.\""
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "slug": "uno",
+          "name": "UNO",
+          "localName": "UNO",
+          "why": "UNO is named among the games young Peruvians mention in the Ipsos study.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://www.ipsos.com/es-pe/jaque-mate",
+              "title": "Jaque Mate",
+              "publisher": "Ipsos Perú",
+              "supports": "Lists Uno among the other games mentioned by 12 to 20 year olds."
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "slug": "pokemon-tcg",
+          "name": "Pokémon Trading Card Game",
+          "localName": "Cartas Pokémon (JCC Pokémon)",
+          "why": "Lima hosts official Pokémon championships with a card game division, held in 2026 and scheduled again for April 2027.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://caretas.pe/entretenimiento/lima-volvera-al-mapa-competitivo-de-pokemon-con-torneo-internacional-en-2027/",
+              "title": "Lima volverá al mapa competitivo de Pokémon con torneo internacional en 2027",
+              "publisher": "Caretas",
+              "supports": "July 16, 2026: \"En mayo de 2026, Lima fue sede del Campeonato Especial Pokémon 2026\"; the Lima Pokémon Special Event 2027, on April 24 and 25, 2027, includes Pokémon TCG."
             }
           ]
         }
@@ -7092,6 +8132,303 @@
       ]
     },
     {
+      "iso2": "SA",
+      "slug": "saudi-arabia",
+      "name": "Saudi Arabia",
+      "numericId": "682",
+      "focus": [
+        45,
+        24
+      ],
+      "zoom": 2.6,
+      "summary": "Saudi game life gathers in the majlis, the istiraha rest house and the family living room, and its undisputed card game is baloot, which drew more than 140,000 registrations for a single national championship in 2018. Carrom, dominoes and the card-driven race game Jackaroo are the boards most often found at home, while chess has its own federation, founded in 2017. Modern box games are led by Monopoly and UNO, now joined by Saudi-made titles such as Saudi Deal and a growing scene of board game cafes in Jeddah and Riyadh.",
+      "researchedOn": "2026-12-01",
+      "traditional": [
+        {
+          "rank": 1,
+          "slug": "baloot",
+          "name": "Baloot",
+          "localName": "بلوت (Baloot)",
+          "why": "Baloot is Saudi Arabia's national card game, played everywhere from majlis gatherings to weddings, with national championships drawing tens of thousands of players.",
+          "confidence": "high",
+          "evidence": [
+            {
+              "url": "https://www.arabnews.com/saudi-arabia/nearly-2500-compete-in-saudi-arabias-second-baloot-championship-1395036",
+              "title": "Nearly 2,500 compete in Saudi Arabia's second Baloot championship",
+              "publisher": "Arab News (Hussam Al-Mayman, 28 October 2018)",
+              "supports": "\"The 12-day tournament has had 2,480 participants\", selected by lottery from \"more than 140,000 registered\", \"all united by their love for the popular Saudi card game.\""
+            },
+            {
+              "url": "https://www.arabnews.com/saudi-arabia/outsmart-outplay-3rd-baloot-championship-begins-in-saudi-arabia-1627426",
+              "title": "Outsmart, outplay: 3rd Baloot Championship begins in Saudi Arabia",
+              "publisher": "Arab News (14 February 2020)",
+              "supports": "\"For decades, Baloot has been one of the most popular games in the Gulf, and Saudi Arabia in particular.\" The third championship had \"over 18,000 players participating\", with \"40 female groups\" taking part for the first time and a SR2 million prize."
+            },
+            {
+              "url": "https://www.arabnews.com/node/1249291",
+              "title": "Why Baloot is so popular with Saudis",
+              "publisher": "Arab News (Ruba Obaid, 19 February 2018)",
+              "supports": "A Jeddah player says \"Baloot is very popular. People play it everywhere, during friendly meetings, family gatherings, and weddings too.\" The game is said to have entered the Kingdom more than 100 years ago."
+            },
+            {
+              "url": "https://www.arabnews.com/node/1632191",
+              "title": "Traditional Saudi game jumps to the digital world",
+              "publisher": "Arab News (Fahad Al-Zahrani, 23 February 2020)",
+              "supports": "The baloot apps Kammelna and Baloot VIP are each \"reaching over 1 million downloads\", and Apple's App Store \"boasts over 30 Baloot apps.\""
+            },
+            {
+              "url": "https://pagat.com/national/saudi_arabia.html",
+              "title": "Card games in Saudi Arabia",
+              "publisher": "Pagat.com (John McLeod)",
+              "supports": "\"The most popular game is Baloot\", a close relative of the French game Belote played with a 32 card pack."
+            },
+            {
+              "url": "https://www.al-madina.com/article/305816/البلوت-لعبة-الابعاد-الحادة",
+              "title": "\"البلوت\" .. لعبة الابعاد الحادة",
+              "publisher": "Al-Madina (17 May 2014)",
+              "supports": "Says baloot \"تصدرت قائمة الألعاب الذهنية من دون منافس\" (topped the list of mind games without rival) and quotes an author calling it \"والأكثر شعبية في الوسط السعودي والخليجي\" (the most popular in Saudi and Gulf circles)."
+            },
+            {
+              "url": "https://sabq.org/article/3ckVGr6",
+              "title": "\"البلوت\".. تعرَّف على تاريخ اللعبة الأكثر شعبية بالمجالس السعودية",
+              "publisher": "Sabq",
+              "supports": "Headline calls baloot \"اللعبة الأكثر شعبية بالمجالس السعودية\" (the most popular game in Saudi majlis gatherings). The page blocked automated reading, so only the headline was checked."
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "carrom",
+          "name": "Carrom",
+          "localName": "كيرم (Kairam)",
+          "why": "Carrom is a fixture of Saudi homes across generations, named among the country's best selling games and sold out nationwide during the 2020 lockdowns.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://saudigazette.com.sa/article/512312",
+              "title": "Reviving memories: Indigenous games help bring families together",
+              "publisher": "Saudi Gazette (Shahd Alhamdan, 8 July 2017)",
+              "supports": "\"Traditional games such as the Carrom, a board game of Indian origin, Monopoly, a board game that originated in the United States, and UNO, an American card game, came back to the Saudi market and have become the best selling games in the country.\""
+            },
+            {
+              "url": "https://www.arabnews.com/saudi-arabia/carroms-coronavirus-comeback-saudis-are-turning-to-a-traditional-indian-board-game-to-escape-boredom-1655601",
+              "title": "Carrom's coronavirus comeback? Saudis are turning to a traditional Indian board game to escape boredom",
+              "publisher": "Arab News (Aseel Bashraheel and Ruba Obaid, 9 April 2020)",
+              "supports": "Carrom \"quickly sold out across the Kingdom\"; \"Demand for carrom boards has rocketed\", and \"Prices of carrom boards tripled afterwards, going up to SR300-400.\" It is popular \"especially in the coastal areas of Saudi Arabia.\""
+            },
+            {
+              "url": "https://www.arabnews.pk/saudi-arabia/saudis-are-ditching-screens-for-face-to-face-fun-2597725",
+              "title": "Saudis are ditching screens for face-to-face fun",
+              "publisher": "Arab News (Waad Hussain, 19 April 2025)",
+              "supports": "A Saudi player says \"Every Saudi home probably has either a Jackaroo or a Carrom board, especially after the (pandemic) era.\""
+            },
+            {
+              "url": "https://saudipedia.com/en/list-of-ramadan-games-in-saudi-arabia",
+              "title": "List of Ramadan Games in Saudi Arabia",
+              "publisher": "Saudipedia",
+              "supports": "Calls carrom \"A widely popular traditional game with roots in India.\""
+            },
+            {
+              "url": "https://www.arabnews.pk/saudi-arabia/the-spirit-of-ramadans-traditional-games-2594285",
+              "title": "The spirit of Ramadan's traditional games",
+              "publisher": "Arab News (Wasan Almakhlafi, 20 March 2025)",
+              "supports": "\"Another favorite was carrom, a game of precision and strategy played on a wooden board\"; the Ministry of Culture's Ramadan events feature \"traditional games such as carrom, dominos and farfirah.\""
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "slug": "jackaroo",
+          "name": "Jackaroo",
+          "localName": "جاكارو (Jakaroo)",
+          "why": "Jackaroo, a team race game moved by playing cards on a wooden board, has become a household and majlis staple that recent Saudi coverage calls a social phenomenon.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.arabnews.pk/saudi-arabia/saudis-are-ditching-screens-for-face-to-face-fun-2597725",
+              "title": "Saudis are ditching screens for face-to-face fun",
+              "publisher": "Arab News (Waad Hussain, 19 April 2025)",
+              "supports": "Names \"games like Jackaroo, Sequence and locally designed options such as Saudi Deal\" as common in Saudi homes; a player says \"Every Saudi home probably has either a Jackaroo or a Carrom board\" and that \"my grandpa has a Jackaroo board in his majlis\"; another says \"with Jackaroo you see the elders team up with the young ones.\""
+            },
+            {
+              "url": "https://www.okaz.com.sa/ampArticle/2247129",
+              "title": "«جاكارو».. معركة بين العقل والحظ على طاولة واحدة",
+              "publisher": "Okaz (Jeddah, 5 May 2026)",
+              "supports": "\"لم تعد (جاكارو) مجرد لعبة عابرة، بل أصبحت ظاهرة اجتماعية\" (Jackaroo is no longer a passing game but has become a social phenomenon), established \"من الجلسات العائلية الهادئة إلى اللقاءات الشبابية الصاخبة\" (from quiet family sittings to lively youth gatherings)."
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "slug": "dominoes",
+          "name": "Dominoes",
+          "localName": "دومينو (Domino)",
+          "why": "Dominoes is a long-standing Saudi pastime, named with baloot and carrom among the games of Ramadan nights and revived at Ministry of Culture events.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.arabnews.pk/saudi-arabia/the-spirit-of-ramadans-traditional-games-2594285",
+              "title": "The spirit of Ramadan's traditional games",
+              "publisher": "Arab News (Wasan Almakhlafi, 20 March 2025)",
+              "supports": "\"Games such as dominos and baloot, a trick-taking card game, were also popular pastimes\"; the Ministry of Culture revives carrom, dominos and farfirah at Ramadan events."
+            },
+            {
+              "url": "https://saudipedia.com/en/list-of-ramadan-games-in-saudi-arabia",
+              "title": "List of Ramadan Games in Saudi Arabia",
+              "publisher": "Saudipedia",
+              "supports": "Calls dominoes \"A popular intellectual game consisting of twenty-eight ivory-colored rectangular pieces.\""
+            },
+            {
+              "url": "https://www.arabnews.pk/saudi-arabia/saudis-are-ditching-screens-for-face-to-face-fun-2597725",
+              "title": "Saudis are ditching screens for face-to-face fun",
+              "publisher": "Arab News (Waad Hussain, 19 April 2025)",
+              "supports": "A photo caption shows \"Casual dominos outdoors\" in a feature on Saudi game nights."
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "slug": "chess",
+          "name": "Chess",
+          "localName": "شطرنج (Shatranj)",
+          "why": "Chess has the most organized structure of any Saudi board game, with local tournaments since the 1970s, a federation founded in 2017 and several thousand FIDE-registered players.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://saudipedia.com/الشطرنج-في-السعودية",
+              "title": "الشطرنج في السعودية (Chess in Saudi Arabia)",
+              "publisher": "Saudipedia",
+              "supports": "\"بدأت أولى بطولات الشطرنج المحلية في السبعينات الميلادية\" (the first local chess tournaments began in the 1970s); \"ثم تأسس الاتحاد السعودي للشطرنج عام 1438هـ/ 2017م\" (the Saudi Chess Federation was founded in 2017); its first Kingdom Championship in 2018 had \"أكثر من 300 لاعب ولاعبة\" (more than 300 players) and its digital club reached \"600 لاعب ولاعبة\" (600 players)."
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Geography_of_chess",
+              "title": "Geography of chess",
+              "publisher": "Wikipedia (federation table citing the FIDE ratings database)",
+              "supports": "Lists Saudi Arabia (Saudi Chess Association) with 0 grandmasters and 3,516 players in the FIDE database, as of January 2024."
+            },
+            {
+              "url": "https://arabnews.com/node/2570855/entertainment",
+              "title": "Review: Game Night in Riyadh",
+              "publisher": "Arab News (10 September 2024)",
+              "supports": "A Riyadh game venue runs \"a Learn Chess program for those interested in mastering the classic strategy game\" alongside its Learn Baloot program."
+            }
+          ]
+        }
+      ],
+      "modern": [
+        {
+          "rank": 1,
+          "slug": "monopoly",
+          "name": "Monopoly",
+          "localName": "مونوبولي (Monopoly)",
+          "why": "Monopoly is the classic Saudi family board game, reported among the best selling games in the country and now sold in an official Riyadh edition.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://saudigazette.com.sa/article/512312",
+              "title": "Reviving memories: Indigenous games help bring families together",
+              "publisher": "Saudi Gazette (Shahd Alhamdan, 8 July 2017)",
+              "supports": "Names Carrom, Monopoly and UNO as games that \"came back to the Saudi market and have become the best selling games in the country\"; a Jeddah nurse says she plays Monopoly and UNO."
+            },
+            {
+              "url": "https://www.arabnews.pk/node/2606099/saudi-arabia",
+              "title": "Roll the dice: Monopoly Riyadh set to hit shelves this September",
+              "publisher": "Arab News (Nada Alturki, 27 June 2025)",
+              "supports": "An official Monopoly Riyadh edition featuring KAFD, Diriyah's Al-Bujairi Terrace and Olaya Street was unveiled, \"which will be on sale in September\" 2025."
+            },
+            {
+              "url": "https://www.arabnews.pk/saudi-arabia/saudis-are-ditching-screens-for-face-to-face-fun-2597725",
+              "title": "Saudis are ditching screens for face-to-face fun",
+              "publisher": "Arab News (Waad Hussain, 19 April 2025)",
+              "supports": "A Saudi player recalls \"Back when Monopoly was the trend, kids wouldn't play with elderly.\""
+            },
+            {
+              "url": "https://www.arabnews.com/saudi-arabia/saudi-store-leads-fightback-as-board-games-throw-down-the-gauntlet-to-online-rivals-1248141",
+              "title": "Saudi store leads fightback as board games throw down the gauntlet to online rivals",
+              "publisher": "Arab News (Nada Hameed, 17 February 2018)",
+              "supports": "Opens with \"Chess, Monopoly, Baloot, Snakes and Ladders\" as the familiar Saudi pastimes."
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "uno",
+          "name": "UNO",
+          "localName": "أونو (Uno)",
+          "why": "UNO is named with Monopoly and carrom as one of the best selling games in Saudi Arabia and a family gathering favorite.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://saudigazette.com.sa/article/512312",
+              "title": "Reviving memories: Indigenous games help bring families together",
+              "publisher": "Saudi Gazette (Shahd Alhamdan, 8 July 2017)",
+              "supports": "Lists \"UNO, an American card game\" among \"the best selling games in the country\"; one player says \"I play several games but not always such as, Carrom, Uno, and Komkom because they help in gathering people.\""
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "slug": "saudi-deal",
+          "name": "Saudi Deal",
+          "localName": "سعودي ديل (Saudi Deal)",
+          "why": "Saudi Deal, a Saudi-themed property dealing card game, is the best known locally designed game, reported as fast growing in 2017 and still a home staple in 2025.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://saudigazette.com.sa/article/512312",
+              "title": "Reviving memories: Indigenous games help bring families together",
+              "publisher": "Saudi Gazette (Shahd Alhamdan, 8 July 2017)",
+              "supports": "\"Darahem and Saudi Deal are games that are rapidly gaining in popularity\", available through retailers including Jarir Bookstores."
+            },
+            {
+              "url": "https://www.arabnews.pk/saudi-arabia/saudis-are-ditching-screens-for-face-to-face-fun-2597725",
+              "title": "Saudis are ditching screens for face-to-face fun",
+              "publisher": "Arab News (Waad Hussain, 19 April 2025)",
+              "supports": "Names \"locally designed options such as Saudi Deal\" alongside Jackaroo and Sequence as common in Saudi homes."
+            },
+            {
+              "url": "https://www.elwatannews.com/news/details/898282",
+              "title": "بالفيديو والصور| بنك الحظ وكونكت فور وكلودو.. من الاستيراد للصناعة المصرية الكاملة",
+              "publisher": "El Watan, Egypt (4 January 2016)",
+              "supports": "An Egyptian card factory says it prints \"سعودي ديل\" (Saudi Deal) alongside Monopoly Deal and UNO, a sign of demand for the game across the region. (Source already cited in the Egypt file.)"
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "slug": "sequence",
+          "name": "Sequence",
+          "localName": "سيكوينس (Sequence)",
+          "why": "Sequence is named with Jackaroo and Saudi Deal among the games now common in Saudi homes.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://www.arabnews.pk/saudi-arabia/saudis-are-ditching-screens-for-face-to-face-fun-2597725",
+              "title": "Saudis are ditching screens for face-to-face fun",
+              "publisher": "Arab News (Waad Hussain, 19 April 2025)",
+              "supports": "Lists \"games like Jackaroo, Sequence and locally designed options such as Saudi Deal\" as part of the face-to-face game revival in Saudi homes."
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "slug": "dixit",
+          "name": "Dixit",
+          "localName": "Dixit",
+          "why": "Dixit was reported as a top seller at Challenge Round, Jeddah's pioneering board game store, as hobby games took root in the Kingdom.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://www.arabnews.com/saudi-arabia/saudi-store-leads-fightback-as-board-games-throw-down-the-gauntlet-to-online-rivals-1248141",
+              "title": "Saudi store leads fightback as board games throw down the gauntlet to online rivals",
+              "publisher": "Arab News (Nada Hameed, 17 February 2018)",
+              "supports": "\"Dixit, Games Magazine's best new game of 2010, is one of the store's top sellers\" at a Jeddah store offering \"more than 200 board games.\""
+            }
+          ]
+        }
+      ]
+    },
+    {
       "iso2": "SD",
       "slug": "sudan",
       "name": "Sudan",
@@ -8032,6 +9369,255 @@
       ]
     },
     {
+      "iso2": "UA",
+      "slug": "ukraine",
+      "name": "Ukraine",
+      "numericId": "804",
+      "focus": [
+        31,
+        49
+      ],
+      "zoom": 3.4,
+      "summary": "Ukraine has a deep mind sports tradition: chess has its own national Chess Day voted by parliament, and Ukrainian players have won world titles in draughts. Around the home table, Durak is the card game nearly everyone knows, with Preferans and Tysiacha for more serious players. Ukraine has its own board game publishers, led by brands like TAKA MAKA and Feelindigo, while Monopoly, UNO, and the social deduction game Mafia are the modern games Ukrainians name and buy most.",
+      "researchedOn": "2026-12-01",
+      "traditional": [
+        {
+          "rank": 1,
+          "slug": "durak",
+          "name": "Durak",
+          "localName": "Дурень (Durak)",
+          "why": "Durak is the everyday card game of the former Soviet countries and is played in Ukraine in many variations.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.pagat.com/national/ukraine.html",
+              "title": "Card games in Ukraine",
+              "publisher": "Pagat.com (John McLeod, based on information from Vladlen Zeniukov)",
+              "supports": "Lists \"Durak ( The Fool ) - played in many variations\" first among \"Some less serious games played in Ukraine\"."
+            },
+            {
+              "url": "https://uk.wikipedia.org/wiki/Дурень_(гра)",
+              "title": "Дурень (гра)",
+              "publisher": "Wikipedia (Ukrainian)",
+              "supports": "Describes Durak as a popular strategic card game (\"популярна стратегічна картярська гра\") for two to six players, \"поширена на території колишнього СРСР\" (widespread across the former USSR)."
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Durak",
+              "title": "Durak",
+              "publisher": "Wikipedia",
+              "supports": "Durak became \"the most popular Soviet card game\" by the mid-20th century and is \"popular in many post-Soviet states.\""
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "chess",
+          "name": "Chess",
+          "localName": "Шахи",
+          "why": "Chess has state recognition in Ukraine through a national Chess Day voted by parliament, a national federation, and a long tradition of organized play.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://uk.wikipedia.org/wiki/Шахи_в_Україні",
+              "title": "Шахи в Україні",
+              "publisher": "Wikipedia (Ukrainian)",
+              "supports": "\"У 1960-х в УРСР було близько 800 000 організованих шахістів\"; on 1 November 2011 the Verkhovna Rada adopted the resolution \"Про проголошення Дня шахів в Україні\" with 277 votes, marking Chess Day on 20 July."
+            },
+            {
+              "url": "https://www.kmu.gov.ua/news/249205423",
+              "title": "У Києві відзначили Міжнародний День шахів та День шахів в Україні",
+              "publisher": "Government Portal of Ukraine (21 July 2016)",
+              "supports": "\"А у 2011 р. Постановою Верховної Ради України 20 липня було проголошено Днем шахів в Україні.\""
+            },
+            {
+              "url": "https://dev.ua/news/nastolky-1667565453",
+              "title": "Айтішники грають у настолки. 20 класних настільних ігор",
+              "publisher": "dev.ua (5 November 2022)",
+              "supports": "\"Всім відомі шахи, нарди, «Мафія» чи «Монополія».\""
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "slug": "checkers",
+          "name": "Draughts",
+          "localName": "Шашки",
+          "why": "Both Russian (64-square) and international (100-square) draughts are widespread in Ukraine, with national championships and several Ukrainian world champions.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://uk.wikipedia.org/wiki/Шашки",
+              "title": "Шашки",
+              "publisher": "Wikipedia (Ukrainian)",
+              "supports": "\"В Україні поширені російські і міжнародні (стоклітинкові) шашки.\" Names Ukrainian world champions including Olga Levina, Darya Tkachenko and Viktoriya Motrichko (2023 and 2025, international draughts) and Olga Reinish (Russian draughts)."
+            },
+            {
+              "url": "https://mms.gov.ua/storage/app/sites/16/Sport/Programy_navchalni/2025/programma-dlia-diuss-z-sasok-2009.pdf",
+              "title": "Шашки-64 і шашки-100. Навчальна програма для дитячо-юнацьких спортивних шкіл",
+              "publisher": "Federation of Draughts of Ukraine, hosted by the Ministry of Youth and Sports of Ukraine",
+              "supports": "The national training curriculum for draughts (both 64 and 100 square) in children's and youth sports schools, approved by the Federation of Draughts of Ukraine, showing draughts is taught as an organized sport for young players."
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "slug": "backgammon",
+          "name": "Backgammon",
+          "localName": "Нарди",
+          "why": "Nardy is named with chess as a game every Ukrainian knows, and with dominoes and chess as the example of the classic games Ukrainian players prefer.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://dev.ua/news/nastolky-1667565453",
+              "title": "Айтішники грають у настолки. 20 класних настільних ігор",
+              "publisher": "dev.ua (5 November 2022)",
+              "supports": "\"Всім відомі шахи, нарди, «Мафія» чи «Монополія».\""
+            },
+            {
+              "url": "https://sapiens.com.ua/publications/socpol-research/191/Zvit-IS_Zelena-Hvylya_eko-igry.pdf",
+              "title": "Оцінка потреб у використанні екологічних ігор (report)",
+              "publisher": "Info Sapiens for the Zelena Khvylia ecological club (24.09.2021; online survey, n=205, ages 18 to 45, cities of 100,000+, people who play board games)",
+              "supports": "58% prefer \"Класичні настільні ігри (наприкла: Доміно, Шахмати, Нарди)\". The figure covers the whole category, not backgammon alone."
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "slug": "preferans",
+          "name": "Preferans",
+          "localName": "Преферанс",
+          "why": "Preferans is listed first among the most popular strategic card games in Ukraine.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://www.pagat.com/national/ukraine.html",
+              "title": "Card games in Ukraine",
+              "publisher": "Pagat.com (John McLeod)",
+              "supports": "\"The most popular strategic card games in Ukraine are:\" Preference (\"similar to the game played in Russia\"), Deberz, King, Terz and Tysiacha."
+            },
+            {
+              "url": "https://uk.wikipedia.org/wiki/Преферанс",
+              "title": "Преферанс",
+              "publisher": "Wikipedia (Ukrainian)",
+              "supports": "Preferans \"Набула популярності у Східній Європі у середині 19 століття.\""
+            }
+          ]
+        }
+      ],
+      "modern": [
+        {
+          "rank": 1,
+          "slug": "monopoly",
+          "name": "Monopoly",
+          "localName": "Монополія",
+          "why": "A 2024 toy industry study names Monopoly first among the board games Ukrainians buy most for young children, and economic games like Monopoly were the most preferred type in a 2021 player survey.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://forbes.ua/news/nastolki-i-pazli-lideri-prodazhiv-sered-igrashok-epitsentr-u-triytsi-prodavtsiv-doslidzhennya-ukrainskoi-asotsiatsii-industrii-igrashok-16122024-25601",
+              "title": "Настолки і пазли: лідери продажів серед іграшок",
+              "publisher": "Forbes Ukraine (16.12.2024), on a Ukrainian Association of the Toy Industry study with Gradus Research (805 interviews, 15 cities)",
+              "supports": "\"Українці найчастіше купують дітям до девʼяти років грашки категорії настільні ігри (Monopoly, UNO, Vladi Toys)\"."
+            },
+            {
+              "url": "https://sapiens.com.ua/publications/socpol-research/191/Zvit-IS_Zelena-Hvylya_eko-igry.pdf",
+              "title": "Оцінка потреб у використанні екологічних ігор (report)",
+              "publisher": "Info Sapiens (24.09.2021; online, n=205, ages 18 to 45)",
+              "supports": "61% prefer \"Економічні настільні ігри (наприклад: «Монополія», «Великий бізнес», «Супер фермер»)\", the most chosen type."
+            },
+            {
+              "url": "https://dev.ua/news/nastolky-1667565453",
+              "title": "Айтішники грають у настолки. 20 класних настільних ігор",
+              "publisher": "dev.ua (5 November 2022)",
+              "supports": "\"Всім відомі шахи, нарди, «Мафія» чи «Монополія».\""
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "mafia",
+          "name": "Mafia",
+          "localName": "Мафія",
+          "why": "Mafia is a game every Ukrainian is said to know, with dedicated clubs in Kyiv, Odesa and other cities and Ukrainian organizations running tournaments.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://uk.wikipedia.org/wiki/Мафія_(гра)",
+              "title": "Мафія (гра)",
+              "publisher": "Wikipedia (Ukrainian)",
+              "supports": "Specialised venues for the game appeared in the late 1990s in large cities of Russia, Ukraine and other countries, and \"маф-клуби\" spread to Kyiv and Odesa; the first Mafia master (2013) came from MafClub Kyiv; the international federation FIGM had \"понад 15 тисяч гравців та 275 маф-клубів\" by 2022; and in the 2020s \"нові українські спортивні організації з «Мафії»\" appeared."
+            },
+            {
+              "url": "https://dev.ua/news/nastolky-1667565453",
+              "title": "Айтішники грають у настолки. 20 класних настільних ігор",
+              "publisher": "dev.ua (5 November 2022)",
+              "supports": "\"Всім відомі шахи, нарди, «Мафія» чи «Монополія».\""
+            },
+            {
+              "url": "https://sapiens.com.ua/publications/socpol-research/191/Zvit-IS_Zelena-Hvylya_eko-igry.pdf",
+              "title": "Оцінка потреб у використанні екологічних ігор (report)",
+              "publisher": "Info Sapiens (24.09.2021; online, n=205, ages 18 to 45)",
+              "supports": "33% prefer \"Психологічні настільні ігри (наприклад: «Мафія»)\"."
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "slug": "uno",
+          "name": "UNO",
+          "localName": "Уно (UNO)",
+          "why": "UNO is named with Monopoly as a board game Ukrainians buy most for young children, and as an example of the card games nearly half of surveyed players prefer.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://forbes.ua/news/nastolki-i-pazli-lideri-prodazhiv-sered-igrashok-epitsentr-u-triytsi-prodavtsiv-doslidzhennya-ukrainskoi-asotsiatsii-industrii-igrashok-16122024-25601",
+              "title": "Настолки і пазли: лідери продажів серед іграшок",
+              "publisher": "Forbes Ukraine (16.12.2024), on a Ukrainian Association of the Toy Industry study with Gradus Research",
+              "supports": "\"Українці найчастіше купують дітям до девʼяти років грашки категорії настільні ігри (Monopoly, UNO, Vladi Toys)\"."
+            },
+            {
+              "url": "https://sapiens.com.ua/publications/socpol-research/191/Zvit-IS_Zelena-Hvylya_eko-igry.pdf",
+              "title": "Оцінка потреб у використанні екологічних ігор (report)",
+              "publisher": "Info Sapiens (24.09.2021; online, n=205, ages 18 to 45)",
+              "supports": "48% prefer \"Карткові настільні ігри (наприклад, «Покер», «Уно», «Манчкін»)\"."
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "slug": "dixit",
+          "name": "Dixit",
+          "localName": "Діксіт",
+          "why": "A Ukrainian academic review of the national board game market singles out Dixit as the modern game in demand with the general public.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://science.lpnu.ua/sites/default/files/journal-paper/2022/dec/29537/220972maket-248-256.pdf",
+              "title": "Ринок настільних ігор України: сучасний стан та перспективи розвитку",
+              "publisher": "O. P. Karpii, Lviv Polytechnic National University, Management and Entrepreneurship in Ukraine, No. 2 (8), 2022",
+              "supports": "After Monopoly, \"сучаснішою настільною грою, яка користується попитом у широкого загалу, є “Діксіт” (Dixit)\"."
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "slug": "catan",
+          "name": "Catan",
+          "localName": "Колонізатори (Catan)",
+          "why": "The same Ukrainian market review names Catan first among the leading family games played by children and adults.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://science.lpnu.ua/sites/default/files/journal-paper/2022/dec/29537/220972maket-248-256.pdf",
+              "title": "Ринок настільних ігор України: сучасний стан та перспективи розвитку",
+              "publisher": "O. P. Karpii, Lviv Polytechnic National University, 2022",
+              "supports": "\"Лідери серед сімейних ігор, в які грають діти й дорослі: “Колонізатори” (The Settlers of Catan), “Каркассон” (Carcassonne) та “Манчкіна” (Munchkin)\"."
+            }
+          ]
+        }
+      ]
+    },
+    {
       "iso2": "US",
       "slug": "united-states",
       "name": "United States",
@@ -8852,6 +10438,10 @@
       "href": "/articles/how-to-play-backgammon/",
       "linkLabel": "How to play backgammon"
     },
+    "baloot": {
+      "slug": "baloot",
+      "name": "Baloot"
+    },
     "bang": {
       "slug": "bang",
       "name": "Bang!",
@@ -8890,7 +10480,7 @@
     },
     "big-two": {
       "slug": "big-two",
-      "name": "Pusoy Dos",
+      "name": "Big Two",
       "href": "/articles/how-to-play-big-two/",
       "linkLabel": "How to play Pusoy Dos"
     },
@@ -8926,7 +10516,7 @@
     },
     "buraco": {
       "slug": "buraco",
-      "name": "Buraco",
+      "name": "Burako",
       "href": "/articles/how-to-play-buraco/",
       "linkLabel": "How to play Buraco"
     },
@@ -8960,6 +10550,10 @@
       "href": "/academy/carcassonne/how-to-play-carcassonne/",
       "linkLabel": "Start the Carcassonne course"
     },
+    "carrera-de-mente": {
+      "slug": "carrera-de-mente",
+      "name": "Carrera de Mente"
+    },
     "carrom": {
       "slug": "carrom",
       "name": "Carrom",
@@ -8983,6 +10577,10 @@
       "name": "Chess",
       "href": "/academy/chess/how-to-set-up-a-chess-board/",
       "linkLabel": "Start the chess course"
+    },
+    "chinchon": {
+      "slug": "chinchon",
+      "name": "Chinchón"
     },
     "clue": {
       "slug": "clue",
@@ -9092,6 +10690,14 @@
       "href": "/articles/how-to-play-durak/",
       "linkLabel": "How to play Durak"
     },
+    "escoba": {
+      "slug": "escoba",
+      "name": "Escoba de 15"
+    },
+    "estanciero": {
+      "slug": "estanciero",
+      "name": "Estanciero"
+    },
     "estimation": {
       "slug": "estimation",
       "name": "Estimation",
@@ -9188,6 +10794,10 @@
       "href": "/articles/how-to-play-imaginarium/",
       "linkLabel": "How to play Imaginarium"
     },
+    "jackaroo": {
+      "slug": "jackaroo",
+      "name": "Jackaroo"
+    },
     "janggi": {
       "slug": "janggi",
       "name": "Janggi",
@@ -9205,6 +10815,10 @@
       "name": "Kadi",
       "href": "/articles/how-to-play-kadi/",
       "linkLabel": "How to play Kadi"
+    },
+    "klaverjassen": {
+      "slug": "klaverjassen",
+      "name": "Klaverjassen"
     },
     "kumiliki": {
       "slug": "kumiliki",
@@ -9350,6 +10964,10 @@
       "href": "/articles/how-to-play-poker/",
       "linkLabel": "How to play Poker"
     },
+    "preferans": {
+      "slug": "preferans",
+      "name": "Preferans"
+    },
     "president": {
       "slug": "president",
       "name": "Slave",
@@ -9358,7 +10976,7 @@
     },
     "risk": {
       "slug": "risk",
-      "name": "War",
+      "name": "TEG",
       "href": "/articles/risk-rules/",
       "linkLabel": "How to play Risk"
     },
@@ -9374,11 +10992,19 @@
       "href": "/articles/how-to-play-rummy/",
       "linkLabel": "How to play Rummy"
     },
+    "saidina": {
+      "slug": "saidina",
+      "name": "Saidina"
+    },
     "sanguosha": {
       "slug": "sanguosha",
       "name": "Sanguosha",
       "href": "/articles/how-to-play-sanguosha/",
       "linkLabel": "How to play Sanguosha"
+    },
+    "saudi-deal": {
+      "slug": "saudi-deal",
+      "name": "Saudi Deal"
     },
     "scarabeo": {
       "slug": "scarabeo",

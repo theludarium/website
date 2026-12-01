@@ -95,7 +95,7 @@ Yes. The box says one or more players. Play the same way and try to build a tall
 
 ## Where the world plays it
 
-Jenga ranks among the most-played games on The Game Atlas in [Colombia](/world/colombia/), [Iran](/world/iran/), [Nigeria](/world/nigeria/), [Pakistan](/world/pakistan/), [Russia](/world/russia/), and [Turkey](/world/turkey/). See how it compares with every other game on [The Game Atlas](/world/).
+Jenga ranks among the most-played games on The Game Atlas in [Colombia](/world/colombia/), [Iran](/world/iran/), [Nigeria](/world/nigeria/), [Pakistan](/world/pakistan/), [Russia](/world/russia/), and [Turkey](/world/turkey/). The Atlas also ranks it in [Peru](/world/peru/). See how it compares with every other game on [The Game Atlas](/world/).
 
 ## Sources
 

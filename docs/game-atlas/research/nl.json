@@ -1,0 +1,263 @@
+{
+  "iso2": "NL",
+  "country": "Netherlands",
+  "researchedOn": "2026-12-01",
+  "summary": "The Netherlands plays at the café table and the kitchen table. Klaverjassen is the Dutch national card game, bridge and chess have large federations, and the Dutch play draughts on the big 100-square board and have produced many world champions. At home, Mens erger je niet and Monopoly sit next to Catan, Scrabble, Rummikub and the party game 30 Seconds, and the Almere publisher 999 Games has made Catan a fixture in Dutch and Belgian homes.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Klaverjassen",
+      "localName": "Klaverjassen",
+      "slug": "klaverjassen",
+      "kind": "card",
+      "why": "Klaverjassen is the Dutch national card game, played in cafés, card clubs and at home in its Amsterdam and Rotterdam variants.",
+      "evidence": [
+        {
+          "url": "https://www.pagat.com/national/netherlands.html",
+          "title": "Card games in the Netherlands",
+          "publisher": "Pagat.com (John McLeod)",
+          "supports": "\"The Dutch national card game is Klaverjassen,\" played with a 32-card pack."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Klaverjas",
+          "title": "Klaverjas",
+          "publisher": "Wikipedia",
+          "supports": "Klaverjas \"is one of the most popular card games in the Netherlands, traditionally played in cafes and social clubs.\""
+        },
+        {
+          "url": "https://www.maxvandaag.nl/?p=54312",
+          "title": "Gezocht: nieuwe klaverjassers",
+          "publisher": "MAX Vandaag (Hallo Nederland, November 2017)",
+          "supports": "Calls klaverjassen \"onderdeel van de Nederlandse volkscultuur\"; reports \"ruim 1 miljoen mensen die kaartspelletjes spelen\" in the Netherlands and says the number of klaverjassers fell \"van 100.000 naar 50.000\" in about 20 years."
+        },
+        {
+          "url": "https://nl.wikipedia.org/wiki/Klaverjassen",
+          "title": "Klaverjassen",
+          "publisher": "Wikipedia (Dutch)",
+          "supports": "\"Klaverjassen wordt in huiselijke kring voornamelijk in twee varianten gespeeld\" (Amsterdams and Rotterdams); competitions are organised for prizes, and the Leiden variant is growing in secondary schools and universities."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "No survey gives a share of the population who play it. The 2017 MAX Vandaag report says organized klaverjassen is ageing and shrinking, and that it is often not people's first choice of card game, so its rank rests on its status as the national game. Regional games take its place in parts of the country: Rikken in North Brabant, Toepen in Gelderland (Hart van Nederland, 9 December 2023)."
+    },
+    {
+      "rank": 2,
+      "name": "Ludo",
+      "localName": "Mens erger je niet",
+      "slug": "ludo",
+      "kind": "board",
+      "why": "Mens erger je niet, sold in the Netherlands by Jumbo since 1934, is a household classic with a national championship that has run for more than 40 editions.",
+      "evidence": [
+        {
+          "url": "https://nl.wikipedia.org/wiki/Mens_erger_je_niet!",
+          "title": "Mens erger je niet!",
+          "publisher": "Wikipedia (Dutch)",
+          "supports": "\"In Nederland werd Mens erger je niet! in 1934 door Jumbo op de markt gebracht.\" Traces the game to Pachisi and Ludo by way of Joseph Friedrich Schmidt's German original."
+        },
+        {
+          "url": "https://www.hartvannederland.nl/algemeen-nieuws/artikelen/iedereen-welkom-bij-het-nk-mens-erger-je-niet",
+          "title": "Iedereen welkom bij het NK Mens erger je niet",
+          "publisher": "Hart van Nederland (27 January 2018)",
+          "supports": "The Dutch championship in Emmeloord was held \"voor maar liefst de veertigste keer\" with about 256 players, from age six upward."
+        },
+        {
+          "url": "https://www.dutchexpatshop.com/en/nieuws-blog/traditional-board-games",
+          "title": "Traditional Board Games from the Netherlands",
+          "publisher": "Dutch Expat Shop (retailer blog, undated)",
+          "supports": "\"This twist makes Mens erger je niet one of the most played games in Dutch households.\" Retailer claim, supporting only."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Filed under the shared ludo slug, as Mens erger je niet counts as ludo in this project. No Dutch survey or sales figure was found, so the rank is judgment: the game is a near-universal family classic, but the only direct popularity claim comes from a retailer blog."
+    },
+    {
+      "rank": 3,
+      "name": "Chess",
+      "localName": "Schaken",
+      "slug": "chess",
+      "kind": "board",
+      "why": "The Royal Dutch Chess Federation has about 18,000 members and its club membership has grown steadily since 2018, with strong youth growth.",
+      "evidence": [
+        {
+          "url": "https://schaakbond.nl/wp-content/uploads/2025/11/21-Voortgangsrapportage-november-2025.pdf",
+          "title": "Voortgangsrapportage november 2025",
+          "publisher": "Koninklijke Nederlandse Schaakbond (KNSB)",
+          "supports": "\"Per 1 oktober 2025 bedroeg het aantal unieke leden 18.035 personen. Bijna 90% (16.026) zijn leden van verenigingen.\" October is the yearly low point for membership."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Federation data is solid but only one source was opened. The KNSB counts only organized players; casual and online play is far larger and unmeasured. The Netherlands also hosts the Tata Steel Chess tournament in Wijk aan Zee (not sourced here)."
+    },
+    {
+      "rank": 4,
+      "name": "Contract bridge",
+      "localName": "Bridge",
+      "slug": "bridge",
+      "kind": "card",
+      "why": "The Dutch Bridge Federation is one of the biggest in Europe, with far more members than the chess federation.",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dutch_Bridge_Federation",
+          "title": "Dutch Bridge Federation",
+          "publisher": "Wikipedia",
+          "supports": "The federation, \"with a 2013 membership of 85,796\", is \"the second largest nation member of the European Bridge League.\""
+        }
+      ],
+      "confidence": "medium",
+      "notes": "The membership figure is from 2013 and the federation's own documents describe an ageing membership. A European Bridge League list reportedly gives a lower current figure, but that page refused our request, so it is not cited. Ranked below chess because bridge is mostly played by older adults and is less known in family homes."
+    },
+    {
+      "rank": 5,
+      "name": "International draughts",
+      "localName": "Dammen",
+      "slug": "checkers",
+      "kind": "board",
+      "why": "The Netherlands is a historic home of international draughts on the 100-square board, with a national federation and a long line of Dutch world champions.",
+      "evidence": [
+        {
+          "url": "https://nl.wikipedia.org/wiki/Dammen",
+          "title": "Dammen",
+          "publisher": "Wikipedia (Dutch)",
+          "supports": "International draughts \"is onder meer populair in Nederland\"; \"In Nederland wordt in wedstrijdverband de internationale of Poolse dambordvariant met 100 velden gespeeld.\" Lists Dutch world champions including Piet Roozenburg and Harm Wiersma."
+        },
+        {
+          "url": "https://www.kndb.nl/wp-content/uploads/2026/03/Meerjarenbeleidsplan-MJBP-2025-2028-definitief.pdf",
+          "title": "Meerjarenbeleidsplan 2025-2028",
+          "publisher": "Koninklijke Nederlandse Dambond (KNDB)",
+          "supports": "The federation says its target of 5,000 members was not reached (\"Het aantal beoogde leden (5000) ... hebben we totaal niet gehaald\") and that recruiting youth through school draughts (schooldammen) is its traditional route to new members."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Uses the shared checkers slug; the Dutch game is international draughts (10x10), not 8x8 checkers. Federation membership is below 5,000, much smaller than chess or bridge, but draughts is taught widely in schools and is part of Dutch game culture. Close alternatives with no better evidence: Pesten (the Dutch Crazy Eights), Jokeren (rummy), and regional games such as Rikken and Toepen."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "Monopoly",
+      "localName": "Monopoly",
+      "slug": "monopoly",
+      "kind": "board",
+      "why": "A bol.com survey named Monopoly first among the classics Dutch players still bring out, and Dutch media treat it as the standard family board game.",
+      "evidence": [
+        {
+          "url": "https://inct.nl/news/pdf/2332",
+          "title": "Onderzoek Bol.com: Bordspelen bestand tegen opkomst digitale games",
+          "publisher": "Bol.com press release via INCT (9 October 2013)",
+          "supports": "\"Monopoly, Kolonisten van Catan en Scrabble zijn nog steeds het meest populair. Nieuwkomers als Take 5 en Boonanza worden door minder dan 1% van de ondervraagden als favoriet genoemd.\""
+        },
+        {
+          "url": "https://www.nhnieuws.nl/nieuws/320572/de-peiling-wat-is-jouw-favoriete-bordspel",
+          "title": "De Peiling: wat is jouw favoriete bordspel?",
+          "publisher": "NH Nieuws (16 June 2023)",
+          "supports": "Calls Stratego a game played \"door jong en oud, net als monopoly en ganzenbord\" and \"een klassieker ... net als Monopoly en Rummikub.\""
+        }
+      ],
+      "confidence": "medium",
+      "notes": "The bol.com survey is from 2013 and its sample size is not given in the release."
+    },
+    {
+      "rank": 2,
+      "name": "Catan",
+      "localName": "Kolonisten van Catan (Catan)",
+      "slug": "catan",
+      "kind": "board",
+      "why": "Catan, published in Dutch by 999 Games, was the top hobby game in the bol.com survey, and its publisher says one in five Dutch and Belgian households owns a copy.",
+      "evidence": [
+        {
+          "url": "https://inct.nl/news/pdf/2332",
+          "title": "Onderzoek Bol.com: Bordspelen bestand tegen opkomst digitale games",
+          "publisher": "Bol.com press release via INCT (9 October 2013)",
+          "supports": "\"Monopoly, Kolonisten van Catan en Scrabble zijn nog steeds het meest populair.\""
+        },
+        {
+          "url": "https://www.maxvandaag.nl/?p=91506",
+          "title": "De verzonnen regels van Monopoly en andere weetjes over bordspellen",
+          "publisher": "MAX Vandaag (29 July 2021)",
+          "supports": "Citing 999 Games, \"1 op de 5 huishoudens in Nederland en België een versie van Kolonisten van Catan in de kast liggen\"; Catan and 30 Seconds \"behoren nog steeds tot de best verkochte spellen van het land.\""
+        },
+        {
+          "url": "https://nos.nl/l/2038313",
+          "title": "Xbox? Nee, bordspellen zijn booming",
+          "publisher": "NOS (29 May 2015)",
+          "supports": "999 Games director Michael Bruinsma names Kolonisten van Catan and 30 Seconds as modern games that sell well."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "The one-in-five figure is the publisher's claim, not an independent survey, and covers the Netherlands and Belgium together."
+    },
+    {
+      "rank": 3,
+      "name": "Scrabble",
+      "localName": "Scrabble",
+      "slug": "scrabble",
+      "kind": "board",
+      "why": "Scrabble was the third of the three classics the bol.com survey found most popular.",
+      "evidence": [
+        {
+          "url": "https://inct.nl/news/pdf/2332",
+          "title": "Onderzoek Bol.com: Bordspelen bestand tegen opkomst digitale games",
+          "publisher": "Bol.com press release via INCT (9 October 2013)",
+          "supports": "\"Monopoly, Kolonisten van Catan en Scrabble zijn nog steeds het meest populair.\""
+        }
+      ],
+      "confidence": "low",
+      "notes": "One dated source; no newer Dutch evidence was found. Kept above Rummikub only because the survey named it."
+    },
+    {
+      "rank": 4,
+      "name": "Rummikub",
+      "localName": "Rummikub",
+      "slug": "rummikub",
+      "kind": "tile",
+      "why": "Rummikub was the Dutch Game of the Year in 1983, has had a national championship in Wijk aan Zee every year since 1986, and is called a classic alongside Monopoly.",
+      "evidence": [
+        {
+          "url": "https://nl.wikipedia.org/wiki/Rummikub",
+          "title": "Rummikub",
+          "publisher": "Wikipedia (Dutch)",
+          "supports": "\"Het spel werd in Nederland in 1983 gekozen tot Spel van het jaar.\" \"Vanaf 1986 wordt in Wijk aan Zee jaarlijks om het Nederlandse Kampioenschap Rummikub gespeeld.\" \"In Nederland wordt het op de markt gebracht door Goliath.\""
+        },
+        {
+          "url": "https://www.nhnieuws.nl/nieuws/320572/de-peiling-wat-is-jouw-favoriete-bordspel",
+          "title": "De Peiling: wat is jouw favoriete bordspel?",
+          "publisher": "NH Nieuws (16 June 2023)",
+          "supports": "\"Het is een klassieker geworden, net als Monopoly en Rummikub.\""
+        },
+        {
+          "url": "https://www.dutchexpatshop.com/en/nieuws-blog/traditional-board-games",
+          "title": "Traditional Board Games from the Netherlands",
+          "publisher": "Dutch Expat Shop (retailer blog, undated)",
+          "supports": "Rummikub \"has been a favorite game in Dutch households for many years.\" Retailer claim, supporting only."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Modern under the rulebook (credited designer, owned brand). No Dutch sales figure was found."
+    },
+    {
+      "rank": 5,
+      "name": "30 Seconds",
+      "localName": "30 Seconds",
+      "slug": "30-seconds",
+      "kind": "board",
+      "why": "The party game 30 Seconds, published in Dutch by 999 Games, is repeatedly named with Catan as one of the country's best sellers.",
+      "evidence": [
+        {
+          "url": "https://www.maxvandaag.nl/?p=91506",
+          "title": "De verzonnen regels van Monopoly en andere weetjes over bordspellen",
+          "publisher": "MAX Vandaag (29 July 2021)",
+          "supports": "Catan and 30 Seconds \"behoren nog steeds tot de best verkochte spellen van het land.\""
+        },
+        {
+          "url": "https://nos.nl/l/2038313",
+          "title": "Xbox? Nee, bordspellen zijn booming",
+          "publisher": "NOS (29 May 2015)",
+          "supports": "999 Games director Michael Bruinsma names Kolonisten van Catan and 30 Seconds as examples of modern games that sell well."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Neither source gives sales figures. Close alternatives: Party & Co (a retailer blog says it has been a Dutch best seller since 1992), Stratego (a Jumbo classic, 65 years old in 2023), and UNO, for which no Dutch source was found."
+    }
+  ],
+  "openQuestions": "No current national survey of which games the Dutch play was found; the only game-by-game survey is bol.com's from 2013, with no sample size published. Circana or Speelgoed Nederland sales rankings for games did not turn up in searches, and NRC's 2014 analysis of Dutch game popularity is cited second hand only. The Dutch Bridge Federation figure is from 2013. Klaverjassen against Mens erger je niet, and chess against bridge, are ordered on judgment."
+}

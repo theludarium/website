@@ -131,7 +131,7 @@ Comparing Pagat's rules for the two, they share the 108-card deck, eleven-card h
 
 ## Where the world plays it
 
-Buraco ranks fourth among traditional games on our page for [Brazil](/world/brazil/). Portuguese Wikipedia says the game spread in the 1940s, in many versions, to Chile, Peru, Brazil, and Argentina. See what else Brazil plays, starting with [truco](/articles/how-to-play-truco/), and the rest of the world on [The Game Atlas](/world/).
+Buraco ranks fourth among traditional games on our page for [Brazil](/world/brazil/). Portuguese Wikipedia says the game spread in the 1940s, in many versions, to Chile, Peru, Brazil, and Argentina. The Atlas also ranks it in [Argentina](/world/argentina/). See what else Brazil plays, starting with [truco](/articles/how-to-play-truco/), and the rest of the world on [The Game Atlas](/world/).
 
 ## Sources
 

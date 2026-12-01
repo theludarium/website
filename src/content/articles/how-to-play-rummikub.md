@@ -98,7 +98,7 @@ At home, plenty of tables drop the timer or simply keep a running point total ac
 
 ## Where the world plays it
 
-Rummikub is a family staple in many countries, and [South Korea](/world/south-korea/) is one of its strongholds. In the first half of 2026 Rummikub Classic was the second best-selling family game at Korea Boardgames, its local publisher. See what else South Korea plays, and explore the rest of the world, on [The Game Atlas](/world/).
+Rummikub is a family staple in many countries, and [South Korea](/world/south-korea/) is one of its strongholds. In the first half of 2026 Rummikub Classic was the second best-selling family game at Korea Boardgames, its local publisher. The Atlas also ranks it in the [Netherlands](/world/netherlands/). See what else South Korea plays, and explore the rest of the world, on [The Game Atlas](/world/).
 
 ## Sources
 

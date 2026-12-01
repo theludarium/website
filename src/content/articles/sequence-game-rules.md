@@ -118,7 +118,7 @@ Two-player games are more tactical than team games because you control every chi
 
 ## Where the world plays it
 
-Sequence ranks among the most popular modern games in [Pakistan](/world/pakistan/) on The Game Atlas, where it sold alongside ludo and carrom as a lockdown favorite in Karachi. Explore every country on [The Game Atlas](/world/).
+Sequence ranks among the most popular modern games in [Pakistan](/world/pakistan/) on The Game Atlas, where it sold alongside ludo and carrom as a lockdown favorite in Karachi. The Atlas also ranks it in [Saudi Arabia](/world/saudi-arabia/). Explore every country on [The Game Atlas](/world/).
 
 ## FAQ
 

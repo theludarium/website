@@ -1,0 +1,197 @@
+{
+  "iso2": "PE",
+  "country": "Peru",
+  "researchedOn": "2026-12-01",
+  "summary": "Chess is Peru's game: an Ipsos study found it the favourite board game of young Peruvians, and Peruvian schoolchildren often top the medal table at world school championships. Checkers, ludo and dominoes are the household classics, and cards are played as rummy games such as golpeado. Monopoly leads the modern games, with two official Peru editions, while UNO, Jenga and Pokémon cards round out what young people play.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Chess",
+      "localName": "Ajedrez",
+      "slug": "chess",
+      "kind": "board",
+      "why": "An Ipsos Peru study found chess the most popular board game among young people, preferred by one in three, and Peru is a leading nation in world school chess.",
+      "evidence": [
+        {
+          "url": "https://www.ipsos.com/es-pe/jaque-mate",
+          "title": "Jaque Mate",
+          "publisher": "Ipsos Perú",
+          "supports": "December 6, 2016, from the study Perfil del Adolescente y el Joven (September 2016): 65% of 12 to 20 year olds have a favourite board game; chess has the most fans, \"uno de cada tres jóvenes lo prefiere\"; the men's team reached \"el décimo lugar del mundo\" at the 2016 Olympiad."
+        },
+        {
+          "url": "https://andina.pe/agencia/noticia-ajedrez-como-peru-logro-convertirse-potencia-mundial-escolar-905887.aspx",
+          "title": "BBC Mundo: ¿Cómo Perú logró convertirse en potencia mundial de ajedrez escolar?",
+          "publisher": "Andina (from BBC Mundo)",
+          "supports": "August 16, 2022: at the 2022 World School Championship in Panama, \"Perú lideró con siete medallas, tres de ellas de oro, en las once categorías en disputa\"; many Peruvian schools teach chess as a regular subject."
+        }
+      ],
+      "confidence": "high",
+      "notes": "The Ipsos survey covers 12 to 20 year olds only, and the article does not give its sample size. No membership total for the Federación Deportiva Peruana de Ajedrez was found."
+    },
+    {
+      "rank": 2,
+      "name": "Checkers (Draughts)",
+      "localName": "Damas",
+      "slug": "checkers",
+      "kind": "board",
+      "why": "Checkers was in the top three favourite board games of young Peruvians in the Ipsos study, with chess and Monopoly.",
+      "evidence": [
+        {
+          "url": "https://www.ipsos.com/es-pe/jaque-mate",
+          "title": "Jaque Mate",
+          "publisher": "Ipsos Perú",
+          "supports": "After chess, \"El Monopolio y las Damas completan el Top 3\" of favourite board games among 12 to 20 year olds."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Survey evidence, but a single source covering young people only, with no percentages given for damas. No Peruvian checkers federation or tournament data was found."
+    },
+    {
+      "rank": 3,
+      "name": "Ludo",
+      "localName": "Ludo",
+      "slug": "ludo",
+      "kind": "board",
+      "why": "Ludo is named among the board games young Peruvians mention in the Ipsos study.",
+      "evidence": [
+        {
+          "url": "https://www.ipsos.com/es-pe/jaque-mate",
+          "title": "Jaque Mate",
+          "publisher": "Ipsos Perú",
+          "supports": "\"Se mencionan también los Naipes, Ludo, Jenga, Bingo, Dominó y Uno.\""
+        }
+      ],
+      "confidence": "low",
+      "notes": "Traditional: a renamed pachisi. One source, with no percentage; its order against dominoes follows the order Ipsos lists them, which may not be a ranking."
+    },
+    {
+      "rank": 4,
+      "name": "Dominoes",
+      "localName": "Dominó",
+      "slug": "dominoes",
+      "kind": "tile",
+      "why": "Dominoes is named among the board games young Peruvians mention in the Ipsos study.",
+      "evidence": [
+        {
+          "url": "https://www.ipsos.com/es-pe/jaque-mate",
+          "title": "Jaque Mate",
+          "publisher": "Ipsos Perú",
+          "supports": "Lists Dominó among the other games mentioned, with Naipes, Ludo, Jenga, Bingo and Uno."
+        }
+      ],
+      "confidence": "low",
+      "notes": "No Peruvian dominoes federation, league or national tournament was found in two searches. Dominoes was an event at the 2024 Bolivarian Games hosted in Peru (Ayacucho and Lima), but that reflects the host program, not Peruvian play."
+    },
+    {
+      "rank": 5,
+      "name": "Rummy (Golpeado)",
+      "localName": "Golpeado",
+      "slug": "rummy",
+      "kind": "card",
+      "why": "Golpeado, a basic rummy game, is described as one of the most popular card games in Peru, and cards (naipes) are among the games young Peruvians name.",
+      "evidence": [
+        {
+          "url": "https://www.pagat.com/national/peru.html",
+          "title": "Card games in Peru",
+          "publisher": "Pagat (John McLeod)",
+          "supports": "\"One of the most popular games is Golpeado, a version of Basic Rummy for 2 or more players.\" Also notes the contract rummy game Telefunken, and that rocambor survives in Bolivia and Peru."
+        },
+        {
+          "url": "https://www.ipsos.com/es-pe/jaque-mate",
+          "title": "Jaque Mate",
+          "publisher": "Ipsos Perú",
+          "supports": "Naipes (cards) are listed first among the other games young people mention, without naming a card game."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Uses the shared rummy slug since golpeado is basic rummy. Thin: Ipsos does not say which card games are played, and no Peruvian press source on golpeado or telefunken was found. The casino card game and cuarenta were checked; no source tied either to Peru (Wikipedia calls cuarenta Ecuador's national card game)."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "Monopoly",
+      "localName": "Monopolio",
+      "slug": "monopoly",
+      "kind": "board",
+      "why": "Monopoly is in the top three favourite board games of young Peruvians, and its Peru edition drew more than 200,000 votes to choose the board's places.",
+      "evidence": [
+        {
+          "url": "https://www.ipsos.com/es-pe/jaque-mate",
+          "title": "Jaque Mate",
+          "publisher": "Ipsos Perú",
+          "supports": "\"El Monopolio y las Damas completan el Top 3\" of favourite board games among 12 to 20 year olds, after chess."
+        },
+        {
+          "url": "https://rpp.pe/economia/negocios/lanzan-oficialmente-el-juego-monopoly-edicion-peru-noticia-298154",
+          "title": "Lanzan oficialmente el juego Monopoly edición Perú",
+          "publisher": "RPP",
+          "supports": "September 2010: Hasbro Peru reports the online vote for the Peru edition's places, \"superando más de 200 000 votos\"."
+        },
+        {
+          "url": "https://www.peru-retail.com/sepa-cuales-juguetes-demandados-para-navidad/",
+          "title": "Sepa cuáles son los juguetes más demandados para Navidad",
+          "publisher": "Perú Retail",
+          "supports": "December 15, 2016: among classic toys, from the online store Linio's list, \"el regalo que ocupa el primer lugar es el tradicional Monopolio\"."
+        }
+      ],
+      "confidence": "high",
+      "notes": "Hasbro released a second Peru edition with PromPerú in 2022 (Panamericana, Trome). The Ipsos survey covers young people only; the Linio list is one retailer's."
+    },
+    {
+      "rank": 2,
+      "name": "Jenga",
+      "localName": "Jenga",
+      "slug": "jenga",
+      "kind": "dexterity",
+      "why": "Jenga is named among the games young Peruvians mention in the Ipsos study.",
+      "evidence": [
+        {
+          "url": "https://www.ipsos.com/es-pe/jaque-mate",
+          "title": "Jaque Mate",
+          "publisher": "Ipsos Perú",
+          "supports": "\"Se mencionan también los Naipes, Ludo, Jenga, Bingo, Dominó y Uno.\""
+        }
+      ],
+      "confidence": "low",
+      "notes": "One source, no percentage. Placed above UNO only because Ipsos lists it first; the two could swap."
+    },
+    {
+      "rank": 3,
+      "name": "UNO",
+      "localName": "UNO",
+      "slug": "uno",
+      "kind": "card",
+      "why": "UNO is named among the games young Peruvians mention in the Ipsos study.",
+      "evidence": [
+        {
+          "url": "https://www.ipsos.com/es-pe/jaque-mate",
+          "title": "Jaque Mate",
+          "publisher": "Ipsos Perú",
+          "supports": "Lists Uno among the other games mentioned by 12 to 20 year olds."
+        }
+      ],
+      "confidence": "low",
+      "notes": "No Peruvian sales figure was found; Peruvian retailers (Ripley, Falabella) carry many UNO editions, which shows availability, not play."
+    },
+    {
+      "rank": 4,
+      "name": "Pokémon Trading Card Game",
+      "localName": "Cartas Pokémon (JCC Pokémon)",
+      "slug": "pokemon-tcg",
+      "kind": "card",
+      "why": "Lima hosts official Pokémon championships with a card game division, held in 2026 and scheduled again for April 2027.",
+      "evidence": [
+        {
+          "url": "https://caretas.pe/entretenimiento/lima-volvera-al-mapa-competitivo-de-pokemon-con-torneo-internacional-en-2027/",
+          "title": "Lima volverá al mapa competitivo de Pokémon con torneo internacional en 2027",
+          "publisher": "Caretas",
+          "supports": "July 16, 2026: \"En mayo de 2026, Lima fue sede del Campeonato Especial Pokémon 2026\"; the Lima Pokémon Special Event 2027, on April 24 and 25, 2027, includes Pokémon TCG."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Organized play exists, but no attendance or sales figure was opened."
+    }
+  ],
+  "openQuestions": "Only four modern games could be defended; no fifth had any Peru-specific source. Most of both lists rests on one Ipsos Peru study of 12 to 20 year olds from 2016, so adult play is not measured. A GfK Peru national urban and rural survey on chess and board games (press release of January 5, 2018) exists, but its page now returns an error and its results could not be read; it is the best lead for a future update. No federation membership figures were found for chess, checkers or dominoes, and no Peruvian sales data by title was found. The casino card game and cuarenta were leads, but no source tied either to Peru. Rocambor survives in Peru according to Pagat, but nothing shows it is widely played. Peruvian designed games such as Inkas get press coverage (El Comercio) but show no evidence of mass play."
+}
