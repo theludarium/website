@@ -4,7 +4,8 @@
 // libraries. Dots come from /world/globe.bin (scripts/game-atlas-globe.mjs),
 // each tagged with a country. Mapped countries are drawn in felt green, the
 // rest in stone. The globe turns slowly on its own; drag to spin, scroll or
-// pinch to zoom, click a country to turn to it and open its card.
+// pinch to zoom, click a country to turn to it and open its card. Zooming out
+// past the smallest Earth keeps going into space (game-atlas-space.ts).
 //
 // The page renders the same content as plain HTML (the country list and the
 // per-country pages), so nothing depends on this script to be read or found.
@@ -46,7 +47,10 @@ interface Payload {
   index: IndexEntry[];
 }
 
+import { STOPS, PLACES, SPACE_END, stopAt, nextStop, drawSpaceBackdrop, drawSpaceWorlds, type Layout } from './game-atlas-space';
+
 const DEG = Math.PI / 180;
+const ZMIN = 0.8; // the smallest Earth; below this the view is in space
 const root = document.querySelector<HTMLElement>('[data-atlas]');
 const payloadEl = document.getElementById('atlas-data');
 
@@ -58,6 +62,7 @@ function start(root: HTMLElement, data: Payload) {
   const card = root.querySelector<HTMLElement>('[data-atlas-card]')!;
   const label = root.querySelector<HTMLElement>('[data-atlas-label]')!;
   const finder = document.querySelector<HTMLSelectElement>('[data-atlas-find]');
+  const spaceCard = root.querySelector<HTMLElement>('[data-atlas-space]');
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   // Index entry (world-atlas feature) -> mapped country.
@@ -103,10 +108,17 @@ function start(root: HTMLElement, data: Payload) {
   function radius() {
     return Math.min(width, height) * 0.44 * zoom;
   }
+  // How far past the smallest Earth the view has gone, in log-zoom units.
+  function spaceT() {
+    return zoom < ZMIN ? Math.log(ZMIN / zoom) : 0;
+  }
   function centre(): [number, number] {
     // With a card open on wide screens, the globe slides left to make room.
-    const wide = width > 860 && selected;
-    return [wide ? width * 0.36 : width / 2, height / 2];
+    const t = spaceT();
+    const wide = width > 860 && selected && t === 0;
+    // On narrow screens in space, Earth sinks toward the bottom so each world has room above it.
+    const sink = t > 0 && width <= 700 ? height * 0.3 * Math.min(1, t / 0.9) : 0;
+    return [wide ? width * 0.36 : width / 2, height / 2 + sink];
   }
 
   // Colors come from the page's tokens, so light and dark mode both work.
@@ -170,16 +182,23 @@ function start(root: HTMLElement, data: Payload) {
     ctx.clearRect(0, 0, width, height);
     const R = radius();
     const [cx, cy] = centre();
+    const t = spaceT();
+    const layout: Layout = { width, height, cx, cy, wide: width > 700 };
+    drawSpaceBackdrop(ctx, t, layout);
 
     ctx.beginPath();
-    ctx.arc(cx, cy, R, 0, Math.PI * 2);
+    ctx.arc(cx, cy, Math.max(R, 1.5), 0, Math.PI * 2);
     ctx.fillStyle = colors.sphere;
     ctx.fill();
     ctx.lineWidth = 1;
     ctx.strokeStyle = colors.rim;
     ctx.stroke();
-    if (!ready) return;
+    if (ready && R > 4) drawDots(R, cx, cy);
+    drawSpaceWorlds(ctx, t, layout);
+    showStop(t, layout);
+  }
 
+  function drawDots(R: number, cx: number, cy: number) {
     const sl0 = Math.sin(lat0 * DEG);
     const cl0 = Math.cos(lat0 * DEG);
     const sL = Math.sin(lon0 * DEG);
@@ -222,7 +241,7 @@ function start(root: HTMLElement, data: Payload) {
 
   // Screen point -> the index entry of the nearest dot, or -1.
   function pickAt(px: number, py: number): number {
-    if (!ready) return -1;
+    if (!ready || spaceT() > 0.05) return -1;
     const R = radius();
     const [cx, cy] = centre();
     const x = (px - cx) / R;
@@ -264,7 +283,7 @@ function start(root: HTMLElement, data: Payload) {
       let dl = ((target.lon - lon0 + 540) % 360) - 180;
       lon0 += dl * k;
       lat0 += (target.lat - lat0) * k;
-      zoom += (target.zoom - zoom) * k;
+      zoom = Math.exp(Math.log(zoom) + (Math.log(target.zoom) - Math.log(zoom)) * k); // even pace through space
       if (Math.abs(dl) < 0.05 && Math.abs(target.lat - lat0) < 0.05 && Math.abs(target.zoom - zoom) < 0.005) {
         lon0 = target.lon;
         lat0 = target.lat;
@@ -380,9 +399,74 @@ function start(root: HTMLElement, data: Payload) {
     return Math.hypot(a.x - b.x, a.y - b.y);
   }
   function setZoom(z: number) {
-    zoom = clamp(z, 0.8, 6);
+    zoom = clamp(z, ZMIN * Math.exp(-SPACE_END), 6);
     target = null;
+    // Heading into space closes a country card, without pulling the view back.
+    if (selected && spaceT() > 0.1) {
+      selected = null;
+      card.hidden = true;
+      card.innerHTML = '';
+      root.classList.remove('has-card');
+      if (finder) finder.value = '';
+      history.replaceState(null, '', '/world/');
+    }
     draw();
+  }
+
+  // The card for whichever world is at rest, if any.
+  let shownStop = -2;
+  const seenStops = new Set<string>();
+  function showStop(t: number, L: Layout) {
+    root.classList.toggle('in-space', t > 0.05);
+    if (!spaceCard) return;
+    let k = stopAt(t);
+    // Between worlds: hidden beside the globe, a "next stop" line under it on narrow screens.
+    const transit = k < 0 && t > 0.05 && !L.wide;
+    if (transit) k = -10 - nextStop(t);
+    if (k === shownStop) return;
+    shownStop = k;
+    if (transit) {
+      spaceCard.innerHTML = '';
+      spaceCard.append(
+        el('p', { class: 'atlas-space__eyebrow' }, 'Between worlds'),
+        el('h2', { class: 'atlas-space__title' }, `Next stop: ${PLACES[nextStop(t)]}`),
+        el('p', { class: 'atlas-space__foot' }, 'Keep zooming out. ', el('button', { class: 'atlas-space__home', type: 'button' }, 'Back to Earth')),
+      );
+      spaceCard.querySelector('.atlas-space__home')!.addEventListener('click', backToEarth);
+      spaceCard.classList.remove('is-left');
+      spaceCard.hidden = false;
+      return;
+    }
+    if (k < 0) {
+      spaceCard.hidden = true;
+      return;
+    }
+    const s = STOPS[k];
+    const last = k === STOPS.length - 1;
+    spaceCard.innerHTML = '';
+    spaceCard.append(
+      el('p', { class: 'atlas-space__eyebrow' }, s.eyebrow),
+      el('h2', { class: 'atlas-space__title' }, s.title),
+      el('p', { class: 'atlas-space__text' }, s.text),
+      ...(s.cta ? [el('p', { class: 'atlas-space__cta' }, el('a', { class: 'button', href: s.cta.href }, s.cta.label))] : []),
+      el(
+        'p',
+        { class: 'atlas-space__foot' },
+        last ? '' : 'Keep zooming out for the next stop. ',
+        el('button', { class: 'atlas-space__home', type: 'button' }, 'Back to Earth'),
+      ),
+    );
+    spaceCard.querySelector('.atlas-space__home')!.addEventListener('click', backToEarth);
+    spaceCard.classList.toggle('is-left', L.wide && k % 2 === 1);
+    spaceCard.hidden = false;
+    if (!seenStops.has(s.id)) {
+      seenStops.add(s.id);
+      track('atlas_space', { stop: s.id });
+    }
+  }
+  function backToEarth() {
+    target = { lon: lon0, lat: clamp(lat0, -20, 30), zoom: 1 };
+    wake();
   }
 
   function hover(px: number, py: number) {
