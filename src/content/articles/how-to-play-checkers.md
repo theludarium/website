@@ -136,6 +136,10 @@ Checkers is one of the oldest games still on family shelves, and part of its sta
 
 It is also a pure strategy game: no dice, no cards, no hidden information. If you enjoy that, our guide on [luck vs skill in board games](/articles/luck-vs-skill-board-games/) explains why some groups love games like this and others want a little chance in the mix. And if checkers is a hit, it pairs well with other classics like [backgammon](/articles/how-to-play-backgammon/) and [mancala](/articles/how-to-play-mancala/).
 
+## Where the world plays it
+
+Checkers, or draughts, ranks among the most popular traditional games on The Game Atlas in [Canada](/world/canada/), [Kenya](/world/kenya/), [Nigeria](/world/nigeria/), [Poland](/world/poland/), [Russia](/world/russia/), [South Africa](/world/south-africa/), [Thailand](/world/thailand/), and the [United States](/world/united-states/). Many of those countries play their own version on a bigger board or with different capture rules, so ask which rules your table uses. Explore every country on [The Game Atlas](/world/).
+
 ## FAQ
 
 ### How many pieces does each player have in checkers?

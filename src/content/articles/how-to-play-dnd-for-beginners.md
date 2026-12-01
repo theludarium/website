@@ -91,6 +91,10 @@ It also helps to know what D&D is not. It is not improv theater with a grade at 
 
 **Looking for a book that reads like a campaign?** [Dungeon Crawler Carl](/articles/dungeon-crawler-carl-for-rpg-players/) is a novel series built from everything RPG players know: levels, loot, a party, and a game master who enjoys the chaos.
 
+## Where the world plays it
+
+Dungeons & Dragons ranks among the most popular modern games in [Australia](/world/australia/) on The Game Atlas. Explore what every country plays on [The Game Atlas](/world/).
+
 ## FAQ
 
 ### Do I need to read the Player's Handbook before my first game?

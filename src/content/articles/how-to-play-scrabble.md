@@ -114,7 +114,7 @@ Other versions you may meet include **Duplicate Scrabble**, where every player g
 
 ## Where the world plays it
 
-Scrabble appears in the rankings of countries on The Game Atlas including [Australia](/world/australia/), [Bangladesh](/world/bangladesh/), [Canada](/world/canada/), [France](/world/france/), the [United Kingdom](/world/united-kingdom/), [India](/world/india/), [Nigeria](/world/nigeria/), [Pakistan](/world/pakistan/), [Thailand](/world/thailand/) and the [United States](/world/united-states/). It grew from a word game by the American architect Alfred Mosher Butts, and took the name Scrabble in 1948. Explore the rest of [The Game Atlas](/world/).
+Scrabble appears in the rankings of countries on The Game Atlas including [Australia](/world/australia/), [Bangladesh](/world/bangladesh/), [Canada](/world/canada/), [France](/world/france/), the [United Kingdom](/world/united-kingdom/), [India](/world/india/), [Kenya](/world/kenya/), [Nigeria](/world/nigeria/), [Pakistan](/world/pakistan/), the [Philippines](/world/philippines/), [Russia](/world/russia/), [South Africa](/world/south-africa/), [Thailand](/world/thailand/), [Turkey](/world/turkey/) and the [United States](/world/united-states/). It grew from a word game by the American architect Alfred Mosher Butts, and took the name Scrabble in 1948. Explore the rest of [The Game Atlas](/world/).
 
 ## Sources
 

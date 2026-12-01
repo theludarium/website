@@ -143,6 +143,10 @@ That is exactly the kind of group The Ludarium wants to give a home. The Ludariu
 
 Looking for another classic for two? Learn [how to play checkers](/articles/how-to-play-checkers/) or start with [how to play chess](/articles/how-to-play-chess/).
 
+## Where the world plays it
+
+Backgammon ranks among the most popular traditional games on The Game Atlas in [Egypt](/world/egypt/) and [Iran](/world/iran/), where it is called tawla and takhte nard, and in [Russia](/world/russia/), [South Africa](/world/south-africa/), and [Turkey](/world/turkey/), where it is tavla. Explore every country on [The Game Atlas](/world/).
+
 ## FAQ
 
 ### How many checkers does each player have in backgammon?
