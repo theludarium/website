@@ -130,6 +130,10 @@ Hasbro has updated Clue several times. A few verified changes:
 
 The core game, suggest to learn and accuse to win, is the same in all of them. When your copy disagrees with this guide, follow your rulebook. If a rules debate breaks out anyway, here is [how to settle a board game rules argument fast](/articles/board-game-rules-argument/).
 
+## Where the world plays it
+
+Clue ranks among the most popular modern games in [Brazil](/world/brazil/) on The Game Atlas, where it has been sold as Detetive since the late 1970s. Explore every country on [The Game Atlas](/world/).
+
 ## FAQ
 
 ### Can you make a suggestion without being in a room in Clue?

@@ -1,7 +1,7 @@
 {
   "iso2": "PH",
   "country": "Philippines",
-  "researchedOn": "2026-11-30",
+  "researchedOn": "2026-12-01",
   "summary": "Chess is the one Philippine table game with national survey backing: in a 2008 leisure survey it was the game adults said they played most often. Around it sits a deep culture of card and tile games played at family gatherings and wakes, led by tong-its, mahjong, and pusoy dos. Modern games include localized Monopoly, a long-running competitive Scrabble circuit, big Pokémon and Magic card scenes, and the Filipino-invented Game of the Generals.",
   "traditional": [
     {
@@ -25,6 +25,12 @@
           "supports": "Quotes the column: \"Those citing it as the game they play most frequently are 15.6 percent in the country.\" and \"This projects to 8.5 million adult chess players nationwide, based on a population of 54.1 million Filipino adults\"."
         },
         {
+          "url": "https://chessheroes.blogspot.com/2009/05/chess-is-not-dead-in-philippines.html",
+          "title": "chess is not dead in philippines",
+          "publisher": "Chess Heroes blog, quoting Mahar Mangahas's Inquirer column on the SWS survey",
+          "supports": "Quotes the column: \"Those citing it as the game they play most frequently are 15.6 percent in the country.\", \"Chess is relatively more popular in Metro Manila, where it is cited by 20 percent, than in the rest of Luzon (18 percent)\", and \"Only 11 percent of class E adults, compared to 24 percent of class ABC adults, call chess their favorite game.\""
+        },
+        {
           "url": "https://chessmoso.blogspot.com/2009/06/chess-is-no-1-game-for-pinoys.html",
           "title": "Chess is No. 1 game for Pinoys",
           "publisher": "Chessmoso blog (column by Frank \"Boy\" Pestano)",
@@ -44,7 +50,7 @@
         }
       ],
       "confidence": "high",
-      "notes": "The 15.6 percent figure is from a 2008 survey and is now confirmed by three independent reposts of Mangahas's Inquirer column, one of which links the original column at opinion.inquirer.net/inquireropinion/columns/view/20090530-207896/The-great-popularity-of-chess (found, but it returned 403 and could not be opened). A reposted SWS release confirms the survey's dates and sample but does not carry the chess question. The original SWS release on games was not found."
+      "notes": "The 15.6 percent figure is from a 2008 survey and is now confirmed by four independent reposts of Mangahas's Inquirer column, one of which links the original column at opinion.inquirer.net/inquireropinion/columns/view/20090530-207896/The-great-popularity-of-chess (found, but it returned 403 and could not be opened). A reposted SWS release confirms the survey's dates and sample but does not carry the chess question. The original SWS release on games was not found."
     },
     {
       "rank": 2,
@@ -71,10 +77,16 @@
           "title": "Tongits Go: The most addictive Tongits game in Philippines",
           "publisher": "Manila Bulletin",
           "supports": "Coverage of a Tongits phone app aimed at Filipino players; app evidence only, cited as support for the game's reach, not as primary evidence."
+        },
+        {
+          "url": "https://tribune.net.ph/2025/05/26/final-10-spots-up-for-grabs-in-p10m-gamezone-tongits-tournament",
+          "title": "Final 10 spots up for grabs in P10M GameZone Tongits tournament",
+          "publisher": "Daily Tribune, 26 May 2025",
+          "supports": "\"The GTCC: Summer Showdown boasts a total prize pool of P10 million\", \"With 135 contenders already in the mix\". Reads like a press release for one online platform's event, so supporting only."
         }
       ],
       "confidence": "medium",
-      "notes": "No survey ranks card games. The Manila Bulletin page was found but could not be opened (403), so only its headline is used. Many Tongits apps exist; app popularity is supporting evidence only. New slug: tong-its."
+      "notes": "No survey ranks card games. The Manila Bulletin page was found but could not be opened (403), so only its headline is used. Many Tongits apps and an online tournament circuit exist (GameZone's GTCC, 2025, and its 2026 successor); these are platform-run and promotional, so they are supporting evidence only. Searches of Philstar, GMA, and Rappler in the third pass found no independent feature on tong-its. New slug: tong-its."
     },
     {
       "rank": 3,
@@ -82,7 +94,7 @@
       "localName": "Madyong / Mahjong",
       "slug": "mahjong",
       "kind": "tile",
-      "why": "Mahjong is a fixture of Filipino family gatherings and wakes, well beyond Chinese Filipino households.",
+      "why": "Mahjong is a long familiar fixture of Filipino family gatherings and wakes, well beyond Chinese Filipino households, and is now drawing younger players in Metro Manila.",
       "evidence": [
         {
           "url": "https://businessmirror.com.ph/2023/01/26/mahjong-as-part-of-chinese-influence-in-filipino-culture/",
@@ -91,14 +103,20 @@
           "supports": "\"Mahjong is part of Chinese influence in the Philippines as cards and tile games are played when Filipinos attend wake\"; the author also recalls weekend family mahjong gatherings."
         },
         {
+          "url": "https://tribune.net.ph/2026/10/12/mahjong-renaissance-metro-manilas-newest-social-scene",
+          "title": "Mahjong renaissance: Metro Manila's newest social scene",
+          "publisher": "Daily Tribune (Eliana Lacap), October 2026",
+          "supports": "Describes \"the Philippines, where mahjong has long been familiar but often remains associated with family circles\", and says the game is \"finding a younger audience in Metro Manila\" through cafe and pop-up sessions."
+        },
+        {
           "url": "https://en.wikipedia.org/wiki/Mahjong",
           "title": "Mahjong",
           "publisher": "Wikipedia",
           "supports": "Gives the Tagalog names of the game as madyong, mationg, and machiong."
         }
       ],
-      "confidence": "low",
-      "notes": "An Inquirer Plus feature on mahjong at Filipino family gatherings was found in search but could not be opened (403), so it is not cited. No survey or federation data found."
+      "confidence": "medium",
+      "notes": "Raised from low to medium in the third pass: two national papers (BusinessMirror 2023, Daily Tribune 2026) independently describe mahjong as a long familiar part of Filipino family life. Still no survey or federation data; no Philippine mahjong association or national tournament was found. Inquirer Plus features on mahjong at family gatherings and on its comeback were found in search but could not be opened (403), so they are not cited."
     },
     {
       "rank": 4,
@@ -115,6 +133,12 @@
           "supports": "Says the game is popular \"especially throughout mainland China, Hong Kong, Vietnam, Macau, Taiwan, Indonesia, the Philippines, Malaysia and Singapore\" and that \"A variant of the game is called pusoy dos in Filipino.\""
         },
         {
+          "url": "https://pagat.com/national/philippines.html",
+          "title": "Card games in the Philippines",
+          "publisher": "Pagat (John McLeod)",
+          "supports": "Lists \"the climbing game Pusoy Dos, which is a version of Big Two\" first among the games played in the Philippines with the standard 52 card pack, alongside Pusoy, Pekwa, and Tong Its. It does not rank them."
+        },
+        {
           "url": "https://tribune.net.ph/2025/01/11/pusoy-dos-the-pinoy-card-game",
           "title": "Pusoy Dos: The Pinoy card game",
           "publisher": "Daily Tribune",
@@ -122,7 +146,7 @@
         }
       ],
       "confidence": "low",
-      "notes": "Slug big-two is shared with Vietnam's tien len and Indonesia's capsa banting if the atlas treats them as one game. Pusoy (the 13-card three-hand game, Chinese poker) is a separate game."
+      "notes": "Slug big-two is shared with Vietnam's tien len and Indonesia's capsa banting if the atlas treats them as one game. Pusoy (the 13-card three-hand game, Chinese poker) is a separate game. Third pass searches found only sponsored or promotional pieces calling pusoy dos a family-gathering staple, so it stays low."
     },
     {
       "rank": 5,
@@ -143,39 +167,21 @@
           "title": "Southeast Asian mancala",
           "publisher": "Wikipedia",
           "supports": "Names the Philippine game sungka (spelled chonca or chongca by Spanish sources) and says Filipino migration spread it to the Marianas and Taiwan."
+        },
+        {
+          "url": "https://www.intechopen.com/chapters/1244392",
+          "title": "Cultural Playgrounds: Reimagining Traditional Games in the Lives of Filipino Students",
+          "publisher": "IntechOpen (Ma. Alena Novillo-Macasil), published 28 October 2026",
+          "supports": "Survey of 248 college students at two Cebu City universities; its appendix of \"top traditional games\" lists \"Sungka | 13\" at University 1 (n = 137) and \"Sungka | 15\" at University 2 (n = 111). Sungka is the only table game in the list; the rest are street and sports games."
         }
       ],
       "confidence": "low",
-      "notes": "Cultural recognition is clear, but current play rates are unknown. Dama (Filipino checkers) is a strong alternative for this slot. New slug: sungka (could merge with congklak as Southeast Asian mancala)."
+      "notes": "Cultural recognition is clear, and a small 2026 Cebu student survey shows it is still named among traditional games, but national play rates are unknown. Dama (Filipino checkers, slug checkers) is a strong alternative for this slot; NCCA describes it, but no source on current play was found. New slug: sungka (could merge with congklak as Southeast Asian mancala)."
     }
   ],
   "modern": [
     {
       "rank": 1,
-      "name": "Monopoly",
-      "localName": "Monopoly",
-      "slug": "monopoly",
-      "kind": "board",
-      "why": "Monopoly has had several official Filipino editions since 2005 and is a standard family game in Philippine toy stores, a sign of a steady home market.",
-      "evidence": [
-        {
-          "url": "https://en.wikipedia.org/wiki/List_of_licensed_and_localized_editions_of_Monopoly:_Africa_and_Asia",
-          "title": "List of licensed and localized editions of Monopoly: Africa and Asia",
-          "publisher": "Wikipedia",
-          "supports": "Lists a 2005 edition as \"the first Filipino localization of the board game\", a 2009 edition, a 2012 Here and Now edition with landmarks across the country, and a 2025 Beaches of the Philippines edition."
-        },
-        {
-          "url": "https://www.toykingdom.com.ph/blogs/lifestyle/5-classic-indoor-family-games-that-bring-everyone-together",
-          "title": "5 Classic Indoor Family Games that Bring Everyone Together",
-          "publisher": "Toy Kingdom (Philippine toy retailer), 31 August 2023",
-          "supports": "Lists Monopoly and UNO among five classic indoor family games, describing Monopoly as a game where players \"buy, trade, and build properties to get rich\". Retailer page, supporting only."
-        }
-      ],
-      "confidence": "low",
-      "notes": "Editions and retail presence show market reach, not play rates. No Philippine sales data found. An Inquirer Lifestyle piece of family Christmas board games naming UNO, Monopoly, and Scrabble (lifestyle.inquirer.net/?p=20134) was found in search but returned 403, so it is not cited as evidence."
-    },
-    {
-      "rank": 2,
       "name": "Scrabble",
       "localName": "Scrabble",
       "slug": "scrabble",
@@ -202,7 +208,37 @@
         }
       ],
       "confidence": "medium",
-      "notes": "Evidence is organized play, not household play rates. Search results also showed a Philippine National Scrabble Championship 2024 in Cebu and an eight-player Philippine team for the 2021 WESPA Championships (Cebu Daily News), but those pages returned 403 and are not cited."
+      "notes": "Evidence is organized play, not household play rates. Search results also showed a Philippine National Scrabble Championship 2024 in Cebu and an eight-player Philippine team for the 2021 WESPA Championships (Cebu Daily News), but those pages returned 403 and are not cited. Ranked first on 2026-12-01 because its evidence (national tournaments and world-level players) is stronger than Monopoly's, which rests only on editions being sold."
+    },
+    {
+      "rank": 2,
+      "name": "Monopoly",
+      "localName": "Monopoly",
+      "slug": "monopoly",
+      "kind": "board",
+      "why": "Monopoly has had several official Filipino editions since 2005, the latest made with the Department of Tourism, and is a standard family game in Philippine toy stores, a sign of a steady home market.",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_licensed_and_localized_editions_of_Monopoly:_Africa_and_Asia",
+          "title": "List of licensed and localized editions of Monopoly: Africa and Asia",
+          "publisher": "Wikipedia",
+          "supports": "Lists a 2005 edition as \"the first Filipino localization of the board game\", a 2009 edition, a 2012 Here and Now edition with landmarks across the country, and a 2025 Beaches of the Philippines edition."
+        },
+        {
+          "url": "https://www.wheninmanila.com/look-a-classic-board-game-is-getting-a-pinoy-makeover-and-its-all-about-our-beaches/",
+          "title": "LOOK: A Classic Board Game Is Getting a Pinoy Makeover, And It's All About Our Beaches",
+          "publisher": "When In Manila (Andrea Surnit), 18 September 2025",
+          "supports": "Monopoly Beaches of the Philippines is \"a partnership between Gaming Library, Winning Moves, Hasbro, and the Philippine Department of Tourism\", launching \"during Gaming Library's High Stakes event at EDSA Shangri-La on October 3–5, 2025\". The article's claim that this is the first localized edition is contradicted by the 2005 and 2012 editions listed on Wikipedia."
+        },
+        {
+          "url": "https://www.toykingdom.com.ph/blogs/lifestyle/5-classic-indoor-family-games-that-bring-everyone-together",
+          "title": "5 Classic Indoor Family Games that Bring Everyone Together",
+          "publisher": "Toy Kingdom (Philippine toy retailer), 31 August 2023",
+          "supports": "Lists Monopoly and UNO among five classic indoor family games, describing Monopoly as a game where players \"buy, trade, and build properties to get rich\". Retailer page, supporting only."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Editions, a tourism department tie-in, and retail presence show market reach, not play rates. No Philippine sales data or retailer bestseller ranking was found in three passes (Lazada and Shopee pages carry no dated rankings). An Inquirer Lifestyle piece of family Christmas board games naming UNO, Monopoly, and Scrabble (lifestyle.inquirer.net/?p=20134) was found in search but returned 403, so it is not cited."
     },
     {
       "rank": 3,
@@ -289,5 +325,5 @@
       "notes": "Modern because it has a credited designer. Sources document its origin and past tournament popularity, not how many people play it today. Kept at 5 over UNO and Yu-Gi-Oh!, which lack better evidence (see openQuestions)."
     }
   ],
-  "openQuestions": "Second pass ran out of web searches before the traditional list beyond chess could be rechecked. Not settled: whether dama (Filipino checkers) belongs above sungka; current chess play rates beyond the 2008 survey; the original SWS release with the chess question (the Inquirer column and SWS site could not be opened). UNO is likely widely played but only a retailer page (Toy Kingdom) and an unopenable Inquirer Lifestyle piece support it, so it is not listed. Yu-Gi-Oh! has organized play: ygoprodeck.com tournament records list the Yu-Gi-Oh! World Championship Asia Qualifier 2024 Philippines (1 June 2024) at \"216 Duelists\" and Battle Nexus Philippines 2026 (28 March 2026) at \"approx. 230 Duelists\"; it could replace Game of the Generals at 5 if the atlas weighs current organized play over cultural standing. Monopoly at 1 is judgment based on localized editions; no sales or survey data separates it from Scrabble or UNO."
+  "openQuestions": "Third pass (2026-12-01) used most of its search budget on the leads given and moved one pick: mahjong rose to medium on a second national paper. Still unsettled: (1) Monopoly at 1 in modern is judgment. No Philippine sales data, retailer bestseller ranking, or survey separates it from Scrabble (medium, on organized play) or UNO; if the atlas prefers evidence strength over assumed household reach, Scrabble could move to 1. (2) The original SWS release with the chess question was not found; four blog reposts of Mangahas's 30 May 2009 Inquirer column agree on 15.6 percent, and opinion.inquirer.net returns 403. The survey was the ISSP 2007 Leisure Time and Sports module, so the GESIS ISSP 2007 data file may hold the full game-type breakdown for the Philippines (not checked). (3) UNO is likely widely played but only retailer pages and lifestyle lists support it; Philstar, GMA, and Rappler searches found no UNO coverage. (4) Yu-Gi-Oh! has current organized play (ygoprodeck.com lists WCQ Philippines 2025 at about 239 duelists and Battle Nexus Philippines 2026 at about 230), but that is small next to Pokémon and Magic, so Game of the Generals keeps slot 5 on cultural standing; no Game of the Generals tournament since 2009 was found. (5) Dama versus sungka for traditional 5, and pusoy dos at 4, still lack independent sources on current play; most tong-its and pusoy dos coverage online is sponsored content for gaming apps. (6) No Philippine mahjong association or national tournament was found."
 }

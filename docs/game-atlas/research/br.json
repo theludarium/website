@@ -1,8 +1,8 @@
 {
   "iso2": "BR",
   "country": "Brazil",
-  "researchedOn": "2026-11-30",
-  "summary": "Brazilians gather around truco and dominó in bars, squares and family homes, and the country also runs Latin America's biggest live poker tour. On the modern side, two homegrown classics dominate memory and sales: Estrela's Banco Imobiliário and Grow's War. Hobby games are growing fast, but no national survey yet ranks individual titles.",
+  "researchedOn": "2026-12-01",
+  "summary": "Brazilians gather around truco and dominó in bars, squares and family homes, and the country also runs Latin America's biggest live poker tour. On the modern side, homegrown classics dominate memory and sales: Estrela's Banco Imobiliário and Detetive and Grow's War, with UNO the card game of choice for younger players. Hobby games are growing fast, but no national survey yet ranks individual titles.",
   "traditional": [
     {
       "rank": 1,
@@ -153,6 +153,12 @@
           "supports": "Calls it \"uma variação local do jogo internacionalmente conhecido como Monopoly\", launched by Estrela in 1944, and says in 2010 it was named \"brinquedo mais bem-sucedido em vendas na história do Brasil\" with \"mais de 30 milhões de unidades vendidas\"."
         },
         {
+          "url": "https://www.correio24horas.com.br/em-alta/deixaram-saudade-os-brinquedos-da-estrela-que-marcaram-a-infancia-e-divertiram-geracoes-0526",
+          "title": "Deixaram saudade: os brinquedos da Estrela que marcaram a infância e divertiram gerações",
+          "publisher": "Correio (Salvador)",
+          "supports": "20 May 2026: \"Entre os clássicos mais citados está o Banco Imobiliário, um dos jogos de tabuleiro mais populares do Brasil.\""
+        },
+        {
           "url": "https://www.buscape.com.br/jogos-de-tabuleiro-board-games/jogo-banco-imobiliario-grande-estrela",
           "title": "Jogo Banco Imobiliário Grande Estrela",
           "publisher": "Buscapé",
@@ -181,6 +187,12 @@
           "title": "Grow Jogos e Brinquedos",
           "publisher": "Wikipedia",
           "supports": "Grow's founder came back from Europe fascinated with Risk; after release, \"the first five thousand units of War were sold out\", and its success led to a second game in 1973."
+        },
+        {
+          "url": "https://mais.opovo.com.br/reportagens-especiais/jogos-de-tabuleiro/2024/07/12/mercado-de-jogos-de-tabuleiro-se-reinventa-mas-precos-ainda-pesam-para-o-consumidor.html",
+          "title": "Mercado de jogos de tabuleiro se reinventa, mas preços ainda pesam para o consumidor",
+          "publisher": "O Povo (Fortaleza)",
+          "supports": "12 July 2024 report on the Brazilian board game market names \"franquias clássicas como War (Grow), Monopoly (Hasbro), Uno (Mattel) ou Cara a Cara (Estrela)\"."
         }
       ],
       "confidence": "medium",
@@ -188,6 +200,60 @@
     },
     {
       "rank": 3,
+      "name": "UNO",
+      "localName": "UNO",
+      "slug": "uno",
+      "kind": "card",
+      "why": "UNO is described in Brazilian press as a very popular card game among Brazilians, especially the young, and is counted among the classic game franchises on Brazilian shelves.",
+      "evidence": [
+        {
+          "url": "https://www.nsctotal.com.br/cotidiano/quais-sao-as-regras-do-uno-no-mercy",
+          "title": "Quais são as regras do novo “Uno No Mercy” e como comprar no Brasil",
+          "publisher": "NSC Total (Santa Catarina)",
+          "supports": "22 August 2024: \"Uno é um jogo de cartas muito popular entre os brasileiros, principalmente entre os jovens.\""
+        },
+        {
+          "url": "https://mais.opovo.com.br/reportagens-especiais/jogos-de-tabuleiro/2024/07/12/mercado-de-jogos-de-tabuleiro-se-reinventa-mas-precos-ainda-pesam-para-o-consumidor.html",
+          "title": "Mercado de jogos de tabuleiro se reinventa, mas preços ainda pesam para o consumidor",
+          "publisher": "O Povo (Fortaleza)",
+          "supports": "12 July 2024 report on the Brazilian board game market names \"franquias clássicas como War (Grow), Monopoly (Hasbro), Uno (Mattel) ou Cara a Cara (Estrela)\"."
+        },
+        {
+          "url": "https://www.abcdacomunicacao.com.br/fini-e-mattel-lancam-edicao-especial-do-jogo-uno/",
+          "title": "Fini e Mattel lançam edição especial do jogo UNO",
+          "publisher": "ABC da Comunicação",
+          "supports": "17 November 2023: Brazilian candy brand Fini and Mattel launch a special UNO edition. Supporting only: the sales line it quotes (more than 20 million decks a year, best-selling traditional game in the world in 2022, per Circana) is global, not Brazilian."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Sold in Brazil by Mattel and in a local Copag edition (retail listings). No Brazilian sales figures or survey data by title were found; the rank rests on press agreement."
+    },
+    {
+      "rank": 4,
+      "name": "Detetive (Clue)",
+      "localName": "Detetive",
+      "slug": "clue",
+      "kind": "board",
+      "why": "Estrela's Detetive, the Brazilian Clue sold since the late 1970s, is called one of the most popular board games in history by Brazilian press and a tradition among friends and families.",
+      "evidence": [
+        {
+          "url": "https://diariodopara.com.br/noticias/coronel-mostarda-na-biblioteca-com-o-castical-os-sete-suspeitos-e-fiel-ao-espirito-do-classico-jogo-de-tabuleiro-detetive/",
+          "title": "Coronel Mostarda, na biblioteca, com o castiçal: “Os sete suspeitos” é fiel ao espírito do clássico jogo de tabuleiro Detetive",
+          "publisher": "Diário do Pará",
+          "supports": "20 April 2023: \"Lançado no Brasil final dos anos 1970, “Detetive” é um dos jogos de tabuleiro mais populares da história\", one \"que divertiu gerações de famílias e amigos, e até hoje tem o seu público.\" Credits the original 1943 design to Anthony Ernest Pratt, the creator of Cluedo."
+        },
+        {
+          "url": "https://www.correio24horas.com.br/em-alta/deixaram-saudade-os-brinquedos-da-estrela-que-marcaram-a-infancia-e-divertiram-geracoes-0526",
+          "title": "Deixaram saudade: os brinquedos da Estrela que marcaram a infância e divertiram gerações",
+          "publisher": "Correio (Salvador)",
+          "supports": "20 May 2026, on Estrela's classics: \"Banco Imobiliário, Pogobol, Susi e Detetive estão entre os clássicos da fabricante\", and \"Já o Detetive virou tradição entre amigos e famílias\"."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Uses the clue slug because Detetive is Estrela's Brazilian edition of Clue. No unit sales were found; Estrela's own history pages were not reached."
+    },
+    {
+      "rank": 5,
       "name": "Imagem & Ação (picture guessing game)",
       "localName": "Imagem & Ação",
       "slug": "imagem-e-acao",
@@ -208,56 +274,8 @@
         }
       ],
       "confidence": "low",
-      "notes": "A Pictionary-style game owned by Grow, kept on its own slug. No sales figures found."
-    },
-    {
-      "rank": 4,
-      "name": "Perfil (clue-guessing trivia game)",
-      "localName": "Perfil",
-      "slug": "perfil",
-      "kind": "board",
-      "why": "Grow's Perfil is named alongside Imagem & Ação as a game that marked Brazilian childhoods.",
-      "evidence": [
-        {
-          "url": "https://exame.com/en/for-grown-ups-or-for-kids-grows-trump-card-is-betting-on-both",
-          "title": "For grown-ups or for kids? Grow's trump card is betting on both",
-          "publisher": "Exame",
-          "supports": "Names Perfil, Imagem & Ação and Senha as games that marked Brazilian childhoods."
-        }
-      ],
-      "confidence": "low",
-      "notes": "Only one solid source. Detetive (Estrela's Clue) and UNO are strong alternatives for this slot."
-    },
-    {
-      "rank": 5,
-      "name": "Pokémon Trading Card Game",
-      "localName": "Pokémon TCG",
-      "slug": "pokemon-tcg",
-      "kind": "card",
-      "why": "Pokémon cards are printed in Portuguese by Copag, Brazil's dominant card maker, and São Paulo hosts the Latin America International Championships.",
-      "evidence": [
-        {
-          "url": "https://istoedinheiro.com.br/rei-do-baralho-2",
-          "title": "Rei do baralho",
-          "publisher": "IstoÉ Dinheiro",
-          "supports": "2011 profile says Copag holds \"cerca de 90% de participação no mercado brasileiro\" of playing cards and that Pokémon trading card games are among its \"maiores destaques recentes\"."
-        },
-        {
-          "url": "https://labs.limitlesstcg.com/0046/player/686",
-          "title": "International Championship São Paulo BR",
-          "publisher": "Limitless TCG",
-          "supports": "Tournament record for the International Championship in São Paulo, November 21 to 23, 2025, listing 2,117 players for the event."
-        },
-        {
-          "url": "https://press.pokemon.com/en/2026-Pokemon-Latin-America-International-Champions-Crowned",
-          "title": "2026 Pokémon Latin America International Champions Crowned",
-          "publisher": "The Pokémon Company International",
-          "supports": "Release dated Nov. 23, 2025 from São Paulo lists Pedro Pertusi [BR] as first in the Trading Card Game Masters Division."
-        }
-      ],
-      "confidence": "low",
-      "notes": "The São Paulo event draws players from across the Americas, so its attendance is not a Brazil-only figure."
+      "notes": "A Pictionary-style game owned by Grow, kept on its own slug. No sales figures found. Moved from third to fifth on 1 December 2026, when UNO and Detetive were sourced more strongly."
     }
   ],
-  "openQuestions": "No national survey or title-level sales ranking for Brazil was found; the Radar Tabletop Brasil survey (Asmodee with GoGamers) and Abrinq data cover habits and category growth, not individual games. UNO is almost certainly a top-five modern game in Brazil, sold in local editions by Copag and Mattel, but no source beyond store listings was found, so it is left off. Detetive (Estrela's Clue) is another likely candidate. On the traditional side, tranca, cacheta and damas (checkers) could challenge buraco and poker. The web search budget ran out during this research, so these gaps could not be chased further."
+  "openQuestions": "No national survey or title-level sales ranking for Brazil was found; the Radar Tabletop Brasil survey (Asmodee with GoGamers), Abrinq and Circana data cover habits and category growth (Circana: board game revenue of R$ 306 million in 2023, per O Povo), not individual games. On 1 December 2026 UNO and Detetive (Estrela's Clue) were sourced and entered at third and fourth; Perfil (one Exame mention) and Pokémon TCG (organized play evidence, but São Paulo International Championship attendance is not Brazil-only) dropped off, and Imagem & Ação moved to fifth. Perfil, Pokémon TCG and O Jogo da Vida (The Game of Life; Correio says it \"vendeu milhões de unidades\", without a Brazil figure) are the next candidates. Marketplace bestseller roundups that draw on Amazon (TecMundo) were not used. On the traditional side, tranca, cacheta and damas (checkers) could challenge buraco and poker."
 }

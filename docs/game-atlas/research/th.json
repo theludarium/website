@@ -1,8 +1,8 @@
 {
   "iso2": "TH",
   "country": "Thailand",
-  "researchedOn": "2026-11-30",
-  "summary": "Thailand's own chess, makruk, is the board game most Thais know, and it is far more common there than international chess. Card games with a standard deck, such as pok deng and dummy, are a big part of social life, while Scrabble is promoted in schools almost like a sport and Bangkok hosts the world's largest Scrabble tournament. Hobby board games grew after the pandemic, with board game cafes in Bangkok and Thai editions from local publishers.",
+  "researchedOn": "2026-12-01",
+  "summary": "Thailand's own chess, makruk, is the board game most Thais know, and it is far more common there than international chess. Card games with a standard deck, such as dummy and slave, are a big part of social life, while Scrabble is promoted in schools almost like a sport and Bangkok hosts the world's largest Scrabble tournament. Hobby board games grew after the pandemic, with board game cafes in Bangkok and Thai editions from local publishers.",
   "traditional": [
     {
       "rank": 1,
@@ -105,6 +105,36 @@
       ],
       "confidence": "low",
       "notes": "Best judgment. Kang (ไพ่แคง) is a close alternative for this spot; no independent source ranks either."
+    },
+    {
+      "rank": 5,
+      "name": "Contract bridge",
+      "localName": "บริดจ์",
+      "slug": "bridge",
+      "kind": "card",
+      "why": "Bridge is the Thai card game with the deepest organized play: a national association, a place in the government's inter-school games, more than 200 schools teaching it, and Asian Games medals.",
+      "evidence": [
+        {
+          "url": "https://www.naewna.com/sport/892651",
+          "title": "'ส.กีฬาบริดจ์-กรมพลศึกษา'ลุยเพิ่มเวทีแข่งขัน ต่อยอดผลักดันสู่รุ่นนักเรียน",
+          "publisher": "Naewna",
+          "supports": "\"ปัจจุบันมีโรงเรียนที่มีการเรียนการสอนกีฬาบริดจ์ มากกว่า 200 โรงเรียนทั่วไทย\" (more than 200 schools across Thailand now teach bridge); 261 students in 53 teams from 35 schools in 20 provinces entered the Department of Physical Education school bridge competition (18 June 2025)."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Bridge_at_the_2018_Asian_Games",
+          "title": "Bridge at the 2018 Asian Games",
+          "publisher": "Wikipedia",
+          "supports": "Thailand won a silver medal in the mixed team event and a bronze in the mixed pair event."
+        },
+        {
+          "url": "https://www.pagat.com/national/thailand.html",
+          "title": "Card games in Thailand",
+          "publisher": "Pagat",
+          "supports": "Says bridge \"is often played in clubs\" in Thailand."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Added 2026-12-01 to fill the fifth traditional spot after pok deng was removed as a banker game. Bridge has the best documented organized play of any Thai card game, but it is a club and school game; casual games such as kang (ไพ่แคง) are probably played by more people but have thinner sources. Uses the shared slug bridge."
     }
   ],
   "modern": [
@@ -163,10 +193,16 @@
           "title": "ตลาดบอร์ดเกมยิ่งเล่นยิ่งเติบโตสนุก",
           "publisher": "Marketeer Online",
           "supports": "Uses \"เกมเศรษฐี\" as the example of a family game in the Thai board game market (2 September 2024)."
+        },
+        {
+          "url": "https://thestandard.co/?p=307804",
+          "title": "5 พฤศจิกายน 1935 - 84 ปี 'เกมเศรษฐี' กระดานหัวร้อนในตำนานที่ต้องล้มละลายกันไปข้างหนึ่ง",
+          "publisher": "The Standard",
+          "supports": "Calls the game \"หนึ่งในตำนานความสนุก\" (one of the legends of fun), says \"เวอร์ชันที่ได้รับความนิยมมากที่สุดในประเทศไทยคือเกม 'ซุปเปอร์เศรษฐี'\" (the most popular version in Thailand is Super Settee), and lists further Thai versions such as เศรษฐีไทยแลนด์ (5 November 2019)."
         }
       ],
-      "confidence": "low",
-      "notes": "เกมเศรษฐี is used in Thailand both for licensed Monopoly and for local look-alike sets; no sales figures found."
+      "confidence": "medium",
+      "notes": "Raised to medium on 2026-12-01: two national outlets (Marketeer and The Standard) treat เกมเศรษฐี as the standard family board game, and it exists in several Thai editions and look-alikes. No sales figures found."
     },
     {
       "rank": 4,
@@ -217,5 +253,5 @@
       "notes": "Both sources are press releases from the game's publisher. Counted as modern because it is a published, owned game. Werewolf and Exploding Kittens were also named as Thai party game favorites by Marketeer but with no player data."
     }
   ],
-  "openQuestions": "No national survey splits Thai card play by game, so the order of pok deng, dummy, slave, and kang is judgment. No Thai sales data was found for UNO, Monopoly, or Jenga. The size of the Thai Pokémon TCG player base today is unknown. Pok deng was removed on 2026-11-30: it is played against a banker, which the rulebook excludes as a house game, so the traditional list stands at four until a fifth game is sourced."
+  "openQuestions": "No national survey splits Thai card play by game, so the order of dummy, slave, and bridge is judgment. The Chulalongkorn gambling survey counts card players (about 4.4 million in 2019) but does not split them by game. Kang (ไพ่แคง) is a strong alternative for the traditional list; Thai Wikipedia says many people now enjoy it (https://th.wikipedia.org/wiki/ไพ่แคง), but no independent source was found. No Thai sales data was found for UNO, Monopoly, or Jenga, and no makruk or mak-hot entrant counts at national events were found. The size of the Thai Pokémon TCG player base today is unknown. A-Math evidence is still only the publisher's press releases. Pok deng was removed on 2026-11-30 as a banker game; bridge filled the fifth traditional spot on 2026-12-01."
 }

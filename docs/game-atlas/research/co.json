@@ -1,8 +1,8 @@
 {
   "iso2": "CO",
   "country": "Colombia",
-  "researchedOn": "2026-11-30",
-  "summary": "Colombia's family table is built on parqués, its own take on the pachisi family, and on team dominoes, which is a way of life on the Caribbean coast. Chess is growing fast through free school tournaments, and the card table runs on folk games like 21 and tute. The modern shelf is led by Monopoly and Tío Rico Mc. Pato, the Colombian made property game that has competed with it since the 1970s.",
+  "researchedOn": "2026-12-01",
+  "summary": "Colombia's family table is built on parqués, its own take on the pachisi family, and on team dominoes, which is a way of life on the Caribbean coast. Chess is growing fast through free school tournaments, the card table runs on Spanish-deck games like tute, and poker now has its own national federation. The modern shelf is led by Monopoly and Tío Rico Mc. Pato, the Colombian made property game that has competed with it since the 1970s.",
   "traditional": [
     {
       "rank": 1,
@@ -92,7 +92,7 @@
         }
       ],
       "confidence": "medium",
-      "notes": "No membership total for the Federación Colombiana de Ajedrez (FECODAZ) was found. The tournament figure counts youth entries, not regular adult players."
+      "notes": "No membership total for the Federación Colombiana de Ajedrez (FECODAZ) was found on a third search (1 December 2026); its 2025 rules require players in national qualifiers to belong to a registered club, but no count is published. The tournament figure counts youth entries, not regular adult players."
     },
     {
       "rank": 4,
@@ -110,7 +110,37 @@
         }
       ],
       "confidence": "low",
-      "notes": "Only one source, and it lists games without ranking them. Same slug as Spain's tute. Ni mierda and Tríos (named in the same source), damas chinas (Chinese checkers, named by El País) and poker are alternatives for fourth and fifth."
+      "notes": "Only one source, and it lists games without ranking them. Same slug as Spain's tute. A third pass (1 December 2026) found no Colombian tute league, tournament, or second press source; the only other page calling tute Colombia's top card game was an SEO card-game site, which the rulebook does not accept. Ni mierda and Tríos (named in the same Canal Trece piece) could not be found in any other source."
+    },
+    {
+      "rank": 5,
+      "name": "Poker",
+      "localName": "Póquer / póker",
+      "slug": "poker",
+      "kind": "card",
+      "why": "Poker has been part of Colombian card culture since the 20th century and gained a national federation in 2025, now with university and public servant competitions.",
+      "evidence": [
+        {
+          "url": "https://www.elheraldo.co/deportes/2025/02/17/la-federacion-de-poker-ya-es-una-realidad-en-colombia/",
+          "title": "La Federación de Póker ya es una realidad en Colombia",
+          "publisher": "El Heraldo (Barranquilla)",
+          "supports": "February 2025: the federation's founding assembly was held \"el pasado sábado 15 de febrero de 2025, en la Universidad Areandina de Valledupar\", with leaders of the Cesar, Atlántico and Bolívar poker leagues; says poker was recognized \"por la International Mind Sports Association y el Comité Olímpico Colombiano como una disciplina mental.\""
+        },
+        {
+          "url": "https://www.eluniversal.com.co/deportes/2026/03/19/el-poker-sigue-creciendo-sera-protagonista-en-los-juegos-universitarios/",
+          "title": "El póker sigue creciendo: será protagonista en los Juegos Universitarios",
+          "publisher": "El Universal (Cartagena)",
+          "supports": "19 March 2026: after its official inclusion in ASCUN Deportes, poker \"continúa su proceso de consolidación\" in Colombia, with a regional university event in Santa Marta and its first appearance at the Juegos Nacionales de Funcionarios in Barranquilla. Photo caption: \"El póker crece en Colombia.\""
+        },
+        {
+          "url": "https://canaltrece.com.co/noticias/juegos-de-mesa-colombia-populares-clasicos-espanol/",
+          "title": "Los juegos de mesa de los colombianos",
+          "publisher": "Canal Trece (Colombian public regional TV)",
+          "supports": "On the history of card play in Bogotá: tresillo and tute, \"a los que se añadió en el siglo XX el póker en los clubes sociales de clase alta.\""
+        }
+      ],
+      "confidence": "low",
+      "notes": "Written up as a game, not as gambling. The sources show organized play and history, not how many Colombians play; no player count was found, and the federation's status is disputed by Coljuegos, the gambling regulator, which treats casino poker as a game of chance. Picked over damas chinas (Chinese checkers), which has only one Colombian press mention (El País, Cali, listing it with parqués, bingo and dominó as traditional family games) plus retail listings, and which would also be an edge case, since it began as a published German game (Stern-Halma). Rummy, Tríos and Ni mierda could not be sourced beyond the single Canal Trece list."
     }
   ],
   "modern": [
@@ -180,8 +210,14 @@
       "localName": "UNO",
       "slug": "uno",
       "kind": "card",
-      "why": "UNO is named among the family classics by Colombian press and Colombia's largest retailer.",
+      "why": "UNO is named by Colombian national radio as one of the most popular games for a night in, and by Colombian press and the country's largest retailer as a family classic.",
       "evidence": [
+        {
+          "url": "https://lakalle.bluradio.com/sociedad/informacion-de-servicio/conoce-las-reglas-para-jugar-uno-muchos-lo-hacen-mal-so35",
+          "title": "Conoce las reglas para jugar UNO; muchos lo hacen mal",
+          "publisher": "La Kalle (Blu Radio, Caracol group)",
+          "supports": "16 June 2024: \"Dentro de los juegos de mesa más populares en las noches de diversión en Colombia se encuentra el UNO\"."
+        },
         {
           "url": "https://www.elpais.com.co/entretenimiento/volver-a-los-juegos-de-mesa-una-opcion-para-descansar-de-la-tecnologia-en-la-cuarentena.html",
           "title": "Volver a los juegos de mesa: una opción para descansar de la tecnología en la cuarentena",
@@ -195,8 +231,8 @@
           "supports": "Category text names UNO, Monopoly, Tio Rico, Jenga o Basta as classics que se adaptan a todas las edades. Seen in a search result snippet; the page blocked automated fetching, so the wording could not be checked in full."
         }
       ],
-      "confidence": "low",
-      "notes": "No Colombian sales or survey data found. Its place rests on recommendation lists."
+      "confidence": "medium",
+      "notes": "Raised from low on 1 December 2026: two Colombian news outlets now agree, plus the Éxito category text. Still no Colombian sales or survey data."
     },
     {
       "rank": 4,
@@ -241,5 +277,5 @@
       "notes": "One source, and the attendance figure it gives (61 Masters players) is for the video game side, not the card game. Magic: The Gathering is an equal candidate; no Colombian figures were found for either."
     }
   ],
-  "openQuestions": "No Colombian survey of games played and no Colombian toy market data by title were found; Fenalco reported only that board game sales rose 80 percent in the first month of lockdown (El Tiempo). The modern list after Monopoly and Tío Rico rests on recommendation lists, and fifth place is a placeholder for collectible card games. The card game picks (21, tute) rest on one Canal Trece article; Ni mierda, Tríos, poker and rummy are all plausible. Damas chinas (Chinese checkers) is named as a family tradition by El País and may belong on the traditional list. No membership figure was found for the Colombian chess federation or for organized dominoes. Veintiuna (21) was removed on 2026-11-30: it is played against a banker, which the rulebook excludes as a house game, so the traditional list stands at four until a fifth game is sourced (damas chinas, poker, and rummy are the leads)."
+  "openQuestions": "No Colombian survey of games played and no Colombian toy market data by title were found; Fenalco reported only that board game sales rose 80 percent in the first month of lockdown (El Tiempo). The modern list after Monopoly and Tío Rico rests on press and retailer lists, and fifth place is a placeholder for collectible card games (Magic: The Gathering is an equal candidate). Veintiuna (21) was removed on 2026-11-30 because it is played against a banker. On 1 December 2026 poker was added as fifth traditional game on organized play evidence (a federation founded in 2025, university competition), but there is no count of players, and its standing as a sport is disputed by the regulator Coljuegos. Damas chinas (Chinese checkers) is the main alternative: El País names it as a family tradition, but no second Colombian source was found. Tute still rests on one Canal Trece article; Ni mierda and Tríos, named in the same piece, turned up in no other source, so their rules and reach are unknown. No membership figure was found for the Colombian chess federation (FECODAZ) or for organized dominoes. A search result claimed Portafolio (2015) reported Colombian Monopoly unit sales and category share, but the article itself has no such figures, so nothing was cited."
 }

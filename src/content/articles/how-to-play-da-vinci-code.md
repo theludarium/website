@@ -56,7 +56,7 @@ When all of your tiles are face up, you are out. The game continues until only o
 
 ## Where the world plays it
 
-[South Korea](/world/south-korea/) has made The Da Vinci Code one of its everyday family games. In the first half of 2026 it was the third best-selling family game at Korea Boardgames, its Korean publisher, and the second best seller there with women over 40. See what else South Korea plays, and explore the rest of the world, on [The Game Atlas](/world/).
+The Da Vinci Code sells well in South Korea: in the first half of 2026 it was the third best-selling family game at Korea Boardgames, its Korean publisher, and the second best seller there with women over 40. See what South Korea and every other country play most on [The Game Atlas](/world/).
 
 ## Sources
 

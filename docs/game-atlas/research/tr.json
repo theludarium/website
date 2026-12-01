@@ -1,7 +1,7 @@
 {
   "iso2": "TR",
   "country": "Turkey",
-  "researchedOn": "2026-11-30",
+  "researchedOn": "2026-12-01",
   "summary": "Turkish game life centers on the kahvehane, the neighborhood coffeehouse, where okey tiles and tavla boards are always out. Chess has become a mass school and club activity, with more licensed players than any other sport in the country. Modern box games are a smaller, mostly family and party market led by Hasbro and Mattel classics.",
   "traditional": [
     {
@@ -23,10 +23,16 @@
           "title": "Turkey's favorite coffeehouse games go digital in time of pandemic",
           "publisher": "Daily Sabah",
           "supports": "Describes okey as \"a blend of mahjong and rummy which is wildly popular in the coffeehouses across the country\"."
+        },
+        {
+          "url": "https://www.dha.com.tr/video/48-yillik-gelenek-bozulmadi-amator-futbol-kulubunden-baba-hindi-odullu-okey-turnuvasi-video-2785577",
+          "title": "48 yıllık gelenek bozulmadı: amatör futbol kulübünden baba hindi ödüllü okey turnuvası",
+          "publisher": "Demirören Haber Ajansı (DHA), 27 December 2025",
+          "supports": "A Zonguldak amateur football club's fundraising okey tournament reached its 48th year: \"Bu sene 48'incisini yaptığımız geleneksel hindi turnuvasının finaline geldik\", and \"196 kişinin katıldığı turnuvanın finali\"."
         }
       ],
       "confidence": "medium",
-      "notes": "Traditional: no owner, played with common tile sets. The 80 percent figure comes from a heritage inventory file built from community testimony, not a national survey. Okey 101 (101 Okey) is a widely played variant counted here under okey."
+      "notes": "Traditional: no owner, played with common tile sets. The 80 percent figure comes from a heritage inventory file built from community testimony, not a national survey. Okey 101 (101 Okey) is a widely played variant counted here under okey. Third pass added a national news agency report of a 48-year-old local okey tournament with 196 players; local organized play only, no national federation."
     },
     {
       "rank": 2,
@@ -53,10 +59,22 @@
           "title": "Top Tavla tips for expats to play like a Turk",
           "publisher": "Daily Sabah (11 October 2014)",
           "supports": "Says tavla \"can easily be considered Turkey's national game\" and \"Any tea garden or coffeehouse will always have tavla.\""
+        },
+        {
+          "url": "https://www.evrensel.net/yazi/94007/satranci-birak-tavlaya-bak",
+          "title": "Satrancı bırak tavlaya bak",
+          "publisher": "Evrensel (Evrensel Bilgin), 9 December 2023",
+          "supports": "\"Türkiye Tavla Birliğinin düzenlediği 2023 Tavla Şampiyonası’nda verilecek toplam ödül “285 bin TL”\", which the columnist compares with the 225,000 TL offered at the Turkish Chess Federation's national championship, noting tavla is not a recognized sport."
+        },
+        {
+          "url": "https://www.bursahakimiyet.com.tr/bursa/bursa-gemlik-te-tavla-tutkunlari-ayni-masada-bulusacak-buyuk-turnuva-icin-geri-sayim-1682510",
+          "title": "Gemlik'te tavla tutkunları aynı masada buluşacak",
+          "publisher": "Bursa Hakimiyet (3 August 2026)",
+          "supports": "Gemlik Municipality held a tavla tournament \"Balıkpazarı Mahallesi kahvehanelerinde\", open to \"Her yaştan tavla tutkunu\", as part of its August cultural program."
         }
       ],
       "confidence": "medium",
-      "notes": "No national federation exists yet; a Türkiye Tavla Birliği runs championships. No survey gives a player count."
+      "notes": "Tavla is not a recognized sport in Turkey, so there is no federation license count. The Türkiye Tavla Birliği runs a national championship (2023 prize pool 285,000 TL, per Evrensel), and municipalities stage coffeehouse tournaments. No survey gives a player count."
     },
     {
       "rank": 3,
@@ -180,7 +198,7 @@
       "localName": "Tabu",
       "slug": "taboo",
       "kind": "party",
-      "why": "Tabu is the classic Turkish party game and is named alongside Monopoly as a household standard.",
+      "why": "Tabu is the classic Turkish party game: Hasbro had released six Turkish versions by 2013, national papers have called it a household standard for 25 years, and it is the template other Turkish word games copy.",
       "evidence": [
         {
           "url": "https://www.webtekno.com/eglenceli-kutu-oyunlari-h139406.html",
@@ -201,14 +219,26 @@
           "supports": "Introduces Tabu to Turkish readers as \"Yetişkin oyunlarının en yenisi\", sold through the distributor Intertoy, which was already preparing new cards."
         },
         {
+          "url": "https://www.capital.com.tr/kose-yazisi/kose-yazisi-433671/tuketiciyi-surece-dahil-ettik",
+          "title": "Tüketiciyi sürece dahil ettik",
+          "publisher": "Capital (1 April 2013), quoting Arzu Çeltekoğlu, Hasbro Türkiye and MENA marketing director",
+          "supports": "Hasbro Türkiye announced \"Tabu’nun 6’ncı versiyonu\", due in August 2013, with a Facebook contest (\"100 Ünlü Tabu Ustası Aranıyor\") in which Turkish fans proposed cards, and \"en beğendiğimiz 100 kart, oyundaki yerini alacak\"."
+        },
+        {
+          "url": "https://www.cumhuriyet.com.tr/haber/ulku-ocaklarindan-tabuya-rakip-oyun-ocaktabul-1812891",
+          "title": "Ülkü Ocaklarından 'Tabu'ya rakip oyun: Ocaktabul",
+          "publisher": "Cumhuriyet (11 February 2021)",
+          "supports": "National news that the Ülkü Ocakları foundation released \"tabu oyununa benzeyen bir kutu oyunu\" called Ocaktabul; the story frames it as a rival to Tabu, which it describes as \"klasik bir kart oyunu\" released by Hasbro in 1989."
+        },
+        {
           "url": "https://www.haberturk.com/stil/yariyil-tatili-icin-15-oyun-3758690",
           "title": "Yarıyıl tatili için kutu oyunları",
           "publisher": "Habertürk (26 January 2025)",
           "supports": "Includes Tabu in a national newspaper's list of 13 box games for the school mid-term break, alongside UNO Flip, Monopoly, Jenga, and Scrabble."
         }
       ],
-      "confidence": "low",
-      "notes": "Hasbro brand, on sale in Turkey since at least 1999. Turkish press has treated it as a household classic for 25 years, but none of the sources measures play or sales, so it stays low."
+      "confidence": "medium",
+      "notes": "Hasbro brand, on sale in Turkey since at least 1999. Raised from low to medium in the third pass: five national outlets (Hürriyet 1999, Capital 2013, Cumhuriyet 2021, Webtekno 2023, Habertürk 2025) agree it is an established Turkish classic, and six localized Turkish versions by 2013 show a lasting home market. None measures play or sales, so it does not reach high."
     },
     {
       "rank": 3,
@@ -229,10 +259,16 @@
           "title": "Yarıyıl tatili için kutu oyunları",
           "publisher": "Habertürk (26 January 2025)",
           "supports": "Lists UNO Flip first in a national newspaper's selection of 13 box games for the school mid-term break."
+        },
+        {
+          "url": "https://www.gazetevatan.com/gundem/2026nin-en-populer-yilbasi-kart-oyunlari-iskambil-ile-evde-eglenceli-oyunlar-2338375",
+          "title": "2026’nın En Popüler Yılbaşı Kart Oyunları: İskambil ile Evde Eğlenceli Oyunlar",
+          "publisher": "Gazete Vatan (31 December 2025)",
+          "supports": "The page links a companion Gazete Vatan guide headlined \"UNO Nasıl Oynanır? 2026 Yılbaşı Gecesi İçin En Popüler Aile Oyunu Rehberi\". Headline only; the companion piece was not opened."
         }
       ],
       "confidence": "low",
-      "notes": "Seller counts show availability, not plays (the first pass recorded 226 sellers; the count moves day to day). Search results also show UNO editions on the supermarket chain Migros's site (not opened), which points to mass reach, but no Turkish news coverage of UNO play was found. Could rank above Tabu."
+      "notes": "Seller counts show availability, not plays (Akakçe showed 221 sellers for Uno Kartlar W2087 on 1 December 2026; the count moves day to day). UNO is also sold through the supermarket chain Migros, and Hürriyet, Webtekno, and other national outlets run UNO rules guides, which points to mass reach. No Turkish sales figure, tournament, or survey was found. Could rank above Tabu on availability alone."
     },
     {
       "rank": 4,
@@ -289,5 +325,5 @@
       "notes": "Weakest pick on the list. No Turkish Scrabble federation or national championship was found; the only Turkish tournament found was an English-practice event at Erzurum Technical University (December 2025), which says nothing about Turkish-language play. Turkish word-game play has largely moved to apps such as Kelimelik, which is not Scrabble. Chosen over Risk, Rummikub, Pictionary, and Trivial Pursuit because it has the most Turkish press mentions; Kızma Birader appears in the same lists but is a ludo-family game, so it belongs on the traditional side if anywhere."
     }
   ],
-  "openQuestions": "No Turkish survey or title-level sales data for board games was found, so the modern list leans on retail popularity and press mentions; Hürriyet (1999) and Habertürk (2025) give the clearest picture of the mass-market set (Monopoly, Tabu, Jenga, Scrabble, UNO). The fifth modern pick, Scrabble, is low and could fairly be swapped for Trivial Pursuit, Risk, or Rummikub if better Turkish evidence turns up. Searches for Turkish box game sales rankings, a Hasbro or Mattel Türkiye bestseller statement, a consumer survey, and UNO or batak tournaments all came up empty; Steam rankings dominate Turkish \"en çok satan oyun\" results. Batak stays low and now ranks below pişti, which has two national newspaper sources; King or Turkish draughts could still replace batak. Taboo uses slug taboo, which is not on the shared list. Web search budget ran out late in this pass."
+  "openQuestions": "Third pass (2026-12-01): no Turkish survey, toy association report, or title-level sales data for board games was found. TÜİK's 2025 Time Use Survey reports only a combined hobbies and games category, Euromonitor's 2026 Türkiye report summary does not break out board games, and Trendyol, Hepsiburada, and Teknosa bestseller pages refused automated access, so the modern list still leans on retail popularity and press mentions. Tabu rose to medium on Hasbro Türkiye's localized editions and wider national press. Still unsettled: (1) UNO versus Tabu order: UNO leads on retail availability, Tabu on press coverage. (2) Scrabble at 5 is the weakest pick and could be swapped for Trivial Pursuit, Risk, or Rummikub if Turkish evidence turns up; no Turkish Scrabble championship was found. (3) Jenga rests on three press mentions. (4) Batak stays low; searches for batak tournaments or newspaper descriptions of it as most played found only app-store claims, so King or Turkish draughts could still replace it. (5) A search summary mentioned an Akakçe list of the five most purchased board games (three Monopoly editions, Uno No Mercy, and a Goliath game), but it did not appear on the Akakçe pages opened, so it is not cited. Taboo uses slug taboo, which is not on the shared list."
 }

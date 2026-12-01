@@ -63,7 +63,7 @@ If two players reach the end together, the tie goes to the player who answered t
 
 ## Where the world plays it
 
-Perfil appears in the rankings of [Brazil](/world/brazil/) on The Game Atlas, alongside Grow's drawing game Imagem & Ação. Explore more countries on [The Game Atlas](/world/).
+Perfil comes from Grow, the Brazilian publisher behind the drawing game [Imagem & Ação](/articles/how-to-play-imagem-e-acao/). See what Brazil and every other country play most on [The Game Atlas](/world/).
 
 ## Sources
 

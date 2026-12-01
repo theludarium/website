@@ -1,8 +1,8 @@
 {
   "iso2": "KE",
   "country": "Kenya",
-  "researchedOn": "2026-11-30",
-  "summary": "In Kenya, draughts is the street game: two players hunched over a board with bottle tops for pieces, plus a long-running bank and corporate league. Chess is booming in schools, with national youth championships of 7,000 to 8,000 players, and Kadi, the local shedding game Kenyans also call poker, is the card game at home. On the coast, bao is a respected art, and other Kenyan communities play their own count-and-capture versions under local names.",
+  "researchedOn": "2026-12-01",
+  "summary": "In Kenya, draughts is the street game: two players hunched over a board with bottle tops for pieces, plus a long-running bank and corporate league. Chess is booming in schools, with national youth championships of 7,000 to 8,000 players, and Kadi, the local shedding game Kenyans also call poker, is the card game at home. On the coast, bao is a respected art, and on the modern shelf Scrabble has a national federation while Monopoly, UNO and the Kenyan-made property game Kumiliki fill family game cupboards.",
   "traditional": [
     {
       "rank": 1,
@@ -53,6 +53,12 @@
           "title": "Kenya Prisons Service joins as chess popularity soars",
           "publisher": "The Star (Kenya)",
           "supports": "July 2026: chess \"is rising fast in the country\"; a club official says youth championships have \"a minimum of 10,000 participants\" and \"The growth trajectory of chess in Kenya has been massive in the last six years.\""
+        },
+        {
+          "url": "https://www.businessdailyafrica.com/lifestyle/society/Indoor-games-sell-out-as-Kenyans-chess/3405664-5559524-kwmk29z/index.html",
+          "title": "Indoor games sell out as Kenyans chess, puzzle away boredom",
+          "publisher": "Business Daily (Nation Media Group)",
+          "supports": "Lockdown 2020: a Tuskys supermarket manager in Ongata Rongai says \"Chess games for both children and adults are no longer in stock but we have ordered for more.\""
         }
       ],
       "confidence": "high",
@@ -124,7 +130,7 @@
       "localName": "Ludo",
       "slug": "ludo",
       "kind": "board",
-      "why": "Ludo is a familiar family board game in Kenya, but the only evidence is a passing mention and local retail listings.",
+      "why": "Ludo is a familiar family board game in Kenya, named by the country's largest toy chain among the board games people were buying in 2020.",
       "evidence": [
         {
           "url": "https://the-star.co.ke/sasa/entertainment/2020-12-18-the-wordilicious-game-of-scrabble",
@@ -133,14 +139,20 @@
           "supports": "A Kenyan player describes \"Coming from a family that used to play everything from Ludo to Monopoly\"."
         },
         {
+          "url": "https://www.businessdailyafrica.com/lifestyle/society/Indoor-games-sell-out-as-Kenyans-chess/3405664-5559524-kwmk29z/index.html",
+          "title": "Indoor games sell out as Kenyans chess, puzzle away boredom",
+          "publisher": "Business Daily (Nation Media Group)",
+          "supports": "21 May 2020, on lockdown sales: ToyWorld Kenya sales director Vinay Shah says \"People are buying more board games including scrabbles, Uno, Chess, Ludo and Monopoly\"; the article adds that Tuskys \"has sold Monopoly sets, Scrabble Mattel, LudoShakes and Ladder games\"."
+        },
+        {
           "url": "https://jiji.co.ke/nairobi-central/books-and-games/small-ludo-board-game-puTN9LfzPG6nnIS81OQE4QWG.html",
           "title": "Small ludo board game",
           "publisher": "Jiji Kenya (classifieds)",
           "supports": "Ludo boards are sold in Nairobi; shows availability only, not how widely it is played."
         }
       ],
-      "confidence": "low",
-      "notes": "Traditional per the rulebook (a renamed pachisi). Picked over snakes and ladders because it at least appears in a Kenyan source. No survey or federation data."
+      "confidence": "medium",
+      "notes": "Traditional per the rulebook (a renamed pachisi). Raised from low on 1 December 2026: a national business paper quoting ToyWorld and Tuskys on lockdown sales now backs The Star's passing mention. Still no survey or federation data. Snakes and ladders is sold with it (often on the back of the same board) but has no Kenyan source of its own."
     }
   ],
   "modern": [
@@ -187,6 +199,12 @@
           "title": "Oyende reigns supreme at national championships",
           "publisher": "The Star (Kenya)",
           "supports": "October 2019: national championships with an \"18-round premier division\" and Divisions B and C with promotion between tiers."
+        },
+        {
+          "url": "https://www.businessdailyafrica.com/lifestyle/society/Indoor-games-sell-out-as-Kenyans-chess/3405664-5559524-kwmk29z/index.html",
+          "title": "Indoor games sell out as Kenyans chess, puzzle away boredom",
+          "publisher": "Business Daily (Nation Media Group)",
+          "supports": "21 May 2020, on lockdown sales: ToyWorld Kenya sales director Vinay Shah says \"People are buying more board games including scrabbles, Uno, Chess, Ludo and Monopoly\"; a Tuskys manager adds \"Balls and scrabbles for adults are also selling fast.\""
         }
       ],
       "confidence": "high",
@@ -217,10 +235,16 @@
           "title": "Bao Box",
           "publisher": "Afar",
           "supports": "Describes Bao Box in Nairobi as \"Kenya's first board-game café\", with shelves of \"all the famous board games like Monopoly, Settlers of Catan\"."
+        },
+        {
+          "url": "https://www.businessdailyafrica.com/lifestyle/society/Indoor-games-sell-out-as-Kenyans-chess/3405664-5559524-kwmk29z/index.html",
+          "title": "Indoor games sell out as Kenyans chess, puzzle away boredom",
+          "publisher": "Business Daily (Nation Media Group)",
+          "supports": "21 May 2020, on lockdown sales: ToyWorld Kenya sales director Vinay Shah says \"People are buying more board games including scrabbles, Uno, Chess, Ludo and Monopoly\"; Tuskys \"has sold Monopoly sets\", and a Ruiru family interviewed for the story \"is currently playing Monopoly, water guns and cards\"."
         }
       ],
       "confidence": "medium",
-      "notes": "No licensed Kenyan edition was found. Kumiliki, a Kenyan Monopoly-style property game, is sold in Nairobi (purpink.co.ke, jiji.co.ke listings), which points to the format's appeal, but no sales numbers exist."
+      "notes": "No licensed Kenyan edition was found. Kumiliki, a Kenyan Monopoly-style property game, is listed separately below. Business Daily (2020) reports toyshops saw \"the number of customers buying board games has risen by about 60 per cent\" during lockdown, but gives no figures by title."
     },
     {
       "rank": 3,
@@ -228,7 +252,7 @@
       "localName": "Uno",
       "slug": "uno",
       "kind": "card",
-      "why": "UNO is a standard home card game in Kenyan media and on Nairobi game nights, but there is no data on how widely it is played.",
+      "why": "UNO is a standard home card game in Kenyan media and one of the board games Kenya's largest toy chain named as selling in 2020.",
       "evidence": [
         {
           "url": "https://www.the-star.co.ke/news/2023-02-21-card-and-board-games-to-play-at-home",
@@ -237,15 +261,51 @@
           "supports": "21 February 2023: Uno is one of five games recommended to Kenyan readers to play at home, under the line \"Card games and board games are popular games to play\"; the paper explains its rules (\"you match the colour or number of the card\")."
         },
         {
+          "url": "https://www.businessdailyafrica.com/lifestyle/society/Indoor-games-sell-out-as-Kenyans-chess/3405664-5559524-kwmk29z/index.html",
+          "title": "Indoor games sell out as Kenyans chess, puzzle away boredom",
+          "publisher": "Business Daily (Nation Media Group)",
+          "supports": "21 May 2020, on lockdown sales: ToyWorld Kenya sales director Vinay Shah says \"People are buying more board games including scrabbles, Uno, Chess, Ludo and Monopoly\"."
+        },
+        {
           "url": "https://jiji.co.ke/nairobi-central/books-and-games/uno-wild-card-game-iiVLU1GYxE6aLStqMiom9rxW.html",
           "title": "UNO Wild card game",
           "publisher": "Jiji Kenya (classifieds)",
           "supports": "Several UNO editions are sold in Nairobi; shows availability only."
         }
       ],
+      "confidence": "medium",
+      "notes": "Raised from low on 1 December 2026: The Star's home-games piece is now backed by ToyWorld's sales director in Business Daily. No sales figures or survey data by title."
+    },
+    {
+      "rank": 4,
+      "name": "Kumiliki (Kenyan property game)",
+      "localName": "Kumiliki",
+      "slug": "kumiliki",
+      "kind": "board",
+      "why": "Kumiliki, a Kenyan-made property trading game set in Nairobi, was singled out by ToyWorld's sales director among the board games selling in lockdown, the clearest sign of mass sales for any Kenyan-made game.",
+      "evidence": [
+        {
+          "url": "https://www.businessdailyafrica.com/lifestyle/society/Indoor-games-sell-out-as-Kenyans-chess/3405664-5559524-kwmk29z/index.html",
+          "title": "Indoor games sell out as Kenyans chess, puzzle away boredom",
+          "publisher": "Business Daily (Nation Media Group)",
+          "supports": "ToyWorld Kenya sales director Vinay Shah, on board games people were buying in lockdown: \"especially Kumuliki\", which the article calls \"the Kenyan monopoly-like game\"."
+        },
+        {
+          "url": "https://www.paukwa.or.ke/story-series/kegames/kumiliki/",
+          "title": "Kumiliki",
+          "publisher": "Paukwa (Kenyan heritage site)",
+          "supports": "Part of Paukwa's series on Kenyan games: describes Kumiliki as \"a familiar game but with completely homegrown flavor\", a Kenyan version of a well-known board game, with properties in Nairobi neighbourhoods such as South B, Parklands and Kileleshwa."
+        },
+        {
+          "url": "https://paukwa.or.ke/story-series/kegames/games-and-gamestores",
+          "title": "Games and Gamestores",
+          "publisher": "Paukwa (Kenyan heritage site)",
+          "supports": "Lists Kumiliki among the Kenyan games it covers, with Blue Rhino (Village Market, Kenya) as where to get it."
+        }
+      ],
       "confidence": "low",
-      "notes": "Thin evidence; included because it is the only other modern game named in Kenyan press coverage of home games."
+      "notes": "Modern: an owned, published game (Blue Rhino Ltd, Kenya), with its own slug like Colombia's Tío Rico, since it is not a licensed Monopoly. Business Daily spells it Kumuliki. The evidence shows it sells and is well known, not how many Kenyans play it; no sales numbers were found."
     }
   ],
-  "openQuestions": "Second pass (30 November 2026) still found only three defensible modern games. A search for UNO in Kenya turned up nothing beyond The Star's 2023 home-games piece and Jiji classified listings (UNO, UNO Stacko, Phase 10). Afar's note on the Bao Box cafe in Nairobi names Monopoly and Settlers of Catan on its shelves, which shows a hobby scene but not mass play, so Catan stays out. The web search budget ran out partway through this pass, so Kenyan searches for Jenga, Catan, Kumiliki, and ludo were not run; a follow-up should try nation.africa, the-star.co.ke, and standardmedia.co.ke for those names. UNO and ludo remain low: no new Kenyan source was found for either. Codenames, Dixit, Exploding Kittens and Kenyan-made games (Kumiliki, Kenya at 50) turn up at Nairobi board game cafes and meetups, but nothing shows how widely they are played, so they are left out rather than padded. No national survey of game play exists for Kenya; the GeoPoll Gaming in Africa reports cover video games and the Ipsos and GeoPoll Kenya surveys cover betting. The Kenya Times profile of draughts grandmaster Crispin Odhiambo was blocked (403) and The Standard's draughts pieces are paywalled after the opening, so the size of the Kenya Draughts Association is unknown. The WESPA Kenya profile (800+ rated players) and the WESPA Kenya ranking page both returned 404 on recheck; the 800+ figure still comes only from the search excerpt, now backed by Scrabble Kenya's own site (12 or more national competitions a year). The SAGE encyclopedia line on checkers versus chess could not be read on recheck and was dropped from the evidence. The order of draughts and chess is a judgment call: chess has the numbers, draughts has the streets. Kadi could be argued as either `kadi` or a crazy-eights family slug if one is added later."
+  "openQuestions": "Third pass (1 December 2026) added a fourth modern game, Kumiliki, on the strength of a 2020 Business Daily report quoting ToyWorld Kenya's sales director, and raised UNO and ludo to medium on the same report. A fifth modern game could not be defended. Jenga shows up only in Jiji classified listings and a Capital FM game-night piece that blocked fetching (403), so its wording could not be checked; Catan appears only on Bao Box cafe shelves (Afar) and in classifieds; Codenames, Dixit, Exploding Kittens, Monopoly Deal, Coup and Kenyan-made games such as Kenya at 50 turn up at Nairobi meetups (The Social Tournament) with no sign of wider play. The list is left at four rather than padded. No national survey of game play exists for Kenya; the GeoPoll Gaming in Africa reports cover video games and the Ipsos and GeoPoll Kenya surveys cover betting. The Kenya Times profile of draughts grandmaster Crispin Odhiambo was blocked (403) and The Standard's draughts pieces are paywalled after the opening, so the size of the Kenya Draughts Association is unknown. The WESPA Kenya profile (800+ rated players) still comes only from a search excerpt, backed by Scrabble Kenya's own site. The order of draughts and chess is a judgment call: chess has the numbers, draughts has the streets. Kadi could be argued as either `kadi` or a crazy-eights family slug if one is added later. Snakes and ladders is sold alongside ludo (Business Daily) and could challenge ludo for fifth traditional place if a Kenyan source on play turns up."
 }

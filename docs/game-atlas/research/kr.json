@@ -1,8 +1,8 @@
 {
   "iso2": "KR",
   "country": "South Korea",
-  "researchedOn": "2026-11-30",
-  "summary": "In South Korea the family game table means hwatu cards and yut sticks, especially at Seollal and Chuseok, when relatives gather for Go-Stop and yunnori. Baduk (Go) carries the board game tradition, and about one adult in five can still play it, while modern favorites include the homegrown classic Blue Marble and imports like UNO, Halli Galli, and Rummikub.",
+  "researchedOn": "2026-12-01",
+  "summary": "In South Korea the family game table means hwatu cards and yut sticks, especially at Seollal and Chuseok, when relatives gather for Go-Stop and yunnori. Baduk (Go) and janggi carry the board game tradition, with about one adult in five able to play baduk. The modern table is led by the homegrown property game Blue Marble, sold since 1982, and by the bell-slapping card game Halli Galli, with Rummikub, UNO, and a booming Pokemon card scene close behind.",
   "traditional": [
     {
       "rank": 1,
@@ -59,10 +59,16 @@
           "title": "Go-Stop",
           "publisher": "English Wikipedia",
           "supports": "Citing the National Folk Museum of Korea's Encyclopedia of Korean Seasonal Customs (2014): \"The game is the most popular Hwatu-type game in South Korea.\""
+        },
+        {
+          "url": "https://www.imaeil.com/page/view/2004121009393812536",
+          "title": "국민 10명 중 6명 \"고스톱은 좋은 오락\"",
+          "publisher": "Maeil Shinmun (매일신문), reporting a Korea Gallup survey",
+          "supports": "December 2004, Korea Gallup's '고스톱 이용실태와 태도 면접조사' of 1,507 adults aged 20 and over: \"'고스톱은 심심풀이가 되는 좋은 오락'이라는 데 동의한 사람이 전체의 60.1%였다\", up from 49.8% four years earlier."
         }
       ],
       "confidence": "high",
-      "notes": "The Gallup survey only asked about Seollal, a holiday that favors yunnori, so Go-Stop stays first on the strength of being played year round at every kind of gathering. The survey is from 2015, and more than half of respondents played no game with family that holiday. Seotda (섰다) is the other widely played hwatu game, usually for money."
+      "notes": "The Gallup Seollal survey only asked about one holiday, which favors yunnori, so Go-Stop sits second despite being played year round at every kind of gathering. Gallup ran a dedicated survey of Go-Stop use in 2004, which shows how mainstream the game is, but the report of it found here gives attitudes, not the share who play. Seotda (섰다) is the other widely played hwatu game, usually for money."
     },
     {
       "rank": 3,
@@ -70,8 +76,14 @@
       "localName": "바둑",
       "slug": "go",
       "kind": "board",
-      "why": "About one Korean adult in five can play baduk, according to the Korea Baduk Association's own survey, though that share has fallen steadily since the 1990s.",
+      "why": "About one Korean adult in five can play baduk, according to the Korea Baduk Association's own survey, and Gallup found 8% of Koreans aged 13 and over played it in the past year.",
       "evidence": [
+        {
+          "url": "https://kbaduk.or.kr/bbs/view/basic/press_release/28/www.kbaduk.or.kr",
+          "title": "[2024년 3월 14일] 국내 바둑 인구는 883만명",
+          "publisher": "Korea Baduk Association (대한바둑협회)",
+          "supports": "Press release on the association's 2023 survey 「바둑 국민인식 및 이용 실태 조사 보고서」 (conducted by T&O Korea with support from the culture ministry): people who can play baduk are about 20% of the population, \"약 883만 명\"; 74.7% of them are men."
+        },
         {
           "url": "https://www.newsis.com/view/NISX20240329_0002681089",
           "title": "이창호·커제도 반대했지만…명지대 바둑학과 문 닫는다",
@@ -79,20 +91,20 @@
           "supports": "March 2024, citing the 대한바둑협회 report 바둑에 대한 국민인식 및 이용 실태조사 보고서: \"바둑을 둘 줄 아는 인구의 추산 비율은 지난 1992년 36.3%에서 지난해 20.0%로 떨어졌다.\" Nearly half of those who can play are men aged 60 and over."
         },
         {
+          "url": "https://www.gallup.co.kr/gallupdb/reportContent.asp?seqNo=1593",
+          "title": "마켓70 2025 (5) 운동 외 여가 활동 12종 경험률",
+          "publisher": "Korea Gallup (한국갤럽)",
+          "supports": "March to July 2025, 5,251 people aged 13 and over: annual experience rate for \"바둑(온라인 포함) 8%\"; men 14%, women 3%. Gallup adds that baduk, played mainly by middle-aged and older men, has moved online and barely changed since before the pandemic."
+        },
+        {
           "url": "https://www.newswire.co.kr/newsRead.php?no=559594",
           "title": "바둑의 대세는 '인터넷 대국'…한국갤럽, '2011년 한국인과 바둑' 조사결과 발표",
           "publisher": "Korea Gallup (한국갤럽), via Newswire",
           "supports": "July 2011, survey of 1,501 adults aged 19 and over: \"23.0%\" can play baduk (2004 \"20.3%\", 1992 \"36.3%\"); among those who can play, 66.6% had played online in the past year."
-        },
-        {
-          "url": "https://www.intergofed.org/asia/",
-          "title": "Asia members",
-          "publisher": "International Go Federation",
-          "supports": "Lists the Korean Baduk Association as South Korea's member association since 1982."
         }
       ],
       "confidence": "high",
-      "notes": "Knowing how to play is not the same as playing regularly; Gallup found most baduk players now play online rather than across a board. Ranked below the two holiday games because their surveys measure actual play."
+      "notes": "Knowing how to play is not the same as playing regularly; Gallup found most baduk players now play online rather than across a board. Ranked below the two holiday games because their surveys measure actual play by a larger share of adults."
     },
     {
       "rank": 4,
@@ -100,8 +112,20 @@
       "localName": "장기",
       "slug": "janggi",
       "kind": "board",
-      "why": "Korea's own form of chess and its second classic board game after baduk, though no player numbers were found.",
+      "why": "Korea's own form of chess, which the Korea Janggi Association says has more than ten million folk players, more than baduk.",
       "evidence": [
+        {
+          "url": "https://www.asiatime.co.kr/article/20141102066000",
+          "title": "전만황 대한장기협회장 \"장기는 회사 오너의 길을 제시하는 정신스포츠\"",
+          "publisher": "Asia Times Korea (아시아타임즈)",
+          "supports": "November 2014 interview with the president of the Korea Janggi Association (대한장기협회): \"1000만 명 이상으로 추정되는 민속장기 동호인\" and \"통계 상 전국 인구 중 바둑보다 장기 인구가 더 많은\"; the association counts about 500 dan-ranked players nationwide."
+        },
+        {
+          "url": "https://encykorea.aks.ac.kr/Article/E0048325",
+          "title": "장기",
+          "publisher": "Encyclopedia of Korean Culture (한국민족문화대백과사전), Academy of Korean Studies",
+          "supports": "Defines janggi as \"두 사람이 장기판을 가운데 두고 마주앉아 알을 번갈아 가며 두어서 승부를 내는 민속놀이\" and describes boards set out under village trees, in sarangbang rooms, and in shops, played regardless of age."
+        },
         {
           "url": "https://en.wikipedia.org/wiki/Janggi",
           "title": "Janggi",
@@ -109,8 +133,8 @@
           "supports": "Describes janggi as a game \"popular on the Korean Peninsula.\""
         }
       ],
-      "confidence": "low",
-      "notes": "Related to xiangqi but with its own pieces and rules, so it gets its own slug. Neither the Gallup baduk survey nor the Seollal games survey reported janggi."
+      "confidence": "medium",
+      "notes": "Related to xiangqi but with its own pieces and rules, so it gets its own slug. The ten million figure is the association's own estimate, and the statistic it cites for janggi outnumbering baduk is not named, so janggi stays below baduk, which has survey data. The National Leisure Activity Survey groups janggi with baduk and chess in one item, so it cannot separate them."
     },
     {
       "rank": 5,
@@ -118,17 +142,29 @@
       "localName": "오목",
       "slug": "gomoku",
       "kind": "board",
-      "why": "Five in a row on a baduk board is the first board game many Korean children learn, and Korea has its own common house rules for it.",
+      "why": "Five in a row on a baduk board is a common casual and online game in Korea, with its own house rules and an association since 2002.",
       "evidence": [
         {
           "url": "https://ko.wikipedia.org/wiki/오목",
           "title": "오목",
           "publisher": "Korean Wikipedia",
           "supports": "Refers to \"한국인들이 흔히 두는 일반 오목(육목 무효, 삼삼 금지)\" (the ordinary omok Koreans commonly play) and contrasts Korean rules with Japanese renju."
+        },
+        {
+          "url": "https://star.ohmynews.com/NWS_Web/OhmyStar/at_pg.aspx?CNTN_CD=A0000102984",
+          "title": "각광받는 두뇌스포츠 '오목'의 실태",
+          "publisher": "OhmyStar (오마이스타)",
+          "supports": "January 2003: \"최근 오목이 온라인 게임 중에서 각광받는 두뇌스포츠로 떠오르고 있다\"; online omok players are mostly in their teens to thirties, but in Korea omok is still seen as \"단순한 놀이문화\"."
+        },
+        {
+          "url": "https://encykorea.aks.ac.kr/Article/E0038235",
+          "title": "오목",
+          "publisher": "Encyclopedia of Korean Culture (한국민족문화대백과사전), Academy of Korean Studies",
+          "supports": "Defines omok as a folk game on a baduk board, notes that the Korea Omok Association was founded in 2002 to run tournaments and award ranks, but also says \"우리나라에서는 놀이방법이 간단하여 승패가 쉽게 결정되므로 아기자기한 맛이 없어 널리 놀이되지는 않는다.\""
         }
       ],
       "confidence": "low",
-      "notes": "Thin evidence; Seotda (hwatu) or mahjong could also fill this spot."
+      "notes": "Still thin, and the sources disagree: Korean Wikipedia speaks of the omok Koreans commonly play, while the Encyclopedia of Korean Culture says it is not widely played. Kept because no better-supported fifth game was found; Seotda (hwatu) is the main alternative."
     }
   ],
   "modern": [
@@ -138,8 +174,20 @@
       "localName": "부루마블",
       "slug": "blue-marble",
       "kind": "board",
-      "why": "Korea's homegrown take on the property trading game, sold since 1982 and described as a word-of-mouth legend.",
+      "why": "Korea's homegrown property trading game, sold since 1982, with an estimated 16 to 17 million copies sold by 2015 and more than 20 million worldwide by 2025.",
       "evidence": [
+        {
+          "url": "https://www.gametoc.co.kr/news/articleView.html?idxno=33038",
+          "title": "한국 '원조' 보드게임 '부루마불' 모바일게임 납신다",
+          "publisher": "Gametoc (게임톡)",
+          "supports": "September 2015, interview with publisher 씨앗사: \"1982년 5월 5일 첫 판매에 시작해 누적 1600만~1700만 카피(추정)가 팔렸다\" and \"현재도 한해 20만~30만개 팔리고 있다\"; calls it the longest-running steady seller among single board game products."
+        },
+        {
+          "url": "https://www.mediapen.com/news/view/1031615",
+          "title": "K리그를 보드게임으로 즐긴다…'부루마불 K리그 에디션'-'도블 K리그' 보드게임 2종 출시",
+          "publisher": "Mediapen (미디어펜), reporting a K League announcement",
+          "supports": "July 2025: \"부루마불과 도블은 각각 전 세계 누적 판매 2000만 개 이상을 기록한 인기 보드게임이다.\""
+        },
         {
           "url": "https://ko.wikipedia.org/wiki/부루마블",
           "title": "부루마블",
@@ -147,11 +195,83 @@
           "supports": "A board and card game released in 1982 by 씨앗사, created by its head 이상배 after seeing Monopoly; after a slow start, \"얼마 뒤 입소문이 나면서 서서히 팔리기 시작했다\", which the article calls the start of the \"부루마불 신화\". Cites a 2015 Korea Economic Daily (한국경제) article."
         }
       ],
-      "confidence": "low",
-      "notes": "No sales figures found. It does not appear on the Korea Boardgames bestseller page because it is published by another company, so that page says nothing about it either way. Modern, not traditional: a published game owned by its publisher with a credited creator."
+      "confidence": "high",
+      "notes": "Sales figures are the publisher's own, and the 2015 figure is labeled an estimate. Most Blue Marble sales are in Korea, though the 2025 figure is worldwide. Ranked first because no other game has a Korean sales figure near it. Modern, not traditional: a published game owned by its publisher with a credited creator."
     },
     {
       "rank": 2,
+      "name": "Halli Galli",
+      "localName": "할리갈리",
+      "slug": "halli-galli",
+      "kind": "card",
+      "why": "Over two million copies sold in Korea by 2016, long called the top game in Korean board game cafes, and still the best-selling family game at its Korean publisher in 2026.",
+      "evidence": [
+        {
+          "url": "https://bbs.ruliweb.com/news/read/89035",
+          "title": "누구나 다 아는 보드게임 '할리갈리'에 대한 아무도 모르는 이야기",
+          "publisher": "Ruliweb (루리웹)",
+          "supports": "December 2016: \"국내에서만 현재까지 판매량 200만 개를 넘어섰고\"; since board game cafes appeared in 2002 it has held \"부동의 1위\"; called one of the 보드게임 삼신기 with Rummikub and Jenga and a \"국민 게임\"."
+        },
+        {
+          "url": "https://www.mhns.co.kr/news/articleView.html?idxno=30242",
+          "title": "월간 보드게임 12월호 '할리갈리, 얼마나 아세요?'",
+          "publisher": "Munhwa News (문화뉴스)",
+          "supports": "November 2016: \"국내에서만 현재까지 판매량 200만 개를 넘어섰다\"; known since the early 2000s, with Rummikub and Jenga, as the 보드게임 삼신기(三神器)."
+        },
+        {
+          "url": "https://www.koreaboardgames.com/plan/planDetail?boardCd=specialEx&postNo=167",
+          "title": "2026 상반기 결산 - 베스트 랭킹 기획전",
+          "publisher": "Korea Boardgames (코리아보드게임즈)",
+          "supports": "First half of 2026: 할리갈리 ranked 4th among overall best sellers, 1st among family games, 2nd with women aged 20 to 39, and 3rd with men over 40."
+        },
+        {
+          "url": "https://ko.wikipedia.org/wiki/할리갈리",
+          "title": "할리갈리",
+          "publisher": "Korean Wikipedia",
+          "supports": "\"한국에서는 코리아 보드게임즈에서 정식 한국어판을 유통하고 있다.\""
+        }
+      ],
+      "confidence": "high",
+      "notes": "Designed by Haim Shafir, published by Amigo. The two million figure dates from 2016 and likely comes from the Korean publisher; no newer total was found."
+    },
+    {
+      "rank": 3,
+      "name": "Rummikub",
+      "localName": "루미큐브",
+      "slug": "rummikub",
+      "kind": "tile",
+      "why": "One of the three games Koreans have called the board game 삼신기 since the early 2000s, with a national qualifying tournament for the world championship and strong current sales.",
+      "evidence": [
+        {
+          "url": "https://www.mhns.co.kr/news/articleView.html?idxno=30242",
+          "title": "월간 보드게임 12월호 '할리갈리, 얼마나 아세요?'",
+          "publisher": "Munhwa News (문화뉴스)",
+          "supports": "November 2016: \"국내에서만 현재까지 판매량 200만 개를 넘어섰다\"; known since the early 2000s, with Rummikub and Jenga, as the 보드게임 삼신기(三神器)."
+        },
+        {
+          "url": "http://www.rummikub.co.kr/default/sub2/sub24.php",
+          "title": "세계대회",
+          "publisher": "한국루미큐브 공식홈페이지 (놀이속의세상)",
+          "supports": "The Korean organizer runs regional and club qualifiers for a national final to pick Korea's World Rummikub Championship player; the 2024 final had \"참가인원 : 46명\" and the 2018 final 80; Korean players placed second in 2006, 2009, and 2015."
+        },
+        {
+          "url": "https://www.koreaboardgames.com/plan/planDetail?boardCd=specialEx&postNo=167",
+          "title": "2026 상반기 결산 - 베스트 랭킹 기획전",
+          "publisher": "Korea Boardgames (코리아보드게임즈)",
+          "supports": "First half of 2026: 루미큐브 클래식 ranked 2nd among family games and 3rd with women aged 20 to 39 and over 40; 루미큐브 75주년 기념판 ranked 4th among new releases."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Rummikub",
+          "title": "Rummikub",
+          "publisher": "English Wikipedia",
+          "supports": "Awards list includes \"2005 Korea: Best Game Award\"."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Modern per the rulebook (credited designer Ephraim Hertzano, owned brand). No Korean sales figure found. Ranked above UNO because its standing rests on two decades of cultural sources plus organized play, while UNO's rests on one retailer's list."
+    },
+    {
+      "rank": 4,
       "name": "UNO",
       "localName": "우노",
       "slug": "uno",
@@ -166,86 +286,32 @@
         }
       ],
       "confidence": "low",
-      "notes": "A single retailer's bestseller list is supporting evidence only under the rulebook. The two titles above it are recent releases, so they were not ranked here."
-    },
-    {
-      "rank": 3,
-      "name": "Halli Galli",
-      "localName": "할리갈리",
-      "slug": "halli-galli",
-      "kind": "card",
-      "why": "The bell-slapping fruit card game has a long-running official Korean edition and is the top family game and a top overall seller at its Korean publisher.",
-      "evidence": [
-        {
-          "url": "https://www.koreaboardgames.com/plan/planDetail?boardCd=specialEx&postNo=167",
-          "title": "2026 상반기 결산 - 베스트 랭킹 기획전",
-          "publisher": "Korea Boardgames (코리아보드게임즈)",
-          "supports": "First half of 2026: 할리갈리 ranked 4th among overall best sellers, 1st among family games, 2nd with women aged 20 to 39, and 3rd with men over 40."
-        },
-        {
-          "url": "https://ko.wikipedia.org/wiki/할리갈리",
-          "title": "할리갈리",
-          "publisher": "Korean Wikipedia",
-          "supports": "\"한국에서는 코리아 보드게임즈에서 정식 한국어판을 유통하고 있다.\""
-        }
-      ],
-      "confidence": "low",
-      "notes": "Designed by Haim Shafir. Widely believed to be far more popular in Korea than in most countries, but no sales figure was found."
-    },
-    {
-      "rank": 4,
-      "name": "Rummikub",
-      "localName": "루미큐브",
-      "slug": "rummikub",
-      "kind": "tile",
-      "why": "Distributed locally by Korea Boardgames, named Korea's best game in 2005, and still the second best-selling family game there, with a 75th anniversary edition among the top new releases of 2026.",
-      "evidence": [
-        {
-          "url": "https://www.koreaboardgames.com/plan/planDetail?boardCd=specialEx&postNo=167",
-          "title": "2026 상반기 결산 - 베스트 랭킹 기획전",
-          "publisher": "Korea Boardgames (코리아보드게임즈)",
-          "supports": "First half of 2026: 루미큐브 클래식 ranked 2nd among family games and 3rd with women aged 20 to 39 and over 40; 루미큐브 75주년 기념판 ranked 4th among new releases."
-        },
-        {
-          "url": "https://en.wikipedia.org/wiki/Rummikub",
-          "title": "Rummikub",
-          "publisher": "English Wikipedia",
-          "supports": "Awards list includes \"2005 Korea: Best Game Award\"."
-        },
-        {
-          "url": "https://ko.wikipedia.org/wiki/코리아보드게임즈",
-          "title": "코리아보드게임즈",
-          "publisher": "Korean Wikipedia",
-          "supports": "Lists 루미큐브 among the games released by Korea Boardgames, the Korean board game company founded in 2004."
-        }
-      ],
-      "confidence": "low",
-      "notes": "Modern per the rulebook (credited designer Ephraim Hertzano, owned brand). Retailer data only; no Korean sales figure found."
+      "notes": "A single retailer's bestseller list is supporting evidence only under the rulebook, so this stays low. It outsold Halli Galli overall on that list, but Halli Galli has a Korean sales figure and two decades of coverage. The two titles above it are recent releases."
     },
     {
       "rank": 5,
-      "name": "The Da Vinci Code (Coda)",
-      "localName": "다빈치 코드",
-      "slug": "da-vinci-code",
-      "kind": "tile",
-      "why": "A small number-deduction game that ranks third among family games and second with women over 40 at Korea's largest board game publisher.",
+      "name": "Pokemon Trading Card Game",
+      "localName": "포켓몬 카드 게임",
+      "slug": "pokemon-tcg",
+      "kind": "card",
+      "why": "Korea's leading trading card game is in a national sales boom, with Pokemon card sales at the big convenience store chains up sharply in 2026.",
       "evidence": [
         {
-          "url": "https://www.koreaboardgames.com/plan/planDetail?boardCd=specialEx&postNo=167",
-          "title": "2026 상반기 결산 - 베스트 랭킹 기획전",
-          "publisher": "Korea Boardgames (코리아보드게임즈)",
-          "supports": "First half of 2026: 다빈치 코드 ranked 3rd among family games (after 할리갈리 and 루미큐브 클래식) and 2nd with women over 40 (after 우노 카드게임)."
+          "url": "https://biz.heraldcorp.com/article/10890431",
+          "title": "\"포켓몬 카드로 하루 매출 3000만원\"…유통가 'TCG' 열풍",
+          "publisher": "Herald Business (헤럴드경제)",
+          "supports": "October 2026: \"올해 1~8월 GS25의 포켓몬 카드 매출은 전년 동기 대비 494% 급증했다\"; 이마트24 and 세븐일레븐 up 259% and 85%; about 200 customers a day line up at one Seoul store, with purchases limited to one box per series."
         },
         {
-          "url": "https://ko.wikipedia.org/wiki/코리아보드게임즈",
-          "title": "코리아보드게임즈",
-          "publisher": "Korean Wikipedia",
-          "supports": "Lists 다빈치 코드 (보드 게임) among the games released by Korea Boardgames."
+          "url": "https://www.seoulfn.com/news/articleView.html?idxno=640222",
+          "title": "추억 소비에 리셀까지···포켓몬 열풍에 유통가 웃었다",
+          "publisher": "Seoul Finance (서울파이낸스)",
+          "supports": "October 2026: reports the same GS25 494% rise and that 세븐일레븐 sold 80% of its first stock of the 30th anniversary expansion within five days."
         }
       ],
-      "confidence": "low",
-      "notes": "Confirmed as a current bestseller rather than just a catalog title, but still retailer data only. Published by Gakken in Japan. The Great Dalmuti (달무티) ranks high with teenagers on the same page and is a close alternative; the Pokemon TCG, Jenga, and Yu-Gi-Oh! remain candidates but no Korean source for them was found."
+      "confidence": "medium",
+      "notes": "The sources give growth rates and sell-outs, not totals, and many buyers collect or resell rather than play. Replaces The Da Vinci Code, which rested on one retailer page; Da Vinci Code, Jenga (the third of the 삼신기), and The Great Dalmuti remain alternatives."
     }
   ],
-  "openQuestions": "This pass found survey data for the traditional list (Korea Gallup on Seollal games, the Korea Baduk Association and Gallup on baduk) but ran out of shared web searches before reaching modern-game sources beyond the Korea Boardgames bestseller page. The culture ministry's National Leisure Activity Survey press releases do not break out games; the item tables may be in the attached report files, which were not read. Still needed: any survey or sales figure for Blue Marble, UNO, Halli Galli, and Rummikub in Korea; Korean TCG data (Pokemon TCG, Yu-Gi-Oh!); board game cafe coverage; janggi player numbers; and a Seollal games survey newer than 2015. The Korea Baduk Association's survey report itself was not opened; its 20.0% figure comes through Newsis, and another report of the same survey puts the number of people who can play at about 8.83 million (19%), which could not be confirmed on the page."
+  "openQuestions": "This pass added sales figures for Blue Marble and Halli Galli, Gallup and Korea Baduk Association data for baduk, and the Korea Janggi Association's estimate for janggi. The 2022 National Leisure Activity Survey report was downloaded, but it only has combined items (보드게임/퍼즐 맞추기 and 바둑/장기/체스) and its result tables are images, so no game-level figures came from it. The Korea Boardgames site was down for maintenance, so its 2025 first-half ranking, February 2026 ranking, and board game cafe chart (magazine posts 1346, 1456, 1437) were not opened; a search summary said Rummikub Classic topped February 2026 and UNO ranked second in the first half of 2025, which would help UNO and Rummikub if confirmed. Still needed: a Korean sales figure for UNO and Rummikub, Pokemon TCG sales totals (not just growth), any survey on Go-Stop play newer than the 2004 Gallup attitude survey and Seollal games newer than 2015, independent janggi player numbers, and better evidence for omok or Seotda for the fifth traditional spot. A 2015 Hankyung interview reportedly puts janggi players at about 12 million, and articles from Hankyung Magazine (2017) and This Is Game (2018) on Halli Galli, Rummikub, and Jenga as long-time top sellers were found but blocked by the sites, so they are not cited."
 }

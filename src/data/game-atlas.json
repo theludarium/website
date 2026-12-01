@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "countries": [
     {
       "iso2": "AU",
@@ -587,8 +587,8 @@
         -11
       ],
       "zoom": 1.8,
-      "summary": "Brazilians gather around truco and dominó in bars, squares and family homes, and the country also runs Latin America's biggest live poker tour. On the modern side, two homegrown classics dominate memory and sales: Estrela's Banco Imobiliário and Grow's War. Hobby games are growing fast, but no national survey yet ranks individual titles.",
-      "researchedOn": "2026-11-30",
+      "summary": "Brazilians gather around truco and dominó in bars, squares and family homes, and the country also runs Latin America's biggest live poker tour. On the modern side, homegrown classics dominate memory and sales: Estrela's Banco Imobiliário and Detetive and Grow's War, with UNO the card game of choice for younger players. Hobby games are growing fast, but no national survey yet ranks individual titles.",
+      "researchedOn": "2026-12-01",
       "traditional": [
         {
           "rank": 1,
@@ -729,6 +729,12 @@
               "supports": "Calls it \"uma variação local do jogo internacionalmente conhecido como Monopoly\", launched by Estrela in 1944, and says in 2010 it was named \"brinquedo mais bem-sucedido em vendas na história do Brasil\" with \"mais de 30 milhões de unidades vendidas\"."
             },
             {
+              "url": "https://www.correio24horas.com.br/em-alta/deixaram-saudade-os-brinquedos-da-estrela-que-marcaram-a-infancia-e-divertiram-geracoes-0526",
+              "title": "Deixaram saudade: os brinquedos da Estrela que marcaram a infância e divertiram gerações",
+              "publisher": "Correio (Salvador)",
+              "supports": "20 May 2026: \"Entre os clássicos mais citados está o Banco Imobiliário, um dos jogos de tabuleiro mais populares do Brasil.\""
+            },
+            {
               "url": "https://www.buscape.com.br/jogos-de-tabuleiro-board-games/jogo-banco-imobiliario-grande-estrela",
               "title": "Jogo Banco Imobiliário Grande Estrela",
               "publisher": "Buscapé",
@@ -755,11 +761,67 @@
               "title": "Grow Jogos e Brinquedos",
               "publisher": "Wikipedia",
               "supports": "Grow's founder came back from Europe fascinated with Risk; after release, \"the first five thousand units of War were sold out\", and its success led to a second game in 1973."
+            },
+            {
+              "url": "https://mais.opovo.com.br/reportagens-especiais/jogos-de-tabuleiro/2024/07/12/mercado-de-jogos-de-tabuleiro-se-reinventa-mas-precos-ainda-pesam-para-o-consumidor.html",
+              "title": "Mercado de jogos de tabuleiro se reinventa, mas preços ainda pesam para o consumidor",
+              "publisher": "O Povo (Fortaleza)",
+              "supports": "12 July 2024 report on the Brazilian board game market names \"franquias clássicas como War (Grow), Monopoly (Hasbro), Uno (Mattel) ou Cara a Cara (Estrela)\"."
             }
           ]
         },
         {
           "rank": 3,
+          "slug": "uno",
+          "name": "UNO",
+          "localName": "UNO",
+          "why": "UNO is described in Brazilian press as a very popular card game among Brazilians, especially the young, and is counted among the classic game franchises on Brazilian shelves.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.nsctotal.com.br/cotidiano/quais-sao-as-regras-do-uno-no-mercy",
+              "title": "Quais são as regras do novo “Uno No Mercy” e como comprar no Brasil",
+              "publisher": "NSC Total (Santa Catarina)",
+              "supports": "22 August 2024: \"Uno é um jogo de cartas muito popular entre os brasileiros, principalmente entre os jovens.\""
+            },
+            {
+              "url": "https://mais.opovo.com.br/reportagens-especiais/jogos-de-tabuleiro/2024/07/12/mercado-de-jogos-de-tabuleiro-se-reinventa-mas-precos-ainda-pesam-para-o-consumidor.html",
+              "title": "Mercado de jogos de tabuleiro se reinventa, mas preços ainda pesam para o consumidor",
+              "publisher": "O Povo (Fortaleza)",
+              "supports": "12 July 2024 report on the Brazilian board game market names \"franquias clássicas como War (Grow), Monopoly (Hasbro), Uno (Mattel) ou Cara a Cara (Estrela)\"."
+            },
+            {
+              "url": "https://www.abcdacomunicacao.com.br/fini-e-mattel-lancam-edicao-especial-do-jogo-uno/",
+              "title": "Fini e Mattel lançam edição especial do jogo UNO",
+              "publisher": "ABC da Comunicação",
+              "supports": "17 November 2023: Brazilian candy brand Fini and Mattel launch a special UNO edition. Supporting only: the sales line it quotes (more than 20 million decks a year, best-selling traditional game in the world in 2022, per Circana) is global, not Brazilian."
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "slug": "clue",
+          "name": "Detetive (Clue)",
+          "localName": "Detetive",
+          "why": "Estrela's Detetive, the Brazilian Clue sold since the late 1970s, is called one of the most popular board games in history by Brazilian press and a tradition among friends and families.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://diariodopara.com.br/noticias/coronel-mostarda-na-biblioteca-com-o-castical-os-sete-suspeitos-e-fiel-ao-espirito-do-classico-jogo-de-tabuleiro-detetive/",
+              "title": "Coronel Mostarda, na biblioteca, com o castiçal: “Os sete suspeitos” é fiel ao espírito do clássico jogo de tabuleiro Detetive",
+              "publisher": "Diário do Pará",
+              "supports": "20 April 2023: \"Lançado no Brasil final dos anos 1970, “Detetive” é um dos jogos de tabuleiro mais populares da história\", one \"que divertiu gerações de famílias e amigos, e até hoje tem o seu público.\" Credits the original 1943 design to Anthony Ernest Pratt, the creator of Cluedo."
+            },
+            {
+              "url": "https://www.correio24horas.com.br/em-alta/deixaram-saudade-os-brinquedos-da-estrela-que-marcaram-a-infancia-e-divertiram-geracoes-0526",
+              "title": "Deixaram saudade: os brinquedos da Estrela que marcaram a infância e divertiram gerações",
+              "publisher": "Correio (Salvador)",
+              "supports": "20 May 2026, on Estrela's classics: \"Banco Imobiliário, Pogobol, Susi e Detetive estão entre os clássicos da fabricante\", and \"Já o Detetive virou tradição entre amigos e famílias\"."
+            }
+          ]
+        },
+        {
+          "rank": 5,
           "slug": "imagem-e-acao",
           "name": "Imagem & Ação (picture guessing game)",
           "localName": "Imagem & Ação",
@@ -777,50 +839,6 @@
               "title": "Grow Jogos e Brinquedos",
               "publisher": "Wikipedia",
               "supports": "Says Grow moved into electronic games with \"online versions of board games such as War and Imagem e Ação\"."
-            }
-          ]
-        },
-        {
-          "rank": 4,
-          "slug": "perfil",
-          "name": "Perfil (clue-guessing trivia game)",
-          "localName": "Perfil",
-          "why": "Grow's Perfil is named alongside Imagem & Ação as a game that marked Brazilian childhoods.",
-          "confidence": "low",
-          "evidence": [
-            {
-              "url": "https://exame.com/en/for-grown-ups-or-for-kids-grows-trump-card-is-betting-on-both",
-              "title": "For grown-ups or for kids? Grow's trump card is betting on both",
-              "publisher": "Exame",
-              "supports": "Names Perfil, Imagem & Ação and Senha as games that marked Brazilian childhoods."
-            }
-          ]
-        },
-        {
-          "rank": 5,
-          "slug": "pokemon-tcg",
-          "name": "Pokémon Trading Card Game",
-          "localName": "Pokémon TCG",
-          "why": "Pokémon cards are printed in Portuguese by Copag, Brazil's dominant card maker, and São Paulo hosts the Latin America International Championships.",
-          "confidence": "low",
-          "evidence": [
-            {
-              "url": "https://istoedinheiro.com.br/rei-do-baralho-2",
-              "title": "Rei do baralho",
-              "publisher": "IstoÉ Dinheiro",
-              "supports": "2011 profile says Copag holds \"cerca de 90% de participação no mercado brasileiro\" of playing cards and that Pokémon trading card games are among its \"maiores destaques recentes\"."
-            },
-            {
-              "url": "https://labs.limitlesstcg.com/0046/player/686",
-              "title": "International Championship São Paulo BR",
-              "publisher": "Limitless TCG",
-              "supports": "Tournament record for the International Championship in São Paulo, November 21 to 23, 2025, listing 2,117 players for the event."
-            },
-            {
-              "url": "https://press.pokemon.com/en/2026-Pokemon-Latin-America-International-Champions-Crowned",
-              "title": "2026 Pokémon Latin America International Champions Crowned",
-              "publisher": "The Pokémon Company International",
-              "supports": "Release dated Nov. 23, 2025 from São Paulo lists Pedro Pertusi [BR] as first in the Trading Card Game Masters Division."
             }
           ]
         }
@@ -1370,8 +1388,8 @@
         4
       ],
       "zoom": 3,
-      "summary": "Colombia's family table is built on parqués, its own take on the pachisi family, and on team dominoes, which is a way of life on the Caribbean coast. Chess is growing fast through free school tournaments, and the card table runs on folk games like 21 and tute. The modern shelf is led by Monopoly and Tío Rico Mc. Pato, the Colombian made property game that has competed with it since the 1970s.",
-      "researchedOn": "2026-11-30",
+      "summary": "Colombia's family table is built on parqués, its own take on the pachisi family, and on team dominoes, which is a way of life on the Caribbean coast. Chess is growing fast through free school tournaments, the card table runs on Spanish-deck games like tute, and poker now has its own national federation. The modern shelf is led by Monopoly and Tío Rico Mc. Pato, the Colombian made property game that has competed with it since the 1970s.",
+      "researchedOn": "2026-12-01",
       "traditional": [
         {
           "rank": 1,
@@ -1472,6 +1490,34 @@
               "supports": "Lists El tute among los juegos de cartas más populares de Colombia, and quotes historian Jorge Orlando Melo on el consumo de naipes en Bogotá, para jugar tresillo o tute."
             }
           ]
+        },
+        {
+          "rank": 5,
+          "slug": "poker",
+          "name": "Poker",
+          "localName": "Póquer / póker",
+          "why": "Poker has been part of Colombian card culture since the 20th century and gained a national federation in 2025, now with university and public servant competitions.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://www.elheraldo.co/deportes/2025/02/17/la-federacion-de-poker-ya-es-una-realidad-en-colombia/",
+              "title": "La Federación de Póker ya es una realidad en Colombia",
+              "publisher": "El Heraldo (Barranquilla)",
+              "supports": "February 2025: the federation's founding assembly was held \"el pasado sábado 15 de febrero de 2025, en la Universidad Areandina de Valledupar\", with leaders of the Cesar, Atlántico and Bolívar poker leagues; says poker was recognized \"por la International Mind Sports Association y el Comité Olímpico Colombiano como una disciplina mental.\""
+            },
+            {
+              "url": "https://www.eluniversal.com.co/deportes/2026/03/19/el-poker-sigue-creciendo-sera-protagonista-en-los-juegos-universitarios/",
+              "title": "El póker sigue creciendo: será protagonista en los Juegos Universitarios",
+              "publisher": "El Universal (Cartagena)",
+              "supports": "19 March 2026: after its official inclusion in ASCUN Deportes, poker \"continúa su proceso de consolidación\" in Colombia, with a regional university event in Santa Marta and its first appearance at the Juegos Nacionales de Funcionarios in Barranquilla. Photo caption: \"El póker crece en Colombia.\""
+            },
+            {
+              "url": "https://canaltrece.com.co/noticias/juegos-de-mesa-colombia-populares-clasicos-espanol/",
+              "title": "Los juegos de mesa de los colombianos",
+              "publisher": "Canal Trece (Colombian public regional TV)",
+              "supports": "On the history of card play in Bogotá: tresillo and tute, \"a los que se añadió en el siglo XX el póker en los clubes sociales de clase alta.\""
+            }
+          ]
         }
       ],
       "modern": [
@@ -1536,9 +1582,15 @@
           "slug": "uno",
           "name": "UNO",
           "localName": "UNO",
-          "why": "UNO is named among the family classics by Colombian press and Colombia's largest retailer.",
-          "confidence": "low",
+          "why": "UNO is named by Colombian national radio as one of the most popular games for a night in, and by Colombian press and the country's largest retailer as a family classic.",
+          "confidence": "medium",
           "evidence": [
+            {
+              "url": "https://lakalle.bluradio.com/sociedad/informacion-de-servicio/conoce-las-reglas-para-jugar-uno-muchos-lo-hacen-mal-so35",
+              "title": "Conoce las reglas para jugar UNO; muchos lo hacen mal",
+              "publisher": "La Kalle (Blu Radio, Caracol group)",
+              "supports": "16 June 2024: \"Dentro de los juegos de mesa más populares en las noches de diversión en Colombia se encuentra el UNO\"."
+            },
             {
               "url": "https://www.elpais.com.co/entretenimiento/volver-a-los-juegos-de-mesa-una-opcion-para-descansar-de-la-tecnologia-en-la-cuarentena.html",
               "title": "Volver a los juegos de mesa: una opción para descansar de la tecnología en la cuarentena",
@@ -3017,15 +3069,15 @@
       ],
       "zoom": 2,
       "summary": "Indonesia's everyday table games live at the neighborhood guard post (pos ronda), the warung, and the family floor: dominoes (gaple), chess, carrom, playing card games, and the mancala game congklak. Chess had a national boom online in 2021, and dominoes is now being organized as a competitive sport. Modern games are led by mass market cards and boards, while the Pokemon and Yu-Gi-Oh! card games have the biggest organized play scenes.",
-      "researchedOn": "2026-11-30",
+      "researchedOn": "2026-12-01",
       "traditional": [
         {
           "rank": 1,
           "slug": "dominoes",
           "name": "Dominoes (gaple)",
           "localName": "Domino / Gaple",
-          "why": "Gaple is the game of the guard post and the coffee stall across Indonesia, and it now has two national bodies running tournaments with thousands of players.",
-          "confidence": "medium",
+          "why": "Gaple is the game of the guard post and the coffee stall across Indonesia, and two national bodies now run tournaments that draw two to three thousand players, with one body accepted into the national sports committee.",
+          "confidence": "high",
           "evidence": [
             {
               "url": "https://www.metrotvnews.com/read/kpLCa5Ev-2-ribu-peserta-meriahkan-turnamen-domino-idot-2025",
@@ -3044,6 +3096,12 @@
               "title": "Kejurnas ORADO 2026 resmi dimulai, 28 provinsi turun bertarung",
               "publisher": "iNews",
               "supports": "Headline reports the 2026 national domino championship run by ORADO with teams from 28 provinces."
+            },
+            {
+              "url": "https://www.akurat.co/arena/800635/turnamen-domino-piala-menpora-2025-jadi-panggung-baru-olahraga-asah-otak",
+              "title": "Turnamen Domino Piala Menpora 2025 Jadi Panggung Baru Olahraga Asah Otak",
+              "publisher": "Akurat",
+              "supports": "PORDI's chairman says of the Piala Menpora 2025 domino tournament in Belopa, Luwu (4 to 6 July 2025): \"Awalnya kami menargetkan 1.500 peserta, tetapi jumlah pendaftar ternyata mencapai lebih dari 3.000 orang.\" The article adds that \"Tidak kurang dari 3.000 peserta, baik dari profesional maupun amatir\" took part."
             }
           ]
         },
@@ -3066,6 +3124,12 @@
               "title": "Alasan Atlet Catur Harus Digembleng Sejak Anak-anak",
               "publisher": "CNN Indonesia",
               "supports": "States that Indonesia had at least 64 top players holding FIDE titles and ratings in 2021, registered through the national federation."
+            },
+            {
+              "url": "https://www.antaranews.com/berita/5155309/504-pecatur-bersaing-di-japfa-chess-festival-2025",
+              "title": "504 pecatur bersaing di JAPFA Chess Festival 2025",
+              "publisher": "Antara",
+              "supports": "\"Sebanyak 504 pecatur dari 5 negara dan 26 provinsi di seluruh Indonesia bersaing\" at the JAPFA Chess Festival 2025, which played 12 categories for a Rp 209 million prize fund."
             }
           ]
         },
@@ -3088,6 +3152,12 @@
               "title": "Card and domino games in Indonesia",
               "publisher": "Pagat (John McLeod)",
               "supports": "Lists Cangkul as an Indonesian trick-taking game, alongside 41, Capsa Banting, Capsa Susun, Remi, and Truf."
+            },
+            {
+              "url": "https://pagat.com/inflation/cangkul.html",
+              "title": "Cangkul / Burro",
+              "publisher": "Pagat (John McLeod)",
+              "supports": "\"Cangkul is a simple but popular Indonesian game, in which players try to get rid of cards by following suit.\""
             }
           ]
         },
@@ -4327,8 +4397,8 @@
         0.5
       ],
       "zoom": 3.6,
-      "summary": "In Kenya, draughts is the street game: two players hunched over a board with bottle tops for pieces, plus a long-running bank and corporate league. Chess is booming in schools, with national youth championships of 7,000 to 8,000 players, and Kadi, the local shedding game Kenyans also call poker, is the card game at home. On the coast, bao is a respected art, and other Kenyan communities play their own count-and-capture versions under local names.",
-      "researchedOn": "2026-11-30",
+      "summary": "In Kenya, draughts is the street game: two players hunched over a board with bottle tops for pieces, plus a long-running bank and corporate league. Chess is booming in schools, with national youth championships of 7,000 to 8,000 players, and Kadi, the local shedding game Kenyans also call poker, is the card game at home. On the coast, bao is a respected art, and on the modern shelf Scrabble has a national federation while Monopoly, UNO and the Kenyan-made property game Kumiliki fill family game cupboards.",
+      "researchedOn": "2026-12-01",
       "traditional": [
         {
           "rank": 1,
@@ -4377,6 +4447,12 @@
               "title": "Kenya Prisons Service joins as chess popularity soars",
               "publisher": "The Star (Kenya)",
               "supports": "July 2026: chess \"is rising fast in the country\"; a club official says youth championships have \"a minimum of 10,000 participants\" and \"The growth trajectory of chess in Kenya has been massive in the last six years.\""
+            },
+            {
+              "url": "https://www.businessdailyafrica.com/lifestyle/society/Indoor-games-sell-out-as-Kenyans-chess/3405664-5559524-kwmk29z/index.html",
+              "title": "Indoor games sell out as Kenyans chess, puzzle away boredom",
+              "publisher": "Business Daily (Nation Media Group)",
+              "supports": "Lockdown 2020: a Tuskys supermarket manager in Ongata Rongai says \"Chess games for both children and adults are no longer in stock but we have ordered for more.\""
             }
           ]
         },
@@ -4441,14 +4517,20 @@
           "slug": "ludo",
           "name": "Ludo",
           "localName": "Ludo",
-          "why": "Ludo is a familiar family board game in Kenya, but the only evidence is a passing mention and local retail listings.",
-          "confidence": "low",
+          "why": "Ludo is a familiar family board game in Kenya, named by the country's largest toy chain among the board games people were buying in 2020.",
+          "confidence": "medium",
           "evidence": [
             {
               "url": "https://the-star.co.ke/sasa/entertainment/2020-12-18-the-wordilicious-game-of-scrabble",
               "title": "The wordilicious game of scrabble",
               "publisher": "The Star (Kenya)",
               "supports": "A Kenyan player describes \"Coming from a family that used to play everything from Ludo to Monopoly\"."
+            },
+            {
+              "url": "https://www.businessdailyafrica.com/lifestyle/society/Indoor-games-sell-out-as-Kenyans-chess/3405664-5559524-kwmk29z/index.html",
+              "title": "Indoor games sell out as Kenyans chess, puzzle away boredom",
+              "publisher": "Business Daily (Nation Media Group)",
+              "supports": "21 May 2020, on lockdown sales: ToyWorld Kenya sales director Vinay Shah says \"People are buying more board games including scrabbles, Uno, Chess, Ludo and Monopoly\"; the article adds that Tuskys \"has sold Monopoly sets, Scrabble Mattel, LudoShakes and Ladder games\"."
             },
             {
               "url": "https://jiji.co.ke/nairobi-central/books-and-games/small-ludo-board-game-puTN9LfzPG6nnIS81OQE4QWG.html",
@@ -4503,6 +4585,12 @@
               "title": "Oyende reigns supreme at national championships",
               "publisher": "The Star (Kenya)",
               "supports": "October 2019: national championships with an \"18-round premier division\" and Divisions B and C with promotion between tiers."
+            },
+            {
+              "url": "https://www.businessdailyafrica.com/lifestyle/society/Indoor-games-sell-out-as-Kenyans-chess/3405664-5559524-kwmk29z/index.html",
+              "title": "Indoor games sell out as Kenyans chess, puzzle away boredom",
+              "publisher": "Business Daily (Nation Media Group)",
+              "supports": "21 May 2020, on lockdown sales: ToyWorld Kenya sales director Vinay Shah says \"People are buying more board games including scrabbles, Uno, Chess, Ludo and Monopoly\"; a Tuskys manager adds \"Balls and scrabbles for adults are also selling fast.\""
             }
           ]
         },
@@ -4531,6 +4619,12 @@
               "title": "Bao Box",
               "publisher": "Afar",
               "supports": "Describes Bao Box in Nairobi as \"Kenya's first board-game café\", with shelves of \"all the famous board games like Monopoly, Settlers of Catan\"."
+            },
+            {
+              "url": "https://www.businessdailyafrica.com/lifestyle/society/Indoor-games-sell-out-as-Kenyans-chess/3405664-5559524-kwmk29z/index.html",
+              "title": "Indoor games sell out as Kenyans chess, puzzle away boredom",
+              "publisher": "Business Daily (Nation Media Group)",
+              "supports": "21 May 2020, on lockdown sales: ToyWorld Kenya sales director Vinay Shah says \"People are buying more board games including scrabbles, Uno, Chess, Ludo and Monopoly\"; Tuskys \"has sold Monopoly sets\", and a Ruiru family interviewed for the story \"is currently playing Monopoly, water guns and cards\"."
             }
           ]
         },
@@ -4539,8 +4633,8 @@
           "slug": "uno",
           "name": "UNO",
           "localName": "Uno",
-          "why": "UNO is a standard home card game in Kenyan media and on Nairobi game nights, but there is no data on how widely it is played.",
-          "confidence": "low",
+          "why": "UNO is a standard home card game in Kenyan media and one of the board games Kenya's largest toy chain named as selling in 2020.",
+          "confidence": "medium",
           "evidence": [
             {
               "url": "https://www.the-star.co.ke/news/2023-02-21-card-and-board-games-to-play-at-home",
@@ -4549,10 +4643,44 @@
               "supports": "21 February 2023: Uno is one of five games recommended to Kenyan readers to play at home, under the line \"Card games and board games are popular games to play\"; the paper explains its rules (\"you match the colour or number of the card\")."
             },
             {
+              "url": "https://www.businessdailyafrica.com/lifestyle/society/Indoor-games-sell-out-as-Kenyans-chess/3405664-5559524-kwmk29z/index.html",
+              "title": "Indoor games sell out as Kenyans chess, puzzle away boredom",
+              "publisher": "Business Daily (Nation Media Group)",
+              "supports": "21 May 2020, on lockdown sales: ToyWorld Kenya sales director Vinay Shah says \"People are buying more board games including scrabbles, Uno, Chess, Ludo and Monopoly\"."
+            },
+            {
               "url": "https://jiji.co.ke/nairobi-central/books-and-games/uno-wild-card-game-iiVLU1GYxE6aLStqMiom9rxW.html",
               "title": "UNO Wild card game",
               "publisher": "Jiji Kenya (classifieds)",
               "supports": "Several UNO editions are sold in Nairobi; shows availability only."
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "slug": "kumiliki",
+          "name": "Kumiliki (Kenyan property game)",
+          "localName": "Kumiliki",
+          "why": "Kumiliki, a Kenyan-made property trading game set in Nairobi, was singled out by ToyWorld's sales director among the board games selling in lockdown, the clearest sign of mass sales for any Kenyan-made game.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://www.businessdailyafrica.com/lifestyle/society/Indoor-games-sell-out-as-Kenyans-chess/3405664-5559524-kwmk29z/index.html",
+              "title": "Indoor games sell out as Kenyans chess, puzzle away boredom",
+              "publisher": "Business Daily (Nation Media Group)",
+              "supports": "ToyWorld Kenya sales director Vinay Shah, on board games people were buying in lockdown: \"especially Kumuliki\", which the article calls \"the Kenyan monopoly-like game\"."
+            },
+            {
+              "url": "https://www.paukwa.or.ke/story-series/kegames/kumiliki/",
+              "title": "Kumiliki",
+              "publisher": "Paukwa (Kenyan heritage site)",
+              "supports": "Part of Paukwa's series on Kenyan games: describes Kumiliki as \"a familiar game but with completely homegrown flavor\", a Kenyan version of a well-known board game, with properties in Nairobi neighbourhoods such as South B, Parklands and Kileleshwa."
+            },
+            {
+              "url": "https://paukwa.or.ke/story-series/kegames/games-and-gamestores",
+              "title": "Games and Gamestores",
+              "publisher": "Paukwa (Kenyan heritage site)",
+              "supports": "Lists Kumiliki among the Kenyan games it covers, with Blue Rhino (Village Market, Kenya) as where to get it."
             }
           ]
         }
@@ -4568,8 +4696,8 @@
         36.3
       ],
       "zoom": 5,
-      "summary": "In South Korea the family game table means hwatu cards and yut sticks, especially at Seollal and Chuseok, when relatives gather for Go-Stop and yunnori. Baduk (Go) carries the board game tradition, and about one adult in five can still play it, while modern favorites include the homegrown classic Blue Marble and imports like UNO, Halli Galli, and Rummikub.",
-      "researchedOn": "2026-11-30",
+      "summary": "In South Korea the family game table means hwatu cards and yut sticks, especially at Seollal and Chuseok, when relatives gather for Go-Stop and yunnori. Baduk (Go) and janggi carry the board game tradition, with about one adult in five able to play baduk. The modern table is led by the homegrown property game Blue Marble, sold since 1982, and by the bell-slapping card game Halli Galli, with Rummikub, UNO, and a booming Pokemon card scene close behind.",
+      "researchedOn": "2026-12-01",
       "traditional": [
         {
           "rank": 1,
@@ -4624,6 +4752,12 @@
               "title": "Go-Stop",
               "publisher": "English Wikipedia",
               "supports": "Citing the National Folk Museum of Korea's Encyclopedia of Korean Seasonal Customs (2014): \"The game is the most popular Hwatu-type game in South Korea.\""
+            },
+            {
+              "url": "https://www.imaeil.com/page/view/2004121009393812536",
+              "title": "국민 10명 중 6명 \"고스톱은 좋은 오락\"",
+              "publisher": "Maeil Shinmun (매일신문), reporting a Korea Gallup survey",
+              "supports": "December 2004, Korea Gallup's '고스톱 이용실태와 태도 면접조사' of 1,507 adults aged 20 and over: \"'고스톱은 심심풀이가 되는 좋은 오락'이라는 데 동의한 사람이 전체의 60.1%였다\", up from 49.8% four years earlier."
             }
           ]
         },
@@ -4632,9 +4766,15 @@
           "slug": "go",
           "name": "Baduk (Go)",
           "localName": "바둑",
-          "why": "About one Korean adult in five can play baduk, according to the Korea Baduk Association's own survey, though that share has fallen steadily since the 1990s.",
+          "why": "About one Korean adult in five can play baduk, according to the Korea Baduk Association's own survey, and Gallup found 8% of Koreans aged 13 and over played it in the past year.",
           "confidence": "high",
           "evidence": [
+            {
+              "url": "https://kbaduk.or.kr/bbs/view/basic/press_release/28/www.kbaduk.or.kr",
+              "title": "[2024년 3월 14일] 국내 바둑 인구는 883만명",
+              "publisher": "Korea Baduk Association (대한바둑협회)",
+              "supports": "Press release on the association's 2023 survey 「바둑 국민인식 및 이용 실태 조사 보고서」 (conducted by T&O Korea with support from the culture ministry): people who can play baduk are about 20% of the population, \"약 883만 명\"; 74.7% of them are men."
+            },
             {
               "url": "https://www.newsis.com/view/NISX20240329_0002681089",
               "title": "이창호·커제도 반대했지만…명지대 바둑학과 문 닫는다",
@@ -4642,16 +4782,16 @@
               "supports": "March 2024, citing the 대한바둑협회 report 바둑에 대한 국민인식 및 이용 실태조사 보고서: \"바둑을 둘 줄 아는 인구의 추산 비율은 지난 1992년 36.3%에서 지난해 20.0%로 떨어졌다.\" Nearly half of those who can play are men aged 60 and over."
             },
             {
+              "url": "https://www.gallup.co.kr/gallupdb/reportContent.asp?seqNo=1593",
+              "title": "마켓70 2025 (5) 운동 외 여가 활동 12종 경험률",
+              "publisher": "Korea Gallup (한국갤럽)",
+              "supports": "March to July 2025, 5,251 people aged 13 and over: annual experience rate for \"바둑(온라인 포함) 8%\"; men 14%, women 3%. Gallup adds that baduk, played mainly by middle-aged and older men, has moved online and barely changed since before the pandemic."
+            },
+            {
               "url": "https://www.newswire.co.kr/newsRead.php?no=559594",
               "title": "바둑의 대세는 '인터넷 대국'…한국갤럽, '2011년 한국인과 바둑' 조사결과 발표",
               "publisher": "Korea Gallup (한국갤럽), via Newswire",
               "supports": "July 2011, survey of 1,501 adults aged 19 and over: \"23.0%\" can play baduk (2004 \"20.3%\", 1992 \"36.3%\"); among those who can play, 66.6% had played online in the past year."
-            },
-            {
-              "url": "https://www.intergofed.org/asia/",
-              "title": "Asia members",
-              "publisher": "International Go Federation",
-              "supports": "Lists the Korean Baduk Association as South Korea's member association since 1982."
             }
           ]
         },
@@ -4660,9 +4800,21 @@
           "slug": "janggi",
           "name": "Janggi (Korean chess)",
           "localName": "장기",
-          "why": "Korea's own form of chess and its second classic board game after baduk, though no player numbers were found.",
-          "confidence": "low",
+          "why": "Korea's own form of chess, which the Korea Janggi Association says has more than ten million folk players, more than baduk.",
+          "confidence": "medium",
           "evidence": [
+            {
+              "url": "https://www.asiatime.co.kr/article/20141102066000",
+              "title": "전만황 대한장기협회장 \"장기는 회사 오너의 길을 제시하는 정신스포츠\"",
+              "publisher": "Asia Times Korea (아시아타임즈)",
+              "supports": "November 2014 interview with the president of the Korea Janggi Association (대한장기협회): \"1000만 명 이상으로 추정되는 민속장기 동호인\" and \"통계 상 전국 인구 중 바둑보다 장기 인구가 더 많은\"; the association counts about 500 dan-ranked players nationwide."
+            },
+            {
+              "url": "https://encykorea.aks.ac.kr/Article/E0048325",
+              "title": "장기",
+              "publisher": "Encyclopedia of Korean Culture (한국민족문화대백과사전), Academy of Korean Studies",
+              "supports": "Defines janggi as \"두 사람이 장기판을 가운데 두고 마주앉아 알을 번갈아 가며 두어서 승부를 내는 민속놀이\" and describes boards set out under village trees, in sarangbang rooms, and in shops, played regardless of age."
+            },
             {
               "url": "https://en.wikipedia.org/wiki/Janggi",
               "title": "Janggi",
@@ -4676,7 +4828,7 @@
           "slug": "gomoku",
           "name": "Omok (Gomoku)",
           "localName": "오목",
-          "why": "Five in a row on a baduk board is the first board game many Korean children learn, and Korea has its own common house rules for it.",
+          "why": "Five in a row on a baduk board is a common casual and online game in Korea, with its own house rules and an association since 2002.",
           "confidence": "low",
           "evidence": [
             {
@@ -4684,6 +4836,18 @@
               "title": "오목",
               "publisher": "Korean Wikipedia",
               "supports": "Refers to \"한국인들이 흔히 두는 일반 오목(육목 무효, 삼삼 금지)\" (the ordinary omok Koreans commonly play) and contrasts Korean rules with Japanese renju."
+            },
+            {
+              "url": "https://star.ohmynews.com/NWS_Web/OhmyStar/at_pg.aspx?CNTN_CD=A0000102984",
+              "title": "각광받는 두뇌스포츠 '오목'의 실태",
+              "publisher": "OhmyStar (오마이스타)",
+              "supports": "January 2003: \"최근 오목이 온라인 게임 중에서 각광받는 두뇌스포츠로 떠오르고 있다\"; online omok players are mostly in their teens to thirties, but in Korea omok is still seen as \"단순한 놀이문화\"."
+            },
+            {
+              "url": "https://encykorea.aks.ac.kr/Article/E0038235",
+              "title": "오목",
+              "publisher": "Encyclopedia of Korean Culture (한국민족문화대백과사전), Academy of Korean Studies",
+              "supports": "Defines omok as a folk game on a baduk board, notes that the Korea Omok Association was founded in 2002 to run tournaments and award ranks, but also says \"우리나라에서는 놀이방법이 간단하여 승패가 쉽게 결정되므로 아기자기한 맛이 없어 널리 놀이되지는 않는다.\""
             }
           ]
         }
@@ -4694,9 +4858,21 @@
           "slug": "blue-marble",
           "name": "Blue Marble",
           "localName": "부루마블",
-          "why": "Korea's homegrown take on the property trading game, sold since 1982 and described as a word-of-mouth legend.",
-          "confidence": "low",
+          "why": "Korea's homegrown property trading game, sold since 1982, with an estimated 16 to 17 million copies sold by 2015 and more than 20 million worldwide by 2025.",
+          "confidence": "high",
           "evidence": [
+            {
+              "url": "https://www.gametoc.co.kr/news/articleView.html?idxno=33038",
+              "title": "한국 '원조' 보드게임 '부루마불' 모바일게임 납신다",
+              "publisher": "Gametoc (게임톡)",
+              "supports": "September 2015, interview with publisher 씨앗사: \"1982년 5월 5일 첫 판매에 시작해 누적 1600만~1700만 카피(추정)가 팔렸다\" and \"현재도 한해 20만~30만개 팔리고 있다\"; calls it the longest-running steady seller among single board game products."
+            },
+            {
+              "url": "https://www.mediapen.com/news/view/1031615",
+              "title": "K리그를 보드게임으로 즐긴다…'부루마불 K리그 에디션'-'도블 K리그' 보드게임 2종 출시",
+              "publisher": "Mediapen (미디어펜), reporting a K League announcement",
+              "supports": "July 2025: \"부루마불과 도블은 각각 전 세계 누적 판매 2000만 개 이상을 기록한 인기 보드게임이다.\""
+            },
             {
               "url": "https://ko.wikipedia.org/wiki/부루마블",
               "title": "부루마블",
@@ -4707,28 +4883,24 @@
         },
         {
           "rank": 2,
-          "slug": "uno",
-          "name": "UNO",
-          "localName": "우노",
-          "why": "The third best seller overall and the top card game at Korea's largest board game publisher and distributor in the first half of 2026, and the top pick of both teenage girls and women over 40.",
-          "confidence": "low",
-          "evidence": [
-            {
-              "url": "https://www.koreaboardgames.com/plan/planDetail?boardCd=specialEx&postNo=167",
-              "title": "2026 상반기 결산 - 베스트 랭킹 기획전",
-              "publisher": "Korea Boardgames (코리아보드게임즈)",
-              "supports": "First half of 2026 best sellers: overall 1. 야단법석 달리기, 2. 버건디의 성, 3. 우노 카드게임, 4. 할리갈리. 우노 카드게임 is also 1st among card games, 1st with teenage girls and women over 40, and 2nd with men over 40."
-            }
-          ]
-        },
-        {
-          "rank": 3,
           "slug": "halli-galli",
           "name": "Halli Galli",
           "localName": "할리갈리",
-          "why": "The bell-slapping fruit card game has a long-running official Korean edition and is the top family game and a top overall seller at its Korean publisher.",
-          "confidence": "low",
+          "why": "Over two million copies sold in Korea by 2016, long called the top game in Korean board game cafes, and still the best-selling family game at its Korean publisher in 2026.",
+          "confidence": "high",
           "evidence": [
+            {
+              "url": "https://bbs.ruliweb.com/news/read/89035",
+              "title": "누구나 다 아는 보드게임 '할리갈리'에 대한 아무도 모르는 이야기",
+              "publisher": "Ruliweb (루리웹)",
+              "supports": "December 2016: \"국내에서만 현재까지 판매량 200만 개를 넘어섰고\"; since board game cafes appeared in 2002 it has held \"부동의 1위\"; called one of the 보드게임 삼신기 with Rummikub and Jenga and a \"국민 게임\"."
+            },
+            {
+              "url": "https://www.mhns.co.kr/news/articleView.html?idxno=30242",
+              "title": "월간 보드게임 12월호 '할리갈리, 얼마나 아세요?'",
+              "publisher": "Munhwa News (문화뉴스)",
+              "supports": "November 2016: \"국내에서만 현재까지 판매량 200만 개를 넘어섰다\"; known since the early 2000s, with Rummikub and Jenga, as the 보드게임 삼신기(三神器)."
+            },
             {
               "url": "https://www.koreaboardgames.com/plan/planDetail?boardCd=specialEx&postNo=167",
               "title": "2026 상반기 결산 - 베스트 랭킹 기획전",
@@ -4744,13 +4916,25 @@
           ]
         },
         {
-          "rank": 4,
+          "rank": 3,
           "slug": "rummikub",
           "name": "Rummikub",
           "localName": "루미큐브",
-          "why": "Distributed locally by Korea Boardgames, named Korea's best game in 2005, and still the second best-selling family game there, with a 75th anniversary edition among the top new releases of 2026.",
-          "confidence": "low",
+          "why": "One of the three games Koreans have called the board game 삼신기 since the early 2000s, with a national qualifying tournament for the world championship and strong current sales.",
+          "confidence": "medium",
           "evidence": [
+            {
+              "url": "https://www.mhns.co.kr/news/articleView.html?idxno=30242",
+              "title": "월간 보드게임 12월호 '할리갈리, 얼마나 아세요?'",
+              "publisher": "Munhwa News (문화뉴스)",
+              "supports": "November 2016: \"국내에서만 현재까지 판매량 200만 개를 넘어섰다\"; known since the early 2000s, with Rummikub and Jenga, as the 보드게임 삼신기(三神器)."
+            },
+            {
+              "url": "http://www.rummikub.co.kr/default/sub2/sub24.php",
+              "title": "세계대회",
+              "publisher": "한국루미큐브 공식홈페이지 (놀이속의세상)",
+              "supports": "The Korean organizer runs regional and club qualifiers for a national final to pick Korea's World Rummikub Championship player; the 2024 final had \"참가인원 : 46명\" and the 2018 final 80; Korean players placed second in 2006, 2009, and 2015."
+            },
             {
               "url": "https://www.koreaboardgames.com/plan/planDetail?boardCd=specialEx&postNo=167",
               "title": "2026 상반기 결산 - 베스트 랭킹 기획전",
@@ -4762,34 +4946,44 @@
               "title": "Rummikub",
               "publisher": "English Wikipedia",
               "supports": "Awards list includes \"2005 Korea: Best Game Award\"."
-            },
-            {
-              "url": "https://ko.wikipedia.org/wiki/코리아보드게임즈",
-              "title": "코리아보드게임즈",
-              "publisher": "Korean Wikipedia",
-              "supports": "Lists 루미큐브 among the games released by Korea Boardgames, the Korean board game company founded in 2004."
             }
           ]
         },
         {
-          "rank": 5,
-          "slug": "da-vinci-code",
-          "name": "The Da Vinci Code (Coda)",
-          "localName": "다빈치 코드",
-          "why": "A small number-deduction game that ranks third among family games and second with women over 40 at Korea's largest board game publisher.",
+          "rank": 4,
+          "slug": "uno",
+          "name": "UNO",
+          "localName": "우노",
+          "why": "The third best seller overall and the top card game at Korea's largest board game publisher and distributor in the first half of 2026, and the top pick of both teenage girls and women over 40.",
           "confidence": "low",
           "evidence": [
             {
               "url": "https://www.koreaboardgames.com/plan/planDetail?boardCd=specialEx&postNo=167",
               "title": "2026 상반기 결산 - 베스트 랭킹 기획전",
               "publisher": "Korea Boardgames (코리아보드게임즈)",
-              "supports": "First half of 2026: 다빈치 코드 ranked 3rd among family games (after 할리갈리 and 루미큐브 클래식) and 2nd with women over 40 (after 우노 카드게임)."
+              "supports": "First half of 2026 best sellers: overall 1. 야단법석 달리기, 2. 버건디의 성, 3. 우노 카드게임, 4. 할리갈리. 우노 카드게임 is also 1st among card games, 1st with teenage girls and women over 40, and 2nd with men over 40."
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "slug": "pokemon-tcg",
+          "name": "Pokemon Trading Card Game",
+          "localName": "포켓몬 카드 게임",
+          "why": "Korea's leading trading card game is in a national sales boom, with Pokemon card sales at the big convenience store chains up sharply in 2026.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://biz.heraldcorp.com/article/10890431",
+              "title": "\"포켓몬 카드로 하루 매출 3000만원\"…유통가 'TCG' 열풍",
+              "publisher": "Herald Business (헤럴드경제)",
+              "supports": "October 2026: \"올해 1~8월 GS25의 포켓몬 카드 매출은 전년 동기 대비 494% 급증했다\"; 이마트24 and 세븐일레븐 up 259% and 85%; about 200 customers a day line up at one Seoul store, with purchases limited to one box per series."
             },
             {
-              "url": "https://ko.wikipedia.org/wiki/코리아보드게임즈",
-              "title": "코리아보드게임즈",
-              "publisher": "Korean Wikipedia",
-              "supports": "Lists 다빈치 코드 (보드 게임) among the games released by Korea Boardgames."
+              "url": "https://www.seoulfn.com/news/articleView.html?idxno=640222",
+              "title": "추억 소비에 리셀까지···포켓몬 열풍에 유통가 웃었다",
+              "publisher": "Seoul Finance (서울파이낸스)",
+              "supports": "October 2026: reports the same GS25 494% rise and that 세븐일레븐 sold 80% of its first stock of the 30th anniversary expansion within five days."
             }
           ]
         }
@@ -5352,7 +5546,7 @@
       ],
       "zoom": 3.2,
       "summary": "Chess is the one Philippine table game with national survey backing: in a 2008 leisure survey it was the game adults said they played most often. Around it sits a deep culture of card and tile games played at family gatherings and wakes, led by tong-its, mahjong, and pusoy dos. Modern games include localized Monopoly, a long-running competitive Scrabble circuit, big Pokémon and Magic card scenes, and the Filipino-invented Game of the Generals.",
-      "researchedOn": "2026-11-30",
+      "researchedOn": "2026-12-01",
       "traditional": [
         {
           "rank": 1,
@@ -5373,6 +5567,12 @@
               "title": "Chess is numero uno",
               "publisher": "The Brown Man Diary blog, quoting and linking Mahar Mangahas's Philippine Daily Inquirer column \"The great popularity of chess\" (opinion.inquirer.net, 30 May 2009)",
               "supports": "Quotes the column: \"Those citing it as the game they play most frequently are 15.6 percent in the country.\" and \"This projects to 8.5 million adult chess players nationwide, based on a population of 54.1 million Filipino adults\"."
+            },
+            {
+              "url": "https://chessheroes.blogspot.com/2009/05/chess-is-not-dead-in-philippines.html",
+              "title": "chess is not dead in philippines",
+              "publisher": "Chess Heroes blog, quoting Mahar Mangahas's Inquirer column on the SWS survey",
+              "supports": "Quotes the column: \"Those citing it as the game they play most frequently are 15.6 percent in the country.\", \"Chess is relatively more popular in Metro Manila, where it is cited by 20 percent, than in the rest of Luzon (18 percent)\", and \"Only 11 percent of class E adults, compared to 24 percent of class ABC adults, call chess their favorite game.\""
             },
             {
               "url": "https://chessmoso.blogspot.com/2009/06/chess-is-no-1-game-for-pinoys.html",
@@ -5419,6 +5619,12 @@
               "title": "Tongits Go: The most addictive Tongits game in Philippines",
               "publisher": "Manila Bulletin",
               "supports": "Coverage of a Tongits phone app aimed at Filipino players; app evidence only, cited as support for the game's reach, not as primary evidence."
+            },
+            {
+              "url": "https://tribune.net.ph/2025/05/26/final-10-spots-up-for-grabs-in-p10m-gamezone-tongits-tournament",
+              "title": "Final 10 spots up for grabs in P10M GameZone Tongits tournament",
+              "publisher": "Daily Tribune, 26 May 2025",
+              "supports": "\"The GTCC: Summer Showdown boasts a total prize pool of P10 million\", \"With 135 contenders already in the mix\". Reads like a press release for one online platform's event, so supporting only."
             }
           ]
         },
@@ -5427,14 +5633,20 @@
           "slug": "mahjong",
           "name": "Mahjong",
           "localName": "Madyong / Mahjong",
-          "why": "Mahjong is a fixture of Filipino family gatherings and wakes, well beyond Chinese Filipino households.",
-          "confidence": "low",
+          "why": "Mahjong is a long familiar fixture of Filipino family gatherings and wakes, well beyond Chinese Filipino households, and is now drawing younger players in Metro Manila.",
+          "confidence": "medium",
           "evidence": [
             {
               "url": "https://businessmirror.com.ph/2023/01/26/mahjong-as-part-of-chinese-influence-in-filipino-culture/",
               "title": "Mahjong as part of Chinese influence in Filipino culture",
               "publisher": "BusinessMirror (Atty. Dennis Gorecho)",
               "supports": "\"Mahjong is part of Chinese influence in the Philippines as cards and tile games are played when Filipinos attend wake\"; the author also recalls weekend family mahjong gatherings."
+            },
+            {
+              "url": "https://tribune.net.ph/2026/10/12/mahjong-renaissance-metro-manilas-newest-social-scene",
+              "title": "Mahjong renaissance: Metro Manila's newest social scene",
+              "publisher": "Daily Tribune (Eliana Lacap), October 2026",
+              "supports": "Describes \"the Philippines, where mahjong has long been familiar but often remains associated with family circles\", and says the game is \"finding a younger audience in Metro Manila\" through cafe and pop-up sessions."
             },
             {
               "url": "https://en.wikipedia.org/wiki/Mahjong",
@@ -5457,6 +5669,12 @@
               "title": "Big Two (Pusoy dos)",
               "publisher": "Wikipedia",
               "supports": "Says the game is popular \"especially throughout mainland China, Hong Kong, Vietnam, Macau, Taiwan, Indonesia, the Philippines, Malaysia and Singapore\" and that \"A variant of the game is called pusoy dos in Filipino.\""
+            },
+            {
+              "url": "https://pagat.com/national/philippines.html",
+              "title": "Card games in the Philippines",
+              "publisher": "Pagat (John McLeod)",
+              "supports": "Lists \"the climbing game Pusoy Dos, which is a version of Big Two\" first among the games played in the Philippines with the standard 52 card pack, alongside Pusoy, Pekwa, and Tong Its. It does not rank them."
             },
             {
               "url": "https://tribune.net.ph/2025/01/11/pusoy-dos-the-pinoy-card-game",
@@ -5485,6 +5703,12 @@
               "title": "Southeast Asian mancala",
               "publisher": "Wikipedia",
               "supports": "Names the Philippine game sungka (spelled chonca or chongca by Spanish sources) and says Filipino migration spread it to the Marianas and Taiwan."
+            },
+            {
+              "url": "https://www.intechopen.com/chapters/1244392",
+              "title": "Cultural Playgrounds: Reimagining Traditional Games in the Lives of Filipino Students",
+              "publisher": "IntechOpen (Ma. Alena Novillo-Macasil), published 28 October 2026",
+              "supports": "Survey of 248 college students at two Cebu City universities; its appendix of \"top traditional games\" lists \"Sungka | 13\" at University 1 (n = 137) and \"Sungka | 15\" at University 2 (n = 111). Sungka is the only table game in the list; the rest are street and sports games."
             }
           ]
         }
@@ -5492,28 +5716,6 @@
       "modern": [
         {
           "rank": 1,
-          "slug": "monopoly",
-          "name": "Monopoly",
-          "localName": "Monopoly",
-          "why": "Monopoly has had several official Filipino editions since 2005 and is a standard family game in Philippine toy stores, a sign of a steady home market.",
-          "confidence": "low",
-          "evidence": [
-            {
-              "url": "https://en.wikipedia.org/wiki/List_of_licensed_and_localized_editions_of_Monopoly:_Africa_and_Asia",
-              "title": "List of licensed and localized editions of Monopoly: Africa and Asia",
-              "publisher": "Wikipedia",
-              "supports": "Lists a 2005 edition as \"the first Filipino localization of the board game\", a 2009 edition, a 2012 Here and Now edition with landmarks across the country, and a 2025 Beaches of the Philippines edition."
-            },
-            {
-              "url": "https://www.toykingdom.com.ph/blogs/lifestyle/5-classic-indoor-family-games-that-bring-everyone-together",
-              "title": "5 Classic Indoor Family Games that Bring Everyone Together",
-              "publisher": "Toy Kingdom (Philippine toy retailer), 31 August 2023",
-              "supports": "Lists Monopoly and UNO among five classic indoor family games, describing Monopoly as a game where players \"buy, trade, and build properties to get rich\". Retailer page, supporting only."
-            }
-          ]
-        },
-        {
-          "rank": 2,
           "slug": "scrabble",
           "name": "Scrabble",
           "localName": "Scrabble",
@@ -5537,6 +5739,34 @@
               "title": "UP Scrabble Club",
               "publisher": "Iskomunidad, University of the Philippines Diliman",
               "supports": "Says \"The Club was established in July 15, 2005\" and runs Isko-Rabble, \"an annual university-wide Scrabble tournament\"; lists the Philippine International Scrabble Open and a World Youth Scrabble tournament among announced events."
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "monopoly",
+          "name": "Monopoly",
+          "localName": "Monopoly",
+          "why": "Monopoly has had several official Filipino editions since 2005, the latest made with the Department of Tourism, and is a standard family game in Philippine toy stores, a sign of a steady home market.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_licensed_and_localized_editions_of_Monopoly:_Africa_and_Asia",
+              "title": "List of licensed and localized editions of Monopoly: Africa and Asia",
+              "publisher": "Wikipedia",
+              "supports": "Lists a 2005 edition as \"the first Filipino localization of the board game\", a 2009 edition, a 2012 Here and Now edition with landmarks across the country, and a 2025 Beaches of the Philippines edition."
+            },
+            {
+              "url": "https://www.wheninmanila.com/look-a-classic-board-game-is-getting-a-pinoy-makeover-and-its-all-about-our-beaches/",
+              "title": "LOOK: A Classic Board Game Is Getting a Pinoy Makeover, And It's All About Our Beaches",
+              "publisher": "When In Manila (Andrea Surnit), 18 September 2025",
+              "supports": "Monopoly Beaches of the Philippines is \"a partnership between Gaming Library, Winning Moves, Hasbro, and the Philippine Department of Tourism\", launching \"during Gaming Library's High Stakes event at EDSA Shangri-La on October 3–5, 2025\". The article's claim that this is the first localized edition is contradicted by the 2005 and 2012 editions listed on Wikipedia."
+            },
+            {
+              "url": "https://www.toykingdom.com.ph/blogs/lifestyle/5-classic-indoor-family-games-that-bring-everyone-together",
+              "title": "5 Classic Indoor Family Games that Bring Everyone Together",
+              "publisher": "Toy Kingdom (Philippine toy retailer), 31 August 2023",
+              "supports": "Lists Monopoly and UNO among five classic indoor family games, describing Monopoly as a game where players \"buy, trade, and build properties to get rich\". Retailer page, supporting only."
             }
           ]
         },
@@ -6461,8 +6691,8 @@
         15
       ],
       "zoom": 3.4,
-      "summary": "Thailand's own chess, makruk, is the board game most Thais know, and it is far more common there than international chess. Card games with a standard deck, such as pok deng and dummy, are a big part of social life, while Scrabble is promoted in schools almost like a sport and Bangkok hosts the world's largest Scrabble tournament. Hobby board games grew after the pandemic, with board game cafes in Bangkok and Thai editions from local publishers.",
-      "researchedOn": "2026-11-30",
+      "summary": "Thailand's own chess, makruk, is the board game most Thais know, and it is far more common there than international chess. Card games with a standard deck, such as dummy and slave, are a big part of social life, while Scrabble is promoted in schools almost like a sport and Bangkok hosts the world's largest Scrabble tournament. Hobby board games grew after the pandemic, with board game cafes in Bangkok and Thai editions from local publishers.",
+      "researchedOn": "2026-12-01",
       "traditional": [
         {
           "rank": 1,
@@ -6557,6 +6787,34 @@
               "supports": "Describes the Thai rules: 52 cards, 13 each, the first player out becomes king, then queen, commoner, and slave last."
             }
           ]
+        },
+        {
+          "rank": 5,
+          "slug": "bridge",
+          "name": "Contract bridge",
+          "localName": "บริดจ์",
+          "why": "Bridge is the Thai card game with the deepest organized play: a national association, a place in the government's inter-school games, more than 200 schools teaching it, and Asian Games medals.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://www.naewna.com/sport/892651",
+              "title": "'ส.กีฬาบริดจ์-กรมพลศึกษา'ลุยเพิ่มเวทีแข่งขัน ต่อยอดผลักดันสู่รุ่นนักเรียน",
+              "publisher": "Naewna",
+              "supports": "\"ปัจจุบันมีโรงเรียนที่มีการเรียนการสอนกีฬาบริดจ์ มากกว่า 200 โรงเรียนทั่วไทย\" (more than 200 schools across Thailand now teach bridge); 261 students in 53 teams from 35 schools in 20 provinces entered the Department of Physical Education school bridge competition (18 June 2025)."
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Bridge_at_the_2018_Asian_Games",
+              "title": "Bridge at the 2018 Asian Games",
+              "publisher": "Wikipedia",
+              "supports": "Thailand won a silver medal in the mixed team event and a bronze in the mixed pair event."
+            },
+            {
+              "url": "https://www.pagat.com/national/thailand.html",
+              "title": "Card games in Thailand",
+              "publisher": "Pagat",
+              "supports": "Says bridge \"is often played in clubs\" in Thailand."
+            }
+          ]
         }
       ],
       "modern": [
@@ -6604,13 +6862,19 @@
           "name": "Monopoly (Game of the Rich)",
           "localName": "เกมเศรษฐี",
           "why": "Known in Thailand as the millionaire game, it is the standard example of a family board game in Thai market coverage.",
-          "confidence": "low",
+          "confidence": "medium",
           "evidence": [
             {
               "url": "https://marketeeronline.co/archives/373799",
               "title": "ตลาดบอร์ดเกมยิ่งเล่นยิ่งเติบโตสนุก",
               "publisher": "Marketeer Online",
               "supports": "Uses \"เกมเศรษฐี\" as the example of a family game in the Thai board game market (2 September 2024)."
+            },
+            {
+              "url": "https://thestandard.co/?p=307804",
+              "title": "5 พฤศจิกายน 1935 - 84 ปี 'เกมเศรษฐี' กระดานหัวร้อนในตำนานที่ต้องล้มละลายกันไปข้างหนึ่ง",
+              "publisher": "The Standard",
+              "supports": "Calls the game \"หนึ่งในตำนานความสนุก\" (one of the legends of fun), says \"เวอร์ชันที่ได้รับความนิยมมากที่สุดในประเทศไทยคือเกม 'ซุปเปอร์เศรษฐี'\" (the most popular version in Thailand is Super Settee), and lists further Thai versions such as เศรษฐีไทยแลนด์ (5 November 2019)."
             }
           ]
         },
@@ -6671,7 +6935,7 @@
       ],
       "zoom": 3.2,
       "summary": "Turkish game life centers on the kahvehane, the neighborhood coffeehouse, where okey tiles and tavla boards are always out. Chess has become a mass school and club activity, with more licensed players than any other sport in the country. Modern box games are a smaller, mostly family and party market led by Hasbro and Mattel classics.",
-      "researchedOn": "2026-11-30",
+      "researchedOn": "2026-12-01",
       "traditional": [
         {
           "rank": 1,
@@ -6692,6 +6956,12 @@
               "title": "Turkey's favorite coffeehouse games go digital in time of pandemic",
               "publisher": "Daily Sabah",
               "supports": "Describes okey as \"a blend of mahjong and rummy which is wildly popular in the coffeehouses across the country\"."
+            },
+            {
+              "url": "https://www.dha.com.tr/video/48-yillik-gelenek-bozulmadi-amator-futbol-kulubunden-baba-hindi-odullu-okey-turnuvasi-video-2785577",
+              "title": "48 yıllık gelenek bozulmadı: amatör futbol kulübünden baba hindi ödüllü okey turnuvası",
+              "publisher": "Demirören Haber Ajansı (DHA), 27 December 2025",
+              "supports": "A Zonguldak amateur football club's fundraising okey tournament reached its 48th year: \"Bu sene 48'incisini yaptığımız geleneksel hindi turnuvasının finaline geldik\", and \"196 kişinin katıldığı turnuvanın finali\"."
             }
           ]
         },
@@ -6720,6 +6990,18 @@
               "title": "Top Tavla tips for expats to play like a Turk",
               "publisher": "Daily Sabah (11 October 2014)",
               "supports": "Says tavla \"can easily be considered Turkey's national game\" and \"Any tea garden or coffeehouse will always have tavla.\""
+            },
+            {
+              "url": "https://www.evrensel.net/yazi/94007/satranci-birak-tavlaya-bak",
+              "title": "Satrancı bırak tavlaya bak",
+              "publisher": "Evrensel (Evrensel Bilgin), 9 December 2023",
+              "supports": "\"Türkiye Tavla Birliğinin düzenlediği 2023 Tavla Şampiyonası’nda verilecek toplam ödül “285 bin TL”\", which the columnist compares with the 225,000 TL offered at the Turkish Chess Federation's national championship, noting tavla is not a recognized sport."
+            },
+            {
+              "url": "https://www.bursahakimiyet.com.tr/bursa/bursa-gemlik-te-tavla-tutkunlari-ayni-masada-bulusacak-buyuk-turnuva-icin-geri-sayim-1682510",
+              "title": "Gemlik'te tavla tutkunları aynı masada buluşacak",
+              "publisher": "Bursa Hakimiyet (3 August 2026)",
+              "supports": "Gemlik Municipality held a tavla tournament \"Balıkpazarı Mahallesi kahvehanelerinde\", open to \"Her yaştan tavla tutkunu\", as part of its August cultural program."
             }
           ]
         },
@@ -6836,8 +7118,8 @@
           "slug": "taboo",
           "name": "Taboo",
           "localName": "Tabu",
-          "why": "Tabu is the classic Turkish party game and is named alongside Monopoly as a household standard.",
-          "confidence": "low",
+          "why": "Tabu is the classic Turkish party game: Hasbro had released six Turkish versions by 2013, national papers have called it a household standard for 25 years, and it is the template other Turkish word games copy.",
+          "confidence": "medium",
           "evidence": [
             {
               "url": "https://www.webtekno.com/eglenceli-kutu-oyunlari-h139406.html",
@@ -6856,6 +7138,18 @@
               "title": "Büyüklere oyunlar",
               "publisher": "Hürriyet (21 November 1999)",
               "supports": "Introduces Tabu to Turkish readers as \"Yetişkin oyunlarının en yenisi\", sold through the distributor Intertoy, which was already preparing new cards."
+            },
+            {
+              "url": "https://www.capital.com.tr/kose-yazisi/kose-yazisi-433671/tuketiciyi-surece-dahil-ettik",
+              "title": "Tüketiciyi sürece dahil ettik",
+              "publisher": "Capital (1 April 2013), quoting Arzu Çeltekoğlu, Hasbro Türkiye and MENA marketing director",
+              "supports": "Hasbro Türkiye announced \"Tabu’nun 6’ncı versiyonu\", due in August 2013, with a Facebook contest (\"100 Ünlü Tabu Ustası Aranıyor\") in which Turkish fans proposed cards, and \"en beğendiğimiz 100 kart, oyundaki yerini alacak\"."
+            },
+            {
+              "url": "https://www.cumhuriyet.com.tr/haber/ulku-ocaklarindan-tabuya-rakip-oyun-ocaktabul-1812891",
+              "title": "Ülkü Ocaklarından 'Tabu'ya rakip oyun: Ocaktabul",
+              "publisher": "Cumhuriyet (11 February 2021)",
+              "supports": "National news that the Ülkü Ocakları foundation released \"tabu oyununa benzeyen bir kutu oyunu\" called Ocaktabul; the story frames it as a rival to Tabu, which it describes as \"klasik bir kart oyunu\" released by Hasbro in 1989."
             },
             {
               "url": "https://www.haberturk.com/stil/yariyil-tatili-icin-15-oyun-3758690",
@@ -6884,6 +7178,12 @@
               "title": "Yarıyıl tatili için kutu oyunları",
               "publisher": "Habertürk (26 January 2025)",
               "supports": "Lists UNO Flip first in a national newspaper's selection of 13 box games for the school mid-term break."
+            },
+            {
+              "url": "https://www.gazetevatan.com/gundem/2026nin-en-populer-yilbasi-kart-oyunlari-iskambil-ile-evde-eglenceli-oyunlar-2338375",
+              "title": "2026’nın En Popüler Yılbaşı Kart Oyunları: İskambil ile Evde Eğlenceli Oyunlar",
+              "publisher": "Gazete Vatan (31 December 2025)",
+              "supports": "The page links a companion Gazete Vatan guide headlined \"UNO Nasıl Oynanır? 2026 Yılbaşı Gecesi İçin En Popüler Aile Oyunu Rehberi\". Headline only; the companion piece was not opened."
             }
           ]
         },
@@ -7886,6 +8186,12 @@
       "href": "/academy/chess/how-to-set-up-a-chess-board/",
       "linkLabel": "Start the chess course"
     },
+    "clue": {
+      "slug": "clue",
+      "name": "Detetive",
+      "href": "/articles/clue-rules/",
+      "linkLabel": "How to play Clue"
+    },
     "codenames": {
       "slug": "codenames",
       "name": "Codenames",
@@ -7927,12 +8233,6 @@
       "name": "Crokinole",
       "href": "/academy/crokinole/how-to-play-crokinole/",
       "linkLabel": "Start the crokinole course"
-    },
-    "da-vinci-code": {
-      "slug": "da-vinci-code",
-      "name": "The Da Vinci Code",
-      "href": "/articles/how-to-play-da-vinci-code/",
-      "linkLabel": "How to play The Da Vinci Code"
     },
     "daifugo": {
       "slug": "daifugo",
@@ -8102,6 +8402,10 @@
       "href": "/articles/how-to-play-kadi/",
       "linkLabel": "How to play Kadi"
     },
+    "kumiliki": {
+      "slug": "kumiliki",
+      "name": "Kumiliki"
+    },
     "loteria": {
       "slug": "loteria",
       "name": "Lotería",
@@ -8209,12 +8513,6 @@
       "name": "Pasur",
       "href": "/articles/how-to-play-pasur/",
       "linkLabel": "How to play Pasur"
-    },
-    "perfil": {
-      "slug": "perfil",
-      "name": "Perfil",
-      "href": "/articles/how-to-play-perfil/",
-      "linkLabel": "How to play Perfil"
     },
     "phom": {
       "slug": "phom",

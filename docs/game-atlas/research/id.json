@@ -1,7 +1,7 @@
 {
   "iso2": "ID",
   "country": "Indonesia",
-  "researchedOn": "2026-11-30",
+  "researchedOn": "2026-12-01",
   "summary": "Indonesia's everyday table games live at the neighborhood guard post (pos ronda), the warung, and the family floor: dominoes (gaple), chess, carrom, playing card games, and the mancala game congklak. Chess had a national boom online in 2021, and dominoes is now being organized as a competitive sport. Modern games are led by mass market cards and boards, while the Pokemon and Yu-Gi-Oh! card games have the biggest organized play scenes.",
   "traditional": [
     {
@@ -10,7 +10,7 @@
       "localName": "Domino / Gaple",
       "slug": "dominoes",
       "kind": "tile",
-      "why": "Gaple is the game of the guard post and the coffee stall across Indonesia, and it now has two national bodies running tournaments with thousands of players.",
+      "why": "Gaple is the game of the guard post and the coffee stall across Indonesia, and two national bodies now run tournaments that draw two to three thousand players, with one body accepted into the national sports committee.",
       "evidence": [
         {
           "url": "https://www.metrotvnews.com/read/kpLCa5Ev-2-ribu-peserta-meriahkan-turnamen-domino-idot-2025",
@@ -29,10 +29,16 @@
           "title": "Kejurnas ORADO 2026 resmi dimulai, 28 provinsi turun bertarung",
           "publisher": "iNews",
           "supports": "Headline reports the 2026 national domino championship run by ORADO with teams from 28 provinces."
+        },
+        {
+          "url": "https://www.akurat.co/arena/800635/turnamen-domino-piala-menpora-2025-jadi-panggung-baru-olahraga-asah-otak",
+          "title": "Turnamen Domino Piala Menpora 2025 Jadi Panggung Baru Olahraga Asah Otak",
+          "publisher": "Akurat",
+          "supports": "PORDI's chairman says of the Piala Menpora 2025 domino tournament in Belopa, Luwu (4 to 6 July 2025): \"Awalnya kami menargetkan 1.500 peserta, tetapi jumlah pendaftar ternyata mencapai lebih dari 3.000 orang.\" The article adds that \"Tidak kurang dari 3.000 peserta, baik dari profesional maupun amatir\" took part."
         }
       ],
-      "confidence": "medium",
-      "notes": "Strong cultural and organized play evidence, but no national survey ranks it against other games. Many online gaple apps (for example Higgs Games Island) are also very popular; that is supporting context only and some of those apps are tied to gambling."
+      "confidence": "high",
+      "notes": "Raised to high on 2026-12-01 on organized play data from both national bodies: more than 2,000 players at IDoT 2025 (PORDI), more than 3,000 at the Piala Menpora 2025 in Luwu (PORDI), a 28 province national championship (ORADO), and ORADO's KONI membership. Still no national survey ranks it against other games. Online gaple apps (for example Higgs Games Island, which co-organized the Piala Menpora event) are also very popular; that is supporting context only and some of those apps are tied to gambling."
     },
     {
       "rank": 2,
@@ -53,10 +59,16 @@
           "title": "Alasan Atlet Catur Harus Digembleng Sejak Anak-anak",
           "publisher": "CNN Indonesia",
           "supports": "States that Indonesia had at least 64 top players holding FIDE titles and ratings in 2021, registered through the national federation."
+        },
+        {
+          "url": "https://www.antaranews.com/berita/5155309/504-pecatur-bersaing-di-japfa-chess-festival-2025",
+          "title": "504 pecatur bersaing di JAPFA Chess Festival 2025",
+          "publisher": "Antara",
+          "supports": "\"Sebanyak 504 pecatur dari 5 negara dan 26 provinsi di seluruh Indonesia bersaing\" at the JAPFA Chess Festival 2025, which played 12 categories for a Rp 209 million prize fund."
         }
       ],
       "confidence": "medium",
-      "notes": "No survey of how many Indonesians play chess. The 2021 boom is well documented; current player counts were not found."
+      "notes": "No survey of how many Indonesians play chess, and no PERCASI membership total was found. The 2021 boom is well documented, and open tournaments still draw players from most provinces (504 players from 26 provinces at the JAPFA Chess Festival 2025)."
     },
     {
       "rank": 3,
@@ -77,10 +89,16 @@
           "title": "Card and domino games in Indonesia",
           "publisher": "Pagat (John McLeod)",
           "supports": "Lists Cangkul as an Indonesian trick-taking game, alongside 41, Capsa Banting, Capsa Susun, Remi, and Truf."
+        },
+        {
+          "url": "https://pagat.com/inflation/cangkul.html",
+          "title": "Cangkul / Burro",
+          "publisher": "Pagat (John McLeod)",
+          "supports": "\"Cangkul is a simple but popular Indonesian game, in which players try to get rid of cards by following suit.\""
         }
       ],
       "confidence": "low",
-      "notes": "Card games as a family are clearly huge in Indonesia, but no source ranks one named game above the others. 41 (Empat Satu) and Capsa (Big Two and Chinese poker) are strong alternatives. New slug: cangkul."
+      "notes": "Card games as a family are clearly huge in Indonesia, but no source ranks one named game above the others. 41 (Empat Satu), Remi, and Capsa (Big Two and Chinese poker) are strong alternatives; Higgs Games Island describes Remi as one of its most played games, but that is one app's claim. New slug: cangkul."
     },
     {
       "rank": 4,
@@ -256,8 +274,8 @@
         }
       ],
       "confidence": "low",
-      "notes": "Edge case: Werewolf descends from the folk game Mafia (designed by Dimitry Davidoff), and Indonesian players mostly use published editions such as One Night Ultimate Werewolf, so it sits in modern. New slug: werewolf. Thin evidence; Jenga or Scrabble could fill this spot instead."
+      "notes": "Edge case: Werewolf descends from the folk game Mafia (designed by Dimitry Davidoff), and Indonesian players mostly use published editions such as One Night Ultimate Werewolf, so it sits in modern. Uses the shared slug mafia, as in the other country files. Thin evidence; Jenga or Scrabble could fill this spot instead."
     }
   ],
-  "openQuestions": "No national survey or sales data ranks specific tabletop games in Indonesia. The best card game for the traditional list is unclear (cangkul, 41, capsa, and remi all have claims). Online gaple and capsa apps are very large but were not used as primary evidence. Modern ranks 1, 2, and 5 rest on cultural coverage, not numbers."
+  "openQuestions": "No national survey or sales data ranks specific tabletop games in Indonesia. The best card game for the traditional list is unclear (cangkul, 41, capsa, and remi all have claims). No PERCASI membership total and no carrom federation or tournament data were found (searches for karambol return billiards). Online gaple and capsa apps are very large but were not used as primary evidence. Modern ranks 1, 2, and 5 rest on cultural coverage, not numbers; no Indonesian sales data was found for Monopoly or UNO, only marketplace listings."
 }
