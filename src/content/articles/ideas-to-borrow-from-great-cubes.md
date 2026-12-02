@@ -8,6 +8,8 @@ draft: false
 ---
 The best Cube design ideas are already in public, attached to lists you can open. This article pulls ten of them from Cubes and writers we have profiled in this series: the MTGO Vintage Cube, the Legacy Cube, the Pauper Cube, Lucky Paper's writing, and the Magic Online and Arena spotlight Cubes. Each one comes with its source and the version that fits a paper Cube drafted by eight people once a month.
 
+**The quick answer:** Borrow the process, not the card list. Add archetypes as tagged packages, follow each big update with a polish pass, write one sentence for every swap, and update on a published calendar. Let drafters vote on one open slot, count fixing against data, and say what your Cube is for in the first paragraph of its primer.
+
 None of these are about which cards to run. They are about how to run a Cube.
 
 ## 1. Add archetypes as packages, not cards

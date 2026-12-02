@@ -8,6 +8,8 @@ draft: false
 ---
 Team draft seats two teams of three in alternating chairs, so every pack you pass goes to an opponent. After the draft, each player plays each of the three opponents, nine matches in all, and the first team to five match wins takes the night. It is the format where a Cube group stops being eight individuals and becomes two sides.
 
+**The quick answer:** Seat two teams of three in alternating chairs, deal 18 packs of 15, and draft with no talking between teammates. Each player builds a 40-card deck from their own picks, then plays each of the three opponents. Each match win is one point, and the first team to five of nine takes the night. Plan on about four hours.
+
 Six players is the sweet spot for a lot of groups, and team draft is the best thing to do with six. This article gives the procedure, the scoring, and what changes about picks when the person to your left wants you to lose.
 
 ## Where does team draft come from?

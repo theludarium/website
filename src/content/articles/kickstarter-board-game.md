@@ -8,6 +8,8 @@ draft: false
 ---
 A Kickstarter board game campaign looks like the obvious path for a designer with a finished prototype. Tabletop projects had raised [close to $700 million](https://www.tabletopgaming.co.uk/?p=1536) on the platform by 2019, some campaigns for millions of dollars each, and the stories of first-time designers who did it are everywhere. What is less visible is the designer who funded, spent a year on fulfillment, and finished with a garage full of boxes and a smaller bank account than when they started.
 
+**The quick answer:** Run a campaign only when the game and you are both ready. That means at least twenty groups you do not know have played it from the rulebook alone and asked to play again, a list of a few hundred people waiting for launch, and a budget you can afford to lose. If not, pitch to a publisher, release print and play, or wait.
+
 This article is not an argument against crowdfunding. It is an attempt to lay out what it actually involves, so you decide with clear eyes.
 
 ## What does a Kickstarter board game campaign really involve?

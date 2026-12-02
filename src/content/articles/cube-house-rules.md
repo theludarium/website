@@ -8,6 +8,8 @@ draft: false
 ---
 Every Cube group has house rules. Most of them live in one person's head, which is fine until that person misses a week and the table spends fifteen minutes arguing about whether you can take a basic land from the box during deckbuilding. Cube house rules belong in the primer, written as one sentence of what and one of why, so the question is closed before it is asked.
 
+**The quick answer:** Write down a rule only if it changes a drafter's decision or has been argued more than once, which usually means five to ten rules. Word each in two sentences: what, then why. Most groups need rules on basic lands, deck size, sideboarding, pick timing, table talk, and match format.
+
 This article is about which rules earn a line, how to word them, and the ten that nearly every group ends up writing. It does not cover the rules of Magic, which the Comprehensive Rules already handle, or draft formats, which get their own pages. For a tour of specific rules from Cubes we admire, there is a companion piece: [twelve house rules from Cubes we admire](/articles/cube-house-rules-examples/).
 
 ## What makes a rule worth writing down?

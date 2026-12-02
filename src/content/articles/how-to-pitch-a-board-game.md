@@ -8,6 +8,8 @@ draft: false
 ---
 Learning how to pitch a board game is a different skill from designing one, and plenty of good designs never reach a shelf because their designers never learned it. The good news is that the process is well understood, publishers are more open to submissions than most newcomers expect, and the materials you need fit on one page and in one short video.
 
+**The quick answer:** First test until groups you do not know ask to play again. Then find three to five publishers whose catalogs sit next to your game and follow their submission policy. Send a one-page sell sheet and a three to five minute video. If they are interested, they will ask for the prototype.
+
 This article covers when a game is ready, how to find the right publisher, what to send, what happens in a pitch meeting, and what a deal typically looks like afterward.
 
 ## When is a game ready to pitch?

@@ -8,6 +8,8 @@ draft: false
 ---
 A Vintage Cube update on Magic Online is a set-timed swap list. A week or a few after a new Magic set arrives on MTGO, the Cube curator posts an article on mtgo.com with the cards coming in, the cards going out, and a short reason for each. The new list goes live when the next Vintage Cube League starts, usually the following Wednesday.
 
+**The quick answer:** Soon after each new set reaches MTGO, curator Chris Wolf posts a swap list on mtgo.com, typically five days before the league starts. In 2026 that meant six updates in ten months, with 19 to 48 swaps each, in a 540-card Cube. The official list lives on the mtgo.com card list page.
+
 That is the whole mechanism. The details are worth knowing, though, because the cadence has changed a lot since 2023, and the way the team talks about its own changes tells you how a 540-card Cube is actually managed.
 
 ## Who curates the Vintage Cube?

@@ -8,6 +8,8 @@ draft: false
 ---
 The Magic Online Legacy Cube is what you get when you take the Vintage Cube and remove the cards that win on turn one. No Power Nine, no Sol Ring, no Mana Crypt, no Mana Drain. The list published on [mtgo.com](https://www.mtgo.com/legacy-cube-cardlist) runs to 600 cards, and its games look much more like the ones most paper Cube groups actually play.
 
+**The quick answer:** The MTGO Legacy Cube is the unpowered version of the Vintage Cube: about 600 cards, with no Power Nine, Sol Ring, Mana Crypt, or Mana Drain. Magic Online first ran it in November 2014. Its list was last updated in August 2021, so borrow its structure, not its contents.
+
 That is why it deserves a profile of its own. The Vintage Cube gets the attention, but the Legacy Cube is the closer model for an unpowered Cube at a kitchen table. Here is where it came from, what is in it, and what it teaches.
 
 ## Where did the Legacy Cube come from?

@@ -8,6 +8,8 @@ draft: false
 ---
 A peasant Cube allows every card printed at common or uncommon. That one extra rarity is a bigger change than it sounds. Uncommons are where Magic puts its signpost gold cards, its best Equipment, its playable planeswalkers of the last decade, and a handful of cards that were rares until a Masters set downshifted them. A peasant Cube keeps the budget and the flat power curve of a pauper Cube while gaining the tools to make every archetype feel finished.
 
+**The quick answer:** A peasant Cube uses every card printed at common or uncommon. Compared with pauper, it adds signpost gold cards, premium removal like Swords to Plowshares, real build-arounds like Skullclamp and Animate Dead, and a few planeswalkers, but no bombs. Most lists run 360 cards and ban a short list such as Sol Ring, Strip Mine and Mana Drain.
+
 This is a construction guide for the format: what uncommons do to a commons pool, which ones most lists exclude, how the sections split, and how the ten lanes change when the uncommon layer arrives. If you have not built a pauper Cube, [that guide](/articles/pauper-cube-guide/) is the companion to this one.
 
 ## What does the uncommon layer add?

@@ -8,6 +8,8 @@ draft: false
 ---
 Player count design is the part of a prototype most designers leave for last, and it is the part most likely to sink a game in the real world. The box says two to five. The designer tested it at four, every time, with the same friends. Then it reaches a table of three, and the map is too big, or a table of five, and the game takes three hours. The players do not blame the player count. They blame the game.
 
+**The quick answer:** Pick a target count, get the game right there first, then test your minimum and maximum counts early. Scale the supply per player as Azul does, make turns simultaneous as 7 Wonders does, or change one rule as Ticket to Ride does. If a count still plays badly, narrow the range on the box.
+
 This article covers why player count changes a game so much, how well-known designs handle it, and how to build scaling in from the start instead of patching it at the end.
 
 ## Why does player count change a game so much?

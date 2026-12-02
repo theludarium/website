@@ -8,6 +8,8 @@ draft: false
 ---
 The theme vs mechanics debate in board game design has been running for as long as hobbyists have argued on forums, and it is mostly a false fight. Designers have started great games from a theme, from a mechanism, from a single component, and from a feeling they wanted a table to have. The useful question is not which should come first but what each is for, and how to tell when the two have stopped talking to each other.
 
+**The quick answer:** Neither has to come first. Pandemic and Wingspan began with a theme, while Azul and Dominion began with a mechanism, and all became classics. Start wherever your energy is, then bring in the other side early. What matters is that theme and mechanics end up pointing the same direction.
+
 This article looks at what theme and mechanics actually do, how several well-known games began, and how to choose a starting point for your own.
 
 ## What do theme and mechanics each do?

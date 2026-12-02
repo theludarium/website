@@ -8,6 +8,8 @@ draft: false
 ---
 Commander politics is the negotiation layer that sits on top of every four-player game of Magic: who to attack, who to spare, who to believe, and who to blame when it goes wrong. It is the reason Commander is the most popular way to play the game, and it is the reason more friendships have been strained over a Commander table than over any other format. Both things are true, and this article is about why, and what to do about it.
 
+**The quick answer:** Four-player Magic makes enemies because every attack and removal spell is a choice about a person, and nothing in the rules makes those choices feel fair. Pile-ons, kingmaking and broken deals cause most of the resentment. Talk about intent before the game, say why you attack, keep only short deals, and never pick the winner when you cannot win.
+
 I love Commander. I also keep a mental list of the games that ended with someone quietly packing up and leaving early. Almost every one of them was a politics problem, not a rules problem.
 
 ## What makes Commander political in the first place?

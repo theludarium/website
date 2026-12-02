@@ -8,6 +8,8 @@ draft: false
 ---
 Social deduction games work because they move the game off the table and into the faces of the people sitting around it. In Werewolf, [The Resistance: Avalon](https://www.amazon.com/dp/B009SAAV0C?tag=cubecommonw0a-20), or One Night Ultimate Werewolf, the components are almost nothing: a few cards, maybe a token or two. The real board is the room. Everyone has a secret identity, some people are lying, and the only way to win is to read your friends better than they read you.
 
+**The quick answer:** Social deduction games work because a hidden role splits the room into two groups who know different things, and that pressure starts the moment the cards go out. Everyone has to talk and vote in public, so nobody can hide. For a first try, start with One Night Ultimate Werewolf, then move to The Resistance or Avalon.
+
 That is a strange thing to build a game around. Most games give you pieces to move and a board to move them on. Social deduction games give you a secret and a conversation. Yet they are among the most reliable games for turning a group of near-strangers into a loud, laughing table in under ten minutes. Here is why.
 
 ## What is a social deduction game?

@@ -8,6 +8,8 @@ draft: false
 ---
 Planeswalkers in Cube are the card type most likely to be over-included and least likely to be noticed as the problem. Each one is a strong card. Twenty of them in a 540-card list turn every midrange game into a contest of who untaps with a walker first, and they quietly push out the creatures and spells that make games interactive. The right number is lower than most lists run, and the right ones are the cheap ones.
 
+**The quick answer:** As a house guideline, run 8 to 10 planeswalkers in a 360-card Cube, or 12 to 15 in a 540. Favor the cheap ones, since three mana is the best band and five-drops are declining. Past about fifteen in a 360, the four-drop slot starts to break.
+
 This article explains why walkers stack on each other, names the ones that still earn a slot at each mana value, and gives a count that works as a house guideline.
 
 ## Why do planeswalkers warp a Cube more than creatures do?

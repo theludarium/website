@@ -8,6 +8,8 @@ draft: false
 ---
 Catch-up mechanics are rules that make it easier for a trailing player to close the gap, or harder for a leader to extend it, so that the outcome stays in doubt until late in the game. They exist to solve one of the oldest problems in game design: the runaway leader. The player who gets ahead early uses that lead to get further ahead, and everyone else spends the last forty minutes knowing they have lost.
 
+**The quick answer:** The best catch-up mechanics give the trailing player better choices, not free points, and let the system do the balancing instead of the table. Power Grid's turn order taxes the leader, Lords of Waterdeep hides end-game scoring, and Ticket to Ride saves its big points for late. Start with hidden or late scoring, and keep the lead meaningful.
+
 That is a bad evening. Not because losing is bad, but because a foregone conclusion is boring for the winner and demoralizing for everyone else. The trick is to fix it without making the lead meaningless. A comeback that feels earned is thrilling. A comeback that feels handed out is insulting.
 
 ## Why do games develop runaway leaders in the first place?

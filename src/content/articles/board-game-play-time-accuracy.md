@@ -8,6 +8,8 @@ draft: false
 ---
 The board game play time printed on the box is almost never the time the game will take at your table. "60 to 90 minutes" usually means ninety minutes for a group that already knows the rules, with no setup, no teach, no bathroom break, and no one asking whether they can trade sheep for ore. For a new group on a first play, double it and add the time it takes to punch cardboard.
 
+**The quick answer:** The box time is measured by players who already know the game, and it leaves out choosing a game, setup, the teach, and teardown. For a first play, budget setup, the teach, about twice the box time, and teardown. Then count your real window, subtract thirty minutes, and pick games by session time, not box time.
+
 This is not a scandal. It is a measurement problem, and once you understand how the number gets on the box, you can plan game nights that end on time and pick games that fit the evening you have. Here is what the number means, what it leaves out, and how to estimate the real thing.
 
 ## Why is the board game play time on the box so wrong?

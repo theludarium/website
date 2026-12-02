@@ -8,6 +8,8 @@ draft: false
 ---
 The Cube creature count decides whether your games are played on the board or on the stack. A Cube that is 65 percent creatures plays like a retail draft: boards get wide, combat matters, removal is premium. A Cube that is 40 percent creatures plays like Legacy: the creatures that exist are threats, and the spells around them do the work. Neither is wrong. What goes wrong is building one by accident.
 
+**The quick answer:** Aim for about 55 percent creatures among the colored cards in an unpowered 360 Cube, roughly 27 or 28 in each 50-card color. Run white and green creature-heavy, blue spell-heavy, and red and black in between. Go higher for pauper and peasant Cubes and lower for powered ones.
+
 This article gives the ratio most unpowered Cubes settle on, how it should vary by color, and the signs that your own number is off.
 
 ## What creature ratio do most Cubes run?

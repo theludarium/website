@@ -8,6 +8,8 @@ draft: false
 ---
 The luck vs skill in board games argument usually gets framed as a dial. Turn it toward luck and you get Candy Land. Turn it toward skill and you get chess. Most games sit somewhere in between, and people argue about where their favorite belongs.
 
+**The quick answer:** The best games do not split the difference between luck and skill. They give each a job: luck sets the problem, and skill solves it. Catan, Ticket to Ride, Wingspan, Azul, and Backgammon all put the randomness before the decision. A stronger player should win clearly more than half the time, but not every time.
+
 The dial is the wrong picture. The games that stay on shelves for decades, that get played by children and grandparents and tournament players alike, do not split the difference. They separate the two. Luck decides what situation you face. Skill decides what you do about it. Once you see that pattern, you will find it in almost every durable design from Backgammon to [Wingspan](https://www.amazon.com/dp/B07YQ641NQ?tag=cubecommonw0a-20).
 
 ## What is the difference between input and output randomness?

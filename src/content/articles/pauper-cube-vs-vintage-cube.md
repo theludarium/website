@@ -8,6 +8,8 @@ draft: false
 ---
 A pauper Cube is built only from commons and costs about what a nice dinner for two costs. A vintage Cube is built from the most powerful cards ever printed and can cost more than a car, unless you proxy it. They are the two poles of the Cube hobby, and the right one for your group depends less on your budget than on what kind of evening you want to have.
 
+**The quick answer:** Build a pauper Cube first if your group has new players, drafts weekly, or wants close games decided by combat. Choose a vintage Cube if your table is all veterans who want explosive, dramatic games and nobody minds proxies. Pauper is the better game; vintage is the better spectacle. Many groups end up with both.
+
 I own both. The pauper Cube gets drafted more. The vintage Cube gets talked about more. Here is how to decide.
 
 ## What is a pauper Cube?

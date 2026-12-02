@@ -8,6 +8,8 @@ draft: false
 ---
 The Cube mana curve is the single number set that most shapes how your games feel. A Cube heavy at four and five mana plays slow, rewards ramp and removal, and makes aggressive decks impossible. A Cube heavy at one and two plays fast, punishes stumbles, and makes six-drops look silly. Most first Cubes are top-heavy without the owner noticing, because expensive cards are the exciting ones.
 
+**The quick answer:** As a house guideline, put about 45 percent of each color at two mana or less and keep six-plus under ten percent. In a 360-card Cube, that means 13 to 15 two-drops per color. Two-drops matter most because every archetype plays them, they set the tempo, and they keep big spells honest.
+
 This piece gives target counts by mana value, explains why the two-drop slot carries more weight than any other, and shows how to measure your own curve in ten minutes.
 
 ## What does a healthy Cube curve look like?

@@ -8,6 +8,8 @@ draft: false
 ---
 A Cube first draft tells you more than the previous month of list-building did, if you pay attention to the right things. Most owners spend the night drafting their own Cube, win or lose a few matches, and come away with a vague sense that "green felt weak." That is a wasted test. This article is a checklist for watching the draft, the deckbuilding, and the games, and a method for turning what you see into a short change list instead of a panicked rebuild.
 
+**The quick answer:** Sit out and watch if you can. Note first picks, what is left at pick eight, when drafters commit, how long deckbuilding takes, and what decided each game. The next morning, sort your notes into fix now, watch, and ignore, then change five to ten cards, starting with mana.
+
 If you have not built the Cube yet, the [weekend build plan](/articles/build-a-cube-in-a-weekend/) gets you to this night.
 
 ## Should you draft your own Cube's first draft?

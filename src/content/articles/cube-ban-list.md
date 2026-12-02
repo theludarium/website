@@ -8,6 +8,8 @@ draft: false
 ---
 A Cube ban list sounds redundant. A Cube is already a list; anything not in it is already banned. And yet most well-run Cubes carry a short written set of exclusions, because the list of what is in changes every month and the reasons for what stays out should not. The useful question is not "should I have a ban list" but "which exclusions are rules and which are just this season's cuts."
 
+**The quick answer:** Usually not as a card-by-card list, because a Cube is already a list. Most Cubes do benefit from two or three category rules in the primer, such as no Power Nine, no zero-mana mana rocks, and no lock pieces. Single strong cards like Oko are seasonal cuts, and they belong in the changelog with a date.
+
 This article separates the two, names the cards and card types that most often end up as written rules, and shows how to word the rule so drafters understand it as a design choice rather than a grudge.
 
 ## Why would a Cube need a written exclusion rule at all?

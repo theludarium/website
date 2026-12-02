@@ -8,6 +8,8 @@ draft: false
 ---
 Board game components are the first thing a stranger sees and the last thing a player touches, and good designers treat them as part of the marketing budget. Walk through any busy game café or convention hall and watch where people's eyes go. They do not go to the game with the best rules. They go to the game with the wooden birds, the glowing map, or the stack of colored tiles that looks like candy. That is table presence: what a game looks like from across the room, before anyone has read a word.
 
+**The quick answer:** Table presence is how a game looks and feels while it is being played, as seen from across the room. It comes from silhouette, color and contrast, and pieces people want to touch, like Azul's tiles or Wingspan's eggs. Games spread by being played in front of others, so good components are marketing. Every piece should earn its place for the player and the bystander.
+
 This matters for designers trying to get a game picked up, for publishers deciding what to print, and for anyone who wants a game night that people actually walk toward. Here is what table presence is made of, which games do it well, and where it goes wrong.
 
 ## What is table presence in a board game?

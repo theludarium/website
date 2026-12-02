@@ -8,6 +8,8 @@ draft: false
 ---
 To draft Vintage Cube well, take the fast mana early, decide by pick five of pack one whether you are the aggro drafter or the engine drafter, and then stop taking cards that are powerful but not in your deck. Most losing Vintage Cube decks are not short on power. They are 23 strong cards that do not do one thing.
 
+**The quick answer:** Take colorless fast mana first, then the best blue power. Commit early, by lane rather than by color, because a clean lane beats a contested one. Play two colors with a light splash at most and sixteen or seventeen lands. Draft the hate cards late and board them in early.
+
 This guide is written for the list effective October 7, 2026, per the [Reality Fracture update](https://www.mtgo.com/news/fra-vintage-cube-update) and the [current card list](https://www.mtgo.com/vintage-cube-cardlist). General principles will outlast it; the card names will not. For the basics of signals and reading a table, start with our [Cube draft strategy](/articles/cube-draft-strategy/) guide. This one assumes you know that and asks what is different when there is a Black Lotus in the pack.
 
 ## What do you take first in Vintage Cube?

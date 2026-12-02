@@ -8,6 +8,8 @@ draft: false
 ---
 Board game balance math sounds like something you need a statistics degree for. You do not. Most of the math that matters in a card or dice game is counting, a little probability, and a clear sense of what you want the player to feel. Designers who skip it build games that seem fine for ten plays and then collapse when someone finds the one card that always wins.
 
+**The quick answer:** Give strong cards fewer copies, pick dice whose spread fits how many decisions sit between rolls, and price every card against one base unit. Then track win rates and pick rates across at least thirty plays and fix the outliers. The real target is felt balance: the player who lost believes better decisions could have won.
+
 This article covers the three ideas that do most of the work: how cards are distributed, how much variance a game has, and how both of those turn into what players call fairness.
 
 ## What does "balanced" actually mean?

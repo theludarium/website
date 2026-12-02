@@ -8,6 +8,8 @@ draft: false
 ---
 A two headed giant Cube draft seats four teams of two around the table, has each team take two cards from every pack, and ends with each pair building two decks from one shared pool. The games are played two against two with a shared 30-life total and simultaneous turns. It is the format that lets a veteran and a newcomer sit on the same side.
 
+**The quick answer:** Form four teams of two and deal 24 packs of 15, six per team. Each team takes two cards per pick into one shared pool, switching pass direction each pack. Each player then builds a 40-card deck from that pool. Games are two against two, with a shared 30 life, and the starting team skips its first draw.
+
 This article gives the official draft procedure, the game rules that most often trip people up, and the adjustments a Cube needs so that two-player teams produce good games. For the general family of team formats, see [Cube sealed, rotisserie, and team formats](/articles/cube-sealed-rotisserie/).
 
 ## How does a Two-Headed Giant draft work?

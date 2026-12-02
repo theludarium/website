@@ -8,6 +8,8 @@ draft: false
 ---
 A Cube from collection is the one most Magic players could build this month for nothing. The boxes of draft leftovers in the closet already hold hundreds of playable cards. What they lack is a structure, and structure is free. This article is about sorting what you own into a Cube that drafts well, deciding the power level your collection can actually support, and spending money only on the handful of holes that matter.
 
+**The quick answer:** Let your collection pick the power level; for most players that is a peasant Cube with a dozen rares. Sort into a 360-card skeleton in three passes: color, playable or not, then mana value slots. Fill the gaps in this order: fixing, cheap removal, then one- and two-drops.
+
 Plenty of people build a Cube this way, and the ones who succeed share one habit: they let the collection pick the power level, instead of picking a power level and discovering the collection cannot pay for it.
 
 ## Which power level does your collection support?

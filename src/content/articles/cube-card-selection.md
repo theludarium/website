@@ -8,6 +8,8 @@ draft: false
 ---
 Cube card selection comes down to three questions asked of every card: Is it strong enough for this Cube? What job does it do in a deck? Is it fun to have across the table? A card that passes all three goes in. A card that passes only the first one is how Cubes end up as a pile of staples that nobody enjoys drafting.
 
+**The quick answer:** Pick your power band first, then plan each color's slots before choosing cards. Score every candidate from 1 to 3 on power for the band, role fit, and table feel. A card scoring 7 or higher goes in, a 6 goes on the watch list, and any 1 gets a hard look.
+
 This is a method for filling a slot when one opens up, and it is the one we would recommend to anyone building a first list. It assumes you already know [the basics of building a Cube](/articles/how-to-build-a-cube-mtg/) and want to get better at the choosing part.
 
 ## What power level is your Cube?

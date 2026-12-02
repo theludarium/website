@@ -8,6 +8,8 @@ draft: false
 ---
 If you want to know how to write a board game rulebook, start with one fact: almost nobody reads it the way you wrote it. One person at the table reads it under pressure while four others wait, then tries to teach from memory. A rulebook is a teaching script for a nervous volunteer. Write it for that person and it will work for everyone else.
 
+**The quick answer:** Write it as a teaching script for the one person who has to read it and teach it. Put things in the order a new player needs them: goal, components, setup, turn structure, actions with examples, then scoring. Add an index and a one-page summary. Then test it blind on a group who has never seen the game.
+
 This article covers the structure that works, the order to put things in, the mistakes that cause most table arguments, and how to test a rulebook before it costs you a game night.
 
 ## Who is a rulebook really for?

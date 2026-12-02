@@ -8,6 +8,8 @@ draft: false
 ---
 The famous Cubes are not famous because they are the strongest. They are famous because each one tested a single design idea in public, with a card list anyone could read, and the result settled an argument. This article profiles five: the Ravnica Cube, Nega-Cube, Chromatic Cube, Tinkerer's Cube and the all-changeling Cube. Four ran on Magic Online or Arena; the fifth is a community Cube on CubeCobra that became an example in the best essay on theme written in years.
 
+**The quick answer:** Each famous themed Cube proved one design idea. The Ravnica Cube shows a flat power band works if drafters know it. Nega-Cube shows synergy can replace power. Chromatic Cube shows a high curve needs fixing and early plays to match. Tinkerer's Cube shows archetypes are optional for veterans. The all-changeling Cube shows drafters will learn to beat whatever theme you make abundant.
+
 For each, we give the designer where the public record names one, the concept, and the lesson. For the general case of how to build around a theme, start with [themed Cube ideas](/articles/themed-cube-ideas/). This is about what the experiments showed.
 
 ## 1. The Ravnica Cube: a flat power band works if everyone knows it

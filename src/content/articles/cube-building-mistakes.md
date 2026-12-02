@@ -8,6 +8,8 @@ draft: false
 ---
 The Cube building mistakes in this list are not embarrassing. They are the default. Most first Cubes make several of the ten, and plenty make more than half. They happen because the instincts that make someone a good deckbuilder, favoring powerful cards and personal favorites, are the wrong instincts for building a draft environment.
 
+**The quick answer:** The three that matter most are too little fixing, a curve that is too high, and no support for aggro. Run at least four fixing lands per color pair in a 360 Cube, cap each color at three or four cards costing six or more, and give white and red ten or more cheap attackers. Fix those three and your Cube beats most first Cubes.
+
 Each entry below names the mistake, how it shows up at the table, and the fix. None of the fixes requires spending money.
 
 ## 1. The curve is too high

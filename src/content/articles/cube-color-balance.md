@@ -8,6 +8,8 @@ draft: false
 ---
 Cube color balance starts with equal counts, 50 cards per color in a 360-card Cube, but equal counts are the beginning of the job, not the end. Two colors can have the same number of cards and wildly different draft value. This article covers the counts that work, the places balance quietly breaks, and the checks that tell you when a color is dead before your drafters start avoiding it.
 
+**The quick answer:** Start with 50 cards per color in a 360 Cube, plus about 50 gold, 20 to 30 colorless, and 30 to 40 lands. Then check what the count hides: ten or more cards at one and two mana in each color, enough removal, and each color in exactly four gold pairs. Keep an eye on green and white, which tend to drift weak.
+
 The goal is not that every color wins the same number of games. It is that a drafter who moves into any color at pick five of pack one can expect a real deck at the end.
 
 ## What are the standard counts per color?

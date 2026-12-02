@@ -8,6 +8,8 @@ draft: false
 ---
 Grid draft lays nine cards face up in a three-by-three square and lets each player take a full row or column. The two-player version is well known. The three- and four-player versions add one rule, refilling the grid between picks, and that single change makes Grid the best open-information format for a small table.
 
+**The quick answer:** With four players, use 15-card packs: nine on the grid and six in reserve. Players 1 and 2 each take a row or column and the grid is refilled, player 3 takes a line with no refill, and player 4 picks from the six cards left. With three players, use 12-card packs and refill once. Rotate first pick each grid for 18 grids.
+
 This article covers the three- and four-player procedure in full, with the pack sizes and pool counts, then the decisions the format rewards. The two-player version, along with Winston and Winchester, is in [two-player Cube formats](/articles/two-player-cube-formats/); this piece does not repeat it.
 
 ## What does the Grid draft procedure look like with more than two players?

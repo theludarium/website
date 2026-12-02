@@ -8,6 +8,8 @@ draft: false
 ---
 To track Cube changes well you need three things: a canonical list in plain text, a record of every swap with a date and a reason, and a way to compare two versions of a list in seconds. CubeCobra gives you the first two for your own Cube. A text differ gives you the third for anyone's. The rest is habit.
 
+**The quick answer:** Keep your own list in CubeCobra, whose changelog, blog posts, and Compare button record and show every swap. To compare any two lists, sort them, normalize the names, and paste them into Lucky Paper's List Differ or run a command-line diff. Save a dated text file every time a list changes.
+
 This guide covers the tools we use to follow the MTGO Vintage Cube's updates and to manage our own list, with what each one does well and where it falls short. Where a feature is documented, we link the source. Where we describe our own routine, it is a house practice, not a standard.
 
 ## What does CubeCobra do for tracking changes?

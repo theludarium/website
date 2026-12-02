@@ -8,6 +8,8 @@ draft: false
 ---
 A Commander Cube is a Cube you draft to build a 60-card Commander deck, then play four-player games with a commander in the command zone and 40 life. It borrows the format Wizards shipped in [Commander Legends](https://www.amazon.com/dp/B08G9L24VL?tag=cubecommonw0a-20) and makes it repeatable, curated, and owned. For groups where half the table plays Commander and half plays Cube, it is the box that gets both halves to show up.
 
+**The quick answer:** Draft three 20-card packs, taking two cards per pick, and build a 60-card singleton deck with a commander at 40 life. Put at least two legends in every pack, run 25 or more mana rocks, and favor cards that affect every opponent. Leave out infinite combos, extra turns, stax and most fast mana. Then play in pods of four.
+
 The design problems are different from every other Cube. Legends have to appear often enough that everyone has a commander. Picks have to move fast enough that a 60-card deck is draftable in an evening. And the card pool has to produce multiplayer games that end. This article covers all three, with the numbers from public lists and the places where our own house rules differ.
 
 ## How does a Commander Cube draft work?

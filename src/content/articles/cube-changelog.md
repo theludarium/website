@@ -8,6 +8,8 @@ draft: false
 ---
 A Cube changelog is a dated record of every card that entered or left the list, with one line on why. It is the least glamorous part of a Cube primer and the one regulars read most. Owners think of it as bookkeeping. Drafters read it as news: what is new to look for, what pet card is gone, and what the owner is trying to fix.
 
+**The quick answer:** Keep a dated entry for every change: the card out, the card in, one sentence of reason, an optional note on what to watch, and the Cube's size after the swap. CubeCobra logs the card changes, so add the reason in a blog post when you save. Never delete old entries. Drafters love the log because it makes the Cube feel alive and gives arguments a place to go.
+
 This article covers the entry format we recommend, what belongs in an entry and what does not, how CubeCobra handles it for you, and why a visible changelog changes how a group talks about its Cube. The mechanics of deciding what to change are a separate question, covered in [how to update a Cube](/articles/how-to-update-a-cube/). This is about writing the change down.
 
 ## What does a good changelog entry contain?

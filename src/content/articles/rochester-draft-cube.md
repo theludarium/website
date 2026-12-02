@@ -8,6 +8,8 @@ draft: false
 ---
 Rochester draft opens one pack at a time, face up, in the middle of the table. Players take one card each in a snaking order until the pack is gone, then the next player opens the next pack. Nothing is hidden. You see every card your neighbors take, and they see yours.
 
+**The quick answer:** Open one pack face up, give the table twenty seconds to look, then take one card each in a snaking order until the pack is gone. The opener rotates one seat each pack, so everyone ends with 45 cards. Budget 60 to 90 minutes for eight players, and run it when the draft itself is the evening.
+
 It is the slowest of the pack-based formats and the most social. For a Cube, it turns a quiet 45-minute pick session into an hour of open negotiation, visible lanes, and public hate-drafts. This article gives the procedure precisely enough to run it tonight, then says when it is worth the time.
 
 ## Where did Rochester draft come from?

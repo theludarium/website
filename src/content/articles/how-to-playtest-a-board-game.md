@@ -8,6 +8,8 @@ draft: false
 ---
 If you want to know how to playtest a board game, the first thing to accept is that most of what people tell you afterward is wrong, and most of what they do during the game is right. Playtesters are kind. They want you to succeed. They will say "that was fun" because it is what you say to a friend who just showed you something they made. Their bodies, their pace, and their choices during the game cannot be polite. That is where the information is.
 
+**The quick answer:** Watch what players do, not what they say afterward. Note where they look, when the table goes quiet, and above all the moment someone stops trying to win. Ask specific questions one person at a time, test with many different groups, and before calling a design finished, run blind tests where you are not in the room.
+
 This article is about reading the table instead of the feedback form. It covers what to watch, what to ask, what to ignore, and how to tell the difference between a problem with your game and a problem with your test.
 
 ## Why is playtest feedback so unreliable?

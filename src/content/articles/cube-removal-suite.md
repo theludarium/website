@@ -8,6 +8,8 @@ draft: false
 ---
 Cube removal is the control dial for every other decision in the list. Too little, and the first bomb creature to resolve wins; too much, and creatures become irrelevant and every game turns into a card-advantage grind. The right amount depends on your power level and on how good your creatures are, but there are counts that work for most unpowered Cubes, and there is a mix of kinds that matters more than the raw number.
 
+**The quick answer:** As a house guideline, a 360-card unpowered Cube wants 55 to 70 removal cards, about 15 to 20 percent of the list. Weight it toward black and red and keep green light. Then check the mix: cheap unconditional removal, conditional removal, sweepers, edicts, and flexible answers each solve a different problem.
+
 This article gives those counts, breaks removal into five kinds, and explains how to tell which kind your Cube is missing.
 
 ## How much removal should a Cube have?

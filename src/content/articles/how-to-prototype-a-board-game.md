@@ -8,6 +8,8 @@ draft: false
 ---
 If you want to know how to prototype a board game, the answer is a pack of index cards, a Sharpie, a handful of pieces borrowed from other games, and one weekend you refuse to spend making it pretty. The goal is a first playable: something you can sit down with on Sunday afternoon, play through to the end, and learn from. Not a product. Not even a good game. A thing that works well enough to tell you what is wrong with it.
 
+**The quick answer:** Spend Saturday morning naming your turn, your win condition, and the interesting decision. Spend the afternoon building an ugly first playable in three hours, then test it alone that evening. On Sunday, play it to the end with two or three friends, say nothing, and watch what they do.
+
 Most people who want to design a game never play their first prototype, because they never finish it. They design cards in a graphics program, or write a twelve-page rulebook, or wait until the idea is complete. The idea is never complete. The prototype is how you complete it.
 
 ## What do you need to prototype a board game?
