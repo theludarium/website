@@ -1,0 +1,257 @@
+{
+  "iso2": "RS",
+  "country": "Serbia",
+  "researchedOn": "2026-12-02",
+  "summary": "Serbia takes its chess seriously: the game has been called the country's third sport by number of registered players, with close to 500 clubs. At home, Serbian families grew up on Ne ljuti se, čoveče, Monopoly, Risk and a paper score sheet of jamb, and they argue over tablić and preferans at the card table. Since the 2010s, board game clubs and cafes have spread from Belgrade to smaller cities, and Catan has become the modern favorite.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Chess",
+      "localName": "Šah (Шах)",
+      "slug": "chess",
+      "kind": "board",
+      "why": "Chess has the largest organized base of any Serbian tabletop game, described as the third sport in Serbia by number of registered players, with close to 500 registered clubs.",
+      "evidence": [
+        {
+          "url": "https://biznis.rs/vesti/sah-je-i-dalje-treci-sport-po-masovnosti-u-srbiji-a-mladi-tek-dolaze/",
+          "title": "Šah je i dalje treći sport po masovnosti u Srbiji, a mladi tek dolaze",
+          "publisher": "Biznis.rs (Marko Miladinović, 12 March 2021)",
+          "supports": "\"šah je treći sport po masovnosti u Srbiji, sa 16.000 registrovanih igrača\"; \"Registrovanih klubova ima nešto manje od 500 u zemlji.\" The article interviews Dragan Lazić, then president of the Chess Federation of Serbia."
+        },
+        {
+          "url": "https://www.kurir.rs/sport/ostali-sportovi/4180402/sahovski-savez-beograda-obelezio-66-godina",
+          "title": "Šahovski Savez Beograda obeležio 66 godina",
+          "publisher": "Kurir (15 June 2023)",
+          "supports": "The Belgrade Chess Federation \"danas okuplja 74 šahovska kluba iz svih beogradskih opština\" and aims to bring chess back into schools."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Traditional. The 16,000 registered players and nearly 500 clubs appear in the article's own narration, not in a federation document, so this stays medium. Registered players measure organized play, not casual play."
+    },
+    {
+      "rank": 2,
+      "name": "Ludo",
+      "localName": "Ne ljuti se, čoveče (Не љути се, човече)",
+      "slug": "ludo",
+      "kind": "board",
+      "why": "Ne ljuti se, čoveče is one of the four games Serbians are said to think of first when they hear the words board game, and it was one of the very few board games on sale in Yugoslavia in the mid 1980s.",
+      "evidence": [
+        {
+          "url": "https://www.danas.rs/bbc-news-serbian/drustvene-igre-ponovo-osvajaju-srbiju-monopol-i-riziko-dobili-naslednike/",
+          "title": "Društvene igre (ponovo) osvajaju Srbiju: Monopol i Riziko dobili naslednike",
+          "publisher": "BBC News na srpskom, via Danas (26 January 2020)",
+          "supports": "\"Šta vam prvo padne na pamet kada neko kaže društvene igre? Monopol, Jamb, Riziko i Ne ljuti se čoveče, zar ne?\""
+        },
+        {
+          "url": "https://www.rts.rs/lat/magazin/Zanimljivosti/2471566/zaljubljenici-u-drustvene-igre--entuzijasti-naoruzani-dobrom-voljom-i-strpljenjem.html",
+          "title": "Zaljubljenici u društvene igre: entuzijasti naoružani dobrom voljom i strpljenjem",
+          "publisher": "RTS (30 September 2016)",
+          "supports": "\"Ne ljuti se čoveče, Monopol i Riziko bile su najpopularnije igre u mojoj generaciji.\""
+        },
+        {
+          "url": "https://www.danas.rs/bbc-news-serbian/monopol-da-li-je-ova-drustvena-igra-bila-zabranjena-u-jugoslaviji/",
+          "title": "Monopol: Da li je ova društvena igra bila zabranjena u Jugoslaviji",
+          "publisher": "BBC News na srpskom, via Danas (3 January 2019)",
+          "supports": "A historian says that in the mid 1980s Monopoly was \"jedina društvena igra koja se pored Čoveče, ne ljuti se, mogla naći na tržištu\"."
+        },
+        {
+          "url": "https://vreme.com/vreme-uzivanja/vise-od-igre",
+          "title": "Više od igre",
+          "publisher": "Vreme (Bojan Gerzina, 17 August 2016)",
+          "supports": "Recalls family evenings with \"neizostavni Monopol, Riziko ili Čoveče, ne ljuti se\"."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Counted as ludo under the settled rule: Ne ljuti se, čoveče is the local name of Mensch ärgere Dich nicht. Evidence is cultural, not a survey. The 2020 BBC piece also says the new club players have moved on from it, so it reflects broad household familiarity more than hobby play."
+    },
+    {
+      "rank": 3,
+      "name": "Jamb (Yamb)",
+      "localName": "Jamb (Јамб)",
+      "slug": "jamb",
+      "kind": "dice",
+      "why": "Jamb, the Yugoslav five-dice game played on a multi-column score sheet, is called one of the most popular and beloved social games by the national broadcaster and is among the first games Serbians name.",
+      "evidence": [
+        {
+          "url": "https://www.rts.rs/lat/magazin/Zanimljivosti/4739384/pobeda-u-jambu-zavisi-od-srece-kockica-taktike--igra-je-uzbudljiva-i-neizvesna-.html",
+          "title": "Pobeda u jambu zavisi od sreće, kockica, taktike, igra je uzbudljiva i neizvesna",
+          "publisher": "RTS (15 March 2022)",
+          "supports": "\"Jamb je jedna od najpopularnijih i najomiljenih društvenih igara.\" Reports the \"Prvo jamb prvenstvo Srbije\" and says about sixty enthusiasts gather at Kolarac in Belgrade on Wednesdays and Sundays."
+        },
+        {
+          "url": "https://www.danas.rs/bbc-news-serbian/drustvene-igre-ponovo-osvajaju-srbiju-monopol-i-riziko-dobili-naslednike/",
+          "title": "Društvene igre (ponovo) osvajaju Srbiju: Monopol i Riziko dobili naslednike",
+          "publisher": "BBC News na srpskom, via Danas (26 January 2020)",
+          "supports": "Lists Jamb among the four games people think of first: \"Monopol, Jamb, Riziko i Ne ljuti se čoveče, zar ne?\""
+        },
+        {
+          "url": "https://sr.wikipedia.org/wiki/Јамб_(игра)",
+          "title": "Јамб (игра)",
+          "publisher": "Википедија",
+          "supports": "Says the game grew out of expanding Yahtzee (\"Игра је настала проширивањем игре Yahtzee\"), is played with 5 or 6 dice, and has a basic 5-column version plus 10 and 15 column versions."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "New slug jamb, not yahtzee. Jamb descends from the Yahtzee family but has become its own game: scores go into several columns that must be filled in a set order (down, up, free, and an announced column), with Max and Min rows, and often 6 dice. It has no owner or publisher; players draw or print their own score sheets. So it is filed as traditional, unlike Germany's branded Kniffel and Sweden's Yatzy, which use the yahtzee slug. Other Balkan countries may want to reuse jamb."
+    },
+    {
+      "rank": 4,
+      "name": "Tablić (Tablanette)",
+      "localName": "Tablić (Таблић)",
+      "slug": "tablic",
+      "kind": "card",
+      "why": "Tablić, a fishing card game played across the former Yugoslavia, is described by Vreme as the cause of the only real argument in many Serbian families, and as the game where many Serbs first learned to add.",
+      "evidence": [
+        {
+          "url": "https://vreme.com/?p=4495965",
+          "title": "Tablić",
+          "publisher": "Vreme (Miroslav Paunović, 8 April 2009)",
+          "supports": "\"jedina prava svađa u mnogim srpskim familijama vezana je upravo za ovu igru\"; many Serbs first learned addition from older relatives who were experts at the game; preferans players say tablić needs luck, not brains."
+        },
+        {
+          "url": "https://Pagat.Com/fishing/tablic.html",
+          "title": "Tablić, Tabinet",
+          "publisher": "Pagat.com (John McLeod)",
+          "supports": "Tablić is \"played in Serbia and other countries of the former Yugoslavia\"."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Tablanet",
+          "title": "Tablanet",
+          "publisher": "Wikipedia",
+          "supports": "The game is \"popular in a wide area of the Balkans\"; its origin is \"likely to be from North Macedonia, Serbia or Bosnia and Herzegovina\"."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "New slug tablic. Tablanet (Bulgaria) and Tabinet (Romania) are the same game under other names, so those countries should reuse tablic if it comes up. The Vreme piece is a column, not data. An anonymous reference site (catsatcards.com) names Tablanette Serbia's \"Most Popular Card Game\" but cites no source, so it is not used as evidence."
+    },
+    {
+      "rank": 5,
+      "name": "Preferans",
+      "localName": "Preferans (Преферанс)",
+      "slug": "preferans",
+      "kind": "card",
+      "why": "Preferans, the three-player trick game, is the most organized card game in Serbia, with a federation, a rating system like chess, and a national team championship.",
+      "evidence": [
+        {
+          "url": "https://www.danas.rs/zivot/sa-madjaricama-ili-francuskinjama-gospodjinci-najbolji-pevenstvo-srbije-u-preferansu/",
+          "title": "Sa „mađaricama” ili „francuskinjama” Gospođinci najbolji: Prvenstvo Srbije u preferansu",
+          "publisher": "Danas (Zoran Mišić, 28 February 2023)",
+          "supports": "\"Finale je Srbije u preferansu\": nine club teams from Vojvodina and central Serbia played the final in Kragujevac, 45 players at 15 tables. \"U preferansu postoji rejtingovanje kao u šahu\", and Serbia has 22 grandmasters rated above 2,150 points. In 2009 a Niš club held the largest tournament in Serbia, with 215 players. The federation president says there are no young players."
+        },
+        {
+          "url": "https://vreme.com/?p=4408189",
+          "title": "Sans snova",
+          "publisher": "Vreme (Puša Bobić, 18 August 2021)",
+          "supports": "\"Preferans sam naučila u gimnaziji, tokom letnjih raspusta.\" The same writer's family played remi every Sunday afternoon."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Reuses the preferans slug. Organized play is real but small and aging, per the federation president's own words, so it ranks below the household games. Remi (rummy) is a close alternative, but the only source found was one family's Sunday ritual in the Vreme column above."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "Catan",
+      "localName": "Katan (Катан)",
+      "slug": "catan",
+      "kind": "board",
+      "why": "Catan is described by the national broadcaster as the most popular board game for a long time, and it is the best seller and the game most club players choose in Serbia's board game revival.",
+      "evidence": [
+        {
+          "url": "https://www.rts.rs/lat/magazin/Zanimljivosti/2471566/zaljubljenici-u-drustvene-igre--entuzijasti-naoruzani-dobrom-voljom-i-strpljenjem.html",
+          "title": "Zaljubljenici u društvene igre: entuzijasti naoružani dobrom voljom i strpljenjem",
+          "publisher": "RTS (30 September 2016)",
+          "supports": "\"Već duže vreme najpopularnija društvena igra je The Settlers of Catan, popularno samo Katan\"."
+        },
+        {
+          "url": "https://www.danas.rs/bbc-news-serbian/drustvene-igre-ponovo-osvajaju-srbiju-monopol-i-riziko-dobili-naslednike/",
+          "title": "Društvene igre (ponovo) osvajaju Srbiju: Monopol i Riziko dobili naslednike",
+          "publisher": "BBC News na srpskom, via Danas (26 January 2020)",
+          "supports": "\"Uglavnom svi igraju Katan, mada ima i onih koji su izabrali druge igre\" (said of players at one club); \"Katan se smatra prekretnicom, tj. početkom ere modernih društvenih igara. Mnogi ga nazivaju Monopolom 21. veka\"."
+        },
+        {
+          "url": "https://www.danas.rs/bbc-news-serbian/korona-virus-i-drustvene-igre-kada-vecernje-izlaske-zamene-figure-i-kockice/",
+          "title": "Korona virus i društvene igre: Kada večernje izlaske zamene figure i kockice",
+          "publisher": "BBC News na srpskom, via Danas (23 January 2021)",
+          "supports": "Boris Stojković of the Ravnica club: \"Najprodavanija igra je Katan (Catan)\", which he credits to its Serbian translation."
+        },
+        {
+          "url": "https://vreme.com/mozaik/drustvene-igre-po-drugi-put-medju-srbima/",
+          "title": "Društvene igre po drugi put među Srbima",
+          "publisher": "Vreme (Novak Marković, 18 May 2026)",
+          "supports": "\"Prema podacima Statiste, u Srbiji je tržište društvenih igara od 2018. godine poraslo za oko 60 odsto\"; a player describes going to Catan tournaments and says people now play \"Od karti i domina, pa do Katana i sličnih igara\"."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "The best-seller claim comes from one club and shop, and the RTS line is a writer's statement, so this is medium, not high. Ranked above Monopoly because the 2020 BBC piece says Serbia's growing number of players are not playing Monopoly, Risk, or Ne ljuti se, čoveče; Monopoly may still be better known across all ages."
+    },
+    {
+      "rank": 2,
+      "name": "Monopoly",
+      "localName": "Monopol (Монопол)",
+      "slug": "monopoly",
+      "kind": "board",
+      "why": "Monopoly is the first game Serbians name when they think of board games, had a Yugoslav edition from 1986, and is remembered as one of the most popular games of a whole generation.",
+      "evidence": [
+        {
+          "url": "https://www.danas.rs/bbc-news-serbian/drustvene-igre-ponovo-osvajaju-srbiju-monopol-i-riziko-dobili-naslednike/",
+          "title": "Društvene igre (ponovo) osvajaju Srbiju: Monopol i Riziko dobili naslednike",
+          "publisher": "BBC News na srpskom, via Danas (26 January 2020)",
+          "supports": "\"Monopol, Jamb, Riziko i Ne ljuti se čoveče, zar ne?\"; the headline calls Monopoly and Risk the games whose \"naslednike\" (successors) now fill the clubs."
+        },
+        {
+          "url": "https://www.danas.rs/bbc-news-serbian/monopol-da-li-je-ova-drustvena-igra-bila-zabranjena-u-jugoslaviji/",
+          "title": "Monopol: Da li je ova društvena igra bila zabranjena u Jugoslaviji",
+          "publisher": "BBC News na srpskom, via Danas (3 January 2019)",
+          "supports": "\"Igru Monopol je za domaće tržište napravila kompanija Hribar Jože iz Ljubljane, 1986. godine\"; before that it was \"retka među mladima i izuzetno teška za nabavljanje\"."
+        },
+        {
+          "url": "https://www.rts.rs/lat/magazin/Zanimljivosti/2471566/zaljubljenici-u-drustvene-igre--entuzijasti-naoruzani-dobrom-voljom-i-strpljenjem.html",
+          "title": "Zaljubljenici u društvene igre: entuzijasti naoružani dobrom voljom i strpljenjem",
+          "publisher": "RTS (30 September 2016)",
+          "supports": "\"Ne ljuti se čoveče, Monopol i Riziko bile su najpopularnije igre u mojoj generaciji.\""
+        },
+        {
+          "url": "https://vreme.com/vreme-uzivanja/vise-od-igre",
+          "title": "Više od igre",
+          "publisher": "Vreme (Bojan Gerzina, 17 August 2016)",
+          "supports": "\"Pa onda neizostavni Monopol, Riziko ili Čoveče, ne ljuti se.\""
+        }
+      ],
+      "confidence": "medium",
+      "notes": "No Serbian sales figures were found. Strong on recognition and nostalgia; current play may be lower than Catan's among adults."
+    },
+    {
+      "rank": 3,
+      "name": "Risk",
+      "localName": "Riziko (Ризико)",
+      "slug": "risk",
+      "kind": "board",
+      "why": "Risk, known in Serbia as Riziko, is named alongside Monopoly as a defining board game of the Yugoslav and post-Yugoslav generations.",
+      "evidence": [
+        {
+          "url": "https://www.danas.rs/bbc-news-serbian/drustvene-igre-ponovo-osvajaju-srbiju-monopol-i-riziko-dobili-naslednike/",
+          "title": "Društvene igre (ponovo) osvajaju Srbiju: Monopol i Riziko dobili naslednike",
+          "publisher": "BBC News na srpskom, via Danas (26 January 2020)",
+          "supports": "Lists Riziko among the four games people think of first; one player says Riziko was her \"prva ljubav\" among board games."
+        },
+        {
+          "url": "https://www.rts.rs/lat/magazin/Zanimljivosti/2471566/zaljubljenici-u-drustvene-igre--entuzijasti-naoruzani-dobrom-voljom-i-strpljenjem.html",
+          "title": "Zaljubljenici u društvene igre: entuzijasti naoružani dobrom voljom i strpljenjem",
+          "publisher": "RTS (30 September 2016)",
+          "supports": "\"Ne ljuti se čoveče, Monopol i Riziko bile su najpopularnije igre u mojoj generaciji.\""
+        },
+        {
+          "url": "https://vreme.com/vreme-uzivanja/vise-od-igre",
+          "title": "Više od igre",
+          "publisher": "Vreme (Bojan Gerzina, 17 August 2016)",
+          "supports": "\"Pa onda neizostavni Monopol, Riziko ili Čoveče, ne ljuti se.\""
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Reuses the risk slug. Three independent national outlets agree, but all describe it as a generational classic, not a current best seller."
+    }
+  ],
+  "openQuestions": "No RZS survey or national sales data on tabletop games was found; the only market figure is Vreme's citation of Statista (about 60 percent growth since 2018), which was not checked against Statista itself. BBC pages on bbc.com could not be fetched, so BBC Serbian pieces are cited through their republications on Danas, 021.rs, and naslovi.net. Still open: (1) Tavla (backgammon) is played, but the only source found (Danas, 10 May 2019, https://www.danas.rs/sport/tavla-igra-koja-spaja/) says it is strongest in Novi Pazar and has spread \"u poslednje vreme i u Srbiji\", so it was left off. (2) Remi (rummy) and Serbian whist (vist) are likely common, but only a single family memoir and a Wikipedia line were found. (3) The 16,000 registered chess players figure dates from 2021. (4) UNO and Activity are sold in Serbia, but no Serbian source on their popularity was found. (5) Ticket to Ride at modern 5 is weak. New slugs: jamb, tablic. Reused: chess, ludo, preferans, catan, monopoly, risk, mafia, ticket-to-ride. Ticket to Ride and Mafia were dropped on review: Ticket to Ride rested on one shop's sales and one enthusiast, and Mafia on one story about a single team, which shows where a game is played, not how widely."
+}

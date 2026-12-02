@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "countries": [
     {
       "iso2": "AR",
@@ -323,6 +323,219 @@
               "title": "Juegos de mesa: pasión que reúne a los argentinos",
               "publisher": "BAE Negocios",
               "supports": "The toy chamber president: \"el UNO, el Pictionary, el Scrabble se fabrican en Argentina con licencia de Mattel\"."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "iso2": "AT",
+      "slug": "austria",
+      "name": "Austria",
+      "numericId": "040",
+      "focus": [
+        14.1,
+        47.6
+      ],
+      "zoom": 6,
+      "summary": "Austria is a card table country. Schnapsen, the fast two-player trick game, is played in inns, living rooms and prize tournaments everywhere, and Tarock in its Königrufen form has about 100,000 players and joined Austria's intangible cultural heritage inventory in 2024; in Tyrol the game of the house is Watten. Vienna is also home to Piatnik, one of the world's big playing card makers, whose Austrian-born party game Activity and the home-grown property game DKT are the country's best-known modern titles.",
+      "researchedOn": "2026-12-02",
+      "traditional": [
+        {
+          "rank": 1,
+          "slug": "schnapsen",
+          "name": "Schnapsen",
+          "localName": "Schnapsen (Schnopsn)",
+          "why": "Schnapsen is the Austrian card game everyone knows: reference sources call it the most widespread card game in the country, it fills a calendar of prize tournaments, and Austria now fields a national team against Hungary.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://de.wikipedia.org/wiki/K%C3%B6nigrufen",
+              "title": "Königrufen",
+              "publisher": "Wikipedia (German)",
+              "supports": "Calls Königrufen \"nach Schnapsen und Rommé das am weitesten verbreitete Kartenspiel Österreichs\", which puts Schnapsen first."
+            },
+            {
+              "url": "https://de.wikipedia.org/wiki/Schnapsen",
+              "title": "Schnapsen",
+              "publisher": "Wikipedia (German)",
+              "supports": "\"Schnapsen erfreut sich in Österreich sehr großer Beliebtheit und wird insbesondere in vielen Turnieren gespielt.\" Bauernschnapsen is \"eine Variante für vier Spieler\"; Preisschnapsen is the dominant tournament form."
+            },
+            {
+              "url": "https://www.meinbezirk.at/waidhofenthaya/c-sport/oesterreich-verteidigt-schnapsen-titel-gegen-ungarn_a8704386",
+              "title": "Österreich verteidigt Schnapsen-Titel gegen Ungarn",
+              "publisher": "MeinBezirk (22 June 2026)",
+              "supports": "Austria's national team won the second Schnapsen international against Hungary 19:17; the game has been played \"seit Generationen in Wirtshäusern, Wohnzimmern und Vereinen\"."
+            },
+            {
+              "url": "https://www.pagat.com/national/austria.html",
+              "title": "Card games in Austria",
+              "publisher": "Pagat.com (John McLeod)",
+              "supports": "The 20-card German-suited pack \"is widely used for Schnapsen, which is closely related to the German game sixty-six\"; Bauernschnapsen is \"a popular 4-handed variation with bidding\"."
+            },
+            {
+              "url": "https://www.pressetext.com/news/schnapsen-erstes-offizielles-laenderspiel-zwischen-sterreich-und-ungarn.html",
+              "title": "Schnapsen: erstes offizielles Länderspiel zwischen Österreich und Ungarn (title taken from the URL)",
+              "publisher": "pressetext (organisers' press release, 5 June 2025)",
+              "supports": "Says Schnapsen is deeply rooted in both countries and \"verbindet Generationen ebenso wie soziale Schichten\"; six of the best players from each country play 36 single games. Organisers' own statement, used as support only."
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "rummy",
+          "name": "Rummy",
+          "localName": "Rommé",
+          "why": "Rommé is named as Austria's second most widespread card game, after Schnapsen and ahead of Tarock.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://de.wikipedia.org/wiki/K%C3%B6nigrufen",
+              "title": "Königrufen",
+              "publisher": "Wikipedia (German)",
+              "supports": "\"nach Schnapsen und Rommé das am weitesten verbreitete Kartenspiel Österreichs\" (said of Königrufen), which places Rommé second."
+            },
+            {
+              "url": "https://www.pagat.com/national/austria.html",
+              "title": "Card games in Austria",
+              "publisher": "Pagat.com (John McLeod)",
+              "supports": "The French-suited pack \"is also used for the local versions of Rommé (Rummy) and Canasta\"."
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "slug": "koenigrufen",
+          "name": "Tarock (Königrufen)",
+          "localName": "Tarock, Königrufen",
+          "why": "Königrufen, the four-player Austrian Tarock game, has some 100,000 players, seven regional tournament cups and a national final, and was added to Austria's intangible cultural heritage inventory in 2024.",
+          "confidence": "high",
+          "evidence": [
+            {
+              "url": "https://www.unesco.at/en/culture/intangible-cultural-heritage/national-inventory/news-1/article/tarock-koenigrufen",
+              "title": "Tarock: 'Königrufen' (Call the King)",
+              "publisher": "Austrian Commission for UNESCO, national inventory of intangible cultural heritage (inscribed 2024)",
+              "supports": "\"Some 100,000 Austrian Tarock players enjoy practising this group game\"; played \"throughout Austria for more than two centuries\"; the seven regional Tarock Cups (Hausruckviertel, Carinthia, Mühlviertel, Sauwald, Styria, Tyrol, and Vienna) are the main bearers of the tradition."
+            },
+            {
+              "url": "https://de.wikipedia.org/wiki/K%C3%B6nigrufen",
+              "title": "Königrufen",
+              "publisher": "Wikipedia (German)",
+              "supports": "The only Tarock form \"in einem Großteil Österreichs verbreitet\"; Upper Austria is the stronghold \"mit einer insgesamt vierstelligen Turnierspielerzahl\", with a bit more than 50 tournaments a season of up to 300 players each, and an Austrian final for over 200 of the best cup players since 2008."
+            },
+            {
+              "url": "https://www.pagat.com/national/austria.html",
+              "title": "Card games in Austria",
+              "publisher": "Pagat.com (John McLeod)",
+              "supports": "\"Königrufen (4 players) is by far the most popular game, with numerous variants\" (among Austria's Tarock games)."
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "slug": "chess",
+          "name": "Chess",
+          "localName": "Schach",
+          "why": "Chess is the largest organized board game in Austria, with about 10,000 active club players in the Austrian Chess Federation.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://orf.at/stories/3209031/",
+              "title": "Pandemie und Netflix: Schach-Hype reißt nicht ab",
+              "publisher": "ORF.at (13 April 2021)",
+              "supports": "ÖSB general secretary Walter Kastner: \"rund 10.000 Spielerinnen und Spieler in Österreich aktiv in Vereinen spielen.\""
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "slug": "watten",
+          "name": "Watten",
+          "localName": "Watten",
+          "why": "Watten is the card game of western Austria, among the best-known and best-loved traditional games in Tyrol, played in social rounds and prize tournaments.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.tirol.at/reiseservice/tiroler-spiele",
+              "title": "Tiroler Spiele (travel service page)",
+              "publisher": "Tirol Werbung (official Tyrol tourism site)",
+              "supports": "\"Watten zählt zu den bekanntesten und beliebtesten traditionellen Spielen in Tirol.\" It is played \"in geselligen Runden, aber auch bei Preisturnieren\"."
+            },
+            {
+              "url": "https://www.pagat.com/national/austria.html",
+              "title": "Card games in Austria",
+              "publisher": "Pagat.com (John McLeod)",
+              "supports": "Names \"Watten, which is played throughout Western Austria\"."
+            }
+          ]
+        }
+      ],
+      "modern": [
+        {
+          "rank": 1,
+          "slug": "activity",
+          "name": "Activity",
+          "localName": "Activity",
+          "why": "Activity, the drawing, miming and describing party game invented in Styria in 1990 and published by Vienna's Piatnik, is called an Austrian game classic and is Piatnik's best seller, with more than 12 million copies sold.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://wien.orf.at/stories/3248686/",
+              "title": "Piatnik feiert 200. Geburtstag",
+              "publisher": "wien.ORF.at (12 March 2024)",
+              "supports": "\"So ist der Bestseller heute das Partyspiel „Activity“\"; it has been \"über zwölf Millionen Mal verkauft\"."
+            },
+            {
+              "url": "https://steiermark.orf.at/magazin/stories/3144628/",
+              "title": "„Activity“: Ein Spieleklassiker aus Seckau",
+              "publisher": "steiermark.ORF.at (28 February 2022)",
+              "supports": "Invented in Styria in 1990 by Maria and Ernst Führer with Ulrike and Paul Catty; \"Es ist mehr als elf Mio. Mal verkauft und in 13 Sprachen übersetzt worden\"."
+            },
+            {
+              "url": "https://www.derstandard.at/consent/tcf/story/2000121108824/30-jahre-activity-kein-spieleabend-ohne-den-klassiker",
+              "title": "30 Jahre \"Activity\": Kein Spieleabend ohne den Klassiker",
+              "publisher": "Der Standard (around October 2020; date inferred from the page)",
+              "supports": "Calls it an \"österreichische Spieleklassiker\" and says \"Mit \"Activity\" hat die Wiener Firma Piatnik einen Goldgriff gemacht.\""
+            },
+            {
+              "url": "https://www.sn.at/salzburg/wirtschaft/activity-ein-neuer-spieleklassiker-mit-mundartausdruecken-aus-dem-pongau-art-673972",
+              "title": "\"Activity\": Ein neuer Spieleklassiker mit Mundartausdrücken aus dem Pongau",
+              "publisher": "Salzburger Nachrichten (21 September 2026)",
+              "supports": "A Radstadt toy shop made a Pongau dialect edition; \"Das aus Österreich stammende Spiel \"Activity\" zählt zu den erfolgreichsten Brettspielen der Welt.\""
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "dkt",
+          "name": "DKT (Das kaufmännische Talent)",
+          "localName": "DKT, Das kaufmännische Talent",
+          "why": "DKT, Austria's own property trading game since 1936, is described as one of the most successful board games in Austria and has thrilled players for generations, with local editions down to the Vienna Hofburg and the Pongau.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://de.wikipedia.org/wiki/DKT_%E2%80%93_Das_kaufm%C3%A4nnische_Talent",
+              "title": "DKT: Das kaufmännische Talent",
+              "publisher": "Wikipedia (German)",
+              "supports": "\"in Österreich eines der erfolgreichsten Brettspiele\"; first published in Vienna in 1936 as Spekulation and later renamed DKT; \"mit einem ähnlichen Spielmechanismus wie Monopoly\"; produced by Piatnik since 2008."
+            },
+            {
+              "url": "https://burghauptmannschaft.at/en/Topics/Cultural-Interpretation/Games/DKT-Imperial-Palace-Vienna.html",
+              "title": "DKT Imperial Palace Vienna",
+              "publisher": "Burghauptmannschaft Österreich (federal agency that manages the Hofburg)",
+              "supports": "Says that for generations DKT, described as an Austrian board game that boosts economic skills, \"has thrilled its players\", and calls it \"the famous board game\"."
+            },
+            {
+              "url": "https://www.sn.at/salzburg/wirtschaft/activity-ein-neuer-spieleklassiker-mit-mundartausdruecken-aus-dem-pongau-art-673972",
+              "title": "\"Activity\": Ein neuer Spieleklassiker mit Mundartausdrücken aus dem Pongau",
+              "publisher": "Salzburger Nachrichten (21 September 2026)",
+              "supports": "The shop made its Activity edition \"nach dem Erfolg des Pongau DKTs\", a local DKT edition."
+            },
+            {
+              "url": "https://www.derstandard.at/consent/tcf/story/3000000211517/200-jahre-spielehersteller-piatnik-was-ist-das-naechste-ass-im-aermel",
+              "title": "200 Jahre Spielehersteller Piatnik: Was ist das nächste Ass im Ärmel?",
+              "publisher": "Der Standard (around March 2024)",
+              "supports": "Names \"Activity\", \"DKT\", \"Rummikub\", \"Tick Tack Bumm\" as Piatnik's game titles."
             }
           ]
         }
@@ -1178,6 +1391,197 @@
       ]
     },
     {
+      "iso2": "BG",
+      "slug": "bulgaria",
+      "name": "Bulgaria",
+      "numericId": "100",
+      "focus": [
+        25.2,
+        42.8
+      ],
+      "zoom": 6.5,
+      "summary": "Belot, Bulgaria's own form of the French card game belote with no-trump and all-trump bids, is the card game every Bulgarian learns. Chess and tabla (backgammon, played as a match of plain tabla, gyul bara, and tapa) are called the classics. Children start on Не се сърди, човече. Modern board games are a smaller scene of festivals and clubs, and the sources found say little about which titles lead.",
+      "researchedOn": "2026-12-02",
+      "traditional": [
+        {
+          "rank": 1,
+          "slug": "belote",
+          "name": "Belot (Bulgarian belote)",
+          "localName": "Белот (бридж-белот)",
+          "why": "Belot is described as Bulgaria's most popular card game and as a social phenomenon that children learn early and play almost everywhere.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://pagat.com/national/bulgaria.html",
+              "title": "Card games in Bulgaria",
+              "publisher": "Pagat.com (John McLeod)",
+              "supports": "\"Belot (Bridzh-Belot) is the most popular game\", a version of the French game Belote for 2, 3, or 4 players with \"no trump\" and \"all trump\" bids."
+            },
+            {
+              "url": "https://bg.wikipedia.org/wiki/Белот",
+              "title": "Белот",
+              "publisher": "Уикипедия",
+              "supports": "\"Белотът е изключително популярен и широко разпространен в България\"; describes it as a social phenomenon learned in childhood; \"На практика правилата на бридж-белота са смесица от тези на британския бридж и френския белот\"; the strongest bid is \"Всичко коз\" (all trumps), then \"Без коз\" (no trumps)."
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "chess",
+          "name": "Chess",
+          "localName": "Шахмат",
+          "why": "Chess is called one of the two classics of Bulgarian tabletop play, has a large youth club scene, and Bulgaria produced a world champion in Veselin Topalov.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://bntnews.bg/bg/a/nastolni-igri-vzvrshchat-svoyata-populyarnost-v-ruse",
+              "title": "Настолни игри възвръщат своята популярност в Русе",
+              "publisher": "БНТ Новини (Daniela Vasileva, 4 December 2017)",
+              "supports": "Dimitar Delev: \"Шах и табла са класиката в това направление\"."
+            },
+            {
+              "url": "https://corner.dir.bg/sektor-k/spetsialno-za-dir-bg-nay-golemiyat-sporten-klub-v-balgariya-e-po-shahmat-i-sazdava-fenomeni",
+              "title": "Специално за Dir.bg: Най-големият спортен клуб в България е по шахмат и създава феномени",
+              "publisher": "Dir.bg (Kalin Karaivanov, 25 March 2023)",
+              "supports": "The headline calls a chess club Bulgaria's largest sports club; Chess Club CSKA president Vasil Iliev cites \"1200 записани деца\" and \"над 50 партньорски училища\"."
+            },
+            {
+              "url": "https://bnrnews.bg/horizont/post/270179/bfsh-2022-sashto-e-gotova-za-obedinenie-v-balgarskia-shahmat-no-pri-uslovie",
+              "title": "БФШ 2022 също е готова за обединение в българския шахмат, но при условие",
+              "publisher": "БНР, Програма Хоризонт (20 December 2023)",
+              "supports": "One of Bulgaria's rival chess federations says it has \"65 клуба и 1200 състезатели\"."
+            },
+            {
+              "url": "https://worldchess.com/news/bulgarian-chess-is-a-messjust-ask-its-top-female-player",
+              "title": "Bulgarian Chess Is A Mess, Just Ask Its Top Female Player",
+              "publisher": "World Chess (15 June 2026)",
+              "supports": "\"For a nation of fewer than seven million people, Bulgaria has punched well above its weight on the chessboard for decades.\" Names former World Champion Veselin Topalov and Nurgyul Salimova, whose 2023 Women's World Cup run \"inspired a new generation of Bulgarian players\"."
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Veselin_Topalov",
+              "title": "Veselin Topalov",
+              "publisher": "Wikipedia",
+              "supports": "\"Topalov became FIDE World Chess Champion by winning the FIDE World Chess Championship 2005.\""
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "slug": "backgammon",
+          "name": "Backgammon",
+          "localName": "Табла",
+          "why": "Tabla is named with chess as one of the two classics, and Bulgarians know four forms of it, usually played as a match of plain tabla, gyul bara, and tapa.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://bntnews.bg/bg/a/nastolni-igri-vzvrshchat-svoyata-populyarnost-v-ruse",
+              "title": "Настолни игри възвръщат своята популярност в Русе",
+              "publisher": "БНТ Новини (Daniela Vasileva, 4 December 2017)",
+              "supports": "\"Шах и табла са класиката в това направление\"."
+            },
+            {
+              "url": "https://bg.wikipedia.org/wiki/Табла_(игра)",
+              "title": "Табла (игра)",
+              "publisher": "Уикипедия",
+              "supports": "\"В България са познати четири вида игри в зависимост от правилата\": обикновена (права) табла, челеби, гюлбара and тапа."
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Gul_bara",
+              "title": "Gul bara",
+              "publisher": "Wikipedia",
+              "supports": "\"The game is popular in Bulgaria, Azerbaijan, Greece, Turkey and North Macedonia.\""
+            },
+            {
+              "url": "https://sk.sagepub.com/ency/edvol/embed/play/chpt/bulgaria",
+              "title": "Bulgaria",
+              "publisher": "Encyclopedia of Play in Today's Society, ed. Rodney P. Carlisle (Sage, 2009)",
+              "supports": "Turkish games were introduced under Ottoman rule, \"such as Tavla, a version of Backgammon\"."
+            },
+            {
+              "url": "https://www.bta.bg/en/news/sport/724498-young-athlete-becomes-bulgaria-s-third-ever-backgammon-master",
+              "title": "20-Year-Old Man Becomes Bulgaria's Third Ever Backgammon Master",
+              "publisher": "BTA (12 August 2024)",
+              "supports": "Kalin Stefanov \"became the third ever Bulgarian to reach the title of \"master\" in the sport of backgammon\"."
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "slug": "ludo",
+          "name": "Ludo",
+          "localName": "Не се сърди, човече",
+          "why": "Не се сърди, човече is named by Bulgarian national broadcasters as one of the first games children play and as part of the older generation of board games.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://bnrnews.bg/varna/post/368696/nastolni-igri",
+              "title": "Христо Симеонов, Board Delights: Най-важното в настолните игри са хората, които се забавляват",
+              "publisher": "БНР, Радио Варна (7 November 2025)",
+              "supports": "\"Хората играят настолни игри от ранна детска възраст - такива игри са картите, шахът, \"Не се сърди, човече\"\"."
+            },
+            {
+              "url": "https://bntnews.bg/bg/a/nastolni-igri-vzvrshchat-svoyata-populyarnost-v-ruse",
+              "title": "Настолни игри възвръщат своята популярност в Русе",
+              "publisher": "БНТ Новини (Daniela Vasileva, 4 December 2017)",
+              "supports": "\"„Монополи“ и „Не се сърди човече“ са по-старо поколение настолни игри.\""
+            },
+            {
+              "url": "https://www.bta.bg/bg/news/bulgaria/1033834-antichni-nastolni-igri-i-sega-uchat-na-tarpenie-pravila-strategii-i-poemane-na",
+              "title": "Антични настолни игри и сега учат на търпение, правила, стратегии и поемане на отговорност, според експерти",
+              "publisher": "BTA (25 December 2025)",
+              "supports": "A clinical psychologist uses it as the standard example of a children's game: \"При игра на „Не се сърди, човече!“, например, децата се научават да следват правила\"."
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "slug": "schnapsen",
+          "name": "Santase (Sixty-six)",
+          "localName": "Сантасе",
+          "why": "Santase, the Bulgarian two-player form of Sixty-six, is the second game listed among Bulgarian card games and is described as a popular card game.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://pagat.com/national/bulgaria.html",
+              "title": "Card games in Bulgaria",
+              "publisher": "Pagat.com (John McLeod)",
+              "supports": "Listed second, after Belot: \"Santase is a variant of 66 or Schnapsen, for two players.\""
+            },
+            {
+              "url": "https://bg.wikipedia.org/wiki/Сантасе",
+              "title": "Сантасе",
+              "publisher": "Уикипедия",
+              "supports": "\"е популярна игра с карти\", played \"с тесте от 24 карти\", the aim being to reach 66 points first; \"Нейна разновидност е играта шнапсен\"."
+            }
+          ]
+        }
+      ],
+      "modern": [
+        {
+          "rank": 1,
+          "slug": "monopoly",
+          "name": "Monopoly",
+          "localName": "Монополи",
+          "why": "Monopoly is the modern board game Bulgarian sources name, together with Не се сърди, човече, as the older generation of family games, and it has had a Sofia-based Bulgarian edition and a 2021 Bulgaria edition.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://bntnews.bg/bg/a/nastolni-igri-vzvrshchat-svoyata-populyarnost-v-ruse",
+              "title": "Настолни игри възвръщат своята популярност в Русе",
+              "publisher": "БНТ Новини (Daniela Vasileva, 4 December 2017)",
+              "supports": "\"„Монополи“ и „Не се сърди човече“ са по-старо поколение настолни игри.\""
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_licensed_and_localized_editions_of_Monopoly:_Europe",
+              "title": "List of licensed and localized editions of Monopoly: Europe",
+              "publisher": "Wikipedia",
+              "supports": "Bulgaria has two versions: a translated edition with properties from Sofia that \"was not registered as a localised city-version\", and a 2021 edition titled \"Bulgaria is wonderful\"."
+            }
+          ]
+        }
+      ]
+    },
+    {
       "iso2": "BO",
       "slug": "bolivia",
       "name": "Bolivia",
@@ -2010,6 +2414,207 @@
               "title": "La RDC remporte la phase classique du tournoi de scrabble devant la France",
               "publisher": "ACP (Agence Congolaise de Presse)",
               "supports": "30 July 2023: at the Scrabble tournament held alongside the 9th Jeux de la Francophonie in Kinshasa, the DRC won the classic phase ahead of France, 180 points to 110; seven of the 16 players were Congolese."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "iso2": "CH",
+      "slug": "switzerland",
+      "name": "Switzerland",
+      "numericId": "756",
+      "focus": [
+        8.2,
+        46.8
+      ],
+      "zoom": 8,
+      "summary": "Nearly three quarters of people in Switzerland play card or board games, well ahead of video games, according to the Federal Statistical Office. Jass is the national card game: a 2012 gfs survey found that 63% of German-speaking Swiss can play it, and SRF's Samschtig-Jass, on air since 1968, passed its 1000th episode in January 2025. Next to it sit two home-grown race games, Dog and Eile mit Weile, and a fast-moving card game shelf led by UNO, Skyjo and the Swiss-made Frantic.",
+      "researchedOn": "2026-12-02",
+      "traditional": [
+        {
+          "rank": 1,
+          "slug": "jass",
+          "name": "Jass",
+          "localName": "Jass (Schieber); jass, chibre",
+          "why": "Jass is Switzerland's national card game: most German-speaking Swiss can play it, it is played almost everywhere from pubs to alpine huts and trains, and it has had its own national TV show since 1968.",
+          "confidence": "high",
+          "evidence": [
+            {
+              "url": "https://www.swissmint.ch/dam/fr/sd-web/ZULdogKtXhvQ/2014-jassen-flyer-f.pdf",
+              "title": "Le jass: Les sports populaires suisses (commemorative coin flyer, 22 May 2014)",
+              "publisher": "Swissmint, the Swiss federal mint",
+              "supports": "\"D'après un sondage réalisé en 2012 par l'Institut de recherche GfS de Zurich, 63 % des Suisses allemands savent jouer au jass, et 41 % d'entre eux y jouent régulièrement.\" The most popular form, \"dite «classique», s'appelle le chibre\" (Schieber)."
+            },
+            {
+              "url": "https://www.swissinfo.ch/eng/jass-anyone-_swiss-enjoy-culture-hiking-and-games/42092238",
+              "title": "Swiss enjoy culture, hiking… and games",
+              "publisher": "SWI swissinfo.ch (15 April 2016), on the Federal Statistical Office survey of 2014",
+              "supports": "\"playing card and parlour games like Jass, a highly popular Swiss card game\" were played by \"more than three-quarters of those asked\", ahead of video and computer games."
+            },
+            {
+              "url": "https://www.srf.ch/sendungen/hallosrf/1000-sendung-samschtig-jass-am-jasstisch-verschwinden-alle-unterschiede",
+              "title": "1000. Sendung Samschtig-Jass: Am Jasstisch verschwinden alle Unterschiede (title taken from the URL)",
+              "publisher": "SRF (1000th episode broadcast 4 January 2025)",
+              "supports": "\"Der «Samschtig-Jass» ist so tief mit Tradition verankert in der Schweiz\"; the show has run for six decades."
+            },
+            {
+              "url": "https://www.blick.ch/people-tv/schweiz/das-coolste-spiel-der-welt-dominique-rinderknecht-bringt-freunden-in-suedafrika-das-jassen-bei-id19799227.html",
+              "title": "«Das coolste Spiel der Welt»",
+              "publisher": "Blick (31 May 2024)",
+              "supports": "\"Jassen ist angesagter denn je\"; now played in trendy bars in Zürich and Bern as well as pubs, and \"die junge Generation das Jassen für sich entdeckt\"."
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "dog",
+          "name": "Dog",
+          "localName": "Dog (Brändi Dog)",
+          "why": "Dog, a partnership race game played with cards on a cross-shaped board, is known all over Switzerland, sits in many Swiss households' cupboards, and is said to rival even Jass.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.srf.ch/news/panorama/braendi-dog-und-braendi-grill-menschen-mit-beeintraechtigung-produzieren-kassenschlager",
+              "title": "Brändi Dog und Brändi Grill: Menschen mit Beeinträchtigung produzieren Kassenschlager",
+              "publisher": "SRF News (22 August 2021)",
+              "supports": "\"Das Spiel ist in der ganzen Schweiz bekannt und liegt in vielen Schränken von Schweizer Haushalten.\" and \"Brändi Dog ist ein Verkaufsrenner.\""
+            },
+            {
+              "url": "https://www.watson.ch/bern/baerntoday/784385933-sie-fragen-schon-wann-das-naechste-turnier-stattfindet",
+              "title": "«Sie fragen schon, wann das nächste Turnier stattfindet»",
+              "publisher": "watson / BärnToday (25 May 2023)",
+              "supports": "\"Brändi Dog ist das Schweizer Spiel, das sogar Jassen Konkurrenz macht.\" Tournaments in Bern \"sind immer schnell ausgebucht\"; about 50 people played the first one."
+            },
+            {
+              "url": "https://de.wikipedia.org/wiki/Tock",
+              "title": "Tock",
+              "publisher": "Wikipedia (German)",
+              "supports": "Christine Trösch of St. Gallen discovered Tock in Canada in 1982; in Switzerland it is called Dog and \"hat sich in der Schweiz in leicht veränderter Form etabliert\", with rules first written down in 1987 and tournaments since 1993; Schmidt Spiele published DOG in 2008 based on the Swiss version."
+            },
+            {
+              "url": "https://www.exlibris.ch/de/hobby-spiele-brettspiele/charts-dauerbrenner/",
+              "title": "Charts Dauerbrenner: Hobby, Spiele, Brettspiele",
+              "publisher": "Ex Libris (Swiss retailer, viewed 2026-12-02)",
+              "supports": "Brändi Dog Grundversion 6-er Set at number 24 of the long-running bestsellers. Retailer page, support only."
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "slug": "eile-mit-weile",
+          "name": "Eile mit Weile",
+          "localName": "Eile mit Weile",
+          "why": "Eile mit Weile, a pachisi-family race game with safe benches and blockades, counts as one of the best-known board games in Switzerland and is named by SRF as an example of games still loved by young and old.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://de.wikipedia.org/wiki/Eile_mit_Weile",
+              "title": "Eile mit Weile",
+              "publisher": "Wikipedia (German)",
+              "supports": "In Switzerland \"gilt es sogar als eines der bekanntesten Brettspiele\"; a pachisi derivative closely related to Parchís and Parqués; pieces on a \"Bank\" cannot be captured, and two pieces of one colour on a field form a blockade."
+            },
+            {
+              "url": "https://www.srf.ch/kids/eltern/gesellschaftsspiele-und-co-wie-entsteht-eigentlich-ein-spiel",
+              "title": "Gesellschaftsspiele und Co.: Wie entsteht eigentlich ein Spiel? (title taken from the URL)",
+              "publisher": "SRF Kids (27 August 2024)",
+              "supports": "\"Ob «Eile mit Weile» oder «Siedler von Catan»: Gesellschaftsspiele sind nach wie vor sehr beliebt bei Jung und Alt.\""
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "slug": "chess",
+          "name": "Chess",
+          "localName": "Schach; échecs; scacchi",
+          "why": "The Swiss Chess Federation has 212 clubs and about 6,200 members, the largest organized base of any board game in Switzerland.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://swissolympic.ch/dam/jcr:7d75e9e5-ed16-49fc-bde8-762d80b0d443/Anzahl%20Vereine%20und%20(Aktiv-)Mitglieder%20pro%20Verband%202024_DE+FR.pdf",
+              "title": "Verbandsbefragung 2024: Anzahl Vereine und (Aktiv-)Mitglieder pro Verband",
+              "publisher": "Swiss Olympic (federation survey 2024)",
+              "supports": "Schweizerischer Schachbund / Fédération Suisse des Echecs: 212 clubs, 6'163 active members, 6'184 members."
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "slug": "tschau-sepp",
+          "name": "Tschau Sepp (Swiss Crazy Eights)",
+          "localName": "Tschau Sepp",
+          "why": "Tschau Sepp, the Swiss shedding game played with the Jass pack, is described by one source as probably the best-known card game in Switzerland, known to young and old.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://www.pagat.com/national/switzerland.html",
+              "title": "Card games in Switzerland",
+              "publisher": "Pagat.com (John McLeod)",
+              "supports": "\"Tschau Sepp is the Swiss version of Crazy Eights.\""
+            },
+            {
+              "url": "https://swissgames.garden/games/tschau-sepp",
+              "title": "Tschau Sepp",
+              "publisher": "Swiss Games Garden (database of Swiss-made games)",
+              "supports": "\"Tschau Sepp is probably the best-known card game in Switzerland.\" and \"Whether young or old, everyone knows it and loves it.\" The entry describes a digital version of the game."
+            }
+          ]
+        }
+      ],
+      "modern": [
+        {
+          "rank": 1,
+          "slug": "uno",
+          "name": "UNO",
+          "localName": "UNO",
+          "why": "UNO is by far the most popular card game on the trend list of Galaxus, Switzerland's largest online retailer, and UNO and UNO Flip both sit in another Swiss retailer's top sellers of the year.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.blick.ch/wirtschaft/der-boese-bruder-von-uno-kleine-st-galler-spielschmiede-fordert-die-grossen-heraus-id19877036.html",
+              "title": "Der böse Bruder von Uno: Kleine St. Galler Spielschmiede fordert die Grossen heraus",
+              "publisher": "Blick (24 June 2024)",
+              "supports": "\"Das weitaus beliebteste Kartenspiel in der Galaxus-Trendliste ist Uno.\""
+            },
+            {
+              "url": "https://www.srf.ch/news/schweiz/monopoly-frantic-und-co-von-wuerfeln-und-karten-spiele-im-hoehenflug",
+              "title": "Monopoly, Frantic und Co.: Von Würfeln und Karten, Spiele im Höhenflug",
+              "publisher": "SRF News (25 December 2021)",
+              "supports": "At Digitec Galaxus, Frantic \"führt derzeit die Liste der beliebtesten Spiele an, vor «Uno»\"."
+            },
+            {
+              "url": "https://www.exlibris.ch/de/inspirations-welt/aktuell-im-gespraech/jahresbestseller/karten-brettspiele/",
+              "title": "Die meistgekauften Spiele des Jahres 2026",
+              "publisher": "Ex Libris (Swiss retailer, viewed 2026-12-02)",
+              "supports": "UNO Flip at number 5, UNO at number 8 and UNO Junior at number 12 in the displayed list. Retailer page, support only."
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "frantic",
+          "name": "Frantic",
+          "localName": "Frantic",
+          "why": "Frantic, a chaotic UNO-style card game from the St. Gallen studio Rulefactory, has sold more than 100,000 copies in Switzerland and has topped or placed near the top of Galaxus's card game rankings.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.srf.ch/news/schweiz/monopoly-frantic-und-co-von-wuerfeln-und-karten-spiele-im-hoehenflug",
+              "title": "Monopoly, Frantic und Co.: Von Würfeln und Karten, Spiele im Höhenflug",
+              "publisher": "SRF News (25 December 2021)",
+              "supports": "\"In der Schweiz sind bereits über 100'000 Exemplare verkauft worden\" (figure from the designers); Frantic then led Digitec Galaxus's list of the most popular games, ahead of UNO."
+            },
+            {
+              "url": "https://www.blick.ch/wirtschaft/der-boese-bruder-von-uno-kleine-st-galler-spielschmiede-fordert-die-grossen-heraus-id19877036.html",
+              "title": "Der böse Bruder von Uno: Kleine St. Galler Spielschmiede fordert die Grossen heraus",
+              "publisher": "Blick (24 June 2024)",
+              "supports": "\"Auf Platz 3 im Ranking der Kartenspiele von Galaxus ist Frantic.\" \"International wurde es fast eine halbe Million Mal verkauft, in der Schweiz ist bereits die 27. Auflage im Handel.\""
+            },
+            {
+              "url": "https://www.exlibris.ch/de/hobby-spiele-brettspiele/charts-dauerbrenner/",
+              "title": "Charts Dauerbrenner: Hobby, Spiele, Brettspiele",
+              "publisher": "Ex Libris (Swiss retailer, viewed 2026-12-02)",
+              "supports": "\"Frantic. CH - DE\" third on the long-running bestseller chart. Retailer page, support only."
             }
           ]
         }
@@ -6224,6 +6829,73 @@
               "title": "Diversión sobre la mesa: dónde encontrar restaurantes con juegos de mesa en la Ciudad de Guatemala",
               "publisher": "Prensa Libre (Revista D)",
               "supports": "3 August 2026: Jenga is listed at Mucheese (with Uno and Monopoly), RoofPong (with Uno, Rummikub, and Basta), and Café Cartel (with Rummy, Sequence, and chess)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "iso2": "HN",
+      "slug": "honduras",
+      "name": "Honduras",
+      "numericId": "340",
+      "focus": [
+        -86.6,
+        14.8
+      ],
+      "zoom": 6,
+      "summary": "Honduras has a thin public record of what people play at the table. Chess is the best documented game, with a national federation founded in 1975, a national school championship, and school tournaments covered in the national press. Lotería, the Mexican picture card game, has its own Honduran edition, the Lotería Catracha, with cards like La Baleada, and Monopoly is the household classic named in the national papers.",
+      "researchedOn": "2026-12-02",
+      "traditional": [
+        {
+          "rank": 1,
+          "slug": "chess",
+          "name": "Chess",
+          "localName": "Ajedrez",
+          "why": "Chess is the one table game in Honduras with a national federation, a national school championship, and steady press coverage of school play.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.laprensa.hn/sociales/eis-liderazgo-iii-edicion-aasca-ajedrez-AM29432543",
+              "title": "EIS reafirma su liderazgo en el AASCA Ajedrez",
+              "publisher": "La Prensa",
+              "supports": "23 February 2026: a school tournament gathered \"102 ajedrecistas de seis escuelas de Honduras y Nicaragua\"; \"En Honduras, el ajedrez ha crecido de manera sostenida gracias al trabajo de federaciones, clubes y centros educativos\"; the Federación Nacional de Ajedrez de Honduras (Fenah) was founded in 1975."
+            },
+            {
+              "url": "https://s3.chess-results.com/tnr1210054.aspx?lan=1",
+              "title": "Campeonato Nacional Escolar CONDEPOR 2025 (U-14 Masc.)",
+              "publisher": "Chess-Results (tournament database)",
+              "supports": "The 2025 national school championship run under CONDEPOR, the state sports commission, lists 51 players from Honduras in the under 14 boys section alone (last updated 6 July 2025)."
+            },
+            {
+              "url": "https://www.elheraldo.hn/revistas/siempre/los-ninos-de-erandique-tejen-vinculos-a-traves-del-juego-GH30262343",
+              "title": "Los niños de Erandique tejen vínculos a través del juego",
+              "publisher": "El Heraldo (Siempre)",
+              "supports": "21 April 2026: schools in Erandique, Lempira, received \"un set de juegos de mesa que incluye bingos, rompecabezas, ajedrez, dominó, entre otros\" after a board game day."
+            }
+          ]
+        }
+      ],
+      "modern": [
+        {
+          "rank": 1,
+          "slug": "monopoly",
+          "name": "Monopoly",
+          "localName": "Monopoly",
+          "why": "Monopoly is the household classic named in family game guides in both El Heraldo and La Prensa.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://www.elheraldo.hn/utilidad/saludybelleza/es-tiempo-de-jugar-todos-en-familia-y-sobre-la-mesa-MPEH1392691",
+              "title": "Es tiempo de jugar todos en familia y sobre la mesa (headline taken from the URL)",
+              "publisher": "El Heraldo",
+              "supports": "9 July 2020: \"el eterno Monopoly, que todos habremos jugado en casa de la abuela\", named with Risk, Pictionary and Jenga as the most popular options."
+            },
+            {
+              "url": "https://www.laprensa.hn/amiga/familiayhogar/7-juegos-de-mesa-para-fortalecer-el-lazo-familiar-LBLP1403549",
+              "title": "7 juegos de mesa para fortalecer el lazo familiar",
+              "publisher": "La Prensa (Amiga)",
+              "supports": "24 August 2020: \"De reinventar la jugada se encargan el Monopoly con sus diversas versiones\", in a list with Risk, Catán, Concept, Dixit and Sequence."
             }
           ]
         }
@@ -12023,6 +12695,299 @@
       ]
     },
     {
+      "iso2": "PY",
+      "slug": "paraguay",
+      "name": "Paraguay",
+      "numericId": "600",
+      "focus": [
+        -58.4,
+        -23.2
+      ],
+      "zoom": 4,
+      "summary": "Paraguay plays with the 40 card Spanish deck, and truco, in its own Paraguayan form played by teams of three, is the national card game, with a nonprofit circuit, Todo Truco Paraguay, running ranked tournaments across the country. Chess is growing fast through the federation and school play, and families still bring out escoba de quince and chinchón. On the modern side the table belongs to UNO, which Paraguayans also play as Peteĩ, a Guarani named edition, to El Banquero, the local property trading game, and to the Tembleque block tower, with Catan leading a small hobby scene in Asunción.",
+      "researchedOn": "2026-12-02",
+      "traditional": [
+        {
+          "rank": 1,
+          "slug": "truco",
+          "name": "Truco (Paraguayan truco)",
+          "localName": "Truco",
+          "why": "Truco is named the most popular card game in Paraguay, and a nationwide nonprofit circuit runs ranked team tournaments with dozens of teams from many departments.",
+          "confidence": "high",
+          "evidence": [
+            {
+              "url": "https://www.pagat.com/national/paraguay.html",
+              "title": "Card games in Paraguay",
+              "publisher": "Pagat (John McLeod)",
+              "supports": "\"The most popular game in Paraguay is Truco, of which there is a special Paraguayan version.\""
+            },
+            {
+              "url": "https://www.ultimahora.com/diversion-pandemia-trucovid-n2922120.html",
+              "title": "Article on Trucovid, a pandemic themed truco deck (headline not captured)",
+              "publisher": "Última Hora",
+              "supports": "8 January 2021: calls truco \"uno de los juegos más populares del país\"; the local Trucovid deck \"tiene las mismas reglas que el truco tradicional\"."
+            },
+            {
+              "url": "https://www.abc.com.py/deportes/polideportivo/2026/01/09/todo-truco-paraguay-cierra-un-estupendo-2025-y-este-domingo-abre-la-nueva-temporada/",
+              "title": "Todo Truco Paraguay cierra un estupendo 2025 y este domingo abre la nueva temporada",
+              "publisher": "ABC Color",
+              "supports": "9 January 2026: 72 teams qualified for Todo Truco Paraguay's year end Copa Libertadores and Copa Sudamericana, with teams of three from Asunción, Central, Guairá, Ñeembucú, Caazapá, Alto Paraná and other areas; the 2026 ranked season opened on 11 January."
+            },
+            {
+              "url": "https://www.abc.com.py/deportes/polideportivo/2026/03/04/carapegua-recibe-a-todo-truco-paraguay-este-domingo/",
+              "title": "La \"Capital del Poyvi\" en la ruta de Todo Truco Paraguay este domingo",
+              "publisher": "ABC Color",
+              "supports": "4 March 2026: the Carapeguá event expected \"mas de 60 equipos integrados por tres competidores\"; Capiatá's tournament on 1 February drew \"56 equipos\"; Todo Truco Paraguay \"es una entidad sin fines de lucro\" that \"nunca otorga dinero en efectivo como premio\"."
+            },
+            {
+              "url": "https://www.abc.com.py/deportes/polideportivo/bcp-campeon-del-torneo-de-truco-abc-1739768.html",
+              "title": "BCP, campeón del torneo de Truco ABC",
+              "publisher": "ABC Color",
+              "supports": "September 2018: the newspaper's anniversary cup drew \"50 equipos de 3 integrantes\", \"150 truqueros\" in all; Todo Truco Paraguay groups clubs and branches from across the country."
+            },
+            {
+              "url": "https://www.abc.com.py/estilo-de-vida/2026/03/25/prepara-estos-cinco-juegos-de-mesa-para-revivir-el-espiritu-familiar-en-semana-santa/",
+              "title": "Prepará estos cinco juegos de mesa para revivir el espíritu familiar en Semana Santa",
+              "publisher": "ABC Color (Estilo de vida)",
+              "supports": "25 March 2026: in a list of family games for Paraguay's Holy Week, truco is \"casi una institución\"."
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "chess",
+          "name": "Chess",
+          "localName": "Ajedrez",
+          "why": "The Paraguayan Chess Federation reports about 1,400 registered players and record youth championships, with chess spreading through schools.",
+          "confidence": "high",
+          "evidence": [
+            {
+              "url": "https://infonegocios.com.py/infodeportes/paraguay-mueve-sus-piezas-el-ajedrez-crece-con-fuerza-y-conquista-nuevas-generaciones",
+              "title": "Paraguay mueve sus piezas: el ajedrez crece con fuerza y conquista nuevas generaciones",
+              "publisher": "InfoNegocios Paraguay",
+              "supports": "21 July 2025: \"actualmente hay alrededor de 1.400 jugadores registrados\", \"con un incremento de la base activa de jugadores del 10% mensual\" (federation president Víctor González Gauto); in Alto Paraná the game \"alcanza más de 3.500 jugadores escolares\", which he calls an estimate."
+            },
+            {
+              "url": "https://www.abc.com.py/deportes/polideportivo/2025/03/06/ajedrez-consagran-a-campeones-nacionales-infantojuveniles/",
+              "title": "Ajedrez: Consagran a campeones nacionales infantojuveniles",
+              "publisher": "ABC Color",
+              "supports": "6 March 2025: national youth championships for ages 7 to 17, organized by Feparaj and the Club Internacional de Tenis, \"con participación récord de casi 230 tableros jóvenes de todo el país\"."
+            },
+            {
+              "url": "https://infonegocios.com.py/infodeportes/federacion-se-enfoca-en-el-ajedrez-social-y-escolar-para-la-difusion-del-juego",
+              "title": "Federación se enfoca en el ajedrez social y escolar para la difusión del juego",
+              "publisher": "InfoNegocios Paraguay",
+              "supports": "10 September 2021: the federation \"cuenta con 2.000 jugadores registrados\", of whom \"300 aproximadamente son regulares o federados\", and is focusing on social and school chess."
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "slug": "escoba",
+          "name": "Escoba de quince (Escoba)",
+          "localName": "Escoba del quince",
+          "why": "Escoba, the Spanish deck fishing game where cards add up to 15, is reported as popular in Paraguay and remembered in national papers as the weekend family card game.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.pagat.com/national/paraguay.html",
+              "title": "Card games in Paraguay",
+              "publisher": "Pagat (John McLeod)",
+              "supports": "\"Steven Abernathy reports that Escoba is also popular in Paraguay.\""
+            },
+            {
+              "url": "https://www.abc.com.py/periodismo-joven/grita-uno-antes-de-que-tus-adversarios-lo-hagan-primero-y-te-tiren-un--4-1693922.html",
+              "title": "Gritá \"¡Uno!\" antes de que tus adversarios lo hagan primero y te tiren un +4",
+              "publisher": "ABC Color (Periodismo Joven)",
+              "supports": "17 April 2018: \"Antes de que existiera el UNO, los fines de semana eran destinados a jugar escoba del quince en la casa de algún familiar\", while children played casita robada."
+            },
+            {
+              "url": "https://www.abc.com.py/edicion-impresa/suplementos/abc-revista/2025/06/29/la-canasta-mecanica/",
+              "title": "La Canasta Mecánica",
+              "publisher": "ABC Color (ABC Revista, Carla Fabri)",
+              "supports": "29 June 2025: at a family home \"aparecían las cartas españolas para el chinchón, el truco y la escoba de quince\"."
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "slug": "chinchon",
+          "name": "Chinchón",
+          "localName": "Chinchón",
+          "why": "Chinchón, the Spanish deck rummy game, is named beside truco and escoba as one of the card games brought out at Paraguayan family tables.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://www.abc.com.py/edicion-impresa/suplementos/abc-revista/2025/06/29/la-canasta-mecanica/",
+              "title": "La Canasta Mecánica",
+              "publisher": "ABC Color (ABC Revista, Carla Fabri)",
+              "supports": "29 June 2025: \"Allí se apelaba a los juegos de mesa y aparecían las cartas españolas para el chinchón, el truco y la escoba de quince.\""
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "slug": "ludo",
+          "name": "Ludo",
+          "localName": "Ludo",
+          "why": "Ludo appears in ABC Color's 2026 list of family games for Paraguay's Holy Week as a classic that never goes out of style.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://www.abc.com.py/estilo-de-vida/2026/03/25/prepara-estos-cinco-juegos-de-mesa-para-revivir-el-espiritu-familiar-en-semana-santa/",
+              "title": "Prepará estos cinco juegos de mesa para revivir el espíritu familiar en Semana Santa",
+              "publisher": "ABC Color (Estilo de vida)",
+              "supports": "25 March 2026: ludo is \"un clásico que nunca pasa de moda\", listed with Peteí, Tembleque, tuti fruti and truco as games that bring the family together at Semana Santa."
+            }
+          ]
+        }
+      ],
+      "modern": [
+        {
+          "rank": 1,
+          "slug": "uno",
+          "name": "UNO (and Peteĩ, its Paraguayan edition)",
+          "localName": "UNO / Peteĩ",
+          "why": "UNO is the classic card game of Paraguayan family gatherings, popular enough to have a Guarani named local edition, Peteĩ ('one'), played with identical rules.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.abc.com.py/estilo-de-vida/2026/03/25/prepara-estos-cinco-juegos-de-mesa-para-revivir-el-espiritu-familiar-en-semana-santa/",
+              "title": "Prepará estos cinco juegos de mesa para revivir el espíritu familiar en Semana Santa",
+              "publisher": "ABC Color (Estilo de vida)",
+              "supports": "25 March 2026: opens with \"el clásico Peteí\", \"la versión paraguaya del UNO\", described as \"tan conocido como polémico\"."
+            },
+            {
+              "url": "https://www.abc.com.py/periodismo-joven/grita-uno-antes-de-que-tus-adversarios-lo-hagan-primero-y-te-tiren-un--4-1693922.html",
+              "title": "Gritá \"¡Uno!\" antes de que tus adversarios lo hagan primero y te tiren un +4",
+              "publisher": "ABC Color (Periodismo Joven)",
+              "supports": "17 April 2018: \"Existe una versión paraguayizada que se llama 'Peteĩ' y las reglas son idénticas\"; it says UNO replaced escoba del quince as the weekend family game."
+            },
+            {
+              "url": "https://www.abc.com.py/estilo-de-vida/2024/03/27/cuatro-juegos-de-mesa-perfectos-para-jugar-en-familia-en-semana-santa/",
+              "title": "Cuatro juegos de mesa perfectos para jugar en familia en Semana Santa",
+              "publisher": "ABC Color (Estilo de vida)",
+              "supports": "URL dated 27 March 2024: \"Clásico de clásicos. El Uno nunca falla.\""
+            },
+            {
+              "url": "https://infonegocios.com.py/y-ademas/hay-negocio-en-los-juegos-de-mesa-la-modalidad-offline-sigue-congregando-jugadores",
+              "title": "Hay negocio en los juegos de mesa: la modalidad offline sigue congregando jugadores",
+              "publisher": "InfoNegocios Paraguay",
+              "supports": "3 May 2024: an Asunción board game seller describes his range as \"alejadas de los clásicos como Monopoly o Uno\"."
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "monopoly",
+          "name": "Monopoly (El Banquero)",
+          "localName": "El Banquero",
+          "why": "Monopoly, which Paraguayans know as El Banquero, is called one of the most popular games in the country and part of family life.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.lanacion.com.py/revista-vos/2022/04/24/los-mejores-juegos-de-mesa-para-compartir-con-la-familia-y-amigos/",
+              "title": "Los mejores juegos de mesa para compartir con la familia y amigos",
+              "publisher": "La Nación (Revista Vos)",
+              "supports": "24 April 2022: on Banquero, \"Es uno de los más populares en nuestro país\"; players aim to become millionaires and one player acts as the banker."
+            },
+            {
+              "url": "https://www.ultimahora.com/un-juego-contra-la-corrupcion-n1035982",
+              "title": "Un juego contra la corrupción",
+              "publisher": "Última Hora",
+              "supports": "31 October 2016: a new game \"está inspirado en el conocido juego Monopolio, que en la versión paraguaya se llama El Banquero, aunque con diferencias\"; \"En El Banquero, uno cae en una propiedad y ya la puede comprar\"."
+            },
+            {
+              "url": "https://www.ultimahora.com/tiempo-juegos-n1102107",
+              "title": "Article on how children's games have changed (headline not captured; URL slug tiempo-juegos)",
+              "publisher": "Última Hora",
+              "supports": "14 August 2017: \"Un ejemplo es la nueva versión del banquero, que permite contabilizar el dinero en la computadora\"."
+            },
+            {
+              "url": "https://www.abc.com.py/periodismo-joven/grita-uno-antes-de-que-tus-adversarios-lo-hagan-primero-y-te-tiren-un--4-1693922.html",
+              "title": "Gritá \"¡Uno!\" antes de que tus adversarios lo hagan primero y te tiren un +4",
+              "publisher": "ABC Color (Periodismo Joven)",
+              "supports": "17 April 2018: \"El banquero forma parte de la vida de algunas familias\"."
+            },
+            {
+              "url": "https://infonegocios.com.py/y-ademas/hay-negocio-en-los-juegos-de-mesa-la-modalidad-offline-sigue-congregando-jugadores",
+              "title": "Hay negocio en los juegos de mesa: la modalidad offline sigue congregando jugadores",
+              "publisher": "InfoNegocios Paraguay",
+              "supports": "3 May 2024: modern games described as \"alejadas de los clásicos como Monopoly o Uno\"."
+            },
+            {
+              "url": "https://www.abc.com.py/estilo-de-vida/2024/03/27/cuatro-juegos-de-mesa-perfectos-para-jugar-en-familia-en-semana-santa/",
+              "title": "Cuatro juegos de mesa perfectos para jugar en familia en Semana Santa",
+              "publisher": "ABC Color (Estilo de vida)",
+              "supports": "URL dated 27 March 2024: Monopoly \"es un rito de paso en muchas familias\" (a general claim, not Paraguay specific)."
+            },
+            {
+              "url": "https://www.abc.com.py/periodismo-joven/con-variados-juegos-de-mesa-enfrenta-aprende-y-lucite-como-todo-un-campeon-1641347.html",
+              "title": "Con variados juegos de mesa, enfrentá, aprendé y lucite como todo un campeón",
+              "publisher": "ABC Color (Periodismo Joven)",
+              "supports": "17 October 2017: \"Uno, Monopoly y Twister son algunos de los juegos de tableros más conocidos\"."
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "slug": "jenga",
+          "name": "Jenga (Tembleque)",
+          "localName": "Tembleque",
+          "why": "The block tower game, called Tembleque in Paraguay and often homemade, is named a favorite at family gatherings.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://www.abc.com.py/estilo-de-vida/2026/03/25/prepara-estos-cinco-juegos-de-mesa-para-revivir-el-espiritu-familiar-en-semana-santa/",
+              "title": "Prepará estos cinco juegos de mesa para revivir el espíritu familiar en Semana Santa",
+              "publisher": "ABC Color (Estilo de vida)",
+              "supports": "25 March 2026: Tembleque, the homemade version of Jenga (\"Jenga criollo\"), is \"uno de los favoritos en reuniones familiares\"."
+            },
+            {
+              "url": "https://www.abc.com.py/periodismo-joven/grita-uno-antes-de-que-tus-adversarios-lo-hagan-primero-y-te-tiren-un--4-1693922.html",
+              "title": "Gritá \"¡Uno!\" antes de que tus adversarios lo hagan primero y te tiren un +4",
+              "publisher": "ABC Color (Periodismo Joven)",
+              "supports": "17 April 2018: refers to \"el clásico tembleque\" and says the \"jenga o tembleque\" can steal the attention at a party."
+            },
+            {
+              "url": "https://www.lanacion.com.py/revista-vos/2022/04/24/los-mejores-juegos-de-mesa-para-compartir-con-la-familia-y-amigos/",
+              "title": "Los mejores juegos de mesa para compartir con la familia y amigos",
+              "publisher": "La Nación (Revista Vos)",
+              "supports": "24 April 2022: lists Jenga (Hasbro) among the best games for family and friends."
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "slug": "catan",
+          "name": "Catan",
+          "localName": "Catan",
+          "why": "Catan leads Asunción's small modern board game scene: the most requested game at a local store, a tournament game at a game bar, and the face of ABC Color's piece on the board game revival.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://infonegocios.com.py/y-ademas/hay-negocio-en-los-juegos-de-mesa-la-modalidad-offline-sigue-congregando-jugadores",
+              "title": "Hay negocio en los juegos de mesa: la modalidad offline sigue congregando jugadores",
+              "publisher": "InfoNegocios Paraguay",
+              "supports": "3 May 2024: at Paraguay Tabletop, \"entre los juegos más solicitados se encuentran Catan, Avalon, Coup y el peculiar Taco Gato Cabra Queso Pizza\"."
+            },
+            {
+              "url": "https://www.abc.com.py/edicion-impresa/suplementos/abc-revista/2025/06/15/un-revival-en-los-juegos-de-mesa/",
+              "title": "Un revival en los juegos de mesa",
+              "publisher": "ABC Color (ABC Revista, José González Mazo)",
+              "supports": "15 June 2025: photo caption \"Catan es uno de los juegos de mesa más populares\"; a local group runs game meetups \"el primer y tercer sábado de cada mes\" in cafés and cultural spaces."
+            },
+            {
+              "url": "https://www.hoy.com.py/especiales/2026/02/15/burgame-el-local-donde-convergen-el-amor-por-los-videojuegos-y-la-comida-rapida",
+              "title": "Burgame, el local donde convergen el amor por los videojuegos y la comida rápida",
+              "publisher": "Hoy",
+              "supports": "URL dated 15 February 2026: the Asunción venue hosts tournaments \"tanto de juegos de mesa como también de consolas\", naming Yu-Gi-Oh!, Dungeons & Dragons and Catan among others."
+            }
+          ]
+        }
+      ]
+    },
+    {
       "iso2": "RO",
       "slug": "romania",
       "name": "Romania",
@@ -12234,6 +13199,253 @@
               "title": "România a fost inclusă pe tabla de joc „Monopoly Here and Now” 2015 cu un obiectiv",
               "publisher": "Gândul (7 April 2015)",
               "supports": "Hasbro Romania's brand manager comments after Bucharest \"s-a situat pe locul al 21-lea\" in the global vote, earning Romania a property on the 2015 world board."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "iso2": "RS",
+      "slug": "serbia",
+      "name": "Serbia",
+      "numericId": "688",
+      "focus": [
+        20.8,
+        44.1
+      ],
+      "zoom": 6.5,
+      "summary": "Serbia takes its chess seriously: the game has been called the country's third sport by number of registered players, with close to 500 clubs. At home, Serbian families grew up on Ne ljuti se, čoveče, Monopoly, Risk and a paper score sheet of jamb, and they argue over tablić and preferans at the card table. Since the 2010s, board game clubs and cafes have spread from Belgrade to smaller cities, and Catan has become the modern favorite.",
+      "researchedOn": "2026-12-02",
+      "traditional": [
+        {
+          "rank": 1,
+          "slug": "chess",
+          "name": "Chess",
+          "localName": "Šah (Шах)",
+          "why": "Chess has the largest organized base of any Serbian tabletop game, described as the third sport in Serbia by number of registered players, with close to 500 registered clubs.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://biznis.rs/vesti/sah-je-i-dalje-treci-sport-po-masovnosti-u-srbiji-a-mladi-tek-dolaze/",
+              "title": "Šah je i dalje treći sport po masovnosti u Srbiji, a mladi tek dolaze",
+              "publisher": "Biznis.rs (Marko Miladinović, 12 March 2021)",
+              "supports": "\"šah je treći sport po masovnosti u Srbiji, sa 16.000 registrovanih igrača\"; \"Registrovanih klubova ima nešto manje od 500 u zemlji.\" The article interviews Dragan Lazić, then president of the Chess Federation of Serbia."
+            },
+            {
+              "url": "https://www.kurir.rs/sport/ostali-sportovi/4180402/sahovski-savez-beograda-obelezio-66-godina",
+              "title": "Šahovski Savez Beograda obeležio 66 godina",
+              "publisher": "Kurir (15 June 2023)",
+              "supports": "The Belgrade Chess Federation \"danas okuplja 74 šahovska kluba iz svih beogradskih opština\" and aims to bring chess back into schools."
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "ludo",
+          "name": "Ludo",
+          "localName": "Ne ljuti se, čoveče (Не љути се, човече)",
+          "why": "Ne ljuti se, čoveče is one of the four games Serbians are said to think of first when they hear the words board game, and it was one of the very few board games on sale in Yugoslavia in the mid 1980s.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.danas.rs/bbc-news-serbian/drustvene-igre-ponovo-osvajaju-srbiju-monopol-i-riziko-dobili-naslednike/",
+              "title": "Društvene igre (ponovo) osvajaju Srbiju: Monopol i Riziko dobili naslednike",
+              "publisher": "BBC News na srpskom, via Danas (26 January 2020)",
+              "supports": "\"Šta vam prvo padne na pamet kada neko kaže društvene igre? Monopol, Jamb, Riziko i Ne ljuti se čoveče, zar ne?\""
+            },
+            {
+              "url": "https://www.rts.rs/lat/magazin/Zanimljivosti/2471566/zaljubljenici-u-drustvene-igre--entuzijasti-naoruzani-dobrom-voljom-i-strpljenjem.html",
+              "title": "Zaljubljenici u društvene igre: entuzijasti naoružani dobrom voljom i strpljenjem",
+              "publisher": "RTS (30 September 2016)",
+              "supports": "\"Ne ljuti se čoveče, Monopol i Riziko bile su najpopularnije igre u mojoj generaciji.\""
+            },
+            {
+              "url": "https://www.danas.rs/bbc-news-serbian/monopol-da-li-je-ova-drustvena-igra-bila-zabranjena-u-jugoslaviji/",
+              "title": "Monopol: Da li je ova društvena igra bila zabranjena u Jugoslaviji",
+              "publisher": "BBC News na srpskom, via Danas (3 January 2019)",
+              "supports": "A historian says that in the mid 1980s Monopoly was \"jedina društvena igra koja se pored Čoveče, ne ljuti se, mogla naći na tržištu\"."
+            },
+            {
+              "url": "https://vreme.com/vreme-uzivanja/vise-od-igre",
+              "title": "Više od igre",
+              "publisher": "Vreme (Bojan Gerzina, 17 August 2016)",
+              "supports": "Recalls family evenings with \"neizostavni Monopol, Riziko ili Čoveče, ne ljuti se\"."
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "slug": "jamb",
+          "name": "Jamb (Yamb)",
+          "localName": "Jamb (Јамб)",
+          "why": "Jamb, the Yugoslav five-dice game played on a multi-column score sheet, is called one of the most popular and beloved social games by the national broadcaster and is among the first games Serbians name.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.rts.rs/lat/magazin/Zanimljivosti/4739384/pobeda-u-jambu-zavisi-od-srece-kockica-taktike--igra-je-uzbudljiva-i-neizvesna-.html",
+              "title": "Pobeda u jambu zavisi od sreće, kockica, taktike, igra je uzbudljiva i neizvesna",
+              "publisher": "RTS (15 March 2022)",
+              "supports": "\"Jamb je jedna od najpopularnijih i najomiljenih društvenih igara.\" Reports the \"Prvo jamb prvenstvo Srbije\" and says about sixty enthusiasts gather at Kolarac in Belgrade on Wednesdays and Sundays."
+            },
+            {
+              "url": "https://www.danas.rs/bbc-news-serbian/drustvene-igre-ponovo-osvajaju-srbiju-monopol-i-riziko-dobili-naslednike/",
+              "title": "Društvene igre (ponovo) osvajaju Srbiju: Monopol i Riziko dobili naslednike",
+              "publisher": "BBC News na srpskom, via Danas (26 January 2020)",
+              "supports": "Lists Jamb among the four games people think of first: \"Monopol, Jamb, Riziko i Ne ljuti se čoveče, zar ne?\""
+            },
+            {
+              "url": "https://sr.wikipedia.org/wiki/Јамб_(игра)",
+              "title": "Јамб (игра)",
+              "publisher": "Википедија",
+              "supports": "Says the game grew out of expanding Yahtzee (\"Игра је настала проширивањем игре Yahtzee\"), is played with 5 or 6 dice, and has a basic 5-column version plus 10 and 15 column versions."
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "slug": "tablic",
+          "name": "Tablić (Tablanette)",
+          "localName": "Tablić (Таблић)",
+          "why": "Tablić, a fishing card game played across the former Yugoslavia, is described by Vreme as the cause of the only real argument in many Serbian families, and as the game where many Serbs first learned to add.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://vreme.com/?p=4495965",
+              "title": "Tablić",
+              "publisher": "Vreme (Miroslav Paunović, 8 April 2009)",
+              "supports": "\"jedina prava svađa u mnogim srpskim familijama vezana je upravo za ovu igru\"; many Serbs first learned addition from older relatives who were experts at the game; preferans players say tablić needs luck, not brains."
+            },
+            {
+              "url": "https://Pagat.Com/fishing/tablic.html",
+              "title": "Tablić, Tabinet",
+              "publisher": "Pagat.com (John McLeod)",
+              "supports": "Tablić is \"played in Serbia and other countries of the former Yugoslavia\"."
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Tablanet",
+              "title": "Tablanet",
+              "publisher": "Wikipedia",
+              "supports": "The game is \"popular in a wide area of the Balkans\"; its origin is \"likely to be from North Macedonia, Serbia or Bosnia and Herzegovina\"."
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "slug": "preferans",
+          "name": "Preferans",
+          "localName": "Preferans (Преферанс)",
+          "why": "Preferans, the three-player trick game, is the most organized card game in Serbia, with a federation, a rating system like chess, and a national team championship.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.danas.rs/zivot/sa-madjaricama-ili-francuskinjama-gospodjinci-najbolji-pevenstvo-srbije-u-preferansu/",
+              "title": "Sa „mađaricama” ili „francuskinjama” Gospođinci najbolji: Prvenstvo Srbije u preferansu",
+              "publisher": "Danas (Zoran Mišić, 28 February 2023)",
+              "supports": "\"Finale je Srbije u preferansu\": nine club teams from Vojvodina and central Serbia played the final in Kragujevac, 45 players at 15 tables. \"U preferansu postoji rejtingovanje kao u šahu\", and Serbia has 22 grandmasters rated above 2,150 points. In 2009 a Niš club held the largest tournament in Serbia, with 215 players. The federation president says there are no young players."
+            },
+            {
+              "url": "https://vreme.com/?p=4408189",
+              "title": "Sans snova",
+              "publisher": "Vreme (Puša Bobić, 18 August 2021)",
+              "supports": "\"Preferans sam naučila u gimnaziji, tokom letnjih raspusta.\" The same writer's family played remi every Sunday afternoon."
+            }
+          ]
+        }
+      ],
+      "modern": [
+        {
+          "rank": 1,
+          "slug": "catan",
+          "name": "Catan",
+          "localName": "Katan (Катан)",
+          "why": "Catan is described by the national broadcaster as the most popular board game for a long time, and it is the best seller and the game most club players choose in Serbia's board game revival.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.rts.rs/lat/magazin/Zanimljivosti/2471566/zaljubljenici-u-drustvene-igre--entuzijasti-naoruzani-dobrom-voljom-i-strpljenjem.html",
+              "title": "Zaljubljenici u društvene igre: entuzijasti naoružani dobrom voljom i strpljenjem",
+              "publisher": "RTS (30 September 2016)",
+              "supports": "\"Već duže vreme najpopularnija društvena igra je The Settlers of Catan, popularno samo Katan\"."
+            },
+            {
+              "url": "https://www.danas.rs/bbc-news-serbian/drustvene-igre-ponovo-osvajaju-srbiju-monopol-i-riziko-dobili-naslednike/",
+              "title": "Društvene igre (ponovo) osvajaju Srbiju: Monopol i Riziko dobili naslednike",
+              "publisher": "BBC News na srpskom, via Danas (26 January 2020)",
+              "supports": "\"Uglavnom svi igraju Katan, mada ima i onih koji su izabrali druge igre\" (said of players at one club); \"Katan se smatra prekretnicom, tj. početkom ere modernih društvenih igara. Mnogi ga nazivaju Monopolom 21. veka\"."
+            },
+            {
+              "url": "https://www.danas.rs/bbc-news-serbian/korona-virus-i-drustvene-igre-kada-vecernje-izlaske-zamene-figure-i-kockice/",
+              "title": "Korona virus i društvene igre: Kada večernje izlaske zamene figure i kockice",
+              "publisher": "BBC News na srpskom, via Danas (23 January 2021)",
+              "supports": "Boris Stojković of the Ravnica club: \"Najprodavanija igra je Katan (Catan)\", which he credits to its Serbian translation."
+            },
+            {
+              "url": "https://vreme.com/mozaik/drustvene-igre-po-drugi-put-medju-srbima/",
+              "title": "Društvene igre po drugi put među Srbima",
+              "publisher": "Vreme (Novak Marković, 18 May 2026)",
+              "supports": "\"Prema podacima Statiste, u Srbiji je tržište društvenih igara od 2018. godine poraslo za oko 60 odsto\"; a player describes going to Catan tournaments and says people now play \"Od karti i domina, pa do Katana i sličnih igara\"."
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "monopoly",
+          "name": "Monopoly",
+          "localName": "Monopol (Монопол)",
+          "why": "Monopoly is the first game Serbians name when they think of board games, had a Yugoslav edition from 1986, and is remembered as one of the most popular games of a whole generation.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.danas.rs/bbc-news-serbian/drustvene-igre-ponovo-osvajaju-srbiju-monopol-i-riziko-dobili-naslednike/",
+              "title": "Društvene igre (ponovo) osvajaju Srbiju: Monopol i Riziko dobili naslednike",
+              "publisher": "BBC News na srpskom, via Danas (26 January 2020)",
+              "supports": "\"Monopol, Jamb, Riziko i Ne ljuti se čoveče, zar ne?\"; the headline calls Monopoly and Risk the games whose \"naslednike\" (successors) now fill the clubs."
+            },
+            {
+              "url": "https://www.danas.rs/bbc-news-serbian/monopol-da-li-je-ova-drustvena-igra-bila-zabranjena-u-jugoslaviji/",
+              "title": "Monopol: Da li je ova društvena igra bila zabranjena u Jugoslaviji",
+              "publisher": "BBC News na srpskom, via Danas (3 January 2019)",
+              "supports": "\"Igru Monopol je za domaće tržište napravila kompanija Hribar Jože iz Ljubljane, 1986. godine\"; before that it was \"retka među mladima i izuzetno teška za nabavljanje\"."
+            },
+            {
+              "url": "https://www.rts.rs/lat/magazin/Zanimljivosti/2471566/zaljubljenici-u-drustvene-igre--entuzijasti-naoruzani-dobrom-voljom-i-strpljenjem.html",
+              "title": "Zaljubljenici u društvene igre: entuzijasti naoružani dobrom voljom i strpljenjem",
+              "publisher": "RTS (30 September 2016)",
+              "supports": "\"Ne ljuti se čoveče, Monopol i Riziko bile su najpopularnije igre u mojoj generaciji.\""
+            },
+            {
+              "url": "https://vreme.com/vreme-uzivanja/vise-od-igre",
+              "title": "Više od igre",
+              "publisher": "Vreme (Bojan Gerzina, 17 August 2016)",
+              "supports": "\"Pa onda neizostavni Monopol, Riziko ili Čoveče, ne ljuti se.\""
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "slug": "risk",
+          "name": "Risk",
+          "localName": "Riziko (Ризико)",
+          "why": "Risk, known in Serbia as Riziko, is named alongside Monopoly as a defining board game of the Yugoslav and post-Yugoslav generations.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.danas.rs/bbc-news-serbian/drustvene-igre-ponovo-osvajaju-srbiju-monopol-i-riziko-dobili-naslednike/",
+              "title": "Društvene igre (ponovo) osvajaju Srbiju: Monopol i Riziko dobili naslednike",
+              "publisher": "BBC News na srpskom, via Danas (26 January 2020)",
+              "supports": "Lists Riziko among the four games people think of first; one player says Riziko was her \"prva ljubav\" among board games."
+            },
+            {
+              "url": "https://www.rts.rs/lat/magazin/Zanimljivosti/2471566/zaljubljenici-u-drustvene-igre--entuzijasti-naoruzani-dobrom-voljom-i-strpljenjem.html",
+              "title": "Zaljubljenici u društvene igre: entuzijasti naoružani dobrom voljom i strpljenjem",
+              "publisher": "RTS (30 September 2016)",
+              "supports": "\"Ne ljuti se čoveče, Monopol i Riziko bile su najpopularnije igre u mojoj generaciji.\""
+            },
+            {
+              "url": "https://vreme.com/vreme-uzivanja/vise-od-igre",
+              "title": "Više od igre",
+              "publisher": "Vreme (Bojan Gerzina, 17 August 2016)",
+              "supports": "\"Pa onda neizostavni Monopol, Riziko ili Čoveče, ne ljuti se.\""
             }
           ]
         }
@@ -15526,7 +16738,7 @@
     },
     "belote": {
       "slug": "belote",
-      "name": "Belote",
+      "name": "Belot",
       "href": "/articles/how-to-play-belote/",
       "linkLabel": "How to play Belote"
     },
@@ -15740,11 +16952,23 @@
       "href": "/articles/how-to-play-dixit/",
       "linkLabel": "How to play Dixit"
     },
+    "dkt": {
+      "slug": "dkt",
+      "name": "DKT",
+      "href": "/articles/how-to-play-dkt/",
+      "linkLabel": "How to play DKT"
+    },
     "dobble": {
       "slug": "dobble",
       "name": "Dobble",
       "href": "/articles/how-to-play-dobble/",
       "linkLabel": "How to play Dobble"
+    },
+    "dog": {
+      "slug": "dog",
+      "name": "Dog",
+      "href": "/articles/how-to-play-dog/",
+      "linkLabel": "How to play Dog"
     },
     "dominoes": {
       "slug": "dominoes",
@@ -15788,6 +17012,12 @@
       "href": "/articles/how-to-play-durak/",
       "linkLabel": "How to play Durak"
     },
+    "eile-mit-weile": {
+      "slug": "eile-mit-weile",
+      "name": "Eile mit Weile",
+      "href": "/articles/how-to-play-eile-mit-weile/",
+      "linkLabel": "How to play Eile mit Weile"
+    },
     "escoba": {
       "slug": "escoba",
       "name": "Escoba de 15",
@@ -15823,6 +17053,12 @@
       "name": "Five Hundred",
       "href": "/articles/how-to-play-five-hundred/",
       "linkLabel": "How to play Five Hundred"
+    },
+    "frantic": {
+      "slug": "frantic",
+      "name": "Frantic",
+      "href": "/articles/how-to-play-frantic/",
+      "linkLabel": "How to play Frantic"
     },
     "french-tarot": {
       "slug": "french-tarot",
@@ -15920,11 +17156,23 @@
       "href": "/articles/how-to-play-jackaroo/",
       "linkLabel": "How to play Jackaroo"
     },
+    "jamb": {
+      "slug": "jamb",
+      "name": "Jamb",
+      "href": "/articles/how-to-play-jamb/",
+      "linkLabel": "How to play jamb"
+    },
     "janggi": {
       "slug": "janggi",
       "name": "Janggi",
       "href": "/articles/how-to-play-janggi/",
       "linkLabel": "How to play Janggi"
+    },
+    "jass": {
+      "slug": "jass",
+      "name": "Jass",
+      "href": "/articles/how-to-play-jass/",
+      "linkLabel": "How to play Jass"
     },
     "jenga": {
       "slug": "jenga",
@@ -15961,6 +17209,12 @@
       "name": "Klaverjassen",
       "href": "/articles/how-to-play-klaverjassen/",
       "linkLabel": "How to play Klaverjassen"
+    },
+    "koenigrufen": {
+      "slug": "koenigrufen",
+      "name": "Tarock",
+      "href": "/articles/how-to-play-koenigrufen/",
+      "linkLabel": "How to play Königrufen"
     },
     "kumiliki": {
       "slug": "kumiliki",
@@ -16240,7 +17494,7 @@
     },
     "schnapsen": {
       "slug": "schnapsen",
-      "name": "Snapszer",
+      "name": "Schnapsen",
       "href": "/articles/how-to-play-schnapsen/",
       "linkLabel": "How to play Schnapsen"
     },
@@ -16352,6 +17606,12 @@
       "href": "/articles/how-to-play-sungka/",
       "linkLabel": "How to play Sungka"
     },
+    "tablic": {
+      "slug": "tablic",
+      "name": "Tablić",
+      "href": "/articles/how-to-play-tablic/",
+      "linkLabel": "How to play tablić"
+    },
     "taboo": {
       "slug": "taboo",
       "name": "Taboo",
@@ -16442,6 +17702,12 @@
       "href": "/articles/how-to-play-truco/",
       "linkLabel": "How to play Truco"
     },
+    "tschau-sepp": {
+      "slug": "tschau-sepp",
+      "name": "Tschau Sepp",
+      "href": "/articles/how-to-play-tschau-sepp/",
+      "linkLabel": "How to play Tschau Sepp"
+    },
     "turista": {
       "slug": "turista",
       "name": "Turista",
@@ -16501,6 +17767,12 @@
       "name": "War",
       "href": "/articles/how-to-play-war/",
       "linkLabel": "How to play War"
+    },
+    "watten": {
+      "slug": "watten",
+      "name": "Watten",
+      "href": "/articles/how-to-play-watten/",
+      "linkLabel": "How to play Watten"
     },
     "whist": {
       "slug": "whist",

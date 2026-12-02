@@ -1,0 +1,197 @@
+{
+  "iso2": "BG",
+  "country": "Bulgaria",
+  "researchedOn": "2026-12-02",
+  "summary": "Belot, Bulgaria's own form of the French card game belote with no-trump and all-trump bids, is the card game every Bulgarian learns. Chess and tabla (backgammon, played as a match of plain tabla, gyul bara, and tapa) are called the classics. Children start on Не се сърди, човече. Modern board games are a smaller scene of festivals and clubs, and the sources found say little about which titles lead.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Belot (Bulgarian belote)",
+      "localName": "Белот (бридж-белот)",
+      "slug": "belote",
+      "kind": "card",
+      "why": "Belot is described as Bulgaria's most popular card game and as a social phenomenon that children learn early and play almost everywhere.",
+      "evidence": [
+        {
+          "url": "https://pagat.com/national/bulgaria.html",
+          "title": "Card games in Bulgaria",
+          "publisher": "Pagat.com (John McLeod)",
+          "supports": "\"Belot (Bridzh-Belot) is the most popular game\", a version of the French game Belote for 2, 3, or 4 players with \"no trump\" and \"all trump\" bids."
+        },
+        {
+          "url": "https://bg.wikipedia.org/wiki/Белот",
+          "title": "Белот",
+          "publisher": "Уикипедия",
+          "supports": "\"Белотът е изключително популярен и широко разпространен в България\"; describes it as a social phenomenon learned in childhood; \"На практика правилата на бридж-белота са смесица от тези на британския бридж и френския белот\"; the strongest bid is \"Всичко коз\" (all trumps), then \"Без коз\" (no trumps)."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Reuses the belote slug; the Bulgarian form (bridzh-belot) adds bridge-style bidding with no-trump and all-trump contracts. Two reference sources agree, but no survey or press ranking was found. The brief said belot has a federation and leagues; this was not confirmed. Bulgarian Wikipedia says \"Бридж-белотът няма разпозната официална организация, която да регулира правилата на играта\", and no national championship coverage turned up. Two sources were dropped: a Novinite feature (16 August 2020) calling belot \"the undisputed most popular game\" links to a casino site and reads as paid content, and the 24 Chasa, Mediapool and OFFNews pieces on belot are a betting company's launch announcement."
+    },
+    {
+      "rank": 2,
+      "name": "Chess",
+      "localName": "Шахмат",
+      "slug": "chess",
+      "kind": "board",
+      "why": "Chess is called one of the two classics of Bulgarian tabletop play, has a large youth club scene, and Bulgaria produced a world champion in Veselin Topalov.",
+      "evidence": [
+        {
+          "url": "https://bntnews.bg/bg/a/nastolni-igri-vzvrshchat-svoyata-populyarnost-v-ruse",
+          "title": "Настолни игри възвръщат своята популярност в Русе",
+          "publisher": "БНТ Новини (Daniela Vasileva, 4 December 2017)",
+          "supports": "Dimitar Delev: \"Шах и табла са класиката в това направление\"."
+        },
+        {
+          "url": "https://corner.dir.bg/sektor-k/spetsialno-za-dir-bg-nay-golemiyat-sporten-klub-v-balgariya-e-po-shahmat-i-sazdava-fenomeni",
+          "title": "Специално за Dir.bg: Най-големият спортен клуб в България е по шахмат и създава феномени",
+          "publisher": "Dir.bg (Kalin Karaivanov, 25 March 2023)",
+          "supports": "The headline calls a chess club Bulgaria's largest sports club; Chess Club CSKA president Vasil Iliev cites \"1200 записани деца\" and \"над 50 партньорски училища\"."
+        },
+        {
+          "url": "https://bnrnews.bg/horizont/post/270179/bfsh-2022-sashto-e-gotova-za-obedinenie-v-balgarskia-shahmat-no-pri-uslovie",
+          "title": "БФШ 2022 също е готова за обединение в българския шахмат, но при условие",
+          "publisher": "БНР, Програма Хоризонт (20 December 2023)",
+          "supports": "One of Bulgaria's rival chess federations says it has \"65 клуба и 1200 състезатели\"."
+        },
+        {
+          "url": "https://worldchess.com/news/bulgarian-chess-is-a-messjust-ask-its-top-female-player",
+          "title": "Bulgarian Chess Is A Mess, Just Ask Its Top Female Player",
+          "publisher": "World Chess (15 June 2026)",
+          "supports": "\"For a nation of fewer than seven million people, Bulgaria has punched well above its weight on the chessboard for decades.\" Names former World Champion Veselin Topalov and Nurgyul Salimova, whose 2023 Women's World Cup run \"inspired a new generation of Bulgarian players\"."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Veselin_Topalov",
+          "title": "Veselin Topalov",
+          "publisher": "Wikipedia",
+          "supports": "\"Topalov became FIDE World Chess Champion by winning the FIDE World Chess Championship 2005.\""
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Bulgarian chess governance has been split among several federations since 2017, so there is no single registered player total; the 1,200 figure is one federation's claim and the 1,200 children figure is one club's. Ranked above tabla on the strength of the evidence, not on proof that more people play it."
+    },
+    {
+      "rank": 3,
+      "name": "Backgammon",
+      "localName": "Табла",
+      "slug": "backgammon",
+      "kind": "board",
+      "why": "Tabla is named with chess as one of the two classics, and Bulgarians know four forms of it, usually played as a match of plain tabla, gyul bara, and tapa.",
+      "evidence": [
+        {
+          "url": "https://bntnews.bg/bg/a/nastolni-igri-vzvrshchat-svoyata-populyarnost-v-ruse",
+          "title": "Настолни игри възвръщат своята популярност в Русе",
+          "publisher": "БНТ Новини (Daniela Vasileva, 4 December 2017)",
+          "supports": "\"Шах и табла са класиката в това направление\"."
+        },
+        {
+          "url": "https://bg.wikipedia.org/wiki/Табла_(игра)",
+          "title": "Табла (игра)",
+          "publisher": "Уикипедия",
+          "supports": "\"В България са познати четири вида игри в зависимост от правилата\": обикновена (права) табла, челеби, гюлбара and тапа."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Gul_bara",
+          "title": "Gul bara",
+          "publisher": "Wikipedia",
+          "supports": "\"The game is popular in Bulgaria, Azerbaijan, Greece, Turkey and North Macedonia.\""
+        },
+        {
+          "url": "https://sk.sagepub.com/ency/edvol/embed/play/chpt/bulgaria",
+          "title": "Bulgaria",
+          "publisher": "Encyclopedia of Play in Today's Society, ed. Rodney P. Carlisle (Sage, 2009)",
+          "supports": "Turkish games were introduced under Ottoman rule, \"such as Tavla, a version of Backgammon\"."
+        },
+        {
+          "url": "https://www.bta.bg/en/news/sport/724498-young-athlete-becomes-bulgaria-s-third-ever-backgammon-master",
+          "title": "20-Year-Old Man Becomes Bulgaria's Third Ever Backgammon Master",
+          "publisher": "BTA (12 August 2024)",
+          "supports": "Kalin Stefanov \"became the third ever Bulgarian to reach the title of \"master\" in the sport of backgammon\"."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Reuses the backgammon slug for tabla and its gyul bara and tapa games. Many sources show tabla is known and played, but only one press quote speaks to its standing, and none measures how many play. Gambling sites' Bulgarian press releases about online tabla were not used."
+    },
+    {
+      "rank": 4,
+      "name": "Ludo",
+      "localName": "Не се сърди, човече",
+      "slug": "ludo",
+      "kind": "board",
+      "why": "Не се сърди, човече is named by Bulgarian national broadcasters as one of the first games children play and as part of the older generation of board games.",
+      "evidence": [
+        {
+          "url": "https://bnrnews.bg/varna/post/368696/nastolni-igri",
+          "title": "Христо Симеонов, Board Delights: Най-важното в настолните игри са хората, които се забавляват",
+          "publisher": "БНР, Радио Варна (7 November 2025)",
+          "supports": "\"Хората играят настолни игри от ранна детска възраст - такива игри са картите, шахът, \"Не се сърди, човече\"\"."
+        },
+        {
+          "url": "https://bntnews.bg/bg/a/nastolni-igri-vzvrshchat-svoyata-populyarnost-v-ruse",
+          "title": "Настолни игри възвръщат своята популярност в Русе",
+          "publisher": "БНТ Новини (Daniela Vasileva, 4 December 2017)",
+          "supports": "\"„Монополи“ и „Не се сърди човече“ са по-старо поколение настолни игри.\""
+        },
+        {
+          "url": "https://www.bta.bg/bg/news/bulgaria/1033834-antichni-nastolni-igri-i-sega-uchat-na-tarpenie-pravila-strategii-i-poemane-na",
+          "title": "Антични настолни игри и сега учат на търпение, правила, стратегии и поемане на отговорност, според експерти",
+          "publisher": "BTA (25 December 2025)",
+          "supports": "A clinical psychologist uses it as the standard example of a children's game: \"При игра на „Не се сърди, човече!“, например, децата се научават да следват правила\"."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Counted as ludo under the settled rule; Не се сърди, човече is the Bulgarian name of Mensch ärgere Dich nicht. Three national outlets mention it in passing as a basic childhood game; none measures play."
+    },
+    {
+      "rank": 5,
+      "name": "Santase (Sixty-six)",
+      "localName": "Сантасе",
+      "slug": "schnapsen",
+      "kind": "card",
+      "why": "Santase, the Bulgarian two-player form of Sixty-six, is the second game listed among Bulgarian card games and is described as a popular card game.",
+      "evidence": [
+        {
+          "url": "https://pagat.com/national/bulgaria.html",
+          "title": "Card games in Bulgaria",
+          "publisher": "Pagat.com (John McLeod)",
+          "supports": "Listed second, after Belot: \"Santase is a variant of 66 or Schnapsen, for two players.\""
+        },
+        {
+          "url": "https://bg.wikipedia.org/wiki/Сантасе",
+          "title": "Сантасе",
+          "publisher": "Уикипедия",
+          "supports": "\"е популярна игра с карти\", played \"с тесте от 24 карти\", the aim being to reach 66 points first; \"Нейна разновидност е играта шнапсен\"."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Reuses the schnapsen slug, as Hungary did for snapszer (hatvanhat). Santase is the same game as Sixty-six and Schnapsen: two players, marriages, and a race to 66 card points. The main difference is that Santase uses 24 cards (with nines) where Austrian Schnapsen uses 20. Neither source says how widely it is played in Bulgaria compared with other games. Donka (Bulgarian Hearts) and 3-5-8 are listed by Pagat but have no popularity statement either. Pagat says Tablanet is \"less popular nowadays than it used to be\"."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "Monopoly",
+      "localName": "Монополи",
+      "slug": "monopoly",
+      "kind": "board",
+      "why": "Monopoly is the modern board game Bulgarian sources name, together with Не се сърди, човече, as the older generation of family games, and it has had a Sofia-based Bulgarian edition and a 2021 Bulgaria edition.",
+      "evidence": [
+        {
+          "url": "https://bntnews.bg/bg/a/nastolni-igri-vzvrshchat-svoyata-populyarnost-v-ruse",
+          "title": "Настолни игри възвръщат своята популярност в Русе",
+          "publisher": "БНТ Новини (Daniela Vasileva, 4 December 2017)",
+          "supports": "\"„Монополи“ и „Не се сърди човече“ са по-старо поколение настолни игри.\""
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_licensed_and_localized_editions_of_Monopoly:_Europe",
+          "title": "List of licensed and localized editions of Monopoly: Europe",
+          "publisher": "Wikipedia",
+          "supports": "Bulgaria has two versions: a translated edition with properties from Sofia that \"was not registered as a localised city-version\", and a 2021 edition titled \"Bulgaria is wonderful\"."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Thin. One broadcaster quote and the existence of local editions show Monopoly is known in Bulgaria, not how much it is played. No Bulgarian sales figures were found."
+    }
+  ],
+  "openQuestions": "Only one modern game could be defended. Bulgarian press was hard to reach: Capital, Dnevnik, Trud, and Sega pages refused automated access or were down, and the web search tool returned few Bulgarian news results. Leads seen in search results that could not be opened, so not cited: a Trud festival report reportedly naming Мафия, Катан, Каркасон and the Bulgarian game Кукер among the most played games; a 2014 Capital piece on a Sofia board game club whose founders favor Catan and Dixit; a 2012 Capital piece saying Mafia is known in Bulgaria as Кой е убиецът; and an older Sega piece saying Monopoly was not sold in Bulgaria before 1989. Catan, Mafia, Dixit, Activity, and UNO are likely candidates but need a source that can be opened. No NSI, Trend, or Gallup International survey of game play was found; an MBMD poll covered gambling only. The brief's claim that belot has a federation and leagues was not confirmed, and Bulgarian Wikipedia says no recognized organization governs its rules. Chess player numbers are split across rival federations. The order of tabla, ludo and santase rests on judgment, not data. New slugs: none. Reused: belote (bridzh-belot), chess, backgammon (tabla), ludo, schnapsen (santase), monopoly."
+}

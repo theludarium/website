@@ -145,7 +145,7 @@ Risk is also a great teaching game for thinking in probabilities and planning se
 
 ## Where the world plays it
 
-Risk ranks among the most popular modern games on The Game Atlas in [Brazil](/world/brazil/), where its local edition is called War, in [Italy](/world/italy/), where it is RisiKo!, and in [Egypt](/world/egypt/). The Atlas also ranks it in [Argentina](/world/argentina/). Explore every country on [The Game Atlas](/world/).
+Risk ranks among the most popular modern games on The Game Atlas in [Brazil](/world/brazil/), where its local edition is called War, in [Italy](/world/italy/), where it is RisiKo!, and in [Egypt](/world/egypt/). The Atlas also ranks it in [Argentina](/world/argentina/) and [Serbia](/world/serbia/). Explore every country on [The Game Atlas](/world/).
 
 ## FAQ
 

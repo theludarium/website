@@ -769,5 +769,45 @@
   "azul": {
     "href": "/academy/azul/how-to-play-azul/",
     "label": "How to play Azul"
+  },
+  "koenigrufen": {
+    "href": "/articles/how-to-play-koenigrufen/",
+    "label": "How to play Königrufen"
+  },
+  "watten": {
+    "href": "/articles/how-to-play-watten/",
+    "label": "How to play Watten"
+  },
+  "dkt": {
+    "href": "/articles/how-to-play-dkt/",
+    "label": "How to play DKT"
+  },
+  "jass": {
+    "href": "/articles/how-to-play-jass/",
+    "label": "How to play Jass"
+  },
+  "dog": {
+    "href": "/articles/how-to-play-dog/",
+    "label": "How to play Dog"
+  },
+  "eile-mit-weile": {
+    "href": "/articles/how-to-play-eile-mit-weile/",
+    "label": "How to play Eile mit Weile"
+  },
+  "tschau-sepp": {
+    "href": "/articles/how-to-play-tschau-sepp/",
+    "label": "How to play Tschau Sepp"
+  },
+  "frantic": {
+    "href": "/articles/how-to-play-frantic/",
+    "label": "How to play Frantic"
+  },
+  "jamb": {
+    "href": "/articles/how-to-play-jamb/",
+    "label": "How to play jamb"
+  },
+  "tablic": {
+    "href": "/articles/how-to-play-tablic/",
+    "label": "How to play tablić"
   }
 }

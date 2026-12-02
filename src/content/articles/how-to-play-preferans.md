@@ -128,7 +128,7 @@ Preferans scoring has more layers than a first game needs. Once the core feels e
 
 ## Where the world plays it
 
-Preferans ranks among the traditional games on our [Ukraine](/world/ukraine/) page, where Pagat lists it among the country's most popular strategic card games. The Atlas also ranks it in [Greece](/world/greece/). Explore other countries and their favorite games on [The Game Atlas](/world/).
+Preferans ranks among the traditional games on our [Ukraine](/world/ukraine/) page, where Pagat lists it among the country's most popular strategic card games. The Atlas also ranks it in [Greece](/world/greece/) and [Serbia](/world/serbia/). Explore other countries and their favorite games on [The Game Atlas](/world/).
 
 The game is the reason. The people are the point.
 

@@ -1,0 +1,221 @@
+{
+  "iso2": "AT",
+  "country": "Austria",
+  "researchedOn": "2026-12-02",
+  "summary": "Austria is a card table country. Schnapsen, the fast two-player trick game, is played in inns, living rooms and prize tournaments everywhere, and Tarock in its Königrufen form has about 100,000 players and joined Austria's intangible cultural heritage inventory in 2024; in Tyrol the game of the house is Watten. Vienna is also home to Piatnik, one of the world's big playing card makers, whose Austrian-born party game Activity and the home-grown property game DKT are the country's best-known modern titles.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Schnapsen",
+      "localName": "Schnapsen (Schnopsn)",
+      "slug": "schnapsen",
+      "kind": "card",
+      "why": "Schnapsen is the Austrian card game everyone knows: reference sources call it the most widespread card game in the country, it fills a calendar of prize tournaments, and Austria now fields a national team against Hungary.",
+      "evidence": [
+        {
+          "url": "https://de.wikipedia.org/wiki/K%C3%B6nigrufen",
+          "title": "Königrufen",
+          "publisher": "Wikipedia (German)",
+          "supports": "Calls Königrufen \"nach Schnapsen und Rommé das am weitesten verbreitete Kartenspiel Österreichs\", which puts Schnapsen first."
+        },
+        {
+          "url": "https://de.wikipedia.org/wiki/Schnapsen",
+          "title": "Schnapsen",
+          "publisher": "Wikipedia (German)",
+          "supports": "\"Schnapsen erfreut sich in Österreich sehr großer Beliebtheit und wird insbesondere in vielen Turnieren gespielt.\" Bauernschnapsen is \"eine Variante für vier Spieler\"; Preisschnapsen is the dominant tournament form."
+        },
+        {
+          "url": "https://www.meinbezirk.at/waidhofenthaya/c-sport/oesterreich-verteidigt-schnapsen-titel-gegen-ungarn_a8704386",
+          "title": "Österreich verteidigt Schnapsen-Titel gegen Ungarn",
+          "publisher": "MeinBezirk (22 June 2026)",
+          "supports": "Austria's national team won the second Schnapsen international against Hungary 19:17; the game has been played \"seit Generationen in Wirtshäusern, Wohnzimmern und Vereinen\"."
+        },
+        {
+          "url": "https://www.pagat.com/national/austria.html",
+          "title": "Card games in Austria",
+          "publisher": "Pagat.com (John McLeod)",
+          "supports": "The 20-card German-suited pack \"is widely used for Schnapsen, which is closely related to the German game sixty-six\"; Bauernschnapsen is \"a popular 4-handed variation with bidding\"."
+        },
+        {
+          "url": "https://www.pressetext.com/news/schnapsen-erstes-offizielles-laenderspiel-zwischen-sterreich-und-ungarn.html",
+          "title": "Schnapsen: erstes offizielles Länderspiel zwischen Österreich und Ungarn (title taken from the URL)",
+          "publisher": "pressetext (organisers' press release, 5 June 2025)",
+          "supports": "Says Schnapsen is deeply rooted in both countries and \"verbindet Generationen ebenso wie soziale Schichten\"; six of the best players from each country play 36 single games. Organisers' own statement, used as support only."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Reuses the schnapsen slug (also on Hungary's list). Bauernschnapsen, the four-player bidding form played across Austria, is folded in here. No survey or federation figure gives a number of players, so the top spot rests on reference sources and the tournament scene."
+    },
+    {
+      "rank": 2,
+      "name": "Rummy",
+      "localName": "Rommé",
+      "slug": "rummy",
+      "kind": "card",
+      "why": "Rommé is named as Austria's second most widespread card game, after Schnapsen and ahead of Tarock.",
+      "evidence": [
+        {
+          "url": "https://de.wikipedia.org/wiki/K%C3%B6nigrufen",
+          "title": "Königrufen",
+          "publisher": "Wikipedia (German)",
+          "supports": "\"nach Schnapsen und Rommé das am weitesten verbreitete Kartenspiel Österreichs\" (said of Königrufen), which places Rommé second."
+        },
+        {
+          "url": "https://www.pagat.com/national/austria.html",
+          "title": "Card games in Austria",
+          "publisher": "Pagat.com (John McLeod)",
+          "supports": "The French-suited pack \"is also used for the local versions of Rommé (Rummy) and Canasta\"."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Thin. The ranking claim comes from one encyclopedia sentence; Pagat confirms Rommé is played but makes no popularity claim. Kept because it is the only source that orders Austria's card games, and Rommé is a standard home game in neighbouring Germany too."
+    },
+    {
+      "rank": 3,
+      "name": "Tarock (Königrufen)",
+      "localName": "Tarock, Königrufen",
+      "slug": "koenigrufen",
+      "kind": "card",
+      "why": "Königrufen, the four-player Austrian Tarock game, has some 100,000 players, seven regional tournament cups and a national final, and was added to Austria's intangible cultural heritage inventory in 2024.",
+      "evidence": [
+        {
+          "url": "https://www.unesco.at/en/culture/intangible-cultural-heritage/national-inventory/news-1/article/tarock-koenigrufen",
+          "title": "Tarock: 'Königrufen' (Call the King)",
+          "publisher": "Austrian Commission for UNESCO, national inventory of intangible cultural heritage (inscribed 2024)",
+          "supports": "\"Some 100,000 Austrian Tarock players enjoy practising this group game\"; played \"throughout Austria for more than two centuries\"; the seven regional Tarock Cups (Hausruckviertel, Carinthia, Mühlviertel, Sauwald, Styria, Tyrol, and Vienna) are the main bearers of the tradition."
+        },
+        {
+          "url": "https://de.wikipedia.org/wiki/K%C3%B6nigrufen",
+          "title": "Königrufen",
+          "publisher": "Wikipedia (German)",
+          "supports": "The only Tarock form \"in einem Großteil Österreichs verbreitet\"; Upper Austria is the stronghold \"mit einer insgesamt vierstelligen Turnierspielerzahl\", with a bit more than 50 tournaments a season of up to 300 players each, and an Austrian final for over 200 of the best cup players since 2008."
+        },
+        {
+          "url": "https://www.pagat.com/national/austria.html",
+          "title": "Card games in Austria",
+          "publisher": "Pagat.com (John McLeod)",
+          "supports": "\"Königrufen (4 players) is by far the most popular game, with numerous variants\" (among Austria's Tarock games)."
+        }
+      ],
+      "confidence": "high",
+      "notes": "New slug koenigrufen, the name players and Pagat use; distinct from French tarot (french-tarot) and other national Tarock games. Ranked below Rommé only because the one source that orders Austria's card games does so; on player numbers it is the best-documented game in the country."
+    },
+    {
+      "rank": 4,
+      "name": "Chess",
+      "localName": "Schach",
+      "slug": "chess",
+      "kind": "board",
+      "why": "Chess is the largest organized board game in Austria, with about 10,000 active club players in the Austrian Chess Federation.",
+      "evidence": [
+        {
+          "url": "https://orf.at/stories/3209031/",
+          "title": "Pandemie und Netflix: Schach-Hype reißt nicht ab",
+          "publisher": "ORF.at (13 April 2021)",
+          "supports": "ÖSB general secretary Walter Kastner: \"rund 10.000 Spielerinnen und Spieler in Österreich aktiv in Vereinen spielen.\""
+        }
+      ],
+      "confidence": "medium",
+      "notes": "One source, from 2021. The ÖSB publishes registration statistics as PDFs on chess.at, but they could not be read here. No survey says how many Austrians play casually."
+    },
+    {
+      "rank": 5,
+      "name": "Watten",
+      "localName": "Watten",
+      "slug": "watten",
+      "kind": "card",
+      "why": "Watten is the card game of western Austria, among the best-known and best-loved traditional games in Tyrol, played in social rounds and prize tournaments.",
+      "evidence": [
+        {
+          "url": "https://www.tirol.at/reiseservice/tiroler-spiele",
+          "title": "Tiroler Spiele (travel service page)",
+          "publisher": "Tirol Werbung (official Tyrol tourism site)",
+          "supports": "\"Watten zählt zu den bekanntesten und beliebtesten traditionellen Spielen in Tirol.\" It is played \"in geselligen Runden, aber auch bei Preisturnieren\"."
+        },
+        {
+          "url": "https://www.pagat.com/national/austria.html",
+          "title": "Card games in Austria",
+          "publisher": "Pagat.com (John McLeod)",
+          "supports": "Names \"Watten, which is played throughout Western Austria\"."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "New slug watten (also played in Bavaria and South Tyrol). Regional: strong in Tyrol, Salzburg and Vorarlberg, little played in the east, so its national rank is judgment."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "Activity",
+      "localName": "Activity",
+      "slug": "activity",
+      "kind": "board",
+      "why": "Activity, the drawing, miming and describing party game invented in Styria in 1990 and published by Vienna's Piatnik, is called an Austrian game classic and is Piatnik's best seller, with more than 12 million copies sold.",
+      "evidence": [
+        {
+          "url": "https://wien.orf.at/stories/3248686/",
+          "title": "Piatnik feiert 200. Geburtstag",
+          "publisher": "wien.ORF.at (12 March 2024)",
+          "supports": "\"So ist der Bestseller heute das Partyspiel „Activity“\"; it has been \"über zwölf Millionen Mal verkauft\"."
+        },
+        {
+          "url": "https://steiermark.orf.at/magazin/stories/3144628/",
+          "title": "„Activity“: Ein Spieleklassiker aus Seckau",
+          "publisher": "steiermark.ORF.at (28 February 2022)",
+          "supports": "Invented in Styria in 1990 by Maria and Ernst Führer with Ulrike and Paul Catty; \"Es ist mehr als elf Mio. Mal verkauft und in 13 Sprachen übersetzt worden\"."
+        },
+        {
+          "url": "https://www.derstandard.at/consent/tcf/story/2000121108824/30-jahre-activity-kein-spieleabend-ohne-den-klassiker",
+          "title": "30 Jahre \"Activity\": Kein Spieleabend ohne den Klassiker",
+          "publisher": "Der Standard (around October 2020; date inferred from the page)",
+          "supports": "Calls it an \"österreichische Spieleklassiker\" and says \"Mit \"Activity\" hat die Wiener Firma Piatnik einen Goldgriff gemacht.\""
+        },
+        {
+          "url": "https://www.sn.at/salzburg/wirtschaft/activity-ein-neuer-spieleklassiker-mit-mundartausdruecken-aus-dem-pongau-art-673972",
+          "title": "\"Activity\": Ein neuer Spieleklassiker mit Mundartausdrücken aus dem Pongau",
+          "publisher": "Salzburger Nachrichten (21 September 2026)",
+          "supports": "A Radstadt toy shop made a Pongau dialect edition; \"Das aus Österreich stammende Spiel \"Activity\" zählt zu den erfolgreichsten Brettspielen der Welt.\""
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Reuses the activity slug (also on Czechia's list). Party game, kept as a tabletop pick under the settled rule for Activity and Pictionary. The sales figures are Piatnik's worldwide totals as reported by ORF, not Austrian sales, and no Austrian survey names it."
+    },
+    {
+      "rank": 2,
+      "name": "DKT (Das kaufmännische Talent)",
+      "localName": "DKT, Das kaufmännische Talent",
+      "slug": "dkt",
+      "kind": "board",
+      "why": "DKT, Austria's own property trading game since 1936, is described as one of the most successful board games in Austria and has thrilled players for generations, with local editions down to the Vienna Hofburg and the Pongau.",
+      "evidence": [
+        {
+          "url": "https://de.wikipedia.org/wiki/DKT_%E2%80%93_Das_kaufm%C3%A4nnische_Talent",
+          "title": "DKT: Das kaufmännische Talent",
+          "publisher": "Wikipedia (German)",
+          "supports": "\"in Österreich eines der erfolgreichsten Brettspiele\"; first published in Vienna in 1936 as Spekulation and later renamed DKT; \"mit einem ähnlichen Spielmechanismus wie Monopoly\"; produced by Piatnik since 2008."
+        },
+        {
+          "url": "https://burghauptmannschaft.at/en/Topics/Cultural-Interpretation/Games/DKT-Imperial-Palace-Vienna.html",
+          "title": "DKT Imperial Palace Vienna",
+          "publisher": "Burghauptmannschaft Österreich (federal agency that manages the Hofburg)",
+          "supports": "Says that for generations DKT, described as an Austrian board game that boosts economic skills, \"has thrilled its players\", and calls it \"the famous board game\"."
+        },
+        {
+          "url": "https://www.sn.at/salzburg/wirtschaft/activity-ein-neuer-spieleklassiker-mit-mundartausdruecken-aus-dem-pongau-art-673972",
+          "title": "\"Activity\": Ein neuer Spieleklassiker mit Mundartausdrücken aus dem Pongau",
+          "publisher": "Salzburger Nachrichten (21 September 2026)",
+          "supports": "The shop made its Activity edition \"nach dem Erfolg des Pongau DKTs\", a local DKT edition."
+        },
+        {
+          "url": "https://www.derstandard.at/consent/tcf/story/3000000211517/200-jahre-spielehersteller-piatnik-was-ist-das-naechste-ass-im-aermel",
+          "title": "200 Jahre Spielehersteller Piatnik: Was ist das nächste Ass im Ärmel?",
+          "publisher": "Der Standard (around March 2024)",
+          "supports": "Names \"Activity\", \"DKT\", \"Rummikub\", \"Tick Tack Bumm\" as Piatnik's game titles."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "New slug dkt. A separate game from Monopoly with its own history and Austrian publishers, so not merged with monopoly, following the Dostihy a sázky ruling for Czechia. No sales figure was found. Monopoly itself is sold in Austria, but no Austrian source on its popularity was found."
+    }
+  ],
+  "openQuestions": "Austria has no game-by-game survey that we could find. A Statista survey listed as \"Beliebtestes Spiel 2016\" (about 300 respondents, mainly Vienna and Lower Austria) is paywalled; the search result text says 3% named Mensch ärgere dich nicht as their favourite and 42% had none, which is too small and unrepresentative to rank on, so Mensch ärgere dich nicht (ludo) is left off for lack of evidence rather than on merit. Rommé's second place rests on one Wikipedia sentence. The modern list stops at three: no Austrian sales ranking, GfK data or trade association figures by title were found, and Monopoly, Catan and Rummikub have no Austrian source beyond an editorial favourites list (MeinBezirk Imst, 2020), local Rummikub tournaments and Piatnik's own catalogue. Tick Tack Bumm (Piatnik) rests on publisher figures only and was dropped. The ÖSB chess registration statistics on chess.at could not be read. UNO was dropped on review: its only Austrian support was one supermarket's lockdown top-seller remark, and retail evidence cannot stand alone."
+}

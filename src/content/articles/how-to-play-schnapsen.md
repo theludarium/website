@@ -120,7 +120,7 @@ Hungarian Wikipedia also gives three- and four-player versions with more cards. 
 
 ## Where the world plays it
 
-Schnapsen ranks fifth among traditional games on our page for [Hungary](/world/hungary/). Pagat lists snapszli, or snapszer, among the country's games, similar to Austrian Schnapsen. Hungary's national card game is [ulti](/articles/how-to-play-ulti/). Explore more games from around the world on [The Game Atlas](/world/).
+Schnapsen ranks fifth among traditional games on our page for [Hungary](/world/hungary/). Pagat lists snapszli, or snapszer, among the country's games, similar to Austrian Schnapsen. Hungary's national card game is [ulti](/articles/how-to-play-ulti/). The Atlas also ranks it in [Austria](/world/austria/) and [Bulgaria](/world/bulgaria/). Explore more games from around the world on [The Game Atlas](/world/).
 
 ## Sources
 
