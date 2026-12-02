@@ -90,6 +90,13 @@ const COUNTRIES = {
   BG: { slug: 'bulgaria', numericId: '100', focus: [25.2, 42.8], zoom: 6.5 },
   HN: { slug: 'honduras', numericId: '340', focus: [-86.6, 14.8], zoom: 6 },
   PY: { slug: 'paraguay', numericId: '600', focus: [-58.4, -23.2], zoom: 4 },
+  // Wave 9
+  DK: { slug: 'denmark', numericId: '208', focus: [10, 56], zoom: 6 },
+  NO: { slug: 'norway', numericId: '578', focus: [12, 64], zoom: 2.8 },
+  FI: { slug: 'finland', numericId: '246', focus: [26, 64], zoom: 3.4 },
+  SK: { slug: 'slovakia', numericId: '703', focus: [19.5, 48.7], zoom: 7 },
+  NI: { slug: 'nicaragua', numericId: '558', focus: [-85, 12.8], zoom: 6 },
+  SV: { slug: 'el-salvador', numericId: '222', focus: [-88.9, 13.7], zoom: 9 },
 };
 
 const RESEARCH = 'docs/game-atlas/research';

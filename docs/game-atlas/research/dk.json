@@ -1,0 +1,215 @@
+{
+  "iso2": "DK",
+  "country": "Denmark",
+  "researchedOn": "2026-12-02",
+  "summary": "Denmark plays its own versions of the family classics: Matador is the Danish property game, set in Copenhagen and sold since 1936, and Danish Ludo boards carry globes and stars. At the card table, call-ace whist is the everyday form of whist, while bridge has the largest organized following of any card game, with membership that grew to 25,000 by 1994. Denmark also exports games: the quiz game Bezzerwizzer was designed by a Dane in 2006, and the Danish game award Guldbrikken honours the year's best games.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Whist (call-ace whist)",
+      "localName": "Whist (esmakker whist)",
+      "slug": "whist",
+      "kind": "card",
+      "why": "Call-ace whist is described as the most popular form of whist in Denmark, where it is simply called whist, and the Danish national encyclopedia names whist among the well-known card games played in countless local variants.",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Call-ace_whist",
+          "title": "Call-ace whist",
+          "publisher": "Wikipedia",
+          "supports": "Call-ace whist (Esmakker Whist) is \"the most popular form of Whist in Denmark, where it is often just called \"Whist\".\" Its way of forming partnerships by calling an ace comes from the Danish game Skærvindsel."
+        },
+        {
+          "url": "https://lex.dk/kortspil",
+          "title": "kortspil",
+          "publisher": "Lex, Danmarks Nationalleksikon",
+          "supports": "\"Mange kortspil er egnstypiske, og kendte kortspil som whist og poker spilles i utallige lokale varianter.\""
+        },
+        {
+          "url": "https://www.pagat.com/national/denmark.html",
+          "title": "Card games in Denmark",
+          "publisher": "Pagat (John McLeod, last updated 8 January 2021)",
+          "supports": "Describes Danish Whist (\"played without trumps, and players may bid to win tricks or to avoid tricks\") and Esmakker Whist, \"in which the bidder chooses a partner by calling an ace\". No popularity ranking."
+        },
+        {
+          "url": "https://lex.dk/whist",
+          "title": "whist",
+          "publisher": "Lex, Danmarks Nationalleksikon",
+          "supports": "\"Den mest udbredte variant i dag er nok whist med es-makker\" (the entry does not say this is limited to Denmark)."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Reuses the whist slug (also on Sweden's list). Call-ace whist (esmakker) and Danish no-trump whist are folded in as the Danish forms of whist. Ranked first on judgment: whist is the card game the reference sources name for Denmark, but no survey counts its players. Search results showed many local whist groups listed by the senior association Ældre Sagen, but the listings opened had expired, so they are not cited."
+    },
+    {
+      "rank": 2,
+      "name": "Ludo",
+      "localName": "Ludo",
+      "slug": "ludo",
+      "kind": "board",
+      "why": "Ludo is a standard Danish family game with its own Danish board, marked with globes and stars, and Danish reference works treat it as a well-known family game.",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ludo",
+          "title": "Ludo",
+          "publisher": "Wikipedia",
+          "supports": "\"In Denmark and some other countries the board has eight spaces marked with a globe and eight with a star.\" Also notes a six-player variant in Denmark and that \"in Denmark, a 4-player variant called Partners is available.\""
+        },
+        {
+          "url": "https://lex.dk/ludo",
+          "title": "ludo",
+          "publisher": "Lex, Danmarks Nationalleksikon",
+          "supports": "Describes the Danish ludo die, where 2 and 5 are replaced by a star and a globe, and notes that Danish role-players developed a variant called HelteLudo in the 1990s; \"Ludos ophav er i Indien\"."
+        },
+        {
+          "url": "https://da.wikipedia.org/wiki/Ludo",
+          "title": "Ludo",
+          "publisher": "Wikipedia (Danish)",
+          "supports": "Calls ludo a \"Kendt familiespil\" and gives the globe and star rules."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Traditional under the shared rule (a renamed pachisi). The sources show a distinct Danish form and long familiarity but give no numbers, so the rank is judgment."
+    },
+    {
+      "rank": 3,
+      "name": "Bridge",
+      "localName": "Bridge",
+      "slug": "bridge",
+      "kind": "card",
+      "why": "Bridge is Denmark's largest organized card game: Danmarks Bridgeforbund grew from about 4,000 to 25,000 members by 1994, and it still has a social role for many older players.",
+      "evidence": [
+        {
+          "url": "https://lex.dk/bridge",
+          "title": "bridge",
+          "publisher": "Lex, Danmarks Nationalleksikon",
+          "supports": "Danmarks Bridgeforbund was founded in 1939; \"Resultatet blev en medlemsforøgelse fra ca. 4000 til 25.000 i 1994.\" \"Samtidig har bridge en social funktion for mange ældre\"."
+        },
+        {
+          "url": "https://lex.dk/kortspil",
+          "title": "kortspil",
+          "publisher": "Lex, Danmarks Nationalleksikon",
+          "supports": "\"Størst udbredelse har det sent opfundne bridge, som er verdensomspændende organiseret\" (a general statement, not limited to Denmark)."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "The membership figure is from 1994. A search result for the European Bridge League's member list (db.eurobridge.org) showed Danmarks Bridgeforbund with 16,342 members, undated, but the page refused automated access, so that figure is not used as evidence. Even the lower figure is several times the chess federation's."
+    },
+    {
+      "rank": 4,
+      "name": "Chess",
+      "localName": "Skak",
+      "slug": "chess",
+      "kind": "board",
+      "why": "Chess has been organized in Denmark since the 1800s, and Dansk Skak Union once had more than 10,000 members, though club membership fell in the 2010s as more play moved online.",
+      "evidence": [
+        {
+          "url": "https://lex.dk/skak_i_Danmark",
+          "title": "skak i Danmark",
+          "publisher": "Lex, Danmarks Nationalleksikon",
+          "supports": "\"DSU havde på et tidspunkt mere end 10.000 medlemmer\" but \"kæmper i 2010'erne med medlemsflugt\", partly because \"flere og flere dyrker deres skak på internettet\"; Kjøbenhavns Skakforening, the oldest club, was founded in 1844."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "One source, with a historical peak rather than a current count. A search result for the minutes of Dansk Skak Union's delegate meeting of 20 April 2025 (organisation.skak.dk) showed 42 clubs representing 2,341 of 4,280 possible members, which suggests roughly 4,300 members today, but the PDF text could not be extracted to confirm the wording, so it is not cited as evidence."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "Matador",
+      "localName": "Matador",
+      "slug": "matador",
+      "kind": "board",
+      "why": "Matador, the Danish property trading game set in Copenhagen, has been published since 1936 and stands in for Monopoly in Danish homes; the national encyclopedia calls it a popular board game.",
+      "evidence": [
+        {
+          "url": "https://lex.dk/Matador_-_spil",
+          "title": "Matador (spil)",
+          "publisher": "Lex, Danmarks Nationalleksikon (Svend Novrup, last changed 19 November 2020)",
+          "supports": "\"Matador er et populært brætspil, hvor deltagerne køber grunde, huse og hoteller som i virkelighedens finansverden.\" The American original is Monopoly, set in Atlantic City; the Danish edition takes players around Copenhagen."
+        },
+        {
+          "url": "https://da.wikipedia.org/wiki/Matador_(brætspil)",
+          "title": "Matador (brætspil)",
+          "publisher": "Wikipedia (Danish)",
+          "supports": "\"Matador blev designet i dansk udgave af den danske spilproducent og papirvarefabrik C. Drechsler Papirvarefabrik i 1936.\" Describes it as \"grundlæggende det samme spil\" as Monopoly, both descended from The Landlord's Game, and notes that both are sold in Denmark."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Own slug matador, following the rule that each country's homegrown property game gets its own slug (as DKT and Dostihy a sázky did). It is a Danish edition in the Monopoly family with its own name, board and publisher history (Drechsler, later BRIO/Alga). Monopoly itself is also sold in Denmark but no source showed it rivalling Matador, so it is not listed separately. No sales figure was found."
+    },
+    {
+      "rank": 2,
+      "name": "Yatzy (Yahtzee)",
+      "localName": "Yatzy",
+      "slug": "yahtzee",
+      "kind": "dice",
+      "why": "Yatzy, the Scandinavian form of Yahtzee, is most popular in the Nordic countries and has its own entry in the Danish national encyclopedia.",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Yatzy",
+          "title": "Yatzy",
+          "publisher": "Wikipedia",
+          "supports": "\"Yatzy is most popular in the Nordic countries.\""
+        },
+        {
+          "url": "https://lex.dk/yatzy",
+          "title": "yatzy",
+          "publisher": "Lex, Danmarks Nationalleksikon",
+          "supports": "\"Yatzy er i et vist omfang et dygtighedsspil, da kendskab til sandsynligheder er nødvendigt for at spille optimalt.\" No popularity claim."
+        },
+        {
+          "url": "https://da.wikipedia.org/wiki/Yatzy",
+          "title": "Yatzy",
+          "publisher": "Wikipedia (Danish)",
+          "supports": "\"Yatzy er stadig populært og spilles verden over, som regel blot for sjov.\""
+        }
+      ],
+      "confidence": "low",
+      "notes": "Filed as modern under the shared yahtzee slug, matching Sweden. Many Danes would treat it as a folk game played with any five dice and a score pad. No Danish figure found."
+    },
+    {
+      "rank": 3,
+      "name": "Afrikas Stjerne (Afrikan tähti)",
+      "localName": "Afrikas Stjerne",
+      "slug": "afrikan-tahti",
+      "kind": "board",
+      "why": "The Finnish diamond hunt game Afrikan tähti, sold in Denmark as Afrikas Stjerne, has sold about half a million copies in Denmark.",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Afrikan_tähti",
+          "title": "Afrikan tähti",
+          "publisher": "Wikipedia",
+          "supports": "\"In Finland over two million games have been sold, in Sweden and Norway almost one million and in Denmark half a million.\" In Denmark it is called \"Afrikas Stjerne (Star of Africa)\"; it \"has reached its highest popularity in the Nordic countries\"."
+        }
+      ],
+      "confidence": "low",
+      "notes": "New slug afrikan-tahti, the original Finnish name, so Finland, Sweden and Norway can reuse it. Modern: designed by Kari Mannerla and first published in 1951. One source; the sales figure is cumulative over decades, not current."
+    },
+    {
+      "rank": 4,
+      "name": "Ticket to Ride",
+      "localName": "Ticket to Ride",
+      "slug": "ticket-to-ride",
+      "kind": "board",
+      "why": "Ticket to Ride is the modern hobby game with the clearest Danish footprint: the Europe edition is the most widespread version in Denmark, it has won Guldbrikken prizes, and a Nordic edition was first released only in Nordic languages.",
+      "evidence": [
+        {
+          "url": "https://lex.dk/Ticket_to_Ride",
+          "title": "Ticket to Ride",
+          "publisher": "Lex, Danmarks Nationalleksikon",
+          "supports": "\"Europa-varianten er i Danmark den mest udbredte og fik i 2026 en opdateret udgave.\" \"I 2011 vandt Ticket to Ride Guldbrikkens digitale spilpris\"; First Journey won the Guldbrikken children's prize in 2017; a Nordic edition, Northern Lights, followed in 2022."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Ticket_to_Ride_(board_game)",
+          "title": "Ticket to Ride (board game)",
+          "publisher": "Wikipedia",
+          "supports": "The Nordic Countries version \"was initially released in only the Swedish, Norwegian, Danish and Finnish languages in 2007.\""
+        }
+      ],
+      "confidence": "low",
+      "notes": "Indirect evidence: the encyclopedia compares editions within Denmark rather than ranking the game against others. Awards are supporting evidence only."
+    }
+  ],
+  "openQuestions": "No Danish survey ranking individual games and no Danish sales chart was found. Danmarks Statistik's Kulturvaneundersøgelsen covers digital games, not board or card games, and the 2026 Kantar barometer for Asmodee did not include Denmark. Partners (Thomas Bisgaard, 1998, published by Game Inventors) was dropped: it is a published game with a credited designer, so it would be modern under its own slug partners rather than dog (Dog is the Swiss form of the folk game Tock, while Partners is a separately designed and owned product in the same family), but the only claims that it is among Denmark's most popular games come from a classified ad on dba.dk and retailer pages, which is not enough. Trivial Pursuit has had Danish editions since 1985 (lex.dk) but no source on its standing; UNO, Catan and Monopoly had no Denmark specific evidence. Traditional contenders without enough evidence: kasino and hjerterfri (Pagat lists them as Danish versions of Casino and Hearts without popularity claims), 500, rommy, snyd and Kalaha (no sources found), and L'hombre (Pagat says it is much less widely played than it used to be). Pagat says Texas Hold'em became the most popular form of poker in Denmark, but gives no comparison with other games. Only four traditional games could be defended. DR, Politiken, Berlingske and Information coverage could not be found through search, and the chess and bridge federations' current member counts could not be confirmed (see notes). Bezzerwizzer was dropped on review: its sources show who designed and published it, not that it is widely played."
+}

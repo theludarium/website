@@ -809,5 +809,45 @@
   "tablic": {
     "href": "/articles/how-to-play-tablic/",
     "label": "How to play tablić"
+  },
+  "desmoche": {
+    "href": "/articles/how-to-play-desmoche/",
+    "label": "How to play desmoche"
+  },
+  "matador": {
+    "href": "/articles/how-to-play-matador/",
+    "label": "How to play Matador"
+  },
+  "amerikaner": {
+    "href": "/articles/how-to-play-amerikaner/",
+    "label": "How to play Amerikaner"
+  },
+  "vri-atter": {
+    "href": "/articles/how-to-play-vri-atter/",
+    "label": "How to play vri åtter"
+  },
+  "afrikan-tahti": {
+    "href": "/articles/how-to-play-afrikan-tahti/",
+    "label": "How to play Afrikan tähti"
+  },
+  "kimble": {
+    "href": "/articles/how-to-play-kimble/",
+    "label": "How to play Kimble"
+  },
+  "alias": {
+    "href": "/articles/how-to-play-alias/",
+    "label": "How to play Alias"
+  },
+  "sevens": {
+    "href": "/articles/how-to-play-sevens/",
+    "label": "How to play Sevens"
+  },
+  "paskahousu": {
+    "href": "/articles/how-to-play-paskahousu/",
+    "label": "How to play paskahousu"
+  },
+  "musta-maija": {
+    "href": "/articles/how-to-play-musta-maija/",
+    "label": "How to play Musta-Maija"
   }
 }

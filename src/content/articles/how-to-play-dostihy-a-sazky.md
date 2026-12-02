@@ -102,7 +102,7 @@ According to Czech Wikipedia, the game was published by JAVOZ from 1984 to 1990,
 
 ## Where the world plays it
 
-Dostihy a sázky tops the modern list on our page for [Czechia](/world/czechia/), ahead of Monopoly. See what else Czechs play, from mariáš to prší, and explore more countries on [The Game Atlas](/world/).
+Dostihy a sázky tops the modern list on our page for [Czechia](/world/czechia/), ahead of Monopoly. The Atlas also ranks it in [Slovakia](/world/slovakia/). See what else Czechs play, from mariáš to prší, and explore more countries on [The Game Atlas](/world/).
 
 ## Sources
 

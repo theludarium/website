@@ -72,7 +72,7 @@ Some games keep going after the first winner. The caller shouts "¡Sigue!" ("Kee
 
 ## Where the world plays it
 
-Lotería appears in the rankings for [Mexico](/world/mexico/) on The Game Atlas. The game came from Italy and reached New Spain, as Mexico was then called, in 1769. At first it was a pastime of the upper classes; over time it became a fixture of Mexican fairs. Don Clemente Jacques began publishing his version in 1887, and his card designs, from El soldado to La muerte, became iconic in Mexican culture. The Atlas also ranks it in [Guatemala](/world/guatemala/). Explore every country on [The Game Atlas](/world/).
+Lotería appears in the rankings for [Mexico](/world/mexico/) on The Game Atlas. The game came from Italy and reached New Spain, as Mexico was then called, in 1769. At first it was a pastime of the upper classes; over time it became a fixture of Mexican fairs. Don Clemente Jacques began publishing his version in 1887, and his card designs, from El soldado to La muerte, became iconic in Mexican culture. The Atlas also ranks it in [El Salvador](/world/el-salvador/) and [Guatemala](/world/guatemala/). Explore every country on [The Game Atlas](/world/).
 
 ## Sources
 

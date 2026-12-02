@@ -1,0 +1,221 @@
+{
+  "iso2": "NO",
+  "country": "Norway",
+  "researchedOn": "2026-12-02",
+  "summary": "Chess is Norway's headline game: Magnus Carlsen's rise brought world championship matches to NRK, about 700,000 viewers tuned in to the first broadcasts in 2013, and club membership and children's chess grew strongly. Bridge has an even larger organized following, with close to 9,000 federation members in 380 clubs around 2013. At home, Ludo, Monopol and Den forsvunne diamanten were long the board games that topped the sales lists, while Amerikaner and Vri åtter are the card games Norwegians learn at the cabin and as children.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Chess",
+      "localName": "Sjakk",
+      "slug": "chess",
+      "kind": "board",
+      "why": "Magnus Carlsen made chess a national TV event: NRK broadcast his world championship matches in full, about 700,000 viewers watched the first broadcasts, and club membership and children's chess grew strongly as a result.",
+      "evidence": [
+        {
+          "url": "https://snl.no/sjakk",
+          "title": "sjakk",
+          "publisher": "Store norske leksikon",
+          "supports": "\"Med Carlsens fremgang fikk barnesjakken i Norge et tydelig oppsving\"; his world championship matches in 2013, 2014 and 2016 were broadcast in full on TV, including NRK; \"I Norge har sjakk på flere TV-kanaler rekruttert mange voksne, også mange kvinner.\" \"Medlemstallene i sjakklubbene økte også kraftig.\""
+        },
+        {
+          "url": "https://www.newsinenglish.no/?p=69928",
+          "title": "Ratings high for 'slow chess TV'",
+          "publisher": "News in English (12 November 2013)",
+          "supports": "\"Fully 700,000 viewers tuned in when NRK started up its live broadcasts during the weekend\", per Kampanje; about 194,000 watched on Sunday, a 42 percent market share."
+        },
+        {
+          "url": "https://no.wikipedia.org/wiki/Norges_Sjakkforbund",
+          "title": "Norges Sjakkforbund",
+          "publisher": "Wikipedia (Norwegian)",
+          "supports": "The federation has \"rundt 4 600 medlemmer (2023)\"; \"Forbundet bestod i 2022 av 125 klubber i 14 kretser.\""
+        }
+      ],
+      "confidence": "high",
+      "notes": "Federation membership is smaller than bridge's, but chess is ranked first because of its mass TV audience and the documented growth in children's and adult play. A chess.com blog also credits NRK's 2013 broadcast with the chess boom, but it is an opinion blog and is not cited."
+    },
+    {
+      "rank": 2,
+      "name": "Ludo",
+      "localName": "Ludo",
+      "slug": "ludo",
+      "kind": "board",
+      "why": "Ludo came to Norway soon after it was patented in 1896 and was long one of the board games at the top of Norwegian sales lists.",
+      "evidence": [
+        {
+          "url": "https://www.tek.no/samletest/i/Xjgxpg/dette-er-maa-ha-brettspillene-alle-boer-proeve",
+          "title": "Dette er «må ha»-brettspillene alle bør prøve",
+          "publisher": "Tek.no (Jeremy Hamill Keays, 24 July 2024)",
+          "supports": "\"Det er ikke lenger «Jakten På Den Forsvunne Diamant», «Ludo» eller «Monopol» som topper salgslistene\", naming Ludo as one of the games that used to top the sales lists."
+        },
+        {
+          "url": "https://snl.no/ludo",
+          "title": "ludo",
+          "publisher": "Store norske leksikon",
+          "supports": "\"Ludo oppstod i Storbritannia i 1896 og kom til Norge rett etter\"; pachisi is \"nesten identisk med moderne ludo\"."
+        },
+        {
+          "url": "https://no.wikipedia.org/wiki/Ludo",
+          "title": "Ludo",
+          "publisher": "Wikipedia (Norwegian)",
+          "supports": "\"I 2008 og 2009 ble det arrangert uoffisielt NM i ludo på Kvernhuset1913, Kvernaland i Rogaland.\" Describes a local rule set named after Røros."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Traditional under the shared rule (a renamed pachisi). The sales claim is a passing remark about the past, not data, and the unofficial championship is a single venue, so it is supporting only."
+    },
+    {
+      "rank": 3,
+      "name": "Bridge",
+      "localName": "Bridge",
+      "slug": "bridge",
+      "kind": "card",
+      "why": "Norsk Bridgeforbund had 9,203 registered members in 380 clubs as of 2013, about twice the chess federation's membership.",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Norwegian_Bridge_Federation",
+          "title": "Norwegian Bridge Federation",
+          "publisher": "Wikipedia",
+          "supports": "\"As of 2013 it has 9,203 registered members\" (World Bridge Federation data); the federation has \"380 member clubs, divided into 25 circuits\"; founded in 1932."
+        },
+        {
+          "url": "https://snl.no/kortspill",
+          "title": "kortspill",
+          "publisher": "Store norske leksikon",
+          "supports": "\"Noen av de mest utbredte kortspillene i verden er poker og bridge.\" (General, not limited to Norway.)"
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Federation data, but from 2013. A search result for the federation's 2012 annual report on bridge.no gave \"ved årsskiftet hadde NBF registrert 8 954 medlemmer\", and a 2018 federation document notes high turnover of members; neither was opened, so they are not cited as evidence. No current count was found."
+    },
+    {
+      "rank": 4,
+      "name": "Amerikaner",
+      "localName": "Amerikaner",
+      "slug": "amerikaner",
+      "kind": "card",
+      "why": "Amerikaner is a Norwegian partnership trick game, a cabin and holiday staple that Norwegian magazines call a popular card game.",
+      "evidence": [
+        {
+          "url": "https://www.klikk.no/bolig/hytte/slik-spiller-du-amerikaner-2280025",
+          "title": "Slik spiller du Amerikaner",
+          "publisher": "Klikk.no (12 July 2014)",
+          "supports": "\"Amerikaner er et populært kortspill, men kan du egentlig reglene?\" Published in the magazine's cabin section."
+        },
+        {
+          "url": "https://www.pagat.com/boston/amerikaner.html",
+          "title": "Amerikaner",
+          "publisher": "Pagat (John McLeod, last updated 15 November 2017)",
+          "supports": "Describes Amerikaner as a Norwegian game that \"is not exactly equivalent to any American card game\"; the Icelandic game Kani \"is essentially the same game as Amerikaner\"."
+        }
+      ],
+      "confidence": "low",
+      "notes": "New slug amerikaner. Traditional: a folk game with no owner, played with a standard deck. Only one source makes a popularity claim, and it is a magazine how-to. English-language travel and card sites call it Norway's favourite card game, but they are not solid enough to cite."
+    },
+    {
+      "rank": 5,
+      "name": "Vri åtter (Crazy Eights)",
+      "localName": "Vri åtter (Olsen)",
+      "slug": "vri-atter",
+      "kind": "card",
+      "why": "Vri åtter, the Norwegian Crazy Eights, also called Olsen, is listed by the national encyclopedia among the common children's card games played with an ordinary deck.",
+      "evidence": [
+        {
+          "url": "https://snl.no/kortspill",
+          "title": "kortspill",
+          "publisher": "Store norske leksikon",
+          "supports": "Names children's games played with a standard deck, \"for eksempel svarteper, vri åtter, svelte reven, kasino, gris og spardame\"."
+        },
+        {
+          "url": "https://www.klikk.no/bolig/hytte/hvem-blir-olsen-2312522",
+          "title": "Hvem blir Olsen?",
+          "publisher": "Klikk.no (19 July 2014, updated 29 April 2017)",
+          "supports": "\"Du spilte det helt sikkert som barn, men husker du reglene for Vri Åtter?\" and \"Vri Åtter er også kjent under andre navn, kanskje mest kjent som \"Olsen\".\""
+        },
+        {
+          "url": "https://no.wikipedia.org/wiki/Vri_åtter",
+          "title": "Vri åtter",
+          "publisher": "Wikipedia (Norwegian)",
+          "supports": "Opens: \"Vri-åtter, også kalt Olsen\", a game for two to six players with an ordinary deck. Eights change the suit; two cards of the same value may be played together."
+        }
+      ],
+      "confidence": "low",
+      "notes": "New slug vri-atter rather than macao, following the prsi and tschau-sepp rulings that each national Crazy Eights game with its own name gets its own slug. Macao is the Romanian game with penalty and skip cards; Vri åtter is the plain Crazy Eights form (eights change the suit) under its Norwegian name, so merging it into macao would mislabel it. If the Atlas later wants a family slug, crazy-eights would fit better than macao. The sources show it is a game nearly every Norwegian learns as a child, not how many adults play it."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "Monopoly",
+      "localName": "Monopol",
+      "slug": "monopoly",
+      "kind": "board",
+      "why": "Monopol has been published in Norway with Oslo streets since 1937 and was long one of the board games that topped Norwegian sales lists.",
+      "evidence": [
+        {
+          "url": "https://www.tek.no/samletest/i/Xjgxpg/dette-er-maa-ha-brettspillene-alle-boer-proeve",
+          "title": "Dette er «må ha»-brettspillene alle bør prøve",
+          "publisher": "Tek.no (Jeremy Hamill Keays, 24 July 2024)",
+          "supports": "\"Det er ikke lenger «Jakten På Den Forsvunne Diamant», «Ludo» eller «Monopol» som topper salgslistene\", naming Monopol as one of the games that used to top the sales lists."
+        },
+        {
+          "url": "https://lokalhistoriewiki.no/wiki/Monopol_(spill)",
+          "title": "Monopol (spill)",
+          "publisher": "Lokalhistoriewiki",
+          "supports": "Search result text: \"Den første norske utgaven av Monopol ble lansert av Damm i 1937, og da valgte man gater i Oslo\". The page itself timed out when opened, so this rests on the search result."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Norway has no separate homegrown property game; the Norwegian edition is Monopoly itself with Oslo streets, so the shared slug is used. The sales line refers to the past, and no current figure was found."
+    },
+    {
+      "rank": 2,
+      "name": "Den forsvunne diamanten (Afrikan tähti)",
+      "localName": "Den forsvunne diamanten (Jakten på den forsvunne diamant)",
+      "slug": "afrikan-tahti",
+      "kind": "board",
+      "why": "The Finnish diamond hunt game Afrikan tähti had its first international edition in Norway in 1956, has sold almost a million copies in Sweden and Norway together, and was long a top seller there.",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Afrikan_tähti",
+          "title": "Afrikan tähti",
+          "publisher": "Wikipedia",
+          "supports": "\"The first international version was published in Norway in 1956.\" \"In Finland over two million games have been sold, in Sweden and Norway almost one million and in Denmark half a million.\" In Norway it is called \"Den Forsvunne Diamanten\"."
+        },
+        {
+          "url": "https://www.tek.no/samletest/i/Xjgxpg/dette-er-maa-ha-brettspillene-alle-boer-proeve",
+          "title": "Dette er «må ha»-brettspillene alle bør prøve",
+          "publisher": "Tek.no (Jeremy Hamill Keays, 24 July 2024)",
+          "supports": "Names \"Jakten På Den Forsvunne Diamant\" first among the games that used to top the sales lists."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "New slug afrikan-tahti, the original Finnish name, shared with Denmark (Afrikas Stjerne). Modern: designed by Kari Mannerla, first published in 1951. The sales figure combines Sweden and Norway and is cumulative over decades."
+    },
+    {
+      "rank": 3,
+      "name": "Yatzy (Yahtzee)",
+      "localName": "Yatzy",
+      "slug": "yahtzee",
+      "kind": "dice",
+      "why": "Yatzy, the Scandinavian form of Yahtzee, is most popular in the Nordic countries and has an entry in Norway's national encyclopedia.",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Yatzy",
+          "title": "Yatzy",
+          "publisher": "Wikipedia",
+          "supports": "\"Yatzy is most popular in the Nordic countries.\""
+        },
+        {
+          "url": "https://snl.no/yatzy",
+          "title": "yatzy",
+          "publisher": "Store norske leksikon",
+          "supports": "\"Yatzy er et terningspill med fem terninger som ble oppfunnet i Canada i 1956.\" No popularity claim."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Filed as modern under the shared yahtzee slug, matching Sweden and Denmark. The Nordic popularity line is regional, not Norway specific."
+    }
+  ],
+  "openQuestions": "No Norwegian survey ranking individual games and no Norwegian sales chart was found; SSB's surveys cover digital games, not board or card games, and the 2026 Kantar barometer for Asmodee did not include Norway. Only four modern games could be defended. Alias (Tactic) is described by Wikipedia as one of the most popular party games in Finland, but no Norway source was found, so it is left out. Bezzerwizzer, Catan, Pandemic, UNO and Hitster appear only in retail and sponsored lists (Prisjakt, a Dagbladet advertorial), which is not enough. Vri åtter was given its own slug vri-atter rather than macao (see notes). Traditional contenders without enough evidence: kasino, hjerterfri, idiot, spar dame, gris and gnav (named in reference works or informal sources without popularity claims). NRK, Aftenposten, VG and Dagbladet coverage of home games could not be found through search, and neither the chess nor the bridge federation's current member count could be confirmed beyond the figures cited. Ticket to Ride was dropped on review: beyond its Nordic edition existing, its only support was a price-comparison site's list, which is retail evidence."
+}

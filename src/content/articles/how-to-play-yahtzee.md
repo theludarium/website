@@ -115,7 +115,7 @@ Yahtzee is a fine example of luck and choice working together; our piece on [luc
 
 ## Where the world plays it
 
-Yahtzee ranks among the most-played games on The Game Atlas in [Germany](/world/germany/), where it is Kniffel, and the [United States](/world/united-states/). The Atlas also ranks it in [Sweden](/world/sweden/). See how it ranks next to every other game on [The Game Atlas](/world/).
+Yahtzee ranks among the most-played games on The Game Atlas in [Germany](/world/germany/), where it is Kniffel, and the [United States](/world/united-states/). The Atlas also ranks it in [Denmark](/world/denmark/), [Norway](/world/norway/), and [Sweden](/world/sweden/). See how it ranks next to every other game on [The Game Atlas](/world/).
 
 ## Sources
 

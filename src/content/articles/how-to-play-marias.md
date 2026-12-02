@@ -114,7 +114,7 @@ The lone player wins or loses the amount below against **each** opponent. The tw
 
 ## Where the world plays it
 
-Mariáš ranks first among traditional games on our page for [Czechia](/world/czechia/). Pagat calls it the national game, which seems to be by far the most popular in the country, and in 2009 E15 profiled a leader of the national league in auction mariáš who said he played about thirty tournaments a season. Explore more games from around the world on [The Game Atlas](/world/).
+Mariáš ranks first among traditional games on our page for [Czechia](/world/czechia/). Pagat calls it the national game, which seems to be by far the most popular in the country, and in 2009 E15 profiled a leader of the national league in auction mariáš who said he played about thirty tournaments a season. The Atlas also ranks it in [Slovakia](/world/slovakia/). Explore more games from around the world on [The Game Atlas](/world/).
 
 ## Sources
 

@@ -4501,6 +4501,211 @@
       ]
     },
     {
+      "iso2": "DK",
+      "slug": "denmark",
+      "name": "Denmark",
+      "numericId": "208",
+      "focus": [
+        10,
+        56
+      ],
+      "zoom": 6,
+      "summary": "Denmark plays its own versions of the family classics: Matador is the Danish property game, set in Copenhagen and sold since 1936, and Danish Ludo boards carry globes and stars. At the card table, call-ace whist is the everyday form of whist, while bridge has the largest organized following of any card game, with membership that grew to 25,000 by 1994. Denmark also exports games: the quiz game Bezzerwizzer was designed by a Dane in 2006, and the Danish game award Guldbrikken honours the year's best games.",
+      "researchedOn": "2026-12-02",
+      "traditional": [
+        {
+          "rank": 1,
+          "slug": "whist",
+          "name": "Whist (call-ace whist)",
+          "localName": "Whist (esmakker whist)",
+          "why": "Call-ace whist is described as the most popular form of whist in Denmark, where it is simply called whist, and the Danish national encyclopedia names whist among the well-known card games played in countless local variants.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Call-ace_whist",
+              "title": "Call-ace whist",
+              "publisher": "Wikipedia",
+              "supports": "Call-ace whist (Esmakker Whist) is \"the most popular form of Whist in Denmark, where it is often just called \"Whist\".\" Its way of forming partnerships by calling an ace comes from the Danish game Skærvindsel."
+            },
+            {
+              "url": "https://lex.dk/kortspil",
+              "title": "kortspil",
+              "publisher": "Lex, Danmarks Nationalleksikon",
+              "supports": "\"Mange kortspil er egnstypiske, og kendte kortspil som whist og poker spilles i utallige lokale varianter.\""
+            },
+            {
+              "url": "https://www.pagat.com/national/denmark.html",
+              "title": "Card games in Denmark",
+              "publisher": "Pagat (John McLeod, last updated 8 January 2021)",
+              "supports": "Describes Danish Whist (\"played without trumps, and players may bid to win tricks or to avoid tricks\") and Esmakker Whist, \"in which the bidder chooses a partner by calling an ace\". No popularity ranking."
+            },
+            {
+              "url": "https://lex.dk/whist",
+              "title": "whist",
+              "publisher": "Lex, Danmarks Nationalleksikon",
+              "supports": "\"Den mest udbredte variant i dag er nok whist med es-makker\" (the entry does not say this is limited to Denmark)."
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "ludo",
+          "name": "Ludo",
+          "localName": "Ludo",
+          "why": "Ludo is a standard Danish family game with its own Danish board, marked with globes and stars, and Danish reference works treat it as a well-known family game.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Ludo",
+              "title": "Ludo",
+              "publisher": "Wikipedia",
+              "supports": "\"In Denmark and some other countries the board has eight spaces marked with a globe and eight with a star.\" Also notes a six-player variant in Denmark and that \"in Denmark, a 4-player variant called Partners is available.\""
+            },
+            {
+              "url": "https://lex.dk/ludo",
+              "title": "ludo",
+              "publisher": "Lex, Danmarks Nationalleksikon",
+              "supports": "Describes the Danish ludo die, where 2 and 5 are replaced by a star and a globe, and notes that Danish role-players developed a variant called HelteLudo in the 1990s; \"Ludos ophav er i Indien\"."
+            },
+            {
+              "url": "https://da.wikipedia.org/wiki/Ludo",
+              "title": "Ludo",
+              "publisher": "Wikipedia (Danish)",
+              "supports": "Calls ludo a \"Kendt familiespil\" and gives the globe and star rules."
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "slug": "bridge",
+          "name": "Bridge",
+          "localName": "Bridge",
+          "why": "Bridge is Denmark's largest organized card game: Danmarks Bridgeforbund grew from about 4,000 to 25,000 members by 1994, and it still has a social role for many older players.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://lex.dk/bridge",
+              "title": "bridge",
+              "publisher": "Lex, Danmarks Nationalleksikon",
+              "supports": "Danmarks Bridgeforbund was founded in 1939; \"Resultatet blev en medlemsforøgelse fra ca. 4000 til 25.000 i 1994.\" \"Samtidig har bridge en social funktion for mange ældre\"."
+            },
+            {
+              "url": "https://lex.dk/kortspil",
+              "title": "kortspil",
+              "publisher": "Lex, Danmarks Nationalleksikon",
+              "supports": "\"Størst udbredelse har det sent opfundne bridge, som er verdensomspændende organiseret\" (a general statement, not limited to Denmark)."
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "slug": "chess",
+          "name": "Chess",
+          "localName": "Skak",
+          "why": "Chess has been organized in Denmark since the 1800s, and Dansk Skak Union once had more than 10,000 members, though club membership fell in the 2010s as more play moved online.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://lex.dk/skak_i_Danmark",
+              "title": "skak i Danmark",
+              "publisher": "Lex, Danmarks Nationalleksikon",
+              "supports": "\"DSU havde på et tidspunkt mere end 10.000 medlemmer\" but \"kæmper i 2010'erne med medlemsflugt\", partly because \"flere og flere dyrker deres skak på internettet\"; Kjøbenhavns Skakforening, the oldest club, was founded in 1844."
+            }
+          ]
+        }
+      ],
+      "modern": [
+        {
+          "rank": 1,
+          "slug": "matador",
+          "name": "Matador",
+          "localName": "Matador",
+          "why": "Matador, the Danish property trading game set in Copenhagen, has been published since 1936 and stands in for Monopoly in Danish homes; the national encyclopedia calls it a popular board game.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://lex.dk/Matador_-_spil",
+              "title": "Matador (spil)",
+              "publisher": "Lex, Danmarks Nationalleksikon (Svend Novrup, last changed 19 November 2020)",
+              "supports": "\"Matador er et populært brætspil, hvor deltagerne køber grunde, huse og hoteller som i virkelighedens finansverden.\" The American original is Monopoly, set in Atlantic City; the Danish edition takes players around Copenhagen."
+            },
+            {
+              "url": "https://da.wikipedia.org/wiki/Matador_(brætspil)",
+              "title": "Matador (brætspil)",
+              "publisher": "Wikipedia (Danish)",
+              "supports": "\"Matador blev designet i dansk udgave af den danske spilproducent og papirvarefabrik C. Drechsler Papirvarefabrik i 1936.\" Describes it as \"grundlæggende det samme spil\" as Monopoly, both descended from The Landlord's Game, and notes that both are sold in Denmark."
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "yahtzee",
+          "name": "Yatzy (Yahtzee)",
+          "localName": "Yatzy",
+          "why": "Yatzy, the Scandinavian form of Yahtzee, is most popular in the Nordic countries and has its own entry in the Danish national encyclopedia.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Yatzy",
+              "title": "Yatzy",
+              "publisher": "Wikipedia",
+              "supports": "\"Yatzy is most popular in the Nordic countries.\""
+            },
+            {
+              "url": "https://lex.dk/yatzy",
+              "title": "yatzy",
+              "publisher": "Lex, Danmarks Nationalleksikon",
+              "supports": "\"Yatzy er i et vist omfang et dygtighedsspil, da kendskab til sandsynligheder er nødvendigt for at spille optimalt.\" No popularity claim."
+            },
+            {
+              "url": "https://da.wikipedia.org/wiki/Yatzy",
+              "title": "Yatzy",
+              "publisher": "Wikipedia (Danish)",
+              "supports": "\"Yatzy er stadig populært og spilles verden over, som regel blot for sjov.\""
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "slug": "afrikan-tahti",
+          "name": "Afrikas Stjerne (Afrikan tähti)",
+          "localName": "Afrikas Stjerne",
+          "why": "The Finnish diamond hunt game Afrikan tähti, sold in Denmark as Afrikas Stjerne, has sold about half a million copies in Denmark.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Afrikan_tähti",
+              "title": "Afrikan tähti",
+              "publisher": "Wikipedia",
+              "supports": "\"In Finland over two million games have been sold, in Sweden and Norway almost one million and in Denmark half a million.\" In Denmark it is called \"Afrikas Stjerne (Star of Africa)\"; it \"has reached its highest popularity in the Nordic countries\"."
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "slug": "ticket-to-ride",
+          "name": "Ticket to Ride",
+          "localName": "Ticket to Ride",
+          "why": "Ticket to Ride is the modern hobby game with the clearest Danish footprint: the Europe edition is the most widespread version in Denmark, it has won Guldbrikken prizes, and a Nordic edition was first released only in Nordic languages.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://lex.dk/Ticket_to_Ride",
+              "title": "Ticket to Ride",
+              "publisher": "Lex, Danmarks Nationalleksikon",
+              "supports": "\"Europa-varianten er i Danmark den mest udbredte og fik i 2026 en opdateret udgave.\" \"I 2011 vandt Ticket to Ride Guldbrikkens digitale spilpris\"; First Journey won the Guldbrikken children's prize in 2017; a Nordic edition, Northern Lights, followed in 2022."
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Ticket_to_Ride_(board_game)",
+              "title": "Ticket to Ride (board game)",
+              "publisher": "Wikipedia",
+              "supports": "The Nordic Countries version \"was initially released in only the Swedish, Norwegian, Danish and Finnish languages in 2007.\""
+            }
+          ]
+        }
+      ]
+    },
+    {
       "iso2": "DO",
       "slug": "dominican-republic",
       "name": "Dominican Republic",
@@ -5740,6 +5945,279 @@
         }
       ],
       "modern": []
+    },
+    {
+      "iso2": "FI",
+      "slug": "finland",
+      "name": "Finland",
+      "numericId": "246",
+      "focus": [
+        26,
+        64
+      ],
+      "zoom": 3.4,
+      "summary": "Finns play a lot of games around the table: in Tampere University's Pelaajabarometri 2024, 81% said they play board and party games at least sometimes and 78% play card games. Finland has its own classics. Afrikan tähti, a 1951 diamond hunt across Africa, has stayed among the best-selling board games for over 60 years, and Kimble, the Finnish pop-o-matic race game, and Alias, a Finnish word game, sit in many homes. At the card table Finns play kasino, ristiseiska, paskahousu and Musta-Maija, while chess is the classic board game that about one Finn in ten played in a year.",
+      "researchedOn": "2026-12-02",
+      "traditional": [
+        {
+          "rank": 1,
+          "slug": "chess",
+          "name": "Chess",
+          "localName": "Shakki",
+          "why": "Chess is the only traditional tabletop game Statistics Finland measures by name: 11% of Finns over 10 had played it in the past year in 2017, and the Finnish Chess Federation counted 2556 active players in 2025.",
+          "confidence": "high",
+          "evidence": [
+            {
+              "url": "https://stat.fi/tietotrendit/artikkelit/2019/ristisanoja-molkkya-raiskintaa-digi-hallitsee-mutta-yha-pelataan-perinteisestikin",
+              "title": "Ristisanoja, mölkkyä, räiskintää: digi hallitsee mutta yhä pelataan perinteisestikin",
+              "publisher": "Tilastokeskus (Statistics Finland), Tieto & trendit, Kaisa Saarenmaa (17 September 2019), from the vapaa-aikatutkimus 2017 leisure survey",
+              "supports": "Table 2: chess played during the past year by 17% of Finns over 10 in 1981, 13% in 1991, 13% in 2002 and 11% in 2017 (15% of men, 7% of women in 2017). \"Vuonna 1981 lähes joka viides suomalainen oli pelannut vuoden aikana shakkia, mutta 2010-luvulla enää runsas kymmenesosa.\""
+            },
+            {
+              "url": "https://www.shakkiliitto.fi/wp-content/uploads/2026/05/SSL_Toimintakertomus_2025.pdf",
+              "title": "Toimintakertomus 2025",
+              "publisher": "Suomen Shakkiliitto (Finnish Chess Federation)",
+              "supports": "\"Aktiivisia pelaajia oli 2556, mikä kertoo shakkitoiminnan vahvasta asemasta ja kilpailutoiminnan hyvästä vetovoimasta.\" The report says the number of active players grew and rated games rose clearly from the previous year."
+            },
+            {
+              "url": "https://yle.fi/a/3-6002277",
+              "title": "Pelataanko teillä lautapelejä?",
+              "publisher": "Yle (3 December 2009)",
+              "supports": "Opens its list of the board games Finns have played for decades with chess: \"Shakki, Monopoli, Afrikan Tähti, Alias, Heitä sikaa, Trivial Pursuit, Kimble...\""
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "kasino",
+          "name": "Kasino (Casino)",
+          "localName": "Kasino",
+          "why": "Kasino, the Nordic form of the fishing game Casino, has been popular in Finland for decades and has its own Finnish rules and a much played reverse form.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://fi.wikipedia.org/wiki/Kasino_(korttipeli)",
+              "title": "Kasino (korttipeli)",
+              "publisher": "Wikipedia (Finnish)",
+              "supports": "\"Suomessa kasino on ollut suosittu jo vuosikymmeniä.\" Also: \"Suomalaisessa kasinossa kuvakorteilla on yleensä numeroarvot\", and the variant laistokasino, where players avoid taking points."
+            },
+            {
+              "url": "https://www.pagat.com/national/finland.html",
+              "title": "Card games in Finland",
+              "publisher": "Pagat (John McLeod, last updated 6 July 2026)",
+              "supports": "\"Finland has its local version of Kasino\", in which kings, queens and jacks capture by their printed numbers; the reverse form, where players try to avoid capturing cards, is described as especially popular."
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "slug": "sevens",
+          "name": "Sevens (Fan Tan)",
+          "localName": "Ristiseiska",
+          "why": "Ristiseiska, the Finnish form of Sevens that always starts with the seven of clubs, is described as one of Finland's most popular card games.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://fi.wikipedia.org/wiki/Ristiseiska",
+              "title": "Ristiseiska",
+              "publisher": "Wikipedia (Finnish)",
+              "supports": "\"Ristiseiska kuuluu Suomen suosituimpiin korttipeleihin.\" Other names: \"seiska, kiusa, pihistys ja fan-tan\"."
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Sevens_(card_game)",
+              "title": "Domino (card game), also known as Sevens or Fan Tan",
+              "publisher": "Wikipedia",
+              "supports": "\"In the Finnish variant known as Ristiseiska ('the seven of clubs'), the first card to be played must be the seven of clubs.\""
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "slug": "paskahousu",
+          "name": "Paskahousu",
+          "localName": "Paskahousu",
+          "why": "Paskahousu, a Finnish shedding game where the last player holding cards takes the rude name, is a classic that national media list among Finland's popular card games.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://www.mtvuutiset.fi/artikkeli/paskahousu-musta-maija-lapsy-ja-seiska-nama-korttipelit-pelastavat-sadepaivan/5235780",
+              "title": "Paskahousu, Musta-Maija, Läpsy ja Seiska: nämä korttipelit pelastavat sadepäivän!",
+              "publisher": "MTV Uutiset, Outi Karilahti (25 July 2015)",
+              "supports": "Gives the rules of \"viiden suositun korttipelin\" (five popular card games), led by paskahousu: \"Klassikkopelin häviäjä ristitään paskahousuksi.\" Its bluffing form valepaska is also covered."
+            },
+            {
+              "url": "https://www.pagat.com/national/finland.html",
+              "title": "Card games in Finland",
+              "publisher": "Pagat (John McLeod, last updated 6 July 2026)",
+              "supports": "Lists Paskahousu among Finnish card games, \"which is related to the international game Shithead\", with a bluffing variant, Valepaska."
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "slug": "musta-maija",
+          "name": "Musta-Maija (Black Maria)",
+          "localName": "Musta-Maija (Mustamaija)",
+          "why": "Musta-Maija, a Finnish beating game where nobody wants to be left holding the queen of spades, is one of the five popular card games MTV Uutiset chose to teach.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://www.mtvuutiset.fi/artikkeli/paskahousu-musta-maija-lapsy-ja-seiska-nama-korttipelit-pelastavat-sadepaivan/5235780",
+              "title": "Paskahousu, Musta-Maija, Läpsy ja Seiska: nämä korttipelit pelastavat sadepäivän!",
+              "publisher": "MTV Uutiset, Outi Karilahti (25 July 2015)",
+              "supports": "Musta-Maija is one of \"viiden suositun korttipelin\": players beat the led card with a higher card of the same suit or a trump, and the loser is left holding cards, worst of all the queen of spades (patarouva)."
+            },
+            {
+              "url": "https://www.pagat.com/national/finland.html",
+              "title": "Card games in Finland",
+              "publisher": "Pagat (John McLeod, last updated 6 July 2026)",
+              "supports": "Names Mustamaija first among \"several interesting beating games\" played in Finland, with Kitumaija, Turakki, Moska and Turamoska."
+            }
+          ]
+        }
+      ],
+      "modern": [
+        {
+          "rank": 1,
+          "slug": "afrikan-tahti",
+          "name": "Afrikan tähti (Star of Africa)",
+          "localName": "Afrikan tähti",
+          "why": "Afrikan tähti, designed by Kari Mannerla and published in 1951, has stayed among Finland's best-selling board games for more than 60 years and has sold over four million copies worldwide.",
+          "confidence": "high",
+          "evidence": [
+            {
+              "url": "https://fi.wikipedia.org/wiki/Afrikan_tähti",
+              "title": "Afrikan tähti",
+              "publisher": "Wikipedia (Finnish)",
+              "supports": "\"Afrikan tähti on pysynyt myydyimpien lautapelien joukossa Suomessa jo yli 60 vuotta.\" A Finnish board game by Kari Mannerla, first published in 1951 by Tilgmann, now by Martinex; \"Vuoteen 2013 mennessä sitä oli kansainvälisesti myyty yhteensä neljä miljoonaa kappaletta.\""
+            },
+            {
+              "url": "https://yle.fi/a/20-164256",
+              "title": "Puoli seiskan klassikko: Afrikan Tähti",
+              "publisher": "Yle (3 March 2016)",
+              "supports": "Of Mannerla's games, \"Afrikan tähti on ollut kuitenkin ylivoimaisesti suosituin\"; \"reilun 60 vuoden aikana pelejä on myyty yli neljä miljoonaa kappaletta\"; it has been \"suomalaisten kestosuosikki\" for over 60 years."
+            },
+            {
+              "url": "https://yle.fi/a/3-9985713",
+              "title": "Minkälainen lautapeli kestää aikaa?",
+              "publisher": "Yle (20 December 2017)",
+              "supports": "Mauri Sahlberg, chairman of the Suomen lautapeliseura (Finnish Board Game Society): \"suomalaisten ikisuosikkeja lautapeleissä ovat Kimble ja Afrikan tähti.\""
+            },
+            {
+              "url": "https://www.prisma.fi/fi/prisma/peliko-afrikan-tahti-lautapeli",
+              "title": "Peliko Afrikan Tähti lautapeli",
+              "publisher": "Prisma (retailer product page, likely publisher copy)",
+              "supports": "\"Peliä on myyty lähes 4 miljoonaa kappaletta, joista puolet Suomessa.\" Supporting only: product copy, not an audit."
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "kimble",
+          "name": "Kimble (Trouble)",
+          "localName": "Kimble",
+          "why": "Kimble, the Finnish licensed version of Trouble with its pop-o-matic dice dome, has been made in Finland since 1967 and is named with Afrikan tähti as Finns' all-time favourite board game.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://yle.fi/a/3-9985713",
+              "title": "Minkälainen lautapeli kestää aikaa?",
+              "publisher": "Yle (20 December 2017)",
+              "supports": "Mauri Sahlberg, chairman of the Finnish Board Game Society: \"suomalaisten ikisuosikkeja lautapeleissä ovat Kimble ja Afrikan tähti.\""
+            },
+            {
+              "url": "https://fi.wikipedia.org/wiki/Kimble",
+              "title": "Kimble",
+              "publisher": "Wikipedia (Finnish)",
+              "supports": "Aarne Heljakka of Pori licensed the American game Trouble in 1967 and founded Nelostuote (now Tactic) to make it; \"Kimblen (ja Troublen) erikoisuus on pelilaudan keskellä sijaitseva Pop-o-Matic-muovikupu\"; \"Kimblellä on klassikkopelin maine Suomessa.\" A Finnish championship was held for its 40th anniversary in 2007."
+            },
+            {
+              "url": "https://yle.fi/a/3-6384988",
+              "title": "Lautapelit pitävät pintansa",
+              "publisher": "Yle (21 November 2012)",
+              "supports": "Names \"se Kimble, Afrikan tähti tai Monopoly\" as the classics found in Finnish living rooms."
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "slug": "monopoly",
+          "name": "Monopoly",
+          "localName": "Monopoli",
+          "why": "Monopoly is one of the three classics Yle names in Finnish homes, and Yle reports that Finns keep buying it year after year.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://yle.fi/a/3-11711822",
+              "title": "Lautapelien suosio pitää pintansa pelikonsolien rinnalla",
+              "publisher": "Yle, Emilia Korpela (25 December 2020)",
+              "supports": "\"Lisäksi suomalaiset ostavat vuodesta toiseen Monopolyja, Scrabbleja ja Menolippuja.\" Photo caption: \"Monopoly käy kaupaksi yhä edelleen.\""
+            },
+            {
+              "url": "https://yle.fi/a/3-6384988",
+              "title": "Lautapelit pitävät pintansa",
+              "publisher": "Yle (21 November 2012)",
+              "supports": "Names \"se Kimble, Afrikan tähti tai Monopoly\" as the classics in Finnish living rooms."
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_licensed_and_localized_editions_of_Monopoly:_Europe",
+              "title": "List of licensed and localized editions of Monopoly: Europe",
+              "publisher": "Wikipedia",
+              "supports": "Lists a Finland (Helsinki) Edition, \"Playing in the streets of Helsinki\", with the start square \"Lähtö\" paying \"4000 mk (or €200 in the euro version)\"."
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "slug": "alias",
+          "name": "Alias",
+          "localName": "Alias",
+          "why": "Alias, a word explaining party game designed in Finland by Mikko Koivusalo in 1989 and published by Tactic, is a household game Yle calls a family heirloom.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://fi.wikipedia.org/wiki/Alias_(lautapeli)",
+              "title": "Alias (lautapeli)",
+              "publisher": "Wikipedia (Finnish)",
+              "supports": "\"Alkuperäisen Aliaksen kehitti Mikko Koivusalo vuonna 1989\"; published by Tactic Games from the start; \"Alias on Pohjois-Euroopan myydyin pelikonsepti, ja sitä on myyty maailmanlaajuisesti yli kuusi miljoonaa kappaletta.\""
+            },
+            {
+              "url": "https://yle.fi/a/3-11711822",
+              "title": "Lautapelien suosio pitää pintansa pelikonsolien rinnalla",
+              "publisher": "Yle, Emilia Korpela (25 December 2020)",
+              "supports": "Christmas is a time to try new games \"tai kaivamaan perintö-Aliaksen kaapista\" (or dig the heirloom Alias out of the cupboard)."
+            },
+            {
+              "url": "https://yle.fi/a/3-6002277",
+              "title": "Pelataanko teillä lautapelejä?",
+              "publisher": "Yle (3 December 2009)",
+              "supports": "Lists Alias among the board games Finns have played for decades: \"Shakki, Monopoli, Afrikan Tähti, Alias, Heitä sikaa, Trivial Pursuit, Kimble...\""
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "slug": "ticket-to-ride",
+          "name": "Ticket to Ride",
+          "localName": "Menolippu",
+          "why": "Menolippu is the hobby game Yle names twice as a steady seller in Finland, and its Nordic map edition was first released only in the Nordic languages, Finnish included.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://yle.fi/a/3-11711822",
+              "title": "Lautapelien suosio pitää pintansa pelikonsolien rinnalla",
+              "publisher": "Yle, Emilia Korpela (25 December 2020)",
+              "supports": "\"Lisäksi suomalaiset ostavat vuodesta toiseen Monopolyja, Scrabbleja ja Menolippuja.\" A Lahti game shop manager, Pekka Hakoma of Puolenkuun Pelit, also says \"vuodesta toiseen kaupaksi menee kolmea lautapeliä: Catania, Carcassonea ja Menolippua\"."
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Ticket_to_Ride_(board_game)",
+              "title": "Ticket to Ride (board game)",
+              "publisher": "Wikipedia",
+              "supports": "The Nordic Countries version \"was initially released in only the Swedish, Norwegian, Danish and Finnish languages in 2007.\""
+            }
+          ]
+        }
+      ]
     },
     {
       "iso2": "FR",
@@ -10954,6 +11432,72 @@
       ]
     },
     {
+      "iso2": "NI",
+      "slug": "nicaragua",
+      "name": "Nicaragua",
+      "numericId": "558",
+      "focus": [
+        -85,
+        12.8
+      ],
+      "zoom": 6,
+      "summary": "Chess is the best documented table game in Nicaragua: a national championship has run since 1956, the Ministry of Education publishes a guide for teaching it in primary schools, and Nicaragua hosted the Central American school games' chess events in 2025. The country's own card game is desmoche, a rummy game with the French deck that probably began in Nicaragua in the first half of the 20th century and is played among friends and at wakes. Sources on everyday play, dominoes, and modern games were too thin to name more.",
+      "researchedOn": "2026-12-02",
+      "traditional": [
+        {
+          "rank": 1,
+          "slug": "chess",
+          "name": "Chess",
+          "localName": "Ajedrez",
+          "why": "Chess has a national federation with a championship dating to 1956, a Ministry of Education teaching guide for primary schools, and a place in the regional school games that Nicaragua hosted in 2025.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.mined.gob.ni/biblioteca/wp-content/uploads/2026/04/Documento-de-apoyo-Ajedrez-Primaria-2025.pdf",
+              "title": "Guía Metodológica para el Aprendizaje del Ajedrez (Documento de apoyo Ajedrez Primaria 2025)",
+              "publisher": "Ministerio de Educación de Nicaragua (MINED), Dirección General de Educación Primaria",
+              "supports": "Edición 2026: the ministry offers teachers this guide to 'promover y fortalecer la enseñanza de esta disciplina en las niñas y los niños de educación primaria', with lessons tied to mathematics, language, and social studies; its history section says 'el ajedrez nicaragüense ha experimentado un notable crecimiento' and names a women's team at the 2012 Olympiad and the country's titled players."
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Nicaraguan_Chess_Championship",
+              "title": "Nicaraguan Chess Championship",
+              "publisher": "Wikipedia",
+              "supports": "The championship 'is currently organized by Fenanic' (Federación Nacional de Ajedrez de Nicaragua); the first was 'held as a match in 1956'. The latest champion in the table is René Lacayo (2020)."
+            },
+            {
+              "url": "https://www.laestrella.com.pa/deportes/codicader-panama-obtiene-oro-en-ajedrez-FD16046344",
+              "title": "Codicader: Panamá obtiene oro en ajedrez",
+              "publisher": "La Estrella de Panamá",
+              "supports": "16 September 2025: chess at the Codicader Central American school games was played 'en el Codicader de Nicaragua'; in the girls' primary team event Panama was third, 'superado solo por Guatemala y Nicaragua'."
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "desmoche",
+          "name": "Desmoche (Nicaraguan rummy)",
+          "localName": "Desmoche",
+          "why": "Desmoche is a rummy card game that probably began in Nicaragua and is described as popular there, played among friends and at wakes.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Desmoche",
+              "title": "Desmoche",
+              "publisher": "Wikipedia",
+              "supports": "'Desmoche (played in Nicaragua as conquién, with slight variations) is a popular rummy card game'; 'It was probably devised in Nicaragua in the first half of the 20th century.' Its one cited reference is Roger N. Lancaster, 'Life is Hard: Machismo, Danger, and the Intimacy of Power in Nicaragua' (University of California Press, 2004), p. 193."
+            },
+            {
+              "url": "https://www.youtube.com/watch?v=KCxB9io-62k",
+              "title": "Juego de cartas ( Desmoche ) - JR INN",
+              "publisher": "YouTube (JR INN)",
+              "supports": "Found in search results, not opened: the description, as shown there, says 'El desmoche es un juego de cartas que nos encanta a los Nicaragüenses' and that it is played at wakes, among friends, and when bored."
+            }
+          ]
+        }
+      ],
+      "modern": []
+    },
+    {
       "iso2": "NL",
       "slug": "netherlands",
       "name": "Netherlands",
@@ -11197,6 +11741,217 @@
               "title": "Xbox? Nee, bordspellen zijn booming",
               "publisher": "NOS (29 May 2015)",
               "supports": "999 Games director Michael Bruinsma names Kolonisten van Catan and 30 Seconds as examples of modern games that sell well."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "iso2": "NO",
+      "slug": "norway",
+      "name": "Norway",
+      "numericId": "578",
+      "focus": [
+        12,
+        64
+      ],
+      "zoom": 2.8,
+      "summary": "Chess is Norway's headline game: Magnus Carlsen's rise brought world championship matches to NRK, about 700,000 viewers tuned in to the first broadcasts in 2013, and club membership and children's chess grew strongly. Bridge has an even larger organized following, with close to 9,000 federation members in 380 clubs around 2013. At home, Ludo, Monopol and Den forsvunne diamanten were long the board games that topped the sales lists, while Amerikaner and Vri åtter are the card games Norwegians learn at the cabin and as children.",
+      "researchedOn": "2026-12-02",
+      "traditional": [
+        {
+          "rank": 1,
+          "slug": "chess",
+          "name": "Chess",
+          "localName": "Sjakk",
+          "why": "Magnus Carlsen made chess a national TV event: NRK broadcast his world championship matches in full, about 700,000 viewers watched the first broadcasts, and club membership and children's chess grew strongly as a result.",
+          "confidence": "high",
+          "evidence": [
+            {
+              "url": "https://snl.no/sjakk",
+              "title": "sjakk",
+              "publisher": "Store norske leksikon",
+              "supports": "\"Med Carlsens fremgang fikk barnesjakken i Norge et tydelig oppsving\"; his world championship matches in 2013, 2014 and 2016 were broadcast in full on TV, including NRK; \"I Norge har sjakk på flere TV-kanaler rekruttert mange voksne, også mange kvinner.\" \"Medlemstallene i sjakklubbene økte også kraftig.\""
+            },
+            {
+              "url": "https://www.newsinenglish.no/?p=69928",
+              "title": "Ratings high for 'slow chess TV'",
+              "publisher": "News in English (12 November 2013)",
+              "supports": "\"Fully 700,000 viewers tuned in when NRK started up its live broadcasts during the weekend\", per Kampanje; about 194,000 watched on Sunday, a 42 percent market share."
+            },
+            {
+              "url": "https://no.wikipedia.org/wiki/Norges_Sjakkforbund",
+              "title": "Norges Sjakkforbund",
+              "publisher": "Wikipedia (Norwegian)",
+              "supports": "The federation has \"rundt 4 600 medlemmer (2023)\"; \"Forbundet bestod i 2022 av 125 klubber i 14 kretser.\""
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "ludo",
+          "name": "Ludo",
+          "localName": "Ludo",
+          "why": "Ludo came to Norway soon after it was patented in 1896 and was long one of the board games at the top of Norwegian sales lists.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.tek.no/samletest/i/Xjgxpg/dette-er-maa-ha-brettspillene-alle-boer-proeve",
+              "title": "Dette er «må ha»-brettspillene alle bør prøve",
+              "publisher": "Tek.no (Jeremy Hamill Keays, 24 July 2024)",
+              "supports": "\"Det er ikke lenger «Jakten På Den Forsvunne Diamant», «Ludo» eller «Monopol» som topper salgslistene\", naming Ludo as one of the games that used to top the sales lists."
+            },
+            {
+              "url": "https://snl.no/ludo",
+              "title": "ludo",
+              "publisher": "Store norske leksikon",
+              "supports": "\"Ludo oppstod i Storbritannia i 1896 og kom til Norge rett etter\"; pachisi is \"nesten identisk med moderne ludo\"."
+            },
+            {
+              "url": "https://no.wikipedia.org/wiki/Ludo",
+              "title": "Ludo",
+              "publisher": "Wikipedia (Norwegian)",
+              "supports": "\"I 2008 og 2009 ble det arrangert uoffisielt NM i ludo på Kvernhuset1913, Kvernaland i Rogaland.\" Describes a local rule set named after Røros."
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "slug": "bridge",
+          "name": "Bridge",
+          "localName": "Bridge",
+          "why": "Norsk Bridgeforbund had 9,203 registered members in 380 clubs as of 2013, about twice the chess federation's membership.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Norwegian_Bridge_Federation",
+              "title": "Norwegian Bridge Federation",
+              "publisher": "Wikipedia",
+              "supports": "\"As of 2013 it has 9,203 registered members\" (World Bridge Federation data); the federation has \"380 member clubs, divided into 25 circuits\"; founded in 1932."
+            },
+            {
+              "url": "https://snl.no/kortspill",
+              "title": "kortspill",
+              "publisher": "Store norske leksikon",
+              "supports": "\"Noen av de mest utbredte kortspillene i verden er poker og bridge.\" (General, not limited to Norway.)"
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "slug": "amerikaner",
+          "name": "Amerikaner",
+          "localName": "Amerikaner",
+          "why": "Amerikaner is a Norwegian partnership trick game, a cabin and holiday staple that Norwegian magazines call a popular card game.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://www.klikk.no/bolig/hytte/slik-spiller-du-amerikaner-2280025",
+              "title": "Slik spiller du Amerikaner",
+              "publisher": "Klikk.no (12 July 2014)",
+              "supports": "\"Amerikaner er et populært kortspill, men kan du egentlig reglene?\" Published in the magazine's cabin section."
+            },
+            {
+              "url": "https://www.pagat.com/boston/amerikaner.html",
+              "title": "Amerikaner",
+              "publisher": "Pagat (John McLeod, last updated 15 November 2017)",
+              "supports": "Describes Amerikaner as a Norwegian game that \"is not exactly equivalent to any American card game\"; the Icelandic game Kani \"is essentially the same game as Amerikaner\"."
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "slug": "vri-atter",
+          "name": "Vri åtter (Crazy Eights)",
+          "localName": "Vri åtter (Olsen)",
+          "why": "Vri åtter, the Norwegian Crazy Eights, also called Olsen, is listed by the national encyclopedia among the common children's card games played with an ordinary deck.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://snl.no/kortspill",
+              "title": "kortspill",
+              "publisher": "Store norske leksikon",
+              "supports": "Names children's games played with a standard deck, \"for eksempel svarteper, vri åtter, svelte reven, kasino, gris og spardame\"."
+            },
+            {
+              "url": "https://www.klikk.no/bolig/hytte/hvem-blir-olsen-2312522",
+              "title": "Hvem blir Olsen?",
+              "publisher": "Klikk.no (19 July 2014, updated 29 April 2017)",
+              "supports": "\"Du spilte det helt sikkert som barn, men husker du reglene for Vri Åtter?\" and \"Vri Åtter er også kjent under andre navn, kanskje mest kjent som \"Olsen\".\""
+            },
+            {
+              "url": "https://no.wikipedia.org/wiki/Vri_åtter",
+              "title": "Vri åtter",
+              "publisher": "Wikipedia (Norwegian)",
+              "supports": "Opens: \"Vri-åtter, også kalt Olsen\", a game for two to six players with an ordinary deck. Eights change the suit; two cards of the same value may be played together."
+            }
+          ]
+        }
+      ],
+      "modern": [
+        {
+          "rank": 1,
+          "slug": "monopoly",
+          "name": "Monopoly",
+          "localName": "Monopol",
+          "why": "Monopol has been published in Norway with Oslo streets since 1937 and was long one of the board games that topped Norwegian sales lists.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://www.tek.no/samletest/i/Xjgxpg/dette-er-maa-ha-brettspillene-alle-boer-proeve",
+              "title": "Dette er «må ha»-brettspillene alle bør prøve",
+              "publisher": "Tek.no (Jeremy Hamill Keays, 24 July 2024)",
+              "supports": "\"Det er ikke lenger «Jakten På Den Forsvunne Diamant», «Ludo» eller «Monopol» som topper salgslistene\", naming Monopol as one of the games that used to top the sales lists."
+            },
+            {
+              "url": "https://lokalhistoriewiki.no/wiki/Monopol_(spill)",
+              "title": "Monopol (spill)",
+              "publisher": "Lokalhistoriewiki",
+              "supports": "Search result text: \"Den første norske utgaven av Monopol ble lansert av Damm i 1937, og da valgte man gater i Oslo\". The page itself timed out when opened, so this rests on the search result."
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "afrikan-tahti",
+          "name": "Den forsvunne diamanten (Afrikan tähti)",
+          "localName": "Den forsvunne diamanten (Jakten på den forsvunne diamant)",
+          "why": "The Finnish diamond hunt game Afrikan tähti had its first international edition in Norway in 1956, has sold almost a million copies in Sweden and Norway together, and was long a top seller there.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Afrikan_tähti",
+              "title": "Afrikan tähti",
+              "publisher": "Wikipedia",
+              "supports": "\"The first international version was published in Norway in 1956.\" \"In Finland over two million games have been sold, in Sweden and Norway almost one million and in Denmark half a million.\" In Norway it is called \"Den Forsvunne Diamanten\"."
+            },
+            {
+              "url": "https://www.tek.no/samletest/i/Xjgxpg/dette-er-maa-ha-brettspillene-alle-boer-proeve",
+              "title": "Dette er «må ha»-brettspillene alle bør prøve",
+              "publisher": "Tek.no (Jeremy Hamill Keays, 24 July 2024)",
+              "supports": "Names \"Jakten På Den Forsvunne Diamant\" first among the games that used to top the sales lists."
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "slug": "yahtzee",
+          "name": "Yatzy (Yahtzee)",
+          "localName": "Yatzy",
+          "why": "Yatzy, the Scandinavian form of Yahtzee, is most popular in the Nordic countries and has an entry in Norway's national encyclopedia.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Yatzy",
+              "title": "Yatzy",
+              "publisher": "Wikipedia",
+              "supports": "\"Yatzy is most popular in the Nordic countries.\""
+            },
+            {
+              "url": "https://snl.no/yatzy",
+              "title": "yatzy",
+              "publisher": "Store norske leksikon",
+              "supports": "\"Yatzy er et terningspill med fem terninger som ble oppfunnet i Canada i 1956.\" No popularity claim."
             }
           ]
         }
@@ -14456,6 +15211,284 @@
       ]
     },
     {
+      "iso2": "SK",
+      "slug": "slovakia",
+      "name": "Slovakia",
+      "numericId": "703",
+      "focus": [
+        19.5,
+        48.7
+      ],
+      "zoom": 7,
+      "summary": "Slovakia shares much of its game culture with Czechia: mariáš is the classic card game on both sides of the border, and Dostihy a sázky, the Czechoslovak horse racing take on Monopoly from the 1980s, is the most successful board game in the Czech and Slovak market. Slovak public radio lists Človeče, nehnevaj sa, Monopoly, Dostihy, Čierny Peter, UNO and Catan among the cult games generations have sat down to play, and chess has close to 5,000 registered players. No Slovak survey or sales ranking of individual games was found, so most picks below are low confidence.",
+      "researchedOn": "2026-12-02",
+      "traditional": [
+        {
+          "rank": 1,
+          "slug": "chess",
+          "name": "Chess",
+          "localName": "Šach",
+          "why": "Chess has the only measured organized base of any Slovak tabletop game, with almost 5,000 registered players according to the Slovak Chess Federation's president and growth among children through school chess.",
+          "confidence": "high",
+          "evidence": [
+            {
+              "url": "https://www.teraz.sk/magazin/pred-100-rokmi-vznikla-medzinarodna-s/809906-clanok.html",
+              "title": "Pred 100 rokmi vznikla Medzinárodná šachová federácia",
+              "publisher": "TASR via Teraz.sk (20 July 2024)",
+              "supports": "\"Na Slovensku je podľa prezidenta SŠZ Milana Romana registrovaných takmer 5000 šachistov\", and \"vďaka projektu Šach na školách počet členskej základne rastie aj medzi deťmi.\""
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Chess_in_Slovakia",
+              "title": "Chess in Slovakia",
+              "publisher": "Wikipedia",
+              "supports": "\"There are over 8,800 registered FIDE players in Slovakia.\""
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "marias",
+          "name": "Mariáš",
+          "localName": "Mariáš",
+          "why": "Mariáš, the 32-card trick and marriage game, is described as the most popular card game in Slovakia as well as Czechia, and Slovakia has its own association of mariáš clubs.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://www.pagat.com/marriage/marias.html",
+              "title": "Mariáš",
+              "publisher": "Pagat (John McLeod, last updated 23 November 2026)",
+              "supports": "\"Mariáš is the most popular card game in the Czech Republic and in Slovakia.\" Notes that in Moravia and Slovakia it is often played with double-headed William Tell pattern cards."
+            },
+            {
+              "url": "https://sk.wikipedia.org/wiki/Mariáš",
+              "title": "Mariáš",
+              "publisher": "Wikipedia (Slovak)",
+              "supports": "\"V mariáši sa hrávajú aj turnaje.\" Dealing runs anticlockwise in \"Morave a Slovensku\". External links list the Slovenský zväz mariášových klubov, the Košický klub priateľov mariášu and the Bratislavský mariášový klub."
+            },
+            {
+              "url": "https://www.pagat.com/national/slovakia.html",
+              "title": "Card games in Slovakia",
+              "publisher": "Pagat (John McLeod, last updated 15 February 2018)",
+              "supports": "Lists Mariáš first among \"Games played include\" in Slovakia, followed by Sedma, Lórum, Durak, Filo, Preference and Šnaps."
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "slug": "ludo",
+          "name": "Ludo",
+          "localName": "Človeče, nehnevaj sa",
+          "why": "Človeče, nehnevaj sa, the Slovak name for Mensch ärgere Dich nicht, heads Slovak public radio's list of cult board and card games that generations have played.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://slovensko.stvr.sk/rubriky/aktualne-rubriky/311388/hracky-made-in-slovakia",
+              "title": "Hračky made in Slovakia",
+              "publisher": "Rádio Slovensko (STVR), Petra Strižková (16 December 2022)",
+              "supports": "\"Človeče nehnevaj sa, Monopoly, Dostihy, Čierny Peter, pexeso, Uno, Beng, Osadníci\" are called \"kultové kartové a stolové hry, ku ktorým si za stôl sadajú už dlhé generácie\"."
+            },
+            {
+              "url": "https://www.noviny.sk/zaujimavosti/110964-nevidiaci-a-zabava-zahraju-si-bez-problemov-aj-sach",
+              "title": "Šach či človeče pre nevidiacich, hrajú sa takto...",
+              "publisher": "Noviny.sk (TV Markíza, 5 January 2013)",
+              "supports": "Adapted games for blind players: \"Na výber je okrem šachu aj Človeče nehnevaj sa\", the two games singled out in the headline."
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "slug": "rummy",
+          "name": "Rummy",
+          "localName": "Žolíky",
+          "why": "Žolíky, a two-deck rummy game with jokers, is described as widespread among middle-aged and older people in Slovakia as well as Czechia.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://cs.wikipedia.org/wiki/Žolíky",
+              "title": "Žolíky",
+              "publisher": "Wikipedia (Czech)",
+              "supports": "\"Žolíky je název karetní hry, rozšířené mezi střední a starší generací i v Česku a na Slovensku.\" Played with two 52-card French packs plus 4 jokers, 108 cards, \"velmi podobná hře Rummy\"."
+            }
+          ]
+        }
+      ],
+      "modern": [
+        {
+          "rank": 1,
+          "slug": "dostihy-a-sazky",
+          "name": "Dostihy a sázky",
+          "localName": "Dostihy a sázky (Dostihy)",
+          "why": "Dostihy a sázky, a horse racing and betting game modelled on Monopoly in 1980s Czechoslovakia, is the most successful board game ever on the Czech and Slovak market, at about two million copies.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.newstream.cz/enjoy/co-cech-to-deskovkar-deskovym-hram-se-na-trhu-dari",
+              "title": "Co Čech, to \"deskovkář\". Deskovým hrám se na trhu daří",
+              "publisher": "Newstream, ČTK report (5 March 2023)",
+              "supports": "\"Historicky nejúspěšnějším titulem jsou na tuzemském a slovenském trhu Dostihy a sázky\"; \"prodalo se ho již dva miliony kopií\" (Michal Požárek, Planeta Her)."
+            },
+            {
+              "url": "https://www.seznamzpravy.cz/clanek/magazin-zivotni-styl-nejslavnejsi-deskove-hry-262434",
+              "title": "Jsi na řadě! Znáte všech 10 nejslavnějších deskových her?",
+              "publisher": "Seznam Zprávy, Veronika Valtonen (1 November 2024)",
+              "supports": "\"Nekorunovaným králem českých a slovenských deskových her jsou Dostihy a sázky\"; \"Vznikly jako obdoba Monopolů, prodaly se jich už asi dva miliony kopií.\""
+            },
+            {
+              "url": "https://slovensko.stvr.sk/rubriky/aktualne-rubriky/311388/hracky-made-in-slovakia",
+              "title": "Hračky made in Slovakia",
+              "publisher": "Rádio Slovensko (STVR), Petra Strižková (16 December 2022)",
+              "supports": "Names \"Dostihy\" among the cult card and board games Slovak generations have sat down to play."
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "monopoly",
+          "name": "Monopoly",
+          "localName": "Monopoly",
+          "why": "Monopoly is on Slovak public radio's list of cult games and is sold in Slovakia-themed editions.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://slovensko.stvr.sk/rubriky/aktualne-rubriky/311388/hracky-made-in-slovakia",
+              "title": "Hračky made in Slovakia",
+              "publisher": "Rádio Slovensko (STVR), Petra Strižková (16 December 2022)",
+              "supports": "Names \"Monopoly\" second, after Človeče nehnevaj sa, among the cult card and board games generations have played."
+            },
+            {
+              "url": "https://www.heureka.sk/znacky/monopoly/",
+              "title": "Monopoly (brand listing)",
+              "publisher": "Heureka.sk (price comparison site)",
+              "supports": "Lists Slovak-market editions including Monopoly Mega Slovensko and Monopoly Slovensko je prekrásne. Supporting only."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "iso2": "SV",
+      "slug": "el-salvador",
+      "name": "El Salvador",
+      "numericId": "222",
+      "focus": [
+        -88.9,
+        13.7
+      ],
+      "zoom": 9,
+      "summary": "El Salvador's best documented table game is lotería de cartón, the Mexican picture card game, which moved from family parties and patron saint fairs into public halls and lives on in the double meaning Lotería de Atiquizaya. Chess has an active federation that runs national championships and hosted the 2026 Pan American youth championship, and in San Miguel market workers gather every afternoon to play checkers with bottle caps. On the modern side, only Yu-Gi-Oh! has evidence of its own, with national events in San Salvador drawing a few hundred players.",
+      "researchedOn": "2026-12-02",
+      "traditional": [
+        {
+          "rank": 1,
+          "slug": "loteria",
+          "name": "Lotería (Mexican bingo)",
+          "localName": "Lotería de cartón",
+          "why": "Lotería de cartón has been played by generations of Salvadorans at family parties, patron saint fairs, and public halls, and has a local folk form in Atiquizaya.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.eldiariodehoy.com/?p=40001",
+              "title": "\"¡El diablito coloradito!\". Lotería de cartón, una alegre tradición que sigue vigente",
+              "publisher": "El Diario de Hoy (Osmín Monge)",
+              "supports": "9 October 2025: calls it 'ese popular juego que ha acompañado a generaciones enteras de salvadoreños'; it 'llegó al país hace varias décadas', was first 'un entretenimiento para las élites', then 'se transformó en una actividad popular, jugada en fiestas familiares, ferias patronales' and 'más tarde, en espacios públicos'. Lotería La Central in San Salvador 'funciona desde hace tres décadas', holds 'cerca de 3,000 cartones', and 'Cada tarde, decenas de personas desfilan por las puertas'."
+            },
+            {
+              "url": "https://www.elsalvador.com/?p=1253559",
+              "title": "Risas y nostalgia en la Lotería de Atiquizaya más famosa",
+              "publisher": "elsalvador.com (Betty Carranza)",
+              "supports": "6 December 2025: 'la famosa lotería de cartones, una costumbre popular que había quedado en el olvido', revived in Atiquizaya; besides the adult version 'está la tradicional que se puede jugar en familia con grandes y pequeños'; 'la lotería de Atiquizaya es parte viva del folclore salvadoreño.'"
+            },
+            {
+              "url": "https://www.elsalvador.com/?p=1293681",
+              "title": "La Lotería de Atiquizaya, el juego más pícaro y divertido de El Salvador que debes conocer",
+              "publisher": "elsalvador.com (Jessica Orellana)",
+              "supports": "17 September 2026: describes folk cartones with figures such as La Pera, El Diablito, and La Luna, marked with corn kernels as the caller sings; calls it 'un juego tradicional' and part of 'la tradición en El Salvador'."
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "chess",
+          "name": "Chess",
+          "localName": "Ajedrez",
+          "why": "The Salvadoran Chess Federation runs national championships with more than 150 players, hosted the 2026 Pan American youth championship, and runs a prison chess program that has reached about 1,000 inmates.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.elsalvador.com/?p=1287588",
+              "title": "Ajedrez salvadoreño: Rolando Ayala lidera tras la segunda fecha del Nacional por Categorías 2026",
+              "publisher": "elsalvador.com",
+              "supports": "11 August 2026: 'Más de 150 ajedrecistas compiten en el Nacional por Categorías 2026', held 'En las instalaciones de la Federación Salvadoreña de Ajedrez'."
+            },
+            {
+              "url": "https://www.elsalvador.com/deportes/indes-el-salvador-campeonato-panamericano-ajedrez-juvenil-sonsonate-competencia/1274123/2026/",
+              "title": "El Salvador recibe a delegaciones de 25 países en el Panamericano Juvenil de Ajedrez",
+              "publisher": "elsalvador.com",
+              "supports": "13 May 2026: El Salvador hosted the Pan American youth championship, with 'más de 400 niños y adolescentes de diferentes países del continente' and 'más de 500 personas entre jugadores, entrenadores y familiares'; a Salvadoran, FM Santiago Guevara Ruiz, topped the starting list 'con un rating de 2207'."
+            },
+            {
+              "url": "https://www.elsalvador.com/h-deportes/h-otros-deportes/ajedrez-prision-liberar/1222048/2025/",
+              "title": "Un ajedrez para liberar en El Salvador",
+              "publisher": "elsalvador.com (R. Leiva, for CANCHA)",
+              "supports": "30 May 2025: the Chess for Freedom program, backed by INDES, the prison authority, and the federation, began with '200 internos en dos centros'; 'cerca de 1,000 internos han sido parte del programa'."
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "slug": "checkers",
+          "name": "Checkers (draughts)",
+          "localName": "Damas (damero)",
+          "why": "In San Miguel, market workers and park visitors gather every afternoon to play checkers with bottle caps, a game a national paper calls popular among locals.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://www.elsalvador.com/?p=1042632",
+              "title": "Damas chinas, el popular pasatiempo entre los migueleños",
+              "publisher": "elsalvador.com (Alfredo Hernández)",
+              "supports": "26 February 2023: 'Las tapaderas de botellas plásticas sobre un tablero similar al del ajedrez' bring together 'todas las tardes a trabajadores del mercado y visitantes del recién remodelado parque Infantil de San Miguel'; 'damero' is 'el nombre que ellos le dan al popular juego de damas'; one player, 52, 'lleva más de la mitad de su vida jugando'; 'Entre los jugadores hay diferentes niveles;están los novatos, avanzados y maestros.'"
+            }
+          ]
+        }
+      ],
+      "modern": [
+        {
+          "rank": 1,
+          "slug": "yugioh",
+          "name": "Yu-Gi-Oh! Trading Card Game",
+          "localName": "Yu-Gi-Oh!",
+          "why": "Yu-Gi-Oh! has the only measured organized play found for a modern game in El Salvador: yearly national championships of about 200 to 300 players and a 2025 Team YCS in San Salvador with 324.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://ygoprodeck.com/tournament/el-salvador-national-championship-2024-1842",
+              "title": "El Salvador National Championship 2024",
+              "publisher": "YGOPRODeck (fan tournament tracker)",
+              "supports": "26 May 2024, El Salvador: 'approx. 300 Duelists'."
+            },
+            {
+              "url": "https://ygoprodeck.com/tournament/el-salvador-national-championship-2025-3038",
+              "title": "El Salvador National Championship 2025",
+              "publisher": "YGOPRODeck (fan tournament tracker)",
+              "supports": "'El Salvador National Championship 2025 2025-05-10 - El Salvador - 208 Duelists - Tier 3'."
+            },
+            {
+              "url": "https://ygoprodeck.com/tournament/team-ycs-san-salvador-2786",
+              "title": "Team YCS San Salvador 2025-03-01 - El Salvador - 324 Duelists - Tier 3",
+              "publisher": "YGOPRODeck (fan tournament tracker)",
+              "supports": "Page title as shown in search results, not opened: a Team YCS event in San Salvador on 1 March 2025 with 324 duelists."
+            },
+            {
+              "url": "https://yugiohblog.konami.com/2025/ycs/welcome-to-team-ycs-san-salvador-el-salvador/",
+              "title": "Welcome to TEAM YCS San Salvador, El Salvador",
+              "publisher": "Konami (Yu-Gi-Oh! TCG blog)",
+              "supports": "Found in search results, not opened: the publisher's own coverage of its Team YCS held in San Salvador in 2025."
+            }
+          ]
+        }
+      ]
+    },
+    {
       "iso2": "TH",
       "slug": "thailand",
       "name": "Thailand",
@@ -16664,6 +17697,12 @@
       "href": "/articles/how-to-play-activity/",
       "linkLabel": "How to play Activity"
     },
+    "afrikan-tahti": {
+      "slug": "afrikan-tahti",
+      "name": "Afrikas Stjerne",
+      "href": "/articles/how-to-play-afrikan-tahti/",
+      "linkLabel": "How to play Afrikan tähti"
+    },
     "albastini": {
       "slug": "albastini",
       "name": "Albastini",
@@ -16675,6 +17714,18 @@
       "name": "Alfapet",
       "href": "/articles/how-to-play-alfapet/",
       "linkLabel": "How to play Alfapet"
+    },
+    "alias": {
+      "slug": "alias",
+      "name": "Alias",
+      "href": "/articles/how-to-play-alias/",
+      "linkLabel": "How to play Alias"
+    },
+    "amerikaner": {
+      "slug": "amerikaner",
+      "name": "Amerikaner",
+      "href": "/articles/how-to-play-amerikaner/",
+      "linkLabel": "How to play Amerikaner"
     },
     "ayo": {
       "slug": "ayo",
@@ -16946,6 +17997,12 @@
       "href": "/articles/how-to-play-dead-mans-draw/",
       "linkLabel": "How to play Zir Khaki"
     },
+    "desmoche": {
+      "slug": "desmoche",
+      "name": "Desmoche",
+      "href": "/articles/how-to-play-desmoche/",
+      "linkLabel": "How to play desmoche"
+    },
     "dixit": {
       "slug": "dixit",
       "name": "Dixit",
@@ -17198,6 +18255,12 @@
       "href": "/articles/how-to-play-kharbga/",
       "linkLabel": "How to play Kharbga"
     },
+    "kimble": {
+      "slug": "kimble",
+      "name": "Kimble",
+      "href": "/articles/how-to-play-kimble/",
+      "linkLabel": "How to play Kimble"
+    },
     "king": {
       "slug": "king",
       "name": "King",
@@ -17306,6 +18369,12 @@
       "href": "/articles/how-to-play-marriage/",
       "linkLabel": "How to play Marriage"
     },
+    "matador": {
+      "slug": "matador",
+      "name": "Matador",
+      "href": "/articles/how-to-play-matador/",
+      "linkLabel": "How to play Matador"
+    },
     "mitos-y-leyendas": {
       "slug": "mitos-y-leyendas",
       "name": "Mitos y Leyendas",
@@ -17329,6 +18398,12 @@
       "name": "Mus",
       "href": "/articles/how-to-play-mus/",
       "linkLabel": "How to play Mus"
+    },
+    "musta-maija": {
+      "slug": "musta-maija",
+      "name": "Musta-Maija",
+      "href": "/articles/how-to-play-musta-maija/",
+      "linkLabel": "How to play Musta-Maija"
     },
     "okey": {
       "slug": "okey",
@@ -17383,6 +18458,12 @@
       "name": "Parqués",
       "href": "/articles/how-to-play-parques/",
       "linkLabel": "How to play Parqués"
+    },
+    "paskahousu": {
+      "slug": "paskahousu",
+      "name": "Paskahousu",
+      "href": "/articles/how-to-play-paskahousu/",
+      "linkLabel": "How to play paskahousu"
     },
     "pasur": {
       "slug": "pasur",
@@ -17533,6 +18614,12 @@
       "name": "Sequence",
       "href": "/articles/sequence-game-rules/",
       "linkLabel": "How to play Sequence"
+    },
+    "sevens": {
+      "slug": "sevens",
+      "name": "Sevens",
+      "href": "/articles/how-to-play-sevens/",
+      "linkLabel": "How to play Sevens"
     },
     "shelem": {
       "slug": "shelem",
@@ -17761,6 +18848,12 @@
       "name": "Virus!",
       "href": "/articles/how-to-play-virus/",
       "linkLabel": "How to play Virus!"
+    },
+    "vri-atter": {
+      "slug": "vri-atter",
+      "name": "Vri åtter",
+      "href": "/articles/how-to-play-vri-atter/",
+      "linkLabel": "How to play vri åtter"
     },
     "war": {
       "slug": "war",

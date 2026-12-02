@@ -88,7 +88,7 @@ English Wikipedia lists a four-hand Swedish whist with two contracts, red (posit
 
 ## Where the world plays it
 
-Whist ranks among the traditional games on our page for [Sweden](/world/sweden/), where Pagat names it among the most popular card games today. It took shape in England: English Wikipedia says Edmond Hoyle's *A Short Treatise on the Game of Whist*, published in 1742, became the standard text for about a century. See what the rest of the world plays on [The Game Atlas](/world/).
+Whist ranks among the traditional games on our page for [Sweden](/world/sweden/), where Pagat names it among the most popular card games today. It took shape in England: English Wikipedia says Edmond Hoyle's *A Short Treatise on the Game of Whist*, published in 1742, became the standard text for about a century. The Atlas also ranks it in [Denmark](/world/denmark/). See what the rest of the world plays on [The Game Atlas](/world/).
 
 ## Sources
 

@@ -1,0 +1,287 @@
+{
+  "iso2": "FI",
+  "country": "Finland",
+  "researchedOn": "2026-12-02",
+  "summary": "Finns play a lot of games around the table: in Tampere University's Pelaajabarometri 2024, 81% said they play board and party games at least sometimes and 78% play card games. Finland has its own classics. Afrikan tähti, a 1951 diamond hunt across Africa, has stayed among the best-selling board games for over 60 years, and Kimble, the Finnish pop-o-matic race game, and Alias, a Finnish word game, sit in many homes. At the card table Finns play kasino, ristiseiska, paskahousu and Musta-Maija, while chess is the classic board game that about one Finn in ten played in a year.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Chess",
+      "localName": "Shakki",
+      "slug": "chess",
+      "kind": "board",
+      "why": "Chess is the only traditional tabletop game Statistics Finland measures by name: 11% of Finns over 10 had played it in the past year in 2017, and the Finnish Chess Federation counted 2556 active players in 2025.",
+      "evidence": [
+        {
+          "url": "https://stat.fi/tietotrendit/artikkelit/2019/ristisanoja-molkkya-raiskintaa-digi-hallitsee-mutta-yha-pelataan-perinteisestikin",
+          "title": "Ristisanoja, mölkkyä, räiskintää: digi hallitsee mutta yhä pelataan perinteisestikin",
+          "publisher": "Tilastokeskus (Statistics Finland), Tieto & trendit, Kaisa Saarenmaa (17 September 2019), from the vapaa-aikatutkimus 2017 leisure survey",
+          "supports": "Table 2: chess played during the past year by 17% of Finns over 10 in 1981, 13% in 1991, 13% in 2002 and 11% in 2017 (15% of men, 7% of women in 2017). \"Vuonna 1981 lähes joka viides suomalainen oli pelannut vuoden aikana shakkia, mutta 2010-luvulla enää runsas kymmenesosa.\""
+        },
+        {
+          "url": "https://www.shakkiliitto.fi/wp-content/uploads/2026/05/SSL_Toimintakertomus_2025.pdf",
+          "title": "Toimintakertomus 2025",
+          "publisher": "Suomen Shakkiliitto (Finnish Chess Federation)",
+          "supports": "\"Aktiivisia pelaajia oli 2556, mikä kertoo shakkitoiminnan vahvasta asemasta ja kilpailutoiminnan hyvästä vetovoimasta.\" The report says the number of active players grew and rated games rose clearly from the previous year."
+        },
+        {
+          "url": "https://yle.fi/a/3-6002277",
+          "title": "Pelataanko teillä lautapelejä?",
+          "publisher": "Yle (3 December 2009)",
+          "supports": "Opens its list of the board games Finns have played for decades with chess: \"Shakki, Monopoli, Afrikan Tähti, Alias, Heitä sikaa, Trivial Pursuit, Kimble...\""
+        }
+      ],
+      "confidence": "high",
+      "notes": "The 2017 survey is the latest Statistics Finland figure found; it covers people over 10. Organized chess is small (2556 active players), so the rank rests on the share of Finns who play casually. Pelaajabarometri 2024 also covers non-digital games, but its full report PDF could not be opened, so no chess figure from it is used."
+    },
+    {
+      "rank": 2,
+      "name": "Kasino (Casino)",
+      "localName": "Kasino",
+      "slug": "kasino",
+      "kind": "card",
+      "why": "Kasino, the Nordic form of the fishing game Casino, has been popular in Finland for decades and has its own Finnish rules and a much played reverse form.",
+      "evidence": [
+        {
+          "url": "https://fi.wikipedia.org/wiki/Kasino_(korttipeli)",
+          "title": "Kasino (korttipeli)",
+          "publisher": "Wikipedia (Finnish)",
+          "supports": "\"Suomessa kasino on ollut suosittu jo vuosikymmeniä.\" Also: \"Suomalaisessa kasinossa kuvakorteilla on yleensä numeroarvot\", and the variant laistokasino, where players avoid taking points."
+        },
+        {
+          "url": "https://www.pagat.com/national/finland.html",
+          "title": "Card games in Finland",
+          "publisher": "Pagat (John McLeod, last updated 6 July 2026)",
+          "supports": "\"Finland has its local version of Kasino\", in which kings, queens and jacks capture by their printed numbers; the reverse form, where players try to avoid capturing cards, is described as especially popular."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Shared kasino slug with Sweden. No Finnish survey names individual card games, so the rank among card games is judgment. Laistokasino (reverse kasino) is folded in."
+    },
+    {
+      "rank": 3,
+      "name": "Sevens (Fan Tan)",
+      "localName": "Ristiseiska",
+      "slug": "sevens",
+      "kind": "card",
+      "why": "Ristiseiska, the Finnish form of Sevens that always starts with the seven of clubs, is described as one of Finland's most popular card games.",
+      "evidence": [
+        {
+          "url": "https://fi.wikipedia.org/wiki/Ristiseiska",
+          "title": "Ristiseiska",
+          "publisher": "Wikipedia (Finnish)",
+          "supports": "\"Ristiseiska kuuluu Suomen suosituimpiin korttipeleihin.\" Other names: \"seiska, kiusa, pihistys ja fan-tan\"."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Sevens_(card_game)",
+          "title": "Domino (card game), also known as Sevens or Fan Tan",
+          "publisher": "Wikipedia",
+          "supports": "\"In the Finnish variant known as Ristiseiska ('the seven of clubs'), the first card to be played must be the seven of clubs.\""
+        }
+      ],
+      "confidence": "low",
+      "notes": "New slug sevens, the common English name of the family (also Fan Tan, Card Dominoes, Parliament), so Swedish Sjuan and other national forms can share it. Ristiseiska adds house rules (for example, a player who cannot play takes a card from the previous player), but it is the same game. Pagat's Finland page does not list it. The MTV Uutiset game called Seiska is a different game (an eights-style shedding game), so it is not cited here."
+    },
+    {
+      "rank": 4,
+      "name": "Paskahousu",
+      "localName": "Paskahousu",
+      "slug": "paskahousu",
+      "kind": "card",
+      "why": "Paskahousu, a Finnish shedding game where the last player holding cards takes the rude name, is a classic that national media list among Finland's popular card games.",
+      "evidence": [
+        {
+          "url": "https://www.mtvuutiset.fi/artikkeli/paskahousu-musta-maija-lapsy-ja-seiska-nama-korttipelit-pelastavat-sadepaivan/5235780",
+          "title": "Paskahousu, Musta-Maija, Läpsy ja Seiska: nämä korttipelit pelastavat sadepäivän!",
+          "publisher": "MTV Uutiset, Outi Karilahti (25 July 2015)",
+          "supports": "Gives the rules of \"viiden suositun korttipelin\" (five popular card games), led by paskahousu: \"Klassikkopelin häviäjä ristitään paskahousuksi.\" Its bluffing form valepaska is also covered."
+        },
+        {
+          "url": "https://www.pagat.com/national/finland.html",
+          "title": "Card games in Finland",
+          "publisher": "Pagat (John McLeod, last updated 6 July 2026)",
+          "supports": "Lists Paskahousu among Finnish card games, \"which is related to the international game Shithead\", with a bluffing variant, Valepaska."
+        }
+      ],
+      "confidence": "low",
+      "notes": "New slug paskahousu. It is related to Shithead (Palace) but Pagat treats it as its own Finnish game, so it is not merged. Valepaska (the bluffing form) is folded in. The MTV piece is a rules feature, not a survey."
+    },
+    {
+      "rank": 5,
+      "name": "Musta-Maija (Black Maria)",
+      "localName": "Musta-Maija (Mustamaija)",
+      "slug": "musta-maija",
+      "kind": "card",
+      "why": "Musta-Maija, a Finnish beating game where nobody wants to be left holding the queen of spades, is one of the five popular card games MTV Uutiset chose to teach.",
+      "evidence": [
+        {
+          "url": "https://www.mtvuutiset.fi/artikkeli/paskahousu-musta-maija-lapsy-ja-seiska-nama-korttipelit-pelastavat-sadepaivan/5235780",
+          "title": "Paskahousu, Musta-Maija, Läpsy ja Seiska: nämä korttipelit pelastavat sadepäivän!",
+          "publisher": "MTV Uutiset, Outi Karilahti (25 July 2015)",
+          "supports": "Musta-Maija is one of \"viiden suositun korttipelin\": players beat the led card with a higher card of the same suit or a trump, and the loser is left holding cards, worst of all the queen of spades (patarouva)."
+        },
+        {
+          "url": "https://www.pagat.com/national/finland.html",
+          "title": "Card games in Finland",
+          "publisher": "Pagat (John McLeod, last updated 6 July 2026)",
+          "supports": "Names Mustamaija first among \"several interesting beating games\" played in Finland, with Kitumaija, Turakki, Moska and Turamoska."
+        }
+      ],
+      "confidence": "low",
+      "notes": "New slug musta-maija. It is not the English Black Maria (a Hearts game); it is a beating game in the durak family, so it is not merged with durak or hearts. Close alternatives with equally thin evidence: Chicago (English Wikipedia calls it \"one of the most popular card games in Finland today\", https://en.wikipedia.org/wiki/Chicago_(card_game), a single line in an article about the Swedish game), Tuppi (popular in northern Finland per Pagat), Marjapussi (southern Finland) and Pidro (Ostrobothnia)."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "Afrikan tähti (Star of Africa)",
+      "localName": "Afrikan tähti",
+      "slug": "afrikan-tahti",
+      "kind": "board",
+      "why": "Afrikan tähti, designed by Kari Mannerla and published in 1951, has stayed among Finland's best-selling board games for more than 60 years and has sold over four million copies worldwide.",
+      "evidence": [
+        {
+          "url": "https://fi.wikipedia.org/wiki/Afrikan_tähti",
+          "title": "Afrikan tähti",
+          "publisher": "Wikipedia (Finnish)",
+          "supports": "\"Afrikan tähti on pysynyt myydyimpien lautapelien joukossa Suomessa jo yli 60 vuotta.\" A Finnish board game by Kari Mannerla, first published in 1951 by Tilgmann, now by Martinex; \"Vuoteen 2013 mennessä sitä oli kansainvälisesti myyty yhteensä neljä miljoonaa kappaletta.\""
+        },
+        {
+          "url": "https://yle.fi/a/20-164256",
+          "title": "Puoli seiskan klassikko: Afrikan Tähti",
+          "publisher": "Yle (3 March 2016)",
+          "supports": "Of Mannerla's games, \"Afrikan tähti on ollut kuitenkin ylivoimaisesti suosituin\"; \"reilun 60 vuoden aikana pelejä on myyty yli neljä miljoonaa kappaletta\"; it has been \"suomalaisten kestosuosikki\" for over 60 years."
+        },
+        {
+          "url": "https://yle.fi/a/3-9985713",
+          "title": "Minkälainen lautapeli kestää aikaa?",
+          "publisher": "Yle (20 December 2017)",
+          "supports": "Mauri Sahlberg, chairman of the Suomen lautapeliseura (Finnish Board Game Society): \"suomalaisten ikisuosikkeja lautapeleissä ovat Kimble ja Afrikan tähti.\""
+        },
+        {
+          "url": "https://www.prisma.fi/fi/prisma/peliko-afrikan-tahti-lautapeli",
+          "title": "Peliko Afrikan Tähti lautapeli",
+          "publisher": "Prisma (retailer product page, likely publisher copy)",
+          "supports": "\"Peliä on myyty lähes 4 miljoonaa kappaletta, joista puolet Suomessa.\" Supporting only: product copy, not an audit."
+        }
+      ],
+      "confidence": "high",
+      "notes": "New slug afrikan-tahti. Modern: credited designer and an owned brand. The four million figure is worldwide; only the retailer copy splits out Finland (half), so that split is not treated as firm. Its colonial theme is debated in Finland (Yle Areena ran a programme titled \"Räikeää siirtomaasortoa vai viaton satumaailma?\", https://areena.yle.fi/1-50812079, seen in search results only), but it remains the reference classic."
+    },
+    {
+      "rank": 2,
+      "name": "Kimble (Trouble)",
+      "localName": "Kimble",
+      "slug": "kimble",
+      "kind": "board",
+      "why": "Kimble, the Finnish licensed version of Trouble with its pop-o-matic dice dome, has been made in Finland since 1967 and is named with Afrikan tähti as Finns' all-time favourite board game.",
+      "evidence": [
+        {
+          "url": "https://yle.fi/a/3-9985713",
+          "title": "Minkälainen lautapeli kestää aikaa?",
+          "publisher": "Yle (20 December 2017)",
+          "supports": "Mauri Sahlberg, chairman of the Finnish Board Game Society: \"suomalaisten ikisuosikkeja lautapeleissä ovat Kimble ja Afrikan tähti.\""
+        },
+        {
+          "url": "https://fi.wikipedia.org/wiki/Kimble",
+          "title": "Kimble",
+          "publisher": "Wikipedia (Finnish)",
+          "supports": "Aarne Heljakka of Pori licensed the American game Trouble in 1967 and founded Nelostuote (now Tactic) to make it; \"Kimblen (ja Troublen) erikoisuus on pelilaudan keskellä sijaitseva Pop-o-Matic-muovikupu\"; \"Kimblellä on klassikkopelin maine Suomessa.\" A Finnish championship was held for its 40th anniversary in 2007."
+        },
+        {
+          "url": "https://yle.fi/a/3-6384988",
+          "title": "Lautapelit pitävät pintansa",
+          "publisher": "Yle (21 November 2012)",
+          "supports": "Names \"se Kimble, Afrikan tähti tai Monopoly\" as the classics found in Finnish living rooms."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "New slug kimble, and filed as modern rather than under ludo. Kimble belongs to the ludo family by rules, but it is a licensed, branded product (Tactic's Kimble, licensed from Hasbro's Trouble), with a fixed dice dome and board, not a folk game played on any ludo set. It is the same game as Trouble, so if Trouble appears for another country, merge the two under one slug. No Finnish sales figure was found."
+    },
+    {
+      "rank": 3,
+      "name": "Monopoly",
+      "localName": "Monopoli",
+      "slug": "monopoly",
+      "kind": "board",
+      "why": "Monopoly is one of the three classics Yle names in Finnish homes, and Yle reports that Finns keep buying it year after year.",
+      "evidence": [
+        {
+          "url": "https://yle.fi/a/3-11711822",
+          "title": "Lautapelien suosio pitää pintansa pelikonsolien rinnalla",
+          "publisher": "Yle, Emilia Korpela (25 December 2020)",
+          "supports": "\"Lisäksi suomalaiset ostavat vuodesta toiseen Monopolyja, Scrabbleja ja Menolippuja.\" Photo caption: \"Monopoly käy kaupaksi yhä edelleen.\""
+        },
+        {
+          "url": "https://yle.fi/a/3-6384988",
+          "title": "Lautapelit pitävät pintansa",
+          "publisher": "Yle (21 November 2012)",
+          "supports": "Names \"se Kimble, Afrikan tähti tai Monopoly\" as the classics in Finnish living rooms."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_licensed_and_localized_editions_of_Monopoly:_Europe",
+          "title": "List of licensed and localized editions of Monopoly: Europe",
+          "publisher": "Wikipedia",
+          "supports": "Lists a Finland (Helsinki) Edition, \"Playing in the streets of Helsinki\", with the start square \"Lähtö\" paying \"4000 mk (or €200 in the euro version)\"."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Yle's buying claim is the article's own observation with no sales figure behind it."
+    },
+    {
+      "rank": 4,
+      "name": "Alias",
+      "localName": "Alias",
+      "slug": "alias",
+      "kind": "card",
+      "why": "Alias, a word explaining party game designed in Finland by Mikko Koivusalo in 1989 and published by Tactic, is a household game Yle calls a family heirloom.",
+      "evidence": [
+        {
+          "url": "https://fi.wikipedia.org/wiki/Alias_(lautapeli)",
+          "title": "Alias (lautapeli)",
+          "publisher": "Wikipedia (Finnish)",
+          "supports": "\"Alkuperäisen Aliaksen kehitti Mikko Koivusalo vuonna 1989\"; published by Tactic Games from the start; \"Alias on Pohjois-Euroopan myydyin pelikonsepti, ja sitä on myyty maailmanlaajuisesti yli kuusi miljoonaa kappaletta.\""
+        },
+        {
+          "url": "https://yle.fi/a/3-11711822",
+          "title": "Lautapelien suosio pitää pintansa pelikonsolien rinnalla",
+          "publisher": "Yle, Emilia Korpela (25 December 2020)",
+          "supports": "Christmas is a time to try new games \"tai kaivamaan perintö-Aliaksen kaapista\" (or dig the heirloom Alias out of the cupboard)."
+        },
+        {
+          "url": "https://yle.fi/a/3-6002277",
+          "title": "Pelataanko teillä lautapelejä?",
+          "publisher": "Yle (3 December 2009)",
+          "supports": "Lists Alias among the board games Finns have played for decades: \"Shakki, Monopoli, Afrikan Tähti, Alias, Heitä sikaa, Trivial Pursuit, Kimble...\""
+        }
+      ],
+      "confidence": "low",
+      "notes": "New slug alias. The sales line in Wikipedia appears to repeat the publisher's own claims and is worldwide, not a Finnish figure, so it is not treated as sales evidence. Kept on Yle's cultural evidence. Kind is card because the core of the game is word cards; most editions also have a board."
+    },
+    {
+      "rank": 5,
+      "name": "Ticket to Ride",
+      "localName": "Menolippu",
+      "slug": "ticket-to-ride",
+      "kind": "board",
+      "why": "Menolippu is the hobby game Yle names twice as a steady seller in Finland, and its Nordic map edition was first released only in the Nordic languages, Finnish included.",
+      "evidence": [
+        {
+          "url": "https://yle.fi/a/3-11711822",
+          "title": "Lautapelien suosio pitää pintansa pelikonsolien rinnalla",
+          "publisher": "Yle, Emilia Korpela (25 December 2020)",
+          "supports": "\"Lisäksi suomalaiset ostavat vuodesta toiseen Monopolyja, Scrabbleja ja Menolippuja.\" A Lahti game shop manager, Pekka Hakoma of Puolenkuun Pelit, also says \"vuodesta toiseen kaupaksi menee kolmea lautapeliä: Catania, Carcassonea ja Menolippua\"."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Ticket_to_Ride_(board_game)",
+          "title": "Ticket to Ride (board game)",
+          "publisher": "Wikipedia",
+          "supports": "The Nordic Countries version \"was initially released in only the Swedish, Norwegian, Danish and Finnish languages in 2007.\""
+        }
+      ],
+      "confidence": "low",
+      "notes": "No Finnish sales figure. Scrabble shares the same Yle sentence and is the closest alternative; Catan and Carcassonne rest only on the single Lahti shop quote, which is not enough on its own. UNO, Trivial Pursuit and Hitster had no Finland-specific source."
+    }
+  ],
+  "openQuestions": "No ranking of individual games by Finnish players was found. Statistics Finland's 2017 leisure survey names only chess among tabletop games (11% played in the past year) and gives the broad category: 54% of Finns over 10 played board games, traditional card games or other social games in 2017. Pelaajabarometri 2024 (Tampere University, 950 respondents aged 10 to 75) reports 81% play board and party games and 78% card games at least sometimes, per its press release of 12 December 2024, but the full report PDF was blocked, so any per-game items in it are unchecked. Mölkky is excluded as an outdoor throwing game, not a tabletop game, even though Statistics Finland found 35% played mölkky, petanque and similar games in 2017. The card game picks rest on Finnish Wikipedia, Pagat and one MTV Uutiset rules feature; Chicago, Tuppi, Marjapussi and Pidro are close alternatives. Kimble was given its own slug (see its notes); it is a licensed Trouble and should merge with Trouble if that game appears elsewhere. No Tactic, Lautapelit.fi or Finnish toy association sales ranking was found; the toy association's Vuoden peli is a jury award, not sales data. Helsingin Sanomat, Iltalehti and Ilta-Sanomat coverage was not reached."
+}

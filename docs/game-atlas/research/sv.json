@@ -1,0 +1,125 @@
+{
+  "iso2": "SV",
+  "country": "El Salvador",
+  "researchedOn": "2026-12-02",
+  "summary": "El Salvador's best documented table game is lotería de cartón, the Mexican picture card game, which moved from family parties and patron saint fairs into public halls and lives on in the double meaning Lotería de Atiquizaya. Chess has an active federation that runs national championships and hosted the 2026 Pan American youth championship, and in San Miguel market workers gather every afternoon to play checkers with bottle caps. On the modern side, only Yu-Gi-Oh! has evidence of its own, with national events in San Salvador drawing a few hundred players.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Lotería (Mexican bingo)",
+      "localName": "Lotería de cartón",
+      "slug": "loteria",
+      "kind": "card",
+      "why": "Lotería de cartón has been played by generations of Salvadorans at family parties, patron saint fairs, and public halls, and has a local folk form in Atiquizaya.",
+      "evidence": [
+        {
+          "url": "https://www.eldiariodehoy.com/?p=40001",
+          "title": "\"¡El diablito coloradito!\". Lotería de cartón, una alegre tradición que sigue vigente",
+          "publisher": "El Diario de Hoy (Osmín Monge)",
+          "supports": "9 October 2025: calls it 'ese popular juego que ha acompañado a generaciones enteras de salvadoreños'; it 'llegó al país hace varias décadas', was first 'un entretenimiento para las élites', then 'se transformó en una actividad popular, jugada en fiestas familiares, ferias patronales' and 'más tarde, en espacios públicos'. Lotería La Central in San Salvador 'funciona desde hace tres décadas', holds 'cerca de 3,000 cartones', and 'Cada tarde, decenas de personas desfilan por las puertas'."
+        },
+        {
+          "url": "https://www.elsalvador.com/?p=1253559",
+          "title": "Risas y nostalgia en la Lotería de Atiquizaya más famosa",
+          "publisher": "elsalvador.com (Betty Carranza)",
+          "supports": "6 December 2025: 'la famosa lotería de cartones, una costumbre popular que había quedado en el olvido', revived in Atiquizaya; besides the adult version 'está la tradicional que se puede jugar en familia con grandes y pequeños'; 'la lotería de Atiquizaya es parte viva del folclore salvadoreño.'"
+        },
+        {
+          "url": "https://www.elsalvador.com/?p=1293681",
+          "title": "La Lotería de Atiquizaya, el juego más pícaro y divertido de El Salvador que debes conocer",
+          "publisher": "elsalvador.com (Jessica Orellana)",
+          "supports": "17 September 2026: describes folk cartones with figures such as La Pera, El Diablito, and La Luna, marked with corn kernels as the caller sings; calls it 'un juego tradicional' and part of 'la tradición en El Salvador'."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Same slug as Mexico and Guatemala: the same picture card game, which the El Diario de Hoy piece says has Mexican roots. All three sources come from the same media group (El Diario de Hoy and elsalvador.com). Lotería La Central sells cartones at $0.10 with cash prizes, so the hall itself is a betting venue; the pick rests on lotería as a family and fair game, which the sources also describe. Not to be confused with the national lottery (Lotería Nacional de Beneficencia), which is a draw, not a tabletop game. Ranked above chess because the sources describe broad popular play across generations, while the chess evidence is organized competition."
+    },
+    {
+      "rank": 2,
+      "name": "Chess",
+      "localName": "Ajedrez",
+      "slug": "chess",
+      "kind": "board",
+      "why": "The Salvadoran Chess Federation runs national championships with more than 150 players, hosted the 2026 Pan American youth championship, and runs a prison chess program that has reached about 1,000 inmates.",
+      "evidence": [
+        {
+          "url": "https://www.elsalvador.com/?p=1287588",
+          "title": "Ajedrez salvadoreño: Rolando Ayala lidera tras la segunda fecha del Nacional por Categorías 2026",
+          "publisher": "elsalvador.com",
+          "supports": "11 August 2026: 'Más de 150 ajedrecistas compiten en el Nacional por Categorías 2026', held 'En las instalaciones de la Federación Salvadoreña de Ajedrez'."
+        },
+        {
+          "url": "https://www.elsalvador.com/deportes/indes-el-salvador-campeonato-panamericano-ajedrez-juvenil-sonsonate-competencia/1274123/2026/",
+          "title": "El Salvador recibe a delegaciones de 25 países en el Panamericano Juvenil de Ajedrez",
+          "publisher": "elsalvador.com",
+          "supports": "13 May 2026: El Salvador hosted the Pan American youth championship, with 'más de 400 niños y adolescentes de diferentes países del continente' and 'más de 500 personas entre jugadores, entrenadores y familiares'; a Salvadoran, FM Santiago Guevara Ruiz, topped the starting list 'con un rating de 2207'."
+        },
+        {
+          "url": "https://www.elsalvador.com/h-deportes/h-otros-deportes/ajedrez-prision-liberar/1222048/2025/",
+          "title": "Un ajedrez para liberar en El Salvador",
+          "publisher": "elsalvador.com (R. Leiva, for CANCHA)",
+          "supports": "30 May 2025: the Chess for Freedom program, backed by INDES, the prison authority, and the federation, began with '200 internos en dos centros'; 'cerca de 1,000 internos han sido parte del programa'."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "No federation membership total was found; a 2021 INDES transparency document mentions a register of accredited players but gives no total. The Pan American event counts players from many countries, not Salvadorans alone."
+    },
+    {
+      "rank": 3,
+      "name": "Checkers (draughts)",
+      "localName": "Damas (damero)",
+      "slug": "checkers",
+      "kind": "board",
+      "why": "In San Miguel, market workers and park visitors gather every afternoon to play checkers with bottle caps, a game a national paper calls popular among locals.",
+      "evidence": [
+        {
+          "url": "https://www.elsalvador.com/?p=1042632",
+          "title": "Damas chinas, el popular pasatiempo entre los migueleños",
+          "publisher": "elsalvador.com (Alfredo Hernández)",
+          "supports": "26 February 2023: 'Las tapaderas de botellas plásticas sobre un tablero similar al del ajedrez' bring together 'todas las tardes a trabajadores del mercado y visitantes del recién remodelado parque Infantil de San Miguel'; 'damero' is 'el nombre que ellos le dan al popular juego de damas'; one player, 52, 'lleva más de la mitad de su vida jugando'; 'Entre los jugadores hay diferentes niveles;están los novatos, avanzados y maestros.'"
+        }
+      ],
+      "confidence": "low",
+      "notes": "The headline says 'damas chinas', but the article describes checkers, not Chinese checkers: one against one on a chess style board, capturing pieces, with a piece that reaches the far end becoming a 'corona'. So it is filed under `checkers`. One source about one park in one city."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "Yu-Gi-Oh! Trading Card Game",
+      "localName": "Yu-Gi-Oh!",
+      "slug": "yugioh",
+      "kind": "card",
+      "why": "Yu-Gi-Oh! has the only measured organized play found for a modern game in El Salvador: yearly national championships of about 200 to 300 players and a 2025 Team YCS in San Salvador with 324.",
+      "evidence": [
+        {
+          "url": "https://ygoprodeck.com/tournament/el-salvador-national-championship-2024-1842",
+          "title": "El Salvador National Championship 2024",
+          "publisher": "YGOPRODeck (fan tournament tracker)",
+          "supports": "26 May 2024, El Salvador: 'approx. 300 Duelists'."
+        },
+        {
+          "url": "https://ygoprodeck.com/tournament/el-salvador-national-championship-2025-3038",
+          "title": "El Salvador National Championship 2025",
+          "publisher": "YGOPRODeck (fan tournament tracker)",
+          "supports": "'El Salvador National Championship 2025 2025-05-10 - El Salvador - 208 Duelists - Tier 3'."
+        },
+        {
+          "url": "https://ygoprodeck.com/tournament/team-ycs-san-salvador-2786",
+          "title": "Team YCS San Salvador 2025-03-01 - El Salvador - 324 Duelists - Tier 3",
+          "publisher": "YGOPRODeck (fan tournament tracker)",
+          "supports": "Page title as shown in search results, not opened: a Team YCS event in San Salvador on 1 March 2025 with 324 duelists."
+        },
+        {
+          "url": "https://yugiohblog.konami.com/2025/ycs/welcome-to-team-ycs-san-salvador-el-salvador/",
+          "title": "Welcome to TEAM YCS San Salvador, El Salvador",
+          "publisher": "Konami (Yu-Gi-Oh! TCG blog)",
+          "supports": "Found in search results, not opened: the publisher's own coverage of its Team YCS held in San Salvador in 2025."
+        }
+      ],
+      "confidence": "low",
+      "notes": "This rests on tournament records from a fan tracker and the publisher's event coverage, with no Salvadoran press coverage found, so it is close to the line for a tournament listing. It is kept because the records give attendance counts across three years and a premier event, not just a qualifier schedule; drop it if listings with counts are not enough. No other modern game could be defended, so it is the only pick."
+    }
+  ],
+  "openQuestions": "Short lists on both sides. Dominoes: searches of elsalvador.com, La Prensa Gráfica, and general Spanish queries found no Salvadoran federation, league, tournament, or press coverage; the only mention was a Wanderlog review listing dominó among the games at one San Salvador café, which is not enough. Card games (chinchón, burro, conquián, rummy) had no Salvadoran source. Parchís and ludo had none either. Modern: UNO, Monopoly, and Jenga appear only in Salvadoran retail and classified listings; elsalvador.com's 2026 guide to board game cafés (Amarum Café, Biblioteca Café, Cheros Café) names no titles. A Salvadoran edition of Bancopoly (the Guatemalan property game, a 2014 El Salvador edition is listed in the Guatemala research file, from maker-tied coverage) turned up only in a marketplace listing and maker-tied coverage, so it was not used. Magic: The Gathering has had Salvadoran national champions (2010, 2011, 2017, 2018 on a community wiki), which is thin and dated. Guanapolio, a Salvadoran Monopoly style game, is a phone app, not a tabletop game. La Prensa Gráfica returned no usable search results. No survey, sales figure, or toy trade data by title was found."
+}

@@ -1,0 +1,161 @@
+{
+  "iso2": "SK",
+  "country": "Slovakia",
+  "researchedOn": "2026-12-02",
+  "summary": "Slovakia shares much of its game culture with Czechia: mariáš is the classic card game on both sides of the border, and Dostihy a sázky, the Czechoslovak horse racing take on Monopoly from the 1980s, is the most successful board game in the Czech and Slovak market. Slovak public radio lists Človeče, nehnevaj sa, Monopoly, Dostihy, Čierny Peter, UNO and Catan among the cult games generations have sat down to play, and chess has close to 5,000 registered players. No Slovak survey or sales ranking of individual games was found, so most picks below are low confidence.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Chess",
+      "localName": "Šach",
+      "slug": "chess",
+      "kind": "board",
+      "why": "Chess has the only measured organized base of any Slovak tabletop game, with almost 5,000 registered players according to the Slovak Chess Federation's president and growth among children through school chess.",
+      "evidence": [
+        {
+          "url": "https://www.teraz.sk/magazin/pred-100-rokmi-vznikla-medzinarodna-s/809906-clanok.html",
+          "title": "Pred 100 rokmi vznikla Medzinárodná šachová federácia",
+          "publisher": "TASR via Teraz.sk (20 July 2024)",
+          "supports": "\"Na Slovensku je podľa prezidenta SŠZ Milana Romana registrovaných takmer 5000 šachistov\", and \"vďaka projektu Šach na školách počet členskej základne rastie aj medzi deťmi.\""
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Chess_in_Slovakia",
+          "title": "Chess in Slovakia",
+          "publisher": "Wikipedia",
+          "supports": "\"There are over 8,800 registered FIDE players in Slovakia.\""
+        }
+      ],
+      "confidence": "high",
+      "notes": "The two counts measure different things (federation registrations versus FIDE-registered players, which can include inactive players). Ranked first on the strength of its evidence, not because it is shown to be played by more Slovaks than mariáš or Človeče, nehnevaj sa."
+    },
+    {
+      "rank": 2,
+      "name": "Mariáš",
+      "localName": "Mariáš",
+      "slug": "marias",
+      "kind": "card",
+      "why": "Mariáš, the 32-card trick and marriage game, is described as the most popular card game in Slovakia as well as Czechia, and Slovakia has its own association of mariáš clubs.",
+      "evidence": [
+        {
+          "url": "https://www.pagat.com/marriage/marias.html",
+          "title": "Mariáš",
+          "publisher": "Pagat (John McLeod, last updated 23 November 2026)",
+          "supports": "\"Mariáš is the most popular card game in the Czech Republic and in Slovakia.\" Notes that in Moravia and Slovakia it is often played with double-headed William Tell pattern cards."
+        },
+        {
+          "url": "https://sk.wikipedia.org/wiki/Mariáš",
+          "title": "Mariáš",
+          "publisher": "Wikipedia (Slovak)",
+          "supports": "\"V mariáši sa hrávajú aj turnaje.\" Dealing runs anticlockwise in \"Morave a Slovensku\". External links list the Slovenský zväz mariášových klubov, the Košický klub priateľov mariášu and the Bratislavský mariášový klub."
+        },
+        {
+          "url": "https://www.pagat.com/national/slovakia.html",
+          "title": "Card games in Slovakia",
+          "publisher": "Pagat (John McLeod, last updated 15 February 2018)",
+          "supports": "Lists Mariáš first among \"Games played include\" in Slovakia, followed by Sedma, Lórum, Durak, Filo, Preference and Šnaps."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Shared marias slug with Czechia. The popularity claim rests on Pagat; the Slovak sources show organized play exists but give no membership or tournament figures. Searches for Slovak mariáš league data found nothing."
+    },
+    {
+      "rank": 3,
+      "name": "Ludo",
+      "localName": "Človeče, nehnevaj sa",
+      "slug": "ludo",
+      "kind": "board",
+      "why": "Človeče, nehnevaj sa, the Slovak name for Mensch ärgere Dich nicht, heads Slovak public radio's list of cult board and card games that generations have played.",
+      "evidence": [
+        {
+          "url": "https://slovensko.stvr.sk/rubriky/aktualne-rubriky/311388/hracky-made-in-slovakia",
+          "title": "Hračky made in Slovakia",
+          "publisher": "Rádio Slovensko (STVR), Petra Strižková (16 December 2022)",
+          "supports": "\"Človeče nehnevaj sa, Monopoly, Dostihy, Čierny Peter, pexeso, Uno, Beng, Osadníci\" are called \"kultové kartové a stolové hry, ku ktorým si za stôl sadajú už dlhé generácie\"."
+        },
+        {
+          "url": "https://www.noviny.sk/zaujimavosti/110964-nevidiaci-a-zabava-zahraju-si-bez-problemov-aj-sach",
+          "title": "Šach či človeče pre nevidiacich, hrajú sa takto...",
+          "publisher": "Noviny.sk (TV Markíza, 5 January 2013)",
+          "supports": "Adapted games for blind players: \"Na výber je okrem šachu aj Človeče nehnevaj sa\", the two games singled out in the headline."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Counted as ludo under the settled rule. Czech sources call Člověče, nezlob se the classic every Czech knows (see cz.json), and the game was sold across Czechoslovakia, but no Slovak play or sales figure was found."
+    },
+    {
+      "rank": 4,
+      "name": "Rummy",
+      "localName": "Žolíky",
+      "slug": "rummy",
+      "kind": "card",
+      "why": "Žolíky, a two-deck rummy game with jokers, is described as widespread among middle-aged and older people in Slovakia as well as Czechia.",
+      "evidence": [
+        {
+          "url": "https://cs.wikipedia.org/wiki/Žolíky",
+          "title": "Žolíky",
+          "publisher": "Wikipedia (Czech)",
+          "supports": "\"Žolíky je název karetní hry, rozšířené mezi střední a starší generací i v Česku a na Slovensku.\" Played with two 52-card French packs plus 4 jokers, 108 cards, \"velmi podobná hře Rummy\"."
+        }
+      ],
+      "confidence": "low",
+      "notes": "One source, and a Czech one. Uses the shared rummy slug. Pagat's Slovakia page does not list it."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "Dostihy a sázky",
+      "localName": "Dostihy a sázky (Dostihy)",
+      "slug": "dostihy-a-sazky",
+      "kind": "board",
+      "why": "Dostihy a sázky, a horse racing and betting game modelled on Monopoly in 1980s Czechoslovakia, is the most successful board game ever on the Czech and Slovak market, at about two million copies.",
+      "evidence": [
+        {
+          "url": "https://www.newstream.cz/enjoy/co-cech-to-deskovkar-deskovym-hram-se-na-trhu-dari",
+          "title": "Co Čech, to \"deskovkář\". Deskovým hrám se na trhu daří",
+          "publisher": "Newstream, ČTK report (5 March 2023)",
+          "supports": "\"Historicky nejúspěšnějším titulem jsou na tuzemském a slovenském trhu Dostihy a sázky\"; \"prodalo se ho již dva miliony kopií\" (Michal Požárek, Planeta Her)."
+        },
+        {
+          "url": "https://www.seznamzpravy.cz/clanek/magazin-zivotni-styl-nejslavnejsi-deskove-hry-262434",
+          "title": "Jsi na řadě! Znáte všech 10 nejslavnějších deskových her?",
+          "publisher": "Seznam Zprávy, Veronika Valtonen (1 November 2024)",
+          "supports": "\"Nekorunovaným králem českých a slovenských deskových her jsou Dostihy a sázky\"; \"Vznikly jako obdoba Monopolů, prodaly se jich už asi dva miliony kopií.\""
+        },
+        {
+          "url": "https://slovensko.stvr.sk/rubriky/aktualne-rubriky/311388/hracky-made-in-slovakia",
+          "title": "Hračky made in Slovakia",
+          "publisher": "Rádio Slovensko (STVR), Petra Strižková (16 December 2022)",
+          "supports": "Names \"Dostihy\" among the cult card and board games Slovak generations have sat down to play."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Shared dostihy-a-sazky slug with Czechia. The two million copies are a Czech retailer's estimate for the Czech and Slovak markets together, so Slovakia's share is unknown. A Slovak-language edition titled Dostihy a stávky could not be confirmed; current editions found were Czech-language, and Slovak radio simply calls it Dostihy."
+    },
+    {
+      "rank": 2,
+      "name": "Monopoly",
+      "localName": "Monopoly",
+      "slug": "monopoly",
+      "kind": "board",
+      "why": "Monopoly is on Slovak public radio's list of cult games and is sold in Slovakia-themed editions.",
+      "evidence": [
+        {
+          "url": "https://slovensko.stvr.sk/rubriky/aktualne-rubriky/311388/hracky-made-in-slovakia",
+          "title": "Hračky made in Slovakia",
+          "publisher": "Rádio Slovensko (STVR), Petra Strižková (16 December 2022)",
+          "supports": "Names \"Monopoly\" second, after Človeče nehnevaj sa, among the cult card and board games generations have played."
+        },
+        {
+          "url": "https://www.heureka.sk/znacky/monopoly/",
+          "title": "Monopoly (brand listing)",
+          "publisher": "Heureka.sk (price comparison site)",
+          "supports": "Lists Slovak-market editions including Monopoly Mega Slovensko and Monopoly Slovensko je prekrásne. Supporting only."
+        }
+      ],
+      "confidence": "low",
+      "notes": "No Slovak sales or survey figure. The Heureka listing was seen in search results; it shows local editions exist, not how many sell."
+    }
+  ],
+  "openQuestions": "Only four modern picks: beyond Dostihy a sázky, every modern pick rests on one Slovak radio feature, and nothing else could be defended for a fifth slot. Bang! (\"Beng\" on the same radio list) has the same thin support and was left out to avoid padding. Dixit was dropped because its only Slovak source is one shop owner (LUDOPOLIS, Teraz.sk, 14 December 2021: \"Za 6 rokov pôsobenie je našou jednotkou v predaji hra Dixit\"), which is a single venue. Activity and Krycie mená (Codenames) had no Slovak source; the Czech evidence for them (see cz.json) was not carried over. No Štatistický úrad, Median, Focus or Ipsos survey of board or card games was found; the Slovak surveys found were about gambling only. SME, Aktuality and Denník N articles were paywalled or blocked, and no Slovak sales ranking from Albi, Mindok or Dino was found. Pexeso (the memory game) is on the radio list but was not weighed as a pick. Traditional card games beyond mariáš rest on Pagat and Czech Wikipedia; Sedma, Šnaps and Prší (Faraón) are plausible alternatives. Chess is ranked first on evidence; mariáš or Človeče, nehnevaj sa may well be played by more people. UNO, Catan and Čierny Peter were dropped on review: each rested only on one Rádio Slovensko list of cult games (Čierny Peter adds a rules description, not evidence of play), and a single general article is not enough."
+}

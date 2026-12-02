@@ -1,0 +1,64 @@
+{
+  "iso2": "NI",
+  "country": "Nicaragua",
+  "researchedOn": "2026-12-02",
+  "summary": "Chess is the best documented table game in Nicaragua: a national championship has run since 1956, the Ministry of Education publishes a guide for teaching it in primary schools, and Nicaragua hosted the Central American school games' chess events in 2025. The country's own card game is desmoche, a rummy game with the French deck that probably began in Nicaragua in the first half of the 20th century and is played among friends and at wakes. Sources on everyday play, dominoes, and modern games were too thin to name more.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Chess",
+      "localName": "Ajedrez",
+      "slug": "chess",
+      "kind": "board",
+      "why": "Chess has a national federation with a championship dating to 1956, a Ministry of Education teaching guide for primary schools, and a place in the regional school games that Nicaragua hosted in 2025.",
+      "evidence": [
+        {
+          "url": "https://www.mined.gob.ni/biblioteca/wp-content/uploads/2026/04/Documento-de-apoyo-Ajedrez-Primaria-2025.pdf",
+          "title": "Guía Metodológica para el Aprendizaje del Ajedrez (Documento de apoyo Ajedrez Primaria 2025)",
+          "publisher": "Ministerio de Educación de Nicaragua (MINED), Dirección General de Educación Primaria",
+          "supports": "Edición 2026: the ministry offers teachers this guide to 'promover y fortalecer la enseñanza de esta disciplina en las niñas y los niños de educación primaria', with lessons tied to mathematics, language, and social studies; its history section says 'el ajedrez nicaragüense ha experimentado un notable crecimiento' and names a women's team at the 2012 Olympiad and the country's titled players."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Nicaraguan_Chess_Championship",
+          "title": "Nicaraguan Chess Championship",
+          "publisher": "Wikipedia",
+          "supports": "The championship 'is currently organized by Fenanic' (Federación Nacional de Ajedrez de Nicaragua); the first was 'held as a match in 1956'. The latest champion in the table is René Lacayo (2020)."
+        },
+        {
+          "url": "https://www.laestrella.com.pa/deportes/codicader-panama-obtiene-oro-en-ajedrez-FD16046344",
+          "title": "Codicader: Panamá obtiene oro en ajedrez",
+          "publisher": "La Estrella de Panamá",
+          "supports": "16 September 2025: chess at the Codicader Central American school games was played 'en el Codicader de Nicaragua'; in the girls' primary team event Panama was third, 'superado solo por Guatemala y Nicaragua'."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Evidence shows institutions and events, not how many people play. No federation membership figure was found. IND (national sports institute) bulletins that report school chess entries could not be opened (HTTP 403), so their numbers are not cited. The Wikipedia table may be out of date after 2020."
+    },
+    {
+      "rank": 2,
+      "name": "Desmoche (Nicaraguan rummy)",
+      "localName": "Desmoche",
+      "slug": "desmoche",
+      "kind": "card",
+      "why": "Desmoche is a rummy card game that probably began in Nicaragua and is described as popular there, played among friends and at wakes.",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Desmoche",
+          "title": "Desmoche",
+          "publisher": "Wikipedia",
+          "supports": "'Desmoche (played in Nicaragua as conquién, with slight variations) is a popular rummy card game'; 'It was probably devised in Nicaragua in the first half of the 20th century.' Its one cited reference is Roger N. Lancaster, 'Life is Hard: Machismo, Danger, and the Intimacy of Power in Nicaragua' (University of California Press, 2004), p. 193."
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=KCxB9io-62k",
+          "title": "Juego de cartas ( Desmoche ) - JR INN",
+          "publisher": "YouTube (JR INN)",
+          "supports": "Found in search results, not opened: the description, as shown there, says 'El desmoche es un juego de cartas que nos encanta a los Nicaragüenses' and that it is played at wakes, among friends, and when bored."
+        }
+      ],
+      "confidence": "low",
+      "notes": "New slug. Played with the 52 card French deck; it is related to conquian (Mexico's `conquian` slug, played with the Spanish deck) and gin rummy but has its own name, origin, and signature move (taking a card from a meld on the table), so it is kept separate. Wikipedia's article carries a 'needs more citations' tag, and the video is a single uploader's description. No Nicaraguan press coverage of desmoche could be opened. Wikipedia notes it is usually played for small stakes; it is listed here as a social card game. A La Prensa column (2004, 'La barca de Caronte', found in search but blocked) recalls that at popular wakes 'se jugaban cartas y hasta \"tablero\"', which fits but does not name the game."
+    }
+  ],
+  "modern": [],
+  "openQuestions": "Only two traditional games and no modern games could be defended. La Prensa (laprensani.com) returned HTTP 403 to every page, so its archive, the best Nicaraguan source found, could not be read; El Nuevo Diario has closed, and searches of Confidencial, Despacho 505, and 100% Noticias turned up nothing on table games. Dominoes: the only Nicaraguan item found was a 2010 La Prensa headline about a dominoes championship in Chinandega, seen in search but blocked, so it was not used; no federation, league, or other press coverage turned up, including for the Caribbean coast. Checkers ('tablero' in the 2004 wake column), lotería, parchís, and ludo had no usable Nicaraguan source. Modern: UNO and Monopoly appear only on Nicaraguan retail pages (Siman, a toy shop), which is not enough. Yu-Gi-Oh! has organized play in Managua (fan tracker listings of WCQ regional qualifiers with about 90 to 100 players, and national championships at one Managua venue), but that rests on qualifier listings and a single venue, so it was dropped. A rules site naming Ronda as Nicaragua's top card game is an SEO page and was not used. Desmoche would move to medium with a Nicaraguan press or folklore source; Lancaster's ethnography (p. 193) could be checked directly. No survey or sales data by title exists in any source found."
+}
