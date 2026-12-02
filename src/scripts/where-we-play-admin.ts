@@ -325,6 +325,7 @@ if (root) {
       map = L.map(box, { scrollWheelZoom: false }).setView([39.9, -86.1], 10);
       L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
         maxZoom: 18,
+        crossOrigin: true,
         attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
       }).addTo(map);
       layers = { venues: L.layerGroup().addTo(map), members: L.layerGroup().addTo(map), center: L.layerGroup().addTo(map) };
@@ -393,7 +394,11 @@ if (root) {
         colors: { ink: '#2B1E16', paper: '#F6EFE3', dot: color('--color-primary', '#2F5D50'), dotEdge: '#F6EFE3', label: '#F6EFE3' },
         fonts: { heading: font('h1, h2', 'Georgia, serif'), body: getComputedStyle(document.body).fontFamily },
       });
-      shareBlob = await new Promise<Blob | null>((resolve) => canvas.toBlob(resolve, 'image/png'));
+      try {
+        shareBlob = await new Promise<Blob | null>((resolve) => canvas.toBlob(resolve, 'image/png'));
+      } catch {
+        shareBlob = null;
+      }
       if (!shareBlob) throw new Error('The image could not be made. Map tiles may have been blocked.');
       if (shareImg.src.startsWith('blob:')) URL.revokeObjectURL(shareImg.src);
       const url = URL.createObjectURL(shareBlob);
