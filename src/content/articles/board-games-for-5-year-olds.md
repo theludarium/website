@@ -18,7 +18,7 @@ topPicks:
     who: "For laughs. Build a tower of cards and wait for it to fall."
     href: "https://www.amazon.com/dp/B01M8LF7IA?tag=cubecommonw0a-20"
 ---
-The best board games for 5 year olds give the child a real decision every turn and give the adult something to think about besides waiting. Outfoxed!, [Dragomino](https://link.amazon/B09WKyU19), [Rhino Hero](https://www.amazon.com/dp/B01M8LF7IA?tag=cubecommonw0a-20), [My First Castle Panic](https://www.amazon.com/dp/B07KMLHPMK?tag=cubecommonw0a-20), and [Animal Upon Animal](https://www.amazon.com/dp/B073CD98D6?tag=cubecommonw0a-20) all do that. They play in fifteen to twenty minutes, nobody needs to read, and a parent on the third play of the evening is still choosing rather than going through the motions.
+The best board games for 5 year olds give the child a real decision every turn and give the adult something to think about besides waiting. Outfoxed!, [Dragomino](https://link.amazon/B09WKyU19), [Rhino Hero](https://www.amazon.com/dp/B01M8LF7IA?tag=cubecommonw0a-20), [My First Castle Panic](https://www.amazon.com/dp/B07KMLHPMK?tag=cubecommonw0a-20), and [Animal Upon Animal](https://www.amazon.com/dp/B0DD2JZSML?tag=cubecommonw0a-20) all do that. They play in fifteen to twenty minutes, nobody needs to read, and a parent on the third play of the evening is still choosing rather than going through the motions.
 
 **The quick answer:** start with Outfoxed! (cooperative) and Dragomino (competitive). Add Rhino Hero or Animal Upon Animal for laughs. Skip Candy Land.
 
