@@ -91,7 +91,7 @@ If the declarer falls short, the defenders score for each **undertrick**: 50 per
 
 ## Where the world plays it
 
-The Game Atlas ranks contract bridge among the top games of [Australia](/world/australia/), [France](/world/france/), [Poland](/world/poland/), and [Thailand](/world/thailand/), where more than 200 schools teach it. Each country page shows how bridge fits among the other games people play there. The Atlas also ranks it in [Denmark](/world/denmark/), the [Netherlands](/world/netherlands/), and [Norway](/world/norway/). Explore every country on [The Game Atlas](/world/).
+The Game Atlas ranks contract bridge among the top games of [Australia](/world/australia/), [France](/world/france/), [Poland](/world/poland/), and [Thailand](/world/thailand/), where more than 200 schools teach it. Each country page shows how bridge fits among the other games people play there. The Atlas also ranks it in [Denmark](/world/denmark/), [Ireland](/world/ireland/), the [Netherlands](/world/netherlands/), [New Zealand](/world/new-zealand/), and [Norway](/world/norway/). Explore every country on [The Game Atlas](/world/).
 
 Bridge clubs are exactly the kind of group The Ludarium wants to give a home. We are building toward a [membership game lounge in Indianapolis](/lounges/indianapolis/), where bridge clubs, chess clubs, and every other kind of table can meet under one roof. For another classic with deep strategy, learn [how to play chess](/articles/how-to-play-chess/).
 

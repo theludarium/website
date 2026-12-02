@@ -1,0 +1,269 @@
+{
+  "iso2": "NZ",
+  "country": "New Zealand",
+  "researchedOn": "2026-12-02",
+  "summary": "New Zealand's card table looks a lot like Australia's: Five Hundred is the favourite, with cribbage and euchre close behind, and cribbage still has national club tournaments. Bridge has about 12,500 registered players in 110 clubs, and chess has a national federation more than 130 years old. Monopoly and Scrabble are the household board games, while Dungeons & Dragons and Pokémon cards have grown fast in recent years.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Five Hundred (500)",
+      "localName": "Five Hundred",
+      "slug": "five-hundred",
+      "kind": "card",
+      "why": "Card game references single out Five Hundred as the most popular card game in New Zealand, as in Australia.",
+      "evidence": [
+        {
+          "url": "https://pagat.com/national/new_zealand.html",
+          "title": "Card games in New Zealand",
+          "publisher": "Pagat",
+          "supports": "\"500 is very popular, and Solo Whist, Cribbage, Euchre (with 32 cards) and Bust (Oh Hell!) are also played.\" Also: the range of games is \"very similar to those played in Australia.\""
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/500_(card_game)",
+          "title": "500 (card game)",
+          "publisher": "Wikipedia",
+          "supports": "Lists New Zealand among the countries where the game remains popular: \"Australia, New Zealand, Canada (especially Ontario and Quebec)\"."
+        },
+        {
+          "url": "https://teara.govt.nz/en/cards-board-games-and-puzzles/print",
+          "title": "Cards, board games and puzzles",
+          "publisher": "Te Ara, the Encyclopedia of New Zealand",
+          "supports": "Search result text: poker and pontoon were the most popular card games, although during the Second World War the more complex game of 500 emerged. The page itself could not be opened (403)."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "No survey; reference sources agree. Traditional because it has no owner and uses a standard deck. Shares the slug used for Australia."
+    },
+    {
+      "rank": 2,
+      "name": "Chess",
+      "localName": "Chess",
+      "slug": "chess",
+      "kind": "board",
+      "why": "Chess has a national federation more than 130 years old, and it was the top seeded game and a semifinalist in a national newspaper vote on New Zealand's favourite board game.",
+      "evidence": [
+        {
+          "url": "https://www.newzealandchess.co.nz/",
+          "title": "New Zealand Chess Federation",
+          "publisher": "New Zealand Chess Federation",
+          "supports": "Homepage figures: \"1,500+\" active members, \"20+\" chess clubs, \"50+\" tournaments yearly, \"130+\" years."
+        },
+        {
+          "url": "https://nzherald.co.nz/sport/herald-sports-lockdown-debate-the-board-games-bracket-quarter-finals/TBDETVT4AGXA6KZW4F3XZGULE4",
+          "title": "Herald Sport's lockdown debate: The board games bracket, quarter-finals",
+          "publisher": "NZ Herald",
+          "supports": "April 2020 reader vote: chess, top seed of its half, beat Codenames with 74%; over 12,000 votes in the first round."
+        },
+        {
+          "url": "https://nzherald.co.nz/sport/herald-sports-lockdown-debate-the-board-games-bracket-semifinals/GXDPI6MBXPFBZX2MNBL33FG4SU",
+          "title": "Herald Sport's lockdown debate: The board games bracket, semifinals",
+          "publisher": "NZ Herald",
+          "supports": "April 2020: chess beat Jenga with 65% to reach the semifinal against Scrabble."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "The federation figures are undated and rounded; a search result showed a different version of the same homepage with 2,500+ members and 50+ clubs, so the exact number is uncertain. The Herald bracket is a reader vote, not a survey."
+    },
+    {
+      "rank": 3,
+      "name": "Contract bridge",
+      "localName": "Bridge",
+      "slug": "bridge",
+      "kind": "card",
+      "why": "New Zealand Bridge counts about 12,500 registered players in 110 affiliated clubs from the far north to the far south.",
+      "evidence": [
+        {
+          "url": "https://new.nzbridge.co.nz/about-nz-bridge",
+          "title": "About NZ Bridge",
+          "publisher": "New Zealand Bridge",
+          "supports": "\"New Zealand Bridge has around 12,500 registered Bridge players who belong to 110 affiliated clubs\" \"Plus many others who play socially.\""
+        },
+        {
+          "url": "https://www.nzbridge.co.nz/user/file/6223/NZ%20Bridge%20press%20kit%20updateJun25.pdf",
+          "title": "NZ Bridge press kit, June 2025",
+          "publisher": "New Zealand Bridge",
+          "supports": "Search result text for this June 2025 press kit: around 13,000 registered bridge players and 110 affiliated clubs, from Kerikeri to Invercargill. The PDF downloaded but its text could not be read."
+        }
+      ],
+      "confidence": "high",
+      "notes": "Federation data. Ranked below chess because chess has wider casual play, though no survey compares them. Five Hundred, cribbage and euchre are likely played by more people at home, but only bridge and chess have counts."
+    },
+    {
+      "rank": 4,
+      "name": "Cribbage",
+      "localName": "Cribbage",
+      "slug": "cribbage",
+      "kind": "card",
+      "why": "Cribbage has been played in New Zealand pubs and halls for generations and still has national and South Island club tournaments every year.",
+      "evidence": [
+        {
+          "url": "https://www.clubsnz.org.nz/tournaments/cribbage",
+          "title": "Cribbage Tournaments",
+          "publisher": "Clubs New Zealand",
+          "supports": "\"We organise two cribbage tournaments each year.\" \"These are hosted by member clubs.\" Lists the 2026 South Island tournament (Richmond Club) and the 2027 National (Hornby Club)."
+        },
+        {
+          "url": "https://pagat.com/national/new_zealand.html",
+          "title": "Card games in New Zealand",
+          "publisher": "Pagat",
+          "supports": "Cribbage is among the games \"also played\" in New Zealand alongside the very popular 500."
+        },
+        {
+          "url": "https://teara.govt.nz/en/cards-board-games-and-puzzles/page-2",
+          "title": "Games in colonial society",
+          "publisher": "Te Ara, the Encyclopedia of New Zealand",
+          "supports": "Search result text: cribbage, euchre and bridge were played by older children and their parents, and several of these games are still widely played in New Zealand, often in electronic versions. The page itself could not be opened (403)."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "No count of players or clubs taking part in Clubs NZ cribbage was found."
+    },
+    {
+      "rank": 5,
+      "name": "Euchre",
+      "localName": "Euchre",
+      "slug": "euchre",
+      "kind": "card",
+      "why": "Euchre, the parent of Five Hundred, is still played socially in New Zealand, usually to 11 points as in England.",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Euchre",
+          "title": "Euchre",
+          "publisher": "Wikipedia",
+          "supports": "Euchre is \"still played as a social game\" in places including New Zealand; \"In Australia and New Zealand, playing to 11 points (as in England) rather than 10 points (as in North America) is common.\""
+        },
+        {
+          "url": "https://pagat.com/national/new_zealand.html",
+          "title": "Card games in New Zealand",
+          "publisher": "Pagat",
+          "supports": "\"Euchre (with 32 cards)\" is among the games also played in New Zealand."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Reference sources only. Te Ara search results also describe euchre evenings in country halls, but the page could not be opened. Solo whist and mū tōrere are the closest alternatives."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "Monopoly",
+      "localName": "Monopoly",
+      "slug": "monopoly",
+      "kind": "board",
+      "why": "Monopoly has had New Zealand editions for decades, ten listed in all, and it won its rounds with the biggest margins in a national newspaper vote on New Zealand's favourite board game.",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_licensed_and_localized_editions_of_Monopoly:_Oceania",
+          "title": "List of licensed and localized editions of Monopoly: Oceania",
+          "publisher": "Wikipedia",
+          "supports": "Lists ten New Zealand editions, including a New Zealand Edition with \"Street names taken from cities across the country\", a 2007 New Zealand Here & Now edition, an All Blacks edition, city editions for Wellington, Christchurch, Queenstown, Dunedin and Wānaka, and a new New Zealand Edition in 2026."
+        },
+        {
+          "url": "https://nzherald.co.nz/sport/herald-sports-lockdown-debate-the-board-games-bracket-quarter-finals/TBDETVT4AGXA6KZW4F3XZGULE4",
+          "title": "Herald Sport's lockdown debate: The board games bracket, quarter-finals",
+          "publisher": "NZ Herald",
+          "supports": "April 2020 reader vote: Monopoly, the top seed, beat Boggle with 86%, the largest margin of the first round."
+        },
+        {
+          "url": "https://nzherald.co.nz/sport/herald-sports-lockdown-debate-the-board-games-bracket-semifinals/GXDPI6MBXPFBZX2MNBL33FG4SU",
+          "title": "Herald Sport's lockdown debate: The board games bracket, semifinals",
+          "publisher": "NZ Herald",
+          "supports": "April 2020: Monopoly beat The Game of Life with 82% of the vote to reach the semifinal against Cluedo."
+        },
+        {
+          "url": "https://teara.govt.nz/en/cards-board-games-and-puzzles/print",
+          "title": "Cards, board games and puzzles",
+          "publisher": "Te Ara, the Encyclopedia of New Zealand",
+          "supports": "Search result text: Monopoly is described as similarly popular, and a special New Zealand edition with local place names was produced around 1960. The page itself could not be opened (403)."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "No New Zealand survey or sales data was found. The Herald bracket is a reader vote whose final result could not be found."
+    },
+    {
+      "rank": 2,
+      "name": "Scrabble",
+      "localName": "Scrabble",
+      "slug": "scrabble",
+      "kind": "board",
+      "why": "Scrabble is widely played in New Zealand, which has an organized club and tournament scene and produced world champion Nigel Richards.",
+      "evidence": [
+        {
+          "url": "https://teara.govt.nz/en/cards-board-games-and-puzzles/print",
+          "title": "Cards, board games and puzzles",
+          "publisher": "Te Ara, the Encyclopedia of New Zealand",
+          "supports": "Search result text: the word game Scrabble, originally from the US, is widely played in New Zealand; notes Nigel Richards won his second world title in 2011. The page itself could not be opened (403)."
+        },
+        {
+          "url": "https://thespinoff.co.nz/culture/10-02-2019/bingeing-on-a-triple-triple-true-confessions-of-a-scrabble-addict",
+          "title": "Bingeing on a triple triple: True confessions of a Scrabble addict",
+          "publisher": "The Spinoff",
+          "supports": "February 2019: the New Zealand Association of Scrabble Players \"boasts 18 affiliated clubs\"; \"This year, there will be 15 tournaments across New Zealand from Whangarei in the north to Dunedin in the south.\""
+        },
+        {
+          "url": "https://nzherald.co.nz/sport/herald-sports-lockdown-debate-the-board-games-bracket-quarter-finals/TBDETVT4AGXA6KZW4F3XZGULE4",
+          "title": "Herald Sport's lockdown debate: The board games bracket, quarter-finals",
+          "publisher": "NZ Herald",
+          "supports": "April 2020 reader vote: Scrabble beat Balderdash with 84%, then beat Pictionary with 63% to reach the semifinals."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "The competitive scene is small; its rank rests on household familiarity, which no source measured."
+    },
+    {
+      "rank": 3,
+      "name": "Dungeons & Dragons",
+      "localName": "D&D",
+      "slug": "dungeons-and-dragons",
+      "kind": "roleplaying",
+      "why": "National radio and libraries describe a large D&D revival in New Zealand, with library groups booked out and game store RPG nights described as hugely popular.",
+      "evidence": [
+        {
+          "url": "https://www.rnz.co.nz/news/the-wireless/375058/a-brief-history-of-dungeons-dragons-in-aotearoa",
+          "title": "A brief history of Dungeons & Dragons in Aotearoa",
+          "publisher": "RNZ",
+          "supports": "December 2017: traces a booming 1990s D&D scene and a revival in the 2010s; a Palmerston North store's RPG nights are \"hugely popular, like, it's enormous\"; one mentor plays weekly with \"about 25 kids in total in Tauranga and Rotorua\"."
+        },
+        {
+          "url": "https://my.christchurchcitylibraries.com/blogs/post/dungeons-and-dragons-fun-for-all-ages/",
+          "title": "Dungeons and Dragons: fun for all ages",
+          "publisher": "Christchurch City Libraries",
+          "supports": "July 2020: \"Libraries across New Zealand are starting D&D groups for kids and teens and they're booked out.\""
+        },
+        {
+          "url": "https://www.rnz.co.nz/national/programmes/nights/audio/2018989013/the-welcoming-world-of-dungeons-and-dragons",
+          "title": "The welcoming world of Dungeons and Dragons",
+          "publisher": "RNZ Nights",
+          "supports": "May 2025: \"the game has seen a huge surge in popularity.\" (General, not New Zealand specific.)"
+        }
+      ],
+      "confidence": "low",
+      "notes": "Several cultural sources agree on growth, but none gives a New Zealand player count."
+    },
+    {
+      "rank": 4,
+      "name": "Pokémon Trading Card Game",
+      "localName": "Pokémon TCG",
+      "slug": "pokemon-tcg",
+      "kind": "card",
+      "why": "National news reports crowds of Pokémon card fans across the country at new releases, with stores bringing in security.",
+      "evidence": [
+        {
+          "url": "https://www.1news.co.nz/2026/09/16/pokemon-turns-30-but-the-cards-are-worth-more-than-ever/",
+          "title": "Pokémon turns 30, but the cards are worth more than ever",
+          "publisher": "1News",
+          "supports": "September 2026: \"Hundreds of Pokémon fans across the country turned up\" for a limited release; \"Extra staff and security guards were brought in at some stores to help manage the crowds\"; \"families now collect together\"."
+        },
+        {
+          "url": "https://www.rnz.co.nz/news/national/585426/collectors-fear-police-aren-t-taking-pokemon-card-thefts-seriously",
+          "title": "Collectors fear police aren't taking Pokémon card thefts seriously",
+          "publisher": "RNZ",
+          "supports": "January 2026: \"Trading cards like Pokémon have become serious business\"; a store manager: \"Each of our stores in this industry has more money (stock value) than jewellery stores.\""
+        }
+      ],
+      "confidence": "low",
+      "notes": "Both sources are about collecting and card values rather than play, and no New Zealand sales data was found (Circana's regional figures cover Australia, not New Zealand)."
+    }
+  ],
+  "openQuestions": "Only four modern picks: no New Zealand survey or sales data naming games was found (a Massey University survey of tabletop players launched in 2025 has not reported). Cluedo (a semifinalist in the 2020 NZ Herald reader vote, beating Cranium 72% and Risk 63%), Jenga, The Game of Life and Catan rest only on that one reader vote and were dropped; UNO and Ticket to Ride had no New Zealand evidence. Mū tōrere, the Māori board game played mainly in the North Island (https://en.wikipedia.org/wiki/M%C5%AB_t%C5%8Drere), is well documented as heritage but no evidence of how widely it is played today was found, so it is not ranked; slug mu-torere if added. Te Ara, the main national reference, blocked direct fetches, so its supports come from search result text. The NZ Chess Federation homepage showed different member counts in different versions (1,500+ and 2,500+). Housie was left out as a bingo-style game."
+}

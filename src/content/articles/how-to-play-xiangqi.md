@@ -81,7 +81,7 @@ Forks, pins, and discovered attacks work in xiangqi just as they do in Western c
 
 ## Where the world plays it
 
-Xiangqi ranks among the most-played games on The Game Atlas in [China](/world/china/) and [Vietnam](/world/vietnam/). See how it compares with every other game on [The Game Atlas](/world/).
+Xiangqi ranks among the most-played games on The Game Atlas in [China](/world/china/) and [Vietnam](/world/vietnam/). The Atlas also ranks it in [Singapore](/world/singapore/). See how it compares with every other game on [The Game Atlas](/world/).
 
 Looking for another classic for two? Learn [how to play Go](/articles/how-to-play-go/) or [how to play backgammon](/articles/how-to-play-backgammon/).
 

@@ -1,0 +1,245 @@
+{
+  "iso2": "HR",
+  "country": "Croatia",
+  "researchedOn": "2026-12-02",
+  "summary": "Croatia's card table splits by region: bela, its form of belote, is called the country's most popular card game and fills village tournaments in the north, while Dalmatia and Istria play briškula and trešeta with Italian-suited cards, every day in some towns. Chess has a deep organized base, with more than 11,000 players in the FIDE database and 30 grandmasters. At home, families grew up on Čovječe, ne ljuti se, Monopoly and Rizik, and Croatia got its own Monopoly edition in 2018.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Bela (Belote)",
+      "localName": "Bela (Belot)",
+      "slug": "belote",
+      "kind": "card",
+      "why": "Bela is described as the most popular card game in Croatia, is played in pairs at village and fire brigade tournaments across the north, and is spreading in Dalmatia too.",
+      "evidence": [
+        {
+          "url": "https://www.index.hr/magazin/clanak/volite-kartati-belu-probajte-otvorenu-belu/418760.aspx",
+          "title": "Volite kartati belu? Probajte Otvorenu belu",
+          "publisher": "Index.hr (26 January 2009)",
+          "supports": "\"NAJPOPULARNIJA kartaška igra u Hrvatskoj, na multiplayer portalu Igra.hr dobila je svoju otvorenu verziju\" (the most popular card game in Croatia got an open version on the Igra.hr portal)."
+        },
+        {
+          "url": "https://hr.wikipedia.org/wiki/Belot",
+          "title": "Belot",
+          "publisher": "Wikipedija",
+          "supports": "Bela is \"vrlo popularna u nekim dijelovima Hrvatske\" (very popular in some parts of Croatia), mainly central and northern Croatia and Slavonia, with rules \"vrlo slična francuskoj kartaškoj igri belote\"."
+        },
+        {
+          "url": "https://magazin.hrt.hr/price-iz-hrvatske/pakostane-zive-briskulu-kartaska-tradicija-bez-pauze-12726428",
+          "title": "Pakoštane žive briškulu: Kartaška tradicija bez pauze",
+          "publisher": "HRT Magazin (Edi Škovrlj, 19 May 2026)",
+          "supports": "In Dalmatia, \"Najčešće se igraju briškula i trešeta, a sve češće i bela\" (briškula and trešeta are played most, and bela more and more often)."
+        },
+        {
+          "url": "https://www.zagorje.com/clanak/vijesti/memorijalni-turnir-u-belotu-osvojili-filozofi",
+          "title": "Memorijalni turnir u belotu osvojili ''Filozofi''",
+          "publisher": "Zagorje.com (February 2026)",
+          "supports": "At a fire brigade's traditional tournament in Pavlovec on 21 February 2026, \"Ove godine turniru su se odazvale 32 ekipe\" (32 teams took part)."
+        },
+        {
+          "url": "https://www.zagorje.com/clanak/vijesti/mnogima-naj-kartaska-igra-prijavite-se-za-turnir-u-beli-u-zaboku-cekaju-vas",
+          "title": "[MNOGIMA NAJ KARTAŠKA IGRA] Prijavite se za turnir u beli u Zaboku, čekaju vas",
+          "publisher": "Zagorje.com (9 September 2019)",
+          "supports": "The headline calls bela \"MNOGIMA NAJ KARTAŠKA IGRA\" (for many, the best card game)."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Reuses the belote slug. English Wikipedia's Belote article lists \"Croatia: Bela or Belot\" among its variants, and Croatian Wikipedia calls the rules very similar to French belote; it is the same 32-card game family (Klaberjass lineage), also shared with Bulgaria's belot. The 'most popular' line is a 2009 news lead, not a survey. Ranked above chess because it is the one card game played nationally, while chess's edge is organized play."
+    },
+    {
+      "rank": 2,
+      "name": "Chess",
+      "localName": "Šah",
+      "slug": "chess",
+      "kind": "board",
+      "why": "Chess has Croatia's largest organized base of any tabletop game, with 11,726 players in the FIDE database, 30 grandmasters, and chess schools in clubs across Zagreb.",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Geography_of_chess",
+          "title": "Geography of chess",
+          "publisher": "Wikipedia (federation table citing the FIDE ratings database)",
+          "supports": "Lists the Hrvatski šahovski savez with 30 grandmasters and 11,726 players in the FIDE database, as of January 2024."
+        },
+        {
+          "url": "https://www.tportal.hr/vijesti/clanak/druzenje-s-malim-velikim-nadama-saha-to-nije-sport-samo-za-genijalce-dobro-utjece-na-skolu-a-kasnije-i-na-posao-foto-20230611",
+          "title": "Druženje s malim velikim nadama šaha: to nije sport samo za genijalce",
+          "publisher": "tportal.hr (Iva Vasilj, 11 June 2023)",
+          "supports": "ŠK Novi Zagreb runs a chess school at one of \"devet njih u Zagrebu i Zagrebačkoj županiji\" (nine locations in Zagreb and Zagreb County) \"koju pohađa oko 200 djece\" (attended by about 200 children); interest has held steady with \"mala renesansa\" (a small revival) after The Queen's Gambit."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "The FIDE count includes everyone in the database, not active players, and no current federation membership total was found on the Hrvatski šahovski savez site."
+    },
+    {
+      "rank": 3,
+      "name": "Briškula (Briscola)",
+      "localName": "Briškula",
+      "slug": "briscola",
+      "kind": "card",
+      "why": "Briškula is the signature card game of Dalmatia, played daily in coastal towns with Italian-suited cards and kept alive by tavern tournaments and a friendship tournament running since 1978.",
+      "evidence": [
+        {
+          "url": "https://magazin.hrt.hr/price-iz-hrvatske/pakostane-zive-briskulu-kartaska-tradicija-bez-pauze-12726428",
+          "title": "Pakoštane žive briškulu: Kartaška tradicija bez pauze",
+          "publisher": "HRT Magazin (Edi Škovrlj, 19 May 2026)",
+          "supports": "\"Najčešće se igraju briškula i trešeta\"; the local tourist board director: \"Briškula i trešeta se u Pakoštanima igra i petkom i svetkom i ljeti i zimi, odnosno svaki dan\" (played on weekdays and holidays, summer and winter, that is, every day)."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Briscola",
+          "title": "Briscola",
+          "publisher": "Wikipedia",
+          "supports": "\"In Slovenia, Croatia and Montenegro, the briscola game is called briškula and it is played predominantly in the coastal\" regions; describes a popular local variation, \"briškula Dalmatian style or dupla briškula\"."
+        },
+        {
+          "url": "https://www.pagat.com/national/croatia.html",
+          "title": "Card games in Croatia",
+          "publisher": "Pagat.com (John McLeod)",
+          "supports": "Briškula is \"the Croatian equivalent of the Italian game Briscola\", played on the coast with the 40-card Trieste-pattern Italian pack."
+        },
+        {
+          "url": "https://total-croatia-news.com/destinations/destination-split/split-blog/tell-me-something-about-split/briskula-treseta-karambol-balota-picigindalmatian-pastimes/",
+          "title": "Briškula, Trešeta, Karambol, Balota, Picigin…Dalmatian Pastimes",
+          "publisher": "Total Croatia News (10 June 2013)",
+          "supports": "\"Briškula and Trešeta are popular card games played in Dalmatia, particularly in Split\"; briškula is \"the simplest and most popular\" of the two."
+        },
+        {
+          "url": "https://www.novilist.hr/rijeka-regija/opatija/na-turniru-prijateljstva-u-briskuli-i-treseti-u-opatiji-sudjelovalo-stotinjak-igraca-iz-18-talijanskih-zajednica",
+          "title": "Na Turniru prijateljstva u briškuli i trešeti u Opatiji sudjelovalo stotinjak igrača iz 18 talijanskih zajednica",
+          "publisher": "Novi list (23 May 2022)",
+          "supports": "The 43rd friendship tournament in briškula and trešeta, held \"od 1978. godine\", drew about a hundred players (\"stotinjak igrača\") from 18 Italian community groups in Croatia and Slovenia."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Reuses the briscola slug: Pagat and Wikipedia both describe briškula as the same game as Italian briscola under a Croatian name. Regional to the Adriatic coast (Dalmatia, Istria, Kvarner), which is why it ranks below bela and chess. No player counts."
+    },
+    {
+      "rank": 4,
+      "name": "Trešeta (Tressette)",
+      "localName": "Trešeta (Treseta in Dubrovnik)",
+      "slug": "tressette",
+      "kind": "card",
+      "why": "Trešeta, the partnership trick game played with the same Italian-suited pack, is the usual follow-up to a round of briškula and is very popular on the Croatian coast, especially in Dalmatia.",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tressette",
+          "title": "Tressette",
+          "publisher": "Wikipedia",
+          "supports": "\"Trešeta is a variant very popular on Croatian Adriatic coast, particularly in Dalmatia\"; tressette is popular in \"coastal Croatia (Istria and Dalmatia)\"; \"The Croatian variant is played in a clockwise order\"."
+        },
+        {
+          "url": "https://www.pagat.com/national/croatia.html",
+          "title": "Card games in Croatia",
+          "publisher": "Pagat.com (John McLeod)",
+          "supports": "Trešeta, known in Dubrovnik as Treseta, is \"the Croatian version of the Italian game Tressette.\""
+        },
+        {
+          "url": "https://magazin.hrt.hr/price-iz-hrvatske/pakostane-zive-briskulu-kartaska-tradicija-bez-pauze-12726428",
+          "title": "Pakoštane žive briškulu: Kartaška tradicija bez pauze",
+          "publisher": "HRT Magazin (Edi Škovrlj, 19 May 2026)",
+          "supports": "\"Najčešće se igraju briškula i trešeta\" (briškula and trešeta are played most often) in Dalmatia."
+        },
+        {
+          "url": "https://www.novilist.hr/rijeka-regija/opatija/na-turniru-prijateljstva-u-briskuli-i-treseti-u-opatiji-sudjelovalo-stotinjak-igraca-iz-18-talijanskih-zajednica",
+          "title": "Na Turniru prijateljstva u briškuli i trešeti u Opatiji sudjelovalo stotinjak igrača iz 18 talijanskih zajednica",
+          "publisher": "Novi list (23 May 2022)",
+          "supports": "Trešeta is played alongside briškula at the friendship tournament running since 1978, with about a hundred players."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Reuses the tressette slug: Pagat and Wikipedia describe trešeta as the Croatian version of tressette with the same 40-card pack and card ranking; the Croatian form differs in small points such as clockwise play. Total Croatia News notes it is usually played after briškula, so the two share a table; it ranks just below briškula because sources call briškula the more popular of the pair."
+    },
+    {
+      "rank": 5,
+      "name": "Ludo",
+      "localName": "Čovječe, ne ljuti se",
+      "slug": "ludo",
+      "kind": "board",
+      "why": "Čovječe, ne ljuti se is named by Croatian media as one of the first board games people think of and one of the classics a generation grew up with.",
+      "evidence": [
+        {
+          "url": "https://www.tportal.hr/tehno/clanak/mislite-da-se-igrati-moze-samo-uz-pomoc-strojeva-uronite-s-nama-u-svijet-drustvenih-igara-20241111",
+          "title": "Mislite da se igrati može samo uz pomoć strojeva? Uronite s nama u svijet društvenih igara",
+          "publisher": "tportal.hr (Stjepan Mati, 11 November 2024)",
+          "supports": "On hearing the words board games, what comes to mind first is \"vjerojatno su djetinjstvo te Čovječe, ne ljuti se, Monopoly, Rizik, Scrabble ili Uno.\""
+        },
+        {
+          "url": "https://www.tportal.hr/tehno/clanak/zelite-istraziti-svijet-drustvenih-igara-pripremili-smo-mali-vodic-za-vas-20241123",
+          "title": "Želite istražiti svijet društvenih igara? Pripremili smo mali vodič za vas",
+          "publisher": "tportal.hr (Stjepan Mati, 23 November 2024)",
+          "supports": "Monopoly, Rizik and Čovječe ne ljuti se are classics \"uz koje smo odrasli, ali koje je vrijeme pregazilo\" (that we grew up with, but that time has overtaken)."
+        },
+        {
+          "url": "https://www.srednja.hr/novosti/najpopularnije-drustvene-igre-medu-hrvatskom-mladezi/",
+          "title": "Najpopularnije društvene igre među hrvatskom mladeži",
+          "publisher": "Srednja.hr (Ivan Božić, 12 November 2013)",
+          "supports": "Lists Čovječe ne ljuti se among \"neke od najpopularnijih društvenih igara među hrvatskom mladeži\" (some of the most popular board games among Croatian youth)."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Counted as ludo under the settled rule: Čovječe, ne ljuti se is the local name of Mensch ärgere Dich nicht. Two tportal pieces by the same writer plus an editorial list, no data. Remi (rummy), tablić and šnaps are listed by Pagat as Croatian card games but no Croatian source on how widely they are played was found."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "Monopoly",
+      "localName": "Monopoly",
+      "slug": "monopoly",
+      "kind": "board",
+      "why": "Monopoly is the first modern board game Croatians name, and in 2018 Croatia got its own national edition with landmarks chosen from more than 5,000 public suggestions.",
+      "evidence": [
+        {
+          "url": "https://n1info.hr/english/news/a319413-Croatia-gets-its-own-Monopoly-edition/",
+          "title": "Croatia gets its own Monopoly edition",
+          "publisher": "N1 Croatia (24 August 2018)",
+          "supports": "A \"Croatian edition of the world's bestselling board game Monopoly, the first that features places from all over the country\", with places \"selected from over 5,000 landmarks\" suggested by the public."
+        },
+        {
+          "url": "https://www.timeout.com/croatia/news/the-game-is-on-for-croatias-first-monopoly-board-072418",
+          "title": "The game is on for Croatia's first Monopoly board",
+          "publisher": "Time Out Croatia (24 July 2018)",
+          "supports": "The Croatian edition \"has finally been released\"; the public long-list \"included over 5,000 potential landmarks\", with Plitvice, Dubrovnik and Hvar ranked highest."
+        },
+        {
+          "url": "https://www.tportal.hr/tehno/clanak/mislite-da-se-igrati-moze-samo-uz-pomoc-strojeva-uronite-s-nama-u-svijet-drustvenih-igara-20241111",
+          "title": "Mislite da se igrati može samo uz pomoć strojeva? Uronite s nama u svijet društvenih igara",
+          "publisher": "tportal.hr (Stjepan Mati, 11 November 2024)",
+          "supports": "Names Monopoly among the first games readers think of: \"Čovječe, ne ljuti se, Monopoly, Rizik, Scrabble ili Uno.\""
+        },
+        {
+          "url": "https://www.srednja.hr/novosti/najpopularnije-drustvene-igre-medu-hrvatskom-mladezi/",
+          "title": "Najpopularnije društvene igre među hrvatskom mladeži",
+          "publisher": "Srednja.hr (Ivan Božić, 12 November 2013)",
+          "supports": "Puts Monopol first in its list of some of the most popular board games among Croatian youth; one student says \"Najomiljenije su mi uno, monopoly i pictionary.\""
+        }
+      ],
+      "confidence": "medium",
+      "notes": "No Croatian sales figures found. The national edition and repeated media mentions agree, but none of them measures play."
+    },
+    {
+      "rank": 2,
+      "name": "Risk",
+      "localName": "Rizik",
+      "slug": "risk",
+      "kind": "board",
+      "why": "Rizik is named in Croatian media alongside Monopoly as one of the board games Croatians grew up with.",
+      "evidence": [
+        {
+          "url": "https://www.tportal.hr/tehno/clanak/zelite-istraziti-svijet-drustvenih-igara-pripremili-smo-mali-vodic-za-vas-20241123",
+          "title": "Želite istražiti svijet društvenih igara? Pripremili smo mali vodič za vas",
+          "publisher": "tportal.hr (Stjepan Mati, 23 November 2024)",
+          "supports": "Monopoly, Rizik and Čovječe ne ljuti se are classics \"uz koje smo odrasli\" (that we grew up with)."
+        },
+        {
+          "url": "https://www.srednja.hr/novosti/najpopularnije-drustvene-igre-medu-hrvatskom-mladezi/",
+          "title": "Najpopularnije društvene igre među hrvatskom mladeži",
+          "publisher": "Srednja.hr (Ivan Božić, 12 November 2013)",
+          "supports": "Lists Rizik among some of the most popular board games among Croatian youth."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Reuses the risk slug. Editorial mentions only, matching the pattern found for Serbia (Riziko) but with thinner Croatian evidence."
+    }
+  ],
+  "openQuestions": "No Croatian survey or sales data on tabletop games was found, so both lists rest on media and organized play. Traditional rank 1 is open between bela (called the most popular card game, played nationally) and chess (best measured, 11,726 FIDE players); bela was preferred because chess's numbers measure organized play. Remi (rummy), tablić (reuse tablic if added), šnaps and trijumf are listed by Pagat as Croatian card games, but no Croatian source on their reach was found. Modern picks are thin: UNO, Scrabble and Activity are named only in passing (one tportal sentence, one student's quote, retailer listings), so they were left off; Pokémon TCG and Magic rest on one Zagreb shop's sales and were dropped. Dnevnik.hr, Jutarnji list, Večernji list, 24sata and Slobodna Dalmacija could not be fetched or searched by the tools used, so coverage from those outlets is missing; a Hrčak ethnographic paper on bela during the 1990s could not be read (PDF text not extractable). No new slugs; reused belote, chess, briscola, tressette, ludo, monopoly, risk, catan. Catan was dropped on review: it rested on one Zagreb shop's list, a general guide and the first Croatian edition, which is not enough."
+}

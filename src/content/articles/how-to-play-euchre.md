@@ -103,7 +103,7 @@ The first team to reach **10 points** wins the game. Some groups play to 5 or 7 
 
 ## Where the world plays it
 
-Euchre ranks among the most-played games on The Game Atlas in [Australia](/world/australia/) and [Canada](/world/canada/), where it ranks first among traditional games. See how it compares with every other game on [The Game Atlas](/world/).
+Euchre ranks among the most-played games on The Game Atlas in [Australia](/world/australia/) and [Canada](/world/canada/), where it ranks first among traditional games. The Atlas also ranks it in [New Zealand](/world/new-zealand/). See how it compares with every other game on [The Game Atlas](/world/).
 
 ## Sources
 

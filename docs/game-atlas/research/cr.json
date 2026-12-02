@@ -1,0 +1,125 @@
+{
+  "iso2": "CR",
+  "country": "Costa Rica",
+  "researchedOn": "2026-12-02",
+  "summary": "Costa Rica's best documented table game is chess: a 2022 law declared teaching it in schools a matter of public interest, and the federation reports about 1,200 active players. Dominoes is played across the Caribbean side of the region and at the Golden Games for older adults, and San José hosted an international dominoes championship in 2011. The best loved homegrown board game is Gran Banco, a property trading game built on Costa Rican towns, now out of print, while a small hobby scene of game pubs, cafes, and the PlayCon convention has held national tournaments for Magic: The Gathering and Carcassonne.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Chess",
+      "localName": "Ajedrez",
+      "slug": "chess",
+      "kind": "board",
+      "why": "Chess has a national federation with about 1,200 active players, a yearly national championship, and a 2022 law that makes teaching it in schools a matter of public interest.",
+      "evidence": [
+        {
+          "url": "https://www.fide.com/?p=44350",
+          "title": "How Costa Rica plans to bring chess into the classroom",
+          "publisher": "FIDE (International Chess Federation)",
+          "supports": "20 March 2026: \"According to local federation figures, it has about 1,200 active players.\" Law No. 10187 (2022) made promoting chess teaching in the education system a matter of public interest; the pilot's \"first phase will involve ten schools and 25 classroom teachers.\""
+        },
+        {
+          "url": "https://delfino.cr/2022/03/oficial-colegios-y-escuelas-deberan-ensenar-el-ajedrez-segun-proyecto-de-ley-recien-aprobado",
+          "title": "Oficial: colegios y escuelas deberán enseñar el ajedrez, según proyecto de ley recién aprobado",
+          "publisher": "Delfino.cr",
+          "supports": "23 March 2022: the law declares \"de interés público la enseñanza del ajedrez y la promoción de su práctica\"; education authorities \"deberán promover la enseñanza y práctica del ajedrez en centros educativos como una actividad deportiva,\" and the Ministry of Education may sign cooperation agreements with the Federación Central de Ajedrez de Costa Rica."
+        },
+        {
+          "url": "https://delfino.cr/2026/02/nueva-generacion-de-ajedrecistas-ticos-impone-condiciones-en-el-campeonato-nacional-2026",
+          "title": "Nueva generación de ajedrecistas ticos impone condiciones en el Campeonato Nacional 2026",
+          "publisher": "Delfino.cr",
+          "supports": "16 February 2026: the 2026 national championship, played round robin over eleven rounds, marked the rise of \"una nueva generación en la élite costarricense.\""
+        }
+      ],
+      "confidence": "medium",
+      "notes": "The 1,200 figure is the federation's own count of active players as reported by FIDE, a small share of the population; the school program is still a pilot. The federation is called the Federación Central de Ajedrez de Costa Rica in the law. The FIDE development report for Costa Rica (2023) and ICODER's report on the 2024 Juegos Deportivos Nacionales were found but came back as unreadable PDFs, so nothing from them is cited."
+    },
+    {
+      "rank": 2,
+      "name": "Dominoes",
+      "localName": "Dominó",
+      "slug": "dominoes",
+      "kind": "tile",
+      "why": "Dominoes is named among the Caribbean region's strong domino countries, is an event at Costa Rica's Golden Games for older adults, and San José hosted an international championship in 2011.",
+      "evidence": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Domin%C3%B3",
+          "title": "Dominó",
+          "publisher": "Wikipedia (Spanish)",
+          "supports": "\"Toda una mezcla cultural que en el Caribe hace fuerte presencia en países como Jamaica, Costa Rica, Aruba, Cuba, Nicaragua,\" República Dominicana, Panamá, Colombia, Chile y España."
+        },
+        {
+          "url": "https://ticotimes.net/2015/10/04/golden-games-challenge-stereotypes-about-aging",
+          "title": "Golden Games challenge stereotypes about aging",
+          "publisher": "The Tico Times",
+          "supports": "4 October 2015: dominoes is one of the events of the Juegos Dorados (Golden Games) for adults over 60 held around Costa Rica; at one regional meet \"400 older adults met\" from \"the twelve participating groups.\""
+        },
+        {
+          "url": "https://eldia.com.do/republica-dominicana-gana-ix-campeonato-de-domino/",
+          "title": "República Dominicana gana IX Campeonato de Dominó",
+          "publisher": "El Día (Dominican Republic)",
+          "supports": "13 June 2011: the ninth championship of the Federación Internacional de Dominó (FID) was held at the Hotel Barceló Palacio in \"la ciudad de San José, capital de este país,\" \"Con la participación de 19 países del mundo.\""
+        }
+      ],
+      "confidence": "low",
+      "notes": "No Costa Rican press piece about everyday dominoes play, and no Costa Rican dominoes federation, league, or player count, was found. The championship evidence is about hosting an international event, and the Golden Games evidence is one event among several. Dominoes is said to be part of Afro-Caribbean life in Limón (EcuRed), but the page timed out and could not be checked."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "Gran Banco (Costa Rican property trading game)",
+      "localName": "Gran Banco",
+      "slug": "gran-banco",
+      "kind": "board",
+      "why": "Gran Banco, a Monopoly style game built on Costa Rican towns, sold for decades and is described as the board game that left the deepest mark on Costa Ricans; it also inspired Guatemala's Bancopoly.",
+      "evidence": [
+        {
+          "url": "https://www.elfinancierocr.com/estilo-de-vida/gran-banco-cumple-50-anos-por-que-el-juego-de-su/GM7DQFNKFJFPPJ2XQKV4XMFHOE/story/",
+          "title": "¿Qué pasó con el juego Gran Banco? Ahora es una gema perdida",
+          "publisher": "El Financiero (Costa Rica)",
+          "supports": "24 September 2025: \"pocos juegos de mesa han dejado una huella tan profunda en los ticos como el Gran Banco\"; \"Durante esas décadas, el juego ganó popularidad y se vendía en tiendas y librerías como Dimaco, La Gloria\"; made by Fotorama de Centroamérica S.A. in the 1980s and 1990s; production of the last edition stopped around 2022 and the rights belong to Toys de Costa Rica; stores now sell Super Banco, made by the Colombian company Ronda."
+        },
+        {
+          "url": "https://lahora.gt/lh-comercial/redaccioncomercial/2024/11/26/bancopoly-cumple-45-anos-y-bi-mazda-y-otras-marcas-se-unen-a-la-celebracion-en-una-edicion-especial/",
+          "title": "Bancopoly cumple 45 años y BI, Mazda y otras marcas se unen a la celebración en una edición especial",
+          "publisher": "La Hora (Guatemala, LH Comercial)",
+          "supports": "26 November 2024: \"En 1976 Marco Antonio Dorigoni González creo Bancopoly inspirado en los juegos de mesa «Gran Banco» de Costa Rica\" and Monopoly."
+        },
+        {
+          "url": "https://worldofmonopoly.com/albert/costa_rica.htm",
+          "title": "Costa Rica",
+          "publisher": "World of Monopoly (collector catalog)",
+          "supports": "Catalogs Gran Banco, model 99, by Fotorama de Centroamerica S.A., with 22 Costa Rican towns from Talamanca and Isla del Coco to San José; houses are carts, horses, and bulls and hotels are haciendas."
+        }
+      ],
+      "confidence": "low",
+      "notes": "New slug: a separate owned product, like Guatemala's Bancopoly or Colombia's Tío Rico. Modern because it was a published, owned game. Ranked first because it is the only modern game with a dedicated national press article about its place in Costa Rican life, but the popularity claim is the writer's judgment, not data, and the game has been out of print since about 2022. Super Banco (Ronda), which stores now sell in its place, is a different product with no Costa Rican evidence of its own. The collector catalog dates Gran Banco to 1950 with a question mark; El Financiero says the earliest press mention found is from March 1973."
+    },
+    {
+      "rank": 2,
+      "name": "Magic: The Gathering",
+      "localName": "Magic: The Gathering",
+      "slug": "magic",
+      "kind": "card",
+      "why": "Magic has had a national tournament covered by La Nación and is the first card game featured at PlayCon, which Teletica calls the country's largest game convention.",
+      "evidence": [
+        {
+          "url": "https://www.nacion.com/viva/entretenimiento/carcassonne-y-magic-the-gathering-seran-la/ZVO5HEKETJFTNHONGYED7TSAFI/story/",
+          "title": "Carcassonne y Magic The Gathering serán la sensación en el Irazú",
+          "publisher": "La Nación (Costa Rica)",
+          "supports": "30 June 2018: \"El Torneo Nacional de Magic: The Gathering se realizará en el Hotel Best Western Irazú,\" entry ¢34,500, with a playmat for the first 100 registered; organized by the owners of the Avalon store."
+        },
+        {
+          "url": "https://www.teletica.com/life-feed/vuelve-playcon-la-convencion-de-juegos-mas-grande-del-pais_386436",
+          "title": "Vuelve 'PlayCon', la convención de juegos más grande del país",
+          "publisher": "Teletica",
+          "supports": "11 June 2025: PlayCon's program of board games, roleplaying games, and TCGs lists tournaments for Magic: The Gathering, Flesh and Blood, One Piece, Pokémon, and Dragon Ball Super card games, plus Carcassonne."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Both sources show organized play at single events, not how many people play; no attendance figures were given. Pokémon TCG appears only in the PlayCon list (a 2016 CRHoy piece on Costa Ricans at the Pokémon World Championships was about the video game), so it was not picked."
+    }
+  ],
+  "openQuestions": "Only two traditional and three modern games could be defended, and the modern list is all low confidence. No Costa Rican survey of games played and no toy market data by title were found. Monopoly was not picked: the only Costa Rican evidence is El Financiero calling it the \"afamado Monopoly\" in its Gran Banco article and a collector catalog noting that Parker Brothers' international Spanish edition was sold across Latin America including Costa Rica, which says nothing about how widely it is played. UNO and Jenga had no Costa Rican source at all. Checkers (damas), rummy, poker, and gin appear in one Tico Times piece (16 November 2023) on Costa Rican house rules ('Checkers a la Tico' with long jumping kings, wild 2s in card games), which suggests they are commonly played but is a single general article, so none was picked; checkers is the strongest candidate for a third traditional game if a second source turns up. Tute is called a Costa Rican favorite only on an SEO card game site, which the rulebook does not accept. Chances and the national lottery are lotteries and excluded. Board game venues exist (ManQala Boardgames and Beer in Barrio Escalante with more than 275 games, La República 2018; Daisu Board Game Café, Teletica 2021), but neither article names games. Possible follow ups: the Federación Central de Ajedrez's own membership data, ICODER's Juegos Deportivos Nacionales reports, and the Ministry of Culture's Afro-descendant intangible heritage inventory, which may document dominoes in Limón. Carcassonne was dropped on review: its support was a national qualifier for the world final and a convention program, which show organized play exists, not how widely it is played."
+}

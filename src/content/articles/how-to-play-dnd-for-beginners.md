@@ -93,7 +93,7 @@ It also helps to know what D&D is not. It is not improv theater with a grade at 
 
 ## Where the world plays it
 
-Dungeons & Dragons ranks among the most popular modern games in [Australia](/world/australia/) on The Game Atlas. Explore what every country plays on [The Game Atlas](/world/).
+Dungeons & Dragons ranks among the most popular modern games in [Australia](/world/australia/) on The Game Atlas. The Atlas also ranks it in [New Zealand](/world/new-zealand/). Explore what every country plays on [The Game Atlas](/world/).
 
 ## FAQ
 

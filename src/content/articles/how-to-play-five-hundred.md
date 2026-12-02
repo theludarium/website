@@ -110,7 +110,7 @@ A team **wins** when it reaches 500 or more **by making a contract**. Reaching 5
 
 ## Where the world plays it
 
-Five Hundred was invented in the United States, but its real home today is [Australia](/world/australia/), where card game references call it the national card game, and the same versions are played in New Zealand. See what else Australians play, and explore every country, on [The Game Atlas](/world/).
+Five Hundred was invented in the United States, but its real home today is [Australia](/world/australia/), where card game references call it the national card game, and the same versions are played in New Zealand. The Atlas also ranks it in [New Zealand](/world/new-zealand/). See what else Australians play, and explore every country, on [The Game Atlas](/world/).
 
 ## Sources
 

@@ -86,7 +86,7 @@ Hasbro has also made other versions over the years, such as **Connect 4x4**, a l
 
 ## Where the world plays it
 
-Connect Four is played around the world, and in [Egypt](/world/egypt/) it became a homegrown product. Egyptian press in 2016 named it, alongside Bank El Haz (the local Monopoly) and Cluedo, as one of the family games that moved from imports to fully Egyptian manufacture. See what else Egypt plays, and explore the rest of the world, on [The Game Atlas](/world/).
+Connect Four is played around the world, and in [Egypt](/world/egypt/) it became a homegrown product. Egyptian press in 2016 named it, alongside Bank El Haz (the local Monopoly) and Cluedo, as one of the family games that moved from imports to fully Egyptian manufacture. The Atlas also ranks it in [Ireland](/world/ireland/). See what else Egypt plays, and explore the rest of the world, on [The Game Atlas](/world/).
 
 ## Sources
 

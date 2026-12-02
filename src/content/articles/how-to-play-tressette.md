@@ -95,7 +95,7 @@ Taking all ten tricks in a hand is a **cappotto**, and in Pagat's rules it wins 
 
 ## Where the world plays it
 
-Tressette ranks fifth among traditional games on our page for [Italy](/world/italy/). Italian Wikipedia says it is played mainly in Italy, and also in Dalmatia and Slovenia, where Venetian rule left its mark. The same page names a Latin poem about the game published in 1726, and the *Codice di Chitarrella*, published in Naples from 1840, as early descriptions. See the rest of the world's favorites on [The Game Atlas](/world/).
+Tressette ranks fifth among traditional games on our page for [Italy](/world/italy/). Italian Wikipedia says it is played mainly in Italy, and also in Dalmatia and Slovenia, where Venetian rule left its mark. The same page names a Latin poem about the game published in 1726, and the *Codice di Chitarrella*, published in Naples from 1840, as early descriptions. The Atlas also ranks it in [Croatia](/world/croatia/). See the rest of the world's favorites on [The Game Atlas](/world/).
 
 ## Sources
 

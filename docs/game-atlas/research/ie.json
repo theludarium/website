@@ -1,0 +1,281 @@
+{
+  "iso2": "IE",
+  "country": "Ireland",
+  "researchedOn": "2026-12-02",
+  "summary": "Ireland's own card game is Twenty-Five, with its longer cousin Forty-Five, played in rural pubs, kitchens and parish card drives where the prize might be a Christmas turkey. At home, Irish families reach for the same board games as their neighbours: Monopoly leads every Irish poll, followed by Scrabble, Trivial Pursuit and Connect Four. Chess is booming in Irish primary schools, and bridge has a long club tradition across the country.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Twenty-Five (and Forty-Five)",
+      "localName": "Twenty-Five, Forty-Five (Cúig Fichead)",
+      "slug": "twenty-five",
+      "kind": "card",
+      "why": "Reference works and Irish newspapers agree that Twenty-Five is Ireland's national card game, played widely in rural pubs, at home, and at card drives and charity nights.",
+      "evidence": [
+        {
+          "url": "https://pagat.com/spoil5/25.html",
+          "title": "Twenty-Five, Fifty-Five, One Hundred and Ten",
+          "publisher": "Pagat",
+          "supports": "\"Twenty-Five could be considered the national card game of Ireland: it is played widely in rural pubs and at home.\""
+        },
+        {
+          "url": "https://www.pagat.com/national/ireland.html",
+          "title": "Card games in Ireland",
+          "publisher": "Pagat",
+          "supports": "\"The national game is Twenty-Five, a game of the Spoil Five group\"; lists 45 as a variation of 25."
+        },
+        {
+          "url": "https://www.irishexaminer.com/lifestyle/arid-30842366.html",
+          "title": "25 ... What do you know about Ireland's national card game?",
+          "publisher": "Irish Examiner",
+          "supports": "2018: \"Recognised by many as the national card game of Ireland\"; weekly games are \"held up and down the country in rural and urban areas\", including a game in Tubber, Co. Clare running for \"close to 40 years\" that draws \"upwards of 50 players per night\"."
+        },
+        {
+          "url": "https://www.farmersjournal.ie/life/l2/folklore-the-prize-of-a-fattened-turkey-is-an-essential-part-of-tradition-894053",
+          "title": "Folklore: the prize of a fattened turkey is an essential part of tradition",
+          "publisher": "Irish Farmers Journal",
+          "supports": "December 2025: of the card games played at Christmas, \"by far the most popular was known as 'Twenty-five'\" (\"along with its variations of 'Forty-five' and 'One hundred and ten'\"); \"Pubs and clubs all over the country enticed the Christmas custom and charity fund-raisers with games of forty-five\"."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Twenty-five_(card_game)",
+          "title": "Twenty-five (card game)",
+          "publisher": "Wikipedia",
+          "supports": "\"Twenty-five is the Irish national card game, which also underlies the Canadian game of Forty-fives\"; Forty-Five is \"the extension of Twenty-Five\"; the Irish word cúig means both five and trick."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "New slug. Twenty-Five and Forty-Five are the same game played to a different target score, so they merge into one pick. No survey names it, but a 2018 Lottoland survey of over 1,000 Irish adults (Empathy Research) found \"Card Games\" the top Christmas pick at 28%, ahead of Monopoly at 20%, without naming which card game (https://spin1038.com/news-and-sport/traditional-card-games-set-dominate-christmas-year-233685). Ranked first on that and the strong cultural agreement. Traditional: a folk game of the Spoil Five family played with a standard deck."
+    },
+    {
+      "rank": 2,
+      "name": "Snakes and Ladders",
+      "localName": "Snakes and Ladders",
+      "slug": "snakes-and-ladders",
+      "kind": "board",
+      "why": "The second favourite Christmas board game of Irish adults in a national survey, and the top pick among those aged 55 and over.",
+      "evidence": [
+        {
+          "url": "https://www.slideshare.net/slideshow/argos-christmas-research-december-2013/29318712",
+          "title": "Argos Christmas Nostalgia Research, December 2013",
+          "publisher": "Amárach Research for Argos",
+          "supports": "Online survey of 1,000 Irish adults aged 15+, nationally representative quotas: favourite Christmas board game, Snakes and Ladders 16%, second behind Monopoly (24%); board games for this Christmas, Snakes and Ladders 15%."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "One national survey from a research firm, now dated (2013). Traditional: a folk game with no owner."
+    },
+    {
+      "rank": 3,
+      "name": "Chess",
+      "localName": "Chess (Ficheall)",
+      "slug": "chess",
+      "kind": "board",
+      "why": "Chess shows up in Irish board game polls and is booming in schools, where registered student players rose from 200 to more than 10,500 in seven years.",
+      "evidence": [
+        {
+          "url": "https://www.irishtimes.com/ireland/education/2025/04/01/theres-surprise-anger-frustration-why-chess-is-taking-off-in-primary-schools",
+          "title": "'There's surprise, anger, frustration': Why chess is taking off in primary schools",
+          "publisher": "The Irish Times",
+          "supports": "April 2025: Ficheall.ie student registrations \"soared from 200 in 2017 to more than 10,500 in 2024\"; schools in chess tournaments \"surged from 37 to 650 over the same period\"."
+        },
+        {
+          "url": "https://www.slideshare.net/slideshow/argos-christmas-research-december-2013/29318712",
+          "title": "Argos Christmas Nostalgia Research, December 2013",
+          "publisher": "Amárach Research for Argos",
+          "supports": "Survey of 1,000 Irish adults aged 15+: chess 4% as favourite Christmas board game; 10% as a board game for this Christmas."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Irish_Chess_Union",
+          "title": "Irish Chess Union",
+          "publisher": "Wikipedia",
+          "supports": "The Irish Chess Union has governed chess in Ireland \"since its formation in 1912\"; \"Chess has been played in Ireland since medieval times.\""
+        }
+      ],
+      "confidence": "high",
+      "notes": "No official Irish Chess Union membership total was found. Ranked below Snakes and Ladders, which polled higher, but above draughts because of the large organized and school scene."
+    },
+    {
+      "rank": 4,
+      "name": "Draughts",
+      "localName": "Draughts",
+      "slug": "checkers",
+      "kind": "board",
+      "why": "Draughts placed third among favourite Christmas board games of Irish adults, ahead of chess.",
+      "evidence": [
+        {
+          "url": "https://www.slideshare.net/slideshow/argos-christmas-research-december-2013/29318712",
+          "title": "Argos Christmas Nostalgia Research, December 2013",
+          "publisher": "Amárach Research for Argos",
+          "supports": "Survey of 1,000 Irish adults aged 15+: draughts 7% as favourite Christmas board game (third); 13% as a board game for this Christmas."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "One national survey, 2013. English draughts on an 8x8 board, so it uses the shared checkers slug."
+    },
+    {
+      "rank": 5,
+      "name": "Contract bridge",
+      "localName": "Bridge",
+      "slug": "bridge",
+      "kind": "card",
+      "why": "Ireland's bridge association, founded in 1932, represents hundreds of clubs and once counted more than 34,000 members.",
+      "evidence": [
+        {
+          "url": "https://www.cbai.ie/about/",
+          "title": "About the CBAI",
+          "publisher": "Contract Bridge Association of Ireland",
+          "supports": "\"The Contract Bridge Association of Ireland was founded in 1932.\" \"The CBAI represents more than 550 clubs, organised into thirteen geographic regions\"; elsewhere on the same page, \"approximately 500 affiliated clubs and their members\"."
+        },
+        {
+          "url": "https://www.irishtimes.com/news/bridge-1.290847",
+          "title": "Bridge",
+          "publisher": "The Irish Times",
+          "supports": "July 2000: \"The membership of the Contract Bridge Association of Ireland now totals 34,057.\""
+        }
+      ],
+      "confidence": "high",
+      "notes": "The member count is from 2000 and no current total was found; the club counts on the CBAI page are undated and disagree (500 vs 550). Whist drives are a strong alternative for this spot: many parish and community notices advertise them, but no national figure was found."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "Monopoly",
+      "localName": "Monopoly",
+      "slug": "monopoly",
+      "kind": "board",
+      "why": "Monopoly is the top board game in every Irish poll found, from 2013 to 2020.",
+      "evidence": [
+        {
+          "url": "https://www.slideshare.net/slideshow/argos-christmas-research-december-2013/29318712",
+          "title": "Argos Christmas Nostalgia Research, December 2013",
+          "publisher": "Amárach Research for Argos",
+          "supports": "Survey of 1,000 Irish adults aged 15+: Monopoly 24% as favourite Christmas board game, first; 39% as a board game for this Christmas, first."
+        },
+        {
+          "url": "https://spin1038.com/news-and-sport/traditional-card-games-set-dominate-christmas-year-233685",
+          "title": "Traditional card games set to dominate Christmas this year",
+          "publisher": "SPIN 1038 (Lottoland survey by Empathy Research)",
+          "supports": "December 2018, over 1,000 Irish adults: Card Games 28%, Monopoly 20%, Trivial Pursuit 12%, Scrabble 11%, Connect 4 8%."
+        },
+        {
+          "url": "https://www.thejournal.ie/poll-favourite-board-game-5055611-Mar2020/",
+          "title": "Poll: What is your favourite board game?",
+          "publisher": "TheJournal.ie",
+          "supports": "March 2020 reader poll: Monopoly 3,040 votes, first, ahead of Something else (2,472), Scrabble (1,822), Trivial Pursuit (1,555), Cluedo (928), Articulate (425) and Mouse Trap (162)."
+        }
+      ],
+      "confidence": "high",
+      "notes": "The TheJournal.ie poll is an open reader vote, not a sample survey. Local editions exist too: a Cork edition was voted on by readers in 2012 (https://www.irishexaminer.com/news/arid-20190254.html)."
+    },
+    {
+      "rank": 2,
+      "name": "Scrabble",
+      "localName": "Scrabble",
+      "slug": "scrabble",
+      "kind": "board",
+      "why": "Scrabble ranks second or third behind Monopoly in every Irish board game poll found.",
+      "evidence": [
+        {
+          "url": "https://www.slideshare.net/slideshow/argos-christmas-research-december-2013/29318712",
+          "title": "Argos Christmas Nostalgia Research, December 2013",
+          "publisher": "Amárach Research for Argos",
+          "supports": "Survey of 1,000 Irish adults aged 15+: Scrabble 22% as a board game for this Christmas, second; 6% as favourite Christmas board game."
+        },
+        {
+          "url": "https://spin1038.com/news-and-sport/traditional-card-games-set-dominate-christmas-year-233685",
+          "title": "Traditional card games set to dominate Christmas this year",
+          "publisher": "SPIN 1038 (Lottoland survey by Empathy Research)",
+          "supports": "December 2018, over 1,000 Irish adults: Scrabble 11%, fourth overall."
+        },
+        {
+          "url": "https://www.thejournal.ie/poll-favourite-board-game-5055611-Mar2020/",
+          "title": "Poll: What is your favourite board game?",
+          "publisher": "TheJournal.ie",
+          "supports": "March 2020 reader poll: Scrabble 1,822 votes, second among named games."
+        }
+      ],
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "rank": 3,
+      "name": "Trivial Pursuit",
+      "localName": "Trivial Pursuit",
+      "slug": "trivial-pursuit",
+      "kind": "board",
+      "why": "Trivial Pursuit places just behind Monopoly and Scrabble in all three Irish polls found.",
+      "evidence": [
+        {
+          "url": "https://spin1038.com/news-and-sport/traditional-card-games-set-dominate-christmas-year-233685",
+          "title": "Traditional card games set to dominate Christmas this year",
+          "publisher": "SPIN 1038 (Lottoland survey by Empathy Research)",
+          "supports": "December 2018, over 1,000 Irish adults: Trivial Pursuit 12%, third, ahead of Scrabble."
+        },
+        {
+          "url": "https://www.slideshare.net/slideshow/argos-christmas-research-december-2013/29318712",
+          "title": "Argos Christmas Nostalgia Research, December 2013",
+          "publisher": "Amárach Research for Argos",
+          "supports": "Survey of 1,000 Irish adults aged 15+: Trivial Pursuit 16% as a board game for this Christmas, joint third; 4% as favourite."
+        },
+        {
+          "url": "https://www.thejournal.ie/poll-favourite-board-game-5055611-Mar2020/",
+          "title": "Poll: What is your favourite board game?",
+          "publisher": "TheJournal.ie",
+          "supports": "March 2020 reader poll: Trivial Pursuit 1,555 votes, third among named games."
+        }
+      ],
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "rank": 4,
+      "name": "Connect Four",
+      "localName": "Connect 4",
+      "slug": "connect-four",
+      "kind": "board",
+      "why": "Connect Four made the top five in both national Irish surveys found.",
+      "evidence": [
+        {
+          "url": "https://spin1038.com/news-and-sport/traditional-card-games-set-dominate-christmas-year-233685",
+          "title": "Traditional card games set to dominate Christmas this year",
+          "publisher": "SPIN 1038 (Lottoland survey by Empathy Research)",
+          "supports": "December 2018, over 1,000 Irish adults: Connect 4 8%, fifth."
+        },
+        {
+          "url": "https://www.slideshare.net/slideshow/argos-christmas-research-december-2013/29318712",
+          "title": "Argos Christmas Nostalgia Research, December 2013",
+          "publisher": "Amárach Research for Argos",
+          "supports": "Survey of 1,000 Irish adults aged 15+: Connect Four 16% as a board game for this Christmas, joint third; 5% as favourite."
+        }
+      ],
+      "confidence": "high",
+      "notes": "Both surveys are Christmas themed and commissioned by companies (Argos, Lottoland), but both were run by research firms on national samples."
+    },
+    {
+      "rank": 5,
+      "name": "Cluedo",
+      "localName": "Cluedo",
+      "slug": "clue",
+      "kind": "board",
+      "why": "Cluedo sits just behind the top four in an Irish national survey and a large reader poll.",
+      "evidence": [
+        {
+          "url": "https://www.slideshare.net/slideshow/argos-christmas-research-december-2013/29318712",
+          "title": "Argos Christmas Nostalgia Research, December 2013",
+          "publisher": "Amárach Research for Argos",
+          "supports": "Survey of 1,000 Irish adults aged 15+: Cluedo 5% as favourite Christmas board game; 9% as a board game for this Christmas."
+        },
+        {
+          "url": "https://www.thejournal.ie/poll-favourite-board-game-5055611-Mar2020/",
+          "title": "Poll: What is your favourite board game?",
+          "publisher": "TheJournal.ie",
+          "supports": "March 2020 reader poll: Cluedo 928 votes, fourth among named games."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Known as Cluedo in Ireland; uses the shared clue slug. Guess Who (4% / 10%) and Pictionary (2% / 9%) polled close in 2013."
+    }
+  ],
+  "openQuestions": "No Irish survey newer than 2018 names games, and no CSO data on games was found; the Centra study of December 2025 reports that 87% of Irish adults play board games with family or friends but names no games. Card games led the 2018 Lottoland survey at 28% without naming which, so the rank of Twenty-Five rests on cultural sources. Whist drives are widely advertised in local notices and could replace bridge with national figures. No current Irish Chess Union or CBAI member totals were found. Dropped: Discovering Ireland, an Irish quiz board game, rests only on a retailer's claim of 250,000 copies sold. No Irish evidence was found for UNO, Catan or Pokémon cards."
+}

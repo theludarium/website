@@ -1,0 +1,197 @@
+{
+  "iso2": "SG",
+  "country": "Singapore",
+  "researchedOn": "2026-12-02",
+  "summary": "Singapore plays its own 148-tile mahjong with animal tiles, and the game has spread from Chinese New Year reunions to young players and intergenerational sessions at community clubs. Chess is a school sport on a large scale, with 1,600 students from over 200 schools at the 2024 national schools championship, and xiangqi has a lively community scene that hosted a world championship in 2026. Among modern games, the Pokemon Trading Card Game draws record tournaments and crowds, while Monopoly has its own localised Singapore edition.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Mahjong",
+      "localName": "Mahjong (麻将), played in the Singapore style",
+      "slug": "mahjong",
+      "kind": "tile",
+      "why": "Mahjong is the family game of Chinese Singaporean homes and festive gatherings, and it has found a new young following, with online groups of nearly 10,000 members and youth-led sessions at community clubs that are so popular they need ballots.",
+      "evidence": [
+        {
+          "url": "https://asianews.network/?p=249778",
+          "title": "Singaporeans playing mahjong to build intergenerational ties",
+          "publisher": "The Straits Times via Asia News Network (Dillon Loh, 7 January 2026)",
+          "supports": "Mahjong Together, started by Dunman High School students in 2021, brings \"about 70 to 90 volunteers turning up each month to play games at community clubs, active ageing centres and care homes across Singapore\"; \"It has become so popular in Toa Payoh West that balloting is now required to book slots.\""
+        },
+        {
+          "url": "https://www.chinadaily.com.cn/a/202104/26/WS6085fe17a31024ad0baba3f0.html",
+          "title": "Young players put mahjong skills to test",
+          "publisher": "China Daily (26 April 2021)",
+          "supports": "\"In Singapore, there are at least 12 groups for mahjong players.\" \"Some have nearly 10,000 members\"; \"Mahjong retailer Tong Cheong Soon Kee Trading has seen a 30 per cent rise in young customers since November.\""
+        },
+        {
+          "url": "https://thehoneycombers.com/singapore/chinese-new-year-games/",
+          "title": "11 Chinese New Year games to try at your next festive gathering",
+          "publisher": "Honeycombers Singapore (Ashe Liao, 3 February 2026)",
+          "supports": "Lists mahjong first among festive games and says \"Anyone of (almost) any age is welcome to play this four-player tile game.\""
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Singaporean_mahjong",
+          "title": "Singaporean mahjong",
+          "publisher": "Wikipedia",
+          "supports": "Describes the Singaporean form: cat, rat, rooster and centipede bonus tiles that are \"part of the 148 piece Singaporean tile set\"; \"Each animal is worth one point (tai)\", with predator and prey pairs paid out immediately."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Reuses the mahjong slug. Singapore-style mahjong is a local form with a 148-tile set, animal bonus tiles and tai scoring; it is still mahjong, so it is not split out. No national player count exists, so it ranks first on cultural evidence: it is the default family and festive game across generations."
+    },
+    {
+      "rank": 2,
+      "name": "Chess",
+      "localName": "Chess",
+      "slug": "chess",
+      "kind": "board",
+      "why": "Chess has Singapore's best measured game community: 1,600 students from over 200 schools at the 2024 national schools championship, more than 5,600 players in the FIDE database, and the 2024 World Championship hosted in the city.",
+      "evidence": [
+        {
+          "url": "https://www.pmo.gov.sg/newsroom/sm-teo-chee-hean-at-the-fide-world-chess-championship-2024/",
+          "title": "SM Teo Chee Hean at the FIDE World Chess Championship 2024",
+          "publisher": "Prime Minister's Office, Singapore (23 November 2024)",
+          "supports": "\"1,600 students from over 200 schools competed in our National Schools Individual Chess Championship this year.\" The speech was given at the World Championship match held in Singapore."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Geography_of_chess",
+          "title": "Geography of chess",
+          "publisher": "Wikipedia (federation table citing the FIDE ratings database)",
+          "supports": "Lists the Singapore Chess Federation with 5 grandmasters and 5,618 players in the FIDE database, as of January 2024."
+        },
+        {
+          "url": "https://www.moe.gov.sg/news/speeches/20260318-closing-remarks-by-minister-of-state-for-education-ms-jasmin-lau-at-the-77th-national-schools-individual-chess-championships",
+          "title": "Closing Remarks by Minister of State for Education Ms Jasmin Lau at the 77th National Schools Individual Chess Championships",
+          "publisher": "Ministry of Education, Singapore (17 March 2026)",
+          "supports": "The 77th edition of the schools championship; the minister says \"it's amazing to see so many students and parents in OCBC Arena\" and that \"it tells me how much chess has developed in Singapore over the years.\""
+        }
+      ],
+      "confidence": "high",
+      "notes": "High because the participation figures come from government statements and FIDE data. They measure organized and school play, not casual play, which is why mahjong still ranks above it. The FIDE count includes everyone in the database, not only active players."
+    },
+    {
+      "rank": 3,
+      "name": "Xiangqi (Chinese chess)",
+      "localName": "Xiangqi (象棋), Chinese chess",
+      "slug": "xiangqi",
+      "kind": "board",
+      "why": "Xiangqi is the game of void deck and Chinatown gatherings and has an active organized scene, with a Sport Singapore competition, a festival at the Singapore Chinese Cultural Centre, and a world championship hosted in Singapore in November 2026.",
+      "evidence": [
+        {
+          "url": "https://singaporeccc.org.sg/events/singapore-xiangqi-festival-2026/",
+          "title": "Singapore Xiangqi Festival 2026",
+          "publisher": "Singapore Chinese Cultural Centre",
+          "supports": "\"This event is co-presented by SCCC and Singapore Xiangqi General Association\"; held 28 and 29 March 2026 with tournament matches, master exhibitions, family challenge games and workshops."
+        },
+        {
+          "url": "https://www.xiangqi.sg/xqsite/?p=9743",
+          "title": "Pesta Sukan Xiangqi 2026 Concludes on a High Note with Outstanding Performances Across All Age Groups",
+          "publisher": "Singapore Xiangqi General Association",
+          "supports": "The competition, \"organised by Sport Singapore\", ran on 18 and 19 July 2026 in Under-9 to Veteran categories and refers to \"the continued growth of Singapore's Xiangqi community.\""
+        },
+        {
+          "url": "https://www.xiangqi.sg/xqsite/tag/%e6%b4%bb%e5%8a%a8",
+          "title": "新加坡象棋写下历史新篇章！世界大赛圆满落幕，国家队创下佳绩！",
+          "publisher": "Singapore Xiangqi General Association (16 November 2026)",
+          "supports": "The world championship in Singapore brought together \"来自全球17个国家及地区象棋协会的247名棋手\" (247 players from associations in 17 countries and regions); Singapore fielded 34 national players."
+        },
+        {
+          "url": "https://www.ricemedia.co/?p=27986",
+          "title": "Vice or Virtue: Inside the Minds of Ah Peks Who PCC Every Day",
+          "publisher": "RICE Media (Justin Vanderstraaten, 10 February 2020)",
+          "supports": "Describes \"informal checkers and Chinese chess assemblies\" in Chinatown and games at void decks and coffee shops."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Two of the sources are the association's own site, so the organized scene is self-reported in part; the SCCC page and RICE Media are independent. No player count was found."
+    },
+    {
+      "rank": 4,
+      "name": "Checkers (draughts)",
+      "localName": "Checkers",
+      "slug": "checkers",
+      "kind": "board",
+      "why": "Checkers is the long-standing void deck and Chinatown game of older Singaporeans, played on stone tables with boards built in.",
+      "evidence": [
+        {
+          "url": "https://www.taipeitimes.com/News/world/archives/2010/04/24/2003471311",
+          "title": "AFP report on Singapore void decks (headline not captured)",
+          "publisher": "AFP via Taipei Times (24 April 2010)",
+          "supports": "Void decks \"host everything from weddings and funerals to romantic trysts and day-long checkers sessions\", with \"stone tables imprinted with checkerboards.\""
+        },
+        {
+          "url": "https://www.ricemedia.co/?p=27986",
+          "title": "Vice or Virtue: Inside the Minds of Ah Peks Who PCC Every Day",
+          "publisher": "RICE Media (Justin Vanderstraaten, 10 February 2020)",
+          "supports": "Describes \"informal checkers and Chinese chess assemblies\" in Chinatown and at void decks and coffee shops."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Uses the shared checkers slug; Malaysian and Singaporean checkers is a local variant of the draughts family, as in the Malaysia file. Two independent sources, both describing older men's informal play; no organization or counts. Carrom (Association of Carrom Singapore, about 200 members per Tabla!, first World Cup medal in 2025) is the closest alternative."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "Pokemon Trading Card Game",
+      "localName": "Pokémon TCG",
+      "slug": "pokemon-tcg",
+      "kind": "card",
+      "why": "The Pokemon TCG has Singapore's largest documented modern game events, with 892 players in the 2025-26 Master Ball League main tournament, and card releases that drew crowds of over 1,000 people.",
+      "evidence": [
+        {
+          "url": "https://asia-press.portal-pokemon.com/press-release/master-ball-league-2025-26-singapore_20260427/",
+          "title": "\"2025-26 Singapore Master Ball League\" Sets Record for Highest Attendance in Tournament History",
+          "publisher": "The Pokémon Company (press release)",
+          "supports": "Held on 23 and 24 May 2026 at Suntec Singapore: \"A total of 2,661 attendees joined the two-day event\"; \"892 players competed in the main tournament.\""
+        },
+        {
+          "url": "https://mothership.sg/2025/01/pokemon-centre-cancel-event-crowd/",
+          "title": "Report on the cancelled Pokémon Center Singapore card launch (headline not captured)",
+          "publisher": "Mothership (Joshua Lee, 17 January 2025)",
+          "supports": "The Prismatic Evolutions launch at Jewel Changi Airport was cancelled half an hour before opening; police confirmed the crowd peaked at over 1,000 people."
+        },
+        {
+          "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/05/28/cash-cards-and-charizards-inside-singapores-pokemon-trading-boom",
+          "title": "Cash, cards and Charizards: Inside Singapore's Pokemon trading boom",
+          "publisher": "The Straits Times via The Star (Jessica Novia and Joyce Lim, 28 May 2026)",
+          "supports": "\"At least three trading card events were held in Singapore over the Labour Day weekend\"; Kyo Cards Con \"drew about 10,000 visitors\"; \"more than $300,000 worth of deals had changed hands among vendors and collectors.\""
+        }
+      ],
+      "confidence": "medium",
+      "notes": "The tournament figure is the publisher's own release and may include video game players; the press and trading boom coverage is mostly about collecting rather than playing. Still the strongest evidence for any modern game in Singapore."
+    },
+    {
+      "rank": 2,
+      "name": "Scrabble",
+      "localName": "Scrabble",
+      "slug": "scrabble",
+      "kind": "tile",
+      "why": "Scrabble has a national association since 1996, an open championship since 1998, and an inter-school national championship that reached its 25th edition in 2026.",
+      "evidence": [
+        {
+          "url": "https://www.toucanet.com/about.html",
+          "title": "Scrabble Association, Singapore",
+          "publisher": "Scrabble Association Singapore",
+          "supports": "\"The current Scrabble Association was formed in September 1996 by a core group of enthusiasts\"; it \"organizes and rates tournaments and issues a quarterly newsletter to members.\""
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Singapore_Open_Scrabble_Championship",
+          "title": "Singapore Open Scrabble Championship",
+          "publisher": "Wikipedia",
+          "supports": "The tournament was \"established in 1998\"; \"The field of players is considerably large and it is not an invitational event\"; events are held at community clubs."
+        },
+        {
+          "url": "https://blangahrisepri.moe.edu.sg/2023/05/30/champion-scrabbles/",
+          "title": "Champion Scrabbles at the 22nd Inter School National Scrabble Championship 2023",
+          "publisher": "Blangah Rise Primary School",
+          "supports": "Reports the school's results at the \"22nd Inter-School National Scrabble Championship 2023\", with students competing \"against students from many other schools.\""
+        }
+      ],
+      "confidence": "low",
+      "notes": "Organized play is real and long-running, but no participant counts were found, and the sources are the association, Wikipedia and a school page. Kept on the list because it is the only other modern game with organized play evidence."
+    }
+  ],
+  "openQuestions": "Only three modern picks could be defended. UNO, Jenga, Clue, Exploding Kittens, Catan and Codenames appear in Singapore board game cafe guides, but those are listicles of what cafes stock, not evidence of how widely the games are played; a Straits Times piece on demand for Singapore-themed games (November 2025) was only visible as a paywalled teaser. Floating bridge (Singaporean bridge) was considered as its own slug, floating-bridge, rather than bridge: it is a separate game with partners revealed during play, no double or redouble, and no fixed scoring, so it should not merge with contract bridge. It was dropped because the only source found, Wikipedia, describes the rules but says nothing about how widely it is played, and the article is flagged as needing citations. Carrom (Association of Carrom Singapore, Tabla! January 2026) is small, about 200 members. Ban Luck and baccarat, common at Chinese New Year, are banker games and excluded. Weiqi (Go) has school clubs but was not researched in depth. Several pages (Time Out Singapore, Seth Lui, MoneySmart, Magzter) blocked automated reading. No new slugs; reused mahjong, chess, xiangqi, big-two, checkers, pokemon-tcg, monopoly, scrabble. Big Two and Monopoly were dropped on review: Big Two rested only on lifestyle round-ups, and Monopoly's sources show a local edition and app, not how widely it is played."
+}

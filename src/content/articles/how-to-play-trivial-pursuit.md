@@ -100,7 +100,7 @@ Planning a whole evening around questions? See our picks of the [best trivia boa
 
 ## Where the world plays it
 
-Trivial Pursuit ranks among the most-played games on The Game Atlas in [Canada](/world/canada/), where it was invented, [Spain](/world/spain/), and the [United Kingdom](/world/united-kingdom/). See how it compares with every other game on [The Game Atlas](/world/).
+Trivial Pursuit ranks among the most-played games on The Game Atlas in [Canada](/world/canada/), where it was invented, [Spain](/world/spain/), and the [United Kingdom](/world/united-kingdom/). The Atlas also ranks it in [Ireland](/world/ireland/). See how it compares with every other game on [The Game Atlas](/world/).
 
 ## Sources
 

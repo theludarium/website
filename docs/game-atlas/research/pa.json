@@ -1,0 +1,107 @@
+{
+  "iso2": "PA",
+  "country": "Panama",
+  "researchedOn": "2026-12-02",
+  "summary": "Dominoes is Panama's signature table game: older players have gathered for decades at the Parque de los Aburridos in El Chorrillo, long called the temple of dominoes, the country has a national dominoes commission, and Panama hosted the II Copa de Naciones in March 2026. Chess is the other organized game, with a federation whose 2024 youth championship drew a record 285 players. Modern games are barely documented in Panamanian sources; Monopoly is the one title national news names among the games families went back to during the 2020 lockdown.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Dominoes",
+      "localName": "Dominó",
+      "slug": "dominoes",
+      "kind": "tile",
+      "why": "Dominoes is a decades old social institution in Panama City's neighborhoods, with a national commission, internationally successful players, and an international tournament hosted in 2026.",
+      "evidence": [
+        {
+          "url": "https://www.tvn-2.com/nacionales/Juegos-populares-olvido-video_0_6156884336.html",
+          "title": "Juegos populares en el olvido",
+          "publisher": "TVN (Panama)",
+          "supports": "24 June 2022: \"El dominó es otra forma de cohesión social\"; the game came to the isthmus \"con los primeros migrantes chinos y posteriormente con los norteamericanos\"; \"Durante la pandemia los juegos de cartas, dominó y el popular bingo procuraron una distracción.\""
+        },
+        {
+          "url": "https://www.panamaamerica.com.pa/nacion/nueva-casa-para-el-domino-273527",
+          "title": "Nueva casa para el dominó",
+          "publisher": "Panamá América",
+          "supports": "6 April 2007: players had been meeting at the Parque de los Aburridos in El Chorrillo for \"65 años\"; there were once \"hasta 10 tableros\"; games are played to 75 points with no money bet, from 8:00 a.m. to 8:00 p.m."
+        },
+        {
+          "url": "https://www.metrolibre.com/opinion/el-parque-de-los-aburridos-una-leyenda-imborrable-MIML181951",
+          "title": "El Parque de Los Aburridos, una leyenda imborrable",
+          "publisher": "Metro Libre (opinion column)",
+          "supports": "14 September 2020: the park has been called the \"Templo del Dominó\" \"desde más de 40 años\" and a well known song made it famous abroad."
+        },
+        {
+          "url": "https://www.laestrella.com.pa/deportes/villa-torneo-caceres-dominar-GCLE294938",
+          "title": "Desde Villa Cáceres hasta dominar el torneo mundial",
+          "publisher": "La Estrella de Panamá",
+          "supports": "2 July 2013: the Villa Cáceres club is considered \"la meca del dominó en el país\"; credits \"Edgar Wong, presidente de la Comisión Nacional de Dominó\"; two Panamanians won gold at the tenth world dominoes championship in Orlando, and \"Panamá envió 14 jugadores al certamen.\""
+        },
+        {
+          "url": "https://www.panamaamerica.com.pa/deportes/panama-sera-sede-de-la-ii-copa-de-naciones-de-domino-1259896",
+          "title": "Panamá será sede de la II Copa de Naciones de Dominó",
+          "publisher": "Panamá América",
+          "supports": "22 March 2026: the II Copa de Naciones, endorsed by the Federación Mundial de Dominó (Femundo), was set for 26 to 28 March 2026 in Panama with \"la participación de diez países de la región\"; it \"otorga 10 cupos clasificatorios al Mundial de Dominó.\""
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Many Panamanian sources agree, but none counts players, and no membership figure for the national commission was found. The Spanish Wikipedia article on dominoes also lists Panama among the Caribbean countries where it is very popular. Results of the 2026 Copa de Naciones were not found."
+    },
+    {
+      "rank": 2,
+      "name": "Chess",
+      "localName": "Ajedrez",
+      "slug": "chess",
+      "kind": "board",
+      "why": "Chess has an active national federation whose youth championship set a registration record of 285 players in 2024 and whose team championship drew more than 150 players.",
+      "evidence": [
+        {
+          "url": "https://www.laestrella.com.pa/deportes/coronan-a-los-reyes-y-reinas-del-nacional-de-ajedrez-por-categorias-NB6223825",
+          "title": "Coronan a los reyes y reinas del Nacional de Ajedrez por Categorías",
+          "publisher": "La Estrella de Panamá",
+          "supports": "25 February 2024: for the national youth championship (under 8 to under 18) \"se inscribieron 285 jugadores,\" \"un récord de participantes\"; organized by the Federación de Ajedrez de Panamá with Pandeportes."
+        },
+        {
+          "url": "https://www.laestrella.com.pa/deportes/magic-dreams-hijos-fischer-dominan-nacional-ajedrez-equipos-EMLE501353",
+          "title": "Magic Dreams y los Hijos de Fischer dominan Nacional de Ajedrez por equipos",
+          "publisher": "La Estrella de Panamá",
+          "supports": "6 November 2023: the national team championship had \"la participación de 21 equipos de seis jugadores de Panamá\" and \"más de 150 jugadores panameños e internacionales\"; organized by the Federación Panameña de Ajedrez."
+        },
+        {
+          "url": "https://www.laestrella.com.pa/deportes/la-revolucion-del-ajedrez-panameno-DA7839566",
+          "title": "La 'revolución' del ajedrez panameño",
+          "publisher": "La Estrella de Panamá",
+          "supports": "1 July 2024: the federation president plans training programs \"en todas las provincias del país,\" while noting that chess \"no levanta las mismas pasiones\" as football or baseball."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Tournament entries, not a count of regular players. No federation membership total was found. Panama also hosts school chess events, but the La Prensa coverage was blocked (HTTP 403)."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "Monopoly",
+      "localName": "Monopolio",
+      "slug": "monopoly",
+      "kind": "board",
+      "why": "Monopoly is the one modern board game Panamanian news names among the games families returned to during the 2020 lockdown.",
+      "evidence": [
+        {
+          "url": "https://www.telemetro.com/nacionales/2020/04/19/rompecabezas-pasatiempos-favoritos-durante-confinamiento/2787511.html",
+          "title": "Rompecabezas, entre los pasatiempos de los panameños para pasar la cuarentena",
+          "publisher": "Telemetro (with EFE)",
+          "supports": "19 April 2020: besides jigsaw puzzles, \"los panameños también han vuelto a otros juegos de mesa como el bingo, India, Monopolio y las barajas.\""
+        },
+        {
+          "url": "https://www.panamaamerica.com.pa/variedades/juegos-anti-aburrimiento-160971",
+          "title": "Juegos anti-aburrimiento",
+          "publisher": "Panamá América",
+          "supports": "24 July 2004: a list of games for rainy days at home: \"Dominó, ajedrez, damas,monopolio, Scrabble, cartas.\""
+        }
+      ],
+      "confidence": "low",
+      "notes": "Two passing mentions, one of them old and neither about popularity as such. No Panamanian sales data, survey, or Panama edition was found."
+    }
+  ],
+  "openQuestions": "A short list on purpose: two traditional games and one modern game are all the evidence supports. Card games (barajas) are clearly played in Panama (TVN 2022, Telemetro 2020, and Panamá América 2007, which says retired guardsmen and Canal Zone workers played dominoes and barajas at the Parque de los Aburridos), but no source names a specific card game; Cuarenta is called Panama's favorite only on an SEO card game site, which the rulebook does not accept. Bingo is a major Panamanian institution (TVN notes the Bingos Nacionales), and lotería in Panama means the national lottery; both are gambling or lottery draws and are excluded. Checkers (damas) appears only in the 2004 Panamá América list. The game called 'India' in the 2020 Telemetro report could not be identified; it may be a local name for ludo or parchís, which would make it a candidate traditional pick if confirmed. UNO appears only in a Telemetro rules guide (25 December 2022), which says nothing about how widely it is played. Magic: The Gathering and Pokémon TCG are named only in one TVN report on the Game On convention (30 September 2018, 'cientos de competidores'); a Victory Road article on Panamanian players at the 2019 Pokémon World Championships returned a server error, so neither was picked. La Prensa blocked automated access (HTTP 403), including its pieces on hobby game stores and a 2015 International Tabletop Day event in Panama City, which might support modern hobby games. A Panama board game community has met monthly since November 2023 (Games n Coffee), but the only listing is on a site the rulebook excludes. Panamá en 100 pasos, an educational board game handed out to about 400 families (La Estrella), is not a popularity pick. Side note for Costa Rica's file: El Financiero reports that the earliest press mention of Gran Banco is from a fair in David, Panama, in March 1973."
+}

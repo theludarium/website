@@ -3798,6 +3798,129 @@
       ]
     },
     {
+      "iso2": "CR",
+      "slug": "costa-rica",
+      "name": "Costa Rica",
+      "numericId": "188",
+      "focus": [
+        -84.2,
+        9.9
+      ],
+      "zoom": 8,
+      "summary": "Costa Rica's best documented table game is chess: a 2022 law declared teaching it in schools a matter of public interest, and the federation reports about 1,200 active players. Dominoes is played across the Caribbean side of the region and at the Golden Games for older adults, and San José hosted an international dominoes championship in 2011. The best loved homegrown board game is Gran Banco, a property trading game built on Costa Rican towns, now out of print, while a small hobby scene of game pubs, cafes, and the PlayCon convention has held national tournaments for Magic: The Gathering and Carcassonne.",
+      "researchedOn": "2026-12-02",
+      "traditional": [
+        {
+          "rank": 1,
+          "slug": "chess",
+          "name": "Chess",
+          "localName": "Ajedrez",
+          "why": "Chess has a national federation with about 1,200 active players, a yearly national championship, and a 2022 law that makes teaching it in schools a matter of public interest.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.fide.com/?p=44350",
+              "title": "How Costa Rica plans to bring chess into the classroom",
+              "publisher": "FIDE (International Chess Federation)",
+              "supports": "20 March 2026: \"According to local federation figures, it has about 1,200 active players.\" Law No. 10187 (2022) made promoting chess teaching in the education system a matter of public interest; the pilot's \"first phase will involve ten schools and 25 classroom teachers.\""
+            },
+            {
+              "url": "https://delfino.cr/2022/03/oficial-colegios-y-escuelas-deberan-ensenar-el-ajedrez-segun-proyecto-de-ley-recien-aprobado",
+              "title": "Oficial: colegios y escuelas deberán enseñar el ajedrez, según proyecto de ley recién aprobado",
+              "publisher": "Delfino.cr",
+              "supports": "23 March 2022: the law declares \"de interés público la enseñanza del ajedrez y la promoción de su práctica\"; education authorities \"deberán promover la enseñanza y práctica del ajedrez en centros educativos como una actividad deportiva,\" and the Ministry of Education may sign cooperation agreements with the Federación Central de Ajedrez de Costa Rica."
+            },
+            {
+              "url": "https://delfino.cr/2026/02/nueva-generacion-de-ajedrecistas-ticos-impone-condiciones-en-el-campeonato-nacional-2026",
+              "title": "Nueva generación de ajedrecistas ticos impone condiciones en el Campeonato Nacional 2026",
+              "publisher": "Delfino.cr",
+              "supports": "16 February 2026: the 2026 national championship, played round robin over eleven rounds, marked the rise of \"una nueva generación en la élite costarricense.\""
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "dominoes",
+          "name": "Dominoes",
+          "localName": "Dominó",
+          "why": "Dominoes is named among the Caribbean region's strong domino countries, is an event at Costa Rica's Golden Games for older adults, and San José hosted an international championship in 2011.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://es.wikipedia.org/wiki/Domin%C3%B3",
+              "title": "Dominó",
+              "publisher": "Wikipedia (Spanish)",
+              "supports": "\"Toda una mezcla cultural que en el Caribe hace fuerte presencia en países como Jamaica, Costa Rica, Aruba, Cuba, Nicaragua,\" República Dominicana, Panamá, Colombia, Chile y España."
+            },
+            {
+              "url": "https://ticotimes.net/2015/10/04/golden-games-challenge-stereotypes-about-aging",
+              "title": "Golden Games challenge stereotypes about aging",
+              "publisher": "The Tico Times",
+              "supports": "4 October 2015: dominoes is one of the events of the Juegos Dorados (Golden Games) for adults over 60 held around Costa Rica; at one regional meet \"400 older adults met\" from \"the twelve participating groups.\""
+            },
+            {
+              "url": "https://eldia.com.do/republica-dominicana-gana-ix-campeonato-de-domino/",
+              "title": "República Dominicana gana IX Campeonato de Dominó",
+              "publisher": "El Día (Dominican Republic)",
+              "supports": "13 June 2011: the ninth championship of the Federación Internacional de Dominó (FID) was held at the Hotel Barceló Palacio in \"la ciudad de San José, capital de este país,\" \"Con la participación de 19 países del mundo.\""
+            }
+          ]
+        }
+      ],
+      "modern": [
+        {
+          "rank": 1,
+          "slug": "gran-banco",
+          "name": "Gran Banco (Costa Rican property trading game)",
+          "localName": "Gran Banco",
+          "why": "Gran Banco, a Monopoly style game built on Costa Rican towns, sold for decades and is described as the board game that left the deepest mark on Costa Ricans; it also inspired Guatemala's Bancopoly.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://www.elfinancierocr.com/estilo-de-vida/gran-banco-cumple-50-anos-por-que-el-juego-de-su/GM7DQFNKFJFPPJ2XQKV4XMFHOE/story/",
+              "title": "¿Qué pasó con el juego Gran Banco? Ahora es una gema perdida",
+              "publisher": "El Financiero (Costa Rica)",
+              "supports": "24 September 2025: \"pocos juegos de mesa han dejado una huella tan profunda en los ticos como el Gran Banco\"; \"Durante esas décadas, el juego ganó popularidad y se vendía en tiendas y librerías como Dimaco, La Gloria\"; made by Fotorama de Centroamérica S.A. in the 1980s and 1990s; production of the last edition stopped around 2022 and the rights belong to Toys de Costa Rica; stores now sell Super Banco, made by the Colombian company Ronda."
+            },
+            {
+              "url": "https://lahora.gt/lh-comercial/redaccioncomercial/2024/11/26/bancopoly-cumple-45-anos-y-bi-mazda-y-otras-marcas-se-unen-a-la-celebracion-en-una-edicion-especial/",
+              "title": "Bancopoly cumple 45 años y BI, Mazda y otras marcas se unen a la celebración en una edición especial",
+              "publisher": "La Hora (Guatemala, LH Comercial)",
+              "supports": "26 November 2024: \"En 1976 Marco Antonio Dorigoni González creo Bancopoly inspirado en los juegos de mesa «Gran Banco» de Costa Rica\" and Monopoly."
+            },
+            {
+              "url": "https://worldofmonopoly.com/albert/costa_rica.htm",
+              "title": "Costa Rica",
+              "publisher": "World of Monopoly (collector catalog)",
+              "supports": "Catalogs Gran Banco, model 99, by Fotorama de Centroamerica S.A., with 22 Costa Rican towns from Talamanca and Isla del Coco to San José; houses are carts, horses, and bulls and hotels are haciendas."
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "magic",
+          "name": "Magic: The Gathering",
+          "localName": "Magic: The Gathering",
+          "why": "Magic has had a national tournament covered by La Nación and is the first card game featured at PlayCon, which Teletica calls the country's largest game convention.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://www.nacion.com/viva/entretenimiento/carcassonne-y-magic-the-gathering-seran-la/ZVO5HEKETJFTNHONGYED7TSAFI/story/",
+              "title": "Carcassonne y Magic The Gathering serán la sensación en el Irazú",
+              "publisher": "La Nación (Costa Rica)",
+              "supports": "30 June 2018: \"El Torneo Nacional de Magic: The Gathering se realizará en el Hotel Best Western Irazú,\" entry ¢34,500, with a playmat for the first 100 registered; organized by the owners of the Avalon store."
+            },
+            {
+              "url": "https://www.teletica.com/life-feed/vuelve-playcon-la-convencion-de-juegos-mas-grande-del-pais_386436",
+              "title": "Vuelve 'PlayCon', la convención de juegos más grande del país",
+              "publisher": "Teletica",
+              "supports": "11 June 2025: PlayCon's program of board games, roleplaying games, and TCGs lists tournaments for Magic: The Gathering, Flesh and Blood, One Piece, Pokémon, and Dragon Ball Super card games, plus Carcassonne."
+            }
+          ]
+        }
+      ]
+    },
+    {
       "iso2": "CU",
       "slug": "cuba",
       "name": "Cuba",
@@ -7380,6 +7503,243 @@
       ]
     },
     {
+      "iso2": "HR",
+      "slug": "croatia",
+      "name": "Croatia",
+      "numericId": "191",
+      "focus": [
+        16.4,
+        44.8
+      ],
+      "zoom": 7,
+      "summary": "Croatia's card table splits by region: bela, its form of belote, is called the country's most popular card game and fills village tournaments in the north, while Dalmatia and Istria play briškula and trešeta with Italian-suited cards, every day in some towns. Chess has a deep organized base, with more than 11,000 players in the FIDE database and 30 grandmasters. At home, families grew up on Čovječe, ne ljuti se, Monopoly and Rizik, and Croatia got its own Monopoly edition in 2018.",
+      "researchedOn": "2026-12-02",
+      "traditional": [
+        {
+          "rank": 1,
+          "slug": "belote",
+          "name": "Bela (Belote)",
+          "localName": "Bela (Belot)",
+          "why": "Bela is described as the most popular card game in Croatia, is played in pairs at village and fire brigade tournaments across the north, and is spreading in Dalmatia too.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.index.hr/magazin/clanak/volite-kartati-belu-probajte-otvorenu-belu/418760.aspx",
+              "title": "Volite kartati belu? Probajte Otvorenu belu",
+              "publisher": "Index.hr (26 January 2009)",
+              "supports": "\"NAJPOPULARNIJA kartaška igra u Hrvatskoj, na multiplayer portalu Igra.hr dobila je svoju otvorenu verziju\" (the most popular card game in Croatia got an open version on the Igra.hr portal)."
+            },
+            {
+              "url": "https://hr.wikipedia.org/wiki/Belot",
+              "title": "Belot",
+              "publisher": "Wikipedija",
+              "supports": "Bela is \"vrlo popularna u nekim dijelovima Hrvatske\" (very popular in some parts of Croatia), mainly central and northern Croatia and Slavonia, with rules \"vrlo slična francuskoj kartaškoj igri belote\"."
+            },
+            {
+              "url": "https://magazin.hrt.hr/price-iz-hrvatske/pakostane-zive-briskulu-kartaska-tradicija-bez-pauze-12726428",
+              "title": "Pakoštane žive briškulu: Kartaška tradicija bez pauze",
+              "publisher": "HRT Magazin (Edi Škovrlj, 19 May 2026)",
+              "supports": "In Dalmatia, \"Najčešće se igraju briškula i trešeta, a sve češće i bela\" (briškula and trešeta are played most, and bela more and more often)."
+            },
+            {
+              "url": "https://www.zagorje.com/clanak/vijesti/memorijalni-turnir-u-belotu-osvojili-filozofi",
+              "title": "Memorijalni turnir u belotu osvojili ''Filozofi''",
+              "publisher": "Zagorje.com (February 2026)",
+              "supports": "At a fire brigade's traditional tournament in Pavlovec on 21 February 2026, \"Ove godine turniru su se odazvale 32 ekipe\" (32 teams took part)."
+            },
+            {
+              "url": "https://www.zagorje.com/clanak/vijesti/mnogima-naj-kartaska-igra-prijavite-se-za-turnir-u-beli-u-zaboku-cekaju-vas",
+              "title": "[MNOGIMA NAJ KARTAŠKA IGRA] Prijavite se za turnir u beli u Zaboku, čekaju vas",
+              "publisher": "Zagorje.com (9 September 2019)",
+              "supports": "The headline calls bela \"MNOGIMA NAJ KARTAŠKA IGRA\" (for many, the best card game)."
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "chess",
+          "name": "Chess",
+          "localName": "Šah",
+          "why": "Chess has Croatia's largest organized base of any tabletop game, with 11,726 players in the FIDE database, 30 grandmasters, and chess schools in clubs across Zagreb.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Geography_of_chess",
+              "title": "Geography of chess",
+              "publisher": "Wikipedia (federation table citing the FIDE ratings database)",
+              "supports": "Lists the Hrvatski šahovski savez with 30 grandmasters and 11,726 players in the FIDE database, as of January 2024."
+            },
+            {
+              "url": "https://www.tportal.hr/vijesti/clanak/druzenje-s-malim-velikim-nadama-saha-to-nije-sport-samo-za-genijalce-dobro-utjece-na-skolu-a-kasnije-i-na-posao-foto-20230611",
+              "title": "Druženje s malim velikim nadama šaha: to nije sport samo za genijalce",
+              "publisher": "tportal.hr (Iva Vasilj, 11 June 2023)",
+              "supports": "ŠK Novi Zagreb runs a chess school at one of \"devet njih u Zagrebu i Zagrebačkoj županiji\" (nine locations in Zagreb and Zagreb County) \"koju pohađa oko 200 djece\" (attended by about 200 children); interest has held steady with \"mala renesansa\" (a small revival) after The Queen's Gambit."
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "slug": "briscola",
+          "name": "Briškula (Briscola)",
+          "localName": "Briškula",
+          "why": "Briškula is the signature card game of Dalmatia, played daily in coastal towns with Italian-suited cards and kept alive by tavern tournaments and a friendship tournament running since 1978.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://magazin.hrt.hr/price-iz-hrvatske/pakostane-zive-briskulu-kartaska-tradicija-bez-pauze-12726428",
+              "title": "Pakoštane žive briškulu: Kartaška tradicija bez pauze",
+              "publisher": "HRT Magazin (Edi Škovrlj, 19 May 2026)",
+              "supports": "\"Najčešće se igraju briškula i trešeta\"; the local tourist board director: \"Briškula i trešeta se u Pakoštanima igra i petkom i svetkom i ljeti i zimi, odnosno svaki dan\" (played on weekdays and holidays, summer and winter, that is, every day)."
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Briscola",
+              "title": "Briscola",
+              "publisher": "Wikipedia",
+              "supports": "\"In Slovenia, Croatia and Montenegro, the briscola game is called briškula and it is played predominantly in the coastal\" regions; describes a popular local variation, \"briškula Dalmatian style or dupla briškula\"."
+            },
+            {
+              "url": "https://www.pagat.com/national/croatia.html",
+              "title": "Card games in Croatia",
+              "publisher": "Pagat.com (John McLeod)",
+              "supports": "Briškula is \"the Croatian equivalent of the Italian game Briscola\", played on the coast with the 40-card Trieste-pattern Italian pack."
+            },
+            {
+              "url": "https://total-croatia-news.com/destinations/destination-split/split-blog/tell-me-something-about-split/briskula-treseta-karambol-balota-picigindalmatian-pastimes/",
+              "title": "Briškula, Trešeta, Karambol, Balota, Picigin…Dalmatian Pastimes",
+              "publisher": "Total Croatia News (10 June 2013)",
+              "supports": "\"Briškula and Trešeta are popular card games played in Dalmatia, particularly in Split\"; briškula is \"the simplest and most popular\" of the two."
+            },
+            {
+              "url": "https://www.novilist.hr/rijeka-regija/opatija/na-turniru-prijateljstva-u-briskuli-i-treseti-u-opatiji-sudjelovalo-stotinjak-igraca-iz-18-talijanskih-zajednica",
+              "title": "Na Turniru prijateljstva u briškuli i trešeti u Opatiji sudjelovalo stotinjak igrača iz 18 talijanskih zajednica",
+              "publisher": "Novi list (23 May 2022)",
+              "supports": "The 43rd friendship tournament in briškula and trešeta, held \"od 1978. godine\", drew about a hundred players (\"stotinjak igrača\") from 18 Italian community groups in Croatia and Slovenia."
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "slug": "tressette",
+          "name": "Trešeta (Tressette)",
+          "localName": "Trešeta (Treseta in Dubrovnik)",
+          "why": "Trešeta, the partnership trick game played with the same Italian-suited pack, is the usual follow-up to a round of briškula and is very popular on the Croatian coast, especially in Dalmatia.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Tressette",
+              "title": "Tressette",
+              "publisher": "Wikipedia",
+              "supports": "\"Trešeta is a variant very popular on Croatian Adriatic coast, particularly in Dalmatia\"; tressette is popular in \"coastal Croatia (Istria and Dalmatia)\"; \"The Croatian variant is played in a clockwise order\"."
+            },
+            {
+              "url": "https://www.pagat.com/national/croatia.html",
+              "title": "Card games in Croatia",
+              "publisher": "Pagat.com (John McLeod)",
+              "supports": "Trešeta, known in Dubrovnik as Treseta, is \"the Croatian version of the Italian game Tressette.\""
+            },
+            {
+              "url": "https://magazin.hrt.hr/price-iz-hrvatske/pakostane-zive-briskulu-kartaska-tradicija-bez-pauze-12726428",
+              "title": "Pakoštane žive briškulu: Kartaška tradicija bez pauze",
+              "publisher": "HRT Magazin (Edi Škovrlj, 19 May 2026)",
+              "supports": "\"Najčešće se igraju briškula i trešeta\" (briškula and trešeta are played most often) in Dalmatia."
+            },
+            {
+              "url": "https://www.novilist.hr/rijeka-regija/opatija/na-turniru-prijateljstva-u-briskuli-i-treseti-u-opatiji-sudjelovalo-stotinjak-igraca-iz-18-talijanskih-zajednica",
+              "title": "Na Turniru prijateljstva u briškuli i trešeti u Opatiji sudjelovalo stotinjak igrača iz 18 talijanskih zajednica",
+              "publisher": "Novi list (23 May 2022)",
+              "supports": "Trešeta is played alongside briškula at the friendship tournament running since 1978, with about a hundred players."
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "slug": "ludo",
+          "name": "Ludo",
+          "localName": "Čovječe, ne ljuti se",
+          "why": "Čovječe, ne ljuti se is named by Croatian media as one of the first board games people think of and one of the classics a generation grew up with.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://www.tportal.hr/tehno/clanak/mislite-da-se-igrati-moze-samo-uz-pomoc-strojeva-uronite-s-nama-u-svijet-drustvenih-igara-20241111",
+              "title": "Mislite da se igrati može samo uz pomoć strojeva? Uronite s nama u svijet društvenih igara",
+              "publisher": "tportal.hr (Stjepan Mati, 11 November 2024)",
+              "supports": "On hearing the words board games, what comes to mind first is \"vjerojatno su djetinjstvo te Čovječe, ne ljuti se, Monopoly, Rizik, Scrabble ili Uno.\""
+            },
+            {
+              "url": "https://www.tportal.hr/tehno/clanak/zelite-istraziti-svijet-drustvenih-igara-pripremili-smo-mali-vodic-za-vas-20241123",
+              "title": "Želite istražiti svijet društvenih igara? Pripremili smo mali vodič za vas",
+              "publisher": "tportal.hr (Stjepan Mati, 23 November 2024)",
+              "supports": "Monopoly, Rizik and Čovječe ne ljuti se are classics \"uz koje smo odrasli, ali koje je vrijeme pregazilo\" (that we grew up with, but that time has overtaken)."
+            },
+            {
+              "url": "https://www.srednja.hr/novosti/najpopularnije-drustvene-igre-medu-hrvatskom-mladezi/",
+              "title": "Najpopularnije društvene igre među hrvatskom mladeži",
+              "publisher": "Srednja.hr (Ivan Božić, 12 November 2013)",
+              "supports": "Lists Čovječe ne ljuti se among \"neke od najpopularnijih društvenih igara među hrvatskom mladeži\" (some of the most popular board games among Croatian youth)."
+            }
+          ]
+        }
+      ],
+      "modern": [
+        {
+          "rank": 1,
+          "slug": "monopoly",
+          "name": "Monopoly",
+          "localName": "Monopoly",
+          "why": "Monopoly is the first modern board game Croatians name, and in 2018 Croatia got its own national edition with landmarks chosen from more than 5,000 public suggestions.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://n1info.hr/english/news/a319413-Croatia-gets-its-own-Monopoly-edition/",
+              "title": "Croatia gets its own Monopoly edition",
+              "publisher": "N1 Croatia (24 August 2018)",
+              "supports": "A \"Croatian edition of the world's bestselling board game Monopoly, the first that features places from all over the country\", with places \"selected from over 5,000 landmarks\" suggested by the public."
+            },
+            {
+              "url": "https://www.timeout.com/croatia/news/the-game-is-on-for-croatias-first-monopoly-board-072418",
+              "title": "The game is on for Croatia's first Monopoly board",
+              "publisher": "Time Out Croatia (24 July 2018)",
+              "supports": "The Croatian edition \"has finally been released\"; the public long-list \"included over 5,000 potential landmarks\", with Plitvice, Dubrovnik and Hvar ranked highest."
+            },
+            {
+              "url": "https://www.tportal.hr/tehno/clanak/mislite-da-se-igrati-moze-samo-uz-pomoc-strojeva-uronite-s-nama-u-svijet-drustvenih-igara-20241111",
+              "title": "Mislite da se igrati može samo uz pomoć strojeva? Uronite s nama u svijet društvenih igara",
+              "publisher": "tportal.hr (Stjepan Mati, 11 November 2024)",
+              "supports": "Names Monopoly among the first games readers think of: \"Čovječe, ne ljuti se, Monopoly, Rizik, Scrabble ili Uno.\""
+            },
+            {
+              "url": "https://www.srednja.hr/novosti/najpopularnije-drustvene-igre-medu-hrvatskom-mladezi/",
+              "title": "Najpopularnije društvene igre među hrvatskom mladeži",
+              "publisher": "Srednja.hr (Ivan Božić, 12 November 2013)",
+              "supports": "Puts Monopol first in its list of some of the most popular board games among Croatian youth; one student says \"Najomiljenije su mi uno, monopoly i pictionary.\""
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "risk",
+          "name": "Risk",
+          "localName": "Rizik",
+          "why": "Rizik is named in Croatian media alongside Monopoly as one of the board games Croatians grew up with.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://www.tportal.hr/tehno/clanak/zelite-istraziti-svijet-drustvenih-igara-pripremili-smo-mali-vodic-za-vas-20241123",
+              "title": "Želite istražiti svijet društvenih igara? Pripremili smo mali vodič za vas",
+              "publisher": "tportal.hr (Stjepan Mati, 23 November 2024)",
+              "supports": "Monopoly, Rizik and Čovječe ne ljuti se are classics \"uz koje smo odrasli\" (that we grew up with)."
+            },
+            {
+              "url": "https://www.srednja.hr/novosti/najpopularnije-drustvene-igre-medu-hrvatskom-mladezi/",
+              "title": "Najpopularnije društvene igre među hrvatskom mladeži",
+              "publisher": "Srednja.hr (Ivan Božić, 12 November 2013)",
+              "supports": "Lists Rizik among some of the most popular board games among Croatian youth."
+            }
+          ]
+        }
+      ]
+    },
+    {
       "iso2": "HU",
       "slug": "hungary",
       "name": "Hungary",
@@ -7842,6 +8202,273 @@
               "title": "Review Dots Board Game Cafe",
               "publisher": "Dunia Games",
               "supports": "Lists Werewolf among the popular board games at a Jakarta board game cafe, with Splendor and King of Tokyo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "iso2": "IE",
+      "slug": "ireland",
+      "name": "Ireland",
+      "numericId": "372",
+      "focus": [
+        -8,
+        53.3
+      ],
+      "zoom": 7,
+      "summary": "Ireland's own card game is Twenty-Five, with its longer cousin Forty-Five, played in rural pubs, kitchens and parish card drives where the prize might be a Christmas turkey. At home, Irish families reach for the same board games as their neighbours: Monopoly leads every Irish poll, followed by Scrabble, Trivial Pursuit and Connect Four. Chess is booming in Irish primary schools, and bridge has a long club tradition across the country.",
+      "researchedOn": "2026-12-02",
+      "traditional": [
+        {
+          "rank": 1,
+          "slug": "twenty-five",
+          "name": "Twenty-Five (and Forty-Five)",
+          "localName": "Twenty-Five, Forty-Five (Cúig Fichead)",
+          "why": "Reference works and Irish newspapers agree that Twenty-Five is Ireland's national card game, played widely in rural pubs, at home, and at card drives and charity nights.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://pagat.com/spoil5/25.html",
+              "title": "Twenty-Five, Fifty-Five, One Hundred and Ten",
+              "publisher": "Pagat",
+              "supports": "\"Twenty-Five could be considered the national card game of Ireland: it is played widely in rural pubs and at home.\""
+            },
+            {
+              "url": "https://www.pagat.com/national/ireland.html",
+              "title": "Card games in Ireland",
+              "publisher": "Pagat",
+              "supports": "\"The national game is Twenty-Five, a game of the Spoil Five group\"; lists 45 as a variation of 25."
+            },
+            {
+              "url": "https://www.irishexaminer.com/lifestyle/arid-30842366.html",
+              "title": "25 ... What do you know about Ireland's national card game?",
+              "publisher": "Irish Examiner",
+              "supports": "2018: \"Recognised by many as the national card game of Ireland\"; weekly games are \"held up and down the country in rural and urban areas\", including a game in Tubber, Co. Clare running for \"close to 40 years\" that draws \"upwards of 50 players per night\"."
+            },
+            {
+              "url": "https://www.farmersjournal.ie/life/l2/folklore-the-prize-of-a-fattened-turkey-is-an-essential-part-of-tradition-894053",
+              "title": "Folklore: the prize of a fattened turkey is an essential part of tradition",
+              "publisher": "Irish Farmers Journal",
+              "supports": "December 2025: of the card games played at Christmas, \"by far the most popular was known as 'Twenty-five'\" (\"along with its variations of 'Forty-five' and 'One hundred and ten'\"); \"Pubs and clubs all over the country enticed the Christmas custom and charity fund-raisers with games of forty-five\"."
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Twenty-five_(card_game)",
+              "title": "Twenty-five (card game)",
+              "publisher": "Wikipedia",
+              "supports": "\"Twenty-five is the Irish national card game, which also underlies the Canadian game of Forty-fives\"; Forty-Five is \"the extension of Twenty-Five\"; the Irish word cúig means both five and trick."
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "snakes-and-ladders",
+          "name": "Snakes and Ladders",
+          "localName": "Snakes and Ladders",
+          "why": "The second favourite Christmas board game of Irish adults in a national survey, and the top pick among those aged 55 and over.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.slideshare.net/slideshow/argos-christmas-research-december-2013/29318712",
+              "title": "Argos Christmas Nostalgia Research, December 2013",
+              "publisher": "Amárach Research for Argos",
+              "supports": "Online survey of 1,000 Irish adults aged 15+, nationally representative quotas: favourite Christmas board game, Snakes and Ladders 16%, second behind Monopoly (24%); board games for this Christmas, Snakes and Ladders 15%."
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "slug": "chess",
+          "name": "Chess",
+          "localName": "Chess (Ficheall)",
+          "why": "Chess shows up in Irish board game polls and is booming in schools, where registered student players rose from 200 to more than 10,500 in seven years.",
+          "confidence": "high",
+          "evidence": [
+            {
+              "url": "https://www.irishtimes.com/ireland/education/2025/04/01/theres-surprise-anger-frustration-why-chess-is-taking-off-in-primary-schools",
+              "title": "'There's surprise, anger, frustration': Why chess is taking off in primary schools",
+              "publisher": "The Irish Times",
+              "supports": "April 2025: Ficheall.ie student registrations \"soared from 200 in 2017 to more than 10,500 in 2024\"; schools in chess tournaments \"surged from 37 to 650 over the same period\"."
+            },
+            {
+              "url": "https://www.slideshare.net/slideshow/argos-christmas-research-december-2013/29318712",
+              "title": "Argos Christmas Nostalgia Research, December 2013",
+              "publisher": "Amárach Research for Argos",
+              "supports": "Survey of 1,000 Irish adults aged 15+: chess 4% as favourite Christmas board game; 10% as a board game for this Christmas."
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Irish_Chess_Union",
+              "title": "Irish Chess Union",
+              "publisher": "Wikipedia",
+              "supports": "The Irish Chess Union has governed chess in Ireland \"since its formation in 1912\"; \"Chess has been played in Ireland since medieval times.\""
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "slug": "checkers",
+          "name": "Draughts",
+          "localName": "Draughts",
+          "why": "Draughts placed third among favourite Christmas board games of Irish adults, ahead of chess.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.slideshare.net/slideshow/argos-christmas-research-december-2013/29318712",
+              "title": "Argos Christmas Nostalgia Research, December 2013",
+              "publisher": "Amárach Research for Argos",
+              "supports": "Survey of 1,000 Irish adults aged 15+: draughts 7% as favourite Christmas board game (third); 13% as a board game for this Christmas."
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "slug": "bridge",
+          "name": "Contract bridge",
+          "localName": "Bridge",
+          "why": "Ireland's bridge association, founded in 1932, represents hundreds of clubs and once counted more than 34,000 members.",
+          "confidence": "high",
+          "evidence": [
+            {
+              "url": "https://www.cbai.ie/about/",
+              "title": "About the CBAI",
+              "publisher": "Contract Bridge Association of Ireland",
+              "supports": "\"The Contract Bridge Association of Ireland was founded in 1932.\" \"The CBAI represents more than 550 clubs, organised into thirteen geographic regions\"; elsewhere on the same page, \"approximately 500 affiliated clubs and their members\"."
+            },
+            {
+              "url": "https://www.irishtimes.com/news/bridge-1.290847",
+              "title": "Bridge",
+              "publisher": "The Irish Times",
+              "supports": "July 2000: \"The membership of the Contract Bridge Association of Ireland now totals 34,057.\""
+            }
+          ]
+        }
+      ],
+      "modern": [
+        {
+          "rank": 1,
+          "slug": "monopoly",
+          "name": "Monopoly",
+          "localName": "Monopoly",
+          "why": "Monopoly is the top board game in every Irish poll found, from 2013 to 2020.",
+          "confidence": "high",
+          "evidence": [
+            {
+              "url": "https://www.slideshare.net/slideshow/argos-christmas-research-december-2013/29318712",
+              "title": "Argos Christmas Nostalgia Research, December 2013",
+              "publisher": "Amárach Research for Argos",
+              "supports": "Survey of 1,000 Irish adults aged 15+: Monopoly 24% as favourite Christmas board game, first; 39% as a board game for this Christmas, first."
+            },
+            {
+              "url": "https://spin1038.com/news-and-sport/traditional-card-games-set-dominate-christmas-year-233685",
+              "title": "Traditional card games set to dominate Christmas this year",
+              "publisher": "SPIN 1038 (Lottoland survey by Empathy Research)",
+              "supports": "December 2018, over 1,000 Irish adults: Card Games 28%, Monopoly 20%, Trivial Pursuit 12%, Scrabble 11%, Connect 4 8%."
+            },
+            {
+              "url": "https://www.thejournal.ie/poll-favourite-board-game-5055611-Mar2020/",
+              "title": "Poll: What is your favourite board game?",
+              "publisher": "TheJournal.ie",
+              "supports": "March 2020 reader poll: Monopoly 3,040 votes, first, ahead of Something else (2,472), Scrabble (1,822), Trivial Pursuit (1,555), Cluedo (928), Articulate (425) and Mouse Trap (162)."
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "scrabble",
+          "name": "Scrabble",
+          "localName": "Scrabble",
+          "why": "Scrabble ranks second or third behind Monopoly in every Irish board game poll found.",
+          "confidence": "high",
+          "evidence": [
+            {
+              "url": "https://www.slideshare.net/slideshow/argos-christmas-research-december-2013/29318712",
+              "title": "Argos Christmas Nostalgia Research, December 2013",
+              "publisher": "Amárach Research for Argos",
+              "supports": "Survey of 1,000 Irish adults aged 15+: Scrabble 22% as a board game for this Christmas, second; 6% as favourite Christmas board game."
+            },
+            {
+              "url": "https://spin1038.com/news-and-sport/traditional-card-games-set-dominate-christmas-year-233685",
+              "title": "Traditional card games set to dominate Christmas this year",
+              "publisher": "SPIN 1038 (Lottoland survey by Empathy Research)",
+              "supports": "December 2018, over 1,000 Irish adults: Scrabble 11%, fourth overall."
+            },
+            {
+              "url": "https://www.thejournal.ie/poll-favourite-board-game-5055611-Mar2020/",
+              "title": "Poll: What is your favourite board game?",
+              "publisher": "TheJournal.ie",
+              "supports": "March 2020 reader poll: Scrabble 1,822 votes, second among named games."
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "slug": "trivial-pursuit",
+          "name": "Trivial Pursuit",
+          "localName": "Trivial Pursuit",
+          "why": "Trivial Pursuit places just behind Monopoly and Scrabble in all three Irish polls found.",
+          "confidence": "high",
+          "evidence": [
+            {
+              "url": "https://spin1038.com/news-and-sport/traditional-card-games-set-dominate-christmas-year-233685",
+              "title": "Traditional card games set to dominate Christmas this year",
+              "publisher": "SPIN 1038 (Lottoland survey by Empathy Research)",
+              "supports": "December 2018, over 1,000 Irish adults: Trivial Pursuit 12%, third, ahead of Scrabble."
+            },
+            {
+              "url": "https://www.slideshare.net/slideshow/argos-christmas-research-december-2013/29318712",
+              "title": "Argos Christmas Nostalgia Research, December 2013",
+              "publisher": "Amárach Research for Argos",
+              "supports": "Survey of 1,000 Irish adults aged 15+: Trivial Pursuit 16% as a board game for this Christmas, joint third; 4% as favourite."
+            },
+            {
+              "url": "https://www.thejournal.ie/poll-favourite-board-game-5055611-Mar2020/",
+              "title": "Poll: What is your favourite board game?",
+              "publisher": "TheJournal.ie",
+              "supports": "March 2020 reader poll: Trivial Pursuit 1,555 votes, third among named games."
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "slug": "connect-four",
+          "name": "Connect Four",
+          "localName": "Connect 4",
+          "why": "Connect Four made the top five in both national Irish surveys found.",
+          "confidence": "high",
+          "evidence": [
+            {
+              "url": "https://spin1038.com/news-and-sport/traditional-card-games-set-dominate-christmas-year-233685",
+              "title": "Traditional card games set to dominate Christmas this year",
+              "publisher": "SPIN 1038 (Lottoland survey by Empathy Research)",
+              "supports": "December 2018, over 1,000 Irish adults: Connect 4 8%, fifth."
+            },
+            {
+              "url": "https://www.slideshare.net/slideshow/argos-christmas-research-december-2013/29318712",
+              "title": "Argos Christmas Nostalgia Research, December 2013",
+              "publisher": "Amárach Research for Argos",
+              "supports": "Survey of 1,000 Irish adults aged 15+: Connect Four 16% as a board game for this Christmas, joint third; 5% as favourite."
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "slug": "clue",
+          "name": "Cluedo",
+          "localName": "Cluedo",
+          "why": "Cluedo sits just behind the top four in an Irish national survey and a large reader poll.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.slideshare.net/slideshow/argos-christmas-research-december-2013/29318712",
+              "title": "Argos Christmas Nostalgia Research, December 2013",
+              "publisher": "Amárach Research for Argos",
+              "supports": "Survey of 1,000 Irish adults aged 15+: Cluedo 5% as favourite Christmas board game; 9% as a board game for this Christmas."
+            },
+            {
+              "url": "https://www.thejournal.ie/poll-favourite-board-game-5055611-Mar2020/",
+              "title": "Poll: What is your favourite board game?",
+              "publisher": "TheJournal.ie",
+              "supports": "March 2020 reader poll: Cluedo 928 votes, fourth among named games."
             }
           ]
         }
@@ -12181,6 +12808,370 @@
       ]
     },
     {
+      "iso2": "NZ",
+      "slug": "new-zealand",
+      "name": "New Zealand",
+      "numericId": "554",
+      "focus": [
+        172.5,
+        -41.5
+      ],
+      "zoom": 3.6,
+      "summary": "New Zealand's card table looks a lot like Australia's: Five Hundred is the favourite, with cribbage and euchre close behind, and cribbage still has national club tournaments. Bridge has about 12,500 registered players in 110 clubs, and chess has a national federation more than 130 years old. Monopoly and Scrabble are the household board games, while Dungeons & Dragons and Pokémon cards have grown fast in recent years.",
+      "researchedOn": "2026-12-02",
+      "traditional": [
+        {
+          "rank": 1,
+          "slug": "five-hundred",
+          "name": "Five Hundred (500)",
+          "localName": "Five Hundred",
+          "why": "Card game references single out Five Hundred as the most popular card game in New Zealand, as in Australia.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://pagat.com/national/new_zealand.html",
+              "title": "Card games in New Zealand",
+              "publisher": "Pagat",
+              "supports": "\"500 is very popular, and Solo Whist, Cribbage, Euchre (with 32 cards) and Bust (Oh Hell!) are also played.\" Also: the range of games is \"very similar to those played in Australia.\""
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/500_(card_game)",
+              "title": "500 (card game)",
+              "publisher": "Wikipedia",
+              "supports": "Lists New Zealand among the countries where the game remains popular: \"Australia, New Zealand, Canada (especially Ontario and Quebec)\"."
+            },
+            {
+              "url": "https://teara.govt.nz/en/cards-board-games-and-puzzles/print",
+              "title": "Cards, board games and puzzles",
+              "publisher": "Te Ara, the Encyclopedia of New Zealand",
+              "supports": "Search result text: poker and pontoon were the most popular card games, although during the Second World War the more complex game of 500 emerged. The page itself could not be opened (403)."
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "chess",
+          "name": "Chess",
+          "localName": "Chess",
+          "why": "Chess has a national federation more than 130 years old, and it was the top seeded game and a semifinalist in a national newspaper vote on New Zealand's favourite board game.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.newzealandchess.co.nz/",
+              "title": "New Zealand Chess Federation",
+              "publisher": "New Zealand Chess Federation",
+              "supports": "Homepage figures: \"1,500+\" active members, \"20+\" chess clubs, \"50+\" tournaments yearly, \"130+\" years."
+            },
+            {
+              "url": "https://nzherald.co.nz/sport/herald-sports-lockdown-debate-the-board-games-bracket-quarter-finals/TBDETVT4AGXA6KZW4F3XZGULE4",
+              "title": "Herald Sport's lockdown debate: The board games bracket, quarter-finals",
+              "publisher": "NZ Herald",
+              "supports": "April 2020 reader vote: chess, top seed of its half, beat Codenames with 74%; over 12,000 votes in the first round."
+            },
+            {
+              "url": "https://nzherald.co.nz/sport/herald-sports-lockdown-debate-the-board-games-bracket-semifinals/GXDPI6MBXPFBZX2MNBL33FG4SU",
+              "title": "Herald Sport's lockdown debate: The board games bracket, semifinals",
+              "publisher": "NZ Herald",
+              "supports": "April 2020: chess beat Jenga with 65% to reach the semifinal against Scrabble."
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "slug": "bridge",
+          "name": "Contract bridge",
+          "localName": "Bridge",
+          "why": "New Zealand Bridge counts about 12,500 registered players in 110 affiliated clubs from the far north to the far south.",
+          "confidence": "high",
+          "evidence": [
+            {
+              "url": "https://new.nzbridge.co.nz/about-nz-bridge",
+              "title": "About NZ Bridge",
+              "publisher": "New Zealand Bridge",
+              "supports": "\"New Zealand Bridge has around 12,500 registered Bridge players who belong to 110 affiliated clubs\" \"Plus many others who play socially.\""
+            },
+            {
+              "url": "https://www.nzbridge.co.nz/user/file/6223/NZ%20Bridge%20press%20kit%20updateJun25.pdf",
+              "title": "NZ Bridge press kit, June 2025",
+              "publisher": "New Zealand Bridge",
+              "supports": "Search result text for this June 2025 press kit: around 13,000 registered bridge players and 110 affiliated clubs, from Kerikeri to Invercargill. The PDF downloaded but its text could not be read."
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "slug": "cribbage",
+          "name": "Cribbage",
+          "localName": "Cribbage",
+          "why": "Cribbage has been played in New Zealand pubs and halls for generations and still has national and South Island club tournaments every year.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.clubsnz.org.nz/tournaments/cribbage",
+              "title": "Cribbage Tournaments",
+              "publisher": "Clubs New Zealand",
+              "supports": "\"We organise two cribbage tournaments each year.\" \"These are hosted by member clubs.\" Lists the 2026 South Island tournament (Richmond Club) and the 2027 National (Hornby Club)."
+            },
+            {
+              "url": "https://pagat.com/national/new_zealand.html",
+              "title": "Card games in New Zealand",
+              "publisher": "Pagat",
+              "supports": "Cribbage is among the games \"also played\" in New Zealand alongside the very popular 500."
+            },
+            {
+              "url": "https://teara.govt.nz/en/cards-board-games-and-puzzles/page-2",
+              "title": "Games in colonial society",
+              "publisher": "Te Ara, the Encyclopedia of New Zealand",
+              "supports": "Search result text: cribbage, euchre and bridge were played by older children and their parents, and several of these games are still widely played in New Zealand, often in electronic versions. The page itself could not be opened (403)."
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "slug": "euchre",
+          "name": "Euchre",
+          "localName": "Euchre",
+          "why": "Euchre, the parent of Five Hundred, is still played socially in New Zealand, usually to 11 points as in England.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Euchre",
+              "title": "Euchre",
+              "publisher": "Wikipedia",
+              "supports": "Euchre is \"still played as a social game\" in places including New Zealand; \"In Australia and New Zealand, playing to 11 points (as in England) rather than 10 points (as in North America) is common.\""
+            },
+            {
+              "url": "https://pagat.com/national/new_zealand.html",
+              "title": "Card games in New Zealand",
+              "publisher": "Pagat",
+              "supports": "\"Euchre (with 32 cards)\" is among the games also played in New Zealand."
+            }
+          ]
+        }
+      ],
+      "modern": [
+        {
+          "rank": 1,
+          "slug": "monopoly",
+          "name": "Monopoly",
+          "localName": "Monopoly",
+          "why": "Monopoly has had New Zealand editions for decades, ten listed in all, and it won its rounds with the biggest margins in a national newspaper vote on New Zealand's favourite board game.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_licensed_and_localized_editions_of_Monopoly:_Oceania",
+              "title": "List of licensed and localized editions of Monopoly: Oceania",
+              "publisher": "Wikipedia",
+              "supports": "Lists ten New Zealand editions, including a New Zealand Edition with \"Street names taken from cities across the country\", a 2007 New Zealand Here & Now edition, an All Blacks edition, city editions for Wellington, Christchurch, Queenstown, Dunedin and Wānaka, and a new New Zealand Edition in 2026."
+            },
+            {
+              "url": "https://nzherald.co.nz/sport/herald-sports-lockdown-debate-the-board-games-bracket-quarter-finals/TBDETVT4AGXA6KZW4F3XZGULE4",
+              "title": "Herald Sport's lockdown debate: The board games bracket, quarter-finals",
+              "publisher": "NZ Herald",
+              "supports": "April 2020 reader vote: Monopoly, the top seed, beat Boggle with 86%, the largest margin of the first round."
+            },
+            {
+              "url": "https://nzherald.co.nz/sport/herald-sports-lockdown-debate-the-board-games-bracket-semifinals/GXDPI6MBXPFBZX2MNBL33FG4SU",
+              "title": "Herald Sport's lockdown debate: The board games bracket, semifinals",
+              "publisher": "NZ Herald",
+              "supports": "April 2020: Monopoly beat The Game of Life with 82% of the vote to reach the semifinal against Cluedo."
+            },
+            {
+              "url": "https://teara.govt.nz/en/cards-board-games-and-puzzles/print",
+              "title": "Cards, board games and puzzles",
+              "publisher": "Te Ara, the Encyclopedia of New Zealand",
+              "supports": "Search result text: Monopoly is described as similarly popular, and a special New Zealand edition with local place names was produced around 1960. The page itself could not be opened (403)."
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "scrabble",
+          "name": "Scrabble",
+          "localName": "Scrabble",
+          "why": "Scrabble is widely played in New Zealand, which has an organized club and tournament scene and produced world champion Nigel Richards.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://teara.govt.nz/en/cards-board-games-and-puzzles/print",
+              "title": "Cards, board games and puzzles",
+              "publisher": "Te Ara, the Encyclopedia of New Zealand",
+              "supports": "Search result text: the word game Scrabble, originally from the US, is widely played in New Zealand; notes Nigel Richards won his second world title in 2011. The page itself could not be opened (403)."
+            },
+            {
+              "url": "https://thespinoff.co.nz/culture/10-02-2019/bingeing-on-a-triple-triple-true-confessions-of-a-scrabble-addict",
+              "title": "Bingeing on a triple triple: True confessions of a Scrabble addict",
+              "publisher": "The Spinoff",
+              "supports": "February 2019: the New Zealand Association of Scrabble Players \"boasts 18 affiliated clubs\"; \"This year, there will be 15 tournaments across New Zealand from Whangarei in the north to Dunedin in the south.\""
+            },
+            {
+              "url": "https://nzherald.co.nz/sport/herald-sports-lockdown-debate-the-board-games-bracket-quarter-finals/TBDETVT4AGXA6KZW4F3XZGULE4",
+              "title": "Herald Sport's lockdown debate: The board games bracket, quarter-finals",
+              "publisher": "NZ Herald",
+              "supports": "April 2020 reader vote: Scrabble beat Balderdash with 84%, then beat Pictionary with 63% to reach the semifinals."
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "slug": "dungeons-and-dragons",
+          "name": "Dungeons & Dragons",
+          "localName": "D&D",
+          "why": "National radio and libraries describe a large D&D revival in New Zealand, with library groups booked out and game store RPG nights described as hugely popular.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://www.rnz.co.nz/news/the-wireless/375058/a-brief-history-of-dungeons-dragons-in-aotearoa",
+              "title": "A brief history of Dungeons & Dragons in Aotearoa",
+              "publisher": "RNZ",
+              "supports": "December 2017: traces a booming 1990s D&D scene and a revival in the 2010s; a Palmerston North store's RPG nights are \"hugely popular, like, it's enormous\"; one mentor plays weekly with \"about 25 kids in total in Tauranga and Rotorua\"."
+            },
+            {
+              "url": "https://my.christchurchcitylibraries.com/blogs/post/dungeons-and-dragons-fun-for-all-ages/",
+              "title": "Dungeons and Dragons: fun for all ages",
+              "publisher": "Christchurch City Libraries",
+              "supports": "July 2020: \"Libraries across New Zealand are starting D&D groups for kids and teens and they're booked out.\""
+            },
+            {
+              "url": "https://www.rnz.co.nz/national/programmes/nights/audio/2018989013/the-welcoming-world-of-dungeons-and-dragons",
+              "title": "The welcoming world of Dungeons and Dragons",
+              "publisher": "RNZ Nights",
+              "supports": "May 2025: \"the game has seen a huge surge in popularity.\" (General, not New Zealand specific.)"
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "slug": "pokemon-tcg",
+          "name": "Pokémon Trading Card Game",
+          "localName": "Pokémon TCG",
+          "why": "National news reports crowds of Pokémon card fans across the country at new releases, with stores bringing in security.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://www.1news.co.nz/2026/09/16/pokemon-turns-30-but-the-cards-are-worth-more-than-ever/",
+              "title": "Pokémon turns 30, but the cards are worth more than ever",
+              "publisher": "1News",
+              "supports": "September 2026: \"Hundreds of Pokémon fans across the country turned up\" for a limited release; \"Extra staff and security guards were brought in at some stores to help manage the crowds\"; \"families now collect together\"."
+            },
+            {
+              "url": "https://www.rnz.co.nz/news/national/585426/collectors-fear-police-aren-t-taking-pokemon-card-thefts-seriously",
+              "title": "Collectors fear police aren't taking Pokémon card thefts seriously",
+              "publisher": "RNZ",
+              "supports": "January 2026: \"Trading cards like Pokémon have become serious business\"; a store manager: \"Each of our stores in this industry has more money (stock value) than jewellery stores.\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "iso2": "PA",
+      "slug": "panama",
+      "name": "Panama",
+      "numericId": "591",
+      "focus": [
+        -80.1,
+        8.5
+      ],
+      "zoom": 7,
+      "summary": "Dominoes is Panama's signature table game: older players have gathered for decades at the Parque de los Aburridos in El Chorrillo, long called the temple of dominoes, the country has a national dominoes commission, and Panama hosted the II Copa de Naciones in March 2026. Chess is the other organized game, with a federation whose 2024 youth championship drew a record 285 players. Modern games are barely documented in Panamanian sources; Monopoly is the one title national news names among the games families went back to during the 2020 lockdown.",
+      "researchedOn": "2026-12-02",
+      "traditional": [
+        {
+          "rank": 1,
+          "slug": "dominoes",
+          "name": "Dominoes",
+          "localName": "Dominó",
+          "why": "Dominoes is a decades old social institution in Panama City's neighborhoods, with a national commission, internationally successful players, and an international tournament hosted in 2026.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.tvn-2.com/nacionales/Juegos-populares-olvido-video_0_6156884336.html",
+              "title": "Juegos populares en el olvido",
+              "publisher": "TVN (Panama)",
+              "supports": "24 June 2022: \"El dominó es otra forma de cohesión social\"; the game came to the isthmus \"con los primeros migrantes chinos y posteriormente con los norteamericanos\"; \"Durante la pandemia los juegos de cartas, dominó y el popular bingo procuraron una distracción.\""
+            },
+            {
+              "url": "https://www.panamaamerica.com.pa/nacion/nueva-casa-para-el-domino-273527",
+              "title": "Nueva casa para el dominó",
+              "publisher": "Panamá América",
+              "supports": "6 April 2007: players had been meeting at the Parque de los Aburridos in El Chorrillo for \"65 años\"; there were once \"hasta 10 tableros\"; games are played to 75 points with no money bet, from 8:00 a.m. to 8:00 p.m."
+            },
+            {
+              "url": "https://www.metrolibre.com/opinion/el-parque-de-los-aburridos-una-leyenda-imborrable-MIML181951",
+              "title": "El Parque de Los Aburridos, una leyenda imborrable",
+              "publisher": "Metro Libre (opinion column)",
+              "supports": "14 September 2020: the park has been called the \"Templo del Dominó\" \"desde más de 40 años\" and a well known song made it famous abroad."
+            },
+            {
+              "url": "https://www.laestrella.com.pa/deportes/villa-torneo-caceres-dominar-GCLE294938",
+              "title": "Desde Villa Cáceres hasta dominar el torneo mundial",
+              "publisher": "La Estrella de Panamá",
+              "supports": "2 July 2013: the Villa Cáceres club is considered \"la meca del dominó en el país\"; credits \"Edgar Wong, presidente de la Comisión Nacional de Dominó\"; two Panamanians won gold at the tenth world dominoes championship in Orlando, and \"Panamá envió 14 jugadores al certamen.\""
+            },
+            {
+              "url": "https://www.panamaamerica.com.pa/deportes/panama-sera-sede-de-la-ii-copa-de-naciones-de-domino-1259896",
+              "title": "Panamá será sede de la II Copa de Naciones de Dominó",
+              "publisher": "Panamá América",
+              "supports": "22 March 2026: the II Copa de Naciones, endorsed by the Federación Mundial de Dominó (Femundo), was set for 26 to 28 March 2026 in Panama with \"la participación de diez países de la región\"; it \"otorga 10 cupos clasificatorios al Mundial de Dominó.\""
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "chess",
+          "name": "Chess",
+          "localName": "Ajedrez",
+          "why": "Chess has an active national federation whose youth championship set a registration record of 285 players in 2024 and whose team championship drew more than 150 players.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.laestrella.com.pa/deportes/coronan-a-los-reyes-y-reinas-del-nacional-de-ajedrez-por-categorias-NB6223825",
+              "title": "Coronan a los reyes y reinas del Nacional de Ajedrez por Categorías",
+              "publisher": "La Estrella de Panamá",
+              "supports": "25 February 2024: for the national youth championship (under 8 to under 18) \"se inscribieron 285 jugadores,\" \"un récord de participantes\"; organized by the Federación de Ajedrez de Panamá with Pandeportes."
+            },
+            {
+              "url": "https://www.laestrella.com.pa/deportes/magic-dreams-hijos-fischer-dominan-nacional-ajedrez-equipos-EMLE501353",
+              "title": "Magic Dreams y los Hijos de Fischer dominan Nacional de Ajedrez por equipos",
+              "publisher": "La Estrella de Panamá",
+              "supports": "6 November 2023: the national team championship had \"la participación de 21 equipos de seis jugadores de Panamá\" and \"más de 150 jugadores panameños e internacionales\"; organized by the Federación Panameña de Ajedrez."
+            },
+            {
+              "url": "https://www.laestrella.com.pa/deportes/la-revolucion-del-ajedrez-panameno-DA7839566",
+              "title": "La 'revolución' del ajedrez panameño",
+              "publisher": "La Estrella de Panamá",
+              "supports": "1 July 2024: the federation president plans training programs \"en todas las provincias del país,\" while noting that chess \"no levanta las mismas pasiones\" as football or baseball."
+            }
+          ]
+        }
+      ],
+      "modern": [
+        {
+          "rank": 1,
+          "slug": "monopoly",
+          "name": "Monopoly",
+          "localName": "Monopolio",
+          "why": "Monopoly is the one modern board game Panamanian news names among the games families returned to during the 2020 lockdown.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://www.telemetro.com/nacionales/2020/04/19/rompecabezas-pasatiempos-favoritos-durante-confinamiento/2787511.html",
+              "title": "Rompecabezas, entre los pasatiempos de los panameños para pasar la cuarentena",
+              "publisher": "Telemetro (with EFE)",
+              "supports": "19 April 2020: besides jigsaw puzzles, \"los panameños también han vuelto a otros juegos de mesa como el bingo, India, Monopolio y las barajas.\""
+            },
+            {
+              "url": "https://www.panamaamerica.com.pa/variedades/juegos-anti-aburrimiento-160971",
+              "title": "Juegos anti-aburrimiento",
+              "publisher": "Panamá América",
+              "supports": "24 July 2004: a list of games for rainy days at home: \"Dominó, ajedrez, damas,monopolio, Scrabble, cartas.\""
+            }
+          ]
+        }
+      ]
+    },
+    {
       "iso2": "PE",
       "slug": "peru",
       "name": "Peru",
@@ -15211,6 +16202,197 @@
       ]
     },
     {
+      "iso2": "SG",
+      "slug": "singapore",
+      "name": "Singapore",
+      "numericId": "702",
+      "focus": [
+        103.8,
+        1.35
+      ],
+      "zoom": 12,
+      "summary": "Singapore plays its own 148-tile mahjong with animal tiles, and the game has spread from Chinese New Year reunions to young players and intergenerational sessions at community clubs. Chess is a school sport on a large scale, with 1,600 students from over 200 schools at the 2024 national schools championship, and xiangqi has a lively community scene that hosted a world championship in 2026. Among modern games, the Pokemon Trading Card Game draws record tournaments and crowds, while Monopoly has its own localised Singapore edition.",
+      "researchedOn": "2026-12-02",
+      "traditional": [
+        {
+          "rank": 1,
+          "slug": "mahjong",
+          "name": "Mahjong",
+          "localName": "Mahjong (麻将), played in the Singapore style",
+          "why": "Mahjong is the family game of Chinese Singaporean homes and festive gatherings, and it has found a new young following, with online groups of nearly 10,000 members and youth-led sessions at community clubs that are so popular they need ballots.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://asianews.network/?p=249778",
+              "title": "Singaporeans playing mahjong to build intergenerational ties",
+              "publisher": "The Straits Times via Asia News Network (Dillon Loh, 7 January 2026)",
+              "supports": "Mahjong Together, started by Dunman High School students in 2021, brings \"about 70 to 90 volunteers turning up each month to play games at community clubs, active ageing centres and care homes across Singapore\"; \"It has become so popular in Toa Payoh West that balloting is now required to book slots.\""
+            },
+            {
+              "url": "https://www.chinadaily.com.cn/a/202104/26/WS6085fe17a31024ad0baba3f0.html",
+              "title": "Young players put mahjong skills to test",
+              "publisher": "China Daily (26 April 2021)",
+              "supports": "\"In Singapore, there are at least 12 groups for mahjong players.\" \"Some have nearly 10,000 members\"; \"Mahjong retailer Tong Cheong Soon Kee Trading has seen a 30 per cent rise in young customers since November.\""
+            },
+            {
+              "url": "https://thehoneycombers.com/singapore/chinese-new-year-games/",
+              "title": "11 Chinese New Year games to try at your next festive gathering",
+              "publisher": "Honeycombers Singapore (Ashe Liao, 3 February 2026)",
+              "supports": "Lists mahjong first among festive games and says \"Anyone of (almost) any age is welcome to play this four-player tile game.\""
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Singaporean_mahjong",
+              "title": "Singaporean mahjong",
+              "publisher": "Wikipedia",
+              "supports": "Describes the Singaporean form: cat, rat, rooster and centipede bonus tiles that are \"part of the 148 piece Singaporean tile set\"; \"Each animal is worth one point (tai)\", with predator and prey pairs paid out immediately."
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "chess",
+          "name": "Chess",
+          "localName": "Chess",
+          "why": "Chess has Singapore's best measured game community: 1,600 students from over 200 schools at the 2024 national schools championship, more than 5,600 players in the FIDE database, and the 2024 World Championship hosted in the city.",
+          "confidence": "high",
+          "evidence": [
+            {
+              "url": "https://www.pmo.gov.sg/newsroom/sm-teo-chee-hean-at-the-fide-world-chess-championship-2024/",
+              "title": "SM Teo Chee Hean at the FIDE World Chess Championship 2024",
+              "publisher": "Prime Minister's Office, Singapore (23 November 2024)",
+              "supports": "\"1,600 students from over 200 schools competed in our National Schools Individual Chess Championship this year.\" The speech was given at the World Championship match held in Singapore."
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Geography_of_chess",
+              "title": "Geography of chess",
+              "publisher": "Wikipedia (federation table citing the FIDE ratings database)",
+              "supports": "Lists the Singapore Chess Federation with 5 grandmasters and 5,618 players in the FIDE database, as of January 2024."
+            },
+            {
+              "url": "https://www.moe.gov.sg/news/speeches/20260318-closing-remarks-by-minister-of-state-for-education-ms-jasmin-lau-at-the-77th-national-schools-individual-chess-championships",
+              "title": "Closing Remarks by Minister of State for Education Ms Jasmin Lau at the 77th National Schools Individual Chess Championships",
+              "publisher": "Ministry of Education, Singapore (17 March 2026)",
+              "supports": "The 77th edition of the schools championship; the minister says \"it's amazing to see so many students and parents in OCBC Arena\" and that \"it tells me how much chess has developed in Singapore over the years.\""
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "slug": "xiangqi",
+          "name": "Xiangqi (Chinese chess)",
+          "localName": "Xiangqi (象棋), Chinese chess",
+          "why": "Xiangqi is the game of void deck and Chinatown gatherings and has an active organized scene, with a Sport Singapore competition, a festival at the Singapore Chinese Cultural Centre, and a world championship hosted in Singapore in November 2026.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://singaporeccc.org.sg/events/singapore-xiangqi-festival-2026/",
+              "title": "Singapore Xiangqi Festival 2026",
+              "publisher": "Singapore Chinese Cultural Centre",
+              "supports": "\"This event is co-presented by SCCC and Singapore Xiangqi General Association\"; held 28 and 29 March 2026 with tournament matches, master exhibitions, family challenge games and workshops."
+            },
+            {
+              "url": "https://www.xiangqi.sg/xqsite/?p=9743",
+              "title": "Pesta Sukan Xiangqi 2026 Concludes on a High Note with Outstanding Performances Across All Age Groups",
+              "publisher": "Singapore Xiangqi General Association",
+              "supports": "The competition, \"organised by Sport Singapore\", ran on 18 and 19 July 2026 in Under-9 to Veteran categories and refers to \"the continued growth of Singapore's Xiangqi community.\""
+            },
+            {
+              "url": "https://www.xiangqi.sg/xqsite/tag/%e6%b4%bb%e5%8a%a8",
+              "title": "新加坡象棋写下历史新篇章！世界大赛圆满落幕，国家队创下佳绩！",
+              "publisher": "Singapore Xiangqi General Association (16 November 2026)",
+              "supports": "The world championship in Singapore brought together \"来自全球17个国家及地区象棋协会的247名棋手\" (247 players from associations in 17 countries and regions); Singapore fielded 34 national players."
+            },
+            {
+              "url": "https://www.ricemedia.co/?p=27986",
+              "title": "Vice or Virtue: Inside the Minds of Ah Peks Who PCC Every Day",
+              "publisher": "RICE Media (Justin Vanderstraaten, 10 February 2020)",
+              "supports": "Describes \"informal checkers and Chinese chess assemblies\" in Chinatown and games at void decks and coffee shops."
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "slug": "checkers",
+          "name": "Checkers (draughts)",
+          "localName": "Checkers",
+          "why": "Checkers is the long-standing void deck and Chinatown game of older Singaporeans, played on stone tables with boards built in.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://www.taipeitimes.com/News/world/archives/2010/04/24/2003471311",
+              "title": "AFP report on Singapore void decks (headline not captured)",
+              "publisher": "AFP via Taipei Times (24 April 2010)",
+              "supports": "Void decks \"host everything from weddings and funerals to romantic trysts and day-long checkers sessions\", with \"stone tables imprinted with checkerboards.\""
+            },
+            {
+              "url": "https://www.ricemedia.co/?p=27986",
+              "title": "Vice or Virtue: Inside the Minds of Ah Peks Who PCC Every Day",
+              "publisher": "RICE Media (Justin Vanderstraaten, 10 February 2020)",
+              "supports": "Describes \"informal checkers and Chinese chess assemblies\" in Chinatown and at void decks and coffee shops."
+            }
+          ]
+        }
+      ],
+      "modern": [
+        {
+          "rank": 1,
+          "slug": "pokemon-tcg",
+          "name": "Pokemon Trading Card Game",
+          "localName": "Pokémon TCG",
+          "why": "The Pokemon TCG has Singapore's largest documented modern game events, with 892 players in the 2025-26 Master Ball League main tournament, and card releases that drew crowds of over 1,000 people.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://asia-press.portal-pokemon.com/press-release/master-ball-league-2025-26-singapore_20260427/",
+              "title": "\"2025-26 Singapore Master Ball League\" Sets Record for Highest Attendance in Tournament History",
+              "publisher": "The Pokémon Company (press release)",
+              "supports": "Held on 23 and 24 May 2026 at Suntec Singapore: \"A total of 2,661 attendees joined the two-day event\"; \"892 players competed in the main tournament.\""
+            },
+            {
+              "url": "https://mothership.sg/2025/01/pokemon-centre-cancel-event-crowd/",
+              "title": "Report on the cancelled Pokémon Center Singapore card launch (headline not captured)",
+              "publisher": "Mothership (Joshua Lee, 17 January 2025)",
+              "supports": "The Prismatic Evolutions launch at Jewel Changi Airport was cancelled half an hour before opening; police confirmed the crowd peaked at over 1,000 people."
+            },
+            {
+              "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/05/28/cash-cards-and-charizards-inside-singapores-pokemon-trading-boom",
+              "title": "Cash, cards and Charizards: Inside Singapore's Pokemon trading boom",
+              "publisher": "The Straits Times via The Star (Jessica Novia and Joyce Lim, 28 May 2026)",
+              "supports": "\"At least three trading card events were held in Singapore over the Labour Day weekend\"; Kyo Cards Con \"drew about 10,000 visitors\"; \"more than $300,000 worth of deals had changed hands among vendors and collectors.\""
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "scrabble",
+          "name": "Scrabble",
+          "localName": "Scrabble",
+          "why": "Scrabble has a national association since 1996, an open championship since 1998, and an inter-school national championship that reached its 25th edition in 2026.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://www.toucanet.com/about.html",
+              "title": "Scrabble Association, Singapore",
+              "publisher": "Scrabble Association Singapore",
+              "supports": "\"The current Scrabble Association was formed in September 1996 by a core group of enthusiasts\"; it \"organizes and rates tournaments and issues a quarterly newsletter to members.\""
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Singapore_Open_Scrabble_Championship",
+              "title": "Singapore Open Scrabble Championship",
+              "publisher": "Wikipedia",
+              "supports": "The tournament was \"established in 1998\"; \"The field of players is considerably large and it is not an invitational event\"; events are held at community clubs."
+            },
+            {
+              "url": "https://blangahrisepri.moe.edu.sg/2023/05/30/champion-scrabbles/",
+              "title": "Champion Scrabbles at the 22nd Inter School National Scrabble Championship 2023",
+              "publisher": "Blangah Rise Primary School",
+              "supports": "Reports the school's results at the \"22nd Inter-School National Scrabble Championship 2023\", with students competing \"against students from many other schools.\""
+            }
+          ]
+        }
+      ]
+    },
+    {
       "iso2": "SK",
       "slug": "slovakia",
       "name": "Slovakia",
@@ -17837,7 +19019,7 @@
     },
     "briscola": {
       "slug": "briscola",
-      "name": "Briscola",
+      "name": "Briškula",
       "href": "/articles/how-to-play-briscola/",
       "linkLabel": "How to play Briscola"
     },
@@ -18158,6 +19340,12 @@
       "name": "Omok",
       "href": "/articles/how-to-play-gomoku/",
       "linkLabel": "How to play Omok"
+    },
+    "gran-banco": {
+      "slug": "gran-banco",
+      "name": "Gran Banco",
+      "href": "/articles/how-to-play-gran-banco/",
+      "linkLabel": "How to play Gran Banco"
     },
     "guandan": {
       "slug": "guandan",
@@ -18773,7 +19961,7 @@
     },
     "tressette": {
       "slug": "tressette",
-      "name": "Tressette",
+      "name": "Trešeta",
       "href": "/articles/how-to-play-tressette/",
       "linkLabel": "How to play Tressette"
     },
@@ -18812,6 +20000,12 @@
       "name": "Tute",
       "href": "/articles/how-to-play-tute/",
       "linkLabel": "How to play Tute"
+    },
+    "twenty-five": {
+      "slug": "twenty-five",
+      "name": "Twenty-Five",
+      "href": "/articles/how-to-play-twenty-five/",
+      "linkLabel": "How to play Twenty-Five"
     },
     "twenty-nine": {
       "slug": "twenty-nine",

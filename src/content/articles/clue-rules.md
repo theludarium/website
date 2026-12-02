@@ -132,7 +132,7 @@ The core game, suggest to learn and accuse to win, is the same in all of them. W
 
 ## Where the world plays it
 
-Clue ranks among the most popular modern games in [Brazil](/world/brazil/) on The Game Atlas, where it has been sold as Detetive since the late 1970s. Explore every country on [The Game Atlas](/world/).
+Clue ranks among the most popular modern games in [Brazil](/world/brazil/) on The Game Atlas, where it has been sold as Detetive since the late 1970s. The Atlas also ranks it in [Ireland](/world/ireland/). Explore every country on [The Game Atlas](/world/).
 
 ## FAQ
 

@@ -849,5 +849,13 @@
   "musta-maija": {
     "href": "/articles/how-to-play-musta-maija/",
     "label": "How to play Musta-Maija"
+  },
+  "twenty-five": {
+    "href": "/articles/how-to-play-twenty-five/",
+    "label": "How to play Twenty-Five"
+  },
+  "gran-banco": {
+    "href": "/articles/how-to-play-gran-banco/",
+    "label": "How to play Gran Banco"
   }
 }

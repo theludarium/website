@@ -102,7 +102,7 @@ The first player to reach **121 points** wins, the moment they get there. You do
 
 ## Where the world plays it
 
-Cribbage is played around the world, and [Canada](/world/canada/) is one of its strongholds. It is popular across a wide area of the country, French-speaking Canadians play it as *cribble*, and crib is a regular at Newfoundland card tables. See what else Canadians play, and explore every country, on [The Game Atlas](/world/).
+Cribbage is played around the world, and [Canada](/world/canada/) is one of its strongholds. It is popular across a wide area of the country, French-speaking Canadians play it as *cribble*, and crib is a regular at Newfoundland card tables. The Atlas also ranks it in [New Zealand](/world/new-zealand/). See what else Canadians play, and explore every country, on [The Game Atlas](/world/).
 
 ## Sources
 

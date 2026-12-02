@@ -100,7 +100,7 @@ Whichever style you use, everyone at the table should know the rules before the 
 
 ## Where the world plays it
 
-Briscola ranks first among traditional games on our page for [Italy](/world/italy/). Italian Wikipedia calls it one of the most widely played card games in the country, and Pagat lists it, with Scopa and Tressette, among Italy's popular card games. If you enjoy it, try [how to play scopa](/articles/how-to-play-scopa/) next, then explore what the rest of the world plays on [The Game Atlas](/world/).
+Briscola ranks first among traditional games on our page for [Italy](/world/italy/). Italian Wikipedia calls it one of the most widely played card games in the country, and Pagat lists it, with Scopa and Tressette, among Italy's popular card games. The Atlas also ranks it in [Croatia](/world/croatia/). If you enjoy it, try [how to play scopa](/articles/how-to-play-scopa/) next, then explore what the rest of the world plays on [The Game Atlas](/world/).
 
 ## Sources
 
