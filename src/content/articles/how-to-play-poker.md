@@ -104,7 +104,7 @@ Two rules apply in every structure. You can only bet the chips on the table in f
 
 ## Where the world plays it
 
-The Game Atlas ranks poker among the top games of [Australia](/world/australia/), [Brazil](/world/brazil/), [Colombia](/world/colombia/), the [United Kingdom](/world/united-kingdom/), and the [United States](/world/united-states/). Each country page shows where poker fits among the other games people play there. Explore every country on [The Game Atlas](/world/).
+The Game Atlas ranks poker among the top games of [Australia](/world/australia/), [Brazil](/world/brazil/), [Colombia](/world/colombia/), [Lithuania](/world/lithuania/), the [United Kingdom](/world/united-kingdom/), and the [United States](/world/united-states/). Each country page shows where poker fits among the other games people play there. Explore every country on [The Game Atlas](/world/).
 
 At its best, poker is a social game: a deck, a stack of chips, and friends who love reading each other. If you like games where nerve and judgment matter as much as the cards, read our take on [luck vs skill in board games](/articles/luck-vs-skill-board-games/), or browse more [card games for adults](/articles/adult-card-games/).
 

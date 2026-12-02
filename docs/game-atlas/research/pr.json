@@ -1,0 +1,209 @@
+{
+  "iso2": "PR",
+  "country": "Puerto Rico",
+  "researchedOn": "2026-12-02",
+  "summary": "Dominoes is Puerto Rico's great table game: played at family gatherings, in plazas and at workplace lunch breaks, made a national sport by law in 2010, and backed by a national federation, and the island has hosted world championships. Briscas, the Spanish deck trick game, and Ocho Locos are the island's everyday card games, and chess has a federation and a history on the island of more than 80 years. On the modern side, collectible card games lead: Pokémon drew 356 players to a Special Event in San Juan in 2026, and Magic and Yu-Gi-Oh! are the other card games stores and players name most.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Dominoes",
+      "localName": "Dominó",
+      "slug": "dominoes",
+      "kind": "tile",
+      "why": "Dominoes is played in Puerto Rican homes, plazas and workplaces from childhood to old age, is a national sport by law since 2010, has a national federation, and Puerto Rico has hosted world championships.",
+      "evidence": [
+        {
+          "url": "https://www.primerahora.com/estilos-de-vida/ph-mas-saludable/notas/mas-que-fichas-y-capicu-el-poder-del-domino-en-la-cultura-puertorriquena/",
+          "title": "Más que fichas y capicú: el poder del dominó en la cultura puertorriqueña",
+          "publisher": "Primera Hora (José Karlo Pagán), 11 June 2026",
+          "supports": "Dominoes \"por ley, es un deporte nacional en Puerto Rico desde 2010\"; William Torrellas Díaz, president of the Federación Nacional de Dominó de Puerto Rico: \"El dominó une a las familias puertorriqueñas, es nuestra cultura\", \"el único deporte que lo practican desde niños hasta adultos mayores en todos lados\"."
+        },
+        {
+          "url": "https://www.elvocero.com/opinion/columnas/el-domin-en-las-escuelas/article_7e79b85b-cb3c-46ff-aaed-f5fde078f7b1.html",
+          "title": "El dominó en las escuelas",
+          "publisher": "El Vocero de Puerto Rico (Mario Ramos Méndez, column), 31 August 2026",
+          "supports": "\"en muchos hogares puertorriqueños se juega entre los familiares y entre vecinos\"; \"es un juego de familia y de comunidad\"; a proposal would make dominoes part of the Education Department's curriculum."
+        },
+        {
+          "url": "https://www.primerahora.com/noticias/puerto-rico/notas/domina-el-domino-como-deporte-oficial/",
+          "title": "Domina el dominó como deporte oficial",
+          "publisher": "Primera Hora, 23 October 2010",
+          "supports": "The House passed the \"Ley del Deporte del Dominó\", recognizing dominoes as a sport coordinated by the Department of Recreation and Sports; \"ya existe una federación privada\" with its own rules. The report describes \"decenas de domineros\" playing at a plaza in Santurce."
+        },
+        {
+          "url": "https://www.primerahora.com/noticias/puerto-rico/notas/puerto-rico-es-sede-del-mundial-de-domino/",
+          "title": "Puerto Rico es sede del Mundial de Dominó",
+          "publisher": "Primera Hora, 22 July 2015",
+          "supports": "The twelfth world dominoes championship, at the San Juan convention center hotel, \"Con la participación de 700 personas de 16 países\"."
+        },
+        {
+          "url": "https://www.primerahora.com/noticias/puerto-rico/notas/cosas-que-se-hacen-a-la-hora-de-almuerzo-que-no-son-comer/",
+          "title": "Cosas que se hacen a la hora de almuerzo que no son comer",
+          "publisher": "Primera Hora, 26 June 2014",
+          "supports": "Under \"Jugar dominó o briscas o lo que sea\": \"En muchos espacios laborales es común el encuentro de compañeros que se sientan a jugar una partidita\"."
+        }
+      ],
+      "confidence": "high",
+      "notes": "No count of players or federation members was found. Search results quoted a 1979 Puerto Rico law saying organized dominoes is played in all 78 municipalities, but the government PDF would not load, so that line is not cited as evidence. Rated high on the 2010 national sport law, a standing federation and repeated world championship hosting."
+    },
+    {
+      "rank": 2,
+      "name": "Brisca (briscas)",
+      "localName": "Briscas",
+      "slug": "brisca",
+      "kind": "card",
+      "why": "Briscas, played with the Spanish deck, is named as one of Puerto Rico's two most popular card games and is carried to beaches, family reunions, school recess and workplace lunch breaks.",
+      "evidence": [
+        {
+          "url": "https://www.pagat.com/national/puertorico.html",
+          "title": "National and regional card games: Puerto Rico",
+          "publisher": "Pagat (John McLeod, from information by José M. Carrillo-Muñiz), last updated 23 December 2008",
+          "supports": "\"The most popular games are Brisca and Ocho Locos (the local version of Crazy Eights).\" Also lists Alcalde, Rummy, Rummy 500 and Uno, and notes that games with dominoes are also popular."
+        },
+        {
+          "url": "https://www.hercampus.com/?p=2202676",
+          "title": "Briscas: A Staple In Puerto Rican Culture",
+          "publisher": "Her Campus at UPR (Amanda Rodríguez Durán), undated",
+          "supports": "\"briscas represents culture and community for many on the island\"; players bring it \"everywhere: to the beach, to family reunions, to school recess, and even bars\"; \"In Puerto Rico, briscas is typically played with a Spanish deck by two or four players, sometimes in teams.\""
+        },
+        {
+          "url": "https://www.primerahora.com/noticias/puerto-rico/notas/cosas-que-se-hacen-a-la-hora-de-almuerzo-que-no-son-comer/",
+          "title": "Cosas que se hacen a la hora de almuerzo que no son comer",
+          "publisher": "Primera Hora, 26 June 2014",
+          "supports": "Lists \"Jugar dominó o briscas o lo que sea\" as a common workplace lunch activity."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Shares the brisca slug with Cuba and Spain. Pagat's page dates from 2008; the student article is a supporting source, not a measure. Alcalde, a Puerto Rican brisca variant, is listed by Pagat. No tournament or survey was found."
+    },
+    {
+      "rank": 3,
+      "name": "Chess",
+      "localName": "Ajedrez",
+      "slug": "chess",
+      "kind": "board",
+      "why": "The Puerto Rico Chess Federation runs national championships, open and by age group, and Puerto Rican chess history spans more than 80 years.",
+      "evidence": [
+        {
+          "url": "https://es.chessbase.com/post/puerto-rico-danitza-vzquez-reina",
+          "title": "Puerto Rico: Danitza Vázquez reina",
+          "publisher": "ChessBase en español (Miguel Vázquez), 20 October 2015",
+          "supports": "Danitza Vázquez became the first woman to win the national title \"en la historia del ajedrez de Puerto Rico, que lleva más de 80 años\"; \"se enfrentaron 35 jugadores en el recinto de la U.P.R. de Bayamón\"."
+        },
+        {
+          "url": "https://www.primerahora.com/deportes/otros/notas/bravo-por-los-campeones-del-ajedrez/",
+          "title": "Bravo por los campeones del ajedrez",
+          "publisher": "Primera Hora, 22 February 2017",
+          "supports": "The \"Campeonato por Edades de la Federación de Ajedrez de Puerto Rico\" in Humacao selected \"los Campeones Nacionales de Ajedrez del país en sus respectivas categorías\"."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Organized play is real but small (35 players in the 2015 national final). No federation membership count or school program figure was found. Ranked below briscas because briscas is the everyday social game."
+    },
+    {
+      "rank": 4,
+      "name": "Ocho Locos (Crazy Eights)",
+      "localName": "Ocho Locos",
+      "slug": "crazy-eights",
+      "kind": "card",
+      "why": "Pagat's Puerto Rico page names Ocho Locos, the local Crazy Eights, with briscas as the island's most popular card games.",
+      "evidence": [
+        {
+          "url": "https://www.pagat.com/national/puertorico.html",
+          "title": "National and regional card games: Puerto Rico",
+          "publisher": "Pagat (John McLeod, from information by José M. Carrillo-Muñiz), last updated 23 December 2008",
+          "supports": "\"The most popular games are Brisca and Ocho Locos (the local version of Crazy Eights).\" Also lists Alcalde, Rummy, Rummy 500 and Uno, and notes that games with dominoes are also popular."
+        }
+      ],
+      "confidence": "low",
+      "notes": "New slug `crazy-eights` (the standard deck shedding game; Poland's makao and the Czech prší are relatives with their own slugs). One reference source from 2008, based on a local informant; a search of Puerto Rican press found nothing more. Kept because Pagat's national page makes a specific popularity claim for Puerto Rico, as the Dominican file did for casino."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "Pokémon Trading Card Game",
+      "localName": "Pokémon",
+      "slug": "pokemon-tcg",
+      "kind": "card",
+      "why": "Pokémon is the most requested game in Puerto Rico's game stores, demand has forced shops to limit purchases, and a 2026 Special Event in San Juan drew 356 players.",
+      "evidence": [
+        {
+          "url": "https://www.metro.pr/noticias/2026/01/22/resurge-el-interes-por-juegos-de-mesa-y-cartas-en-puerto-rico/",
+          "title": "Resurge el interés por juegos de mesa y cartas en Puerto Rico",
+          "publisher": "Metro Puerto Rico (Nilda Núñez Lamboy), 22 January 2026",
+          "supports": "At Tower Games (Bayamón) and Titan Games (Río Piedras and Caguas), \"Pokémon, Magic: The Gathering, One Piece y actividades de miniaturismo, como Warhammer\" are the most requested; players range \"desde los 6 años hasta adultos de 50\"."
+        },
+        {
+          "url": "https://www.primerahora.com/entretenimiento/cultura-teatro/notas/de-vuelta-a-la-mesa/",
+          "title": "De vuelta a la mesa",
+          "publisher": "Primera Hora (Mario Alegre Femenías), 30 June 2015",
+          "supports": "Any toy store sells the games sold for decades: \"Operation, Connect Four, Sorry, Clue, Life y una docena de versiones de Monopolio\"; card games \"Pokemon, Magic Yugi Oh, que son más conocidos en la Isla\"; a player: \"No hay muchas tiendas de juegos de mesa en Puerto Rico.\""
+        },
+        {
+          "url": "https://labs.limitlesstcg.com/0056/standings",
+          "title": "Special Event San Juan",
+          "publisher": "Limitless Labs (independent results database)",
+          "supports": "\"Special Event San Juan\", dated March 7 to 8, 2026, \"356 players\", Pokémon TCG standings with many players flagged PR."
+        },
+        {
+          "url": "https://www.elnuevodia.com/noticias/locales/notas/el-negocio-detras-del-juego-cartas-pokemon-ganan-valor-como-inversion-en-puerto-rico/",
+          "title": "El negocio detrás del juego: cartas Pokémon ganan valor como inversión en Puerto Rico",
+          "publisher": "El Nuevo Día (Milyarielix Dávila Vélez), 26 July 2026",
+          "supports": "\"Lo que para muchos comenzó como un simple juego de cartas hoy mueve miles de dólares\" and \"obliga a tiendas locales a limitar la cantidad de productos que puede comprar una persona\"."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Part of the demand El Nuevo Día describes is collecting and resale, not play. The 356 player count includes travelers from the North American circuit, not only Puerto Ricans."
+    },
+    {
+      "rank": 2,
+      "name": "Magic: The Gathering",
+      "localName": "Magic",
+      "slug": "magic",
+      "kind": "card",
+      "why": "Magic is named in 2015 and again in 2026 among the card games best known and most requested in Puerto Rico's game stores.",
+      "evidence": [
+        {
+          "url": "https://www.metro.pr/noticias/2026/01/22/resurge-el-interes-por-juegos-de-mesa-y-cartas-en-puerto-rico/",
+          "title": "Resurge el interés por juegos de mesa y cartas en Puerto Rico",
+          "publisher": "Metro Puerto Rico (Nilda Núñez Lamboy), 22 January 2026",
+          "supports": "At Tower Games (Bayamón) and Titan Games (Río Piedras and Caguas), \"Pokémon, Magic: The Gathering, One Piece y actividades de miniaturismo, como Warhammer\" are the most requested; players range \"desde los 6 años hasta adultos de 50\"."
+        },
+        {
+          "url": "https://www.primerahora.com/entretenimiento/cultura-teatro/notas/de-vuelta-a-la-mesa/",
+          "title": "De vuelta a la mesa",
+          "publisher": "Primera Hora (Mario Alegre Femenías), 30 June 2015",
+          "supports": "Any toy store sells the games sold for decades: \"Operation, Connect Four, Sorry, Clue, Life y una docena de versiones de Monopolio\"; card games \"Pokemon, Magic Yugi Oh, que son más conocidos en la Isla\"; a player: \"No hay muchas tiendas de juegos de mesa en Puerto Rico.\""
+        }
+      ],
+      "confidence": "low",
+      "notes": "Both sources rest on store owners and players; no Puerto Rico tournament attendance was found."
+    },
+    {
+      "rank": 3,
+      "name": "Yu-Gi-Oh! Trading Card Game",
+      "localName": "Yu-Gi-Oh!",
+      "slug": "yugioh",
+      "kind": "card",
+      "why": "Yu-Gi-Oh! is named among the card games best known on the island and has tournaments at First Attack, the Caribbean's largest gaming convention, in San Juan.",
+      "evidence": [
+        {
+          "url": "https://www.primerahora.com/entretenimiento/cultura-teatro/notas/de-vuelta-a-la-mesa/",
+          "title": "De vuelta a la mesa",
+          "publisher": "Primera Hora (Mario Alegre Femenías), 30 June 2015",
+          "supports": "Any toy store sells the games sold for decades: \"Operation, Connect Four, Sorry, Clue, Life y una docena de versiones de Monopolio\"; card games \"Pokemon, Magic Yugi Oh, que son más conocidos en la Isla\"; a player: \"No hay muchas tiendas de juegos de mesa en Puerto Rico.\""
+        },
+        {
+          "url": "https://noticel.com/noticias/la-calle/20240919/puerto-rico-sera-sede-de-gran-evento-de-gaming-internacional-first-attack-2024/",
+          "title": "Puerto Rico será sede de gran evento de gaming internacional: First Attack 2024",
+          "publisher": "NotiCel, 19 September 2024",
+          "supports": "At the Puerto Rico Convention Center, 12 and 13 October 2024, \"el evento ofrecerá competencias de Trading Card Games (TCG) en las categorías de Yu-Gi-Oh, Pokémon, One Piece, y Lorcana.\""
+        }
+      ],
+      "confidence": "low",
+      "notes": "No attendance figures for the TCG events. One Piece Card Game is also named in Metro (2026) and NotiCel (2024) and could replace this pick."
+    }
+  ],
+  "openQuestions": "No Puerto Rican survey or sales data by title was found. The modern list has four picks, three of them collectible card games, because no source showed UNO, Jenga, Scrabble or Catan being widely played: UNO appears only in Pagat's 2008 list, and the 2026 Aventura Lúdica event (El Vocero) named Blood on the Clocktower and local designs but gave no attendance. Damas (checkers) and parchís, both suggested leads, found no Puerto Rican source. The 1979 dominoes law (78 municipalities line) could not be opened. Local games such as Borinkópoly, Bori Wars, Raitrú (\"más de 1,500 copias\" sold per El Nuevo Día, 18 February 2020) and Memorias de Borikén have no evidence of wide play. About 15 web searches were used for Puerto Rico. Monopoly was dropped on review: it rested on toy store stock alone."
+}

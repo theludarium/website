@@ -1,0 +1,203 @@
+{
+  "iso2": "LB",
+  "country": "Lebanon",
+  "researchedOn": "2026-12-02",
+  "summary": "Lebanon's game life runs from the neighborhood cafe, where older men play tawle (backgammon) over narguileh and coffee, to family evenings around a deck of cards, with Tarneeb as the country's signature partnership game and Trix, Basra and Likha close behind. Chess has a national championship dating to 1953 and a growing youth scene. Monopoly has been in Lebanese homes since the 1960s, with locally made copies and a Beirut edition, and Beirut now has dedicated board game cafes, one stocking more than 700 games.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Backgammon",
+      "localName": "طاولة (Tawle), also trictrac",
+      "slug": "backgammon",
+      "kind": "board",
+      "why": "Tawle is the classic game of the Lebanese cafe and a daily street pastime, still described as popular across generations.",
+      "evidence": [
+        {
+          "url": "https://lebanontraveler.com/en/magazine/backgammon/",
+          "title": "Backgammon: One of the World's Oldest Board Games",
+          "publisher": "Lebanon Traveler (Carla Zaiter, 23 March 2020)",
+          "supports": "\"backgammon (tawle) still remains popular in Lebanon today\"; on an Achrafieh street playing tawle is \"part of daily routine\", and a butcher says \"Sometimes we have back-to-back tournaments where the whole neighborhood gets involved.\" Sheish Beish is \"the most common form and easiest to learn\"."
+        },
+        {
+          "url": "https://lepetitjournal.com/beyrouth/le-backgammon-une-tradition-libanaise-247863",
+          "title": "Le backgammon, une tradition libanaise",
+          "publisher": "Le Petit Journal Beyrouth (13 January 2019, updated 29 April 2025)",
+          "supports": "The game \"fait le bonheur des anciens à la table des cafés libanais\" (delights older men at Lebanese cafe tables), is \"principalement pratiqué par des hommes, âgés\" (mainly played by older men) in \"les petits cafés de quartier\" (small neighborhood cafes), and many typical Lebanese restaurants keep boards."
+        },
+        {
+          "url": "https://www.aljazeera.net/lifestyle/2021/4/21/لقضاء-وقت-مسل-ومفيد-في-الحجر-ألعاب",
+          "title": "لقضاء وقت مسل ومفيد في الحجر الصحي.. ألعاب فكرية وجماعية في السهرات الرمضانية",
+          "publisher": "Al Jazeera Net (Hala al-Khatib, 21 April 2021)",
+          "supports": "A Lebanese woman describes playing \"الطاولة المعروفة بطاولة الزهر أو النرد\" (tawla, known as tawlet al-zahr) with friends in cafes and Ramadan tents, playing the mahbusa and farnjiyya variants, and taking the game home during lockdown."
+        },
+        {
+          "url": "https://www.thenationalnews.com/arts-culture/2024/03/22/ramadan-tabletop-games-middle-east/",
+          "title": "From carrom to backgammon, the tabletop games enjoyed by every generation during Ramadan",
+          "publisher": "The National (Faisal Salah, 22 March 2024)",
+          "supports": "Photo caption: \"Backgammon is a fixture of coffee houses across the Levant and Turkey.\""
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Local variants include sheish beish (chesh besh), mahbooseh and wahdeh tletine. No count of players exists. Ranked first on the depth of coverage; Tarneeb may well be played by more people."
+    },
+    {
+      "rank": 2,
+      "name": "Tarneeb",
+      "localName": "طرنيب (Tarneeb), also Tarnib",
+      "slug": "tarneeb",
+      "kind": "card",
+      "why": "Tarneeb, a four-player partnership trick-taking game with bidding for trumps, is the Lebanese card game most often named in writing about Lebanon, and may have originated there.",
+      "evidence": [
+        {
+          "url": "https://pagat.com/national/lebanon.html",
+          "title": "Card games in Lebanon",
+          "publisher": "Pagat.com (John McLeod)",
+          "supports": "Lists Tarneeb, a four-player game in fixed partnerships in which \"the highest bidder chooses trumps\", among Lebanon's card games with Basra, 41, Banakil, Pinacle, 14 and Trex."
+        },
+        {
+          "url": "https://pagat.com/boston/tarneeb.html",
+          "title": "Tarneeb",
+          "publisher": "Pagat.com (John McLeod)",
+          "supports": "Tarneeb is \"popular in various versions in several Middle Eastern countries, possibly having originated in Lebanon\"; notes that \"In some parts of Lebanon, each player is allowed only one bid.\""
+        },
+        {
+          "url": "https://www.thenationalnews.com/around-the-tarneeb-table-diversity-not-always-an-asset-1.398599",
+          "title": "Around the tarneeb table, diversity not always an asset",
+          "publisher": "The National (Rym Ghazal, 15 November 2012)",
+          "supports": "Describes a card game the writer watched in Lebanon, \"the popular Middle East game Tarneeb.\""
+        },
+        {
+          "url": "https://www.aljazeera.net/lifestyle/2021/4/21/لقضاء-وقت-مسل-ومفيد-في-الحجر-ألعاب",
+          "title": "لقضاء وقت مسل ومفيد في الحجر الصحي.. ألعاب فكرية وجماعية في السهرات الرمضانية",
+          "publisher": "Al Jazeera Net (Hala al-Khatib, 21 April 2021)",
+          "supports": "A Lebanese grandmother says her husband spends Ramadan evenings playing \"ورق الشدة\" (cards) with friends, namely \"الطرنيب\" and \"الليخة\" (Tarneeb and Likha)."
+        },
+        {
+          "url": "https://www.lorientlejour.com/article/1236137/une-partie-speciale-de-tarneeb-.html",
+          "title": "Une partie spéciale de « tarneeb »",
+          "publisher": "L'Orient-Le Jour",
+          "supports": "A Lebanese daily headline built around a game of tarneeb. The page blocked automated reading, so only the headline was checked."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "New slug tarneeb (shared with Jordan). No survey ranks it, but every source on Lebanese card play names it. The Pagat national page also lists 41, a related partnership game with hearts as permanent trumps."
+    },
+    {
+      "rank": 3,
+      "name": "Chess",
+      "localName": "شطرنج (Shatranj), échecs",
+      "slug": "chess",
+      "kind": "board",
+      "why": "Chess has Lebanon's longest organized tradition, with a national championship since 1953, about 2,500 FIDE-registered players and a growing youth scene.",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Geography_of_chess",
+          "title": "Geography of chess",
+          "publisher": "Wikipedia (federation table citing the FIDE ratings database)",
+          "supports": "Lists the Federation Libanaise des Echecs with 0 grandmasters and 2,480 players in the FIDE database, as of January 2024."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Lebanese_Chess_Championship",
+          "title": "Lebanese Chess Championship",
+          "publisher": "Wikipedia",
+          "supports": "\"The first official Lebanese Chess Championship was held in 1953.\" An unofficial championship tournament was organized in 1943."
+        },
+        {
+          "url": "https://thenationalnews.com/mena/lebanon/2023/09/29/chess-nurtures-focus-and-determination-in-young-lebanese-players",
+          "title": "Chess nurtures focus and determination in young Lebanese players",
+          "publisher": "The National (Nada Maucourant Atallah, 29 September 2023)",
+          "supports": "A grandmaster coach says \"There is a growing number of Lebanese taking up chess\"; about 100 people from across Lebanon took part in a Beirut chess school's summer festival, and the school \"now welcomes dozens of players weekly.\""
+        }
+      ],
+      "confidence": "medium",
+      "notes": "The 2,480 figure counts everyone in the FIDE database, not active players. Al Jazeera (2021) also has a Lebanese father recommending chess and dama for family evenings."
+    },
+    {
+      "rank": 4,
+      "name": "Trix (Trex)",
+      "localName": "تركس (Trix)",
+      "slug": "trix",
+      "kind": "card",
+      "why": "Trix, a four-player compendium of five contracts, is one of the Levant's standard card games and is listed among Lebanon's card games.",
+      "evidence": [
+        {
+          "url": "https://pagat.com/national/lebanon.html",
+          "title": "Card games in Lebanon",
+          "publisher": "Pagat.com (John McLeod)",
+          "supports": "Lists Trex (also known as Tricks or Trix), \"a compendium game\", among the card games of Lebanon."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Trex_(card_game)",
+          "title": "Trex (card game)",
+          "publisher": "Wikipedia",
+          "supports": "Trex is \"mainly played in the Levant region\", listed as Jordan, Syria, Lebanon and Palestine."
+        }
+      ],
+      "confidence": "low",
+      "notes": "New slug trix (shared with Jordan). Thin: two reference works, no Lebanese news source naming it. Likha (Leekha), a hearts-style game named alongside Tarneeb by Al Jazeera (2021), is an equally plausible rank 4 or 5."
+    },
+    {
+      "rank": 5,
+      "name": "Basra",
+      "localName": "بصرة (Basra)",
+      "slug": "basra",
+      "kind": "card",
+      "why": "Basra, the fishing game of Middle Eastern coffeehouses, is described as popular in Lebanon and has its own Lebanese variants.",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bastra",
+          "title": "Bastra",
+          "publisher": "Wikipedia",
+          "supports": "\"The game is also popular in Egypt, Lebanon, and other Middle Eastern countries\"; \"Lebanese basra has two variants\"."
+        },
+        {
+          "url": "https://pagat.com/national/lebanon.html",
+          "title": "Card games in Lebanon",
+          "publisher": "Pagat.com (John McLeod)",
+          "supports": "Lists Basra, a fishing game, first among the card games of Lebanon."
+        },
+        {
+          "url": "https://catsatcards.com/By_Locale/Lebanon.html",
+          "title": "Card Games in Lebanon (Lebanese Republic)",
+          "publisher": "Cats at Cards",
+          "supports": "Gives \"Basra\" in its \"Most Popular Card Game\" field for Lebanon, without citing any source."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Reference works only; the Cats at Cards claim is unsourced and is supporting at most. No Lebanese news source on Basra was found."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "Monopoly",
+      "localName": "مونوبولي (Monopoly)",
+      "slug": "monopoly",
+      "kind": "board",
+      "why": "Monopoly reached Lebanon in the 1960s, has been made locally in Arabic copies and a Beirut edition, and is the family board game Lebanese families describe playing across generations.",
+      "evidence": [
+        {
+          "url": "https://www.aljazeera.net/lifestyle/2021/4/21/لقضاء-وقت-مسل-ومفيد-في-الحجر-ألعاب",
+          "title": "لقضاء وقت مسل ومفيد في الحجر الصحي.. ألعاب فكرية وجماعية في السهرات الرمضانية",
+          "publisher": "Al Jazeera Net (Hala al-Khatib, 21 April 2021)",
+          "supports": "Dates Monopoly's arrival in Lebanon to the 1960s; a grandmother says she and her husband sometimes play \"المونوبولي\" with their children, a man recalls that \"والده كان يلعب معهم المونوبولي\" (his father played Monopoly with them), and a third interviewee names Monopoly among the games he recommends for family evenings."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_licensed_and_localized_editions_of_Monopoly:_Africa_and_Asia",
+          "title": "List of licensed and localized editions of Monopoly: Africa and Asia",
+          "publisher": "Wikipedia",
+          "supports": "Lists a Lebanon edition: \"Based on Beirut streets, and Lebanese currencies.\" No year or publisher is given."
+        },
+        {
+          "url": "https://worldofmonopoly.com/albert/lebanon.htm",
+          "title": "Lebanon",
+          "publisher": "World of Monopoly (collector site)",
+          "supports": "Describes a c. 1980 \"Libano poly\" De Luxe set marked \"Made In Lebanon\", whose \"property deeds are in Arab only\", plus a c. 1970 set and a 2000 edition from unknown local manufacturers."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Only one source speaks to how often Lebanese play it; the others show long local production. The Al Jazeera feature is filed under Lebanon and refers to Lebanese television, though it does not state each interviewee's country. Lebanopoly, a separate Lebanese-themed property game, was not merged in."
+    }
+  ],
+  "openQuestions": "No survey or sales data ranks games in Lebanon, so order is judgment from cultural and reference sources. Backgammon against Tarneeb is open. The card list past Tarneeb is thin: Trix, Basra, Likha (Leekha), 400 (Arba'miyeh), 14 (Arba'tash), 41 and Banakil are all named in reference or app sources, but no Lebanese news source ranks them. Dama (Turkish draughts) has one line in The National (2024) calling it very popular with older generations in Kuwait, Jordan and Lebanon, and dominoes had no Lebanese source at all, so both were left out. The modern list stops at one pick: UNO and Risk appear only in the same 2021 Al Jazeera feature as Monopoly, so they were dropped under the single-source rule. Master Okey sets are mentioned in that article as bought by one man's friends and neighborhood cafes after a trip to Turkey, too anecdotal to use. Lebanese-made games Wasta (first batch of 500 sold out in two weeks, per Arab News, 2020) and Panic Zones (sales figure from its makers only) are too small or self-reported. Beirut board game cafes such as On Board in Hamra (\"over 700 board games\" per Agenda Culturel) and Multiverse exist, but none published what is played most. L'Orient-Le Jour and The961 pages blocked or did not return article text. New slugs: tarneeb, trix (also used in Jordan)."
+}

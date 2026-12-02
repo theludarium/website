@@ -1,0 +1,251 @@
+{
+  "iso2": "UY",
+  "country": "Uruguay",
+  "researchedOn": "2026-12-02",
+  "summary": "Uruguay plays with the Spanish deck: truco, in its Uruguayan form with flor and the muestra, is the card game of Sunday gatherings, asados and even the national football team, and conga, the local name for chinchón, is the family game. Chess is taught in schools in every department through a national education program. Modern board games arrived through Montevideo clubs and shops in the late 2010s, led by Catan, and Uruguay now has its own national Catan and Carcassonne championships.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Truco (Uruguayan truco)",
+      "localName": "Truco",
+      "slug": "truco",
+      "kind": "card",
+      "why": "Truco is the card game Uruguayans play after meals with friends, on Sundays and in the national team's camp, and a 2026 national tournament expected more than 500 pairs.",
+      "evidence": [
+        {
+          "url": "https://pagat.com/put/truco_ur.html",
+          "title": "Rules of Card Games: Uruguayan Truco",
+          "publisher": "Pagat (John McLeod), last updated 12 October 2022",
+          "supports": "\"Truco is popular in Uruguay, where is is played by different rules from those used in Argentina.\" After the deal a card is turned up and its suit is the muestra, whose 2, 4, 5, 11 and 10 become the top cards for flor, envido and truco."
+        },
+        {
+          "url": "https://www.montevideo.com.uy/Deportes/Mate-asado-y-truco-los-jugadores-uruguayos-compartieron-una-cena-llena-de-tradiciones-uc965099",
+          "title": "Mate, asado y truco: los jugadores uruguayos compartieron una cena llena de tradiciones",
+          "publisher": "Montevideo Portal, 13 June 2026",
+          "supports": "At a national team dinner before the 2026 World Cup, framed by the headline as an evening of Uruguayan traditions, \"varios futbolistas jugaban al truco\"."
+        },
+        {
+          "url": "https://www.diariodecuyo.com.ar/noticias/relajado-y-a-puro-truco-uruguay-espera-por-francia-332077.html",
+          "title": "Relajado y a puro truco, Uruguay espera por Francia",
+          "publisher": "Diario de Cuyo (Argentina), 4 July 2018",
+          "supports": "The Uruguayan squad held \"un competitivo torneo de truco que tiene hasta trofeos\"; the Uruguayan game \"tiene leves diferencias con el argentino\"."
+        },
+        {
+          "url": "https://www.elobservador.com.uy/nacional/ocho-amigos-que-se-juntan-jugar-al-truco-ganaron-los-151-millones-del-5-oro-la-historia-detras-del-premio-record-n6059833",
+          "title": "Ocho amigos que se juntan a jugar al truco ganaron los $ 151 millones del 5 de Oro",
+          "publisher": "El Observador, 8 October 2026",
+          "supports": "A group of friends who have met for years: \"Los domingos se juntan a jugar al truco.\""
+        },
+        {
+          "url": "https://www.elobservador.com.uy/brand-studio/rodelu-lanza-un-torneo-nacional-truco-que-tiene-un-viaje-rio-janeiro-sus-premios-como-inscribirse-n6053739",
+          "title": "Rodelú lanza un torneo nacional de truco que tiene un viaje a Río de Janeiro entre sus premios",
+          "publisher": "El Observador Brand Studio (sponsored), 11 August 2026",
+          "supports": "A national truco tournament in Montevideo, Salto, Paysandú and Punta del Este, August 2026, expecting \"más de 500 parejas\"; the organizer chose games \"que tengan que ver mucho con la historia del país\"."
+        },
+        {
+          "url": "https://www.elobservador.com.uy/nota/jaime-roos-en-un-carpincho-el-colorado-de-omar-y-la-reina-natalia-oreiro-asi-es-el-mazo-de-cartas-uruguayo-20224271670",
+          "title": "Jaime Roos en un carpincho, el colorado de Omar y la reina Natalia Oreiro: así es el mazo de cartas uruguayo",
+          "publisher": "El Observador (Mandy Barrios), 29 April 2022",
+          "supports": "\"¿Hay algo más lindo que una partida truco después de almorzar con amigos?\"; \"En Uruguay y Argentina siempre jugamos con cartas de este estilo\" (the Spanish deck)."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Shares the truco slug with Argentina, Brazil and Venezuela. The Uruguayan form turns up a card after the deal to set the muestra suit, with flor, envido and truco; the bravas are called matas. No survey or player count was found; the 500 pairs figure is a sponsor's expectation in sponsored content, not a result. Rated medium because every Uruguayan source treats truco as the default social card game, but none measures it."
+    },
+    {
+      "rank": 2,
+      "name": "Chess",
+      "localName": "Ajedrez",
+      "slug": "chess",
+      "kind": "board",
+      "why": "The education ministry's chess program reached more than 15,000 people in 274 schools across every department in a single day in 2024.",
+      "evidence": [
+        {
+          "url": "https://www.gub.uy/ministerio-educacion-cultura/comunicacion/noticias/ajedrez-calle-15-mil-personas-participaron-jornada-simultanea-nacional",
+          "title": "Ajedrez en la Calle: Más de 15 mil personas participaron de jornada simultánea nacional",
+          "publisher": "Ministerio de Educación y Cultura (Uruguay), June 2024",
+          "supports": "The 11 June 2024 simultaneous chess day \"alcanzó a 274 instituciones educativas de 113 localidades\" in \"todos los departamentos del país\"; the Federación Uruguaya de Ajedrez is thanked for promoting chess in education."
+        },
+        {
+          "url": "https://www.gub.uy/ministerio-educacion-cultura/comunicacion/noticias/encuentro-nacional-ajedrez-educativo-reunio-600-jovenes",
+          "title": "Encuentro Nacional de Ajedrez Educativo reunió a más de 600 jóvenes",
+          "publisher": "Ministerio de Educación y Cultura (Uruguay), 24 November 2022",
+          "supports": "\"al menos 600 niños y adolescentes\" from \"63 instituciones educativas\" in 18 departments took part in the national educational chess meeting."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "The figures measure a school program, not how many Uruguayans play at home or in clubs. The Federación Uruguaya de Ajedrez runs national championships (absolute, women's, youth, seniors) but no membership count was found. Ranked below truco because truco is the everyday social game."
+    },
+    {
+      "rank": 3,
+      "name": "Conga (chinchón)",
+      "localName": "Conga",
+      "slug": "chinchon",
+      "kind": "card",
+      "why": "Conga, the Uruguayan name for the rummy game chinchón, is a family card game in Uruguay, played with the Spanish deck to a 100 point limit.",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Chinch%C3%B3n_(card_game)",
+          "title": "Chinchón (card game)",
+          "publisher": "Wikipedia",
+          "supports": "\"In Uruguay, the game is called Conga or La Conga\"; \"In Uruguay, Conga ends when only one player remaining has less than 100 points\"."
+        },
+        {
+          "url": "https://www.pagat.com/national/uruguay.html",
+          "title": "National and regional card games: Uruguay",
+          "publisher": "Pagat (John McLeod), last updated 24 June 2025",
+          "supports": "Lists Uruguayan truco first among games played with the 40 card Spanish pack, then Tute Cabrero, Chorizo and Báciga (relatives of Escoba) and Canasta, said to have been invented in Montevideo in 1939; also lists Chin-Chon \"with a variant called Conga\"."
+        },
+        {
+          "url": "https://www.elobservador.com.uy/nota/se-aclaro-quien-gano-el-partido-de-conga-que-jugaron-luis-suarez-y-su-familia-202312310939",
+          "title": "Se aclaró quién ganó el partido de conga que jugaron Luis Suárez y su familia",
+          "publisher": "El Observador, 23 January 2023",
+          "supports": "Luis Suárez's family played conga at the weekend; his caption: \"Domingo de mates y conguita en familia\"."
+        },
+        {
+          "url": "https://www.elobservador.com.uy/nota/jaime-roos-en-un-carpincho-el-colorado-de-omar-y-la-reina-natalia-oreiro-asi-es-el-mazo-de-cartas-uruguayo-20224271670",
+          "title": "Jaime Roos en un carpincho, el colorado de Omar y la reina Natalia Oreiro: así es el mazo de cartas uruguayo",
+          "publisher": "El Observador (Mandy Barrios), 29 April 2022",
+          "supports": "Names conga alongside truco as the games to play with a Uruguayan themed Spanish deck: \"¿Estás preparado para jugar una conga con el hombre araña uruguayo?\""
+        }
+      ],
+      "confidence": "low",
+      "notes": "Merged into the chinchon slug: conga is the local name for the same game. No source measures how widely it is played; the press items are anecdotes. A la diaria profile (May 2022, Tacuarembó) appeared in search results describing conga as the main evening entertainment in an interior town, but the article is paywalled and that line could not be read, so it is not cited."
+    },
+    {
+      "rank": 4,
+      "name": "Ludo",
+      "localName": "Ludo",
+      "slug": "ludo",
+      "kind": "board",
+      "why": "Uruguayan press names ludo, again and again, as the classic childhood board game that came before the new wave of hobby games.",
+      "evidence": [
+        {
+          "url": "https://www.elobservador.com.uy/nota/catan-el-juego-de-caja-que-creo-un-dentista-aleman-y-obsesiona-a-los-uruguayos-201897102359",
+          "title": "Catán, el juego de caja que creó un dentista alemán y obsesiona cada vez más a los uruguayos",
+          "publisher": "El Observador (Nicolás Tabárez), 10 September 2018",
+          "supports": "A Montevideo shop sold 60 copies of Catan in about five months; another branch: \"Al menos uno por día se vende desde que lo tenemos\"; a seller: \"El juego ya estaba en la vuelta, pero en estos meses se hizo viral.\" Carcassonne is named with Catan as the game people usually start with; Monopoly, Ludo, lotería, juego de la oca, generala and batalla naval are named as the traditional table games."
+        },
+        {
+          "url": "https://www.elobservador.com.uy/nota/como-compartir-tiempo-con-tus-hijos-adolescentes-con-estos-nuevos-juegos-de-caja-20197295016",
+          "title": "Los nuevos juegos de caja para compartir con tus hijos adolescentes",
+          "publisher": "El Observador (Nicolás Tabárez), 29 July 2019",
+          "supports": "\"Lo que antes era terreno de loterías, ludos, generalas, cartas españolas y damas\" now shares space with \"los nuevos juegos como Catán o Dixit\"; Catan is called the \"puerta de entrada\" to the new games, and Monopoly and War are named as older favorites; Carcassonne, Ticket to Ride, Splendor and Código secreto are also recommended."
+        },
+        {
+          "url": "https://www.montevideo.com.uy/Archivo/Ganar-o-perder-esa-no-es-la-cuestion-uc723211",
+          "title": "Ganar o perder, esa no es la cuestión",
+          "publisher": "Revista Galería, Montevideo Portal (Patricia Mántaras), 3 July 2019",
+          "supports": "On Montevideo's board game clubs: Catan \"Es uno de los más populares\"; Dixit: \"También es un party game\"; \"El Ludo y el Pictionary son piezas de museo para la nueva ola\", and one player grew up playing \"al Monopolio, al Ludo, las Damas chinas y la Batalla naval\"."
+        },
+        {
+          "url": "https://www.montevideo.com.uy/Noticias/La-historia-de-Horacio-el-uruguayo-que-representa-al-pais-en-juegos-de-caja-uc976059",
+          "title": "La historia de Horacio, el uruguayo que representa al país en juegos de caja",
+          "publisher": "Montevideo Portal, 25 September 2026",
+          "supports": "Before taking up Catan, the national Carcassonne champion knew only \"juegos clásicos como el ludo\"."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Every source frames ludo as a classic of the past rather than measuring current play. Traditional: a pachisi descendant with no owner."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "Catan",
+      "localName": "Catán",
+      "slug": "catan",
+      "kind": "board",
+      "why": "Catan went viral in Uruguay in 2018, is called the gateway to the new board games, and was one of the three most chosen board games on Mercado Libre Uruguay in the 2025 holiday season.",
+      "evidence": [
+        {
+          "url": "https://www.elobservador.com.uy/nota/catan-el-juego-de-caja-que-creo-un-dentista-aleman-y-obsesiona-a-los-uruguayos-201897102359",
+          "title": "Catán, el juego de caja que creó un dentista alemán y obsesiona cada vez más a los uruguayos",
+          "publisher": "El Observador (Nicolás Tabárez), 10 September 2018",
+          "supports": "A Montevideo shop sold 60 copies of Catan in about five months; another branch: \"Al menos uno por día se vende desde que lo tenemos\"; a seller: \"El juego ya estaba en la vuelta, pero en estos meses se hizo viral.\" Carcassonne is named with Catan as the game people usually start with; Monopoly, Ludo, lotería, juego de la oca, generala and batalla naval are named as the traditional table games."
+        },
+        {
+          "url": "https://www.montevideo.com.uy/Archivo/Ganar-o-perder-esa-no-es-la-cuestion-uc723211",
+          "title": "Ganar o perder, esa no es la cuestión",
+          "publisher": "Revista Galería, Montevideo Portal (Patricia Mántaras), 3 July 2019",
+          "supports": "On Montevideo's board game clubs: Catan \"Es uno de los más populares\"; Dixit: \"También es un party game\"; \"El Ludo y el Pictionary son piezas de museo para la nueva ola\", and one player grew up playing \"al Monopolio, al Ludo, las Damas chinas y la Batalla naval\"."
+        },
+        {
+          "url": "https://www.elobservador.com.uy/nota/como-compartir-tiempo-con-tus-hijos-adolescentes-con-estos-nuevos-juegos-de-caja-20197295016",
+          "title": "Los nuevos juegos de caja para compartir con tus hijos adolescentes",
+          "publisher": "El Observador (Nicolás Tabárez), 29 July 2019",
+          "supports": "\"Lo que antes era terreno de loterías, ludos, generalas, cartas españolas y damas\" now shares space with \"los nuevos juegos como Catán o Dixit\"; Catan is called the \"puerta de entrada\" to the new games, and Monopoly and War are named as older favorites; Carcassonne, Ticket to Ride, Splendor and Código secreto are also recommended."
+        },
+        {
+          "url": "https://www.elobservador.com.uy/la-lista-los-juguetes-mas-buscados-estas-fiestas-sus-precios-y-el-regreso-los-juegos-mesa-n6029117",
+          "title": "La lista de los juguetes más buscados para estas fiestas, sus precios y el regreso de los juegos de mesa",
+          "publisher": "El Observador, 25 December 2025",
+          "supports": "\"Top 3 juegos de mesa más elegidos en la plataforma fueron: Basta ($ 940), Catan Devir ($ 2.979) y Trivia Royal Contra Reloj ($ 540)\" (Mercado Libre); board games \"se consolidaron como una de las categorías más elegidas\"."
+        },
+        {
+          "url": "https://www.montevideo.com.uy/Noticias/La-historia-de-Horacio-el-uruguayo-que-representa-al-pais-en-juegos-de-caja-uc976059",
+          "title": "La historia de Horacio, el uruguayo que representa al país en juegos de caja",
+          "publisher": "Montevideo Portal, 25 September 2026",
+          "supports": "Mentions \"el campeonato nacional de Catan, en 2023\", where the profiled player came second."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Shop figures are from single Montevideo stores in 2018; the Mercado Libre ranking is one platform's holiday sales. No national sales figure found."
+    },
+    {
+      "rank": 2,
+      "name": "Carcassonne",
+      "localName": "Carcassonne",
+      "slug": "carcassonne",
+      "kind": "tile",
+      "why": "Carcassonne is named with Catan as the game Uruguayans start with, and Uruguay has a national Carcassonne championship whose champion placed second at the 2025 world championship.",
+      "evidence": [
+        {
+          "url": "https://www.elobservador.com.uy/nota/catan-el-juego-de-caja-que-creo-un-dentista-aleman-y-obsesiona-a-los-uruguayos-201897102359",
+          "title": "Catán, el juego de caja que creó un dentista alemán y obsesiona cada vez más a los uruguayos",
+          "publisher": "El Observador (Nicolás Tabárez), 10 September 2018",
+          "supports": "A Montevideo shop sold 60 copies of Catan in about five months; another branch: \"Al menos uno por día se vende desde que lo tenemos\"; a seller: \"El juego ya estaba en la vuelta, pero en estos meses se hizo viral.\" Carcassonne is named with Catan as the game people usually start with; Monopoly, Ludo, lotería, juego de la oca, generala and batalla naval are named as the traditional table games."
+        },
+        {
+          "url": "https://www.elobservador.com.uy/nota/como-compartir-tiempo-con-tus-hijos-adolescentes-con-estos-nuevos-juegos-de-caja-20197295016",
+          "title": "Los nuevos juegos de caja para compartir con tus hijos adolescentes",
+          "publisher": "El Observador (Nicolás Tabárez), 29 July 2019",
+          "supports": "\"Lo que antes era terreno de loterías, ludos, generalas, cartas españolas y damas\" now shares space with \"los nuevos juegos como Catán o Dixit\"; Catan is called the \"puerta de entrada\" to the new games, and Monopoly and War are named as older favorites; Carcassonne, Ticket to Ride, Splendor and Código secreto are also recommended."
+        },
+        {
+          "url": "https://www.montevideo.com.uy/Noticias/La-historia-de-Horacio-el-uruguayo-que-representa-al-pais-en-juegos-de-caja-uc976059",
+          "title": "La historia de Horacio, el uruguayo que representa al país en juegos de caja",
+          "publisher": "Montevideo Portal, 25 September 2026",
+          "supports": "\"Mastandrea es tricampeón nacional de Carcassonne\"; he finished second at the 2025 world championship in Germany (52 participants)."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Organized play is shown, but no count of national championship entrants or sales was found."
+    },
+    {
+      "rank": 3,
+      "name": "Dixit",
+      "localName": "Dixit",
+      "slug": "dixit",
+      "kind": "card",
+      "why": "Dixit is named with Catan as one of the new games Uruguayan players and families turned to in 2019.",
+      "evidence": [
+        {
+          "url": "https://www.elobservador.com.uy/nota/como-compartir-tiempo-con-tus-hijos-adolescentes-con-estos-nuevos-juegos-de-caja-20197295016",
+          "title": "Los nuevos juegos de caja para compartir con tus hijos adolescentes",
+          "publisher": "El Observador (Nicolás Tabárez), 29 July 2019",
+          "supports": "\"Lo que antes era terreno de loterías, ludos, generalas, cartas españolas y damas\" now shares space with \"los nuevos juegos como Catán o Dixit\"; Catan is called the \"puerta de entrada\" to the new games, and Monopoly and War are named as older favorites; Carcassonne, Ticket to Ride, Splendor and Código secreto are also recommended."
+        },
+        {
+          "url": "https://www.montevideo.com.uy/Archivo/Ganar-o-perder-esa-no-es-la-cuestion-uc723211",
+          "title": "Ganar o perder, esa no es la cuestión",
+          "publisher": "Revista Galería, Montevideo Portal (Patricia Mántaras), 3 July 2019",
+          "supports": "On Montevideo's board game clubs: Catan \"Es uno de los más populares\"; Dixit: \"También es un party game\"; \"El Ludo y el Pictionary son piezas de museo para la nueva ola\", and one player grew up playing \"al Monopolio, al Ludo, las Damas chinas y la Batalla naval\"."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Two 2019 feature articles on the hobby scene; no sales or survey data. Código secreto (Codenames) and Ticket to Ride are named once each."
+    }
+  ],
+  "openQuestions": "No Uruguayan survey of what people play and no sales data by title were found, so both lists rest on press and reference sources. The modern list has four picks: UNO, Jenga and Pokémon TCG turned up no Uruguayan evidence (Ludicon 2025 listed Pokémon and Magic tournaments, but that is one event), and Basta and Trivia Royal appear only in one Mercado Libre ranking. Dominoes, often assumed for the region, found no Uruguayan federation, tournament or press coverage. Escoba (with the Uruguayan variants Chorizo and Báciga), tute, damas and canasta (invented in Montevideo around 1939 to 1947, sources disagree) have no source on how widely they are played today. Generala's slug may need merging with cacho or yahtzee. El País (Uruguay) could not be searched by the tools used. About 22 web searches were used for Uruguay. Generala was dropped on review: it rested on two articles by one writer. Monopoly was dropped on review: it rested on one distributor's sales share, and that source called its presence small."
+}

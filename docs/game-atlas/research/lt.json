@@ -1,0 +1,233 @@
+{
+  "iso2": "LT",
+  "country": "Lithuania",
+  "researchedOn": "2026-12-02",
+  "summary": "Chess is Lithuania's best organized tabletop game, with more than 6,000 players in the FIDE database and a national body dating to 1929, and draughts has had its own federation since 1959, though most amateurs play the simple 64-square game at home. Card playing has long been seen as a normal pastime while board games were slow to gain prestige; durnius (durak) and preferansas are the classic card games. Among modern games, Monopoly is the one most Lithuanians know, party games like Alias and UNO are widely recognized, and a hobby scene around titles such as Catan has grown since the 2010s.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Chess",
+      "localName": "Šachmatai",
+      "slug": "chess",
+      "kind": "board",
+      "why": "Chess has Lithuania's largest organized base of any tabletop game, with thousands of players in the FIDE database, 11 grandmasters, and clubs and a national body going back to the 1920s.",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/FIDE_Federations",
+          "title": "FIDE Federations",
+          "publisher": "Wikipedia (figures from the FIDE database, as of January 2024)",
+          "supports": "Lithuania row: national federation \"Lietuvos šachmatų federacija\", #GM \"11\", #FIDE \"6,341\" (players in the FIDE database, as of January 2024)."
+        },
+        {
+          "url": "https://www.vle.lt/straipsnis/sachmatai/",
+          "title": "Šachmatai",
+          "publisher": "Visuotinė lietuvių enciklopedija",
+          "supports": "\"Lietuvoje šachmatai žinomi nuo 18 a.\"; a chess circle was founded in Vilnius in 1887, \"1920 Kaune įkurtas šachmatų klubas\", \"1929 įkurta Lietuvos šachmatų sąjunga\" (joined FIDE in 1930). Lithuania played six chess olympiads between 1930 and 1939, best result 7th in 1933."
+        }
+      ],
+      "confidence": "high",
+      "notes": "No survey of how many Lithuanians play chess was found. The 6,341 figure counts players registered in the FIDE database, which is a measure of organized play, not casual play. The federation's 2026 to 2030 strategy document notes a falling number of young players, but its text could not be extracted for exact quoting."
+    },
+    {
+      "rank": 2,
+      "name": "Draughts (checkers)",
+      "localName": "Šaškės",
+      "slug": "checkers",
+      "kind": "board",
+      "why": "Draughts has been known in Lithuania for a long time, has had a national federation since 1959, and most amateurs play the simple 64-square game.",
+      "evidence": [
+        {
+          "url": "https://www.vle.lt/straipsnis/saskes/",
+          "title": "Šaškės",
+          "publisher": "Visuotinė lietuvių enciklopedija",
+          "supports": "\"Lietuvoje šaškės (paprastosios) žinomos nuo seno.\" \"Dauguma mėgėjų žaidžia paprastosiomis šaškėmis.\" \"Populiariausios paprastosios ir tarptautinės šaškės.\" Kaunas championships in 1932, national men's championship from 1950; \"1959 Juozo Vidmanto Kulikausko iniciatyva įkurta Lietuvos šaškių federacija\"."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Slugged checkers because the encyclopedia says most amateurs play simple draughts on the 64-square board. Organized play leans toward the 10x10 game (international-draughts): the federation's 2023 national calendar has many 100-square championships. No player count was found; search results reported the federation's 2023 annual report listing 27 member organizations, but that PDF was not opened, so it is not cited."
+    },
+    {
+      "rank": 3,
+      "name": "Durak (Fool)",
+      "localName": "Durnius",
+      "slug": "durak",
+      "kind": "card",
+      "why": "Durnius, the Lithuanian name for durak, is the card game of the former Soviet space and is taught in Lithuanian schools as a traditional card game.",
+      "evidence": [
+        {
+          "url": "https://lt.wikipedia.org/wiki/Durnius",
+          "title": "Durnius",
+          "publisher": "Vikipedija (Lithuanian Wikipedia)",
+          "supports": "Gives the Russian name \"Дурак\" and says the game is \"populiarus buvusios SSRS šalyse\"; \"Teigiama, kad tai populiariausias kortų žaidimas Rusijoje\"."
+        },
+        {
+          "url": "https://carryontheflame.blogspot.com/2018/10/durnius-traditional-lithuanian-card-game.html",
+          "title": "Durnius: traditional Lithuanian card game",
+          "publisher": "Carry on the Flame (EU-funded school project blog with Lentvario Motiejaus Šimelionio gimnazija, 18 October 2018)",
+          "supports": "Presents Durnius as a traditional Lithuanian card game and explains its rules: \"The last person left with cards in their hand is the loser the fool or durak.\""
+        },
+        {
+          "url": "https://www.pagat.com/national/lithuania.html",
+          "title": "Card games in Lithuania",
+          "publisher": "Pagat.com (John McLeod, based on information from Albinas Borisevičius)",
+          "supports": "Lists Durnius (Fool) with 24 cards, \"a game related to Russian Svoi Kozyri\", and separately Kopšas, \"related to Russian Podkidnoy Durak\"."
+        }
+      ],
+      "confidence": "low",
+      "notes": "No Lithuanian survey or press piece measuring how often it is played was found. Pagat ties the name Durnius to a Svoi Kozyri style game, while Lithuanian Wikipedia and the school blog use it for ordinary durak; both are durak-family games, so the shared slug durak is used."
+    },
+    {
+      "rank": 4,
+      "name": "Preference",
+      "localName": "Preferansas",
+      "slug": "preferans",
+      "kind": "card",
+      "why": "Pagat's Lithuanian contributor singles out preferansas, a local version of Russian preferans, as especially popular.",
+      "evidence": [
+        {
+          "url": "https://www.pagat.com/national/lithuania.html",
+          "title": "Card games in Lithuania",
+          "publisher": "Pagat.com (John McLeod, based on information from Albinas Borisevičius)",
+          "supports": "\"Preferansas - a version of Russian Preferans with some special Lithuanian nuances - is especially popular.\" It is the only game the page calls popular."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Preferans",
+          "title": "Preferans",
+          "publisher": "Wikipedia",
+          "supports": "\"Similar games are played in various other European countries, from Lithuania to Greece\"."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Rests mainly on one contributor's report to Pagat; no club, tournament, or press source in Lithuania was found. Ranked below durnius because preferans is a game for a smaller circle of experienced players."
+    },
+    {
+      "rank": 5,
+      "name": "Poker",
+      "localName": "Pokeris",
+      "slug": "poker",
+      "kind": "card",
+      "why": "Lithuanian coverage says cards and poker are what most people first think of as table games, and a shop expert recalls a poker boom when almost every household bought chip sets.",
+      "evidence": [
+        {
+          "url": "https://www.tv3.lt/naujiena/naujienos/duonos-mums-ir-zaidimu-n539728",
+          "title": "Duonos mums! Ir žaidimų!",
+          "publisher": "TV3.lt (from Studentų era, 25 May 2011)",
+          "supports": "\"Paminėjus žodžius „stalo žaidimai“ dažniausiai kyla mintys apie kortas bei pokerį.\" The article says cards and poker are very widespread among students."
+        },
+        {
+          "url": "https://www.lrt.lt/naujienos/lietuvoje/2/198249/stalo-zaidimu-ekspertas-monopolio-net-negalima-vadinti-stalo-zaidimu",
+          "title": "Stalo žaidimų ekspertas: „Monopolio“ net negalima vadinti stalo žaidimu",
+          "publisher": "LRT.lt (Vaida Kalinkaitė-Matuliauskienė, 2 January 2018), interview with Egidijus Šantaras of the Rikis board game shop",
+          "supports": "\"Atrodė, kad vos ne kiekvienas lietuvis įsigijo po vieną ar kelis pokerio žetonų rinkinius\", describing a poker boom some six or seven years earlier."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Both sources describe a boom around 2011; current levels are unknown. Written about as a game among friends, not gambling. Pagat also notes that, as in most countries, rummy, canasta, bridge and poker are played."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "Monopoly",
+      "localName": "Monopolis",
+      "slug": "monopoly",
+      "kind": "board",
+      "why": "Monopoly is the board game Lithuanians know best: LRT coverage names it as the game everyone knows and the usual starting point, and it has had a Lithuanian edition with Vilnius streets since 2001.",
+      "evidence": [
+        {
+          "url": "https://www.lrt.lt/naujienos/lietuvoje/2/198249/stalo-zaidimu-ekspertas-monopolio-net-negalima-vadinti-stalo-zaidimu",
+          "title": "Stalo žaidimų ekspertas: „Monopolio“ net negalima vadinti stalo žaidimu",
+          "publisher": "LRT.lt (Vaida Kalinkaitė-Matuliauskienė, 2 January 2018)",
+          "supports": "Interviewer: \"Yra tokių, kuriuos žino visi: „Alias“, „Uno“, „Monopolis“ ir kt.\" Expert Egidijus Šantaras: \"Visiškai suprantu žmones, kurie žino tik „Monopolį“ ir jį žaidžia\"."
+        },
+        {
+          "url": "https://www.lrt.lt/naujienos/lietuvoje/2/111665/lietuviai-atranda-pakaitala-kabokams-ir-kortoms",
+          "title": "Lietuviai atranda pakaitalą „kabokams“ ir kortoms",
+          "publisher": "LRT.lt (Paulius Olšauskas, 21 August 2015)",
+          "supports": "\"dažniausiai žmonės pradeda nuo paprastesnių, skirtų vakarėliams, tokių, kaip „Monopolis“ ar „Risk“\"; recommends Catan to people who have played nothing beyond Monopoly or cards."
+        },
+        {
+          "url": "https://worldofmonopoly.com/albert/lithuania.htm",
+          "title": "Lithuania",
+          "publisher": "World of Monopoly (collector's catalogue)",
+          "supports": "A Parker/Hasbro standard edition with Vilnius streets, made with T&B \"Voira\" of Kaunas, was \"for the first time also marketed\" in Lithuania in March 2001; also lists a Soviet-era Lithuanian \"Monopolis\" from about 1989."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "No sales figures or survey. Ranking rests on repeated statements in national media that Monopoly is the game most people know."
+    },
+    {
+      "rank": 2,
+      "name": "Alias",
+      "localName": "Alias",
+      "slug": "alias",
+      "kind": "party",
+      "why": "Alias is named in LRT coverage as one of the games everyone knows, and it appears among students' go-to party games.",
+      "evidence": [
+        {
+          "url": "https://www.lrt.lt/naujienos/lietuvoje/2/198249/stalo-zaidimu-ekspertas-monopolio-net-negalima-vadinti-stalo-zaidimu",
+          "title": "Stalo žaidimų ekspertas: „Monopolio“ net negalima vadinti stalo žaidimu",
+          "publisher": "LRT.lt (2 January 2018)",
+          "supports": "\"Yra tokių, kuriuos žino visi: „Alias“, „Uno“, „Monopolis“ ir kt.\""
+        },
+        {
+          "url": "https://www.tv3.lt/naujiena/naujienos/duonos-mums-ir-zaidimu-n539728",
+          "title": "Duonos mums! Ir žaidimų!",
+          "publisher": "TV3.lt (from Studentų era, 25 May 2011)",
+          "supports": "Lists Alias, with a sample clue, among the familiar games students choose for get-togethers."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Two general media mentions, no sales or survey data. Alias (Tactic) is a Finnish word-explaining game widely sold across the Baltics."
+    },
+    {
+      "rank": 3,
+      "name": "UNO",
+      "localName": "UNO",
+      "slug": "uno",
+      "kind": "card",
+      "why": "UNO is named alongside Alias and Monopoly as a game everyone in Lithuania knows, and as a common student card game.",
+      "evidence": [
+        {
+          "url": "https://www.lrt.lt/naujienos/lietuvoje/2/198249/stalo-zaidimu-ekspertas-monopolio-net-negalima-vadinti-stalo-zaidimu",
+          "title": "Stalo žaidimų ekspertas: „Monopolio“ net negalima vadinti stalo žaidimu",
+          "publisher": "LRT.lt (2 January 2018)",
+          "supports": "\"Yra tokių, kuriuos žino visi: „Alias“, „Uno“, „Monopolis“ ir kt.\""
+        },
+        {
+          "url": "https://www.tv3.lt/naujiena/naujienos/duonos-mums-ir-zaidimu-n539728",
+          "title": "Duonos mums! Ir žaidimų!",
+          "publisher": "TV3.lt (from Studentų era, 25 May 2011)",
+          "supports": "Names \"„UNO“ kortos\" among the games students play."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Same two general sources as Alias; no data separates the two, so their order is a judgment call."
+    },
+    {
+      "rank": 4,
+      "name": "Catan",
+      "localName": "Katano naujakuriai",
+      "slug": "catan",
+      "kind": "board",
+      "why": "Catan is the hobby game Lithuanian coverage recommends as the first step beyond Monopoly and cards, and the Baltic publisher Brain Games has carried it since 2004.",
+      "evidence": [
+        {
+          "url": "https://www.lrt.lt/naujienos/lietuvoje/2/111665/lietuviai-atranda-pakaitala-kabokams-ir-kortoms",
+          "title": "Lietuviai atranda pakaitalą „kabokams“ ir kortoms",
+          "publisher": "LRT.lt (Paulius Olšauskas, 21 August 2015)",
+          "supports": "Recommends \"„Katanos salos naujakurius“\" to people who have never played a board game beyond Monopoly or cards."
+        },
+        {
+          "url": "https://fold.lv/en/?p=69642",
+          "title": "Interview with Egils Grasmanis of Brain Games",
+          "publisher": "Fold.lv (Jānis Strods, 14 November 2019)",
+          "supports": "\"Board game publisher Brain Games dates back to 2004, when it brought Settlers of Catan to Latvia.\" Grasmanis: \"Much like we represent the Settlers of Catan in the Baltics\"."
+        }
+      ],
+      "confidence": "low",
+      "notes": "The publisher interview is about distribution, not Lithuanian sales, and the LRT piece is a recommendation. Kept as the clearest sign of the hobby side of the market; no Lithuanian sales data was found."
+    }
+  ],
+  "openQuestions": "No Lithuanian survey of which board or card games people play was found; the Lithuanian Council for Culture's participation surveys did not surface any board game measure, and a Spinter survey found covered only mobile games. Chess and draughts rest on federation and encyclopedia data; the card games rest mostly on Pagat and Wikipedia. Žmogau, nepyk (Ludo) is surely known, but no Lithuanian source describing its popularity could be found, so it is left out. Tūkstantis (Thousand) and kiaulė appear only in Pagat's list of games played, and the only page calling Thousand the most popular card game is an SEO rules site, so neither is listed. Rummikub was described as growing in popularity in a single 2011 TV3 article, and Risk, Dixit, Dobble and Ticket to Ride each rest on one shop owner's remarks, so they were dropped. Retailer pages (Pigu.lt, Senukai.lt) call Monopoly and Catan popular, but Pigu.lt blocked fetching and retail lists are supporting evidence only, so none is cited. Russian-language searches about Lithuania returned only shop listings. The LRT game show Spėk ir atspėk aired an episode asking 100 Lithuanians to name a popular board game (22 January 2026), but the answers are not published on the page."
+}

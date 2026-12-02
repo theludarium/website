@@ -91,7 +91,7 @@ The main way to change Dixit is with new cards. Libellud publishes **expansion d
 
 ## Where the world plays it
 
-Dixit has found a home on game shelves around the world, and [Poland](/world/poland/) is one of the places it has stayed. Rebel, its Polish publisher, has counted it among its popular family games for more than a decade, and it was still on a major Polish retailer's board game bestseller list in late 2026. The Atlas also ranks it in [Saudi Arabia](/world/saudi-arabia/) and [Ukraine](/world/ukraine/). See what else Poland plays, and explore the rest of the world, on [The Game Atlas](/world/).
+Dixit has found a home on game shelves around the world, and [Poland](/world/poland/) is one of the places it has stayed. Rebel, its Polish publisher, has counted it among its popular family games for more than a decade, and it was still on a major Polish retailer's board game bestseller list in late 2026. The Atlas also ranks it in [Saudi Arabia](/world/saudi-arabia/), [Ukraine](/world/ukraine/), and [Uruguay](/world/uruguay/). See what else Poland plays, and explore the rest of the world, on [The Game Atlas](/world/).
 
 ## Sources
 

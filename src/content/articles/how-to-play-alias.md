@@ -95,7 +95,7 @@ Tactic's Alias site says the game came to market in 1989 and is sold in more tha
 
 ## Where the world plays it
 
-Alias ranks among the modern favorites on our page for [Finland](/world/finland/). Yle listed it in 2009 among the board games Finns have played over the years and decades, beside chess, Monopoly, Afrikan tähti and Kimble. Explore more countries on [The Game Atlas](/world/).
+Alias ranks among the modern favorites on our page for [Finland](/world/finland/). Yle listed it in 2009 among the board games Finns have played over the years and decades, beside chess, Monopoly, Afrikan tähti and Kimble. The Atlas also ranks it in [Lithuania](/world/lithuania/). Explore more countries on [The Game Atlas](/world/).
 
 ## Sources
 

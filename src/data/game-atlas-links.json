@@ -857,5 +857,21 @@
   "gran-banco": {
     "href": "/articles/how-to-play-gran-banco/",
     "label": "How to play Gran Banco"
+  },
+  "tarneeb": {
+    "href": "/articles/how-to-play-tarneeb/",
+    "label": "How to play Tarneeb"
+  },
+  "trix": {
+    "href": "/articles/how-to-play-trix/",
+    "label": "How to play Trix"
+  },
+  "kalooki": {
+    "href": "/articles/how-to-play-kalooki/",
+    "label": "How to play Kalooki"
+  },
+  "crazy-eights": {
+    "href": "/articles/how-to-play-crazy-eights/",
+    "label": "How to play Crazy Eights"
   }
 }

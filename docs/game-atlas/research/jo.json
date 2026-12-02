@@ -1,0 +1,154 @@
+{
+  "iso2": "JO",
+  "country": "Jordan",
+  "researchedOn": "2026-12-02",
+  "summary": "Jordan's game life gathers in the cafe, the Ramadan tent and the family living room, and the deck of cards rules them all: a Jordan Times report found cards were the most popular cafe game, with young people favoring the Levantine card games Tarneeb and Trex (Trix). Tawla (backgammon) is the board of older men in downtown Amman cafes and is remembered as a heritage game in towns like Karak, while chess has a royal federation and nearly 3,000 FIDE-registered players. Modern box games have a small cafe scene in Amman, but no source yet shows which ones Jordanians play most.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Tarneeb",
+      "localName": "طرنيب (Tarneeb)",
+      "slug": "tarneeb",
+      "kind": "card",
+      "why": "Tarneeb, a four-player partnership trick-taking game with bidding for trumps, is one of the two card games young Jordanians name first in the cafes, where cards are the most popular game.",
+      "evidence": [
+        {
+          "url": "https://en.ammonnews.net/article/22630",
+          "title": "After iftar, friends meet over coffee, argileh and a game of cards",
+          "publisher": "The Jordan Times (Muath Freij), republished by Ammon News (August 2013)",
+          "supports": "A private sector employee says that although cafes offer backgammon, \"the most popular game is cards\"; an engineer playing cards there says \"Most young people like playing trex or tarneeb\", and Tarneeb is described as \"a trick-taking card game\" that \"involves four players in teams of two\"."
+        },
+        {
+          "url": "https://mawdoo3.com/كيف_ألعب_الطرنيب",
+          "title": "كيف ألعب الطرنيب",
+          "publisher": "Mawdoo3 (Ahmad Mohammad, updated 4 January 2015)",
+          "supports": "\"الطرنيب من ألعاب الورق الشهيرة جداً في بلاد الشام وخصوصاً في المملكة الأردنية الهاشمية\" (Tarneeb is one of the very famous card games of the Levant, especially in the Hashemite Kingdom of Jordan)."
+        },
+        {
+          "url": "https://www.thenationalnews.com/arts-culture/2024/03/22/ramadan-tabletop-games-middle-east/",
+          "title": "From carrom to backgammon, the tabletop games enjoyed by every generation during Ramadan",
+          "publisher": "The National (Faisal Salah, 22 March 2024)",
+          "supports": "\"Other popular card games include tarneeb, which is played in the Levant, and baloot, a popular game in Saudi Arabia.\""
+        }
+      ],
+      "confidence": "medium",
+      "notes": "New slug tarneeb. Mawdoo3 is a general Arabic how-to site and The National speaks of the Levant as a whole, so the Jordan Times report carries this pick. The Jordan Times names Trex and Tarneeb together without ranking them; Tarneeb is placed first only because Mawdoo3 singles out Jordan for it. Jawaker, an online card game platform that says it was started by young Jordanians in 2009, features Tarneeb, but its own claims were not used as evidence."
+    },
+    {
+      "rank": 2,
+      "name": "Trix (Trex)",
+      "localName": "تركس (Trix)",
+      "slug": "trix",
+      "kind": "card",
+      "why": "Trix, a four-player compendium of five contracts played in kingdoms, is the other card game young Jordanians favor in cafes and is listed first among Jordanian card games by Pagat.",
+      "evidence": [
+        {
+          "url": "https://en.ammonnews.net/article/22630",
+          "title": "After iftar, friends meet over coffee, argileh and a game of cards",
+          "publisher": "The Jordan Times (Muath Freij), republished by Ammon News (August 2013)",
+          "supports": "\"Most young people like playing trex or tarneeb\"; \"Trex is a four-player game that includes four cycles, with each cycle consisting of five games.\""
+        },
+        {
+          "url": "https://www.pagat.com/national/jordan.html",
+          "title": "Card games in Jordan",
+          "publisher": "Pagat.com (John McLeod)",
+          "supports": "Lists Trex (also called Tricks or Trix), a four-player compendium game with five contracts, first among the card games of Jordan, followed by Basra, Hand, Banakil and two children's games."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Trex_(card_game)",
+          "title": "Trex (card game)",
+          "publisher": "Wikipedia",
+          "supports": "Trex, pronounced \"Tricks\" or \"Trix\" and also known as \"Ticks\", is \"mainly played in the Levant region\" (Jordan, Syria, Lebanon and Palestine)."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "New slug trix. Spelled Trex, Trix or Tricks; the Jordan Times spells it trex. No count of players exists."
+    },
+    {
+      "rank": 3,
+      "name": "Backgammon",
+      "localName": "طاولة الزهر (Tawlet al-zahr)",
+      "slug": "backgammon",
+      "kind": "board",
+      "why": "Tawla is the board game of Jordan's traditional cafes, especially among older men, and a remembered heritage game in provincial towns.",
+      "evidence": [
+        {
+          "url": "https://en.ammonnews.net/article/22630",
+          "title": "After iftar, friends meet over coffee, argileh and a game of cards",
+          "publisher": "The Jordan Times (Muath Freij), republished by Ammon News (August 2013)",
+          "supports": "Cafes \"also offer\" backgammon; \"Older men are interested in backgammon, but younger ones just play cards.\""
+        },
+        {
+          "url": "https://www.aljazeera.net/lifestyle/2021/4/19/رمضان-زمان-في-الأردن-هجروا-المساكبة",
+          "title": "رمضان زمان في الأردن.. مدفع الإفطار و\"المساكبة\" وقصص الحكواتي",
+          "publisher": "Al Jazeera Net (Ayman Fdeilat, 19 April 2021)",
+          "supports": "An older Amman resident recalls downtown cafes and says \"ورق الشدة وطاولة لعب الزهرة والدومينو بات زبائنها في تراجع\" (cards, tawla and dominoes have seen their customers decline), as the new generation gathers in cafes \"على ألعاب إلكترونية\" (over electronic games)."
+        },
+        {
+          "url": "https://www.aljazeera.net/lifestyle/2019/1/28/%d8%a7%d9%84%d8%a3%d9%84%d8%b9%d8%a7%d8%a8-%d8%a7%d9%84%d8%b4%d8%b9%d8%a8%d9%8a%d8%a9-%d8%a7%d9%84%d9%83%d8%b1%d9%83-%d8%a7%d9%84%d8%a3%d8%b1%d8%af%d9%86",
+          "title": "الألعاب الشعبية تثير الحماس وتوطد العلاقات في الكرك الأردنية",
+          "publisher": "Al Jazeera Net (Rola Asfour, 28 January 2019)",
+          "supports": "Lists tawlet al-zahr among the folk games of Karak: \"لعبة مشهورة في الشرق الأوسط تحتاج إلى صندوق خشبي قابل للطي\" (a famous Middle Eastern game that needs a folding wooden box)."
+        },
+        {
+          "url": "https://www.thenationalnews.com/arts-culture/2024/03/22/ramadan-tabletop-games-middle-east/",
+          "title": "From carrom to backgammon, the tabletop games enjoyed by every generation during Ramadan",
+          "publisher": "The National (Faisal Salah, 22 March 2024)",
+          "supports": "Photo caption: \"Backgammon is a fixture of coffee houses across the Levant and Turkey.\""
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Ranked below the two card games because the Jordan Times report says cards are the most popular cafe game and backgammon skews older. Both Jordanian sources describe a decline among the young."
+    },
+    {
+      "rank": 4,
+      "name": "Chess",
+      "localName": "شطرنج (Shatranj)",
+      "slug": "chess",
+      "kind": "board",
+      "why": "Chess is Jordan's most organized board game, with a royal federation, national championships and nearly 3,000 players registered with FIDE.",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Geography_of_chess",
+          "title": "Geography of chess",
+          "publisher": "Wikipedia (federation table citing the FIDE ratings database)",
+          "supports": "Lists the Royal Jordanian Chess Federation with 1 grandmaster and 2,908 players in the FIDE database, as of January 2024."
+        },
+        {
+          "url": "https://www.joc.jo/en/news/4158/chess-championships-underway",
+          "title": "Chess championships underway",
+          "publisher": "Jordan Olympic Committee (2 September 2022)",
+          "supports": "The national championships had \"113 players taking part from across Jordan.\""
+        }
+      ],
+      "confidence": "medium",
+      "notes": "The 2,908 figure counts everyone in the FIDE database, not active players. No source compares how many Jordanians play chess casually against cards or tawla, so it sits below them on the cafe evidence."
+    },
+    {
+      "rank": 5,
+      "name": "Basra",
+      "localName": "بصرة (Basra)",
+      "slug": "basra",
+      "kind": "card",
+      "why": "Basra, the Middle Eastern fishing game, is listed among Jordan's card games, played there mostly in its Palestinian form.",
+      "evidence": [
+        {
+          "url": "https://www.pagat.com/national/jordan.html",
+          "title": "Card games in Jordan",
+          "publisher": "Pagat.com (John McLeod)",
+          "supports": "Lists Basra, a fishing game played with the 52 card pack, among the card games of Jordan."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Bastra",
+          "title": "Bastra",
+          "publisher": "Wikipedia",
+          "supports": "\"A version of Basra is played in Palestine and Jordan\" and \"the Palestinian Basra is the most dominant Basra variant in Jordan.\""
+        }
+      ],
+      "confidence": "low",
+      "notes": "Thin: two reference works, no Jordanian news source. Hand, a double-deck rummy game that Pagat calls \"a popular rummy game\" in its Jordan list, is an equally thin alternative; it was not used because it would need a new slug and rests on Pagat plus one unsourced card-game directory (catsatcards.com, which names Hand as Jordan's most popular card game without citing anything)."
+    }
+  ],
+  "modern": [],
+  "openQuestions": "No survey or sales data ranks games in Jordan. The key source is a 2013 Jordan Times feature (republished by Ammon News, the original Jordan Times URL was not opened) that names cards as the most popular cafe game and Trex and Tarneeb as the young favorites; no newer Jordanian report naming specific games was found. The modern list is empty on purpose: no Jordanian source names which box games are played most. Locals' Cafe in Dabouq, called one of Amman's first board game cafes, stocks \"more than 200 board games\" (Jordan News, 2021) but names none. Monopoly and UNO are surely sold but no Jordan-specific source on their popularity was found. Jackaroo is called \"This Jordanian game\" in one Arab News list (2022), but nothing else ties it to Jordan, so it was dropped. Dominoes (one Al Jazeera mention of declining cafe customers), dama or Turkish draughts (one line in The National, 2024, saying it is very popular with older generations in Kuwait, Jordan and Lebanon), mancala (manqala) and seeja (both heritage games in Karak per Al Jazeera, 2019), Hand, Banakil and Likha were considered but each rests on a single source. A Jordan Times piece on people taking up chess during lockdown blocked reading. New slugs: tarneeb, trix."
+}

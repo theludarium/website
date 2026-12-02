@@ -96,7 +96,7 @@ Pagat gives 101 points as the target, and says the Egyptian game has been report
 
 ## Where the world plays it
 
-Basra ranks fourth among traditional games on our page for [Egypt](/world/egypt/) and fifth on our page for [Ethiopia](/world/ethiopia/), where a card game reference site names Ethiopian Basra the country's most popular card game. If you like capturing by sums, try its Italian cousin with [how to play scopa](/articles/how-to-play-scopa/), then see what the rest of the world plays on [The Game Atlas](/world/).
+Basra ranks fourth among traditional games on our page for [Egypt](/world/egypt/) and fifth on our page for [Ethiopia](/world/ethiopia/), where a card game reference site names Ethiopian Basra the country's most popular card game. The Atlas also ranks it in [Jordan](/world/jordan/) and [Lebanon](/world/lebanon/). If you like capturing by sums, try its Italian cousin with [how to play scopa](/articles/how-to-play-scopa/), then see what the rest of the world plays on [The Game Atlas](/world/).
 
 ## Sources
 

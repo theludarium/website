@@ -1,0 +1,185 @@
+{
+  "iso2": "JM",
+  "country": "Jamaica",
+  "researchedOn": "2026-12-02",
+  "summary": "Dominoes is Jamaica's great table game, played by all classes and generations in yards, bars, clubs and churches, with a national governing body, regional leagues and a world championship hosted in Montego Bay. Ludo, called Ludi, is the family board game Jamaicans grow up on, chess is growing fast in schools, and draughts has a busy association that runs national pool checkers championships. The rummy game Kalooki is the classic card game, while modern games such as Monopoly and Scrabble are known but have little documented organized play.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Dominoes",
+      "localName": "Dominoes (domino)",
+      "slug": "dominoes",
+      "kind": "tile",
+      "why": "Dominoes is Jamaica's defining table game: a governing body runs leagues across the island, officials describe it as played in every nook and cranny by all classes, and Jamaica hosted the 2012 world championship.",
+      "evidence": [
+        {
+          "url": "https://jis.gov.jm/jamaica-to-host-world-domino-championships/",
+          "title": "Jamaica To Host World Domino Championships",
+          "publisher": "Jamaica Information Service (18 June 2010)",
+          "supports": "The game is \"played across Jamaica in every 'nook and cranny'\", \"in living rooms uptown, on verandahs, at clubs, even in churches.\" Minister Olivia Grange: \"Jamaicans have a passion for dominoes, which has no social boundaries.\" NADB president Reynold Smith: it is \"played by all classes, colours and generations.\""
+        },
+        {
+          "url": "https://www.jamaicaobserver.com/sports/national-domino-executive-encouraged-by-sports-growth/",
+          "title": "National domino executive encouraged by sport's growth",
+          "publisher": "Jamaica Observer (Ruddy Allen, 21 December 2022)",
+          "supports": "The National Association of Domino Bodies reached \"a total of 274 communities with over 1000 players participating\" across the 14 parishes in 2022; Humbert Davis calls the game \"universal in its reach and likely to be found in every nook and cranny in urban and rural areas.\""
+        },
+        {
+          "url": "https://jamaicaobserver.com/2018/02/23/domino-gets-lots-of-love",
+          "title": "Domino gets lots of love",
+          "publisher": "Jamaica Observer (Ruddy Allen, 23 February 2018)",
+          "supports": "\"Currently the Domino League format in Jamaica is divided into five regions\" (Portmore, Western, St Elizabeth, Eastern and Kingston); the 2012 championships in Montego Bay drew \"More than 20 countries and over 650 players\"."
+        },
+        {
+          "url": "https://www2.ljworld.com/news/2003/oct/23/jamaica_feels_domino/",
+          "title": "Jamaica feels domino effect",
+          "publisher": "The Associated Press, via Lawrence Journal-World (23 October 2003)",
+          "supports": "NADB general secretary Chris Blake: \"Dominoes in Jamaica is synonymous to baseball in America\" and \"It's second nature to us.\""
+        },
+        {
+          "url": "https://pagat.com/national/jamaica.html",
+          "title": "Card and tile games in Jamaica",
+          "publisher": "Pagat.com (John McLeod)",
+          "supports": "\"Domino games are very popular\", naming Partner, Cut-Throat and French dominoes."
+        }
+      ],
+      "confidence": "high",
+      "notes": "The 1,000-plus figure counts players in one year's NADB programmes, not everyone who plays; casual play is far wider. Partner dominoes (four players in pairs) is the main competitive form."
+    },
+    {
+      "rank": 2,
+      "name": "Ludo",
+      "localName": "Ludi",
+      "slug": "ludo",
+      "kind": "board",
+      "why": "Ludo, known in Jamaica as Ludi, is described in the national press as a big part of Jamaican culture, played everywhere from church to school to family gatherings.",
+      "evidence": [
+        {
+          "url": "https://www.jamaicaobserver.com/2026/09/22/ludo-boards/",
+          "title": "Ludo boards",
+          "publisher": "Jamaica Observer (Dana Malcolm, 22 September 2026)",
+          "supports": "\"LUDO is big part of Jamaica's culture, a game played anywhere and everywhere from church to school, family gatherings and more.\" A handmade four-foot board in Olympic Gardens is one \"which the community makes use of on a daily basis.\""
+        },
+        {
+          "url": "http://past.jamaica-gleaner.com/article/sports/20240517/jamaica-inn-backgammon-tourney-attracting-more-young-players",
+          "title": "Jamaica Inn Backgammon tourney attracting more young players",
+          "publisher": "The Gleaner (Orane Buchanan, 17 May 2024)",
+          "supports": "Jamaica Backgammon Association director Knolly Moses says people get more interested \"the moment we show them the parallels with Ludo as Jamaicans love Ludo.\""
+        },
+        {
+          "url": "http://past.jamaica-gleaner.com/article/food/20230112/eat-and-play-diced-cafe",
+          "title": "Eat and Play at Diced Cafe",
+          "publisher": "The Gleaner (Krysta Anderson, 12 January 2023)",
+          "supports": "Café founder Nadia Parkins: \"I grew up playing board games, like Ludo, Monopoly, Scrabble, as well as dominoes.\""
+        }
+      ],
+      "confidence": "medium",
+      "notes": "No survey or player count. Jamaican Ludi is commonly played with two dice, a local rule variation; the shared slug ludo is used."
+    },
+    {
+      "rank": 3,
+      "name": "Chess",
+      "localName": "Chess",
+      "slug": "chess",
+      "kind": "board",
+      "why": "Chess has Jamaica's largest rated player base of any board game, and the national age-group championship has grown to more than 400 players from over 50 schools.",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/FIDE_Federations",
+          "title": "FIDE Federations",
+          "publisher": "Wikipedia (figures from the FIDE database, as of January 2024)",
+          "supports": "Jamaica row: national federation \"Jamaica Chess Federation\", #GM \"0\", #FIDE \"1,073\" (players in the FIDE database, as of January 2024)."
+        },
+        {
+          "url": "https://www.jamaicaobserver.com/2024/03/18/history-making-national-age-group-chess-championship/",
+          "title": "History-making National Age Group Chess Championship",
+          "publisher": "Jamaica Observer (18 March 2024)",
+          "supports": "Over 400 players from more than 50 schools, the largest in the championship's history; organiser Warren Elliott: \"chess is the fastest-growing sport in Jamaica.\""
+        }
+      ],
+      "confidence": "high",
+      "notes": "Organized chess is concentrated in schools and Kingston clubs; how many adults play casually is unknown. Ranked below Ludo, which is far more widely played at home, despite chess's stronger organization."
+    },
+    {
+      "rank": 4,
+      "name": "Draughts (checkers)",
+      "localName": "Draughts, pool checkers",
+      "slug": "checkers",
+      "kind": "board",
+      "why": "Draughts on the 8x8 board is called Jamaica's traditional draughts game, and the Jamaica Draughts Association runs national pool checkers championships with record youth turnouts.",
+      "evidence": [
+        {
+          "url": "https://www.jamaicaobserver.com/2026/09/22/jamaica-makes-strides-draughts-100-square-board/",
+          "title": "Jamaica makes strides in draughts 100-square board",
+          "publisher": "Jamaica Observer (22 September 2026)",
+          "supports": "Refers to \"the country's traditional 8×8 draughts-64 game\" and says Jamaican players know \"Jamaican Draughts, Pool Checkers, Russian Shashki and other forms of Draughts-64\"; the 10x10 game enters the national championships for the first time since the association \"was established in 2016.\""
+        },
+        {
+          "url": "https://www.jamaicaobserver.com/2025/12/24/jamaica-draughts-association-crowns-first-female-national-champion-dr-mishka-chung/",
+          "title": "Jamaica Draughts Association crowns first female national champion, Dr Mishka Chung",
+          "publisher": "Jamaica Observer (24 December 2025)",
+          "supports": "The \"National Pool Checkers Championships\" had the second-largest turnout in JDA history, \"surpassed only by the 2024 JDA Nationals\", and \"the highest number of juniors participating in a National Tournament.\""
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Slugged checkers because Jamaican play is on the 8x8 board (pool checkers and Jamaican draughts); international-draughts is only now being introduced. No player count was published."
+    },
+    {
+      "rank": 5,
+      "name": "Kalooki",
+      "localName": "Kalooki (Kaluki)",
+      "slug": "kalooki",
+      "kind": "card",
+      "why": "Kalooki, a contract-rummy game played with two packs and jokers, is described as very popular in Jamaica, with many tournaments.",
+      "evidence": [
+        {
+          "url": "https://pagat.com/national/jamaica.html",
+          "title": "Card and tile games in Jamaica",
+          "publisher": "Pagat.com (John McLeod)",
+          "supports": "\"The rummy game Kalooki is very popular, and many tournaments are held.\""
+        },
+        {
+          "url": "https://pagat.com/rummy/kaluki2.html",
+          "title": "Caribbean Kalooki",
+          "publisher": "Pagat.com (John McLeod, from information by Robert Ebanks, Jason Chang and Mary Sorum)",
+          "supports": "\"Kalooki is very popular in Jamaica, and is also played to some extent in Trinidad and Tobago.\" \"A version called \"Super Kalooki\" is often played in Jamaican tournaments.\""
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Kalooki",
+          "title": "Kalooki",
+          "publisher": "Wikipedia (citing Pagat and two archived Kalooki sites)",
+          "supports": "Says Kalooki is \"popularly played in Jamaica\"."
+        }
+      ],
+      "confidence": "low",
+      "notes": "All evidence traces back to Pagat and its contributors; no Gleaner or Observer coverage of Kalooki was found. Kept because no other card game has even this much support. New slug kalooki: it is a distinct named game in the rummy family, not generic rummy."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "Scrabble",
+      "localName": "Scrabble",
+      "slug": "scrabble",
+      "kind": "board",
+      "why": "Scrabble is remembered as a household classic and is now being used in primary schools, with the Ministry of Education planning to spread a school Scrabble club model.",
+      "evidence": [
+        {
+          "url": "http://past.jamaica-gleaner.com/article/food/20230112/eat-and-play-diced-cafe",
+          "title": "Eat and Play at Diced Cafe",
+          "publisher": "The Gleaner (Krysta Anderson, 12 January 2023)",
+          "supports": "\"I grew up playing board games, like Ludo, Monopoly, Scrabble, as well as dominoes.\""
+        },
+        {
+          "url": "https://www.jamaicaobserver.com/2026/06/23/wordsmiths-gather-here/",
+          "title": "Wordsmiths gather here",
+          "publisher": "Jamaica Observer (Anthony Lewis, 23 June 2026)",
+          "supports": "Lucea Primary School in Hanover launched what it calls \"Jamaica's first literacy scrabble club\"; the Ministry of Education's Shauna Murray says the ministry plans to \"satellite the club to other schools.\""
+        }
+      ],
+      "confidence": "low",
+      "notes": "No Jamaican Scrabble association or tournament scene was found, unlike Guyana or Trinidad; the school club calls itself the first, which suggests organized play is new."
+    }
+  ],
+  "openQuestions": "Only two modern games could be defended. UNO has a Jamaica edition made by Fontana Pharmacy with Mattel (Jamaica Observer, 22 November 2022, https://www.jamaicaobserver.com/2022/11/22/uno-jamaica-cards-now-available/), but that launch story, largely the retailer's own statements, is the only source, so UNO is not listed. Jenga appears only in one Kingston bar's games-night listing (dominoes, Ludo, Jenga), a single venue, so it is dropped. Beer Vibes, a Jamaican take on Taboo, and Catan and Azul appear only at one board game café. Several Kingston game-night listings in search results were for Kingston, Ontario, not Jamaica, and were ignored. Backgammon has an association and an annual Jamaica Inn tournament, but its director spoke of \"around 40 players\" (Gleaner, 17 May 2024), too small to rank. Strip Me (a two-player card game) and Pitta Pat are documented only on app listings and Pagat, with no popularity claim. No national survey of game play exists for Jamaica. The Gleaner's own archive was hard to search and some pages refused connections, so Jamaica Observer coverage dominates the evidence. Monopoly was dropped on review: it rested on one café founder's childhood memory and a 2012 edition announcement that could not be confirmed as released."
+}

@@ -106,7 +106,7 @@ Agree on the set before you play. Spanish Wikipedia notes that customs vary: som
 
 ## Where the world plays it
 
-Brisca ranks fifth among traditional games on our page for [Spain](/world/spain/). Spanish Wikipedia says it is widespread in Spain, where it is considered a traditional game, and that it descends from a French game, brusquembille, whose rules were published in 1718. The Atlas also ranks it in [Chile](/world/chile/) and [Cuba](/world/cuba/). Find what else the world plays on [The Game Atlas](/world/).
+Brisca ranks fifth among traditional games on our page for [Spain](/world/spain/). Spanish Wikipedia says it is widespread in Spain, where it is considered a traditional game, and that it descends from a French game, brusquembille, whose rules were published in 1718. The Atlas also ranks it in [Chile](/world/chile/), [Cuba](/world/cuba/), and [Puerto Rico](/world/puerto-rico/). Find what else the world plays on [The Game Atlas](/world/).
 
 ## Sources
 

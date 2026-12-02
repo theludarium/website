@@ -104,6 +104,13 @@ const COUNTRIES = {
   PA: { slug: 'panama', numericId: '591', focus: [-80.1, 8.5], zoom: 7 },
   SG: { slug: 'singapore', numericId: '702', focus: [103.8, 1.35], zoom: 12 },
   HR: { slug: 'croatia', numericId: '191', focus: [16.4, 44.8], zoom: 7 },
+  // Wave 11
+  JO: { slug: 'jordan', numericId: '400', focus: [36.8, 31.2], zoom: 7 },
+  LB: { slug: 'lebanon', numericId: '422', focus: [35.9, 33.9], zoom: 10 },
+  UY: { slug: 'uruguay', numericId: '858', focus: [-56, -32.8], zoom: 6 },
+  PR: { slug: 'puerto-rico', numericId: '630', focus: [-66.5, 18.2], zoom: 10 },
+  LT: { slug: 'lithuania', numericId: '440', focus: [23.9, 55.3], zoom: 7 },
+  JM: { slug: 'jamaica', numericId: '388', focus: [-77.3, 18.1], zoom: 10 },
 };
 
 const RESEARCH = 'docs/game-atlas/research';
