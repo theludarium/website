@@ -13,16 +13,18 @@ export function getStaticPaths() {
 
 const { letter } = Astro.props;
 const others = LETTERS.filter((l) => l.key !== letter.key);
+// 'The Tabletop letter' reads 'the Tabletop letter' mid-sentence.
+const name = letter.title.replace(/^The /, 'the ');
 ---
 
 <BaseLayout
-  title={`You are on ${letter.title}`}
-  description={`You joined ${letter.title} from The Ludarium. It arrives every ${letter.day}, and a welcome email is on its way.`}
+  title={`You are on ${name}`}
+  description={`You joined ${name} from The Ludarium. It arrives every ${letter.day}, and a welcome email is on its way.`}
   noindex
 >
   <PageIntro
     eyebrow="You're in"
-    title={`You're on ${letter.title}.`}
+    title={`You're on ${name}.`}
     lede={`It arrives every ${letter.day}. Your welcome email is on its way now. Any Academy lessons you are taking keep coming as usual.`}
   >
     <div class="joined-actions">
