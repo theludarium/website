@@ -145,8 +145,9 @@ export function loadWorlds(done: () => void) {
 interface RingBand {
   from: number; // in planet radii
   to: number;
-  keep: number; // share of dots kept, 0..1
   shade: number;
+  loose?: number; // dot spacing along a row, as a multiple of the row spacing (1 = packed)
+  every?: number; // draw every nth row (1 = all)
 }
 interface View {
   shades: [string, string, string];
@@ -165,12 +166,13 @@ const VIEW: Record<string, View> = {
     tilt: 17,
     roll: -0.22,
     lon: 0,
-    // C ring, B ring, the Cassini Division left empty, then the A ring with the Encke Gap.
+    // The faint C ring, the bright B ring, the Cassini Division left empty,
+    // then the A ring with the thin Encke Gap near its outer edge.
     rings: [
-      { from: 1.24, to: 1.52, keep: 0.3, shade: 0 },
-      { from: 1.53, to: 1.95, keep: 0.95, shade: 1 },
-      { from: 2.03, to: 2.2, keep: 0.75, shade: 1 },
-      { from: 2.23, to: 2.27, keep: 0.75, shade: 1 },
+      { from: 1.26, to: 1.5, shade: 0, loose: 1.9, every: 2 },
+      { from: 1.53, to: 1.95, shade: 1 },
+      { from: 2.03, to: 2.2, shade: 0 },
+      { from: 2.235, to: 2.27, shade: 0 },
     ],
   },
   uranus: {
@@ -179,8 +181,8 @@ const VIEW: Record<string, View> = {
     roll: 1.28, // it rolls around the Sun on its side
     lon: 0,
     rings: [
-      { from: 1.62, to: 1.66, keep: 0.45, shade: 0 },
-      { from: 1.97, to: 2.01, keep: 0.9, shade: 1 },
+      { from: 1.64, to: 1.64, shade: 0, loose: 2 },
+      { from: 1.97, to: 2.0, shade: 1 },
     ],
   },
   neptune: { shades: ['#8aa5db', '#5878c2', '#334d96'], tilt: -18, roll: 0.3, lon: 30 },
@@ -190,6 +192,9 @@ const VIEW: Record<string, View> = {
 };
 
 // Ring dots in the ring plane: x across, s toward the viewer, in planet radii.
+// Rings are neat concentric rows, each row offset half a step from the last,
+// so they read as solid bands with clean edges and gaps.
+const RING_STEP = 0.022; // row spacing, in planet radii
 const ringCache = new Map<string, { x: Float32Array; s: Float32Array; shade: Uint8Array }>();
 function ringDots(id: string, bands: RingBand[]) {
   let hit = ringCache.get(id);
@@ -197,15 +202,13 @@ function ringDots(id: string, bands: RingBand[]) {
   const xs: number[] = [];
   const ss: number[] = [];
   const sh: number[] = [];
-  const step = 0.032;
-  let n = 0;
   for (const b of bands) {
-    for (let r = b.from; r <= b.to + 1e-6; r += step) {
-      const count = Math.round((2 * Math.PI * r) / (step * 1.08));
-      const offset = ((n * 0.37) % 1) * ((2 * Math.PI) / count);
-      for (let j = 0; j < count; j++, n++) {
-        const f = Math.sin(n * 12.9898) * 43758.5453;
-        if (f - Math.floor(f) > b.keep) continue;
+    const rows = Math.max(1, Math.round((b.to - b.from) / RING_STEP) + 1);
+    for (let k = 0; k < rows; k += b.every ?? 1) {
+      const r = rows === 1 ? b.from : b.from + ((b.to - b.from) * k) / (rows - 1);
+      const count = Math.round((2 * Math.PI * r) / (RING_STEP * (b.loose ?? 1)));
+      const offset = (k % 2) * (Math.PI / count);
+      for (let j = 0; j < count; j++) {
         const a = offset + (j / count) * 2 * Math.PI;
         xs.push(r * Math.cos(a));
         ss.push(r * Math.sin(a));
@@ -287,7 +290,8 @@ function drawWorld(ctx: CanvasRenderingContext2D, k: number, x: number, y: numbe
     ctx.fill();
   }
 
-  if (ring) drawRing(ctx, ring, R, sinB, size, v.shades, alpha, false);
+  const ringSize = Math.max(1, size * 0.7);
+  if (ring) drawRing(ctx, ring, R, sinB, ringSize, v.shades, alpha, false);
 
   ctx.globalAlpha = alpha;
   ctx.beginPath();
@@ -335,7 +339,7 @@ function drawWorld(ctx: CanvasRenderingContext2D, k: number, x: number, y: numbe
     }
   }
 
-  if (ring) drawRing(ctx, ring, R, sinB, size, v.shades, alpha, true);
+  if (ring) drawRing(ctx, ring, R, sinB, ringSize, v.shades, alpha, true);
   ctx.restore();
 }
 
@@ -353,7 +357,7 @@ function drawRing(
 ) {
   const paths = [new Path2D(), new Path2D(), new Path2D()];
   const half = size / 2;
-  const round = size > 3;
+  const round = size > 2.2;
   for (let i = 0; i < ring.x.length; i++) {
     const s = ring.s[i];
     if (s > 0 !== front) continue;
@@ -366,7 +370,7 @@ function drawRing(
       p.arc(px, py, half, 0, Math.PI * 2);
     } else p.rect(px - half, py - half, size, size);
   }
-  ctx.globalAlpha = alpha * 0.9;
+  ctx.globalAlpha = alpha;
   for (let s = 0; s < 3; s++) {
     ctx.fillStyle = shades[s];
     ctx.fill(paths[s]);

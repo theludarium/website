@@ -415,7 +415,7 @@ function start(root: HTMLElement, data: Payload) {
   }
 
   // The card for whichever world is at rest, if any.
-  let shownStop = -2;
+  let shownStop = '';
   const seenStops = new Set<string>();
   function showStop(t: number, L: Layout) {
     root.classList.toggle('in-space', t > 0.05);
@@ -424,8 +424,10 @@ function start(root: HTMLElement, data: Payload) {
     // Between worlds: hidden beside the globe, a "next stop" line under it on narrow screens.
     const transit = k < 0 && t > 0.05 && !L.wide;
     if (transit) k = -10 - nextStop(t);
-    if (k === shownStop) return;
-    shownStop = k;
+    // Keyed on the layout too, so a resize moves the card to the right side.
+    const key = `${k}:${L.wide}`;
+    if (key === shownStop) return;
+    shownStop = key;
     if (transit) {
       spaceCard.innerHTML = '';
       spaceCard.append(
