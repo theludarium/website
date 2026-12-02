@@ -1,0 +1,142 @@
+{
+  "iso2": "AM",
+  "country": "Armenia",
+  "researchedOn": "2026-12-02",
+  "summary": "Chess is Armenia's great game: it has been a compulsory school subject since 2011, the men's team won three Olympiad golds, and older men still play it in courtyards and parks alongside nardi (backgammon). Blot, known locally as Bazar Blot, is the Armenian form of belote and the card game most tied to Armenians at home and abroad, and the 64-square Russian form of draughts has its own federation. Modern board games are a young scene centered on Yerevan clubs and anti-cafes, and the evidence for any single modern title is thin.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Chess",
+      "localName": "Շախմատ (shakhmat)",
+      "slug": "chess",
+      "kind": "board",
+      "why": "Chess is taught in every Armenian public school as a compulsory subject, the federation's registered players nearly tripled between 2005 and 2021, and the national team's Olympiad wins made it a national passion.",
+      "evidence": [
+        {
+          "url": "https://www.rferl.org/a/armenia_introduces_chess_as_mandatory_school_subject/24333249.html",
+          "title": "Armenia Introduces Chess As Mandatory School Subject",
+          "publisher": "Radio Free Europe/Radio Liberty, 19 September 2011",
+          "supports": "\"Chess has become a mandatory school subject across Armenia for every child over the age of 6.\" \"More than 40,000 children in about 1,500 Armenian schools already have received chess textbooks and chess pieces.\" Lessons are twice a week from \"1,200 specially trained and selected teachers.\""
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Chess_in_Armenia",
+          "title": "Chess in Armenia",
+          "publisher": "Wikipedia",
+          "supports": "Says chess lessons have been part of the curriculum in every Armenian public school since the 2011 to 2012 school year, compulsory in grades two to four; registered players rose from 1,846 in 2005 to 4,969 in 2021 (1,318 of them women); after Tigran Petrosian's 1963 world title \"chess became a national obsession\"; the men's team won Olympiad gold in 2006, 2008 and 2012."
+        },
+        {
+          "url": "https://baec.aua.am/wp-content/uploads/2017/09/Luiza_Kirakosyan_Armenian-Traditional-Games.-Their-Status-and-Dependence-on-Social-Reality_Capstone.pdf",
+          "title": "Armenian Traditional Games: Their Status and Dependence on Social Reality",
+          "publisher": "American University of Armenia (Luiza Kirakosyan, BA capstone, 21 April 2017; survey of 66 participants aged 6 to 83, mostly from Yerevan and Echmiatsin)",
+          "supports": "Among participants under thirty, \"Only 5 percent has never played games like chess and backgammon.\" The author links this to \"the introduction of mandatory chess classes in Armenian public schools curricula in the recent years.\""
+        },
+        {
+          "url": "https://evnreport.com/lifestyle/salt-yerevans-board-game-subculture/",
+          "title": "A Little Less Strange: Yerevan's Board Game Subculture",
+          "publisher": "EVN Report (Lilith Margaryan), 1 May 2025",
+          "supports": "\"I had always seen grandpas deep in games of chess, checkers and backgammon, as part of their daily ritual.\""
+        }
+      ],
+      "confidence": "high",
+      "notes": "The 4,969 figure counts federation-registered players, not casual players. Sources differ on the grade range of the school subject (RFE/RL says every child over 6; Wikipedia says grades two to four). The capstone survey is small (66 people) and not representative; it is supporting evidence only. An Armenpress piece on proposals to scrap school chess lessons (date not seen) was found but blocked fetching, so it is not cited."
+    },
+    {
+      "rank": 2,
+      "name": "Nardi (backgammon)",
+      "localName": "Նարդի (nardi), short and long nardi",
+      "slug": "backgammon",
+      "kind": "board",
+      "why": "Armenian sources call both short and long nardi very widespread in Armenia, it is the courtyard game of older men in Yerevan, and a national backgammon federation runs tournaments.",
+      "evidence": [
+        {
+          "url": "https://hy.wikipedia.org/wiki/Նարդի",
+          "title": "Նարդի",
+          "publisher": "Armenian Wikipedia",
+          "supports": "«Նարդու երկու տարատեսակներ՝ «կարճ նարդի» և «երկար նարդի» անուններով, շատ տարածված են Հայաստանում» (Two varieties of nardi, called short nardi and long nardi, are very widespread in Armenia)."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Long_Nardy",
+          "title": "Long Nardy",
+          "publisher": "Wikipedia",
+          "supports": "Long nardy spread through the Middle East and Central Asia \"and is now especially popular in countries such as Russia, Georgia, Azerbaijan and Armenia.\""
+        },
+        {
+          "url": "https://ejmiatsin.am/news/108/",
+          "title": "Backgammon (nardi) tournament was held in Ejmiatsin for the first time",
+          "publisher": "Ejmiatsin Municipality, 5 September 2019",
+          "supports": "The championship was held together with the National Backgammon Federation of Armenia (Հայաստանի Նարդու ազգային ֆեդերացիա); about thirty amateur and professional players applied to take part."
+        },
+        {
+          "url": "https://evnreport.com/lifestyle/salt-yerevans-board-game-subculture/",
+          "title": "A Little Less Strange: Yerevan's Board Game Subculture",
+          "publisher": "EVN Report (Lilith Margaryan), 1 May 2025",
+          "supports": "\"I had always seen grandpas deep in games of chess, checkers and backgammon, as part of their daily ritual.\""
+        },
+        {
+          "url": "https://baec.aua.am/wp-content/uploads/2017/09/Luiza_Kirakosyan_Armenian-Traditional-Games.-Their-Status-and-Dependence-on-Social-Reality_Capstone.pdf",
+          "title": "Armenian Traditional Games: Their Status and Dependence on Social Reality",
+          "publisher": "American University of Armenia (Luiza Kirakosyan, BA capstone, 21 April 2017; survey of 66 participants aged 6 to 83, mostly from Yerevan and Echmiatsin)",
+          "supports": "\"In the age groups older than thirty, almost all male participants frequently play or played either chess or backgammon or various card games\"."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Uses the shared backgammon slug for both short nardi (backgammon proper) and long nardi, as in other former Soviet countries. No player count or survey was found. An Armenpress feature calling nardi the main courtyard pastime of Yerevan residents, and an Armenpress interview giving the federation's membership, appeared in search results but the site blocked fetching, so neither is cited."
+    },
+    {
+      "rank": 3,
+      "name": "Blot (Bazar Blot, Armenian belote)",
+      "localName": "Բլոտ, Բազար Բլոտ (Bazar Blot)",
+      "slug": "belote",
+      "kind": "card",
+      "why": "Reference sources describe Blot, or Bazar Blot, as the version of belote played in Armenia and across the Armenian diaspora.",
+      "evidence": [
+        {
+          "url": "https://www.pagat.com/national/armenia.html",
+          "title": "Card games in Armenia",
+          "publisher": "Pagat.com (John McLeod), last updated 23 March 2012",
+          "supports": "\"A version of Belote known as Blot or Bazaar Belote is played in Armenia and worldwide by the Armenian Diaspora.\""
+        },
+        {
+          "url": "https://hy.wikipedia.org/wiki/Բլոտ",
+          "title": "Բլոտ",
+          "publisher": "Armenian Wikipedia",
+          "supports": "Says the game is played especially in Armenia and that «հայկական իրականության մեջ առավել հայտնի է որպես Բազար Բլոտ» (among Armenians it is best known as Bazar Blot)."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Reuses the belote slug, like the Bulgarian and Croatian forms: Bazar Blot is a 32-card belote variant whose name comes from its bidding round (the bazar), so it is a local version of the same game, not a separate one. Several mobile apps say blot is preferred over durak, nardi and poker in Armenia, but those are the developers' own marketing claims and are not used. No Armenian press piece, club, or tournament for blot was found, so its rank rests on two reference sources."
+    },
+    {
+      "rank": 4,
+      "name": "Draughts (checkers)",
+      "localName": "Շաշկի (shashki)",
+      "slug": "checkers",
+      "kind": "board",
+      "why": "Draughts on the 64-square board has a national federation and a national championship, Yerevan has used it in citywide youth yard festivals, and it is one of the courtyard games of older men.",
+      "evidence": [
+        {
+          "url": "https://idf64.org/2018/armenian-draughts-64-championship-2018/",
+          "title": "Armenian Draughts-64 Championship-2018",
+          "publisher": "International Draughts Federation (IDF), 13 November 2018",
+          "supports": "The Armenian Draughts-64 Rapid Championship \"in Russian draughts among men\" was held at the Yerevan Sports School of Sports and Logic Games; \"It was 18 participants from Yerevan, Gegharkunik, Tavush and Syunik.\""
+        },
+        {
+          "url": "https://www.yerevan.am/en/news/arhoghj-serownd-pashtpanvats-hayrenik-hamak-aghak-ayin-bakayin-p-arhatoni-tsragrowm-verjin-marzadzew/",
+          "title": "\"Healthy generation-protected homeland\" citywide yard festival was over with draughts tournament",
+          "publisher": "Yerevan Municipality, 30 July 2015",
+          "supports": "Young people from Yerevan's administrative districts \"competed in draughts tournament\" as the final event of the city's summer yard festival."
+        },
+        {
+          "url": "https://evnreport.com/lifestyle/salt-yerevans-board-game-subculture/",
+          "title": "A Little Less Strange: Yerevan's Board Game Subculture",
+          "publisher": "EVN Report (Lilith Margaryan), 1 May 2025",
+          "supports": "\"I had always seen grandpas deep in games of chess, checkers and backgammon, as part of their daily ritual.\""
+        }
+      ],
+      "confidence": "low",
+      "notes": "Slugged checkers because the Armenian championship is in 64-square Russian draughts, not the 10x10 game. The organized scene looks small (18 players at the 2018 national rapid championship) and no player or club count was found. A Wikipedia article on the Checkers Federation of Armenia appeared in search results but was not opened."
+    }
+  ],
+  "modern": [],
+  "openQuestions": "The modern list has only one game because nothing else could be defended. Yerevan has a real board game scene (the Intellect EVN club's Telegram group has \"over 2500 members\" per EVN Report, 2025; Hobby Games, Aeon and Bardak host game nights), but the only titles named are from one personal essay (Ticket to Ride, Cosmic Encounter, Thunder Road: Vendetta) or one venue (Barakhagh, a local word-guessing game, was \"The most popular Armenian game played in Board Games House\" in 2019); both fall under the single-venue rule. No Armenian source for Mafia, UNO, Alias, or Catan was found. On the traditional side, durak rests only on Pagat's line that it \"is also said to be played\", so it was dropped; Pagat also lists Eleven (a pasur-like game) and Paston (a preferans version from Gyumri) from single contributors. No source for dominoes was found. The 2017 AUA capstone says lottery has been \"a popular family-gathering game\" in Armenia, which may mean the lotto board game, but the wording is unclear and the survey is small, so lotto is not listed. Armenpress, news.am and pan.am pages blocked fetching; an Armenpress piece on nardi in Yerevan courtyards and on the backgammon federation's membership could not be read and is not cited. No national survey of game play was found. Monopoly was dropped on review: it rested on an edition launch and a local game's own billing."
+}

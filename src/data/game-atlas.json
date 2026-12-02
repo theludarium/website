@@ -2,6 +2,146 @@
   "updated": "2026-12-02",
   "countries": [
     {
+      "iso2": "AM",
+      "slug": "armenia",
+      "name": "Armenia",
+      "numericId": "051",
+      "focus": [
+        44.9,
+        40.2
+      ],
+      "zoom": 10,
+      "summary": "Chess is Armenia's great game: it has been a compulsory school subject since 2011, the men's team won three Olympiad golds, and older men still play it in courtyards and parks alongside nardi (backgammon). Blot, known locally as Bazar Blot, is the Armenian form of belote and the card game most tied to Armenians at home and abroad, and the 64-square Russian form of draughts has its own federation. Modern board games are a young scene centered on Yerevan clubs and anti-cafes, and the evidence for any single modern title is thin.",
+      "researchedOn": "2026-12-02",
+      "traditional": [
+        {
+          "rank": 1,
+          "slug": "chess",
+          "name": "Chess",
+          "localName": "Շախմատ (shakhmat)",
+          "why": "Chess is taught in every Armenian public school as a compulsory subject, the federation's registered players nearly tripled between 2005 and 2021, and the national team's Olympiad wins made it a national passion.",
+          "confidence": "high",
+          "evidence": [
+            {
+              "url": "https://www.rferl.org/a/armenia_introduces_chess_as_mandatory_school_subject/24333249.html",
+              "title": "Armenia Introduces Chess As Mandatory School Subject",
+              "publisher": "Radio Free Europe/Radio Liberty, 19 September 2011",
+              "supports": "\"Chess has become a mandatory school subject across Armenia for every child over the age of 6.\" \"More than 40,000 children in about 1,500 Armenian schools already have received chess textbooks and chess pieces.\" Lessons are twice a week from \"1,200 specially trained and selected teachers.\""
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Chess_in_Armenia",
+              "title": "Chess in Armenia",
+              "publisher": "Wikipedia",
+              "supports": "Says chess lessons have been part of the curriculum in every Armenian public school since the 2011 to 2012 school year, compulsory in grades two to four; registered players rose from 1,846 in 2005 to 4,969 in 2021 (1,318 of them women); after Tigran Petrosian's 1963 world title \"chess became a national obsession\"; the men's team won Olympiad gold in 2006, 2008 and 2012."
+            },
+            {
+              "url": "https://baec.aua.am/wp-content/uploads/2017/09/Luiza_Kirakosyan_Armenian-Traditional-Games.-Their-Status-and-Dependence-on-Social-Reality_Capstone.pdf",
+              "title": "Armenian Traditional Games: Their Status and Dependence on Social Reality",
+              "publisher": "American University of Armenia (Luiza Kirakosyan, BA capstone, 21 April 2017; survey of 66 participants aged 6 to 83, mostly from Yerevan and Echmiatsin)",
+              "supports": "Among participants under thirty, \"Only 5 percent has never played games like chess and backgammon.\" The author links this to \"the introduction of mandatory chess classes in Armenian public schools curricula in the recent years.\""
+            },
+            {
+              "url": "https://evnreport.com/lifestyle/salt-yerevans-board-game-subculture/",
+              "title": "A Little Less Strange: Yerevan's Board Game Subculture",
+              "publisher": "EVN Report (Lilith Margaryan), 1 May 2025",
+              "supports": "\"I had always seen grandpas deep in games of chess, checkers and backgammon, as part of their daily ritual.\""
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "backgammon",
+          "name": "Nardi (backgammon)",
+          "localName": "Նարդի (nardi), short and long nardi",
+          "why": "Armenian sources call both short and long nardi very widespread in Armenia, it is the courtyard game of older men in Yerevan, and a national backgammon federation runs tournaments.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://hy.wikipedia.org/wiki/Նարդի",
+              "title": "Նարդի",
+              "publisher": "Armenian Wikipedia",
+              "supports": "«Նարդու երկու տարատեսակներ՝ «կարճ նարդի» և «երկար նարդի» անուններով, շատ տարածված են Հայաստանում» (Two varieties of nardi, called short nardi and long nardi, are very widespread in Armenia)."
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Long_Nardy",
+              "title": "Long Nardy",
+              "publisher": "Wikipedia",
+              "supports": "Long nardy spread through the Middle East and Central Asia \"and is now especially popular in countries such as Russia, Georgia, Azerbaijan and Armenia.\""
+            },
+            {
+              "url": "https://ejmiatsin.am/news/108/",
+              "title": "Backgammon (nardi) tournament was held in Ejmiatsin for the first time",
+              "publisher": "Ejmiatsin Municipality, 5 September 2019",
+              "supports": "The championship was held together with the National Backgammon Federation of Armenia (Հայաստանի Նարդու ազգային ֆեդերացիա); about thirty amateur and professional players applied to take part."
+            },
+            {
+              "url": "https://evnreport.com/lifestyle/salt-yerevans-board-game-subculture/",
+              "title": "A Little Less Strange: Yerevan's Board Game Subculture",
+              "publisher": "EVN Report (Lilith Margaryan), 1 May 2025",
+              "supports": "\"I had always seen grandpas deep in games of chess, checkers and backgammon, as part of their daily ritual.\""
+            },
+            {
+              "url": "https://baec.aua.am/wp-content/uploads/2017/09/Luiza_Kirakosyan_Armenian-Traditional-Games.-Their-Status-and-Dependence-on-Social-Reality_Capstone.pdf",
+              "title": "Armenian Traditional Games: Their Status and Dependence on Social Reality",
+              "publisher": "American University of Armenia (Luiza Kirakosyan, BA capstone, 21 April 2017; survey of 66 participants aged 6 to 83, mostly from Yerevan and Echmiatsin)",
+              "supports": "\"In the age groups older than thirty, almost all male participants frequently play or played either chess or backgammon or various card games\"."
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "slug": "belote",
+          "name": "Blot (Bazar Blot, Armenian belote)",
+          "localName": "Բլոտ, Բազար Բլոտ (Bazar Blot)",
+          "why": "Reference sources describe Blot, or Bazar Blot, as the version of belote played in Armenia and across the Armenian diaspora.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://www.pagat.com/national/armenia.html",
+              "title": "Card games in Armenia",
+              "publisher": "Pagat.com (John McLeod), last updated 23 March 2012",
+              "supports": "\"A version of Belote known as Blot or Bazaar Belote is played in Armenia and worldwide by the Armenian Diaspora.\""
+            },
+            {
+              "url": "https://hy.wikipedia.org/wiki/Բլոտ",
+              "title": "Բլոտ",
+              "publisher": "Armenian Wikipedia",
+              "supports": "Says the game is played especially in Armenia and that «հայկական իրականության մեջ առավել հայտնի է որպես Բազար Բլոտ» (among Armenians it is best known as Bazar Blot)."
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "slug": "checkers",
+          "name": "Draughts (checkers)",
+          "localName": "Շաշկի (shashki)",
+          "why": "Draughts on the 64-square board has a national federation and a national championship, Yerevan has used it in citywide youth yard festivals, and it is one of the courtyard games of older men.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://idf64.org/2018/armenian-draughts-64-championship-2018/",
+              "title": "Armenian Draughts-64 Championship-2018",
+              "publisher": "International Draughts Federation (IDF), 13 November 2018",
+              "supports": "The Armenian Draughts-64 Rapid Championship \"in Russian draughts among men\" was held at the Yerevan Sports School of Sports and Logic Games; \"It was 18 participants from Yerevan, Gegharkunik, Tavush and Syunik.\""
+            },
+            {
+              "url": "https://www.yerevan.am/en/news/arhoghj-serownd-pashtpanvats-hayrenik-hamak-aghak-ayin-bakayin-p-arhatoni-tsragrowm-verjin-marzadzew/",
+              "title": "\"Healthy generation-protected homeland\" citywide yard festival was over with draughts tournament",
+              "publisher": "Yerevan Municipality, 30 July 2015",
+              "supports": "Young people from Yerevan's administrative districts \"competed in draughts tournament\" as the final event of the city's summer yard festival."
+            },
+            {
+              "url": "https://evnreport.com/lifestyle/salt-yerevans-board-game-subculture/",
+              "title": "A Little Less Strange: Yerevan's Board Game Subculture",
+              "publisher": "EVN Report (Lilith Margaryan), 1 May 2025",
+              "supports": "\"I had always seen grandpas deep in games of chess, checkers and backgammon, as part of their daily ritual.\""
+            }
+          ]
+        }
+      ],
+      "modern": []
+    },
+    {
       "iso2": "AR",
       "slug": "argentina",
       "name": "Argentina",
@@ -5380,6 +5520,165 @@
       ]
     },
     {
+      "iso2": "EE",
+      "slug": "estonia",
+      "name": "Estonia",
+      "numericId": "233",
+      "focus": [
+        25.5,
+        58.7
+      ],
+      "zoom": 8,
+      "summary": "Chess holds a special place in Estonia thanks to Paul Keres, who was on the five kroon banknote and was voted the country's sportsperson of the century, and draughts (kabe) has been played and organized alongside it for generations. In homes, Monopoly and Alias have been the board games Estonians reach for since the early 2000s, with Alias famous enough to give its name to an Andrus Kivirähk play. A hobby game scene of university clubs and Tallinn and Tartu game nights has grown around titles like Catan.",
+      "researchedOn": "2026-12-02",
+      "traditional": [
+        {
+          "rank": 1,
+          "slug": "chess",
+          "name": "Chess",
+          "localName": "Male",
+          "why": "Chess is the traditional game with the deepest roots in Estonian culture, carried by the national hero Paul Keres, and Estonian sources name it first among the games people have always played.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://news.err.ee/1609715406/50th-anniversary-of-estonian-chess-legend-paul-keres-passing-marked",
+              "title": "50th anniversary of Estonian chess legend Paul Keres' passing marked",
+              "publisher": "ERR News, 6 June 2025",
+              "supports": "Keres \"remained a source of pride for Estonians\" and his \"likeness graced the five kroon bill\"; \"A staggering 100,000 people thronged the streets of Tallinn to watch his funeral procession.\""
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Paul_Keres",
+              "title": "Paul Keres",
+              "publisher": "Wikipedia",
+              "supports": "\"In November 1999, Keres was voted the Estonian Sportsperson of the Century.\" Describes him as \"Widely admired by Estonians to this day\"; he also appears on a 2016 commemorative 2 euro coin."
+            },
+            {
+              "url": "https://eeter.err.ee/1610072746/lauamangu-entusiast-lauamange-mangides-tuleb-inimese-iseloom-hasti-valja",
+              "title": "Lauamängu entusiast: lauamänge mängides tuleb inimese iseloom hästi välja",
+              "publisher": "ERR Eeter (interview with TalTech game club chair Sander Mesila), about July 2026",
+              "supports": "\"Läbi aegade on väga populaarsed olnud male ja kabe.\" (Chess and draughts have always been very popular.)"
+            },
+            {
+              "url": "https://tartu.postimees.ee/154532/lauamangupisik-avab-ukse-uude-elustiili",
+              "title": "Lauamängupisik avab ukse uude elustiili",
+              "publisher": "Tartu Postimees (Egle Oolo), 21 August 2009",
+              "supports": "Game night organizer Aapo Reitsak of the Ludo board game club in Tartu says Estonian board game culture is thin: \"meil on ainult Monopoly, Alias, male ja kabe\" (we only have Monopoly, Alias, chess and draughts)."
+            },
+            {
+              "url": "https://et.wikipedia.org/wiki/Eesti_Maleliit",
+              "title": "Eesti Maleliit",
+              "publisher": "Estonian Wikipedia",
+              "supports": "\"Eesti Maleliit asutati 1931. aastal, selle tegevus taastati 31. märtsil 1990.\" (The Estonian Chess Federation was founded in 1931 and restored on 31 March 1990.)"
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "checkers",
+          "name": "Draughts (checkers)",
+          "localName": "Kabe",
+          "why": "Kabe is named with chess as the game Estonians have always played, and Estonia has held national championships in Russian draughts since 1949 and in international draughts since 1955.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://et.wikipedia.org/wiki/Kabe",
+              "title": "Kabe",
+              "publisher": "Estonian Wikipedia",
+              "supports": "\"Eestis levinuimad kabeliigid on rahvusvaheline kabe ja Vene kabe.\" (The most common draughts variants in Estonia are international draughts and Russian draughts.) Estonian championships in Russian draughts since 1949 and in international draughts since 1955."
+            },
+            {
+              "url": "https://eeter.err.ee/1610072746/lauamangu-entusiast-lauamange-mangides-tuleb-inimese-iseloom-hasti-valja",
+              "title": "Lauamängu entusiast: lauamänge mängides tuleb inimese iseloom hästi välja",
+              "publisher": "ERR Eeter (interview with TalTech game club chair Sander Mesila), about July 2026",
+              "supports": "\"Läbi aegade on väga populaarsed olnud male ja kabe.\" (Chess and draughts have always been very popular.)"
+            },
+            {
+              "url": "https://tartu.postimees.ee/154532/lauamangupisik-avab-ukse-uude-elustiili",
+              "title": "Lauamängupisik avab ukse uude elustiili",
+              "publisher": "Tartu Postimees (Egle Oolo), 21 August 2009",
+              "supports": "Game night organizer Aapo Reitsak of the Ludo board game club in Tartu says Estonian board game culture is thin: \"meil on ainult Monopoly, Alias, male ja kabe\" (we only have Monopoly, Alias, chess and draughts)."
+            },
+            {
+              "url": "https://et.wikipedia.org/wiki/Eesti_Kabeliit",
+              "title": "Eesti Kabeliit",
+              "publisher": "Estonian Wikipedia",
+              "supports": "Founded on 22 April 1990 in place of the Estonian SSR Draughts Federation; FMJD member since 19 October 1991; \"EKL on Eesti Olümpiakomitee liige.\" (The union is a member of the Estonian Olympic Committee.)"
+            }
+          ]
+        }
+      ],
+      "modern": [
+        {
+          "rank": 1,
+          "slug": "monopoly",
+          "name": "Monopoly",
+          "localName": "Monopol",
+          "why": "Shopkeepers across Estonia named Monopoly the top seller, an Estonian Tallinn edition has existed since 2001, and later coverage still names it as one of the few board games most Estonians know.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://sakala.postimees.ee/2397771/popimad-lauamangud-on-endiselt-monopol-ja-alias",
+              "title": "Popimad lauamängud on endiselt Monopol ja Alias",
+              "publisher": "Sakala, Postimees group (Gert Kiiler), 19 September 2003",
+              "supports": "\"on kaupmeeste sõnul endiselt ostjate lemmikud vanad tuttavad \"Monopol\" ja \"Alias\"\" (according to shopkeepers, buyers' favorites are still the old familiar Monopoly and Alias); at Maksimarket in Viljandi \"sealgi on vaieldamatud liidrid eestikeelne \"Monopol\" ja \"Alias\"\"; the store ran short of Monopoly the previous Christmas."
+            },
+            {
+              "url": "https://virumaateataja.postimees.ee/2304849/vahvad-lauamangud-igas-eas-inimestele",
+              "title": "Vahvad lauamängud igas eas inimestele",
+              "publisher": "Virumaa Teataja, Postimees group (Eva Klaas), 27 July 2007",
+              "supports": "Library worker Reet Tomband: \"Uutest mängudest on ehk kõige populaarsem \"Monopol\".\" (Among newer games, Monopoly is perhaps the most popular.)"
+            },
+            {
+              "url": "https://tartu.postimees.ee/154532/lauamangupisik-avab-ukse-uude-elustiili",
+              "title": "Lauamängupisik avab ukse uude elustiili",
+              "publisher": "Tartu Postimees (Egle Oolo), 21 August 2009",
+              "supports": "Game night organizer Aapo Reitsak of the Ludo board game club in Tartu says Estonian board game culture is thin: \"meil on ainult Monopoly, Alias, male ja kabe\" (we only have Monopoly, Alias, chess and draughts)."
+            },
+            {
+              "url": "https://worldofmonopoly.com/albert/estonia.htm",
+              "title": "Estonia",
+              "publisher": "World of Monopoly (collector catalogue)",
+              "supports": "Says \"Parker/Hasbro who introduced the Monopoly game in Estonia not until 2001\"; the 2001 standard edition uses Tallinn streets and stations such as Raekoja plats, Viru väljak and Balti Jaam."
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "alias",
+          "name": "Alias",
+          "localName": "Alias",
+          "why": "Alias has been named with Monopoly as Estonia's best-selling board game since 2003, and it is familiar enough that Andrus Kivirähk wrote a 2016 play named after it.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://sakala.postimees.ee/2397771/popimad-lauamangud-on-endiselt-monopol-ja-alias",
+              "title": "Popimad lauamängud on endiselt Monopol ja Alias",
+              "publisher": "Sakala, Postimees group (Gert Kiiler), 19 September 2003",
+              "supports": "Shopkeepers name Monopoly and Alias as buyers' favorites; a Maksimarket manager: \"Eelmisel aastal suutsime \"Aliast\" jõuludeks piisavalt varuda, kuid Monopolidest tuli paraku puudus\" (last year we stocked enough Alias for Christmas, but ran short of Monopoly)."
+            },
+            {
+              "url": "https://virumaateataja.postimees.ee/2304849/vahvad-lauamangud-igas-eas-inimestele",
+              "title": "Vahvad lauamängud igas eas inimestele",
+              "publisher": "Virumaa Teataja, Postimees group (Eva Klaas), 27 July 2007",
+              "supports": "Mari-Liis Kask: \"\"Alias\" on minu seltskonnas kõige populaarsem.\" (Alias is the most popular game in my circle.)"
+            },
+            {
+              "url": "https://kultuur.err.ee/313907/vat-teatris-esietendub-lauamangul-pohinev-lavastus",
+              "title": "VAT teatris esietendub lauamängul põhinev lavastus",
+              "publisher": "ERR Kultuur, September 2016",
+              "supports": "Andrus Kivirähk's new play \"Alias\" premiered at VAT Theatre on 29 September: \"Naised hakkavad mängima \"Aliast\" ning lihtne seltskonnamäng avab nende tõelise loomuse.\" (The women start playing Alias, and the simple party game reveals their true nature.)"
+            },
+            {
+              "url": "https://tartu.postimees.ee/154532/lauamangupisik-avab-ukse-uude-elustiili",
+              "title": "Lauamängupisik avab ukse uude elustiili",
+              "publisher": "Tartu Postimees (Egle Oolo), 21 August 2009",
+              "supports": "Game night organizer Aapo Reitsak of the Ludo board game club in Tartu says Estonian board game culture is thin: \"meil on ainult Monopoly, Alias, male ja kabe\" (we only have Monopoly, Alias, chess and draughts)."
+            }
+          ]
+        }
+      ]
+    },
+    {
       "iso2": "EG",
       "slug": "egypt",
       "name": "Egypt",
@@ -6809,6 +7108,106 @@
           ]
         }
       ]
+    },
+    {
+      "iso2": "GE",
+      "slug": "georgia",
+      "name": "Georgia",
+      "numericId": "268",
+      "focus": [
+        43.5,
+        42.2
+      ],
+      "zoom": 8,
+      "summary": "Chess is Georgia's signature game: Nona Gaprindashvili's world title in 1962 started a long run of Georgian women champions, and in 2022 the government announced that chess would become a required first-grade subject in every school. Nardi, the local name for backgammon, has been played in Georgia since at least the 17th century and is still slammed down in Tbilisi tea houses, with a sport federation and a 2024 world champion. Joker, a 36-card trick-bidding game, is Georgia's own card game.",
+      "researchedOn": "2026-12-02",
+      "traditional": [
+        {
+          "rank": 1,
+          "slug": "chess",
+          "name": "Chess",
+          "localName": "ჭადრაკი (chadraki)",
+          "why": "Chess carries national pride in Georgia, its women have been among the world's strongest for decades, and in 2022 the government announced it would become a mandatory first-grade subject across all 2,200 schools.",
+          "confidence": "high",
+          "evidence": [
+            {
+              "url": "https://fide.com/news/1769",
+              "title": "Chess will be compulsory in Georgian schools",
+              "publisher": "FIDE, 19 May 2022",
+              "supports": "Education Minister Mikhail Chkhenkeli announced chess will be mandatory for first-grade students from the next school year in all 2,200 public and private schools; FIDE Vice President Akaki Iashvili: \"There is relentless support for chess in Georgia.\""
+            },
+            {
+              "url": "https://www.stlpr.org/arts-culture/2016-02-04/on-chess-the-story-of-nona-gaprindashvili-an-inspiration-in-georgian-chess",
+              "title": "On Chess: The story of Nona Gaprindashvili, an inspiration in Georgian chess",
+              "publisher": "St. Louis Public Radio (GM Rusudan Goletiani), 4 February 2016",
+              "supports": "\"Chess continues to be the most popular sport in Georgia.\" Georgian women held the Women's World Chess Champion title for nearly 30 consecutive years, and parents began \"naming their daughters Nona in her honor.\""
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Chess_Federation_of_Georgia",
+              "title": "Chess Federation of Georgia",
+              "publisher": "Wikipedia",
+              "supports": "\"The federation was established on December 19, 1936\"; lists Nona Gaprindashvili, \"Five-time world champion; first female president\", and the 43rd Chess Olympiad hosted in Batumi in 2018."
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "backgammon",
+          "name": "Nardi (backgammon)",
+          "localName": "ნარდი (nardi)",
+          "why": "Nardi has been played in Georgia since at least the 17th century, is the game of Tbilisi tea houses, and has a sport federation that backs university tournaments and produced a world champion in 2024.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Nard_(game)",
+              "title": "Nard (game)",
+              "publisher": "Wikipedia",
+              "supports": "\"By the 17th century the game was played in Georgia and Azerbaijan under the name of nardi\"."
+            },
+            {
+              "url": "https://caspianpost.com/stories/cup-of-life-tbilisis-last-chaikhana",
+              "title": "Cup of Life: Tbilisi's Last Chaikhana",
+              "publisher": "Caspian Post (Onnik James Krikorian), 25 March 2024",
+              "supports": "The tea house \"welcomes a diverse clientele to play backgammon\"; a regular: \"This is a place where our elderly should rest, play nard (backgammon), and drink tea.\""
+            },
+            {
+              "url": "https://cu.edu.ge/en/news-page/valeri-telia-caucasus-university-backgammon-championship-2026",
+              "title": "Valeri Telia Caucasus University Backgammon Championship 2026",
+              "publisher": "Caucasus University, 25 May 2026",
+              "supports": "\"Around 100 students and staff members of Caucasus University participated in the tournament\", which \"was held with the support of the Georgian Sports Backgammon Federation.\""
+            },
+            {
+              "url": "https://agenda.ge/en/news/2024/40194",
+              "title": "Georgian backgammon player Nodar Gagua claims gold at World Championship",
+              "publisher": "Agenda.ge, August 2024",
+              "supports": "Per the search listing for this report (the page text did not load for us): Gagua, captain of the Georgian national team, won the 55th Backgammon World Championship in Monaco, as announced by the Georgian Sport Backgammon Federation."
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "slug": "joker",
+          "name": "Joker",
+          "localName": "ჯოკერი (jokeri)",
+          "why": "Joker is a Georgian trick-bidding game played with a 36-card pack and two jokers, with its own Georgian terms, and several Georgian-made online versions exist.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://www.pagat.com/exact/joker.html",
+              "title": "Joker",
+              "publisher": "Pagat.com (John McLeod, information from Alexander Tvaladze), last updated 24 November 2026",
+              "supports": "Joker \"is a card game played in Georgia\"; \"A standard deck of 36 cards is used, with Jokers substituted for the two black Sixes\"; closely related to Oh Hell! The term 'hist' comes from the Georgian 'hishti' (ხიშტი), bayonet."
+            },
+            {
+              "url": "https://apps.apple.com/us/app/joker-online-game/id1109734625",
+              "title": "Joker - Online Game",
+              "publisher": "App Store listing (developer's own description)",
+              "supports": "Describes Joker as a \"popular card game from Georgia\" playable online. Developer copy, supporting only."
+            }
+          ]
+        }
+      ],
+      "modern": []
     },
     {
       "iso2": "GH",
@@ -11523,6 +11922,253 @@
               "title": "Interview with Egils Grasmanis of Brain Games",
               "publisher": "Fold.lv (Jānis Strods, 14 November 2019)",
               "supports": "\"Board game publisher Brain Games dates back to 2004, when it brought Settlers of Catan to Latvia.\" Grasmanis: \"Much like we represent the Settlers of Catan in the Baltics\"."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "iso2": "LV",
+      "slug": "latvia",
+      "name": "Latvia",
+      "numericId": "428",
+      "focus": [
+        24.8,
+        56.9
+      ],
+      "zoom": 8,
+      "summary": "Latvia's own card game is zole, or zolīte, a three-player trick-taking game that its federation calls the national mind game and that is on the country's intangible cultural heritage list, with an estimated 200,000 people playing online. Chess runs deep in the home of Mikhail Tal, and two more homegrown traditions stand beside it: novuss, a cue-and-disc board game also on the heritage list, and a strong draughts scene. On the modern side, Monopoly is the classic everyone knows, while the Riga publisher Brain Games, founded around a Latvian translation of Catan, has built yearly Catan and Carcassonne championships.",
+      "researchedOn": "2026-12-02",
+      "traditional": [
+        {
+          "rank": 1,
+          "slug": "zole",
+          "name": "Zole",
+          "localName": "Zole, zolīte",
+          "why": "Zolīte is called Latvia's national card game, was the first game added to the national intangible cultural heritage list, and has an estimated 200,000 online players plus a federation that runs rated tournaments and a national championship.",
+          "confidence": "high",
+          "evidence": [
+            {
+              "url": "https://www.lsm.lv/raksts/dzive--stils/valasprieki/latvijas-zolites-spelmanu-ista-misija--izglabt-prata-speli-nakamajam-paaudzem.a437865/",
+              "title": "Latvijas zolītes spēlmaņu īstā misija: izglābt prāta spēli nākamajām paaudzēm",
+              "publisher": "LSM (Laura Laķe), 9 January 2022",
+              "supports": "\"Pašreizējās LZF aplēses liecina, ka internetā zolīti spēlē aptuveni 200 000 cilvēku.\" Players at official in-person tournaments number \"aptuveni četri simti\". Zolīte is \"pirmā spēle, kas nesen ir iekļauta Latvijas Nemateriālā kultūras mantojuma sarakstā\"; federation president Māris Vējš says it \"kļuva tieši par latviešu nacionālo prāta spēli\"."
+            },
+            {
+              "url": "https://nra.lv/latvija/362322-latviesi-cer-panakt-zolites-ieklausanu-olimpiskajas-speles.htm",
+              "title": "Latvieši cer panākt zolītes iekļaušanu Olimpiskajās spēlēs",
+              "publisher": "nra.lv, 1 November 2021",
+              "supports": "The Latvian Zolīte Federation estimates \"ap 200 tūkstošiem cilvēku\" play online; \"Klātienes turnīros gada laikā piedalās ap 400 cilvēkiem\"; \"īpaši lielu popularitāti zolīte ieguvusi studentu vidū\"; \"Nupat spēle iekļauta Nacionālajā nemateriālā kultūras mantojuma sarakstā.\""
+            },
+            {
+              "url": "https://www.pagat.com/national/latvia.html",
+              "title": "Card games in Latvia",
+              "publisher": "Pagat.com (John McLeod), last updated 24 December 2019",
+              "supports": "\"The national card game is Zole, also known as Zolite, a three-player game of the Schafkopf group played with 26 cards.\""
+            },
+            {
+              "url": "https://latviansonline.com/?p=3364",
+              "title": "How to play zolīte",
+              "publisher": "Latvians Online (Andris Straumanis), 15 May 1999",
+              "supports": "Says zole, or zolīte in its diminutive form, is \"by some accounts the national game of Latvia\", and \"Zolīte certainly is a favorite pastime among young and old.\""
+            },
+            {
+              "url": "https://www.zolei.lv/",
+              "title": "Zolei.lv",
+              "publisher": "Latvian zolīte federation site",
+              "supports": "Lists monthly tournaments, two player ratings (ELITES and Klasika), masters and grandmasters, and championship stages capped at the top 80, 60 and 40 rated players."
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "chess",
+          "name": "Chess",
+          "localName": "Šahs",
+          "why": "Latvia is the home of world champion Mikhail Tal, has 4,537 players in the FIDE database and 10 grandmasters, and its federation runs a national school chess olympiad.",
+          "confidence": "high",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/FIDE_Federations",
+              "title": "FIDE Federations",
+              "publisher": "Wikipedia (data as of January 2024)",
+              "supports": "Latvia row: national federation \"Latvian Chess Federation\", #GM 10, #FIDE 4,537 (players registered in the FIDE database)."
+            },
+            {
+              "url": "https://www.lsm.lv/raksts/zinas/latvija/pirmo-reizi-latvija-notiek-skolu-saha-olimpiade.a273641/",
+              "title": "Pirmo reizi Latvijā notiek skolu šaha olimpiāde",
+              "publisher": "LSM, 4 April 2018",
+              "supports": "The first Latvian School Chess Olympiad, run with the Latvian Chess Federation, aimed to learn \"cik Latvijas skolās bērni māk spēlēt šahu, cik skolās ir šaha pulciņš vai šaha stunda\"; \"Kopumā plānots, ka Latvijas Skolu šaha olimpiādes finālā tiksies ap 300 bērnu.\" A federation board member said \"atsaucība ir negaidīti liela!\""
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Mikhail_Tal",
+              "title": "Mikhail Tal",
+              "publisher": "Wikipedia",
+              "supports": "Mikhail Tal (1936 to 1992) \"was a Soviet Latvian chess grandmaster and the eighth World Chess Champion\"; born in Riga, known as \"The Magician from Riga\"; world champion 1960 to 1961."
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "slug": "novuss",
+          "name": "Novuss",
+          "localName": "Novuss",
+          "why": "Novuss, a Latvian cue-and-disc game played on a square pocketed board, is called the national game, is on Latvia's intangible cultural heritage list, and had more than 55,000 organized players in the 1980s, though it has declined since.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://nematerialakultura.lv/en/?p=6747",
+              "title": "The Latvian traditional game Novuss (2025)",
+              "publisher": "Latvian National Register of Intangible Cultural Heritage (nematerialakultura.lv)",
+              "supports": "\"Similar to billiards, novuss is an original Latvian board game played on a wooden table with a cue and disc-shaped balls.\" \"By the 1980s, more than 55,000 people were participating in novuss\"; \"In 1993, novuss was one of the three most popular sports in Latvia.\" \"Novuss is played in both the country and the diaspora.\""
+            },
+            {
+              "url": "https://www.novuss-sport.org/?p=368",
+              "title": "Novuss: What is it?",
+              "publisher": "Novuss federation site (novuss-sport.org)",
+              "supports": "\"On 6 December 1963 the Novuss Federation of the Republic of Latvia was established.\" Mid-1980s: \"more than 55 000 Novuss players were engaged in Novuss sports!\" Since then \"the number of the active Novuss players participating in the Republic competitions has significantly decreased.\" \"The first Latvian Championship took place in Riga in 1932.\""
+            },
+            {
+              "url": "https://inyourpocket.com/latvias-national-game_77296f",
+              "title": "Latvia's national game",
+              "publisher": "In Your Pocket Riga (undated)",
+              "supports": "\"Latvia's national game novuss looks like a mix of billiards and shuffleboard\"; \"it's become quite difficult to find a bar these days in Riga with a novuss table\"."
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "slug": "international-draughts",
+          "name": "Draughts (international draughts)",
+          "localName": "Dambrete",
+          "why": "Latvia has a draughts federation running national championships on both boards, produced 100-square world champion Guntis Valneris, and hosts World Cup stages in Riga.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.lsm.lv/raksts/sports/citi/27.06.2023-riga-julija-uznems-specigu-sastavu-pulcejosu-pasaules-kausa-posmu-dambrete.a514508/",
+              "title": "Rīga jūlijā uzņems spēcīgu sastāvu pulcējošu pasaules kausa posmu dambretē",
+              "publisher": "LSM, 27 June 2023",
+              "supports": "Rīga Open 2023, a World Cup stage in \"100 lauciņu dambretē\", with players from nine countries; the Latvian Draughts Federation \"regulāri organizē Latvijas mēroga sacensības jauniešiem un pieaugušajiem\"; Guntis Valneris is a \"lielmeistars un pasaules eksčempions\"."
+            },
+            {
+              "url": "https://results.fmjd.org/tournaments/2025/f_187",
+              "title": "Latvijas čempionāts vīriešiem klasikā 100 lauciņu dambretē",
+              "publisher": "FMJD results database",
+              "supports": "Latvian men's classical championship on the 100-square board, 19 to 23 February 2025, round robin, 11 rounds."
+            },
+            {
+              "url": "https://results.fmjd.org/tournaments/2023/f_1303/index.html",
+              "title": "Latvijas kadetu komandu čempionāts 64 lauciņu dambretē \"Brīnumdambrete\"",
+              "publisher": "FMJD results database",
+              "supports": "A Latvian cadet team championship on the 64-square board, Riga, 9 December 2023, run by the Latvian Draughts Federation (LDF)."
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "slug": "snakes-and-ladders",
+          "name": "Snakes and ladders",
+          "localName": "Cirks (Circus)",
+          "why": "Cirks, the Latvian name for snakes and ladders, is described as loved by generations and is named with chess and Monopoly as one of the board games Latvians grew up with.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://fold.lv/en/?p=27873",
+              "title": "Learning to play. Board games in Latvia",
+              "publisher": "Fold.lv (Veronika Viļuma), 9 November 2015",
+              "supports": "The game \"Circus\", \"loved in Latvia by generations\", is \"globally known as «Snakes and Ladders»\"."
+            },
+            {
+              "url": "https://www.lsm.lv/raksts/dzive--stils/valasprieki/vai-musdienas-popularais-galda-spelu-hobijs-maca-planot-labas-pilsetas.a444713/",
+              "title": "Vai mūsdienās populārais galda spēļu hobijs māca plānot «labas» pilsētas?",
+              "publisher": "LSM (Mārtiņš Eņģelis), 1 March 2022",
+              "supports": "\"Pēdējo 30 gadu laikā galda spēles vairs nav tikai ričuračs, šahs, cirks vai \"Monopols\".\" (In the last 30 years board games are no longer only ričuračs, chess, cirks or Monopoly.)"
+            }
+          ]
+        }
+      ],
+      "modern": [
+        {
+          "rank": 1,
+          "slug": "monopoly",
+          "name": "Monopoly",
+          "localName": "Monopols",
+          "why": "Monopoly is the modern game Latvian writers name as a household staple, it has a Latvian-language edition, and in 2008 a national online campaign put Riga on the board of the world edition.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.lsm.lv/raksts/dzive--stils/valasprieki/vai-musdienas-popularais-galda-spelu-hobijs-maca-planot-labas-pilsetas.a444713/",
+              "title": "Vai mūsdienās populārais galda spēļu hobijs māca plānot «labas» pilsētas?",
+              "publisher": "LSM (Mārtiņš Eņģelis), 1 March 2022",
+              "supports": "\"Pēdējo 30 gadu laikā galda spēles vairs nav tikai ričuračs, šahs, cirks vai \"Monopols\".\""
+            },
+            {
+              "url": "https://www.lsm.lv/raksts/kultura/maksla/riga-ieklust-monopola-jaunaja-versija.a50894/",
+              "title": "Rīga iekļūst \"Monopola\" jaunajā versijā",
+              "publisher": "LSM, 20 August 2008",
+              "supports": "After six weeks of online voting among 68 cities, Riga made the 22-city world edition; the game would come out in 37 languages, \"tai skaitā latviešu valodā\"."
+            },
+            {
+              "url": "https://www.baltictimes.com/news/articles/21136/",
+              "title": "Monopoly: now with Riga",
+              "publisher": "The Baltic Times, 20 August 2008",
+              "supports": "\"In an online voting poll of cities to be included in the game, Riga ranked second, with Montreal coming in first\"; Riga's vice-mayor thanked \"each Latvian resident for responsiveness\"; the edition went on sale for 37 lats, in Latvian among other languages."
+            },
+            {
+              "url": "https://lvportals.lv/dienaskartiba/353804-vid-muitas-amatpersonas-atklaj-vairak-neka-4000-viltotu-rotallietu-galda-spelu-un-konstruktoru-2023",
+              "title": "VID muitas amatpersonas atklāj vairāk nekā 4000 viltotu rotaļlietu, galda spēļu un konstruktoru",
+              "publisher": "LV portāls, 4 August 2023",
+              "supports": "Riga Freeport customs seized counterfeit \"galda spēļu \"UNO\", \"TWISTER\", \"MONOPOLY\" viltojumi\" among 4,232 fake items."
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "catan",
+          "name": "Catan",
+          "localName": "Katanas ieceļotāji",
+          "why": "Catan's Latvian translation launched Latvia's main board game publisher, and the yearly Latvian Catan championship, now past its sixteenth edition, draws more than 100 players and is the country's most popular board game championship.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.lsm.lv/raksts/dzive--stils/cilvekstasti/06.01.2024-sakas-ka-hobijs-latvijas-galda-spelu-entuziasti-gust-starptautiskus-panakumus.a536245/",
+              "title": "Sākās kā hobijs. Latvijas galda spēļu entuziasti gūst starptautiskus panākumus",
+              "publisher": "LSM (Jānis Bernāns), 6 January 2024",
+              "supports": "\"Latvijā ik gadu vietējā čempionātā startē vairāk nekā 100 dalībnieki\"; the Catan championship is the most popular, with \"vairāk nekā 120 dalībnieki\" for the second year running; a Latvian player finished 4th at the European Catan Championship."
+            },
+            {
+              "url": "https://www.lsm.lv/raksts/zinas/ekonomika/10.07.2026-ka-izcelties-starp-tukstosiem-brain-games-stasta-par-galda-spelu-sivo-konkurenci-un-eksportu.a654644/",
+              "title": "Kā izcelties starp tūkstošiem? «Brain Games» stāsta par galda spēļu sīvo konkurenci un eksportu",
+              "publisher": "LSM (Raivis Vilūns), 10 July 2026",
+              "supports": "Brain Games founder Egils Grasmanis played \"Katanas ieceļotāji\" with friends in 2003, which led him to found the company; it released the first Latvian translation the following year. The company now owns 14 stores across the Baltics."
+            },
+            {
+              "url": "https://brain-games.lv/en/blogs/viss/noskaidroti-2022-gada-latvijas-catan-un-carcassonne-cempioni",
+              "title": "The 2022 Latvian \"Catan\" and \"Carcassonne\" champions have been determined",
+              "publisher": "Brain Games (organizer), 30 August 2022",
+              "supports": "\"A total of 122 participants competed in the Latvian \"Catan\" championship\", the 16th Latvian championship, held at Rīga Plaza."
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "slug": "carcassonne",
+          "name": "Carcassonne",
+          "localName": "Carcassonne (Karkasona)",
+          "why": "Carcassonne has its own Latvian championship, LSM calls it popular, and Latvia's best World Carcassonne Championship result is a silver medal.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://www.lsm.lv/raksts/dzive--stils/cilvekstasti/06.01.2024-sakas-ka-hobijs-latvijas-galda-spelu-entuziasti-gust-starptautiskus-panakumus.a536245/",
+              "title": "Sākās kā hobijs. Latvijas galda spēļu entuziasti gūst starptautiskus panākumus",
+              "publisher": "LSM (Jānis Bernāns), 6 January 2024",
+              "supports": "\"Viens no variantiem ir populārā \"Carcassonne\" spēle\"; Aleksejs Pegušev's silver at the World Carcassonne Championship is Latvia's best result there; fans build Carcassonne collections at home."
+            },
+            {
+              "url": "https://brain-games.lv/en/blogs/viss/noskaidroti-2022-gada-latvijas-catan-un-carcassonne-cempioni",
+              "title": "The 2022 Latvian \"Catan\" and \"Carcassonne\" champions have been determined",
+              "publisher": "Brain Games (organizer), 30 August 2022",
+              "supports": "\"This year, 23 participants competed in it\" (the Latvian Carcassonne championship)."
             }
           ]
         }
@@ -17862,6 +18508,197 @@
       ]
     },
     {
+      "iso2": "TN",
+      "slug": "tunisia",
+      "name": "Tunisia",
+      "numericId": "788",
+      "focus": [
+        9.5,
+        34
+      ],
+      "zoom": 6,
+      "summary": "Tunisian game life centres on the neighbourhood café, where chkobba, rami, and belote fill the evenings, above all during Ramadan when cafés stay full after iftar. Chkobba, the Tunisian form of scopa brought by Italian migrants more than a century ago, is the card game most often called the country's favourite. Modern games are a newer arrival: Monopoly has had Tunisian editions since 1990, and RFI reports that more than fifty Tunisian-made board games have appeared in the last four years.",
+      "researchedOn": "2026-12-02",
+      "traditional": [
+        {
+          "rank": 1,
+          "slug": "scopa",
+          "name": "Chkobba (Tunisian scopa)",
+          "localName": "Chkobba (الشكبة)",
+          "why": "Chkobba is called Tunisia's most popular card game, is played in cafés and at family evenings across social backgrounds, and is named first or alongside rami in every Tunisian piece on café card play.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://pagat.com/national/tunisia.html",
+              "title": "Card games in Tunisia",
+              "publisher": "Pagat.com (John McLeod), last updated 2 April 2010",
+              "supports": "\"Chkobba is the most popular game in Tunisia.\" Played with a 40-card French-suited pack and similar to Scopa."
+            },
+            {
+              "url": "https://www.tuniscope.com/article/97193/consomation/marques/chkobba-211613",
+              "title": "Tunis City organise son premier tournoi de Chkobba",
+              "publisher": "Tuniscope (tournament held 13 June to 3 July 2016)",
+              "supports": "\"Introduit il y'a plus d'un siècle par les migrants italiens, la très populaire Chkobba est l'un des symboles de la diversité culturelle de la Tunisie\"; played \"dans les soirées familiales ou entre amis\" and \"Quelque soit le milieu social\"."
+            },
+            {
+              "url": "https://fr.allafrica.com/stories/202605290350.html",
+              "title": "Tunisie: Le boom des jeux de société réadaptés à la culture locale",
+              "publisher": "RFI (Lilia Blaise), via AllAfrica, 28 May 2026",
+              "supports": "\"D'habitude, on joue aux jeux ancestraux comme le rami, la belote, la chkobba...\""
+            },
+            {
+              "url": "https://www.leconomistemaghrebin.com/?p=69547",
+              "title": "Entre veillées familiales, prosternation devant Dieu et cacophonie ramadanesque des cafés…",
+              "publisher": "L'Economiste Maghrébin (Imen Zine), 6 July 2014",
+              "supports": "Young people fill neighbourhood cafés after iftar, and \"Les parties de belote, de rami et de «chkobba»\" fill their Ramadan evenings."
+            },
+            {
+              "url": "https://kapitalis.com/tunisie/2025/10/07/le-poker-entre-culture-mondiale-et-encadrement-local/",
+              "title": "Le poker, entre culture mondiale et encadrement local",
+              "publisher": "Kapitalis, 7 October 2025",
+              "supports": "Of poker: \"Il fait partie du quotidien, au même titre que la chkobba ou le rami.\""
+            },
+            {
+              "url": "https://wopc.co.uk/explore/game/chkobba",
+              "title": "Chkobba",
+              "publisher": "World of Playing Cards",
+              "supports": "\"Chkobba is a popular Tunisian capturing game related to the Italian game Scopa.\" Players use a 40-card pack."
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "rummy",
+          "name": "Rami (rummy)",
+          "localName": "Rami (الرامي)",
+          "why": "Rami is named beside chkobba as an everyday café game, and a Tuniscope report found Ariana cafés full of young players at Ramadan rami games.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.tuniscope.com/article/28334/harrer-el-wakt/jaw/t-soiree-010415",
+              "title": "En vidéo-Soirée ramadanesque à l'Ariana : Une partie de Rami",
+              "publisher": "Tuniscope (page dated 6 March 2018)",
+              "supports": "Cafés in Ariana were full on the second Ramadan evening, where many people, mostly young, \"se sont réunies autour de parties endiablées de Rami.\""
+            },
+            {
+              "url": "https://fr.allafrica.com/stories/202605290350.html",
+              "title": "Tunisie: Le boom des jeux de société réadaptés à la culture locale",
+              "publisher": "RFI (Lilia Blaise), via AllAfrica, 28 May 2026",
+              "supports": "\"D'habitude, on joue aux jeux ancestraux comme le rami, la belote, la chkobba...\""
+            },
+            {
+              "url": "https://www.leconomistemaghrebin.com/?p=69547",
+              "title": "Entre veillées familiales, prosternation devant Dieu et cacophonie ramadanesque des cafés…",
+              "publisher": "L'Economiste Maghrébin (Imen Zine), 6 July 2014",
+              "supports": "\"Les parties de belote, de rami et de «chkobba»\" fill young people's Ramadan evenings in neighbourhood cafés."
+            },
+            {
+              "url": "https://kapitalis.com/tunisie/2025/10/07/le-poker-entre-culture-mondiale-et-encadrement-local/",
+              "title": "Le poker, entre culture mondiale et encadrement local",
+              "publisher": "Kapitalis, 7 October 2025",
+              "supports": "\"Il fait partie du quotidien, au même titre que la chkobba ou le rami.\""
+            },
+            {
+              "url": "https://pagat.com/national/tunisia.html",
+              "title": "Card games in Tunisia",
+              "publisher": "Pagat.com (John McLeod), last updated 2 April 2010",
+              "supports": "From a visitor's notes on a 2000 trip: \"In cafes generally the main preocupation was dominoes (played very quickly), and to a minor extent Rummy.\" (sic)"
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "slug": "belote",
+          "name": "Belote",
+          "localName": "Belote (بيلوت)",
+          "why": "Belote is named with rami and chkobba as one of the card games Tunisians traditionally play in cafés, especially on Ramadan nights.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://fr.allafrica.com/stories/202605290350.html",
+              "title": "Tunisie: Le boom des jeux de société réadaptés à la culture locale",
+              "publisher": "RFI (Lilia Blaise), via AllAfrica, 28 May 2026",
+              "supports": "\"D'habitude, on joue aux jeux ancestraux comme le rami, la belote, la chkobba...\""
+            },
+            {
+              "url": "https://www.leconomistemaghrebin.com/?p=69547",
+              "title": "Entre veillées familiales, prosternation devant Dieu et cacophonie ramadanesque des cafés…",
+              "publisher": "L'Economiste Maghrébin (Imen Zine), 6 July 2014",
+              "supports": "\"Les parties de belote, de rami et de «chkobba»\" fill young people's Ramadan evenings in neighbourhood cafés."
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "slug": "chess",
+          "name": "Chess",
+          "localName": "Échecs (الشطرنج)",
+          "why": "Tunisia has a long-standing chess federation and a national team league with several divisions, and it had two grandmasters in the 1970s.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://www.webdo.tn/fr/actualite/chroniques/avec-yves-marek-une-petite-histoire-des-echecs-en-tunisie/188026/",
+              "title": "Avec Yves Marek, une petite histoire des échecs en Tunisie",
+              "publisher": "Webdo (Hatem Bourial), 11 November 2018",
+              "supports": "\"Dans les années soixante-dix, la Tunisie était au niveau de la France\"; Tunisia had two international grandmasters (Belkadhi and Bouaziz); but \"le surplace de cette discipline en Tunisie a laissé le champ libre à des pays comme le Maroc\"."
+            },
+            {
+              "url": "https://chess-results.com/test/tnr1150311.aspx?lan=1",
+              "title": "Championnat d'échecs par équipes de Tunisie 2025 National A",
+              "publisher": "Chess-Results (last updated 5 May 2025)",
+              "supports": "Twelve club teams in the top division of the 2025 Tunisian team championship, including clubs from Sfax, Gabes, and Bizerte."
+            },
+            {
+              "url": "https://www.tunisienumerique.com/le-club-dechecs-de-djerba-ecrit-lhistoire-et-accede-a-la-nationale-b-photos/",
+              "title": "Le club d'échecs de Djerba écrit l'histoire et accède à la Nationale B",
+              "publisher": "Tunisie Numérique, 4 May 2026",
+              "supports": "Djerba took silver in the \"championnat de Tunisie par équipes d'échecs, division d'honneur, pour l'année 2026\", behind AS d'échecs d'El Fahs, and moves up to Nationale B."
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "slug": "dominoes",
+          "name": "Dominoes",
+          "localName": "Domino (الدومينو)",
+          "why": "A visitor's notes on Pagat found dominoes the main game in Tunisian cafés, and a 2026 La Presse feature lists dominoes among the games of a Tunisian childhood.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://pagat.com/national/tunisia.html",
+              "title": "Card games in Tunisia",
+              "publisher": "Pagat.com (John McLeod), last updated 2 April 2010",
+              "supports": "Dudley Ollis, on a 2000 trip: \"In cafes generally the main preocupation was dominoes (played very quickly), and to a minor extent Rummy.\" (sic)"
+            },
+            {
+              "url": "https://fr.allafrica.com/stories/202603190108.html",
+              "title": "Tunisie: Kairouan - Jeux d'hier et d'aujourd'hui, que de changements !",
+              "publisher": "La Presse (Fatma Zaghouani), via AllAfrica, 18 March 2026",
+              "supports": "A Kairouan resident's memories of childhood games include \"le jeu de cartes, de dominos et de dès\"."
+            }
+          ]
+        }
+      ],
+      "modern": [
+        {
+          "rank": 1,
+          "slug": "scrabble",
+          "name": "Scrabble",
+          "localName": "Scrabble",
+          "why": "Tunisia has a small Scrabble association with a long-running national championship, and it hosted the 54th World Francophone Scrabble Championship in July 2026.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://www.tunisienumerique.com/tunis-capitale-du-scrabble-francophone-hafedh-atallah-devoile-les-details-de-levenement-mondial-et-lexcellence-des-joueurs-tunisiens-video/",
+              "title": "Tunis, capitale du Scrabble francophone : Hafedh Atallah dévoile les détails de l'événement mondial et l'excellence des joueurs tunisiens",
+              "publisher": "Tunisie Numérique, 20 April 2026",
+              "supports": "The Association tunisienne de Scrabble has \"environ 50 membres actifs dans l'association\", mainly in Tunis and Sfax; Zouhaier Aloulou has been \"champion de Tunisie depuis 2007\"; the world championship runs \"Du 18 au 26 juillet 2026\" in Gammarth."
+            }
+          ]
+        }
+      ]
+    },
+    {
       "iso2": "TR",
       "slug": "turkey",
       "name": "Turkey",
@@ -18171,6 +19008,147 @@
               "title": "Büyüklere oyunlar",
               "publisher": "Hürriyet (21 November 1999)",
               "supports": "In a piece on the Turkish box game market: Scrabble \"Kutu oyunları arasında farklı bir ünü var\" and \"O kadar popüler ki turnuvaları bile düzenleniyor\" (the tournament line is general, not specific to Turkey)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "iso2": "TT",
+      "slug": "trinidad-and-tobago",
+      "name": "Trinidad and Tobago",
+      "numericId": "780",
+      "focus": [
+        -61.3,
+        10.6
+      ],
+      "zoom": 12,
+      "summary": "All Fours, an old English trick-taking game played in partnerships, is the national card game of Trinidad and Tobago, a fixture of rum shops and the subject of leagues and team tournaments with big cash prizes. Chess and draughts both have national associations that coach children in schools and run national championships, and dominoes turns up at community tournaments. Scrabble has the strongest modern scene, with a national association, a long-running secondary schools championship and a Caribbean team title.",
+      "researchedOn": "2026-12-02",
+      "traditional": [
+        {
+          "rank": 1,
+          "slug": "all-fours",
+          "name": "All Fours",
+          "localName": "All Fours, all-fours",
+          "why": "All Fours is the national card game of Trinidad and Tobago, with a card games association whose Gold Cup expected over 2,000 participants and with company, community and rum-shop competitions across the country.",
+          "confidence": "high",
+          "evidence": [
+            {
+              "url": "https://www.pagat.com/national/trinidad.html",
+              "title": "Card games in Trinidad",
+              "publisher": "Pagat.com (John McLeod), last updated 21 April 2017",
+              "supports": "\"The national game of Trinidad is All Fours, which is a version of an old English game of that name.\""
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/All_fours_(card_game)",
+              "title": "All fours (card game)",
+              "publisher": "Wikipedia (citing Pagat)",
+              "supports": "\"All fours is the national card game of Trinidad and Tobago, where it is typically played as a four-player partnership game\"; \"Nowadays the original game is especially popular in Trinidad and Tobago\"."
+            },
+            {
+              "url": "https://www.guardian.co.tt/article-6.2.348507.3f0d0527fa",
+              "title": "$.1M for All-Fours Gold Cup tourney",
+              "publisher": "Trinidad Guardian, 12 January 2017",
+              "supports": "The Trinidad and Tobago Card Games Association's \"sixth annual International Gold Cup tournament\", a four-table team event first held in 2012, expected \"over 2000 participants\"; first prize $100,000 and \"The total prize purse is in excess of $200,000.\""
+            },
+            {
+              "url": "https://www.guardian.co.tt/article-6.2.355363.d1b053940e",
+              "title": "Stag Guns crowned first MRC all-fours champions",
+              "publisher": "Trinidad Guardian, 23 June 2016",
+              "supports": "\"Some 20 teams took part in the competition\" at the bpTT Mayaro Resource Centre; the organiser said \"We had an extremely high turn-out of teams, some coming from outside of Mayaro.\""
+            },
+            {
+              "url": "https://www.caribjournal.com/2015/04/04/rum-journal-in-trinidad-and-tobago-the-art-of-the-rum-shop/",
+              "title": "Rum Journal: In Trinidad and Tobago, the Art of the Rum Shop",
+              "publisher": "Caribbean Journal (Jamie Gangoo), 4 April 2015",
+              "supports": "Rum shops \"can be known for their pounding music, karaoke, All Fours competitions and Friday-night squabbles.\""
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "chess",
+          "name": "Chess",
+          "localName": "Chess",
+          "why": "Trinidad and Tobago has 1,326 players in the FIDE database, and the Trinidad and Tobago Chess Association runs national youth championships that drew 105 players in 2023.",
+          "confidence": "high",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/FIDE_Federations",
+              "title": "FIDE Federations",
+              "publisher": "Wikipedia (data as of January 2024)",
+              "supports": "Trinidad and Tobago row: national federation \"Trinidad and Tobago Chess Association\", #GM 0, #FIDE 1,326."
+            },
+            {
+              "url": "https://www.guardian.co.tt/sports/zara-la-fleur-soars-in-national-chess-championships-6.2.1936012.8c48576b35",
+              "title": "Zara La Fleur soars in National Chess Championships",
+              "publisher": "Trinidad Guardian (Sport Desk), 27 February 2024",
+              "supports": "\"Some 60 players across the country competed in seven age divisions\" in the junior championships; the National Youth Championships (U-8 to U-18) in December 2023 drew 105 players; TTCA president Sonja Johnson: \"Chess continues to thrive in T&T.\""
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "slug": "international-draughts",
+          "name": "Draughts (international draughts)",
+          "localName": "Draughts, checkers",
+          "why": "The Trinidad and Tobago Draughts and Checkers Association, founded in 1992, has a dozen or more clubs, coaches thousands of primary schoolchildren, and runs a national championship on the 100-square board.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://teamtto.org/latest-news/1896-blink-sponsor-primary-school-draughts",
+              "title": "Blink sponsor primary school draughts",
+              "publisher": "Trinidad and Tobago Olympic Committee, 5 October 2011",
+              "supports": "The TTDCA \"was instituted in 1992\" and has \"over 12 affiliated clubs\"; through its School Coaching Programme \"Thousands of primary schoolchildren are being taught the rudiments of the game.\""
+            },
+            {
+              "url": "https://results.fmjd.org/tournaments/2025/f_623",
+              "title": "National Championship of T&T 2025",
+              "publisher": "FMJD results database",
+              "supports": "Run by the TTDCA, 8 to 30 March 2025: \"Classic, 100, Standard FMJD Swiss\", 9 rounds."
+            },
+            {
+              "url": "https://damforum.nl/viewtopic.php?p=107307",
+              "title": "Trinidad and Tobago",
+              "publisher": "Damforum.nl (forum thread quoting Trinidad press, 2010 to 2014)",
+              "supports": "Quotes Usportt, 6 July 2012: \"A total of 68 schools have entered the island-wide Primary Schools Draughts Competition\"; quotes Newsday, 21 January 2014: \"Eleven out of the 13 registered clubs voted at Saturday's election.\""
+            },
+            {
+              "url": "https://kaieteurnewsonline.com/2025/09/26/local-contingent-to-participate-in-tt-international-draughts-open-championship/",
+              "title": "Local contingent to participate in T&T International Draughts Open Championship",
+              "publisher": "Kaieteur News (Guyana), 26 September 2025",
+              "supports": "The International Draughts Open in Couva, 26 September to 6 October 2025, would \"attract players from over 22 countries\"."
+            }
+          ]
+        }
+      ],
+      "modern": [
+        {
+          "rank": 1,
+          "slug": "scrabble",
+          "name": "Scrabble",
+          "localName": "Scrabble",
+          "why": "Scrabble has a national association, a national secondary schools championship that was in its 26th year in 2012, and a national team that retained the Caribbean team title that year.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.guardian.co.tt/article-6.2.432344.2dc5714e25",
+              "title": "Girls dominate bpTT scrabble",
+              "publisher": "Trinidad Guardian, 8 October 2012",
+              "supports": "\"Now in its 26th year, the championships are organised by the Trinidad and Tobago Scrabble Association (TTSA)\" with the Rotary Club of Arima; \"The championships are divided into five zones\", each sending ten seniors and ten juniors to the finals."
+            },
+            {
+              "url": "https://stabroeknews.com/2012/08/26/sports/trinidad-retains-caribbean-championship",
+              "title": "Trinidad retains Caribbean Championship",
+              "publisher": "Stabroek News (Iva Wharton), 26 August 2012",
+              "supports": "\"Trinidad and Tobago yesterday retained the team Caribbean Scrabble Championship\", finishing with 43 points to Guyana's 34 and Barbados's 31."
+            },
+            {
+              "url": "https://www.guardian.co.tt/sports/top-guns-line-up-for-mindsportstt-games-6.2.980845.e6e111a32a",
+              "title": "Top Guns line up for MindsportsTT Games",
+              "publisher": "Trinidad Guardian (Sports Desk), 7 November 2019",
+              "supports": "Scrabble is one of the \"10 Mindsports games\" in the MindsportsTT event aimed at schools and the public."
             }
           ]
         }
@@ -20094,6 +21072,12 @@
       "href": "/articles/how-to-play-alias/",
       "linkLabel": "How to play Alias"
     },
+    "all-fours": {
+      "slug": "all-fours",
+      "name": "All Fours",
+      "href": "/articles/how-to-play-all-fours/",
+      "linkLabel": "How to play All Fours"
+    },
     "amerikaner": {
       "slug": "amerikaner",
       "name": "Amerikaner",
@@ -20114,7 +21098,7 @@
     },
     "backgammon": {
       "slug": "backgammon",
-      "name": "Backgammon",
+      "name": "Nardi",
       "href": "/articles/how-to-play-backgammon/",
       "linkLabel": "How to play backgammon"
     },
@@ -20162,7 +21146,7 @@
     },
     "belote": {
       "slug": "belote",
-      "name": "Belot",
+      "name": "Blot",
       "href": "/articles/how-to-play-belote/",
       "linkLabel": "How to play Belote"
     },
@@ -20282,7 +21266,7 @@
     },
     "checkers": {
       "slug": "checkers",
-      "name": "Checkers",
+      "name": "Draughts",
       "href": "/articles/how-to-play-checkers/",
       "linkLabel": "How to play checkers"
     },
@@ -20622,6 +21606,12 @@
       "href": "/articles/how-to-play-jenga/",
       "linkLabel": "How to play Jenga"
     },
+    "joker": {
+      "slug": "joker",
+      "name": "Joker",
+      "href": "/articles/how-to-play-joker/",
+      "linkLabel": "How to play Joker"
+    },
     "kadi": {
       "slug": "kadi",
       "name": "Kadi",
@@ -20795,6 +21785,12 @@
       "name": "Musta-Maija",
       "href": "/articles/how-to-play-musta-maija/",
       "linkLabel": "How to play Musta-Maija"
+    },
+    "novuss": {
+      "slug": "novuss",
+      "name": "Novuss",
+      "href": "/articles/how-to-play-novuss/",
+      "linkLabel": "How to play Novuss"
     },
     "okey": {
       "slug": "okey",
@@ -21323,6 +22319,12 @@
       "name": "Yunnori",
       "href": "/articles/how-to-play-yunnori/",
       "linkLabel": "How to play Yunnori"
+    },
+    "zole": {
+      "slug": "zole",
+      "name": "Zole",
+      "href": "/articles/how-to-play-zole/",
+      "linkLabel": "How to play Zole"
     }
   }
 }

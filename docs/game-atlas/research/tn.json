@@ -1,0 +1,197 @@
+{
+  "iso2": "TN",
+  "country": "Tunisia",
+  "researchedOn": "2026-12-02",
+  "summary": "Tunisian game life centres on the neighbourhood café, where chkobba, rami, and belote fill the evenings, above all during Ramadan when cafés stay full after iftar. Chkobba, the Tunisian form of scopa brought by Italian migrants more than a century ago, is the card game most often called the country's favourite. Modern games are a newer arrival: Monopoly has had Tunisian editions since 1990, and RFI reports that more than fifty Tunisian-made board games have appeared in the last four years.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Chkobba (Tunisian scopa)",
+      "localName": "Chkobba (الشكبة)",
+      "slug": "scopa",
+      "kind": "card",
+      "why": "Chkobba is called Tunisia's most popular card game, is played in cafés and at family evenings across social backgrounds, and is named first or alongside rami in every Tunisian piece on café card play.",
+      "evidence": [
+        {
+          "url": "https://pagat.com/national/tunisia.html",
+          "title": "Card games in Tunisia",
+          "publisher": "Pagat.com (John McLeod), last updated 2 April 2010",
+          "supports": "\"Chkobba is the most popular game in Tunisia.\" Played with a 40-card French-suited pack and similar to Scopa."
+        },
+        {
+          "url": "https://www.tuniscope.com/article/97193/consomation/marques/chkobba-211613",
+          "title": "Tunis City organise son premier tournoi de Chkobba",
+          "publisher": "Tuniscope (tournament held 13 June to 3 July 2016)",
+          "supports": "\"Introduit il y'a plus d'un siècle par les migrants italiens, la très populaire Chkobba est l'un des symboles de la diversité culturelle de la Tunisie\"; played \"dans les soirées familiales ou entre amis\" and \"Quelque soit le milieu social\"."
+        },
+        {
+          "url": "https://fr.allafrica.com/stories/202605290350.html",
+          "title": "Tunisie: Le boom des jeux de société réadaptés à la culture locale",
+          "publisher": "RFI (Lilia Blaise), via AllAfrica, 28 May 2026",
+          "supports": "\"D'habitude, on joue aux jeux ancestraux comme le rami, la belote, la chkobba...\""
+        },
+        {
+          "url": "https://www.leconomistemaghrebin.com/?p=69547",
+          "title": "Entre veillées familiales, prosternation devant Dieu et cacophonie ramadanesque des cafés…",
+          "publisher": "L'Economiste Maghrébin (Imen Zine), 6 July 2014",
+          "supports": "Young people fill neighbourhood cafés after iftar, and \"Les parties de belote, de rami et de «chkobba»\" fill their Ramadan evenings."
+        },
+        {
+          "url": "https://kapitalis.com/tunisie/2025/10/07/le-poker-entre-culture-mondiale-et-encadrement-local/",
+          "title": "Le poker, entre culture mondiale et encadrement local",
+          "publisher": "Kapitalis, 7 October 2025",
+          "supports": "Of poker: \"Il fait partie du quotidien, au même titre que la chkobba ou le rami.\""
+        },
+        {
+          "url": "https://wopc.co.uk/explore/game/chkobba",
+          "title": "Chkobba",
+          "publisher": "World of Playing Cards",
+          "supports": "\"Chkobba is a popular Tunisian capturing game related to the Italian game Scopa.\" Players use a 40-card pack."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Slug decision: chkobba shares the scopa slug. It is the same 40-card fishing game (capture by matching or summing, with a bonus for sweeping the table; chkobba means sweep, as scopa does), brought to Tunisia by Italian migrants per Tuniscope, and Pagat and WOPC describe it as similar or related to Scopa. Local differences (a French-suited pack and local scoring) are variant level, like scopone in Italy, so the local name merges into one pick. Not merged with basra, which is a different capture game with its own slug. No survey measures how many Tunisians play; the Pagat line is old (2010)."
+    },
+    {
+      "rank": 2,
+      "name": "Rami (rummy)",
+      "localName": "Rami (الرامي)",
+      "slug": "rummy",
+      "kind": "card",
+      "why": "Rami is named beside chkobba as an everyday café game, and a Tuniscope report found Ariana cafés full of young players at Ramadan rami games.",
+      "evidence": [
+        {
+          "url": "https://www.tuniscope.com/article/28334/harrer-el-wakt/jaw/t-soiree-010415",
+          "title": "En vidéo-Soirée ramadanesque à l'Ariana : Une partie de Rami",
+          "publisher": "Tuniscope (page dated 6 March 2018)",
+          "supports": "Cafés in Ariana were full on the second Ramadan evening, where many people, mostly young, \"se sont réunies autour de parties endiablées de Rami.\""
+        },
+        {
+          "url": "https://fr.allafrica.com/stories/202605290350.html",
+          "title": "Tunisie: Le boom des jeux de société réadaptés à la culture locale",
+          "publisher": "RFI (Lilia Blaise), via AllAfrica, 28 May 2026",
+          "supports": "\"D'habitude, on joue aux jeux ancestraux comme le rami, la belote, la chkobba...\""
+        },
+        {
+          "url": "https://www.leconomistemaghrebin.com/?p=69547",
+          "title": "Entre veillées familiales, prosternation devant Dieu et cacophonie ramadanesque des cafés…",
+          "publisher": "L'Economiste Maghrébin (Imen Zine), 6 July 2014",
+          "supports": "\"Les parties de belote, de rami et de «chkobba»\" fill young people's Ramadan evenings in neighbourhood cafés."
+        },
+        {
+          "url": "https://kapitalis.com/tunisie/2025/10/07/le-poker-entre-culture-mondiale-et-encadrement-local/",
+          "title": "Le poker, entre culture mondiale et encadrement local",
+          "publisher": "Kapitalis, 7 October 2025",
+          "supports": "\"Il fait partie du quotidien, au même titre que la chkobba ou le rami.\""
+        },
+        {
+          "url": "https://pagat.com/national/tunisia.html",
+          "title": "Card games in Tunisia",
+          "publisher": "Pagat.com (John McLeod), last updated 2 April 2010",
+          "supports": "From a visitor's notes on a 2000 trip: \"In cafes generally the main preocupation was dominoes (played very quickly), and to a minor extent Rummy.\" (sic)"
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Shared rummy slug. Pagat's 2000 observation ranks rummy behind dominoes in cafés, but the newer Tunisian press (2014 to 2026) names rami far more often, so it ranks second here. No count of players found."
+    },
+    {
+      "rank": 3,
+      "name": "Belote",
+      "localName": "Belote (بيلوت)",
+      "slug": "belote",
+      "kind": "card",
+      "why": "Belote is named with rami and chkobba as one of the card games Tunisians traditionally play in cafés, especially on Ramadan nights.",
+      "evidence": [
+        {
+          "url": "https://fr.allafrica.com/stories/202605290350.html",
+          "title": "Tunisie: Le boom des jeux de société réadaptés à la culture locale",
+          "publisher": "RFI (Lilia Blaise), via AllAfrica, 28 May 2026",
+          "supports": "\"D'habitude, on joue aux jeux ancestraux comme le rami, la belote, la chkobba...\""
+        },
+        {
+          "url": "https://www.leconomistemaghrebin.com/?p=69547",
+          "title": "Entre veillées familiales, prosternation devant Dieu et cacophonie ramadanesque des cafés…",
+          "publisher": "L'Economiste Maghrébin (Imen Zine), 6 July 2014",
+          "supports": "\"Les parties de belote, de rami et de «chkobba»\" fill young people's Ramadan evenings in neighbourhood cafés."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Two Tunisian press sources name it, but only in lists; no tournament, league, or description of Tunisian belote was found (a search for Tunisian belote tournaments returned only French events)."
+    },
+    {
+      "rank": 4,
+      "name": "Chess",
+      "localName": "Échecs (الشطرنج)",
+      "slug": "chess",
+      "kind": "board",
+      "why": "Tunisia has a long-standing chess federation and a national team league with several divisions, and it had two grandmasters in the 1970s.",
+      "evidence": [
+        {
+          "url": "https://www.webdo.tn/fr/actualite/chroniques/avec-yves-marek-une-petite-histoire-des-echecs-en-tunisie/188026/",
+          "title": "Avec Yves Marek, une petite histoire des échecs en Tunisie",
+          "publisher": "Webdo (Hatem Bourial), 11 November 2018",
+          "supports": "\"Dans les années soixante-dix, la Tunisie était au niveau de la France\"; Tunisia had two international grandmasters (Belkadhi and Bouaziz); but \"le surplace de cette discipline en Tunisie a laissé le champ libre à des pays comme le Maroc\"."
+        },
+        {
+          "url": "https://chess-results.com/test/tnr1150311.aspx?lan=1",
+          "title": "Championnat d'échecs par équipes de Tunisie 2025 National A",
+          "publisher": "Chess-Results (last updated 5 May 2025)",
+          "supports": "Twelve club teams in the top division of the 2025 Tunisian team championship, including clubs from Sfax, Gabes, and Bizerte."
+        },
+        {
+          "url": "https://www.tunisienumerique.com/le-club-dechecs-de-djerba-ecrit-lhistoire-et-accede-a-la-nationale-b-photos/",
+          "title": "Le club d'échecs de Djerba écrit l'histoire et accède à la Nationale B",
+          "publisher": "Tunisie Numérique, 4 May 2026",
+          "supports": "Djerba took silver in the \"championnat de Tunisie par équipes d'échecs, division d'honneur, pour l'année 2026\", behind AS d'échecs d'El Fahs, and moves up to Nationale B."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Shows organized play with at least three divisions (National A, National B, division d'honneur), but no membership or player count was found, and a 2018 chronicle describes the game as stagnant in Tunisia. Ranked below the café card games for that reason."
+    },
+    {
+      "rank": 5,
+      "name": "Dominoes",
+      "localName": "Domino (الدومينو)",
+      "slug": "dominoes",
+      "kind": "tile",
+      "why": "A visitor's notes on Pagat found dominoes the main game in Tunisian cafés, and a 2026 La Presse feature lists dominoes among the games of a Tunisian childhood.",
+      "evidence": [
+        {
+          "url": "https://pagat.com/national/tunisia.html",
+          "title": "Card games in Tunisia",
+          "publisher": "Pagat.com (John McLeod), last updated 2 April 2010",
+          "supports": "Dudley Ollis, on a 2000 trip: \"In cafes generally the main preocupation was dominoes (played very quickly), and to a minor extent Rummy.\" (sic)"
+        },
+        {
+          "url": "https://fr.allafrica.com/stories/202603190108.html",
+          "title": "Tunisie: Kairouan - Jeux d'hier et d'aujourd'hui, que de changements !",
+          "publisher": "La Presse (Fatma Zaghouani), via AllAfrica, 18 March 2026",
+          "supports": "A Kairouan resident's memories of childhood games include \"le jeu de cartes, de dominos et de dès\"."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Thin: one 26-year-old visitor's observation and one childhood memory. Recent Tunisian press on café play names card games, not dominoes, so dominoes may have faded."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "Scrabble",
+      "localName": "Scrabble",
+      "slug": "scrabble",
+      "kind": "board",
+      "why": "Tunisia has a small Scrabble association with a long-running national championship, and it hosted the 54th World Francophone Scrabble Championship in July 2026.",
+      "evidence": [
+        {
+          "url": "https://www.tunisienumerique.com/tunis-capitale-du-scrabble-francophone-hafedh-atallah-devoile-les-details-de-levenement-mondial-et-lexcellence-des-joueurs-tunisiens-video/",
+          "title": "Tunis, capitale du Scrabble francophone : Hafedh Atallah dévoile les détails de l'événement mondial et l'excellence des joueurs tunisiens",
+          "publisher": "Tunisie Numérique, 20 April 2026",
+          "supports": "The Association tunisienne de Scrabble has \"environ 50 membres actifs dans l'association\", mainly in Tunis and Sfax; Zouhaier Aloulou has been \"champion de Tunisie depuis 2007\"; the world championship runs \"Du 18 au 26 juillet 2026\" in Gammarth."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Organized play is real but tiny (about 50 active members), and hosting a world event shows the association's reach abroad more than play at home. Kept as an honest second modern pick rather than padding with weaker titles."
+    }
+  ],
+  "openQuestions": "No Tunisian survey of game play was found, so the order of chkobba, rami, and belote is judgment from press coverage. The modern list has two games because nothing else could be defended: UNO is named only in the same RFI sentence as Monopoly, and a Tunisian retailer page could not be opened, so it is dropped. Draughts (dames) has only one Webdo photo chronicle of regular players on rue Lagha in the Hafsia, Tunis (30 April 2026), a single venue, so it is not listed. Backgammon is called chich-bich in Tunisia per a retailer product page, but no Tunisian source describes it as widely played. Pagat records Quarante de Roi as played only by the older generation in one southern village, and a 2017 Webdo chronicle names old café card games \"rebbi\" and \"trissiti\" (possibly tressette); neither was pursued. The Kapitalis poker article reads like promotional copy and poker is not listed. No membership figure for the Fédération tunisienne des échecs was found. Board game cafés exist in Tunis (search listings for Café Journal in La Marsa and a 2023 board game party), but no source names the games they play. The RFI piece reports more than fifty Tunisian-made games in four years (\"plus d'une cinquantaine ont été créés ces quatre dernières années\"), none with evidence of wide play yet. The La Presse website refused connections, so its articles were read only through AllAfrica. Monopoly was dropped on review: it rested on one general article and a collector's catalogue of editions."
+}

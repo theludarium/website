@@ -1,0 +1,257 @@
+{
+  "iso2": "LV",
+  "country": "Latvia",
+  "researchedOn": "2026-12-02",
+  "summary": "Latvia's own card game is zole, or zolīte, a three-player trick-taking game that its federation calls the national mind game and that is on the country's intangible cultural heritage list, with an estimated 200,000 people playing online. Chess runs deep in the home of Mikhail Tal, and two more homegrown traditions stand beside it: novuss, a cue-and-disc board game also on the heritage list, and a strong draughts scene. On the modern side, Monopoly is the classic everyone knows, while the Riga publisher Brain Games, founded around a Latvian translation of Catan, has built yearly Catan and Carcassonne championships.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Zole",
+      "localName": "Zole, zolīte",
+      "slug": "zole",
+      "kind": "card",
+      "why": "Zolīte is called Latvia's national card game, was the first game added to the national intangible cultural heritage list, and has an estimated 200,000 online players plus a federation that runs rated tournaments and a national championship.",
+      "evidence": [
+        {
+          "url": "https://www.lsm.lv/raksts/dzive--stils/valasprieki/latvijas-zolites-spelmanu-ista-misija--izglabt-prata-speli-nakamajam-paaudzem.a437865/",
+          "title": "Latvijas zolītes spēlmaņu īstā misija: izglābt prāta spēli nākamajām paaudzēm",
+          "publisher": "LSM (Laura Laķe), 9 January 2022",
+          "supports": "\"Pašreizējās LZF aplēses liecina, ka internetā zolīti spēlē aptuveni 200 000 cilvēku.\" Players at official in-person tournaments number \"aptuveni četri simti\". Zolīte is \"pirmā spēle, kas nesen ir iekļauta Latvijas Nemateriālā kultūras mantojuma sarakstā\"; federation president Māris Vējš says it \"kļuva tieši par latviešu nacionālo prāta spēli\"."
+        },
+        {
+          "url": "https://nra.lv/latvija/362322-latviesi-cer-panakt-zolites-ieklausanu-olimpiskajas-speles.htm",
+          "title": "Latvieši cer panākt zolītes iekļaušanu Olimpiskajās spēlēs",
+          "publisher": "nra.lv, 1 November 2021",
+          "supports": "The Latvian Zolīte Federation estimates \"ap 200 tūkstošiem cilvēku\" play online; \"Klātienes turnīros gada laikā piedalās ap 400 cilvēkiem\"; \"īpaši lielu popularitāti zolīte ieguvusi studentu vidū\"; \"Nupat spēle iekļauta Nacionālajā nemateriālā kultūras mantojuma sarakstā.\""
+        },
+        {
+          "url": "https://www.pagat.com/national/latvia.html",
+          "title": "Card games in Latvia",
+          "publisher": "Pagat.com (John McLeod), last updated 24 December 2019",
+          "supports": "\"The national card game is Zole, also known as Zolite, a three-player game of the Schafkopf group played with 26 cards.\""
+        },
+        {
+          "url": "https://latviansonline.com/?p=3364",
+          "title": "How to play zolīte",
+          "publisher": "Latvians Online (Andris Straumanis), 15 May 1999",
+          "supports": "Says zole, or zolīte in its diminutive form, is \"by some accounts the national game of Latvia\", and \"Zolīte certainly is a favorite pastime among young and old.\""
+        },
+        {
+          "url": "https://www.zolei.lv/",
+          "title": "Zolei.lv",
+          "publisher": "Latvian zolīte federation site",
+          "supports": "Lists monthly tournaments, two player ratings (ELITES and Klasika), masters and grandmasters, and championship stages capped at the top 80, 60 and 40 rated players."
+        }
+      ],
+      "confidence": "high",
+      "notes": "The 200,000 figure is the federation's own estimate of online players, not a survey; the in-person tournament scene is about 400 people a year. Ranked first because it is the game most tied to Latvian identity and the only one with a player estimate in the hundreds of thousands. Search results also turned up many municipal zolīte leagues (Ropaži, Valmiera, Sigulda, Koknese) and a student championship, which back up how widely it is organized. New slug zole, the name Pagat and English Wikipedia use; zolīte is the diminutive."
+    },
+    {
+      "rank": 2,
+      "name": "Chess",
+      "localName": "Šahs",
+      "slug": "chess",
+      "kind": "board",
+      "why": "Latvia is the home of world champion Mikhail Tal, has 4,537 players in the FIDE database and 10 grandmasters, and its federation runs a national school chess olympiad.",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/FIDE_Federations",
+          "title": "FIDE Federations",
+          "publisher": "Wikipedia (data as of January 2024)",
+          "supports": "Latvia row: national federation \"Latvian Chess Federation\", #GM 10, #FIDE 4,537 (players registered in the FIDE database)."
+        },
+        {
+          "url": "https://www.lsm.lv/raksts/zinas/latvija/pirmo-reizi-latvija-notiek-skolu-saha-olimpiade.a273641/",
+          "title": "Pirmo reizi Latvijā notiek skolu šaha olimpiāde",
+          "publisher": "LSM, 4 April 2018",
+          "supports": "The first Latvian School Chess Olympiad, run with the Latvian Chess Federation, aimed to learn \"cik Latvijas skolās bērni māk spēlēt šahu, cik skolās ir šaha pulciņš vai šaha stunda\"; \"Kopumā plānots, ka Latvijas Skolu šaha olimpiādes finālā tiksies ap 300 bērnu.\" A federation board member said \"atsaucība ir negaidīti liela!\""
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Mikhail_Tal",
+          "title": "Mikhail Tal",
+          "publisher": "Wikipedia",
+          "supports": "Mikhail Tal (1936 to 1992) \"was a Soviet Latvian chess grandmaster and the eighth World Chess Champion\"; born in Riga, known as \"The Magician from Riga\"; world champion 1960 to 1961."
+        }
+      ],
+      "confidence": "high",
+      "notes": "Federation data shows a large organized base for a country of under two million people, but there is no survey of casual play, so it is ranked below zolīte."
+    },
+    {
+      "rank": 3,
+      "name": "Novuss",
+      "localName": "Novuss",
+      "slug": "novuss",
+      "kind": "dexterity",
+      "why": "Novuss, a Latvian cue-and-disc game played on a square pocketed board, is called the national game, is on Latvia's intangible cultural heritage list, and had more than 55,000 organized players in the 1980s, though it has declined since.",
+      "evidence": [
+        {
+          "url": "https://nematerialakultura.lv/en/?p=6747",
+          "title": "The Latvian traditional game Novuss (2025)",
+          "publisher": "Latvian National Register of Intangible Cultural Heritage (nematerialakultura.lv)",
+          "supports": "\"Similar to billiards, novuss is an original Latvian board game played on a wooden table with a cue and disc-shaped balls.\" \"By the 1980s, more than 55,000 people were participating in novuss\"; \"In 1993, novuss was one of the three most popular sports in Latvia.\" \"Novuss is played in both the country and the diaspora.\""
+        },
+        {
+          "url": "https://www.novuss-sport.org/?p=368",
+          "title": "Novuss: What is it?",
+          "publisher": "Novuss federation site (novuss-sport.org)",
+          "supports": "\"On 6 December 1963 the Novuss Federation of the Republic of Latvia was established.\" Mid-1980s: \"more than 55 000 Novuss players were engaged in Novuss sports!\" Since then \"the number of the active Novuss players participating in the Republic competitions has significantly decreased.\" \"The first Latvian Championship took place in Riga in 1932.\""
+        },
+        {
+          "url": "https://inyourpocket.com/latvias-national-game_77296f",
+          "title": "Latvia's national game",
+          "publisher": "In Your Pocket Riga (undated)",
+          "supports": "\"Latvia's national game novuss looks like a mix of billiards and shuffleboard\"; \"it's become quite difficult to find a bar these days in Riga with a novuss table\"."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Counted as a tabletop dexterity game in the same family as carrom, which the rulebook includes: players flick discs into corner pockets on a square board about 1 m across, set on a stand, using a short cue. The heritage register itself calls it a board game; the federation and some sources call it a sport, so this is an edge case worth a second look. The 55,000 figure is from the 1980s and every source says play has fallen since, so it ranks below zolīte and chess. New slug novuss."
+    },
+    {
+      "rank": 4,
+      "name": "Draughts (international draughts)",
+      "localName": "Dambrete",
+      "slug": "international-draughts",
+      "kind": "board",
+      "why": "Latvia has a draughts federation running national championships on both boards, produced 100-square world champion Guntis Valneris, and hosts World Cup stages in Riga.",
+      "evidence": [
+        {
+          "url": "https://www.lsm.lv/raksts/sports/citi/27.06.2023-riga-julija-uznems-specigu-sastavu-pulcejosu-pasaules-kausa-posmu-dambrete.a514508/",
+          "title": "Rīga jūlijā uzņems spēcīgu sastāvu pulcējošu pasaules kausa posmu dambretē",
+          "publisher": "LSM, 27 June 2023",
+          "supports": "Rīga Open 2023, a World Cup stage in \"100 lauciņu dambretē\", with players from nine countries; the Latvian Draughts Federation \"regulāri organizē Latvijas mēroga sacensības jauniešiem un pieaugušajiem\"; Guntis Valneris is a \"lielmeistars un pasaules eksčempions\"."
+        },
+        {
+          "url": "https://results.fmjd.org/tournaments/2025/f_187",
+          "title": "Latvijas čempionāts vīriešiem klasikā 100 lauciņu dambretē",
+          "publisher": "FMJD results database",
+          "supports": "Latvian men's classical championship on the 100-square board, 19 to 23 February 2025, round robin, 11 rounds."
+        },
+        {
+          "url": "https://results.fmjd.org/tournaments/2023/f_1303/index.html",
+          "title": "Latvijas kadetu komandu čempionāts 64 lauciņu dambretē \"Brīnumdambrete\"",
+          "publisher": "FMJD results database",
+          "supports": "A Latvian cadet team championship on the 64-square board, Riga, 9 December 2023, run by the Latvian Draughts Federation (LDF)."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Slugged international-draughts because the senior national championships, the World Cup stage and Latvia's world titles are all on the 100-square board. The federation also runs 64-square (Russian draughts) championships, mostly for youth, and that smaller board may well be what families play at home; no source on casual play was found. No player or club counts were published."
+    },
+    {
+      "rank": 5,
+      "name": "Snakes and ladders",
+      "localName": "Cirks (Circus)",
+      "slug": "snakes-and-ladders",
+      "kind": "board",
+      "why": "Cirks, the Latvian name for snakes and ladders, is described as loved by generations and is named with chess and Monopoly as one of the board games Latvians grew up with.",
+      "evidence": [
+        {
+          "url": "https://fold.lv/en/?p=27873",
+          "title": "Learning to play. Board games in Latvia",
+          "publisher": "Fold.lv (Veronika Viļuma), 9 November 2015",
+          "supports": "The game \"Circus\", \"loved in Latvia by generations\", is \"globally known as «Snakes and Ladders»\"."
+        },
+        {
+          "url": "https://www.lsm.lv/raksts/dzive--stils/valasprieki/vai-musdienas-popularais-galda-spelu-hobijs-maca-planot-labas-pilsetas.a444713/",
+          "title": "Vai mūsdienās populārais galda spēļu hobijs māca plānot «labas» pilsētas?",
+          "publisher": "LSM (Mārtiņš Eņģelis), 1 March 2022",
+          "supports": "\"Pēdējo 30 gadu laikā galda spēles vairs nav tikai ričuračs, šahs, cirks vai \"Monopols\".\" (In the last 30 years board games are no longer only ričuračs, chess, cirks or Monopoly.)"
+        }
+      ],
+      "confidence": "low",
+      "notes": "Two cultural mentions, no player data. Traditional per the rulebook. The LSM line also names ričuračs, which seems to be another children's race game, but no source identifying it could be found, so it is not listed."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "Monopoly",
+      "localName": "Monopols",
+      "slug": "monopoly",
+      "kind": "board",
+      "why": "Monopoly is the modern game Latvian writers name as a household staple, it has a Latvian-language edition, and in 2008 a national online campaign put Riga on the board of the world edition.",
+      "evidence": [
+        {
+          "url": "https://www.lsm.lv/raksts/dzive--stils/valasprieki/vai-musdienas-popularais-galda-spelu-hobijs-maca-planot-labas-pilsetas.a444713/",
+          "title": "Vai mūsdienās populārais galda spēļu hobijs māca plānot «labas» pilsētas?",
+          "publisher": "LSM (Mārtiņš Eņģelis), 1 March 2022",
+          "supports": "\"Pēdējo 30 gadu laikā galda spēles vairs nav tikai ričuračs, šahs, cirks vai \"Monopols\".\""
+        },
+        {
+          "url": "https://www.lsm.lv/raksts/kultura/maksla/riga-ieklust-monopola-jaunaja-versija.a50894/",
+          "title": "Rīga iekļūst \"Monopola\" jaunajā versijā",
+          "publisher": "LSM, 20 August 2008",
+          "supports": "After six weeks of online voting among 68 cities, Riga made the 22-city world edition; the game would come out in 37 languages, \"tai skaitā latviešu valodā\"."
+        },
+        {
+          "url": "https://www.baltictimes.com/news/articles/21136/",
+          "title": "Monopoly: now with Riga",
+          "publisher": "The Baltic Times, 20 August 2008",
+          "supports": "\"In an online voting poll of cities to be included in the game, Riga ranked second, with Montreal coming in first\"; Riga's vice-mayor thanked \"each Latvian resident for responsiveness\"; the edition went on sale for 37 lats, in Latvian among other languages."
+        },
+        {
+          "url": "https://lvportals.lv/dienaskartiba/353804-vid-muitas-amatpersonas-atklaj-vairak-neka-4000-viltotu-rotallietu-galda-spelu-un-konstruktoru-2023",
+          "title": "VID muitas amatpersonas atklāj vairāk nekā 4000 viltotu rotaļlietu, galda spēļu un konstruktoru",
+          "publisher": "LV portāls, 4 August 2023",
+          "supports": "Riga Freeport customs seized counterfeit \"galda spēļu \"UNO\", \"TWISTER\", \"MONOPOLY\" viltojumi\" among 4,232 fake items."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "The sources show Monopoly is the best-known modern board game in Latvia, not how many people play it. The Riga vote was a 2008 promotion. The counterfeit seizure is a weak sign of local demand and is supporting only."
+    },
+    {
+      "rank": 2,
+      "name": "Catan",
+      "localName": "Katanas ieceļotāji",
+      "slug": "catan",
+      "kind": "board",
+      "why": "Catan's Latvian translation launched Latvia's main board game publisher, and the yearly Latvian Catan championship, now past its sixteenth edition, draws more than 100 players and is the country's most popular board game championship.",
+      "evidence": [
+        {
+          "url": "https://www.lsm.lv/raksts/dzive--stils/cilvekstasti/06.01.2024-sakas-ka-hobijs-latvijas-galda-spelu-entuziasti-gust-starptautiskus-panakumus.a536245/",
+          "title": "Sākās kā hobijs. Latvijas galda spēļu entuziasti gūst starptautiskus panākumus",
+          "publisher": "LSM (Jānis Bernāns), 6 January 2024",
+          "supports": "\"Latvijā ik gadu vietējā čempionātā startē vairāk nekā 100 dalībnieki\"; the Catan championship is the most popular, with \"vairāk nekā 120 dalībnieki\" for the second year running; a Latvian player finished 4th at the European Catan Championship."
+        },
+        {
+          "url": "https://www.lsm.lv/raksts/zinas/ekonomika/10.07.2026-ka-izcelties-starp-tukstosiem-brain-games-stasta-par-galda-spelu-sivo-konkurenci-un-eksportu.a654644/",
+          "title": "Kā izcelties starp tūkstošiem? «Brain Games» stāsta par galda spēļu sīvo konkurenci un eksportu",
+          "publisher": "LSM (Raivis Vilūns), 10 July 2026",
+          "supports": "Brain Games founder Egils Grasmanis played \"Katanas ieceļotāji\" with friends in 2003, which led him to found the company; it released the first Latvian translation the following year. The company now owns 14 stores across the Baltics."
+        },
+        {
+          "url": "https://brain-games.lv/en/blogs/viss/noskaidroti-2022-gada-latvijas-catan-un-carcassonne-cempioni",
+          "title": "The 2022 Latvian \"Catan\" and \"Carcassonne\" champions have been determined",
+          "publisher": "Brain Games (organizer), 30 August 2022",
+          "supports": "\"A total of 122 participants competed in the Latvian \"Catan\" championship\", the 16th Latvian championship, held at Rīga Plaza."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Evidence is organized play and publishing history, not household play counts. The championship numbers come from the organizer, which is also the game's Latvian publisher, but LSM reports the same figures independently. Brain Games' own 2021 sales top 20 put Catan 4th, behind its own ICECOOL; that single-retailer list is not cited as evidence."
+    },
+    {
+      "rank": 3,
+      "name": "Carcassonne",
+      "localName": "Carcassonne (Karkasona)",
+      "slug": "carcassonne",
+      "kind": "tile",
+      "why": "Carcassonne has its own Latvian championship, LSM calls it popular, and Latvia's best World Carcassonne Championship result is a silver medal.",
+      "evidence": [
+        {
+          "url": "https://www.lsm.lv/raksts/dzive--stils/cilvekstasti/06.01.2024-sakas-ka-hobijs-latvijas-galda-spelu-entuziasti-gust-starptautiskus-panakumus.a536245/",
+          "title": "Sākās kā hobijs. Latvijas galda spēļu entuziasti gūst starptautiskus panākumus",
+          "publisher": "LSM (Jānis Bernāns), 6 January 2024",
+          "supports": "\"Viens no variantiem ir populārā \"Carcassonne\" spēle\"; Aleksejs Pegušev's silver at the World Carcassonne Championship is Latvia's best result there; fans build Carcassonne collections at home."
+        },
+        {
+          "url": "https://brain-games.lv/en/blogs/viss/noskaidroti-2022-gada-latvijas-catan-un-carcassonne-cempioni",
+          "title": "The 2022 Latvian \"Catan\" and \"Carcassonne\" champions have been determined",
+          "publisher": "Brain Games (organizer), 30 August 2022",
+          "supports": "\"This year, 23 participants competed in it\" (the Latvian Carcassonne championship)."
+        }
+      ],
+      "confidence": "low",
+      "notes": "A small competitive scene (23 championship players in 2022) and one LSM description of it as popular. A Holm Bank advertorial on jauns.lv also names Carcassonne and Catan as family favourites, but sponsored content is not used as evidence."
+    }
+  ],
+  "openQuestions": "No Latvian survey of which board or card games people play was found; SKDS and Norstat surveys that turned up cover gambling and travel only, and a 2016 sports habits survey PDF could not be read. Durak (durņi) is surely played in Latvia's large Russian-speaking community, but no Latvian or Russian-language source about Latvia describing it was found, so it is left out. Ludo (Cilvēk, nedusmojies) likewise had no Latvian source. Alias, UNO and Saboteur appear only in Brain Games retail pages, its own sales top 20 (Saboteur 3rd in 2021) and Brain Games-run championships, plus a customs seizure that included fake UNO sets, so none is listed. Brain Games' own ICECOOL topped its 2021 sales list, but that is a publisher's claim about its own game. The draughts slug is a judgment call: senior play is on the 100-square board, youth and possibly home play on the 64-square board. Novuss's status as tabletop rather than a cue sport is worth a second look. Delfi and LA.lv could not be searched (blocked to our agent), so LSM, nra.lv and jauns.lv carry the press evidence. Search results mention a jauns.lv report of Guntis Valneris winning a rapid world title on the 100-square board, but that page was not opened."
+}

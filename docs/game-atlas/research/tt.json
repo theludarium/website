@@ -1,0 +1,143 @@
+{
+  "iso2": "TT",
+  "country": "Trinidad and Tobago",
+  "researchedOn": "2026-12-02",
+  "summary": "All Fours, an old English trick-taking game played in partnerships, is the national card game of Trinidad and Tobago, a fixture of rum shops and the subject of leagues and team tournaments with big cash prizes. Chess and draughts both have national associations that coach children in schools and run national championships, and dominoes turns up at community tournaments. Scrabble has the strongest modern scene, with a national association, a long-running secondary schools championship and a Caribbean team title.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "All Fours",
+      "localName": "All Fours, all-fours",
+      "slug": "all-fours",
+      "kind": "card",
+      "why": "All Fours is the national card game of Trinidad and Tobago, with a card games association whose Gold Cup expected over 2,000 participants and with company, community and rum-shop competitions across the country.",
+      "evidence": [
+        {
+          "url": "https://www.pagat.com/national/trinidad.html",
+          "title": "Card games in Trinidad",
+          "publisher": "Pagat.com (John McLeod), last updated 21 April 2017",
+          "supports": "\"The national game of Trinidad is All Fours, which is a version of an old English game of that name.\""
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/All_fours_(card_game)",
+          "title": "All fours (card game)",
+          "publisher": "Wikipedia (citing Pagat)",
+          "supports": "\"All fours is the national card game of Trinidad and Tobago, where it is typically played as a four-player partnership game\"; \"Nowadays the original game is especially popular in Trinidad and Tobago\"."
+        },
+        {
+          "url": "https://www.guardian.co.tt/article-6.2.348507.3f0d0527fa",
+          "title": "$.1M for All-Fours Gold Cup tourney",
+          "publisher": "Trinidad Guardian, 12 January 2017",
+          "supports": "The Trinidad and Tobago Card Games Association's \"sixth annual International Gold Cup tournament\", a four-table team event first held in 2012, expected \"over 2000 participants\"; first prize $100,000 and \"The total prize purse is in excess of $200,000.\""
+        },
+        {
+          "url": "https://www.guardian.co.tt/article-6.2.355363.d1b053940e",
+          "title": "Stag Guns crowned first MRC all-fours champions",
+          "publisher": "Trinidad Guardian, 23 June 2016",
+          "supports": "\"Some 20 teams took part in the competition\" at the bpTT Mayaro Resource Centre; the organiser said \"We had an extremely high turn-out of teams, some coming from outside of Mayaro.\""
+        },
+        {
+          "url": "https://www.caribjournal.com/2015/04/04/rum-journal-in-trinidad-and-tobago-the-art-of-the-rum-shop/",
+          "title": "Rum Journal: In Trinidad and Tobago, the Art of the Rum Shop",
+          "publisher": "Caribbean Journal (Jamie Gangoo), 4 April 2015",
+          "supports": "Rum shops \"can be known for their pounding music, karaoke, All Fours competitions and Friday-night squabbles.\""
+        }
+      ],
+      "confidence": "high",
+      "notes": "The 2,000 figure was the organiser's expectation before the 2017 Gold Cup, not a count, and included overseas players. Newsday reports found in search (a TT Fire Service All Fours tournament with 14 teams in 2024, a TT All Fours Federation four-table event) could not be opened because the Newsday site did not resolve, so they are not cited. New slug all-fours."
+    },
+    {
+      "rank": 2,
+      "name": "Chess",
+      "localName": "Chess",
+      "slug": "chess",
+      "kind": "board",
+      "why": "Trinidad and Tobago has 1,326 players in the FIDE database, and the Trinidad and Tobago Chess Association runs national youth championships that drew 105 players in 2023.",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/FIDE_Federations",
+          "title": "FIDE Federations",
+          "publisher": "Wikipedia (data as of January 2024)",
+          "supports": "Trinidad and Tobago row: national federation \"Trinidad and Tobago Chess Association\", #GM 0, #FIDE 1,326."
+        },
+        {
+          "url": "https://www.guardian.co.tt/sports/zara-la-fleur-soars-in-national-chess-championships-6.2.1936012.8c48576b35",
+          "title": "Zara La Fleur soars in National Chess Championships",
+          "publisher": "Trinidad Guardian (Sport Desk), 27 February 2024",
+          "supports": "\"Some 60 players across the country competed in seven age divisions\" in the junior championships; the National Youth Championships (U-8 to U-18) in December 2023 drew 105 players; TTCA president Sonja Johnson: \"Chess continues to thrive in T&T.\""
+        }
+      ],
+      "confidence": "high",
+      "notes": "Federation data and a national youth scene; no survey of casual play. A Trinidad Express feature (2020) reportedly gave TTCA membership as 15 clubs and close to 1,000 members, but the page returned errors and is not cited. Ranked above draughts on the larger FIDE-registered base, though the two are close."
+    },
+    {
+      "rank": 3,
+      "name": "Draughts (international draughts)",
+      "localName": "Draughts, checkers",
+      "slug": "international-draughts",
+      "kind": "board",
+      "why": "The Trinidad and Tobago Draughts and Checkers Association, founded in 1992, has a dozen or more clubs, coaches thousands of primary schoolchildren, and runs a national championship on the 100-square board.",
+      "evidence": [
+        {
+          "url": "https://teamtto.org/latest-news/1896-blink-sponsor-primary-school-draughts",
+          "title": "Blink sponsor primary school draughts",
+          "publisher": "Trinidad and Tobago Olympic Committee, 5 October 2011",
+          "supports": "The TTDCA \"was instituted in 1992\" and has \"over 12 affiliated clubs\"; through its School Coaching Programme \"Thousands of primary schoolchildren are being taught the rudiments of the game.\""
+        },
+        {
+          "url": "https://results.fmjd.org/tournaments/2025/f_623",
+          "title": "National Championship of T&T 2025",
+          "publisher": "FMJD results database",
+          "supports": "Run by the TTDCA, 8 to 30 March 2025: \"Classic, 100, Standard FMJD Swiss\", 9 rounds."
+        },
+        {
+          "url": "https://damforum.nl/viewtopic.php?p=107307",
+          "title": "Trinidad and Tobago",
+          "publisher": "Damforum.nl (forum thread quoting Trinidad press, 2010 to 2014)",
+          "supports": "Quotes Usportt, 6 July 2012: \"A total of 68 schools have entered the island-wide Primary Schools Draughts Competition\"; quotes Newsday, 21 January 2014: \"Eleven out of the 13 registered clubs voted at Saturday's election.\""
+        },
+        {
+          "url": "https://kaieteurnewsonline.com/2025/09/26/local-contingent-to-participate-in-tt-international-draughts-open-championship/",
+          "title": "Local contingent to participate in T&T International Draughts Open Championship",
+          "publisher": "Kaieteur News (Guyana), 26 September 2025",
+          "supports": "The International Draughts Open in Couva, 26 September to 6 October 2025, would \"attract players from over 22 countries\"."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Slugged international-draughts because the national championship is played on the 100-square board. The association's name covers both draughts and checkers, and the 8x8 game is probably played too, especially by children and at home; no source settled which board casual players use. The forum thread is used only for the press quotes it reproduces."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "Scrabble",
+      "localName": "Scrabble",
+      "slug": "scrabble",
+      "kind": "board",
+      "why": "Scrabble has a national association, a national secondary schools championship that was in its 26th year in 2012, and a national team that retained the Caribbean team title that year.",
+      "evidence": [
+        {
+          "url": "https://www.guardian.co.tt/article-6.2.432344.2dc5714e25",
+          "title": "Girls dominate bpTT scrabble",
+          "publisher": "Trinidad Guardian, 8 October 2012",
+          "supports": "\"Now in its 26th year, the championships are organised by the Trinidad and Tobago Scrabble Association (TTSA)\" with the Rotary Club of Arima; \"The championships are divided into five zones\", each sending ten seniors and ten juniors to the finals."
+        },
+        {
+          "url": "https://stabroeknews.com/2012/08/26/sports/trinidad-retains-caribbean-championship",
+          "title": "Trinidad retains Caribbean Championship",
+          "publisher": "Stabroek News (Iva Wharton), 26 August 2012",
+          "supports": "\"Trinidad and Tobago yesterday retained the team Caribbean Scrabble Championship\", finishing with 43 points to Guyana's 34 and Barbados's 31."
+        },
+        {
+          "url": "https://www.guardian.co.tt/sports/top-guns-line-up-for-mindsportstt-games-6.2.980845.e6e111a32a",
+          "title": "Top Guns line up for MindsportsTT Games",
+          "publisher": "Trinidad Guardian (Sports Desk), 7 November 2019",
+          "supports": "Scrabble is one of the \"10 Mindsports games\" in the MindsportsTT event aimed at schools and the public."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Evidence is organized play, much of it from 2012; no recent player count was found. Search results say the TTSA was formed in 1985, but that page was not opened, so the date is not cited."
+    }
+  ],
+  "openQuestions": "The traditional list has four games and the modern list two, because nothing else could be defended. Kalooki is described by Pagat as played \"to some extrent\" (sic) in Trinidad, and no Trinidad source was found, so it is dropped as resting on a single general source. Whist turned up nothing in Trinidad; bridge has an association but no sign of wide play. Ludo and snakes and ladders appear in Trinidad nostalgia pieces: a Trinidad Guardian column by BC Pires (18 April 2013) calls snakes and ladders \"the first board game small children of my time played\", and search results point to a 2019 Newsday piece on a Digicel \"games we used to play\" event with ludo and snakes and ladders and a Trinidad Express column recalling family nights with ludo, snakes and ladders and draughts, but those two pages could not be opened (Newsday would not resolve; the Express returned rate-limit errors), so neither game reaches two sources. The Express also blocked a 2020 chess feature and an inaugural TV6 All Fours championship report. UNO, Jenga and other mass market titles are sold through retailers such as Ubuy Trinidad, but retail listings are not evidence of play. Draughts slug: the national championship is on the 100-square board, but everyday play may be on the 8x8 board. Pagat's Trinidad page covers Trinidad only, not Tobago. No national survey of game play exists for Trinidad and Tobago. Monopoly was dropped on review: its main source could not be opened, and the other is an event listing. Dominoes was dropped on review: it rested on one tournament and an event listing."
+}

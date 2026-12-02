@@ -1,0 +1,100 @@
+{
+  "iso2": "GE",
+  "country": "Georgia",
+  "researchedOn": "2026-12-02",
+  "summary": "Chess is Georgia's signature game: Nona Gaprindashvili's world title in 1962 started a long run of Georgian women champions, and in 2022 the government announced that chess would become a required first-grade subject in every school. Nardi, the local name for backgammon, has been played in Georgia since at least the 17th century and is still slammed down in Tbilisi tea houses, with a sport federation and a 2024 world champion. Joker, a 36-card trick-bidding game, is Georgia's own card game.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Chess",
+      "localName": "ჭადრაკი (chadraki)",
+      "slug": "chess",
+      "kind": "board",
+      "why": "Chess carries national pride in Georgia, its women have been among the world's strongest for decades, and in 2022 the government announced it would become a mandatory first-grade subject across all 2,200 schools.",
+      "evidence": [
+        {
+          "url": "https://fide.com/news/1769",
+          "title": "Chess will be compulsory in Georgian schools",
+          "publisher": "FIDE, 19 May 2022",
+          "supports": "Education Minister Mikhail Chkhenkeli announced chess will be mandatory for first-grade students from the next school year in all 2,200 public and private schools; FIDE Vice President Akaki Iashvili: \"There is relentless support for chess in Georgia.\""
+        },
+        {
+          "url": "https://www.stlpr.org/arts-culture/2016-02-04/on-chess-the-story-of-nona-gaprindashvili-an-inspiration-in-georgian-chess",
+          "title": "On Chess: The story of Nona Gaprindashvili, an inspiration in Georgian chess",
+          "publisher": "St. Louis Public Radio (GM Rusudan Goletiani), 4 February 2016",
+          "supports": "\"Chess continues to be the most popular sport in Georgia.\" Georgian women held the Women's World Chess Champion title for nearly 30 consecutive years, and parents began \"naming their daughters Nona in her honor.\""
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Chess_Federation_of_Georgia",
+          "title": "Chess Federation of Georgia",
+          "publisher": "Wikipedia",
+          "supports": "\"The federation was established on December 19, 1936\"; lists Nona Gaprindashvili, \"Five-time world champion; first female president\", and the 43rd Chess Olympiad hosted in Batumi in 2018."
+        }
+      ],
+      "confidence": "high",
+      "notes": "The school mandate is government policy reported by FIDE, not a count of active players; no federation membership figure was found. The 'most popular sport' line is a Georgian grandmaster's view, not survey data."
+    },
+    {
+      "rank": 2,
+      "name": "Nardi (backgammon)",
+      "localName": "ნარდი (nardi)",
+      "slug": "backgammon",
+      "kind": "board",
+      "why": "Nardi has been played in Georgia since at least the 17th century, is the game of Tbilisi tea houses, and has a sport federation that backs university tournaments and produced a world champion in 2024.",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nard_(game)",
+          "title": "Nard (game)",
+          "publisher": "Wikipedia",
+          "supports": "\"By the 17th century the game was played in Georgia and Azerbaijan under the name of nardi\"."
+        },
+        {
+          "url": "https://caspianpost.com/stories/cup-of-life-tbilisis-last-chaikhana",
+          "title": "Cup of Life: Tbilisi's Last Chaikhana",
+          "publisher": "Caspian Post (Onnik James Krikorian), 25 March 2024",
+          "supports": "The tea house \"welcomes a diverse clientele to play backgammon\"; a regular: \"This is a place where our elderly should rest, play nard (backgammon), and drink tea.\""
+        },
+        {
+          "url": "https://cu.edu.ge/en/news-page/valeri-telia-caucasus-university-backgammon-championship-2026",
+          "title": "Valeri Telia Caucasus University Backgammon Championship 2026",
+          "publisher": "Caucasus University, 25 May 2026",
+          "supports": "\"Around 100 students and staff members of Caucasus University participated in the tournament\", which \"was held with the support of the Georgian Sports Backgammon Federation.\""
+        },
+        {
+          "url": "https://agenda.ge/en/news/2024/40194",
+          "title": "Georgian backgammon player Nodar Gagua claims gold at World Championship",
+          "publisher": "Agenda.ge, August 2024",
+          "supports": "Per the search listing for this report (the page text did not load for us): Gagua, captain of the Georgian national team, won the 55th Backgammon World Championship in Monaco, as announced by the Georgian Sport Backgammon Federation."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Shared backgammon slug; Georgians call it nardi, and the long and short forms known across the former Soviet Union are both called nardi, though no fetched Georgian source said which is more common. The Caspian Post piece notes this may be the last chaikhana in Tbilisi, with many more in Azerbaijani-populated Marneuli. No player count found."
+    },
+    {
+      "rank": 3,
+      "name": "Joker",
+      "localName": "ჯოკერი (jokeri)",
+      "slug": "joker",
+      "kind": "card",
+      "why": "Joker is a Georgian trick-bidding game played with a 36-card pack and two jokers, with its own Georgian terms, and several Georgian-made online versions exist.",
+      "evidence": [
+        {
+          "url": "https://www.pagat.com/exact/joker.html",
+          "title": "Joker",
+          "publisher": "Pagat.com (John McLeod, information from Alexander Tvaladze), last updated 24 November 2026",
+          "supports": "Joker \"is a card game played in Georgia\"; \"A standard deck of 36 cards is used, with Jokers substituted for the two black Sixes\"; closely related to Oh Hell! The term 'hist' comes from the Georgian 'hishti' (ხიშტი), bayonet."
+        },
+        {
+          "url": "https://apps.apple.com/us/app/joker-online-game/id1109734625",
+          "title": "Joker - Online Game",
+          "publisher": "App Store listing (developer's own description)",
+          "supports": "Describes Joker as a \"popular card game from Georgia\" playable online. Developer copy, supporting only."
+        }
+      ],
+      "confidence": "low",
+      "notes": "New slug 'joker'. Traditional: a folk game with no owner, played with a standard deck cut to 36 cards plus jokers. Its popularity rests on Pagat and app marketing; no Georgian press piece, tournament, or survey was found despite searches in Georgian, Russian, and English."
+    }
+  ],
+  "modern": [],
+  "openQuestions": "The modern list is empty because no title could be defended. A 2023 Georgia Today blog covers Monopolia, a wooden Tbilisi-themed take on Monopoly sold only through its maker's website; that is a single product launch and says nothing about how widely Monopoly itself is played, so Monopoly is not listed. Tbilisi has board game clubs (search listings for Tsibakha, Board Games Corner, Cafe La Mano with \"over 150 games\", and a Mafia Squad venue), but no source names which games Georgians play most, and a single venue is not enough for Mafia. The traditional list has three games: durak is surely played in Georgia as across the former Soviet Union, but the only sources found speak of the Soviet Union in general, not Georgia; bura has only app store listings; dominoes and lotto turned up nothing Georgia-specific. A 2003 Georgian book on games of chance in the National Parliamentary Library (dspace.nplg.gov.ge) mentions a federation for billiards, backgammon, and chess, but its text was too garbled to use. No Georgian survey of leisure play, chess federation membership figure, or backgammon federation website was found. Agenda.ge and Spotted by Locals pages did not load, and the shared web search budget ran out."
+}

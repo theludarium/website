@@ -873,5 +873,21 @@
   "crazy-eights": {
     "href": "/articles/how-to-play-crazy-eights/",
     "label": "How to play Crazy Eights"
+  },
+  "joker": {
+    "href": "/articles/how-to-play-joker/",
+    "label": "How to play Joker"
+  },
+  "zole": {
+    "href": "/articles/how-to-play-zole/",
+    "label": "How to play Zole"
+  },
+  "novuss": {
+    "href": "/articles/how-to-play-novuss/",
+    "label": "How to play Novuss"
+  },
+  "all-fours": {
+    "href": "/articles/how-to-play-all-fours/",
+    "label": "How to play All Fours"
   }
 }

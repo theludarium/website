@@ -1,0 +1,161 @@
+{
+  "iso2": "EE",
+  "country": "Estonia",
+  "researchedOn": "2026-12-02",
+  "summary": "Chess holds a special place in Estonia thanks to Paul Keres, who was on the five kroon banknote and was voted the country's sportsperson of the century, and draughts (kabe) has been played and organized alongside it for generations. In homes, Monopoly and Alias have been the board games Estonians reach for since the early 2000s, with Alias famous enough to give its name to an Andrus Kivirähk play. A hobby game scene of university clubs and Tallinn and Tartu game nights has grown around titles like Catan.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Chess",
+      "localName": "Male",
+      "slug": "chess",
+      "kind": "board",
+      "why": "Chess is the traditional game with the deepest roots in Estonian culture, carried by the national hero Paul Keres, and Estonian sources name it first among the games people have always played.",
+      "evidence": [
+        {
+          "url": "https://news.err.ee/1609715406/50th-anniversary-of-estonian-chess-legend-paul-keres-passing-marked",
+          "title": "50th anniversary of Estonian chess legend Paul Keres' passing marked",
+          "publisher": "ERR News, 6 June 2025",
+          "supports": "Keres \"remained a source of pride for Estonians\" and his \"likeness graced the five kroon bill\"; \"A staggering 100,000 people thronged the streets of Tallinn to watch his funeral procession.\""
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Paul_Keres",
+          "title": "Paul Keres",
+          "publisher": "Wikipedia",
+          "supports": "\"In November 1999, Keres was voted the Estonian Sportsperson of the Century.\" Describes him as \"Widely admired by Estonians to this day\"; he also appears on a 2016 commemorative 2 euro coin."
+        },
+        {
+          "url": "https://eeter.err.ee/1610072746/lauamangu-entusiast-lauamange-mangides-tuleb-inimese-iseloom-hasti-valja",
+          "title": "Lauamängu entusiast: lauamänge mängides tuleb inimese iseloom hästi välja",
+          "publisher": "ERR Eeter (interview with TalTech game club chair Sander Mesila), about July 2026",
+          "supports": "\"Läbi aegade on väga populaarsed olnud male ja kabe.\" (Chess and draughts have always been very popular.)"
+        },
+        {
+          "url": "https://tartu.postimees.ee/154532/lauamangupisik-avab-ukse-uude-elustiili",
+          "title": "Lauamängupisik avab ukse uude elustiili",
+          "publisher": "Tartu Postimees (Egle Oolo), 21 August 2009",
+          "supports": "Game night organizer Aapo Reitsak of the Ludo board game club in Tartu says Estonian board game culture is thin: \"meil on ainult Monopoly, Alias, male ja kabe\" (we only have Monopoly, Alias, chess and draughts)."
+        },
+        {
+          "url": "https://et.wikipedia.org/wiki/Eesti_Maleliit",
+          "title": "Eesti Maleliit",
+          "publisher": "Estonian Wikipedia",
+          "supports": "\"Eesti Maleliit asutati 1931. aastal, selle tegevus taastati 31. märtsil 1990.\" (The Estonian Chess Federation was founded in 1931 and restored on 31 March 1990.)"
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Strong cultural evidence but no verified player count: the federation's newsletters and development plan could not be read, and a Wikiwand table showing \"2,685\" for Estonia has no column labels, so it is not used. With a federation figure this would be high."
+    },
+    {
+      "rank": 2,
+      "name": "Draughts (checkers)",
+      "localName": "Kabe",
+      "slug": "checkers",
+      "kind": "board",
+      "why": "Kabe is named with chess as the game Estonians have always played, and Estonia has held national championships in Russian draughts since 1949 and in international draughts since 1955.",
+      "evidence": [
+        {
+          "url": "https://et.wikipedia.org/wiki/Kabe",
+          "title": "Kabe",
+          "publisher": "Estonian Wikipedia",
+          "supports": "\"Eestis levinuimad kabeliigid on rahvusvaheline kabe ja Vene kabe.\" (The most common draughts variants in Estonia are international draughts and Russian draughts.) Estonian championships in Russian draughts since 1949 and in international draughts since 1955."
+        },
+        {
+          "url": "https://eeter.err.ee/1610072746/lauamangu-entusiast-lauamange-mangides-tuleb-inimese-iseloom-hasti-valja",
+          "title": "Lauamängu entusiast: lauamänge mängides tuleb inimese iseloom hästi välja",
+          "publisher": "ERR Eeter (interview with TalTech game club chair Sander Mesila), about July 2026",
+          "supports": "\"Läbi aegade on väga populaarsed olnud male ja kabe.\" (Chess and draughts have always been very popular.)"
+        },
+        {
+          "url": "https://tartu.postimees.ee/154532/lauamangupisik-avab-ukse-uude-elustiili",
+          "title": "Lauamängupisik avab ukse uude elustiili",
+          "publisher": "Tartu Postimees (Egle Oolo), 21 August 2009",
+          "supports": "Game night organizer Aapo Reitsak of the Ludo board game club in Tartu says Estonian board game culture is thin: \"meil on ainult Monopoly, Alias, male ja kabe\" (we only have Monopoly, Alias, chess and draughts)."
+        },
+        {
+          "url": "https://et.wikipedia.org/wiki/Eesti_Kabeliit",
+          "title": "Eesti Kabeliit",
+          "publisher": "Estonian Wikipedia",
+          "supports": "Founded on 22 April 1990 in place of the Estonian SSR Draughts Federation; FMJD member since 19 October 1991; \"EKL on Eesti Olümpiakomitee liige.\" (The union is a member of the Estonian Olympic Committee.)"
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Slugged checkers because Russian draughts on the 64-square board is one of the two common forms and is the older championship; the other common form is international draughts on 10x10 (slug international-draughts), where Raivo Rist has won ten Estonian titles. No source says which board most Estonians use at home, and no player count was found."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "Monopoly",
+      "localName": "Monopol",
+      "slug": "monopoly",
+      "kind": "board",
+      "why": "Shopkeepers across Estonia named Monopoly the top seller, an Estonian Tallinn edition has existed since 2001, and later coverage still names it as one of the few board games most Estonians know.",
+      "evidence": [
+        {
+          "url": "https://sakala.postimees.ee/2397771/popimad-lauamangud-on-endiselt-monopol-ja-alias",
+          "title": "Popimad lauamängud on endiselt Monopol ja Alias",
+          "publisher": "Sakala, Postimees group (Gert Kiiler), 19 September 2003",
+          "supports": "\"on kaupmeeste sõnul endiselt ostjate lemmikud vanad tuttavad \"Monopol\" ja \"Alias\"\" (according to shopkeepers, buyers' favorites are still the old familiar Monopoly and Alias); at Maksimarket in Viljandi \"sealgi on vaieldamatud liidrid eestikeelne \"Monopol\" ja \"Alias\"\"; the store ran short of Monopoly the previous Christmas."
+        },
+        {
+          "url": "https://virumaateataja.postimees.ee/2304849/vahvad-lauamangud-igas-eas-inimestele",
+          "title": "Vahvad lauamängud igas eas inimestele",
+          "publisher": "Virumaa Teataja, Postimees group (Eva Klaas), 27 July 2007",
+          "supports": "Library worker Reet Tomband: \"Uutest mängudest on ehk kõige populaarsem \"Monopol\".\" (Among newer games, Monopoly is perhaps the most popular.)"
+        },
+        {
+          "url": "https://tartu.postimees.ee/154532/lauamangupisik-avab-ukse-uude-elustiili",
+          "title": "Lauamängupisik avab ukse uude elustiili",
+          "publisher": "Tartu Postimees (Egle Oolo), 21 August 2009",
+          "supports": "Game night organizer Aapo Reitsak of the Ludo board game club in Tartu says Estonian board game culture is thin: \"meil on ainult Monopoly, Alias, male ja kabe\" (we only have Monopoly, Alias, chess and draughts)."
+        },
+        {
+          "url": "https://worldofmonopoly.com/albert/estonia.htm",
+          "title": "Estonia",
+          "publisher": "World of Monopoly (collector catalogue)",
+          "supports": "Says \"Parker/Hasbro who introduced the Monopoly game in Estonia not until 2001\"; the 2001 standard edition uses Tallinn streets and stations such as Raekoja plats, Viru väljak and Balti Jaam."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Shop statements are not audited sales data, and the press sources date from 2003 to 2009; no recent Estonian sales ranking was found."
+    },
+    {
+      "rank": 2,
+      "name": "Alias",
+      "localName": "Alias",
+      "slug": "alias",
+      "kind": "card",
+      "why": "Alias has been named with Monopoly as Estonia's best-selling board game since 2003, and it is familiar enough that Andrus Kivirähk wrote a 2016 play named after it.",
+      "evidence": [
+        {
+          "url": "https://sakala.postimees.ee/2397771/popimad-lauamangud-on-endiselt-monopol-ja-alias",
+          "title": "Popimad lauamängud on endiselt Monopol ja Alias",
+          "publisher": "Sakala, Postimees group (Gert Kiiler), 19 September 2003",
+          "supports": "Shopkeepers name Monopoly and Alias as buyers' favorites; a Maksimarket manager: \"Eelmisel aastal suutsime \"Aliast\" jõuludeks piisavalt varuda, kuid Monopolidest tuli paraku puudus\" (last year we stocked enough Alias for Christmas, but ran short of Monopoly)."
+        },
+        {
+          "url": "https://virumaateataja.postimees.ee/2304849/vahvad-lauamangud-igas-eas-inimestele",
+          "title": "Vahvad lauamängud igas eas inimestele",
+          "publisher": "Virumaa Teataja, Postimees group (Eva Klaas), 27 July 2007",
+          "supports": "Mari-Liis Kask: \"\"Alias\" on minu seltskonnas kõige populaarsem.\" (Alias is the most popular game in my circle.)"
+        },
+        {
+          "url": "https://kultuur.err.ee/313907/vat-teatris-esietendub-lauamangul-pohinev-lavastus",
+          "title": "VAT teatris esietendub lauamängul põhinev lavastus",
+          "publisher": "ERR Kultuur, September 2016",
+          "supports": "Andrus Kivirähk's new play \"Alias\" premiered at VAT Theatre on 29 September: \"Naised hakkavad mängima \"Aliast\" ning lihtne seltskonnamäng avab nende tõelise loomuse.\" (The women start playing Alias, and the simple party game reveals their true nature.)"
+        },
+        {
+          "url": "https://tartu.postimees.ee/154532/lauamangupisik-avab-ukse-uude-elustiili",
+          "title": "Lauamängupisik avab ukse uude elustiili",
+          "publisher": "Tartu Postimees (Egle Oolo), 21 August 2009",
+          "supports": "Game night organizer Aapo Reitsak of the Ludo board game club in Tartu says Estonian board game culture is thin: \"meil on ainult Monopoly, Alias, male ja kabe\" (we only have Monopoly, Alias, chess and draughts)."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Alias was designed in Finland (Mikko Koivusalo, 1989) and is published by Tactic, so it is not an Estonian-created game; it is sold in Estonian-language editions. Kind is card because the core of the game is word cards, matching the Finnish file."
+    }
+  ],
+  "openQuestions": "Card games are the biggest gap. Pagat (last updated 24 June 2025) lists Pits, Õnneratas, Turakas (a durak-type game), Bismarck and Saskop (also Sasku or Lambapea), and says \"Other popular Estonian games are 66 and Mariage\", but no Estonian press, survey, club or federation source backs any of them, so none is listed; Estonian Wikipedia on Turakas says only that durak is popular in Russia. Must Peeter (Old Maid family, slug musta-maija) and the dice game Reis ümber maailma were especially popular in the 1920s per the History Museum feature, and a 2007 Virumaa Teataja piece says preschoolers love games of the Ümbermaailmareis type, but there is no current evidence for either. No Estonian source for Kimble was found. UNO and Scrabble each have one ERR mention, and Imago and Eesti mälumäng each appear in one older piece, so they were dropped. A 2023 Postimees piece calling Ainult üks one of the most popular party games is content marketing by the distributor Brain Games and is not used. Estonian press evidence for Monopoly and Alias dates from 2003 to 2009; Delfi and Õhtuleht could not be searched. No chess or draughts membership figure could be read (federation PDFs returned empty pages), and Statistics Estonia's time-use survey does not separate board games. The kabe slug (checkers versus international-draughts) is a judgment call. The research brief called Alias an Estonian-created game; it is Finnish. One fetched ERR News page contained embedded instructions aimed at AI tools; they were ignored. Catan was dropped on review: it rested on two passing mentions, one about a single university club. Dominoes was dropped on review: it rested on a 2003 shop round-up and a history feature about the 1920s."
+}

@@ -122,7 +122,7 @@ Add each hand's points to a running total. The first player or team to reach **1
 
 ## Where the world plays it
 
-Scopa ranks second among traditional games on our page for [Italy](/world/italy/), right behind Briscola. Pagat calls it one of the best known and most widely played traditional Italian card games, and it is played in all parts of the country. Learn its neighbor with [how to play briscola](/articles/how-to-play-briscola/), then see what the rest of the world plays on [The Game Atlas](/world/).
+Scopa ranks second among traditional games on our page for [Italy](/world/italy/), right behind Briscola. Pagat calls it one of the best known and most widely played traditional Italian card games, and it is played in all parts of the country. The Atlas also ranks it in [Tunisia](/world/tunisia/), where it is played as chkobba. Learn its neighbor with [how to play briscola](/articles/how-to-play-briscola/), then see what the rest of the world plays on [The Game Atlas](/world/).
 
 ## Sources
 

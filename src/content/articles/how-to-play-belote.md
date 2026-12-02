@@ -99,7 +99,7 @@ The first team to reach the target total wins.
 
 ## Where the world plays it
 
-Belote earns its place on our [France](/world/france/) page. The Atlas also ranks it in [Bulgaria](/world/bulgaria/) and [Croatia](/world/croatia/). Discover more of the games people love around the world on [The Game Atlas](/world/).
+Belote earns its place on our [France](/world/france/) page. The Atlas also ranks it in [Armenia](/world/armenia/), [Bulgaria](/world/bulgaria/), [Croatia](/world/croatia/), and [Tunisia](/world/tunisia/). Discover more of the games people love around the world on [The Game Atlas](/world/).
 
 The game is the reason. The people are the point.
 
