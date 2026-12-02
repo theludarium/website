@@ -59,14 +59,20 @@ export interface ShareMapOptions {
   fonts?: { heading: string; body: string };
 }
 
-const loadTile = (url: string) =>
-  new Promise<HTMLImageElement | null>((resolve) => {
-    const img = new Image();
-    img.crossOrigin = 'anonymous';
-    img.onload = () => resolve(img);
-    img.onerror = () => resolve(null);
-    img.src = url;
-  });
+/**
+ * Loads a tile as an ImageBitmap through a CORS fetch. A plain <img> could be
+ * served from the browser's image cache, filled earlier by the admin's Leaflet
+ * map without CORS, and that taints the canvas so it can no longer be exported.
+ */
+const loadTile = async (url: string): Promise<ImageBitmap | null> => {
+  try {
+    const res = await fetch(url, { mode: 'cors', credentials: 'omit' });
+    if (!res.ok) return null;
+    return await createImageBitmap(await res.blob());
+  } catch {
+    return null;
+  }
+};
 
 /** Draws the map into a canvas. Resolves once every tile has loaded or failed. */
 export async function drawShareMap(zips: ZipCount[], opts: ShareMapOptions): Promise<HTMLCanvasElement> {

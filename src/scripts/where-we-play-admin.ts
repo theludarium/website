@@ -325,6 +325,7 @@ if (root) {
       map = L.map(box, { scrollWheelZoom: false }).setView([39.9, -86.1], 10);
       L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
         maxZoom: 18,
+        crossOrigin: true,
         attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
       }).addTo(map);
       layers = { venues: L.layerGroup().addTo(map), members: L.layerGroup().addTo(map), center: L.layerGroup().addTo(map) };
@@ -370,14 +371,33 @@ if (root) {
   const shareDownload = $<HTMLAnchorElement>('[data-share-download]');
   let shareBlob: Blob | null = null;
 
+  const shareStatus = $('[data-share-status]');
+  // Share messages sit beside the map, since the page-level message is far above it.
+  const shareSay = (text: string, error = false) => {
+    shareStatus.textContent = text;
+    shareStatus.hidden = !text;
+    shareStatus.classList.toggle('is-error', error);
+  };
+  const shareGuard = async (work: () => Promise<void>) => {
+    try {
+      await work();
+    } catch (err) {
+      console.error('[where-we-play] share image', err);
+      shareSay(`The share image failed: ${err instanceof Error ? err.message : String(err)}`, true);
+    }
+  };
+  shareImg.addEventListener('error', () => {
+    if (shareImg.src) shareSay('The share image was made but the browser could not show it. Try Make share image again.', true);
+  });
+
   $('[data-share-make]').addEventListener('click', () =>
-    guard(async () => {
+    shareGuard(async () => {
       const zips = summary?.zipCounts ?? [];
       if (!zips.length) {
-        say('No one has shared a zip code yet, so there is nothing to map.');
+        shareSay('No one has shared a zip code yet, so there is nothing to map.');
         return;
       }
-      say('Drawing the share image…');
+      shareSay('Drawing the share image…');
       const people = zips.reduce((sum, z) => sum + z.count, 0);
       const css = getComputedStyle(document.documentElement);
       const font = (selector: string, fallback: string) => {
@@ -393,7 +413,11 @@ if (root) {
         colors: { ink: '#2B1E16', paper: '#F6EFE3', dot: color('--color-primary', '#2F5D50'), dotEdge: '#F6EFE3', label: '#F6EFE3' },
         fonts: { heading: font('h1, h2', 'Georgia, serif'), body: getComputedStyle(document.body).fontFamily },
       });
-      shareBlob = await new Promise<Blob | null>((resolve) => canvas.toBlob(resolve, 'image/png'));
+      try {
+        shareBlob = await new Promise<Blob | null>((resolve) => canvas.toBlob(resolve, 'image/png'));
+      } catch {
+        shareBlob = null;
+      }
       if (!shareBlob) throw new Error('The image could not be made. Map tiles may have been blocked.');
       if (shareImg.src.startsWith('blob:')) URL.revokeObjectURL(shareImg.src);
       const url = URL.createObjectURL(shareBlob);
@@ -401,18 +425,18 @@ if (root) {
       shareDownload.href = url;
       shareBox.hidden = false;
       shareBox.scrollIntoView({ behavior: 'smooth', block: 'start' });
-      say('');
+      shareSay('');
     }),
   );
 
   $('[data-share-copy]').addEventListener('click', () =>
-    guard(async () => {
+    shareGuard(async () => {
       if (!shareBlob) return;
       try {
         await navigator.clipboard.write([new ClipboardItem({ 'image/png': shareBlob })]);
-        say('Image copied. Paste it into Discord.');
+        shareSay('Image copied. Paste it into Discord.');
       } catch {
-        say('This browser would not copy the image. Use Download PNG instead.', true);
+        shareSay('This browser would not copy the image. Use Download PNG instead.', true);
       }
     }),
   );
