@@ -52,6 +52,8 @@ The pause URL must stay exactly `https://theludarium.com/academy/?utm_source=kit
 | Kingdomino | Academy: Kingdomino 10104638 | course-kingdomino 25084112 | Course: Kingdomino 2946349 | 13 | 5670718 |
 | The Crew | Academy: The Crew 10104641 | course-the-crew 25084117 | Course: The Crew 2946350 | 13 | 5670719 |
 
+Every sequence also has a letters email after lesson 3 and a letters block in its last lesson (one-click join, added 2026-12-02; see docs/newsletter/KIT-SETUP.md). `course-emails.mjs` writes both, with `n: 'letters'` for the extra email.
+
 Shared: tag `academy-paused` 25038863, pause rule 5668327, automation Academy: Pause 2139548. Catan keeps its own level-based setup (`docs/academy/catan/`).
 
 ## Adding a course

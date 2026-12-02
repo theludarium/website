@@ -651,3 +651,10 @@ Levi approved three new morning jobs. ChatGPT search leans on Bing's index and A
 - Levi wanted to post the member map in the Cube Commonwealth Discord without giving anyone away. The admin's "Make share image" button draws a PNG with one circle per zip code, sized by how many people shared from it, placed at the zip's center.
 - The image never uses street addresses, cross streets, single member points, or venues. The summary endpoint sends only zip, count, and the zip's center for it.
 - Drawn in the browser on OpenStreetMap tiles (they allow image export), with the attribution OpenStreetMap requires. No new dependency.
+
+## 2026-12-02: Course students get a one-click way into the letters
+
+- **Courses still never join a letter on their own.** Levi wants students to know the letters exist and choose. Two touches per course: a standalone "Want more than <Game>?" email after lesson 3, and a short block in the last lesson. Levi picked these two over a confirmed-page card or a footer line in every lesson.
+- **One click, no second form.** Students are already confirmed, so the links are Kit link triggers (rules 5743249 to 5743252) that add the `LL:` tag and start that letter's welcome. They land on `/newsletter/joined/<letter>/`.
+- **Lead letter by course:** Cube for Magic and Cube draft, Tabletop for the rest, with all four letters offered.
+- **Known risk:** some work email scanners open links, which could add someone who never clicked. The joined page and the welcome email let them reply to be taken off.

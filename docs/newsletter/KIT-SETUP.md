@@ -85,6 +85,21 @@ Still to do in Kit, one per letter:
 2. **Automate > Sequences**: a three-email welcome sequence per letter, written in `letters-welcome-emails.md` with the Kit settings for each. The General one is the existing "Welcome" sequence (2939465), renamed and extended. Publish each email and set the sequence to Active, or nothing sends.
 3. Send each weekly broadcast to its segment only, never to All subscribers.
 
+## One-click join (2026-12-02)
+
+Course students are already confirmed subscribers, so a link in a course email can add them to a letter with one click and no second form. Four Kit link-trigger rules, one per letter, each matching an exact URL from `letterJoinUrl()` in `src/lib/letters.ts`:
+
+| Rule | Link | Actions |
+| --- | --- | --- |
+| 5743249 Letters: join General | `/newsletter/joined/general/?utm_source=kit&utm_medium=email&utm_campaign=letters&utm_content=join-general` | Add tag `LL: General`, subscribe to Welcome - General |
+| 5743250 Letters: join Tabletop | same pattern, `tabletop` | `LL: Tabletop`, Welcome - Tabletop |
+| 5743251 Letters: join Cube | same pattern, `cube` | `LL: Cube`, Welcome - Cube |
+| 5743252 Letters: join Industry | same pattern, `industry` | `LL: Industry`, Welcome - Industry |
+
+Kit matches the whole URL, so the links must keep these exact UTM tags. The link lands on `/newsletter/joined/<letter>/`, which only confirms; Kit has already tagged them by then. The page tells anyone who clicked by mistake to reply to the welcome email (Kit's own unsubscribe link would also end their lessons).
+
+Where the links appear: every course sequence (the 35 "Course:" sequences, plus Catan L0) has a standalone email "Want more than <Game>?" right after lesson 3, and every last lesson (Catan: "Six levels. Forty lessons. You did it.") has a short letters block above the signature. Magic and Cube draft lead with the Cube letter; everything else leads with Tabletop. `scripts/course-emails.mjs` builds both for new courses. Use the same links anywhere else a confirmed subscriber reads, such as offer series or broadcasts.
+
 ## Later
 
 - **Malaphors form: done 2026-10-22.** Form 10080181 "Malaphor submissions" (fields `last_name`, `malaphor`, `parents`, `context`; rule tags `malaphors`; success redirect `/malaphors/thanks/`, after confirmation `/malaphors/confirmed/`).

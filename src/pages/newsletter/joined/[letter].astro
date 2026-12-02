@@ -1,0 +1,78 @@
+---
+// Where the one-click join links in course and offer emails land
+// (letterJoinUrl in src/lib/letters.ts). The Kit link-trigger rule has already
+// added the letter's tag and started its welcome sequence by the time the
+// page loads; this page only confirms it. Not in search or the sitemap.
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PageIntro from '@/components/PageIntro.astro';
+import { LETTERS } from '@/lib/letters';
+
+export function getStaticPaths() {
+  return LETTERS.map((letter) => ({ params: { letter: letter.key }, props: { letter } }));
+}
+
+const { letter } = Astro.props;
+const others = LETTERS.filter((l) => l.key !== letter.key);
+---
+
+<BaseLayout
+  title={`You are on ${letter.title}`}
+  description={`You joined ${letter.title} from The Ludarium. It arrives every ${letter.day}, and a welcome email is on its way.`}
+  noindex
+>
+  <PageIntro
+    eyebrow="You're in"
+    title={`You're on ${letter.title}.`}
+    lede={`It arrives every ${letter.day}. Your welcome email is on its way now. Any Academy lessons you are taking keep coming as usual.`}
+  >
+    <div class="joined-actions">
+      <a class="button" href="/articles/">Read the latest guides</a>
+      <a class="button button--ghost" href="/academy/">Back to the Academy</a>
+    </div>
+  </PageIntro>
+
+  <section class="section">
+    <div class="container joined-more">
+      <h2>The other letters</h2>
+      <p>Want another one? Click its button in the same email, or sign up on the <a href="/newsletter/#letters">letters page</a>.</p>
+      <ul class="joined-list">
+        {
+          others.map((l) => (
+            <li>
+              <strong>{l.title}</strong>, every {l.day}. {l.blurb}
+            </li>
+          ))
+        }
+      </ul>
+      <p class="joined-note">
+        Clicked by mistake? Reply to the welcome email and we will take you off this letter. Your lessons are not affected.
+      </p>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .joined-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+    margin-top: var(--space-6);
+  }
+
+  .joined-more {
+    max-width: var(--width-content);
+    display: grid;
+    gap: var(--space-3);
+  }
+
+  .joined-list {
+    padding-left: 1.2em;
+    display: grid;
+    gap: var(--space-2);
+  }
+
+  .joined-note {
+    color: var(--color-text-muted);
+    font-size: var(--text-sm);
+  }
+</style>

@@ -11,6 +11,20 @@ const out = args.pop();
 const SITE = 'https://theludarium.com';
 const PAUSE = `${SITE}/academy/?utm_source=kit&amp;utm_medium=email&amp;utm_campaign=academy&amp;utm_content=pause`;
 
+// Ludarium Letters one-click join (src/lib/letters.ts, Kit rules 5743249 to 5743252).
+// Every course gets a letters email after lesson 3 and a letters block in its
+// last lesson; magic and cube-draft lead with the Cube letter, the rest with Tabletop.
+const joinUrl = (k) => `${SITE}/newsletter/joined/${k}/?utm_source=kit&amp;utm_medium=email&amp;utm_campaign=letters&amp;utm_content=join-${k}`;
+const LETTERS = {
+  tabletop: { name: 'the Tabletop letter', day: 'Tuesday', blurb: 'One game worth trying and who it is for, one hosting or teaching idea, the newest guides, and new free Academy lessons.', short: 'one game worth trying, hosting ideas, and new free Academy lessons' },
+  general: { name: 'the General letter', day: 'Friday', blurb: 'The big picture. One idea about playing together, one game and who it is for, the best of what we published, and the highlights from the other three letters.', short: 'the big picture and the best of the week' },
+  cube: { name: 'the Cube letter', day: 'Wednesday', blurb: 'Magic Cube, every week. What is new from us, one Cube or creator worth your attention, and Cube Commonwealth news.', short: 'Magic Cube news, guides, and Cube Commonwealth' },
+  industry: { name: 'the Industry letter', day: 'Thursday', blurb: "The business of tabletop. The week's news and what it means, one number worth knowing, and one company or creator doing something smart.", short: 'the business of tabletop' },
+};
+const CUBE_LEAD = ['magic', 'cube-draft'];
+const letterOrder = (lead) => [lead, ...['tabletop', 'general', 'cube', 'industry'].filter((k) => k !== lead)];
+const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
+
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const plain = (md) =>
   md
@@ -48,6 +62,7 @@ for (const slug of args) {
     const utm = `utm_source=kit&amp;utm_medium=email&amp;utm_campaign=course-${slug}&amp;utm_content=lesson-${n}`;
     const url = `${SITE}/academy/${slug}/${l.file}/?${utm}`;
     const sheet = `${SITE}/academy/${slug}/teach-sheet/?utm_source=kit&amp;utm_medium=email&amp;utm_campaign=course-${slug}&amp;utm_content=teach-sheet`;
+    const lead = CUBE_LEAD.includes(slug) ? 'cube' : 'tabletop';
     let ps = '';
     if (n === 1) ps = 'Hit reply and tell me the one rule that confused your table. It helps shape the lessons.';
     else if (n === 2) ps = `Forward this to your game group, and print the <a href="${sheet}">one-page teach sheet</a> for the table.`;
@@ -62,6 +77,12 @@ for (const slug of args) {
       `<p><strong>The one idea:</strong> ${esc(l.oneIdea)}</p>`,
       `<p><a href="${url}"><strong>Read lesson ${n} &rarr;</strong></a></p>`,
       `<p><strong>At your next game:</strong> ${esc(l.tryThis)}</p>`,
+      ...(n === total
+        ? [
+            `<p><strong>The lessons end here. The letters do not have to.</strong> If you want a weekly email from The Ludarium, pick one with one click. You already confirmed your email, so there is no form.</p>`,
+            ...letterOrder(lead).map((k) => `<p><a href="${joinUrl(k)}"><strong>Add me to ${LETTERS[k].name}</strong></a>, every ${LETTERS[k].day}: ${LETTERS[k].short}.</p>`),
+          ]
+        : []),
       `<p>Levi</p>`,
       `<p>The Ludarium</p>`,
       ps ? `<p>P.S. ${ps}</p>` : '',
@@ -70,6 +91,28 @@ for (const slug of args) {
     const preview = l.oneIdea.length > 90 ? l.oneIdea.slice(0, l.oneIdea.lastIndexOf(' ', 88)) + '...' : l.oneIdea;
     return { n, subject: l.emailSubject, preview, html: parts.join('\n') };
   });
+  // The letters email goes right after lesson 3, on the same Tue/Fri schedule.
+  const lead = CUBE_LEAD.includes(slug) ? 'cube' : 'tabletop';
+  const game = course.game;
+  const lettersEmail = {
+    n: 'letters',
+    subject: `Want more than ${game}?`,
+    preview: 'Four free weekly letters from The Ludarium. One click adds you, and your lessons keep coming.',
+    html: [
+      `<p>Hi {{ subscriber.first_name | default: "there" }},</p>`,
+      `<p>A quick break from your ${esc(game)} lessons. The next one comes on its usual day.</p>`,
+      `<p>Besides the Academy, The Ludarium sends four free weekly letters. Each one is its own email, and you only get the ones you pick. Since you are learning ${esc(game)}, ${LETTERS[lead].name} is the natural next step.</p>`,
+      ...letterOrder(lead).flatMap((k) => [
+        `<p><strong>${cap(LETTERS[k].name)}, every ${LETTERS[k].day}.</strong> ${esc(LETTERS[k].blurb)}</p>`,
+        `<p><a href="${joinUrl(k)}"><strong>Add me to ${LETTERS[k].name} &rarr;</strong></a></p>`,
+      ]),
+      `<p>One click is all it takes. You already confirmed your email for the course, so there is no form to fill in. Not for you? Do nothing, and your lessons carry on as before.</p>`,
+      `<p>Levi</p>`,
+      `<p>The Ludarium</p>`,
+      `<p style="font-size:13px;color:#6b5f52">Busy stretch? <a href="${PAUSE}">Pause your Academy lessons for two weeks</a>. They pick up where you left off.</p>`,
+    ].join('\n'),
+  };
+  if (emails.length > 3) emails.splice(3, 0, lettersEmail);
   fs.writeFileSync(path.join(out, `${slug}.json`), JSON.stringify({ slug, game: course.game, title: course.title, emails }, null, 1));
   fs.writeFileSync(
     path.join(out, `${slug}.html`),
