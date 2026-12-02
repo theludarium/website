@@ -1,0 +1,299 @@
+{
+  "iso2": "CZ",
+  "country": "Czechia",
+  "researchedOn": "2026-12-01",
+  "summary": "Czechia is above all a card-playing country: in a 2022 Nielsen Admosphere survey, classic card games such as prší, žolíky, poker and kanasta were the favourite type for 31% of players, ahead of classic and modern board games at 20% each. Mariáš is the national card game, and Dostihy a sázky, a home-grown horse racing take on Monopoly from 1984, is the best-selling board game in Czech and Slovak history at about two million copies. Czechia is also a design powerhouse: Krycí jména (Codenames), by Vlaada Chvátil and Czech Games Edition, has sold more than 12 million copies abroad.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Mariáš",
+      "localName": "Mariáš",
+      "slug": "marias",
+      "kind": "card",
+      "why": "Mariáš is the Czech national card game, played with the 32-card German-suited pack in pubs and clubs, with a national league in its bidding form and a federation, the Český svaz mariáše, founded in 1986.",
+      "evidence": [
+        {
+          "url": "https://www.pagat.com/national/czech.html",
+          "title": "Card games in the Czech Republic",
+          "publisher": "Pagat.com (John McLeod)",
+          "supports": "Calls Mariáš \"the national game, which seems to be by far the most popular game in the Czech republic\"."
+        },
+        {
+          "url": "https://www.pagat.com/marriage/marias.html",
+          "title": "Mariáš",
+          "publisher": "Pagat.com (John McLeod)",
+          "supports": "\"Mariáš is the most popular card game in the Czech Republic and in Slovakia.\""
+        },
+        {
+          "url": "https://www.novinky.cz/clanek/domaci-v-cesku-propukla-pokerova-manie-40205238",
+          "title": "V Česku propukla pokerová mánie",
+          "publisher": "Novinky.cz / Právo (16 August 2008)",
+          "supports": "Says that in pubs mariáš, \"v ČR mnohem tradičnější karetní hra\", held \"jasný monopol\" until poker arrived."
+        },
+        {
+          "url": "https://www.e15.cz/magazin/klatovsky-mariasnik-kraci-za-titulem-857640",
+          "title": "Klatovský mariášník kráčí za titulem",
+          "publisher": "E15 (3 June 2009)",
+          "supports": "Describes the national league (\"národní liga\") in licitovaný mariáš, where a top player enters about thirty tournaments a season and the best fifteen results count; calls it \"tahle ryze česká hra\" and notes a big influx of young players."
+        },
+        {
+          "url": "https://cs.wikipedia.org/wiki/Mariáš",
+          "title": "Mariáš",
+          "publisher": "Wikipedia (Czech)",
+          "supports": "\"Velkou popularitu si získala zejména soutěžní forma licitovaného mariáše\"; the Český svaz mariáše marked 20 years in 2006."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "New slug marias. Reference sources agree it is the most popular Czech card game, but no survey names it: the 2022 Nielsen Admosphere survey gives prší, žolíky, poker and kanasta as examples of the favourite type, not mariáš. No current league or federation membership figure was found."
+    },
+    {
+      "rank": 2,
+      "name": "Prší (Czech Crazy Eights)",
+      "localName": "Prší",
+      "slug": "prsi",
+      "kind": "card",
+      "why": "Prší, the Czech shedding game in the Crazy Eights and Mau-Mau family, is named first among the classic card games that lead Czech players' preferences.",
+      "evidence": [
+        {
+          "url": "https://www.mediaguru.cz/clanky/2022/12/nejvetsim-inzerentem-v-segmentu-stolnich-her-je-letos-hasbro/",
+          "title": "Největším inzerentem v segmentu stolních her je letos Hasbro",
+          "publisher": "MediaGuru (13 December 2022), citing a Nielsen Admosphere online survey of about 500 respondents aged 15+ from the Český národní panel",
+          "supports": "\"V popularitě u nás vedou klasické karetní hry jako žolíky, prší nebo poker\", named as favourites \"31 % hráčů\" and by 40% of those over 45."
+        },
+        {
+          "url": "https://www.pagat.com/national/czech.html",
+          "title": "Card games in the Czech Republic",
+          "publisher": "Pagat.com (John McLeod)",
+          "supports": "Lists Prší as \"the Czech version of Crazy Eights, whose name means 'it is raining'\"."
+        },
+        {
+          "url": "https://cs.wikipedia.org/wiki/Prší",
+          "title": "Prší",
+          "publisher": "Wikipedia (Czech)",
+          "supports": "\"Prší je v Česku hraná varianta hry mau-mau\"; \"Hraje se s mariášovými kartami.\" Sevens make the next player draw two, aces skip, and the svršek changes suit."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "New slug prsi rather than macao. Romanian Macao (the existing macao slug) is played with a 52-card pack plus jokers and its own special cards; Prší uses the 32-card German-suited mariáš pack, with sevens, aces and the svršek as the special cards, and descends from German Mau-Mau. Czech players never call it macao. If the atlas later wants one Crazy Eights family slug, prsi, macao and Polish Makao would merge there. The survey names prší only as an example of the top category, so its rank against mariáš is judgment."
+    },
+    {
+      "rank": 3,
+      "name": "Ludo",
+      "localName": "Člověče, nezlob se!",
+      "slug": "ludo",
+      "kind": "board",
+      "why": "Člověče, nezlob se!, the Czech Mensch ärgere Dich nicht, is the classic board game nearly every Czech knows, sold in Czech lands since the 19th century and still a popular title in shops.",
+      "evidence": [
+        {
+          "url": "https://www.seznamzpravy.cz/clanek/magazin-zivotni-styl-nejslavnejsi-deskove-hry-262434",
+          "title": "Jsi na řadě! Znáte všech 10 nejslavnějších deskových her?",
+          "publisher": "Seznam Zprávy (1 November 2024)",
+          "supports": "\"Největší klasikou, prodávanou v českých zemích už od 19. století, kterou zná asi každý, je hra Člověče, nezlob se!\""
+        },
+        {
+          "url": "https://www.newstream.cz/enjoy/co-cech-to-deskovkar-deskovym-hram-se-na-trhu-dari",
+          "title": "Co Čech, to \"deskovkář\". Deskovým hrám se na trhu daří",
+          "publisher": "Newstream, ČTK report (5 March 2023)",
+          "supports": "\"K oblíbeným titulům v Česku podle Daniela Grofa z obchodu Svět her patří stále Člověče, nezlob se.\""
+        },
+        {
+          "url": "https://forbes.cz/deskove-hry-uz-davno-nejsou-jen-clovece-nezlob-se-tohle-je-jedenact-tipu-na-ty-nejlepsi-z-nich/",
+          "title": "Deskovky už dávno nejsou jen Člověče, nezlob se",
+          "publisher": "Forbes Česko (headline only; the article body could not be read)",
+          "supports": "The headline uses Člověče, nezlob se as the shorthand for what Czechs picture as a board game."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Counted as ludo under the settled rule for Mensch ärgere Dich nicht and its local versions. No play-frequency data names it."
+    },
+    {
+      "rank": 4,
+      "name": "Rummy",
+      "localName": "Žolíky",
+      "slug": "rummy",
+      "kind": "card",
+      "why": "Žolíky, a rummy game for two decks plus jokers, is named first among the classic card games that Czech players prefer, and is widespread among middle-aged and older Czechs.",
+      "evidence": [
+        {
+          "url": "https://www.mediaguru.cz/clanky/2022/12/nejvetsim-inzerentem-v-segmentu-stolnich-her-je-letos-hasbro/",
+          "title": "Největším inzerentem v segmentu stolních her je letos Hasbro",
+          "publisher": "MediaGuru (13 December 2022), citing a Nielsen Admosphere online survey of about 500 respondents aged 15+ from the Český národní panel",
+          "supports": "\"V popularitě u nás vedou klasické karetní hry jako žolíky, prší nebo poker\"; classic card games are the favourite type for 31% of players."
+        },
+        {
+          "url": "https://cs.wikipedia.org/wiki/Žolíky",
+          "title": "Žolíky",
+          "publisher": "Wikipedia (Czech)",
+          "supports": "Describes it as \"velmi podobná hře Rummy\", played with two 52-card French packs plus 4 jokers (108 cards), and \"rozšířené mezi střední a starší generací i v Česku a na Slovensku\"."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Uses the shared rummy slug, since žolíky is a rummy game with standard cards. Poker and kanasta (canasta) are named in the same survey category and are close alternatives."
+    },
+    {
+      "rank": 5,
+      "name": "Chess",
+      "localName": "Šachy",
+      "slug": "chess",
+      "kind": "board",
+      "why": "Chess has the largest organized base of any Czech tabletop game, with 22,790 federation members in 2023 and more than 2,100 new registrations that year, and classic board games like chess and draughts are the favourite type for a fifth of Czech players.",
+      "evidence": [
+        {
+          "url": "https://www.chess.cz/wp-content/uploads/2024/04/Zprava_VV_SSCR_2023.pdf",
+          "title": "Zpráva VV ŠSČR 2023 (annual report to the 2024 conference)",
+          "publisher": "Šachový svaz České republiky",
+          "supports": "\"prošlo v roce 2023 celkem 22.790 členů (o 1256 více jak vloni), z toho 14.328 s registrací\"; also \"více než 2100 registrací nových členů\" in 2023."
+        },
+        {
+          "url": "https://www.mediaguru.cz/clanky/2022/12/nejvetsim-inzerentem-v-segmentu-stolnich-her-je-letos-hasbro/",
+          "title": "Největším inzerentem v segmentu stolních her je letos Hasbro",
+          "publisher": "MediaGuru (13 December 2022), citing a Nielsen Admosphere online survey of about 500 respondents aged 15+ from the Český národní panel",
+          "supports": "Classic board games such as chess and draughts tie for second place with modern board games, each the favourite type of 20% of players, with older respondents leaning to the classics."
+        }
+      ],
+      "confidence": "high",
+      "notes": "Ranked below the card games because the survey puts classic card games (31%) above classic board games (20%). Dáma (draughts) shares the survey category but has no comparable organized base in the sources found."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "Dostihy a sázky",
+      "localName": "Dostihy a sázky",
+      "slug": "dostihy-a-sazky",
+      "kind": "board",
+      "why": "Dostihy a sázky, a horse racing and betting game modelled on Monopoly and first published in 1984, is the best-selling board game in Czech and Slovak history at about two million copies, and still sells about 25,000 a year.",
+      "evidence": [
+        {
+          "url": "https://www.newstream.cz/enjoy/co-cech-to-deskovkar-deskovym-hram-se-na-trhu-dari",
+          "title": "Co Čech, to \"deskovkář\". Deskovým hrám se na trhu daří",
+          "publisher": "Newstream, ČTK report (5 March 2023)",
+          "supports": "\"Historicky nejúspěšnějším titulem jsou na tuzemském a slovenském trhu Dostihy a sázky\"; \"prodalo se ho již dva miliony kopií\" (Michal Požárek, Planeta Her)."
+        },
+        {
+          "url": "https://cc.cz/hrali-jsme-dostihy-s-vnuckou-jejich-autora-porad-byla-v-distancu-v-realu-jich-proda-25-tisic-rocne/",
+          "title": "Hráli jsme Dostihy s vnučkou jejich autora. Pořád byla v distancu, v reálu jich prodá 25 tisíc ročně",
+          "publisher": "CzechCrunch (1 November 2024)",
+          "supports": "\"Dino prodává každý rok stabilních 25 tisíc kusů.\" Invented by Ladislav Mareš, first published in 1984."
+        },
+        {
+          "url": "https://www.seznamzpravy.cz/clanek/magazin-zivotni-styl-nejslavnejsi-deskove-hry-262434",
+          "title": "Jsi na řadě! Znáte všech 10 nejslavnějších deskových her?",
+          "publisher": "Seznam Zprávy (1 November 2024)",
+          "supports": "\"Nekorunovaným králem českých a slovenských deskových her jsou Dostihy a sázky\"; \"Vznikly jako obdoba Monopolů, prodaly se jich už asi dva miliony kopií.\""
+        }
+      ],
+      "confidence": "high",
+      "notes": "New slug dostihy-a-sazky. A separate game from Monopoly with its own designer and publisher (now Dino Toys), so not merged with monopoly. The two million figure is a retailer's estimate repeated by the press, not audited sales."
+    },
+    {
+      "rank": 2,
+      "name": "Monopoly",
+      "localName": "Monopoly",
+      "slug": "monopoly",
+      "kind": "board",
+      "why": "Monopoly is the best-selling game at Mall.cz, is named as a typical modern board game in the national preference survey, and its owner Hasbro was the biggest game advertiser in Czechia in 2022.",
+      "evidence": [
+        {
+          "url": "https://www.newstream.cz/enjoy/co-cech-to-deskovkar-deskovym-hram-se-na-trhu-dari",
+          "title": "Co Čech, to \"deskovkář\". Deskovým hrám se na trhu daří",
+          "publisher": "Newstream, ČTK report (5 March 2023)",
+          "supports": "\"Monopoly jsou nejprodávanější hrou na e-shopu Mall.cz.\" Planeta Her also names Monopoly among games with strong interest: \"Zájem je podle něj ale také o Carcassonne, Dixit, Uno nebo Monopoly.\""
+        },
+        {
+          "url": "https://www.mediaguru.cz/clanky/2022/12/nejvetsim-inzerentem-v-segmentu-stolnich-her-je-letos-hasbro/",
+          "title": "Největším inzerentem v segmentu stolních her je letos Hasbro",
+          "publisher": "MediaGuru (13 December 2022), citing a Nielsen Admosphere online survey of about 500 respondents aged 15+ from the Český národní panel",
+          "supports": "Modern board games \"(jako Monopoly, Activity atd.)\" are the favourite type of 20% of players; Hasbro Gaming, whose games include Monopoly, placed ads worth \"přes 17 milionů korun\" from January to October 2022, more than any other game company."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Retailer statements are supporting evidence; no title-level sales total for Czechia was found."
+    },
+    {
+      "rank": 3,
+      "name": "Activity",
+      "localName": "Activity",
+      "slug": "activity",
+      "kind": "board",
+      "why": "Activity, Piatnik's drawing, miming and describing party game, is one of the two examples the national survey uses for modern board games and is called a cult game especially popular in Czechia.",
+      "evidence": [
+        {
+          "url": "https://www.mediaguru.cz/clanky/2022/12/nejvetsim-inzerentem-v-segmentu-stolnich-her-je-letos-hasbro/",
+          "title": "Největším inzerentem v segmentu stolních her je letos Hasbro",
+          "publisher": "MediaGuru (13 December 2022), citing a Nielsen Admosphere online survey of about 500 respondents aged 15+ from the Český národní panel",
+          "supports": "Modern board games \"(jako Monopoly, Activity atd.)\" are the favourite type of 20% of players."
+        },
+        {
+          "url": "https://www.seznamzpravy.cz/clanek/magazin-zivotni-styl-nejslavnejsi-deskove-hry-262434",
+          "title": "Jsi na řadě! Znáte všech 10 nejslavnějších deskových her?",
+          "publisher": "Seznam Zprávy (1 November 2024)",
+          "supports": "Names \"Aktivity (Rakousko)\" among the cult board games \"zvláště oblíbeným v tuzemsku\", next to Logik and Carcassonne."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "New slug activity (Piatnik, Austria, 1990). Party game of drawing, miming and describing, the same family as Pictionary; kept as a tabletop pick because it is a boxed board game with a track and teams, like Imagem e Ação. No Czech sales figure was found."
+    },
+    {
+      "rank": 4,
+      "name": "Carcassonne",
+      "localName": "Carcassonne",
+      "slug": "carcassonne",
+      "kind": "tile",
+      "why": "Carcassonne is called a cult game especially popular in Czechia, a major retailer names it first among the games with strong demand, and the national survey uses it as an example of modern games.",
+      "evidence": [
+        {
+          "url": "https://www.seznamzpravy.cz/clanek/magazin-zivotni-styl-nejslavnejsi-deskove-hry-262434",
+          "title": "Jsi na řadě! Znáte všech 10 nejslavnějších deskových her?",
+          "publisher": "Seznam Zprávy (1 November 2024)",
+          "supports": "Names \"Carcassone (Německo)\" among the cult board games \"zvláště oblíbeným v tuzemsku\"."
+        },
+        {
+          "url": "https://www.newstream.cz/enjoy/co-cech-to-deskovkar-deskovym-hram-se-na-trhu-dari",
+          "title": "Co Čech, to \"deskovkář\". Deskovým hrám se na trhu daří",
+          "publisher": "Newstream, ČTK report (5 March 2023)",
+          "supports": "Planeta Her's Michal Požárek: \"Zájem je podle něj ale také o Carcassonne, Dixit, Uno nebo Monopoly.\""
+        },
+        {
+          "url": "https://www.mediaguru.cz/clanky/2022/12/nejvetsim-inzerentem-v-segmentu-stolnich-her-je-letos-hasbro/",
+          "title": "Největším inzerentem v segmentu stolních her je letos Hasbro",
+          "publisher": "MediaGuru (13 December 2022), citing a Nielsen Admosphere online survey of about 500 respondents aged 15+ from the Český národní panel",
+          "supports": "Carcassonne is one of the examples of modern card and board games (with Exploding Kittens, Uno, Bang! and Dračí doupě), a type named as favourite by 8% of players."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Close alternatives: UNO and Dixit (both named by Planeta Her), Výbušná koťátka (Exploding Kittens) and Scrabble (named among Alza.cz bestsellers in the same ČTK report)."
+    },
+    {
+      "rank": 5,
+      "name": "Codenames",
+      "localName": "Krycí jména",
+      "slug": "codenames",
+      "kind": "card",
+      "why": "Krycí jména, designed in Czechia by Vlaada Chvátil and published by Czech Games Edition, is the most successful Czech game abroad and still tops a major Czech hobby retailer's monthly bestseller list.",
+      "evidence": [
+        {
+          "url": "https://www.newstream.cz/enjoy/co-cech-to-deskovkar-deskovym-hram-se-na-trhu-dari",
+          "title": "Co Čech, to \"deskovkář\". Deskovým hrám se na trhu daří",
+          "publisher": "Newstream, ČTK report (5 March 2023)",
+          "supports": "\"Nejúspěšnější českou hrou v zahraničí jsou naopak Krycí jména, vyšla ve 35 jazycích a prodalo se jí přes 12 milionů kusů.\""
+        },
+        {
+          "url": "https://cc.cz/nejslavnejsi-ceska-stolni-hra-ziskala-oscara-a-prodala-miliony-kusu-ted-slavi-10-let-s-jeste-lepsi-verzi/",
+          "title": "Česká hra získala Oscara, spolupracuje s Disney i Marvelem. Teď Krycí jména slaví 10 let s vylepšenou verzí",
+          "publisher": "CzechCrunch (29 May 2025)",
+          "supports": "\"Patří mezi absolutně nejúspěšnější české hry\"; says the game sells better than both Kingdom Come: Deliverance board games combined."
+        },
+        {
+          "url": "https://www.tlamagames.com/en/best-selling-01-2026",
+          "title": "Best-selling games 01/26",
+          "publisher": "Tlama Games (retailer bestseller page, viewed 2026-12-01)",
+          "supports": "Krycí jména at number 2 and Krycí jména: Duet at number 3 for January 2026."
+        }
+      ],
+      "confidence": "low",
+      "notes": "The big sales figures are worldwide; no source measures how many Czechs play it, and the ČTK report explicitly frames it as a success abroad. Kept over UNO and Dixit on its domestic retail showing and cultural weight, which is judgment."
+    }
+  ],
+  "openQuestions": "The only national survey found (Nielsen Admosphere for MediaGuru, 2022, about 500 online respondents) ranks game types, not titles; it names prší, žolíky, poker and kanasta as examples of the leading type but not mariáš, so mariáš's first place rests on Pagat and Czech reference sources. A 2017 PerfectCrowdCZ and Albi survey (69% of Czechs play board or party games at least once a year, per Novinky.cz, 19 July 2017) names no games. No ČSÚ or STEM data on specific games, no Albi or Mindok sales ranking, and no current Český svaz mariáše membership figure were found. Prší was given its own slug instead of macao; see its notes. Poker, kanasta (canasta) and dáma (draughts) are the strongest traditional alternatives; UNO, Dixit, Výbušná koťátka (Exploding Kittens) and Scrabble the strongest modern ones. A CT24 piece about a mariáš team at the London 2012 Olympics was found but is satire in the opinion section, so it is not cited."
+}

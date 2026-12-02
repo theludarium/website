@@ -103,7 +103,7 @@ The five mini-games are the variations, and you can invent your own using the on
 
 ## Where the world plays it
 
-Dobble is a family favorite in many countries, and [Poland](/world/poland/) is a standout. Polish publishers interviewed for the National Centre for Culture named it as an evergreen that sells well year after year, and one estimated its print runs there were probably in the hundreds of thousands. See what else Poland plays, and explore the rest of the world, on [The Game Atlas](/world/).
+Dobble is a family favorite in many countries, and [Poland](/world/poland/) is a standout. Polish publishers interviewed for the National Centre for Culture named it as an evergreen that sells well year after year, and one estimated its print runs there were probably in the hundreds of thousands. The Atlas also ranks it in [Belgium](/world/belgium/). See what else Poland plays, and explore the rest of the world, on [The Game Atlas](/world/).
 
 ## Sources
 

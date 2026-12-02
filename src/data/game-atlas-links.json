@@ -721,5 +721,53 @@
   "cuarenta": {
     "href": "/articles/how-to-play-cuarenta/",
     "label": "How to play Cuarenta"
+  },
+  "wiezen": {
+    "href": "/articles/how-to-play-wiezen/",
+    "label": "How to play wiezen"
+  },
+  "manille": {
+    "href": "/articles/how-to-play-manille/",
+    "label": "How to play manille"
+  },
+  "hearts": {
+    "href": "/articles/how-to-play-hearts/",
+    "label": "How to play Hearts"
+  },
+  "cacho": {
+    "href": "/articles/how-to-play-cacho/",
+    "label": "How to play cacho"
+  },
+  "marias": {
+    "href": "/articles/how-to-play-marias/",
+    "label": "How to play mariáš"
+  },
+  "prsi": {
+    "href": "/articles/how-to-play-prsi/",
+    "label": "How to play prší"
+  },
+  "dostihy-a-sazky": {
+    "href": "/articles/how-to-play-dostihy-a-sazky/",
+    "label": "How to play Dostihy a sázky"
+  },
+  "activity": {
+    "href": "/articles/how-to-play-activity/",
+    "label": "How to play Activity"
+  },
+  "ulti": {
+    "href": "/articles/how-to-play-ulti/",
+    "label": "How to play ulti"
+  },
+  "gazdalkodj-okosan": {
+    "href": "/articles/how-to-play-gazdalkodj-okosan/",
+    "label": "How to play Gazdálkodj okosan!"
+  },
+  "schnapsen": {
+    "href": "/articles/how-to-play-schnapsen/",
+    "label": "How to play Schnapsen"
+  },
+  "azul": {
+    "href": "/academy/azul/how-to-play-azul/",
+    "label": "How to play Azul"
   }
 }

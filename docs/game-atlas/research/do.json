@@ -1,0 +1,191 @@
+{
+  "iso2": "DO",
+  "country": "Dominican Republic",
+  "researchedOn": "2026-12-01",
+  "summary": "Dominoes is the Dominican Republic's great social game, played morning, afternoon and night in streets and homes with the double six set, and backed by a national federation that has won world titles and hosted a world championship in Santo Domingo. Chess has a federation and a national championship dating back to 1926, and a small draughts federation holds its own national title. Evidence on modern games is thin: Monopoly is named as a family classic, and Yu-Gi-Oh! has a national championship big enough to bring a Championship Series to Santo Domingo in 2027.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Dominoes",
+      "localName": "Dominó",
+      "slug": "dominoes",
+      "kind": "tile",
+      "why": "Dominoes is played by tens of thousands of Dominicans in town and country, its federation counts about 4,000 registered players in 25 associations, and the national team has won a world title.",
+      "evidence": [
+        {
+          "url": "https://diariolibre.com/opinion/columnistas/2026/01/29/domino--la-republica-de-las-fichas/3419598",
+          "title": "Dominó: la república de las fichas (title from URL)",
+          "publisher": "Diario Libre (Aníbal de Castro, column), January 2026",
+          "supports": "\"Los dominicanos amamos el dominó con una fidelidad que rara vez se cuestiona.\" \"Es un juego que acompaña el latido social del país.\" \"El dominó dominicano rara vez ocurre en estricta intimidad.\""
+        },
+        {
+          "url": "https://elnuevodiario.com.do/el-domino-como-deporte-se-sigue-masificando-en-el-pais/",
+          "title": "El dominó como deporte se sigue masificando en el país (title from URL)",
+          "publisher": "El Nuevo Diario (William Aish), 30 August 2018",
+          "supports": "\"Decenas de miles de dominicanos practican la disciplina del dominó, aun cuando muchos de ellos no lo hacen de manera formal.\" The federation \"tiene adscritos unos 4 mil jugadores de dominó formalmente, diseminados entre las 25 asociaciones\", per its president Horacio Bakemón Rodríguez."
+        },
+        {
+          "url": "https://acento.com.do/cultura/domino-9463164.html",
+          "title": "Dominó (De palabra en palabra)",
+          "publisher": "Acento (Roberto Guzmán, Academia Dominicana de la Lengua), 02/03/2025",
+          "supports": "Calls dominoes one of Dominicans' favorite pastimes, played \"tanto en los campos como en las ciudades\"; players \"casi siempre se acomodan para jugar con doble seis y llevar las cuentas hasta un ciento\"."
+        },
+        {
+          "url": "https://cdn.com.do/deportes/por-todo-lo-alto-inauguracion-iii-mundial-domino-santo-domingo-2022/",
+          "title": "Por todo lo alto inauguración III Mundial de Dominó Santo Domingo 2022 (title from URL)",
+          "publisher": "CDN (Manuel Acevedo), 30 September 2022",
+          "supports": "\"El evento cuenta con más de 400 atletas, una cifra récord para los campeonatos mundiales de FEMUNDO\", hosted with the Dominican federation (FEDEDODO)."
+        },
+        {
+          "url": "https://eldia.com.do/republica-dominicana-gana-ix-campeonato-de-domino/",
+          "title": "República Dominicana gana IX Campeonato de Dominó",
+          "publisher": "El Día, 13 June 2011",
+          "supports": "\"la República Dominicana se coronó campeona mundial del IX campeonato de Dominó\", \"Con la participación de 19 países del mundo\", organized by the Federación Internacional de Dominó (FID)."
+        }
+      ],
+      "confidence": "high",
+      "notes": "The 4,000 registered players figure is from 2018 and comes from the federation's president; the federation's name appears as Fedodo or Fededodo in different sources. 'Decenas de miles' is the reporter's estimate, not a count."
+    },
+    {
+      "rank": 2,
+      "name": "Chess",
+      "localName": "Ajedrez",
+      "slug": "chess",
+      "kind": "board",
+      "why": "The Dominican Chess Federation runs a national championship first held in 1926, counts 686 registered players, and organized or joined 139 tournaments in 2020 alone.",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dominican_Chess_Championship",
+          "title": "Dominican Chess Championship",
+          "publisher": "Wikipedia",
+          "supports": "The first national championship was held in 1926; it is organized by the Federación Dominicana de Ajedrez, whose current form dates to 1965, and the winners list covers most years to 2019."
+        },
+        {
+          "url": "https://eldinero.com.do/?p=239080",
+          "title": "República Dominicana cuenta con 686 ajedrecistas",
+          "publisher": "elDinero (Karla Alcántara), 20 July 2023",
+          "supports": "\"Analytica registra 686 ajedrecistas criollos, por debajo de los 4,603 beisbolistas,\" \"3,306 baloncestistas y 2,367 voleibolistas.\" Local chess sets cost \"entre RD$349 y RD$515.\""
+        },
+        {
+          "url": "https://www.diariolibre.com/deportes/el-ajedrez-de-rd-se-crece-en-un-ano-de-pandemia-NA23104823",
+          "title": "El ajedrez dominicano se crece en un año de pandemia",
+          "publisher": "Diario Libre (Carlos Sánchez G.), 3 December 2020",
+          "supports": "The federation \"ha participado u organizado en 139 torneos, de los que 84 los ha montado de manera directa, de manera virtual\"; its executive director says \"cada día más se suman instituciones que realizan actividades ligadas al ajedrez\"."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "686 is a count of registered athletes, far below casual play, which was not measured. An elDinero line projecting \"500,000 jugadores\" for 2024 sits in a paragraph on global FIDE numbers and does not clearly refer to the Dominican Republic, so it is not used."
+    },
+    {
+      "rank": 3,
+      "name": "Draughts (international draughts)",
+      "localName": "Damas",
+      "slug": "international-draughts",
+      "kind": "board",
+      "why": "A Dominican draughts federation, a member of the world federation, held its 20th national championship in 2025.",
+      "evidence": [
+        {
+          "url": "https://results.fmjd.org/tournaments/2025/f_275",
+          "title": "XX National Championship Dominican Rep March 2025",
+          "publisher": "FMJD (World Draughts Federation) results database",
+          "supports": "XX National Championship of the Dominican Republic, 10 to 15 March 2025, Río San Juan, organized by the Dominican Draughts Federation, played on the 100 square board (Classic 100) under FMJD rules."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Uses the 'international-draughts' slug because the federation's championship is played on the 10 by 10 board; which board casual Dominican damas players use was not found. A blog post naming the federation FEDOJDATA (Federación Dominicana de Juegos de Damas o Tablero) appeared in search results but returned 404 when opened. No Dominican press coverage and no player count were found; the FMJD page suggests about 28 entrants but does not label the number clearly."
+    },
+    {
+      "rank": 4,
+      "name": "Casino (Dominican casino)",
+      "localName": "Casino",
+      "slug": "kasino",
+      "kind": "card",
+      "why": "Casino, the fishing card game, is the first game Pagat describes for the Dominican Republic, played to 21 points with local scoring rules.",
+      "evidence": [
+        {
+          "url": "https://www.pagat.com/national/dominican.html",
+          "title": "Card games in the Dominican Republic",
+          "publisher": "Pagat.com (John McLeod, from information by Humbernio Lockward), last updated 10 October 2016",
+          "supports": "Describes a Dominican version of Casino that \"features restrictions on scoring when a player or team nears the target score of 21\", alongside Tres y Dos and Culo Sucio (El Cagado), a Dominican Old Maid."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Reuses the 'kasino' slug (Sweden's Kasino) because it is the same fishing game family (Cassino); the Dominican name is Casino. Not a house game: it is played between players, not against a dealer. One reference source only, and it makes no popularity claim; two searches of Dominican press found nothing on card play."
+    },
+    {
+      "rank": 5,
+      "name": "Parchís (Dominican parché)",
+      "localName": "Parché",
+      "slug": "parchis",
+      "kind": "board",
+      "why": "A Dominican journalist names parché, the local word for parchís, with Monopoly, cards and dominoes as the classic games for a family evening.",
+      "evidence": [
+        {
+          "url": "https://diariolibre.com/usa/revista/los-juegos-clasicos-regresan-para-combatir-horas-de-aburrimiento-IM18056608",
+          "title": "Los juegos clásicos regresan para combatir horas de aburrimiento (title from URL)",
+          "publisher": "Diario Libre (Jeury Frías), 2 April 2020",
+          "supports": "\"¿Qué tal una partida en familia de Monopolio, parché, cartas o dominó?\" \"Los juegos de mesa son ideales para hacer esta cuarentena un poco más llevadera y unir a todos los miembros de la familia.\""
+        }
+      ],
+      "confidence": "low",
+      "notes": "One mention in a lockdown suggestion piece, not a measure of play. 'Parché' is read as the Dominican name for parchís, but no source defines it; it could be a ludo style board. Shares the 'parchis' slug with Spain. Hoyito, a mancala game named by Wikipedia as traditional in the Dominican Republic, was considered, but no source was found on how widely it is played."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "Monopoly",
+      "localName": "Monopolio",
+      "slug": "monopoly",
+      "kind": "board",
+      "why": "Monopoly is named in Dominican press as a classic family game, and a Dominican made property trading game copies its formula.",
+      "evidence": [
+        {
+          "url": "https://diariolibre.com/usa/revista/los-juegos-clasicos-regresan-para-combatir-horas-de-aburrimiento-IM18056608",
+          "title": "Los juegos clásicos regresan para combatir horas de aburrimiento (title from URL)",
+          "publisher": "Diario Libre (Jeury Frías), 2 April 2020",
+          "supports": "\"¿Qué tal una partida en familia de Monopolio, parché, cartas o dominó?\""
+        },
+        {
+          "url": "https://diariolibre.com/revista/buena-vida/2024/01/05/opciones-de-juegos-de-mesa-dominicanos/2565804",
+          "title": "Cinco juegos de mesa dominicanos, ¿los conoces?",
+          "publisher": "Diario Libre (Joan Prats), 5 January 2024",
+          "supports": "Lists Súper banco República Dominicana, sold through Gomarket, as \"una herramienta para aprender sobre las complejidades del mundo de las finanzas\", based on buying and trading real estate."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Súper banco is a Monopoly style game, not a licensed Monopoly product, and is cited only as a sign the format is familiar. No Dominican sales data or survey was found, and no licensed Dominican edition of Monopoly turned up."
+    },
+    {
+      "rank": 2,
+      "name": "Yu-Gi-Oh! Trading Card Game",
+      "localName": "Yu-Gi-Oh!",
+      "slug": "yugioh",
+      "kind": "card",
+      "why": "The Dominican Republic has held a Yu-Gi-Oh! national championship since at least 2017, the 2025 edition drew 153 duelists, and Santo Domingo will host a Yu-Gi-Oh! Championship Series in February 2027.",
+      "evidence": [
+        {
+          "url": "https://ygoprodeck.com/tournament/dominican-republic-national-championship-2025-3097",
+          "title": "Dominican Republic National Championship 2025",
+          "publisher": "YGOPRODECK (independent results database)",
+          "supports": "Dominican Republic National Championship 2025, 18 May 2025, 153 duelists, Tier 3."
+        },
+        {
+          "url": "https://www.yugioh-card.com/en/events-item/2027-ycs-santo-domingo/",
+          "title": "Yu-Gi-Oh! Championship Series Santo Domingo, Dominican Republic 2027",
+          "publisher": "Konami (official Yu-Gi-Oh! TCG site)",
+          "supports": "The event \"will take place in Santo Domingo, Dominican Republic on February 26-28, 2027\" at the Gran Salón de Eventos de Sambil Santo Domingo."
+        },
+        {
+          "url": "https://yugiohblog.konami.com/2017/championships/latin-america-nationals-2017-dominican-republic/",
+          "title": "Latin America Nationals 2017: Dominican Republic",
+          "publisher": "Konami Yu-Gi-Oh! blog, 29 August 2017",
+          "supports": "Reports the crowning of a \"National Champion of the Dominican Republic\" in 2017."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Two of three sources are the publisher's own; the attendance figure comes from an independent results site. Organized play is shown, not how many Dominicans play casually. Pokémon TCG also has a league in Santo Domingo, but only single venue listings were found, so it is not listed."
+    }
+  ],
+  "openQuestions": "Only two modern games could be defended, both low. No Dominican survey, sales data or toy market figures by title were found; Día de Reyes toy coverage (El Día, Diario Libre) names dolls, bikes and educational toys, not specific board games, and gift suggestion lists (such as an Acento piece naming \"monopolios\" and chess sets) are not enough on their own. UNO appeared only as a phone app in the 2020 Diario Libre piece, and Jenga, Scrabble and Catan turned up only in wire or general articles with no Dominican content. The only Santo Domingo board game café found (Playboard Café) is a single directory listing. Dominican made games in the January 2024 Diario Libre list (Conversaciones en Familia, Finanzas sin filtro, Conóceme, Jack Rabbitts) have no evidence of wide play. Hoyito (mancala) is named as traditional, but search results describe it as a rural children's game, and that could not be confirmed from a page that opened. Bridge has a Santo Domingo club (Acento search result) but no sign of wide play. The order of draughts, casino and parchís is a judgment call: draughts has the only organized play evidence, while parchís is probably more common at home but has the thinnest source. The web search budget was shared and about 48 searches were used."
+}

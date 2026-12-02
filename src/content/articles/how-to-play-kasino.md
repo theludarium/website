@@ -115,7 +115,7 @@ The scoring cards themselves, the deal of four to each player and four to the ta
 
 ## Where the world plays it
 
-Kasino ranks among the traditional games on our page for [Sweden](/world/sweden/). Pagat describes the Nordic form as played in Sweden and Finland. See what the rest of the world plays on [The Game Atlas](/world/).
+Kasino ranks among the traditional games on our page for [Sweden](/world/sweden/). Pagat describes the Nordic form as played in Sweden and Finland. The Atlas also ranks it in the [Dominican Republic](/world/dominican-republic/). See what the rest of the world plays on [The Game Atlas](/world/).
 
 ## Sources
 

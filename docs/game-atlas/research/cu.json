@@ -1,0 +1,167 @@
+{
+  "iso2": "CU",
+  "country": "Cuba",
+  "researchedOn": "2026-12-01",
+  "summary": "Dominoes is Cuba's table game: it is played in pairs on street corners, in parks and at almost every celebration, and in the west of the island with a 55 tile double nine set. Chess holds a special place thanks to José Raúl Capablanca, with an annual Capablanca Memorial since 1962 and giant simultaneous events in Havana that have drawn thousands of players. Spanish deck brisca is the best documented card game, while modern published games are scarce on the island; the clearest case found is a small, organized Scrabble community in Havana.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Dominoes (Cuban double nine)",
+      "localName": "Dominó",
+      "slug": "dominoes",
+      "kind": "tile",
+      "why": "Cuba's own encyclopedia calls dominoes the people's favorite table game, second only to baseball as a national pastime, and it is played daily on corners and at nearly every celebration.",
+      "evidence": [
+        {
+          "url": "https://www.ecured.cu/Domin%C3%B3",
+          "title": "Dominó",
+          "publisher": "EcuRed (Cuban online encyclopedia)",
+          "supports": "Cuban section calls dominoes \"el juego de mesa preferido por el pueblo que habita entre el Cabo de San Antonio\" (and the other end of the island) and says it is \"Superado únicamente por el béisbol como deporte nacional\". The Cuban set \"Consta de 55 fichas, del 0 al 9.\""
+        },
+        {
+          "url": "https://www.diariolasamericas.com/america-latina/no-hay-sabado-sol-ni-fiesta-cubana-domino-n4259447",
+          "title": "Article on dominoes in Cuban life (title not captured; URL slug no-hay-sabado-sol-ni-fiesta-cubana-domino)",
+          "publisher": "CubaNet, republished by Diario Las Américas, 29 October 2022",
+          "supports": "\"es habitual encontrar grupos de personas jugando alrededor de una mesa en una esquina de barrio o en los parques\"; \"Este juego acompaña casi todas las celebraciones en la Isla\"; it \"ha pasado de generación en generación sin perder su fuerza\". Cuban dominoes uses values \"desde el blanco 0 hasta el doble 9\"."
+        },
+        {
+          "url": "https://oncubanews.com/deportes/cuba-pide-ser-sede-del-campeonato-mundial-de-domino-en-2023",
+          "title": "Cuba pide ser sede del campeonato mundial de dominó en 2023 (title from URL)",
+          "publisher": "OnCuba News (Redacción), 19 October 2022",
+          "supports": "\"Cuba ya organizó tres campeonatos mundiales de dominó, el primero de ellos en La Habana durante 2003\", an event with 150 pairs. The Cuban federation \"ha sido aprobada como miembro pleno\" of the world federation (Femundo); double nine is more established in western Cuba."
+        },
+        {
+          "url": "https://pagat.com/national/cuba.html",
+          "title": "Cuban Card and Domino Games",
+          "publisher": "Pagat.com (John McLeod), last updated 24 June 2021",
+          "supports": "\"Domino games are popular in Cuba\"; the four player partnership game (dominó de parejas) is \"The most usual version\"."
+        },
+        {
+          "url": "https://oncubanews.com/cuba/de-rusos-calores-y-juegos-de-domino",
+          "title": "De rusos, calores y juegos de dominó (title from URL)",
+          "publisher": "OnCuba News (Eric Caraballoso), 2 July 2023",
+          "supports": "Describes neighbors who, \"como cada tarde\", pass the time \"en la esquina jugando\" at the domino table."
+        }
+      ],
+      "confidence": "high",
+      "notes": "No count of players or federation members was found; the ranking rests on agreement across a Cuban encyclopedia, Cuban and diaspora press, and organized world championship play. The 55 tile double nine set is usual in the west; OnCuba says double nine is more established in western Cuba and that the 2006 and 2007 world championships Cuba hosted used the double six set."
+    },
+    {
+      "rank": 2,
+      "name": "Chess",
+      "localName": "Ajedrez",
+      "slug": "chess",
+      "kind": "board",
+      "why": "Chess is taught in Cuban schools, has an annual national championship and the Capablanca Memorial since the early 1960s, and Havana simultaneous events have drawn 6,840 boards in 1966 and 11,320 players in 2002.",
+      "evidence": [
+        {
+          "url": "https://en.chessbase.com/post/cuba-breaks-guinne-che-record",
+          "title": "Cuba breaks Guinness chess record",
+          "publisher": "ChessBase, 1 May 2004",
+          "supports": "Reports \"13,000 people that Cuban officials claimed had succeeded in surpassing the current Guinness World Record of 11,320 players\", a record \"set in Havana in December 2002\"; CNN placed the 2004 event in Revolution Plaza."
+        },
+        {
+          "url": "https://www.ecured.cu/XVII_Olimpiada_Mundial_de_Ajedrez",
+          "title": "XVII Olimpiada Mundial de Ajedrez",
+          "publisher": "EcuRed (Cuban online encyclopedia)",
+          "supports": "During the 1966 Havana Olympiad a giant simultaneous in the Plaza de la Revolución was held \"con 6840 tableros\", which for 35 years held the record as the largest in the world."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Capablanca_Memorial",
+          "title": "Capablanca Memorial",
+          "publisher": "Wikipedia",
+          "supports": "The tournament has been \"held annually in Cuba since 1962\"; the first edition was \"held from 29 April to 30 May 1962\" at the Habana Libre hotel."
+        },
+        {
+          "url": "https://www.ecured.cu/Campeonato_Nacional_Absoluto_de_Ajedrez",
+          "title": "Campeonato Nacional Absoluto de Ajedrez",
+          "publisher": "EcuRed (Cuban online encyclopedia)",
+          "supports": "Organized by INDER from 1961 and governed by the Federación Cubana de Ajedrez, the national championship has been held \"regularmente de forma anual\" since then."
+        },
+        {
+          "url": "https://efdeportes.com/efd139/ensenanza-aprendizaje-del-ajedrez-en-la-escuela.htm",
+          "title": "Propuesta de una colección de cuadernos de trabajo para la enseñanza-aprendizaje del ajedrez para los alumnos de preescolar, primero y segundo grado en la escuela primaria",
+          "publisher": "EFDeportes.com (José Antonio Pino Roque and others, Cuba), December 2009",
+          "supports": "Cuban physical education researchers write: \"El ajedrez en nuestro país se practica de forma masiva ya sea en las escuelas o en la comunidad\"."
+        }
+      ],
+      "confidence": "high",
+      "notes": "The 13,000 figure for 2004 is a claim by Cuban officials that ChessBase did not verify; ChessBase gives 11,320 for 2002 as players, other sources as boards. No current count of federated or school players was found, and Cuban academic papers say school chess has declined in recent years (search results from Universidad de Granma and CubaNet, not cited here)."
+    },
+    {
+      "rank": 3,
+      "name": "Brisca",
+      "localName": "Brisca",
+      "slug": "brisca",
+      "kind": "card",
+      "why": "Brisca, played with the 40 card Spanish deck, is the card game reference sources name as popular in Cuba, with its own Cuban variant, Muerte al Tres.",
+      "evidence": [
+        {
+          "url": "https://pagat.com/national/cuba.html",
+          "title": "Cuban Card and Domino Games",
+          "publisher": "Pagat.com (John McLeod), last updated 24 June 2021",
+          "supports": "Brisca \"is popular in Cuba, especially in a variant known as Muerte al Tres.\""
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Brisca",
+          "title": "Brisca",
+          "publisher": "Wikipedia",
+          "supports": "\"Muerte al Tres is a Cuban variant in which the aim is to \"hunt\" or \"kill\" the Three of trumps with the Ace of trumps.\""
+        },
+        {
+          "url": "https://www.thecubanhistory.com/?p=111099",
+          "title": "On the streets of Cuba: Of prohibited games and boliteros",
+          "publisher": "TheCubanHistory.com, 17 March 2019",
+          "supports": "Says the card games \"range from brisca to donkey (popular among Cubans)\" and \"have as their main attraction the economic rivalry.\""
+        }
+      ],
+      "confidence": "low",
+      "notes": "Same slug as Spain, Chile and other brisca countries. Pagat is the only reference that states its popularity in Cuba directly; TheCubanHistory.com is a compilation blog and its piece is about street betting, so it is used only as agreement. No Cuban press account, league or tournament for brisca was found; CubaNet pages that might mention card play blocked fetching. Burro (donkey), named in the same blog line, could not be sourced further."
+    },
+    {
+      "rank": 4,
+      "name": "Checkers (draughts)",
+      "localName": "Damas",
+      "slug": "checkers",
+      "kind": "board",
+      "why": "Damas is named with dominoes and chess as the games played at street corners in Havana and Santiago de Cuba.",
+      "evidence": [
+        {
+          "url": "https://oncubanews.com/canaldigital/galerias/por-el-camino/el-parque-del-domino-un-puente",
+          "title": "El parque del Dominó, un puente",
+          "publisher": "OnCuba News (Kaloian Santos), 19 October 2024",
+          "supports": "In the corners of Havana or Santiago de Cuba \"se juega al dominó, ajedrez o damas, pero sobre todo se conversa y se recuerda\"; the article is about Miami's Domino Park, which keeps that character."
+        }
+      ],
+      "confidence": "low",
+      "notes": "A single passing mention in an article about Miami. Which board and rules Cubans use for damas was not found, so the shared 'checkers' slug is a best guess. No Cuban draughts federation or tournament turned up in two searches."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "Scrabble (Spanish-language)",
+      "localName": "Scrabble",
+      "slug": "scrabble",
+      "kind": "board",
+      "why": "Scrabble is the only modern published game found with organized play in Cuba: a Havana community group founded in 2005 runs tournaments with elite, second division and youth categories.",
+      "evidence": [
+        {
+          "url": "https://oncubanews.com/deportes/la-habana-capital-del-scrabble",
+          "title": "La Habana, capital del Scrabble (title from URL)",
+          "publisher": "OnCuba News (Marita Pérez Díaz), 25 March 2014",
+          "supports": "The Grupo Promotor Cuba Scrabble, formed in 2005, is \"un proyecto comunitario\" for teaching the game; \"Doce cubanos y dos mexicanos\" played a 15 round qualifier, and eight Cubans at one world championship was \"la mayor en la historia de ese juego en Cuba.\" Also says \"todavía no está tan difundida su práctica en nuestro país\" and the group had only 12 boards."
+        },
+        {
+          "url": "https://www.prensa-latina.cu/?p=796726",
+          "title": "¿Cómo llegó el Scrabble a Cuba?",
+          "publisher": "Prensa Latina, 31 March 2024",
+          "supports": "A Havana tournament had \"tres categorías: elite, segunda división e infantil-juvenil\", with \"Decenas de niños, jóvenes y expertos\"; the movement \"creció enormemente\", and organizer René Mesa García hopes it becomes \"un deporte masivo.\""
+        }
+      ],
+      "confidence": "low",
+      "notes": "Small organized base, and OnCuba says outright that the game is not widespread; boards are scarce. Listed because no other modern game had any Cuban evidence."
+    }
+  ],
+  "openQuestions": "Only one modern game could be defended, and plainly: modern published games are scarce in Cuba and almost undocumented. Monopoly was sold in Cuba as Monopolio before the 1960s, and a state made substitute called Capitolio was produced briefly (University of Florida Cuban Studies page, June 1995), but no evidence was found of Monopoly being sold or played in Cuba today. No Cuban source was found for UNO, Jenga, Pokémon, Yu-Gi-Oh!, Magic, or any board game café; a Havana TCG shop appears only in a directory listing, which is not enough. A table baseball game invented by Luciano Sanabria (EFE via Infobae, 31 May 2025) is a single prototype, not a popular game. Parchís likely exists in Cuban homes, but the EcuRed entry on it says nothing about Cuba and no Cuban source was found. Lotteries such as bolita and dice gambling games such as silo are excluded under the rules. CubaNet, Diario de Cuba and El Toque blocked automated fetching, so several possibly relevant pages (CubaNet on street card games, El Toque on educational toys) could not be read. The order of brisca, cubilete and damas is a judgment call; all three rest on thin sources. No survey or sales data of any kind was found for Cuba. Cubilete (poker dice) was dropped on review: its only support was a compilation blog that cites no source."
+}

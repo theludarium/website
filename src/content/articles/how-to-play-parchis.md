@@ -86,7 +86,7 @@ Parchís has relatives all over the world. Colombia plays [parqués](/articles/h
 
 ## Where the world plays it
 
-Parchís appears in the rankings for [Spain](/world/spain/) on The Game Atlas, where it is a family classic. On 27 September 2010 an online parchís tournament set a Guinness World Record for the most people playing at the same time. Its name comes from the Hindi word for twenty-five, the top score in the original Indian game. The Atlas also ranks it in [Morocco](/world/morocco/). Explore every country on [The Game Atlas](/world/).
+Parchís appears in the rankings for [Spain](/world/spain/) on The Game Atlas, where it is a family classic. On 27 September 2010 an online parchís tournament set a Guinness World Record for the most people playing at the same time. Its name comes from the Hindi word for twenty-five, the top score in the original Indian game. The Atlas also ranks it in the [Dominican Republic](/world/dominican-republic/) and [Morocco](/world/morocco/). Explore every country on [The Game Atlas](/world/).
 
 ## Sources
 

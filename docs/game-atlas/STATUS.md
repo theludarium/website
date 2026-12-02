@@ -12,8 +12,11 @@ Live since 2026-11-30. Three research passes done (the third on 2026-12-01, for 
 | Peru | 5 | 4 | 2 | 1 | 6 |
 | Chile | 5 | 5 | 0 | 5 | 5 |
 | Greece | 5 | 4 | 0 | 4 | 5 |
+| Bolivia | 5 | 3 | 0 | 3 | 5 |
 | Portugal | 5 | 3 | 0 | 3 | 5 |
 | Uzbekistan | 4 | 4 | 1 | 2 | 5 |
+| Dominican Republic | 5 | 2 | 1 | 1 | 5 |
+| Belgium | 5 | 5 | 0 | 6 | 4 |
 | Colombia | 5 | 5 | 0 | 6 | 4 |
 | Egypt | 5 | 5 | 0 | 6 | 4 |
 | Iran | 5 | 5 | 0 | 6 | 4 |
@@ -36,8 +39,10 @@ Live since 2026-11-30. Three research passes done (the third on 2026-12-01, for 
 | Iraq | 5 | 2 | 0 | 4 | 3 |
 | Morocco | 5 | 2 | 0 | 4 | 3 |
 | Algeria | 5 | 1 | 0 | 3 | 3 |
+| Hungary | 5 | 2 | 1 | 3 | 3 |
 | Tanzania | 4 | 2 | 0 | 3 | 3 |
 | Ethiopia | 5 | 0 | 0 | 2 | 3 |
+| Cuba | 4 | 1 | 2 | 0 | 3 |
 | Brazil | 5 | 5 | 0 | 8 | 2 |
 | Netherlands | 5 | 5 | 0 | 8 | 2 |
 | Ghana | 5 | 2 | 0 | 5 | 2 |
@@ -52,6 +57,7 @@ Live since 2026-11-30. Three research passes done (the third on 2026-12-01, for 
 | DR Congo | 3 | 1 | 1 | 1 | 2 |
 | Poland | 5 | 5 | 1 | 8 | 1 |
 | Argentina | 5 | 5 | 2 | 7 | 1 |
+| Czechia | 5 | 5 | 2 | 7 | 1 |
 | Romania | 5 | 3 | 0 | 7 | 1 |
 | Kenya | 5 | 4 | 2 | 6 | 1 |
 | China | 5 | 5 | 4 | 5 | 1 |
@@ -65,12 +71,12 @@ Live since 2026-11-30. Three research passes done (the third on 2026-12-01, for 
 
 ## Short lists
 
-- Kenya modern: 4. Ethiopia modern: none. DR Congo: 3 traditional, 1 modern. Tanzania: 4 and 2. Myanmar modern: 4. Sudan modern: 1. Peru modern: 4. Wave 4: Algeria modern 1; Morocco modern 2; Iraq modern 2; Uzbekistan 4 and 4; Ghana modern 2; Venezuela 4 and 2. Wave 5: Nepal modern 3; Sri Lanka modern 3; Ivory Coast 3 and 1; Cameroon 4 and 1; Kazakhstan traditional 4. Wave 6: Romania modern 3; Greece modern 4; Ecuador 4 and 3; Guatemala 2 and 4; Portugal modern 3. No source showed wider play; the pages say so.
+- Kenya modern: 4. Ethiopia modern: none. DR Congo: 3 traditional, 1 modern. Tanzania: 4 and 2. Myanmar modern: 4. Sudan modern: 1. Peru modern: 4. Wave 4: Algeria modern 1; Morocco modern 2; Iraq modern 2; Uzbekistan 4 and 4; Ghana modern 2; Venezuela 4 and 2. Wave 5: Nepal modern 3; Sri Lanka modern 3; Ivory Coast 3 and 1; Cameroon 4 and 1; Kazakhstan traditional 4. Wave 6: Romania modern 3; Greece modern 4; Ecuador 4 and 3; Guatemala 2 and 4; Portugal modern 3. Wave 7: Hungary modern 2; Cuba 4 and 1; Dominican Republic modern 2; Bolivia modern 3. No source showed wider play; the pages say so.
 
 ## Rules settled
 
 - Banker games played against a dealer are excluded as house games: bầu cua, veintiuna, pok deng.
-- Picks resting only on a single venue, a publisher's own claims, a qualifier listing, or gift lists are dropped (wave 6: The Chameleon, Magic and Jenga in Ecuador, Yu-Gi-Oh! in Guatemala, Taboo in Greece).
+- Picks resting only on a single venue, a publisher's own claims, a qualifier listing, or gift lists are dropped (wave 6: The Chameleon, Magic and Jenga in Ecuador, Yu-Gi-Oh! in Guatemala, Taboo in Greece; wave 7: cubilete in Cuba, Catan in Bolivia).
 - The 10x10 game is `international-draughts` (Netherlands, DR Congo, Ivory Coast, Cameroon, Kazakhstan); `checkers` covers the 8x8 diagonal family (American, Russian, Thai, Malaysian and other local forms).
 - Iraqi dama is orthogonal Turkish draughts (`turkish-draughts`); Maghreb dama is diagonal draughts (`checkers`). Guessing games such as mheibes and sinya are not tabletop games.
 - Mafia and Werewolf share `mafia`; Mensch ärgere Dich nicht and chińczyk count as `ludo`; parchís, parqués, and each mancala game keep their own slugs.
@@ -79,4 +85,4 @@ Live since 2026-11-30. Three research passes done (the third on 2026-12-01, for 
 ## Next
 
 - Third research pass on the countries at the top of the table.
-- Wave 2 (DR Congo, Tanzania, Myanmar, Sudan) added 2026-12-01 with short lists where sources ran out. Wave 3 (Argentina, Netherlands, Ukraine, Saudi Arabia, Malaysia, Peru) added 2026-12-01; Peru modern has 4. Wave 4 (Algeria, Morocco, Iraq, Uzbekistan, Ghana, Venezuela) added 2026-12-01 with short modern lists; pirra (Uzbekistan) dropped for lack of any rules source. Wave 5 (Nepal, Sri Lanka, Ivory Coast, Cameroon, Chile, Kazakhstan) added 2026-12-01; Catan (Nepal) and durak (Kazakhstan) dropped on review for thin evidence. Wave 6 (Romania, Greece, Ecuador, Guatemala, Portugal, Sweden) added 2026-12-01. Next candidates: Czechia, Cuba, Bolivia, Dominican Republic, Hungary, Belgium, Austria, Switzerland, Afghanistan, Israel.
+- Wave 2 (DR Congo, Tanzania, Myanmar, Sudan) added 2026-12-01 with short lists where sources ran out. Wave 3 (Argentina, Netherlands, Ukraine, Saudi Arabia, Malaysia, Peru) added 2026-12-01; Peru modern has 4. Wave 4 (Algeria, Morocco, Iraq, Uzbekistan, Ghana, Venezuela) added 2026-12-01 with short modern lists; pirra (Uzbekistan) dropped for lack of any rules source. Wave 5 (Nepal, Sri Lanka, Ivory Coast, Cameroon, Chile, Kazakhstan) added 2026-12-01; Catan (Nepal) and durak (Kazakhstan) dropped on review for thin evidence. Wave 6 (Romania, Greece, Ecuador, Guatemala, Portugal, Sweden) added 2026-12-01. Wave 7 (Czechia, Hungary, Cuba, Dominican Republic, Belgium, Bolivia) added 2026-12-01; wiezen and prší got their own slugs, the Dominican casino shares `kasino`. Next candidates: Austria, Switzerland, Honduras, Paraguay, El Salvador, Serbia, Bulgaria, Denmark, Finland, Norway.

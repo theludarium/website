@@ -94,7 +94,7 @@ Because the negatives and positives both total 1,300, the table as a whole alway
 
 ## Where the world plays it
 
-King ranks fifth among traditional games on our page for [Portugal](/world/portugal/). Pagat lists it among popular Portuguese card games, as a compendium game for four in which most contracts are about avoiding certain cards. The sports and culture club ADRC Mata de Benfica says King is its oldest championship, with entries in multiples of four players. Explore more games from around the world on [The Game Atlas](/world/).
+King ranks fifth among traditional games on our page for [Portugal](/world/portugal/). Pagat lists it among popular Portuguese card games, as a compendium game for four in which most contracts are about avoiding certain cards. The sports and culture club ADRC Mata de Benfica says King is its oldest championship, with entries in multiples of four players. The Atlas also ranks it in [Belgium](/world/belgium/). Explore more games from around the world on [The Game Atlas](/world/).
 
 ## Sources
 

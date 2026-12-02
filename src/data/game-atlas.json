@@ -905,6 +905,478 @@
       ]
     },
     {
+      "iso2": "BE",
+      "slug": "belgium",
+      "name": "Belgium",
+      "numericId": "056",
+      "focus": [
+        4.6,
+        50.6
+      ],
+      "zoom": 8,
+      "summary": "Belgium is a card-playing country. Wiezen and its bidding form kleurenwiezen are the Flemish favourites, manille is the trick-taking game of Wallonia and West Flanders, and Turnhout, home of the card maker Cartamundi, still runs a world wiezen championship. At home, Monopoly is still a best seller, while Catan, Ticket to Ride and Azul are the modern games Belgian wholesalers name, and a 2024 iVOX poll for the distributor Asmodee found 71% of Belgians see family gatherings as the moment to bring out a game.",
+      "researchedOn": "2026-12-01",
+      "traditional": [
+        {
+          "rank": 1,
+          "slug": "wiezen",
+          "name": "Wiezen and kleurenwiezen (Belgian whist)",
+          "localName": "Wiezen, Kleurenwiezen (Whist à la couleur)",
+          "why": "Wiezen and kleurenwiezen top the card games named in the Speelgoedmuseum Mechelen survey of Flanders' favourite games, and the organizers of the world wiezen championship estimate about 60,000 players in Belgium.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://immaterieelerfgoed.be/nl/erfgoederen/kaarten",
+              "title": "Kaarten",
+              "publisher": "Immaterieel Erfgoed Vlaanderen (entry by Speelgoedmuseum Mechelen, project Iedereen Speelt!)",
+              "supports": "\"Een bevraging vanuit het Speelgoedmuseum Mechelen bracht de meeste geliefde spelletjes in Vlaanderen in kaart.\" The survey named \"wiezen en kleurenwiezen, hartenjagen en kingen, manillen en patience\" as very popular card games; card games are called \"een geliefd caféspel\"."
+            },
+            {
+              "url": "https://www.vrt.be/vrtnws/nl/2024/11/10/wereldkampioenschap-wiezen-turnhout/",
+              "title": "312 spelers strijden om wereldtitel kaartspel Wiezen in Turnhout",
+              "publisher": "VRT NWS (10 November 2024)",
+              "supports": "Organizer Freddy Verhuizen: \"Volgens onze berekeningen zijn er in totaal zo'n 60.000 mensen in ons land die Wiezen.\" \"Wiezen is een kaartspel dat vooral populair is in de provincie Antwerpen en een aantal delen van Nederland.\" 312 players took part in the world championship."
+            },
+            {
+              "url": "https://immaterieelerfgoed.be/nl/erfgoederen/wiezen-in-vlaanderen",
+              "title": "Wiezen in Vlaanderen",
+              "publisher": "Immaterieel Erfgoed Vlaanderen",
+              "supports": "\"In de Whist familie zijn er 4 kaartspelen: bridge, kleurenwiezen, rikken en wiezen.\" \"In Vlaanderen is Wiezen het bekendst.\" It is usually learned in the family and played with colleagues and friends."
+            },
+            {
+              "url": "https://www.pagat.com/boston/kleurenwiezen.html",
+              "title": "Kleurenwiezen / Whist à la Couleur",
+              "publisher": "Pagat.com (John McLeod)",
+              "supports": "Kleurenwiezen is \"popular throughout most of Belgium and there are numerous local variations\"; it is \"a Belgian variation of Whist with bidding\" in the Boston family, related to Solo Whist."
+            },
+            {
+              "url": "https://www.pagat.com/national/belgium.html",
+              "title": "Card games in Belgium",
+              "publisher": "Pagat.com (John McLeod)",
+              "supports": "\"One of the most popular games is Kleurenwiezen or Whist à la Couleur (Suit Whist)\"; it also names the \"simpler game Wiezen\" and the fixed partnership game Boomke Wies."
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "manille",
+          "name": "Manille",
+          "localName": "Manille (Manillen)",
+          "why": "Manille is the trick-taking card game of French-speaking Belgium, and as manillen it is also among the card games the Flemish survey named, especially in West Flanders.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.pagat.com/national/belgium.html",
+              "title": "Card games in Belgium",
+              "publisher": "Pagat.com (John McLeod)",
+              "supports": "\"The French game Manille is played in the French part of Belgium, and as Manillen in the Flemish part, around Ypres.\""
+            },
+            {
+              "url": "https://immaterieelerfgoed.be/nl/erfgoederen/kaarten",
+              "title": "Kaarten",
+              "publisher": "Immaterieel Erfgoed Vlaanderen (entry by Speelgoedmuseum Mechelen)",
+              "supports": "Manillen is among the very popular card games named in the survey; \"Manillen is voornamelijk in West-Vlaanderen populair.\""
+            },
+            {
+              "url": "https://fr.wikipedia.org/wiki/Manille_(jeu)",
+              "title": "Manille (jeu)",
+              "publisher": "Wikipedia (French)",
+              "supports": "Played \"en France et en Belgique avec un jeu de 32 cartes aux enseignes françaises\"; the Belgian variant manillen is played mainly in the province of West Flanders and around Mons."
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "slug": "chess",
+          "name": "Chess",
+          "localName": "Schaken / Échecs",
+          "why": "Belgium's chess federation, founded in 1920, has about 5,000 licensed players, and Flemish organizers say chess has been on the rise since the pandemic and The Queen's Gambit.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.lalibre.be/debats/ripostes/resultats-scolaires-sante-mentale-cohesion-sociale-les-vertus-du-jeu-d-echecs-5fcfaffad8ad5844d1709c54",
+              "title": "Résultats scolaires, santé mentale, cohésion sociale : les vertus du jeu d'échecs",
+              "publisher": "La Libre Belgique (opinion, 9 December 2020)",
+              "supports": "\"La fédération nationale belge compte quelque 5 000 licenciés\"; the count leaves out club players who do not play tournaments and children who play at school."
+            },
+            {
+              "url": "https://www.fide.com/royal-belgian-chess-federation-100th-anniversary/",
+              "title": "Royal Belgian Chess Federation: 100th anniversary",
+              "publisher": "FIDE (20 December 2020)",
+              "supports": "The federation was founded on 17 December 1920 by four leading clubs from Antwerp, Ghent, Liège and Brussels, with regional federations under it since 1970."
+            },
+            {
+              "url": "https://www.vrt.be/vrtnws/nl/2026/04/10/vlaams-jeugdkampioenschap-schaken-mechelen-jongeren/",
+              "title": "190 jongeren strijden in Mechelen om de titel Vlaams kampioen schaken",
+              "publisher": "VRT NWS (11 April 2026)",
+              "supports": "\"Er nemen zo'n 190 jongeren uit heel Vlaanderen het tegen elkaar op.\" \"Volgens de organisatie zit schaken in de lift\", crediting The Queen's Gambit and the pandemic."
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "slug": "king",
+          "name": "King (Kingen)",
+          "localName": "Kingen",
+          "why": "Kingen, the Flemish form of the compendium game King, was often named in the Speelgoedmuseum survey and has its own Belgian championship in Turnhout.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://immaterieelerfgoed.be/nl/erfgoederen/kaarten",
+              "title": "Kaarten",
+              "publisher": "Immaterieel Erfgoed Vlaanderen (entry by Speelgoedmuseum Mechelen)",
+              "supports": "\"Verder werden hartenjagen en kingen vaak genoemd in de bevraging.\""
+            },
+            {
+              "url": "https://www.vrt.be/vrtnws/nl/2026/09/28/start-to-card-turnhout-speelkaartenmuseum-jong-en-oud/",
+              "title": "Turnhout wil jong en oud weer aan het kaarten krijgen: 'Wiezen, rikken en kingen zijn voor alle leeftijden'",
+              "publisher": "VRT NWS (29 September 2026)",
+              "supports": "\"Eind november organiseert het museum het BK Kingen en het WK Wiezen in de nieuwe sporthal van Turnhout.\" The city adds that card playing \"bij jongeren minder in trek is\"."
+            },
+            {
+              "url": "https://www.pagat.com/national/belgium.html",
+              "title": "Card games in Belgium",
+              "publisher": "Pagat.com (John McLeod)",
+              "supports": "Describes Kingen as \"the Flemish version of the compendium game King\"."
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "slug": "hearts",
+          "name": "Hearts",
+          "localName": "Hartenjagen",
+          "why": "Hartenjagen was one of the two card games most often named, with kingen, in the Speelgoedmuseum survey of Flanders' favourite games.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://immaterieelerfgoed.be/nl/erfgoederen/kaarten",
+              "title": "Kaarten",
+              "publisher": "Immaterieel Erfgoed Vlaanderen (entry by Speelgoedmuseum Mechelen)",
+              "supports": "\"Verder werden hartenjagen en kingen vaak genoemd in de bevraging.\""
+            }
+          ]
+        }
+      ],
+      "modern": [
+        {
+          "rank": 1,
+          "slug": "monopoly",
+          "name": "Monopoly",
+          "localName": "Monopoly",
+          "why": "Belgian wholesalers name Monopoly among their best sellers, and Belgian toy retailers report a comeback of classics like Monopoly with adult buyers.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://brf.be/national/1561956",
+              "title": "Brettspiele in Pandemie immer beliebter - auch Darts im Aufwind",
+              "publisher": "BRF Nachrichten (4 January 2022), reporting wholesalers quoted in Het Nieuwsblad",
+              "supports": "\"Bei den meistverkauften Spielen sind noch Klassiker dabei, wie Monopoly zum Beispiel.\" \"Aber die Klassiker werden von moderneren Spielen so langsam überholt.\""
+            },
+            {
+              "url": "https://www.lalibre.be/economie/2024/12/04/lego-peluche-jeux-de-societe-pourquoi-les-belges-sont-parmi-les-plus-grands-amateurs-de-jouets-pour-adultes-LWHMDH5DHZAHFNQ6EU2R3VVTKA/",
+              "title": "Lego, peluche, jeux de société... Pourquoi les Belges sont parmi les plus grands amateurs de \"jouets\" pour adultes",
+              "publisher": "La Libre Belgique (4 December 2024)",
+              "supports": "\"Moins étonnant, les jeux de société cartonnent chez les Kidultes, avec un retour en force de classiques Monopoly ou Hotel.\""
+            },
+            {
+              "url": "https://www.dhnet.be/conso/consommation/2017/12/21/la-belgique-pion-majeur-de-lindustrie-des-jeux-de-societe-IJFBEUNTY5HHVMSMX6NROYU5D4/",
+              "title": "La Belgique, pion majeur de l'industrie des jeux de société",
+              "publisher": "La DH (21 December 2017)",
+              "supports": "Lists Monopoly first among the classics selling at Christmas, with Cluedo, Puissance 4, Qui est-ce ?, Mille Bornes, Dobble and Scrabble; Cartamundi in Turnhout manufactures Monopoly."
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "catan",
+          "name": "Catan",
+          "localName": "De Kolonisten van Catan / Catane",
+          "why": "Belgian wholesalers say Catan stays popular, and its Dutch-language publisher says one in five Dutch and Belgian households owns a copy.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://brf.be/national/1561956",
+              "title": "Brettspiele in Pandemie immer beliebter - auch Darts im Aufwind",
+              "publisher": "BRF Nachrichten (4 January 2022), reporting wholesalers quoted in Het Nieuwsblad",
+              "supports": "\"Auch die Siedler von Catan oder Carcassonne bleiben beliebt.\""
+            },
+            {
+              "url": "https://www.maxvandaag.nl/?p=91506",
+              "title": "De verzonnen regels van Monopoly en andere weetjes over bordspellen",
+              "publisher": "MAX Vandaag (29 July 2021)",
+              "supports": "Citing 999 Games, \"1 op de 5 huishoudens in Nederland en België een versie van Kolonisten van Catan in de kast liggen\"."
+            },
+            {
+              "url": "https://sites.google.com/view/belgische-spellenfederatie/homepage",
+              "title": "Belgische Spellenfederatie",
+              "publisher": "Belgische Federatie voor Simulatiespellen",
+              "supports": "\"Verder organiseren wij ook spel specifieke tornooien zoals het BK Catan en het BK Carcassonne.\" \"Hiervoor werken wij samen met de speluitgever, 999 games.\""
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "slug": "ticket-to-ride",
+          "name": "Ticket to Ride",
+          "localName": "Zug um Zug / Les Aventuriers du Rail / Ticket to Ride",
+          "why": "Belgian wholesalers put Ticket to Ride among the newer games ranking very high, and La DH listed it among the strategy hits of a Belgian Christmas season.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://brf.be/national/1561956",
+              "title": "Brettspiele in Pandemie immer beliebter - auch Darts im Aufwind",
+              "publisher": "BRF Nachrichten (4 January 2022), reporting wholesalers quoted in Het Nieuwsblad",
+              "supports": "\"Azul, Qwixx oder Zug um Zug sind jüngere Spiele, die ebenso ganz hoch oben in der Gunst stehen.\""
+            },
+            {
+              "url": "https://www.dhnet.be/conso/consommation/2017/12/21/la-belgique-pion-majeur-de-lindustrie-des-jeux-de-societe-IJFBEUNTY5HHVMSMX6NROYU5D4/",
+              "title": "La Belgique, pion majeur de l'industrie des jeux de société",
+              "publisher": "La DH (21 December 2017)",
+              "supports": "Names Les Aventuriers du Rail among the strategy games that sold well at Christmas, with Magic: The Gathering and Risk Game of Thrones."
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "slug": "dobble",
+          "name": "Dobble (Spot It!)",
+          "localName": "Dobble",
+          "why": "La DH named Dobble among the classics selling at Christmas in 2017 and among the games popular with Belgian teenagers and children in 2016.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://www.dhnet.be/conso/consommation/2017/12/21/la-belgique-pion-majeur-de-lindustrie-des-jeux-de-societe-IJFBEUNTY5HHVMSMX6NROYU5D4/",
+              "title": "La Belgique, pion majeur de l'industrie des jeux de société",
+              "publisher": "La DH (21 December 2017)",
+              "supports": "Lists Dobble among the classics selling at Christmas, with Monopoly, Cluedo, Puissance 4 and Scrabble."
+            },
+            {
+              "url": "https://www.dhnet.be/actu/societe/2016/09/24/la-folie-des-jeux-de-societe-6NACS3UHM5H3DL3W63MDFKHIFQ/",
+              "title": "La folie des jeux de société",
+              "publisher": "La DH (24 September 2016)",
+              "supports": "Names Dobble with Imagine, Les Aventuriers du Rail Autour du monde, Pandemic Legacy and Isle of Skye as games popular with teenagers and children, based on Liège shop and game café owners."
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "slug": "azul",
+          "name": "Azul",
+          "localName": "Azul",
+          "why": "Belgian wholesalers named Azul first among the newer games ranking very high in sales.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://brf.be/national/1561956",
+              "title": "Brettspiele in Pandemie immer beliebter - auch Darts im Aufwind",
+              "publisher": "BRF Nachrichten (4 January 2022), reporting wholesalers quoted in Het Nieuwsblad",
+              "supports": "\"Azul, Qwixx oder Zug um Zug sind jüngere Spiele, die ebenso ganz hoch oben in der Gunst stehen.\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "iso2": "BO",
+      "slug": "bolivia",
+      "name": "Bolivia",
+      "numericId": "068",
+      "focus": [
+        -64.7,
+        -16.7
+      ],
+      "zoom": 3.2,
+      "summary": "Bolivia's table game is cacho, five dice shaken in a leather cup, played after family lunches, at social gatherings and in Cochabamba tournaments. Chess has a strong organized scene, with national youth olympiads that drew 587 players in 2019, and cards are played mostly as rummy games such as loba, popular in Santa Cruz. Ludo, truco, Monopoly, UNO and Jenga are the household games Bolivian papers name, while hobby games like Catan are growing in a few game cafés and shops.",
+      "researchedOn": "2026-12-01",
+      "traditional": [
+        {
+          "rank": 1,
+          "slug": "cacho",
+          "name": "Cacho (Bolivian dice poker)",
+          "localName": "Cacho, Cacho Alalay",
+          "why": "Bolivian newspapers describe cacho as a game played constantly across the country, from family sobremesas to social gatherings, with its own rulebook and tournaments.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://correodelsur.com/punoyletra/20220310/literatura-y-cacho.html",
+              "title": "Literatura y cacho",
+              "publisher": "Correo del Sur (Jorge Saravia Chuquimia, 10 March 2022)",
+              "supports": "\"el cacho es un juego de mesa que se practica constantemente en Bolivia\"; games are \"Generalmente se organizan al calor de reuniones sociales de amistades\"; play is rolling five dice from a cubilete and recording the results on a grid; discusses a 1969 general rulebook."
+            },
+            {
+              "url": "https://eldeber.com.bo/170900_vuelven-los-juegos-de-mesa-en-la-cuarentena",
+              "title": "Vuelven los juegos de mesa en la cuarentena",
+              "publisher": "El Deber (24 March 2020)",
+              "supports": "A Santa Cruz family \"extiende el almuerzo en una sobremesa a puro cacho\"; \"Cartas, dados, ludo y los rompecabezas han sobrevivido a la tecnología.\""
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Cacho_Alalay",
+              "title": "Cacho Alalay",
+              "publisher": "Wikipedia",
+              "supports": "Cacho alalay is \"the most common version played in tournaments organised in Cochabamba\"; by one theory it began in Potosí, \"gained popularity in Cochabamba and from there spread to the rest of the country\"; it is based on Generala."
+            },
+            {
+              "url": "https://franciscanmissionservice.org/2015/01/learn-to-play-cacho/",
+              "title": "Learn to play Cacho",
+              "publisher": "Franciscan Mission Service (21 January 2015)",
+              "supports": "\"Cacho is a vastly popular game deeply loved Bolivia\"; \"The game is played at almost any type of event where groups of people gather.\""
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "chess",
+          "name": "Chess",
+          "localName": "Ajedrez",
+          "why": "The national chess olympiad, called the biggest tournament in Bolivia, drew 492 players in 2018 and a record 587 in 2019.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.lostiempos.com/node/464305",
+              "title": "Olimpiada de Ajedrez, con récord de inscritos",
+              "publisher": "Los Tiempos (12 July 2019)",
+              "supports": "The olympiad \"registró a 492 personas en 2018.\" \"Este año confirmaron su presencia 587 ajedrecistas.\" The largest category, absoluta 12, had 103 players."
+            },
+            {
+              "url": "https://correodelsur.com/deporte/20180810_olimpiada-reune-a-cientos.html",
+              "title": "Olimpiada reúne a cientos",
+              "publisher": "Correo del Sur (10 August 2018)",
+              "supports": "\"Los más de 400 ajedrecistas cumplieron ayer dos primeras rondas\"; departmental association president Cristian Gutiérrez: \"Es el torneo más grande de Bolivia\"."
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Bolivian_Chess_Championship",
+              "title": "Bolivian Chess Championship",
+              "publisher": "Wikipedia",
+              "supports": "\"The Bolivian Chess Championship is organized by the Bolivian Chess Federation (Spanish: Federación Boliviana de Ajedrez)\", an annual tournament."
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "slug": "rummy",
+          "name": "Rummy (Loba)",
+          "localName": "Loba, Carioca, Telefunken",
+          "why": "Rummy games are Bolivia's popular card games, and El Deber calls loba a very popular card game in Santa Cruz.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://eldeber.com.bo/170900_vuelven-los-juegos-de-mesa-en-la-cuarentena",
+              "title": "Vuelven los juegos de mesa en la cuarentena",
+              "publisher": "El Deber (24 March 2020)",
+              "supports": "\"La loba, un juego de cartas muy popular en Santa Cruz.\""
+            },
+            {
+              "url": "https://www.pagat.com/national/bolivia.html",
+              "title": "Card games in Bolivia",
+              "publisher": "Pagat.com (John McLeod)",
+              "supports": "\"Various forms of Rummy are popular: Loba, Carioca and Telefunken.\" Also, second hand: \"in Bolivia the name Rummy itself actually refers to the game elsewhere known as Canasta.\""
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Loba_(card_game)",
+              "title": "Loba (card game)",
+              "publisher": "Wikipedia",
+              "supports": "Loba \"is popular in Argentina and Bolivia\" and \"is a variant of Rummy.\""
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "slug": "ludo",
+          "name": "Ludo",
+          "localName": "Ludo",
+          "why": "El Deber names ludo among the games, with cards and dice, that have survived technology in Bolivian homes.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://eldeber.com.bo/170900_vuelven-los-juegos-de-mesa-en-la-cuarentena",
+              "title": "Vuelven los juegos de mesa en la cuarentena",
+              "publisher": "El Deber (24 March 2020)",
+              "supports": "\"Cartas, dados, ludo y los rompecabezas han sobrevivido a la tecnología.\" \"Ludo, monopolio, truco, uno o jenga también hacen volar el tiempo.\""
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "slug": "truco",
+          "name": "Truco",
+          "localName": "Truco",
+          "why": "El Deber names truco among the games Bolivian families played during the 2020 lockdown.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://eldeber.com.bo/170900_vuelven-los-juegos-de-mesa-en-la-cuarentena",
+              "title": "Vuelven los juegos de mesa en la cuarentena",
+              "publisher": "El Deber (24 March 2020)",
+              "supports": "\"Ludo, monopolio, truco, uno o jenga también hacen volar el tiempo.\""
+            }
+          ]
+        }
+      ],
+      "modern": [
+        {
+          "rank": 1,
+          "slug": "monopoly",
+          "name": "Monopoly",
+          "localName": "Monopolio, Monopoly",
+          "why": "Bolivian papers in Santa Cruz and Cochabamba both name Monopoly among the board games families and friends play.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://eldeber.com.bo/170900_vuelven-los-juegos-de-mesa-en-la-cuarentena",
+              "title": "Vuelven los juegos de mesa en la cuarentena",
+              "publisher": "El Deber (24 March 2020)",
+              "supports": "\"Ludo, monopolio, truco, uno o jenga también hacen volar el tiempo.\""
+            },
+            {
+              "url": "https://www.lostiempos.com/oh/actualidad/20240207/juegos-mesa-estimulan-mente-acercan-familiares-amigos",
+              "title": "Los juegos de mesa estimulan la mente y acercan a familiares y amigos",
+              "publisher": "Los Tiempos (7 February 2024)",
+              "supports": "\"Los jugadores de Catán, Dixit, Risck, Ajedrez, Monopoly y muchos otros aseguran\" that the games sharpen the mind."
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "jenga",
+          "name": "Jenga",
+          "localName": "Jenga",
+          "why": "Jenga is named by El Deber among lockdown games and by Los Tiempos as a classic passed down through generations.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://www.lostiempos.com/oh/actualidad/20240207/juegos-mesa-estimulan-mente-acercan-familiares-amigos",
+              "title": "Los juegos de mesa estimulan la mente y acercan a familiares y amigos",
+              "publisher": "Los Tiempos (7 February 2024)",
+              "supports": "\"Entre los juegos clásicos que pasan por generaciones están el jenga, conecta 4, go, damas chinas\"; photo caption: \"Un grupo de amigos disfrutan del Jenga, un juego de mesa clásico.\""
+            },
+            {
+              "url": "https://eldeber.com.bo/170900_vuelven-los-juegos-de-mesa-en-la-cuarentena",
+              "title": "Vuelven los juegos de mesa en la cuarentena",
+              "publisher": "El Deber (24 March 2020)",
+              "supports": "\"Ludo, monopolio, truco, uno o jenga también hacen volar el tiempo.\""
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "slug": "uno",
+          "name": "UNO",
+          "localName": "UNO",
+          "why": "El Deber names UNO among the games Bolivian families played during the 2020 lockdown.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://eldeber.com.bo/170900_vuelven-los-juegos-de-mesa-en-la-cuarentena",
+              "title": "Vuelven los juegos de mesa en la cuarentena",
+              "publisher": "El Deber (24 March 2020)",
+              "supports": "\"Ludo, monopolio, truco, uno o jenga también hacen volar el tiempo.\""
+            }
+          ]
+        }
+      ]
+    },
+    {
       "iso2": "BR",
       "slug": "brazil",
       "name": "Brazil",
@@ -2721,6 +3193,454 @@
       ]
     },
     {
+      "iso2": "CU",
+      "slug": "cuba",
+      "name": "Cuba",
+      "numericId": "192",
+      "focus": [
+        -79.5,
+        21.8
+      ],
+      "zoom": 5,
+      "summary": "Dominoes is Cuba's table game: it is played in pairs on street corners, in parks and at almost every celebration, and in the west of the island with a 55 tile double nine set. Chess holds a special place thanks to José Raúl Capablanca, with an annual Capablanca Memorial since 1962 and giant simultaneous events in Havana that have drawn thousands of players. Spanish deck brisca is the best documented card game, while modern published games are scarce on the island; the clearest case found is a small, organized Scrabble community in Havana.",
+      "researchedOn": "2026-12-01",
+      "traditional": [
+        {
+          "rank": 1,
+          "slug": "dominoes",
+          "name": "Dominoes (Cuban double nine)",
+          "localName": "Dominó",
+          "why": "Cuba's own encyclopedia calls dominoes the people's favorite table game, second only to baseball as a national pastime, and it is played daily on corners and at nearly every celebration.",
+          "confidence": "high",
+          "evidence": [
+            {
+              "url": "https://www.ecured.cu/Domin%C3%B3",
+              "title": "Dominó",
+              "publisher": "EcuRed (Cuban online encyclopedia)",
+              "supports": "Cuban section calls dominoes \"el juego de mesa preferido por el pueblo que habita entre el Cabo de San Antonio\" (and the other end of the island) and says it is \"Superado únicamente por el béisbol como deporte nacional\". The Cuban set \"Consta de 55 fichas, del 0 al 9.\""
+            },
+            {
+              "url": "https://www.diariolasamericas.com/america-latina/no-hay-sabado-sol-ni-fiesta-cubana-domino-n4259447",
+              "title": "Article on dominoes in Cuban life (title not captured; URL slug no-hay-sabado-sol-ni-fiesta-cubana-domino)",
+              "publisher": "CubaNet, republished by Diario Las Américas, 29 October 2022",
+              "supports": "\"es habitual encontrar grupos de personas jugando alrededor de una mesa en una esquina de barrio o en los parques\"; \"Este juego acompaña casi todas las celebraciones en la Isla\"; it \"ha pasado de generación en generación sin perder su fuerza\". Cuban dominoes uses values \"desde el blanco 0 hasta el doble 9\"."
+            },
+            {
+              "url": "https://oncubanews.com/deportes/cuba-pide-ser-sede-del-campeonato-mundial-de-domino-en-2023",
+              "title": "Cuba pide ser sede del campeonato mundial de dominó en 2023 (title from URL)",
+              "publisher": "OnCuba News (Redacción), 19 October 2022",
+              "supports": "\"Cuba ya organizó tres campeonatos mundiales de dominó, el primero de ellos en La Habana durante 2003\", an event with 150 pairs. The Cuban federation \"ha sido aprobada como miembro pleno\" of the world federation (Femundo); double nine is more established in western Cuba."
+            },
+            {
+              "url": "https://pagat.com/national/cuba.html",
+              "title": "Cuban Card and Domino Games",
+              "publisher": "Pagat.com (John McLeod), last updated 24 June 2021",
+              "supports": "\"Domino games are popular in Cuba\"; the four player partnership game (dominó de parejas) is \"The most usual version\"."
+            },
+            {
+              "url": "https://oncubanews.com/cuba/de-rusos-calores-y-juegos-de-domino",
+              "title": "De rusos, calores y juegos de dominó (title from URL)",
+              "publisher": "OnCuba News (Eric Caraballoso), 2 July 2023",
+              "supports": "Describes neighbors who, \"como cada tarde\", pass the time \"en la esquina jugando\" at the domino table."
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "chess",
+          "name": "Chess",
+          "localName": "Ajedrez",
+          "why": "Chess is taught in Cuban schools, has an annual national championship and the Capablanca Memorial since the early 1960s, and Havana simultaneous events have drawn 6,840 boards in 1966 and 11,320 players in 2002.",
+          "confidence": "high",
+          "evidence": [
+            {
+              "url": "https://en.chessbase.com/post/cuba-breaks-guinne-che-record",
+              "title": "Cuba breaks Guinness chess record",
+              "publisher": "ChessBase, 1 May 2004",
+              "supports": "Reports \"13,000 people that Cuban officials claimed had succeeded in surpassing the current Guinness World Record of 11,320 players\", a record \"set in Havana in December 2002\"; CNN placed the 2004 event in Revolution Plaza."
+            },
+            {
+              "url": "https://www.ecured.cu/XVII_Olimpiada_Mundial_de_Ajedrez",
+              "title": "XVII Olimpiada Mundial de Ajedrez",
+              "publisher": "EcuRed (Cuban online encyclopedia)",
+              "supports": "During the 1966 Havana Olympiad a giant simultaneous in the Plaza de la Revolución was held \"con 6840 tableros\", which for 35 years held the record as the largest in the world."
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Capablanca_Memorial",
+              "title": "Capablanca Memorial",
+              "publisher": "Wikipedia",
+              "supports": "The tournament has been \"held annually in Cuba since 1962\"; the first edition was \"held from 29 April to 30 May 1962\" at the Habana Libre hotel."
+            },
+            {
+              "url": "https://www.ecured.cu/Campeonato_Nacional_Absoluto_de_Ajedrez",
+              "title": "Campeonato Nacional Absoluto de Ajedrez",
+              "publisher": "EcuRed (Cuban online encyclopedia)",
+              "supports": "Organized by INDER from 1961 and governed by the Federación Cubana de Ajedrez, the national championship has been held \"regularmente de forma anual\" since then."
+            },
+            {
+              "url": "https://efdeportes.com/efd139/ensenanza-aprendizaje-del-ajedrez-en-la-escuela.htm",
+              "title": "Propuesta de una colección de cuadernos de trabajo para la enseñanza-aprendizaje del ajedrez para los alumnos de preescolar, primero y segundo grado en la escuela primaria",
+              "publisher": "EFDeportes.com (José Antonio Pino Roque and others, Cuba), December 2009",
+              "supports": "Cuban physical education researchers write: \"El ajedrez en nuestro país se practica de forma masiva ya sea en las escuelas o en la comunidad\"."
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "slug": "brisca",
+          "name": "Brisca",
+          "localName": "Brisca",
+          "why": "Brisca, played with the 40 card Spanish deck, is the card game reference sources name as popular in Cuba, with its own Cuban variant, Muerte al Tres.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://pagat.com/national/cuba.html",
+              "title": "Cuban Card and Domino Games",
+              "publisher": "Pagat.com (John McLeod), last updated 24 June 2021",
+              "supports": "Brisca \"is popular in Cuba, especially in a variant known as Muerte al Tres.\""
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Brisca",
+              "title": "Brisca",
+              "publisher": "Wikipedia",
+              "supports": "\"Muerte al Tres is a Cuban variant in which the aim is to \"hunt\" or \"kill\" the Three of trumps with the Ace of trumps.\""
+            },
+            {
+              "url": "https://www.thecubanhistory.com/?p=111099",
+              "title": "On the streets of Cuba: Of prohibited games and boliteros",
+              "publisher": "TheCubanHistory.com, 17 March 2019",
+              "supports": "Says the card games \"range from brisca to donkey (popular among Cubans)\" and \"have as their main attraction the economic rivalry.\""
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "slug": "checkers",
+          "name": "Checkers (draughts)",
+          "localName": "Damas",
+          "why": "Damas is named with dominoes and chess as the games played at street corners in Havana and Santiago de Cuba.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://oncubanews.com/canaldigital/galerias/por-el-camino/el-parque-del-domino-un-puente",
+              "title": "El parque del Dominó, un puente",
+              "publisher": "OnCuba News (Kaloian Santos), 19 October 2024",
+              "supports": "In the corners of Havana or Santiago de Cuba \"se juega al dominó, ajedrez o damas, pero sobre todo se conversa y se recuerda\"; the article is about Miami's Domino Park, which keeps that character."
+            }
+          ]
+        }
+      ],
+      "modern": [
+        {
+          "rank": 1,
+          "slug": "scrabble",
+          "name": "Scrabble (Spanish-language)",
+          "localName": "Scrabble",
+          "why": "Scrabble is the only modern published game found with organized play in Cuba: a Havana community group founded in 2005 runs tournaments with elite, second division and youth categories.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://oncubanews.com/deportes/la-habana-capital-del-scrabble",
+              "title": "La Habana, capital del Scrabble (title from URL)",
+              "publisher": "OnCuba News (Marita Pérez Díaz), 25 March 2014",
+              "supports": "The Grupo Promotor Cuba Scrabble, formed in 2005, is \"un proyecto comunitario\" for teaching the game; \"Doce cubanos y dos mexicanos\" played a 15 round qualifier, and eight Cubans at one world championship was \"la mayor en la historia de ese juego en Cuba.\" Also says \"todavía no está tan difundida su práctica en nuestro país\" and the group had only 12 boards."
+            },
+            {
+              "url": "https://www.prensa-latina.cu/?p=796726",
+              "title": "¿Cómo llegó el Scrabble a Cuba?",
+              "publisher": "Prensa Latina, 31 March 2024",
+              "supports": "A Havana tournament had \"tres categorías: elite, segunda división e infantil-juvenil\", with \"Decenas de niños, jóvenes y expertos\"; the movement \"creció enormemente\", and organizer René Mesa García hopes it becomes \"un deporte masivo.\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "iso2": "CZ",
+      "slug": "czechia",
+      "name": "Czechia",
+      "numericId": "203",
+      "focus": [
+        15.4,
+        49.8
+      ],
+      "zoom": 6,
+      "summary": "Czechia is above all a card-playing country: in a 2022 Nielsen Admosphere survey, classic card games such as prší, žolíky, poker and kanasta were the favourite type for 31% of players, ahead of classic and modern board games at 20% each. Mariáš is the national card game, and Dostihy a sázky, a home-grown horse racing take on Monopoly from 1984, is the best-selling board game in Czech and Slovak history at about two million copies. Czechia is also a design powerhouse: Krycí jména (Codenames), by Vlaada Chvátil and Czech Games Edition, has sold more than 12 million copies abroad.",
+      "researchedOn": "2026-12-01",
+      "traditional": [
+        {
+          "rank": 1,
+          "slug": "marias",
+          "name": "Mariáš",
+          "localName": "Mariáš",
+          "why": "Mariáš is the Czech national card game, played with the 32-card German-suited pack in pubs and clubs, with a national league in its bidding form and a federation, the Český svaz mariáše, founded in 1986.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.pagat.com/national/czech.html",
+              "title": "Card games in the Czech Republic",
+              "publisher": "Pagat.com (John McLeod)",
+              "supports": "Calls Mariáš \"the national game, which seems to be by far the most popular game in the Czech republic\"."
+            },
+            {
+              "url": "https://www.pagat.com/marriage/marias.html",
+              "title": "Mariáš",
+              "publisher": "Pagat.com (John McLeod)",
+              "supports": "\"Mariáš is the most popular card game in the Czech Republic and in Slovakia.\""
+            },
+            {
+              "url": "https://www.novinky.cz/clanek/domaci-v-cesku-propukla-pokerova-manie-40205238",
+              "title": "V Česku propukla pokerová mánie",
+              "publisher": "Novinky.cz / Právo (16 August 2008)",
+              "supports": "Says that in pubs mariáš, \"v ČR mnohem tradičnější karetní hra\", held \"jasný monopol\" until poker arrived."
+            },
+            {
+              "url": "https://www.e15.cz/magazin/klatovsky-mariasnik-kraci-za-titulem-857640",
+              "title": "Klatovský mariášník kráčí za titulem",
+              "publisher": "E15 (3 June 2009)",
+              "supports": "Describes the national league (\"národní liga\") in licitovaný mariáš, where a top player enters about thirty tournaments a season and the best fifteen results count; calls it \"tahle ryze česká hra\" and notes a big influx of young players."
+            },
+            {
+              "url": "https://cs.wikipedia.org/wiki/Mariáš",
+              "title": "Mariáš",
+              "publisher": "Wikipedia (Czech)",
+              "supports": "\"Velkou popularitu si získala zejména soutěžní forma licitovaného mariáše\"; the Český svaz mariáše marked 20 years in 2006."
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "prsi",
+          "name": "Prší (Czech Crazy Eights)",
+          "localName": "Prší",
+          "why": "Prší, the Czech shedding game in the Crazy Eights and Mau-Mau family, is named first among the classic card games that lead Czech players' preferences.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.mediaguru.cz/clanky/2022/12/nejvetsim-inzerentem-v-segmentu-stolnich-her-je-letos-hasbro/",
+              "title": "Největším inzerentem v segmentu stolních her je letos Hasbro",
+              "publisher": "MediaGuru (13 December 2022), citing a Nielsen Admosphere online survey of about 500 respondents aged 15+ from the Český národní panel",
+              "supports": "\"V popularitě u nás vedou klasické karetní hry jako žolíky, prší nebo poker\", named as favourites \"31 % hráčů\" and by 40% of those over 45."
+            },
+            {
+              "url": "https://www.pagat.com/national/czech.html",
+              "title": "Card games in the Czech Republic",
+              "publisher": "Pagat.com (John McLeod)",
+              "supports": "Lists Prší as \"the Czech version of Crazy Eights, whose name means 'it is raining'\"."
+            },
+            {
+              "url": "https://cs.wikipedia.org/wiki/Prší",
+              "title": "Prší",
+              "publisher": "Wikipedia (Czech)",
+              "supports": "\"Prší je v Česku hraná varianta hry mau-mau\"; \"Hraje se s mariášovými kartami.\" Sevens make the next player draw two, aces skip, and the svršek changes suit."
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "slug": "ludo",
+          "name": "Ludo",
+          "localName": "Člověče, nezlob se!",
+          "why": "Člověče, nezlob se!, the Czech Mensch ärgere Dich nicht, is the classic board game nearly every Czech knows, sold in Czech lands since the 19th century and still a popular title in shops.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.seznamzpravy.cz/clanek/magazin-zivotni-styl-nejslavnejsi-deskove-hry-262434",
+              "title": "Jsi na řadě! Znáte všech 10 nejslavnějších deskových her?",
+              "publisher": "Seznam Zprávy (1 November 2024)",
+              "supports": "\"Největší klasikou, prodávanou v českých zemích už od 19. století, kterou zná asi každý, je hra Člověče, nezlob se!\""
+            },
+            {
+              "url": "https://www.newstream.cz/enjoy/co-cech-to-deskovkar-deskovym-hram-se-na-trhu-dari",
+              "title": "Co Čech, to \"deskovkář\". Deskovým hrám se na trhu daří",
+              "publisher": "Newstream, ČTK report (5 March 2023)",
+              "supports": "\"K oblíbeným titulům v Česku podle Daniela Grofa z obchodu Svět her patří stále Člověče, nezlob se.\""
+            },
+            {
+              "url": "https://forbes.cz/deskove-hry-uz-davno-nejsou-jen-clovece-nezlob-se-tohle-je-jedenact-tipu-na-ty-nejlepsi-z-nich/",
+              "title": "Deskovky už dávno nejsou jen Člověče, nezlob se",
+              "publisher": "Forbes Česko (headline only; the article body could not be read)",
+              "supports": "The headline uses Člověče, nezlob se as the shorthand for what Czechs picture as a board game."
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "slug": "rummy",
+          "name": "Rummy",
+          "localName": "Žolíky",
+          "why": "Žolíky, a rummy game for two decks plus jokers, is named first among the classic card games that Czech players prefer, and is widespread among middle-aged and older Czechs.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.mediaguru.cz/clanky/2022/12/nejvetsim-inzerentem-v-segmentu-stolnich-her-je-letos-hasbro/",
+              "title": "Největším inzerentem v segmentu stolních her je letos Hasbro",
+              "publisher": "MediaGuru (13 December 2022), citing a Nielsen Admosphere online survey of about 500 respondents aged 15+ from the Český národní panel",
+              "supports": "\"V popularitě u nás vedou klasické karetní hry jako žolíky, prší nebo poker\"; classic card games are the favourite type for 31% of players."
+            },
+            {
+              "url": "https://cs.wikipedia.org/wiki/Žolíky",
+              "title": "Žolíky",
+              "publisher": "Wikipedia (Czech)",
+              "supports": "Describes it as \"velmi podobná hře Rummy\", played with two 52-card French packs plus 4 jokers (108 cards), and \"rozšířené mezi střední a starší generací i v Česku a na Slovensku\"."
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "slug": "chess",
+          "name": "Chess",
+          "localName": "Šachy",
+          "why": "Chess has the largest organized base of any Czech tabletop game, with 22,790 federation members in 2023 and more than 2,100 new registrations that year, and classic board games like chess and draughts are the favourite type for a fifth of Czech players.",
+          "confidence": "high",
+          "evidence": [
+            {
+              "url": "https://www.chess.cz/wp-content/uploads/2024/04/Zprava_VV_SSCR_2023.pdf",
+              "title": "Zpráva VV ŠSČR 2023 (annual report to the 2024 conference)",
+              "publisher": "Šachový svaz České republiky",
+              "supports": "\"prošlo v roce 2023 celkem 22.790 členů (o 1256 více jak vloni), z toho 14.328 s registrací\"; also \"více než 2100 registrací nových členů\" in 2023."
+            },
+            {
+              "url": "https://www.mediaguru.cz/clanky/2022/12/nejvetsim-inzerentem-v-segmentu-stolnich-her-je-letos-hasbro/",
+              "title": "Největším inzerentem v segmentu stolních her je letos Hasbro",
+              "publisher": "MediaGuru (13 December 2022), citing a Nielsen Admosphere online survey of about 500 respondents aged 15+ from the Český národní panel",
+              "supports": "Classic board games such as chess and draughts tie for second place with modern board games, each the favourite type of 20% of players, with older respondents leaning to the classics."
+            }
+          ]
+        }
+      ],
+      "modern": [
+        {
+          "rank": 1,
+          "slug": "dostihy-a-sazky",
+          "name": "Dostihy a sázky",
+          "localName": "Dostihy a sázky",
+          "why": "Dostihy a sázky, a horse racing and betting game modelled on Monopoly and first published in 1984, is the best-selling board game in Czech and Slovak history at about two million copies, and still sells about 25,000 a year.",
+          "confidence": "high",
+          "evidence": [
+            {
+              "url": "https://www.newstream.cz/enjoy/co-cech-to-deskovkar-deskovym-hram-se-na-trhu-dari",
+              "title": "Co Čech, to \"deskovkář\". Deskovým hrám se na trhu daří",
+              "publisher": "Newstream, ČTK report (5 March 2023)",
+              "supports": "\"Historicky nejúspěšnějším titulem jsou na tuzemském a slovenském trhu Dostihy a sázky\"; \"prodalo se ho již dva miliony kopií\" (Michal Požárek, Planeta Her)."
+            },
+            {
+              "url": "https://cc.cz/hrali-jsme-dostihy-s-vnuckou-jejich-autora-porad-byla-v-distancu-v-realu-jich-proda-25-tisic-rocne/",
+              "title": "Hráli jsme Dostihy s vnučkou jejich autora. Pořád byla v distancu, v reálu jich prodá 25 tisíc ročně",
+              "publisher": "CzechCrunch (1 November 2024)",
+              "supports": "\"Dino prodává každý rok stabilních 25 tisíc kusů.\" Invented by Ladislav Mareš, first published in 1984."
+            },
+            {
+              "url": "https://www.seznamzpravy.cz/clanek/magazin-zivotni-styl-nejslavnejsi-deskove-hry-262434",
+              "title": "Jsi na řadě! Znáte všech 10 nejslavnějších deskových her?",
+              "publisher": "Seznam Zprávy (1 November 2024)",
+              "supports": "\"Nekorunovaným králem českých a slovenských deskových her jsou Dostihy a sázky\"; \"Vznikly jako obdoba Monopolů, prodaly se jich už asi dva miliony kopií.\""
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "monopoly",
+          "name": "Monopoly",
+          "localName": "Monopoly",
+          "why": "Monopoly is the best-selling game at Mall.cz, is named as a typical modern board game in the national preference survey, and its owner Hasbro was the biggest game advertiser in Czechia in 2022.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.newstream.cz/enjoy/co-cech-to-deskovkar-deskovym-hram-se-na-trhu-dari",
+              "title": "Co Čech, to \"deskovkář\". Deskovým hrám se na trhu daří",
+              "publisher": "Newstream, ČTK report (5 March 2023)",
+              "supports": "\"Monopoly jsou nejprodávanější hrou na e-shopu Mall.cz.\" Planeta Her also names Monopoly among games with strong interest: \"Zájem je podle něj ale také o Carcassonne, Dixit, Uno nebo Monopoly.\""
+            },
+            {
+              "url": "https://www.mediaguru.cz/clanky/2022/12/nejvetsim-inzerentem-v-segmentu-stolnich-her-je-letos-hasbro/",
+              "title": "Největším inzerentem v segmentu stolních her je letos Hasbro",
+              "publisher": "MediaGuru (13 December 2022), citing a Nielsen Admosphere online survey of about 500 respondents aged 15+ from the Český národní panel",
+              "supports": "Modern board games \"(jako Monopoly, Activity atd.)\" are the favourite type of 20% of players; Hasbro Gaming, whose games include Monopoly, placed ads worth \"přes 17 milionů korun\" from January to October 2022, more than any other game company."
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "slug": "activity",
+          "name": "Activity",
+          "localName": "Activity",
+          "why": "Activity, Piatnik's drawing, miming and describing party game, is one of the two examples the national survey uses for modern board games and is called a cult game especially popular in Czechia.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.mediaguru.cz/clanky/2022/12/nejvetsim-inzerentem-v-segmentu-stolnich-her-je-letos-hasbro/",
+              "title": "Největším inzerentem v segmentu stolních her je letos Hasbro",
+              "publisher": "MediaGuru (13 December 2022), citing a Nielsen Admosphere online survey of about 500 respondents aged 15+ from the Český národní panel",
+              "supports": "Modern board games \"(jako Monopoly, Activity atd.)\" are the favourite type of 20% of players."
+            },
+            {
+              "url": "https://www.seznamzpravy.cz/clanek/magazin-zivotni-styl-nejslavnejsi-deskove-hry-262434",
+              "title": "Jsi na řadě! Znáte všech 10 nejslavnějších deskových her?",
+              "publisher": "Seznam Zprávy (1 November 2024)",
+              "supports": "Names \"Aktivity (Rakousko)\" among the cult board games \"zvláště oblíbeným v tuzemsku\", next to Logik and Carcassonne."
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "slug": "carcassonne",
+          "name": "Carcassonne",
+          "localName": "Carcassonne",
+          "why": "Carcassonne is called a cult game especially popular in Czechia, a major retailer names it first among the games with strong demand, and the national survey uses it as an example of modern games.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.seznamzpravy.cz/clanek/magazin-zivotni-styl-nejslavnejsi-deskove-hry-262434",
+              "title": "Jsi na řadě! Znáte všech 10 nejslavnějších deskových her?",
+              "publisher": "Seznam Zprávy (1 November 2024)",
+              "supports": "Names \"Carcassone (Německo)\" among the cult board games \"zvláště oblíbeným v tuzemsku\"."
+            },
+            {
+              "url": "https://www.newstream.cz/enjoy/co-cech-to-deskovkar-deskovym-hram-se-na-trhu-dari",
+              "title": "Co Čech, to \"deskovkář\". Deskovým hrám se na trhu daří",
+              "publisher": "Newstream, ČTK report (5 March 2023)",
+              "supports": "Planeta Her's Michal Požárek: \"Zájem je podle něj ale také o Carcassonne, Dixit, Uno nebo Monopoly.\""
+            },
+            {
+              "url": "https://www.mediaguru.cz/clanky/2022/12/nejvetsim-inzerentem-v-segmentu-stolnich-her-je-letos-hasbro/",
+              "title": "Největším inzerentem v segmentu stolních her je letos Hasbro",
+              "publisher": "MediaGuru (13 December 2022), citing a Nielsen Admosphere online survey of about 500 respondents aged 15+ from the Český národní panel",
+              "supports": "Carcassonne is one of the examples of modern card and board games (with Exploding Kittens, Uno, Bang! and Dračí doupě), a type named as favourite by 8% of players."
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "slug": "codenames",
+          "name": "Codenames",
+          "localName": "Krycí jména",
+          "why": "Krycí jména, designed in Czechia by Vlaada Chvátil and published by Czech Games Edition, is the most successful Czech game abroad and still tops a major Czech hobby retailer's monthly bestseller list.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://www.newstream.cz/enjoy/co-cech-to-deskovkar-deskovym-hram-se-na-trhu-dari",
+              "title": "Co Čech, to \"deskovkář\". Deskovým hrám se na trhu daří",
+              "publisher": "Newstream, ČTK report (5 March 2023)",
+              "supports": "\"Nejúspěšnější českou hrou v zahraničí jsou naopak Krycí jména, vyšla ve 35 jazycích a prodalo se jí přes 12 milionů kusů.\""
+            },
+            {
+              "url": "https://cc.cz/nejslavnejsi-ceska-stolni-hra-ziskala-oscara-a-prodala-miliony-kusu-ted-slavi-10-let-s-jeste-lepsi-verzi/",
+              "title": "Česká hra získala Oscara, spolupracuje s Disney i Marvelem. Teď Krycí jména slaví 10 let s vylepšenou verzí",
+              "publisher": "CzechCrunch (29 May 2025)",
+              "supports": "\"Patří mezi absolutně nejúspěšnější české hry\"; says the game sells better than both Kingdom Come: Deliverance board games combined."
+            },
+            {
+              "url": "https://www.tlamagames.com/en/best-selling-01-2026",
+              "title": "Best-selling games 01/26",
+              "publisher": "Tlama Games (retailer bestseller page, viewed 2026-12-01)",
+              "supports": "Krycí jména at number 2 and Krycí jména: Duet at number 3 for January 2026."
+            }
+          ]
+        }
+      ]
+    },
+    {
       "iso2": "DE",
       "slug": "germany",
       "name": "Germany",
@@ -2970,6 +3890,189 @@
               "title": "The games Germany plays",
               "publisher": "deutschland.de (02.06.2025)",
               "supports": "Lists Carcassonne among German board games that have achieved global success."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "iso2": "DO",
+      "slug": "dominican-republic",
+      "name": "Dominican Republic",
+      "numericId": "214",
+      "focus": [
+        -70.4,
+        18.8
+      ],
+      "zoom": 7,
+      "summary": "Dominoes is the Dominican Republic's great social game, played morning, afternoon and night in streets and homes with the double six set, and backed by a national federation that has won world titles and hosted a world championship in Santo Domingo. Chess has a federation and a national championship dating back to 1926, and a small draughts federation holds its own national title. Evidence on modern games is thin: Monopoly is named as a family classic, and Yu-Gi-Oh! has a national championship big enough to bring a Championship Series to Santo Domingo in 2027.",
+      "researchedOn": "2026-12-01",
+      "traditional": [
+        {
+          "rank": 1,
+          "slug": "dominoes",
+          "name": "Dominoes",
+          "localName": "Dominó",
+          "why": "Dominoes is played by tens of thousands of Dominicans in town and country, its federation counts about 4,000 registered players in 25 associations, and the national team has won a world title.",
+          "confidence": "high",
+          "evidence": [
+            {
+              "url": "https://diariolibre.com/opinion/columnistas/2026/01/29/domino--la-republica-de-las-fichas/3419598",
+              "title": "Dominó: la república de las fichas (title from URL)",
+              "publisher": "Diario Libre (Aníbal de Castro, column), January 2026",
+              "supports": "\"Los dominicanos amamos el dominó con una fidelidad que rara vez se cuestiona.\" \"Es un juego que acompaña el latido social del país.\" \"El dominó dominicano rara vez ocurre en estricta intimidad.\""
+            },
+            {
+              "url": "https://elnuevodiario.com.do/el-domino-como-deporte-se-sigue-masificando-en-el-pais/",
+              "title": "El dominó como deporte se sigue masificando en el país (title from URL)",
+              "publisher": "El Nuevo Diario (William Aish), 30 August 2018",
+              "supports": "\"Decenas de miles de dominicanos practican la disciplina del dominó, aun cuando muchos de ellos no lo hacen de manera formal.\" The federation \"tiene adscritos unos 4 mil jugadores de dominó formalmente, diseminados entre las 25 asociaciones\", per its president Horacio Bakemón Rodríguez."
+            },
+            {
+              "url": "https://acento.com.do/cultura/domino-9463164.html",
+              "title": "Dominó (De palabra en palabra)",
+              "publisher": "Acento (Roberto Guzmán, Academia Dominicana de la Lengua), 02/03/2025",
+              "supports": "Calls dominoes one of Dominicans' favorite pastimes, played \"tanto en los campos como en las ciudades\"; players \"casi siempre se acomodan para jugar con doble seis y llevar las cuentas hasta un ciento\"."
+            },
+            {
+              "url": "https://cdn.com.do/deportes/por-todo-lo-alto-inauguracion-iii-mundial-domino-santo-domingo-2022/",
+              "title": "Por todo lo alto inauguración III Mundial de Dominó Santo Domingo 2022 (title from URL)",
+              "publisher": "CDN (Manuel Acevedo), 30 September 2022",
+              "supports": "\"El evento cuenta con más de 400 atletas, una cifra récord para los campeonatos mundiales de FEMUNDO\", hosted with the Dominican federation (FEDEDODO)."
+            },
+            {
+              "url": "https://eldia.com.do/republica-dominicana-gana-ix-campeonato-de-domino/",
+              "title": "República Dominicana gana IX Campeonato de Dominó",
+              "publisher": "El Día, 13 June 2011",
+              "supports": "\"la República Dominicana se coronó campeona mundial del IX campeonato de Dominó\", \"Con la participación de 19 países del mundo\", organized by the Federación Internacional de Dominó (FID)."
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "chess",
+          "name": "Chess",
+          "localName": "Ajedrez",
+          "why": "The Dominican Chess Federation runs a national championship first held in 1926, counts 686 registered players, and organized or joined 139 tournaments in 2020 alone.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Dominican_Chess_Championship",
+              "title": "Dominican Chess Championship",
+              "publisher": "Wikipedia",
+              "supports": "The first national championship was held in 1926; it is organized by the Federación Dominicana de Ajedrez, whose current form dates to 1965, and the winners list covers most years to 2019."
+            },
+            {
+              "url": "https://eldinero.com.do/?p=239080",
+              "title": "República Dominicana cuenta con 686 ajedrecistas",
+              "publisher": "elDinero (Karla Alcántara), 20 July 2023",
+              "supports": "\"Analytica registra 686 ajedrecistas criollos, por debajo de los 4,603 beisbolistas,\" \"3,306 baloncestistas y 2,367 voleibolistas.\" Local chess sets cost \"entre RD$349 y RD$515.\""
+            },
+            {
+              "url": "https://www.diariolibre.com/deportes/el-ajedrez-de-rd-se-crece-en-un-ano-de-pandemia-NA23104823",
+              "title": "El ajedrez dominicano se crece en un año de pandemia",
+              "publisher": "Diario Libre (Carlos Sánchez G.), 3 December 2020",
+              "supports": "The federation \"ha participado u organizado en 139 torneos, de los que 84 los ha montado de manera directa, de manera virtual\"; its executive director says \"cada día más se suman instituciones que realizan actividades ligadas al ajedrez\"."
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "slug": "international-draughts",
+          "name": "Draughts (international draughts)",
+          "localName": "Damas",
+          "why": "A Dominican draughts federation, a member of the world federation, held its 20th national championship in 2025.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://results.fmjd.org/tournaments/2025/f_275",
+              "title": "XX National Championship Dominican Rep March 2025",
+              "publisher": "FMJD (World Draughts Federation) results database",
+              "supports": "XX National Championship of the Dominican Republic, 10 to 15 March 2025, Río San Juan, organized by the Dominican Draughts Federation, played on the 100 square board (Classic 100) under FMJD rules."
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "slug": "kasino",
+          "name": "Casino (Dominican casino)",
+          "localName": "Casino",
+          "why": "Casino, the fishing card game, is the first game Pagat describes for the Dominican Republic, played to 21 points with local scoring rules.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://www.pagat.com/national/dominican.html",
+              "title": "Card games in the Dominican Republic",
+              "publisher": "Pagat.com (John McLeod, from information by Humbernio Lockward), last updated 10 October 2016",
+              "supports": "Describes a Dominican version of Casino that \"features restrictions on scoring when a player or team nears the target score of 21\", alongside Tres y Dos and Culo Sucio (El Cagado), a Dominican Old Maid."
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "slug": "parchis",
+          "name": "Parchís (Dominican parché)",
+          "localName": "Parché",
+          "why": "A Dominican journalist names parché, the local word for parchís, with Monopoly, cards and dominoes as the classic games for a family evening.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://diariolibre.com/usa/revista/los-juegos-clasicos-regresan-para-combatir-horas-de-aburrimiento-IM18056608",
+              "title": "Los juegos clásicos regresan para combatir horas de aburrimiento (title from URL)",
+              "publisher": "Diario Libre (Jeury Frías), 2 April 2020",
+              "supports": "\"¿Qué tal una partida en familia de Monopolio, parché, cartas o dominó?\" \"Los juegos de mesa son ideales para hacer esta cuarentena un poco más llevadera y unir a todos los miembros de la familia.\""
+            }
+          ]
+        }
+      ],
+      "modern": [
+        {
+          "rank": 1,
+          "slug": "monopoly",
+          "name": "Monopoly",
+          "localName": "Monopolio",
+          "why": "Monopoly is named in Dominican press as a classic family game, and a Dominican made property trading game copies its formula.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://diariolibre.com/usa/revista/los-juegos-clasicos-regresan-para-combatir-horas-de-aburrimiento-IM18056608",
+              "title": "Los juegos clásicos regresan para combatir horas de aburrimiento (title from URL)",
+              "publisher": "Diario Libre (Jeury Frías), 2 April 2020",
+              "supports": "\"¿Qué tal una partida en familia de Monopolio, parché, cartas o dominó?\""
+            },
+            {
+              "url": "https://diariolibre.com/revista/buena-vida/2024/01/05/opciones-de-juegos-de-mesa-dominicanos/2565804",
+              "title": "Cinco juegos de mesa dominicanos, ¿los conoces?",
+              "publisher": "Diario Libre (Joan Prats), 5 January 2024",
+              "supports": "Lists Súper banco República Dominicana, sold through Gomarket, as \"una herramienta para aprender sobre las complejidades del mundo de las finanzas\", based on buying and trading real estate."
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "yugioh",
+          "name": "Yu-Gi-Oh! Trading Card Game",
+          "localName": "Yu-Gi-Oh!",
+          "why": "The Dominican Republic has held a Yu-Gi-Oh! national championship since at least 2017, the 2025 edition drew 153 duelists, and Santo Domingo will host a Yu-Gi-Oh! Championship Series in February 2027.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://ygoprodeck.com/tournament/dominican-republic-national-championship-2025-3097",
+              "title": "Dominican Republic National Championship 2025",
+              "publisher": "YGOPRODECK (independent results database)",
+              "supports": "Dominican Republic National Championship 2025, 18 May 2025, 153 duelists, Tier 3."
+            },
+            {
+              "url": "https://www.yugioh-card.com/en/events-item/2027-ycs-santo-domingo/",
+              "title": "Yu-Gi-Oh! Championship Series Santo Domingo, Dominican Republic 2027",
+              "publisher": "Konami (official Yu-Gi-Oh! TCG site)",
+              "supports": "The event \"will take place in Santo Domingo, Dominican Republic on February 26-28, 2027\" at the Gran Salón de Eventos de Sambil Santo Domingo."
+            },
+            {
+              "url": "https://yugiohblog.konami.com/2017/championships/latin-america-nationals-2017-dominican-republic/",
+              "title": "Latin America Nationals 2017: Dominican Republic",
+              "publisher": "Konami Yu-Gi-Oh! blog, 29 August 2017",
+              "supports": "Reports the crowning of a \"National Champion of the Dominican Republic\" in 2017."
             }
           ]
         }
@@ -5121,6 +6224,207 @@
               "title": "Diversión sobre la mesa: dónde encontrar restaurantes con juegos de mesa en la Ciudad de Guatemala",
               "publisher": "Prensa Libre (Revista D)",
               "supports": "3 August 2026: Jenga is listed at Mucheese (with Uno and Monopoly), RoofPong (with Uno, Rummikub, and Basta), and Café Cartel (with Rummy, Sequence, and chess)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "iso2": "HU",
+      "slug": "hungary",
+      "name": "Hungary",
+      "numericId": "348",
+      "focus": [
+        19.4,
+        47.2
+      ],
+      "zoom": 6,
+      "summary": "Hungary's national card game is ulti, a strategic game for the 32-card Hungarian pack that was added in early 2026 to the Magyar Értéktár, the official collection of Hungarian national values. Rummy (römi), chess, and Ki nevet a végén?, the local Ludo, are household staples, while Gazdálkodj okosan!, a home-grown property game from 1966, and Monopoly are the board games generations of Hungarians grew up with. The modern hobby scene is growing fast, with about twenty publishers today against four or five two decades ago, but no Hungarian source ranks individual modern titles.",
+      "researchedOn": "2026-12-01",
+      "traditional": [
+        {
+          "rank": 1,
+          "slug": "ulti",
+          "name": "Ulti",
+          "localName": "Ulti",
+          "why": "Ulti is the most popular Hungarian card game, known across the country, played in organized leagues and championships, and recognized in 2026 as a Hungarian national value.",
+          "confidence": "high",
+          "evidence": [
+            {
+              "url": "https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/02/hungarikumok-magyar-ertektar",
+              "title": "Hungarikumok: százra emelkedett a számuk",
+              "publisher": "Világgazdaság (28 February 2026)",
+              "supports": "\"A gyűjteménybe került az egész magyarság által ismert és közkedvelt ulti kártyajáték\"; \"Ez a legnépszerűbb, 32 lapos magyar kártyával játszott, nagy stratégiai igényű magyar kártyajáték\"."
+            },
+            {
+              "url": "https://www.pagat.com/national/hungary.html",
+              "title": "Card games in Hungary",
+              "publisher": "Pagat.com (John McLeod)",
+              "supports": "Lists \"Ulti - the most popular card game in Hungary\"."
+            },
+            {
+              "url": "https://mek.oszk.hu/25800/25831/",
+              "title": "Kártya.hu",
+              "publisher": "Pais József, Magyar Elektronikus Könyvtár (National Széchényi Library), 2024",
+              "supports": "On the 20th century: \"A század második felében az ulti került az első helyre, elterjedtté vált a römi, a kanaszta és a póker.\""
+            },
+            {
+              "url": "https://www.penzcentrum.hu/vasarlas/osi-kartyajatek-hodit-a-nyugdijasoknal-fillerekert-jatszanak-de-igy-is-megeri.1074441.html",
+              "title": "Ősi kártyajáték hódít a nyugdíjasoknál: fillérekért játszanak, de így is megéri",
+              "publisher": "Pénzcentrum (2 February 2019)",
+              "supports": "The Magyar Ultiszövetség (MAUSZ) runs yearly championships in social, sport and team ulti; regular tournament players number \"mindösszesen 200-220\", while most people play at home and among friends; \"Nagyon sok idős játékos van Magyarországon.\""
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "rummy",
+          "name": "Rummy",
+          "localName": "Römi",
+          "why": "Römi, played with French cards and jokers, became one of Hungary's widespread card games in the second half of the 20th century, right behind ulti.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://mek.oszk.hu/25800/25831/",
+              "title": "Kártya.hu",
+              "publisher": "Pais József, Magyar Elektronikus Könyvtár (National Széchényi Library), 2024",
+              "supports": "\"A század második felében az ulti került az első helyre, elterjedtté vált a römi, a kanaszta és a póker.\""
+            },
+            {
+              "url": "https://hu.wikipedia.org/wiki/Römi",
+              "title": "Römi",
+              "publisher": "Wikipedia (Hungarian)",
+              "supports": "\"Legtöbb változatát dzsókerekkel kiegészített francia kártyával játsszák\"; describes handrömi, rablórömi and kopogós römi."
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "slug": "chess",
+          "name": "Chess",
+          "localName": "Sakk",
+          "why": "Chess has Hungary's largest organized tabletop base, with 5,420 competition licences in the 2024/25 team championship season and hundreds of children at national school and youth events.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://chess.hu/wp-content/uploads/2026/04/Szakmai-beszamolo-2025_korr.pdf",
+              "title": "Szakmai beszámoló 2025",
+              "publisher": "Magyar Sakkszövetség (Hungarian Chess Federation)",
+              "supports": "For the 2024/2025 national team championship: \"versenyengedélyek száma (összesen): 5420 (+133 fő 2024-hez képest)\"; the individual school championship (Diákolimpia) had 505 participants. The report also describes chess as a traditionally strong sport in Hungary."
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "slug": "ludo",
+          "name": "Ludo",
+          "localName": "Ki nevet a végén?",
+          "why": "Ki nevet a végén?, the Hungarian Mensch ärgere Dich nicht, is the knock-each-other-out race game Hungarians say they all grew up on.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://444.hu/2016/10/06/kigyulladt-kek-busszal-gyujteni-a-kupakokat-a-balsorskartyak-kozott-jopofat-guritott-a-soproni",
+              "title": "Kigyulladt kék busszal gyűjteni a kupakokat a balsorskártyák között. Jópofát gurított a Soproni!",
+              "publisher": "444 (6 October 2016)",
+              "supports": "Reviewing a beer brand's parody version, says it strikes a nostalgic chord \"hiszen mindannyian az egymást kiütögetős szivatós társasjátékon nőttünk fel\"."
+            },
+            {
+              "url": "https://hu.wikipedia.org/wiki/Ki_nevet_a_végén%3F_(társasjáték)",
+              "title": "Ki nevet a végén? (társasjáték)",
+              "publisher": "Wikipedia (Hungarian)",
+              "supports": "Traces the game to pachisi; in Hungary it is played on the Mensch ärgere Dich nicht or Ludo board, was sold in the 1960s and 1970s as \"Kocog és kidob\", and \"azóta számtalan különféle kiadásban és címen megjelent\"."
+            },
+            {
+              "url": "https://index.hu/kultur/2021/12/21/karacsony-tarsasjatek-ajanlo/",
+              "title": "Prágától Roxfortig: öt társas a karácsonyfa alá",
+              "publisher": "Index (21 December 2021)",
+              "supports": "Describes Christmas families who dust off old boxes and \"megpróbálnak nevetni a végén, vagy okosan gazdálkodni\", a play on the titles Ki nevet a végén? and Gazdálkodj okosan!"
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "slug": "schnapsen",
+          "name": "Snapszer (Schnapsen)",
+          "localName": "Snapszer (snapszli, hatvanhat)",
+          "why": "Snapszer, the Hungarian form of Austrian Schnapsen, is a popular two-player game played with Hungarian or French cards in family and friendly circles.",
+          "confidence": "low",
+          "evidence": [
+            {
+              "url": "https://www.pagat.com/national/hungary.html",
+              "title": "Card games in Hungary",
+              "publisher": "Pagat.com (John McLeod)",
+              "supports": "Lists Snapszli (Snapszer) among Hungarian games, \"similar to Austrian Schnapsen\"."
+            },
+            {
+              "url": "https://hu.wikipedia.org/wiki/Snapszer",
+              "title": "Snapszer",
+              "publisher": "Wikipedia (Hungarian)",
+              "supports": "Calls it a \"népszerű, viszonylag bonyolult kártyajáték\", also known as snapszli or hatvanhat, played with Hungarian or French cards by 2 to 4 players."
+            },
+            {
+              "url": "https://mek.oszk.hu/25800/25831/",
+              "title": "Kártya.hu",
+              "publisher": "Pais József, Magyar Elektronikus Könyvtár (National Széchényi Library), 2024",
+              "supports": "Names the snapszli among the smaller card games that lived on \"Családi, baráti körben\", with Fekete Péter, zsírozás and lórum."
+            }
+          ]
+        }
+      ],
+      "modern": [
+        {
+          "rank": 1,
+          "slug": "gazdalkodj-okosan",
+          "name": "Gazdálkodj okosan!",
+          "localName": "Gazdálkodj okosan!",
+          "why": "Gazdálkodj okosan!, a home-grown 1966 game about saving up for and furnishing a home, is the board game generations of Hungarians learned money from, with sales said to have reached a million copies by 1989.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://www.penzcentrum.hu/oktatas/20161029/kimaradt-a-gazdalkodj-okosan-most-fajhat-miatta-a-fejed-1052048",
+              "title": "Kimaradt a Gazdálkodj Okosan? Most fájhat miatta a fejed",
+              "publisher": "Pénzcentrum (29 October 2016)",
+              "supports": "\"Most ünnepli 50. születésnapját a Gazdálkodj okosan! társasjáték\", a game \"amin keresztül generációk tanulhatták meg a pénzügyi világot\"."
+            },
+            {
+              "url": "https://welovebudapest.com/en/article/2015/02/12/advance-to-jo-the-history-of-monopoly-in-hungary/",
+              "title": "Advance to Jó: the history of Monopoly in Hungary",
+              "publisher": "We Love Budapest (12 February 2015)",
+              "supports": "Says the 1966 game was commissioned as a collectivist answer to Monopoly and \"was quite popular among Magyars\"."
+            },
+            {
+              "url": "https://hu.wikipedia.org/wiki/Gazdálkodj_okosan!",
+              "title": "Gazdálkodj okosan!",
+              "publisher": "Wikipedia (Hungarian)",
+              "supports": "\"A játék már az első évben több tízezer példányban kelt el, a rendszerváltásig ez a szám elérte az egymilliót.\" Calls it the most successful Hungarian board game; still made by Oliver Games and distributed by Régió Játék."
+            },
+            {
+              "url": "https://index.hu/kultur/2021/12/21/karacsony-tarsasjatek-ajanlo/",
+              "title": "Prágától Roxfortig: öt társas a karácsonyfa alá",
+              "publisher": "Index (21 December 2021)",
+              "supports": "Plays on its title in describing families who bring out old games at Christmas: \"vagy okosan gazdálkodni\"."
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "slug": "monopoly",
+          "name": "Monopoly",
+          "localName": "Monopoly",
+          "why": "Monopoly circulated in homemade copies under socialism, became the first official Monopoly in the former Soviet bloc in 1992, and long dominated the Hungarian board game shelf.",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "url": "https://welovebudapest.com/en/article/2015/02/12/advance-to-jo-the-history-of-monopoly-in-hungary/",
+              "title": "Advance to Jó: the history of Monopoly in Hungary",
+              "publisher": "We Love Budapest (12 February 2015)",
+              "supports": "Hungary \"became the first nation of the former Soviet bloc to have an official\" Monopoly (1992); after 1989 such games \"were suddenly in high demand here\" and Monopoly \"endures as a favored amusement for avaricious Magyars\"."
+            },
+            {
+              "url": "https://index.hu/kultur/2021/12/21/karacsony-tarsasjatek-ajanlo/",
+              "title": "Prágától Roxfortig: öt társas a karácsonyfa alá",
+              "publisher": "Index (21 December 2021)",
+              "supports": "\"Alig egy évtizede, még a Monopoly monopóliumában, ha megjelent egy új játék, könnyen ki tudott tűnni.\""
             }
           ]
         }
@@ -14142,6 +15446,12 @@
       "href": "/articles/how-to-play-a-math/",
       "linkLabel": "How to play A-Math"
     },
+    "activity": {
+      "slug": "activity",
+      "name": "Activity",
+      "href": "/articles/how-to-play-activity/",
+      "linkLabel": "How to play Activity"
+    },
     "albastini": {
       "slug": "albastini",
       "name": "Albastini",
@@ -14159,6 +15469,12 @@
       "name": "Ayo",
       "href": "/articles/how-to-play-ayo/",
       "linkLabel": "How to play Ayo"
+    },
+    "azul": {
+      "slug": "azul",
+      "name": "Azul",
+      "href": "/academy/azul/how-to-play-azul/",
+      "linkLabel": "How to play Azul"
     },
     "backgammon": {
       "slug": "backgammon",
@@ -14279,6 +15595,12 @@
       "name": "Business",
       "href": "/articles/how-to-play-business-rummy/",
       "linkLabel": "How to play Business"
+    },
+    "cacho": {
+      "slug": "cacho",
+      "name": "Cacho",
+      "href": "/articles/how-to-play-cacho/",
+      "linkLabel": "How to play cacho"
     },
     "call-bridge": {
       "slug": "call-bridge",
@@ -14436,6 +15758,12 @@
       "href": "/articles/how-to-play-doppelkopf/",
       "linkLabel": "How to play Doppelkopf"
     },
+    "dostihy-a-sazky": {
+      "slug": "dostihy-a-sazky",
+      "name": "Dostihy a sázky",
+      "href": "/articles/how-to-play-dostihy-a-sazky/",
+      "linkLabel": "How to play Dostihy a sázky"
+    },
     "dou-dizhu": {
       "slug": "dou-dizhu",
       "name": "Dou Dizhu",
@@ -14508,6 +15836,12 @@
       "href": "/articles/how-to-play-game-of-the-generals/",
       "linkLabel": "How to play Game of the Generals"
     },
+    "gazdalkodj-okosan": {
+      "slug": "gazdalkodj-okosan",
+      "name": "Gazdálkodj okosan!",
+      "href": "/articles/how-to-play-gazdalkodj-okosan/",
+      "linkLabel": "How to play Gazdálkodj okosan!"
+    },
     "gebeta": {
       "slug": "gebeta",
       "name": "Gebeta",
@@ -14549,6 +15883,12 @@
       "name": "Hareeg",
       "href": "/articles/how-to-play-hareeg/",
       "linkLabel": "How to play Hareeg"
+    },
+    "hearts": {
+      "slug": "hearts",
+      "name": "Hearts",
+      "href": "/articles/how-to-play-hearts/",
+      "linkLabel": "How to play Hearts"
     },
     "hokm": {
       "slug": "hokm",
@@ -14600,7 +15940,7 @@
     },
     "kasino": {
       "slug": "kasino",
-      "name": "Kasino",
+      "name": "Casino",
       "href": "/articles/how-to-play-kasino/",
       "linkLabel": "How to play Kasino"
     },
@@ -14688,11 +16028,23 @@
       "href": "/articles/how-to-play-mangola/",
       "linkLabel": "How to play Mangola"
     },
+    "manille": {
+      "slug": "manille",
+      "name": "Manille",
+      "href": "/articles/how-to-play-manille/",
+      "linkLabel": "How to play manille"
+    },
     "maraton": {
       "slug": "maraton",
       "name": "Maratón",
       "href": "/articles/how-to-play-maraton/",
       "linkLabel": "How to play Maratón"
+    },
+    "marias": {
+      "slug": "marias",
+      "name": "Mariáš",
+      "href": "/articles/how-to-play-marias/",
+      "linkLabel": "How to play mariáš"
     },
     "marriage": {
       "slug": "marriage",
@@ -14820,6 +16172,12 @@
       "href": "/articles/how-to-play-president/",
       "linkLabel": "How to play Slave"
     },
+    "prsi": {
+      "slug": "prsi",
+      "name": "Prší",
+      "href": "/articles/how-to-play-prsi/",
+      "linkLabel": "How to play prší"
+    },
     "que-dice-chile": {
       "slug": "que-dice-chile",
       "name": "¡Qué dice Chile!",
@@ -14879,6 +16237,12 @@
       "name": "Scarabeo",
       "href": "/articles/how-to-play-scarabeo/",
       "linkLabel": "How to play Scarabeo"
+    },
+    "schnapsen": {
+      "slug": "schnapsen",
+      "name": "Snapszer",
+      "href": "/articles/how-to-play-schnapsen/",
+      "linkLabel": "How to play Schnapsen"
     },
     "scopa": {
       "slug": "scopa",
@@ -15108,6 +16472,12 @@
       "href": "/articles/how-to-play-tysiac/",
       "linkLabel": "How to play Tysiąc"
     },
+    "ulti": {
+      "slug": "ulti",
+      "name": "Ulti",
+      "href": "/articles/how-to-play-ulti/",
+      "linkLabel": "How to play ulti"
+    },
     "ultraman-cards": {
       "slug": "ultraman-cards",
       "name": "Ultraman cards",
@@ -15143,6 +16513,12 @@
       "name": "Whot",
       "href": "/articles/how-to-play-whot/",
       "linkLabel": "How to play Whot"
+    },
+    "wiezen": {
+      "slug": "wiezen",
+      "name": "Wiezen and kleurenwiezen",
+      "href": "/articles/how-to-play-wiezen/",
+      "linkLabel": "How to play wiezen"
     },
     "xeri": {
       "slug": "xeri",

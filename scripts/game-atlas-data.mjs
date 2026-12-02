@@ -76,6 +76,13 @@ const COUNTRIES = {
   GT: { slug: 'guatemala', numericId: '320', focus: [-90.4, 15.5], zoom: 5.4 },
   PT: { slug: 'portugal', numericId: '620', focus: [-8.2, 39.6], zoom: 5.4 },
   SE: { slug: 'sweden', numericId: '752', focus: [16.3, 62.4], zoom: 3.4 },
+  // Wave 7
+  CZ: { slug: 'czechia', numericId: '203', focus: [15.4, 49.8], zoom: 6 },
+  HU: { slug: 'hungary', numericId: '348', focus: [19.4, 47.2], zoom: 6 },
+  CU: { slug: 'cuba', numericId: '192', focus: [-79.5, 21.8], zoom: 5 },
+  DO: { slug: 'dominican-republic', numericId: '214', focus: [-70.4, 18.8], zoom: 7 },
+  BE: { slug: 'belgium', numericId: '056', focus: [4.6, 50.6], zoom: 8 },
+  BO: { slug: 'bolivia', numericId: '068', focus: [-64.7, -16.7], zoom: 3.2 },
 };
 
 const RESEARCH = 'docs/game-atlas/research';

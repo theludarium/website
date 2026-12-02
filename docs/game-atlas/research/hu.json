@@ -1,0 +1,209 @@
+{
+  "iso2": "HU",
+  "country": "Hungary",
+  "researchedOn": "2026-12-01",
+  "summary": "Hungary's national card game is ulti, a strategic game for the 32-card Hungarian pack that was added in early 2026 to the Magyar Értéktár, the official collection of Hungarian national values. Rummy (römi), chess, and Ki nevet a végén?, the local Ludo, are household staples, while Gazdálkodj okosan!, a home-grown property game from 1966, and Monopoly are the board games generations of Hungarians grew up with. The modern hobby scene is growing fast, with about twenty publishers today against four or five two decades ago, but no Hungarian source ranks individual modern titles.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Ulti",
+      "localName": "Ulti",
+      "slug": "ulti",
+      "kind": "card",
+      "why": "Ulti is the most popular Hungarian card game, known across the country, played in organized leagues and championships, and recognized in 2026 as a Hungarian national value.",
+      "evidence": [
+        {
+          "url": "https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/02/hungarikumok-magyar-ertektar",
+          "title": "Hungarikumok: százra emelkedett a számuk",
+          "publisher": "Világgazdaság (28 February 2026)",
+          "supports": "\"A gyűjteménybe került az egész magyarság által ismert és közkedvelt ulti kártyajáték\"; \"Ez a legnépszerűbb, 32 lapos magyar kártyával játszott, nagy stratégiai igényű magyar kártyajáték\"."
+        },
+        {
+          "url": "https://www.pagat.com/national/hungary.html",
+          "title": "Card games in Hungary",
+          "publisher": "Pagat.com (John McLeod)",
+          "supports": "Lists \"Ulti - the most popular card game in Hungary\"."
+        },
+        {
+          "url": "https://mek.oszk.hu/25800/25831/",
+          "title": "Kártya.hu",
+          "publisher": "Pais József, Magyar Elektronikus Könyvtár (National Széchényi Library), 2024",
+          "supports": "On the 20th century: \"A század második felében az ulti került az első helyre, elterjedtté vált a römi, a kanaszta és a póker.\""
+        },
+        {
+          "url": "https://www.penzcentrum.hu/vasarlas/osi-kartyajatek-hodit-a-nyugdijasoknal-fillerekert-jatszanak-de-igy-is-megeri.1074441.html",
+          "title": "Ősi kártyajáték hódít a nyugdíjasoknál: fillérekért játszanak, de így is megéri",
+          "publisher": "Pénzcentrum (2 February 2019)",
+          "supports": "The Magyar Ultiszövetség (MAUSZ) runs yearly championships in social, sport and team ulti; regular tournament players number \"mindösszesen 200-220\", while most people play at home and among friends; \"Nagyon sok idős játékos van Magyarországon.\""
+        }
+      ],
+      "confidence": "high",
+      "notes": "New slug ulti. Organized play is small and ageing; the high rating rests on the national values listing and the reference sources, not on player counts. The ministry's sectoral heritage register also lists Rablóulti (2024), not cited here because the source was not opened."
+    },
+    {
+      "rank": 2,
+      "name": "Rummy",
+      "localName": "Römi",
+      "slug": "rummy",
+      "kind": "card",
+      "why": "Römi, played with French cards and jokers, became one of Hungary's widespread card games in the second half of the 20th century, right behind ulti.",
+      "evidence": [
+        {
+          "url": "https://mek.oszk.hu/25800/25831/",
+          "title": "Kártya.hu",
+          "publisher": "Pais József, Magyar Elektronikus Könyvtár (National Széchényi Library), 2024",
+          "supports": "\"A század második felében az ulti került az első helyre, elterjedtté vált a römi, a kanaszta és a póker.\""
+        },
+        {
+          "url": "https://hu.wikipedia.org/wiki/Römi",
+          "title": "Römi",
+          "publisher": "Wikipedia (Hungarian)",
+          "supports": "\"Legtöbb változatát dzsókerekkel kiegészített francia kártyával játsszák\"; describes handrömi, rablórömi and kopogós römi."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Uses the shared rummy slug, since the source describes the card game. Hungarian homes also play römi with tiles (Rummikub), but no source found measures that, so rummikub is not listed. Only one source ranks römi, and only historically."
+    },
+    {
+      "rank": 3,
+      "name": "Chess",
+      "localName": "Sakk",
+      "slug": "chess",
+      "kind": "board",
+      "why": "Chess has Hungary's largest organized tabletop base, with 5,420 competition licences in the 2024/25 team championship season and hundreds of children at national school and youth events.",
+      "evidence": [
+        {
+          "url": "https://chess.hu/wp-content/uploads/2026/04/Szakmai-beszamolo-2025_korr.pdf",
+          "title": "Szakmai beszámoló 2025",
+          "publisher": "Magyar Sakkszövetség (Hungarian Chess Federation)",
+          "supports": "For the 2024/2025 national team championship: \"versenyengedélyek száma (összesen): 5420 (+133 fő 2024-hez képest)\"; the individual school championship (Diákolimpia) had 505 participants. The report also describes chess as a traditionally strong sport in Hungary."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Only one source, but it is federation data. Licences count competitive players only. No survey of home play found."
+    },
+    {
+      "rank": 4,
+      "name": "Ludo",
+      "localName": "Ki nevet a végén?",
+      "slug": "ludo",
+      "kind": "board",
+      "why": "Ki nevet a végén?, the Hungarian Mensch ärgere Dich nicht, is the knock-each-other-out race game Hungarians say they all grew up on.",
+      "evidence": [
+        {
+          "url": "https://444.hu/2016/10/06/kigyulladt-kek-busszal-gyujteni-a-kupakokat-a-balsorskartyak-kozott-jopofat-guritott-a-soproni",
+          "title": "Kigyulladt kék busszal gyűjteni a kupakokat a balsorskártyák között. Jópofát gurított a Soproni!",
+          "publisher": "444 (6 October 2016)",
+          "supports": "Reviewing a beer brand's parody version, says it strikes a nostalgic chord \"hiszen mindannyian az egymást kiütögetős szivatós társasjátékon nőttünk fel\"."
+        },
+        {
+          "url": "https://hu.wikipedia.org/wiki/Ki_nevet_a_végén%3F_(társasjáték)",
+          "title": "Ki nevet a végén? (társasjáték)",
+          "publisher": "Wikipedia (Hungarian)",
+          "supports": "Traces the game to pachisi; in Hungary it is played on the Mensch ärgere Dich nicht or Ludo board, was sold in the 1960s and 1970s as \"Kocog és kidob\", and \"azóta számtalan különféle kiadásban és címen megjelent\"."
+        },
+        {
+          "url": "https://index.hu/kultur/2021/12/21/karacsony-tarsasjatek-ajanlo/",
+          "title": "Prágától Roxfortig: öt társas a karácsonyfa alá",
+          "publisher": "Index (21 December 2021)",
+          "supports": "Describes Christmas families who dust off old boxes and \"megpróbálnak nevetni a végén, vagy okosan gazdálkodni\", a play on the titles Ki nevet a végén? and Gazdálkodj okosan!"
+        }
+      ],
+      "confidence": "low",
+      "notes": "Counted as ludo under the settled rule. The evidence is cultural and indirect; no sales or survey figure was found."
+    },
+    {
+      "rank": 5,
+      "name": "Snapszer (Schnapsen)",
+      "localName": "Snapszer (snapszli, hatvanhat)",
+      "slug": "schnapsen",
+      "kind": "card",
+      "why": "Snapszer, the Hungarian form of Austrian Schnapsen, is a popular two-player game played with Hungarian or French cards in family and friendly circles.",
+      "evidence": [
+        {
+          "url": "https://www.pagat.com/national/hungary.html",
+          "title": "Card games in Hungary",
+          "publisher": "Pagat.com (John McLeod)",
+          "supports": "Lists Snapszli (Snapszer) among Hungarian games, \"similar to Austrian Schnapsen\"."
+        },
+        {
+          "url": "https://hu.wikipedia.org/wiki/Snapszer",
+          "title": "Snapszer",
+          "publisher": "Wikipedia (Hungarian)",
+          "supports": "Calls it a \"népszerű, viszonylag bonyolult kártyajáték\", also known as snapszli or hatvanhat, played with Hungarian or French cards by 2 to 4 players."
+        },
+        {
+          "url": "https://mek.oszk.hu/25800/25831/",
+          "title": "Kártya.hu",
+          "publisher": "Pais József, Magyar Elektronikus Könyvtár (National Széchényi Library), 2024",
+          "supports": "Names the snapszli among the smaller card games that lived on \"Családi, baráti körben\", with Fekete Péter, zsírozás and lórum."
+        }
+      ],
+      "confidence": "low",
+      "notes": "New slug schnapsen (the Austrian and Hungarian Sixty-six game). Kanaszta (canasta) is a close alternative: Pais puts it with römi and póker among the games that became widespread after 1950, but no current source was found for either."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "Gazdálkodj okosan!",
+      "localName": "Gazdálkodj okosan!",
+      "slug": "gazdalkodj-okosan",
+      "kind": "board",
+      "why": "Gazdálkodj okosan!, a home-grown 1966 game about saving up for and furnishing a home, is the board game generations of Hungarians learned money from, with sales said to have reached a million copies by 1989.",
+      "evidence": [
+        {
+          "url": "https://www.penzcentrum.hu/oktatas/20161029/kimaradt-a-gazdalkodj-okosan-most-fajhat-miatta-a-fejed-1052048",
+          "title": "Kimaradt a Gazdálkodj Okosan? Most fájhat miatta a fejed",
+          "publisher": "Pénzcentrum (29 October 2016)",
+          "supports": "\"Most ünnepli 50. születésnapját a Gazdálkodj okosan! társasjáték\", a game \"amin keresztül generációk tanulhatták meg a pénzügyi világot\"."
+        },
+        {
+          "url": "https://welovebudapest.com/en/article/2015/02/12/advance-to-jo-the-history-of-monopoly-in-hungary/",
+          "title": "Advance to Jó: the history of Monopoly in Hungary",
+          "publisher": "We Love Budapest (12 February 2015)",
+          "supports": "Says the 1966 game was commissioned as a collectivist answer to Monopoly and \"was quite popular among Magyars\"."
+        },
+        {
+          "url": "https://hu.wikipedia.org/wiki/Gazdálkodj_okosan!",
+          "title": "Gazdálkodj okosan!",
+          "publisher": "Wikipedia (Hungarian)",
+          "supports": "\"A játék már az első évben több tízezer példányban kelt el, a rendszerváltásig ez a szám elérte az egymilliót.\" Calls it the most successful Hungarian board game; still made by Oliver Games and distributed by Régió Játék."
+        },
+        {
+          "url": "https://index.hu/kultur/2021/12/21/karacsony-tarsasjatek-ajanlo/",
+          "title": "Prágától Roxfortig: öt társas a karácsonyfa alá",
+          "publisher": "Index (21 December 2021)",
+          "supports": "Plays on its title in describing families who bring out old games at Christmas: \"vagy okosan gazdálkodni\"."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "New slug gazdalkodj-okosan. A separate game from Monopoly with its own publisher (Minerva). The one million figure comes from Wikipedia, which flags that the article lacks independent sources, so it is quoted as Wikipedia's claim only."
+    },
+    {
+      "rank": 2,
+      "name": "Monopoly",
+      "localName": "Monopoly",
+      "slug": "monopoly",
+      "kind": "board",
+      "why": "Monopoly circulated in homemade copies under socialism, became the first official Monopoly in the former Soviet bloc in 1992, and long dominated the Hungarian board game shelf.",
+      "evidence": [
+        {
+          "url": "https://welovebudapest.com/en/article/2015/02/12/advance-to-jo-the-history-of-monopoly-in-hungary/",
+          "title": "Advance to Jó: the history of Monopoly in Hungary",
+          "publisher": "We Love Budapest (12 February 2015)",
+          "supports": "Hungary \"became the first nation of the former Soviet bloc to have an official\" Monopoly (1992); after 1989 such games \"were suddenly in high demand here\" and Monopoly \"endures as a favored amusement for avaricious Magyars\"."
+        },
+        {
+          "url": "https://index.hu/kultur/2021/12/21/karacsony-tarsasjatek-ajanlo/",
+          "title": "Prágától Roxfortig: öt társas a karácsonyfa alá",
+          "publisher": "Index (21 December 2021)",
+          "supports": "\"Alig egy évtizede, még a Monopoly monopóliumában, ha megjelent egy új játék, könnyen ki tudott tűnni.\""
+        }
+      ],
+      "confidence": "medium",
+      "notes": "No Hungarian sales figure found."
+    }
+  ],
+  "openQuestions": "Only two modern picks could be defended. No Hungarian survey, KSH table, or sales ranking names individual board games. Activity, Catan, Dixit, UNO, Fedőnevek (Codenames) and Fesztáv (Wingspan) are likely candidates, but the only Hungarian sources found were gift lists (Pénzcentrum, 15 December 2018, which puts Activity first under \"Ezek a legnépszerűbbek idén\" with no named source), publishers' portfolio lists, and a 2025 academic study of Hungarian board game sales (Adorján and Bednárik, Economy and Finance) whose list of titles was chosen mainly from BoardGameGeek, so none is used. Telex's yearly Christmas board game guides could not be opened (403). The 2013 Formatex family play study (more than 400 parents and 668 children, per Trade Magazin) may name games, but its report is offline. Traditional order below ulti is judgment: römi rests on one historical source, Ki nevet a végén? on cultural mentions only, and snapszer could be swapped for kanaszta (canasta). Makaó, zsírozás, lórum, malom (nine men's morris) and bridge were considered; no source ranks them. A Rummikub world championship listing alone would not be enough to list rummikub."
+}

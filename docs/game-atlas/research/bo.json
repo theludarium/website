@@ -1,0 +1,209 @@
+{
+  "iso2": "BO",
+  "country": "Bolivia",
+  "researchedOn": "2026-12-01",
+  "summary": "Bolivia's table game is cacho, five dice shaken in a leather cup, played after family lunches, at social gatherings and in Cochabamba tournaments. Chess has a strong organized scene, with national youth olympiads that drew 587 players in 2019, and cards are played mostly as rummy games such as loba, popular in Santa Cruz. Ludo, truco, Monopoly, UNO and Jenga are the household games Bolivian papers name, while hobby games like Catan are growing in a few game cafés and shops.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Cacho (Bolivian dice poker)",
+      "localName": "Cacho, Cacho Alalay",
+      "slug": "cacho",
+      "kind": "dice",
+      "why": "Bolivian newspapers describe cacho as a game played constantly across the country, from family sobremesas to social gatherings, with its own rulebook and tournaments.",
+      "evidence": [
+        {
+          "url": "https://correodelsur.com/punoyletra/20220310/literatura-y-cacho.html",
+          "title": "Literatura y cacho",
+          "publisher": "Correo del Sur (Jorge Saravia Chuquimia, 10 March 2022)",
+          "supports": "\"el cacho es un juego de mesa que se practica constantemente en Bolivia\"; games are \"Generalmente se organizan al calor de reuniones sociales de amistades\"; play is rolling five dice from a cubilete and recording the results on a grid; discusses a 1969 general rulebook."
+        },
+        {
+          "url": "https://eldeber.com.bo/170900_vuelven-los-juegos-de-mesa-en-la-cuarentena",
+          "title": "Vuelven los juegos de mesa en la cuarentena",
+          "publisher": "El Deber (24 March 2020)",
+          "supports": "A Santa Cruz family \"extiende el almuerzo en una sobremesa a puro cacho\"; \"Cartas, dados, ludo y los rompecabezas han sobrevivido a la tecnología.\""
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Cacho_Alalay",
+          "title": "Cacho Alalay",
+          "publisher": "Wikipedia",
+          "supports": "Cacho alalay is \"the most common version played in tournaments organised in Cochabamba\"; by one theory it began in Potosí, \"gained popularity in Cochabamba and from there spread to the rest of the country\"; it is based on Generala."
+        },
+        {
+          "url": "https://franciscanmissionservice.org/2015/01/learn-to-play-cacho/",
+          "title": "Learn to play Cacho",
+          "publisher": "Franciscan Mission Service (21 January 2015)",
+          "supports": "\"Cacho is a vastly popular game deeply loved Bolivia\"; \"The game is played at almost any type of event where groups of people gather.\""
+        }
+      ],
+      "confidence": "medium",
+      "notes": "New slug `cacho`. It counts as a tabletop dice game (scored combinations, decisions on which dice to reroll), not a guessing or gambling-only game, the same call the Chile file made for cacho. Bolivian cacho is a five-dice scoring game of the generala and Yahtzee family, not the bidding game dudo. No survey or player count was found; the rank rests on several Bolivian sources calling it widespread."
+    },
+    {
+      "rank": 2,
+      "name": "Chess",
+      "localName": "Ajedrez",
+      "slug": "chess",
+      "kind": "board",
+      "why": "The national chess olympiad, called the biggest tournament in Bolivia, drew 492 players in 2018 and a record 587 in 2019.",
+      "evidence": [
+        {
+          "url": "https://www.lostiempos.com/node/464305",
+          "title": "Olimpiada de Ajedrez, con récord de inscritos",
+          "publisher": "Los Tiempos (12 July 2019)",
+          "supports": "The olympiad \"registró a 492 personas en 2018.\" \"Este año confirmaron su presencia 587 ajedrecistas.\" The largest category, absoluta 12, had 103 players."
+        },
+        {
+          "url": "https://correodelsur.com/deporte/20180810_olimpiada-reune-a-cientos.html",
+          "title": "Olimpiada reúne a cientos",
+          "publisher": "Correo del Sur (10 August 2018)",
+          "supports": "\"Los más de 400 ajedrecistas cumplieron ayer dos primeras rondas\"; departmental association president Cristian Gutiérrez: \"Es el torneo más grande de Bolivia\"."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Bolivian_Chess_Championship",
+          "title": "Bolivian Chess Championship",
+          "publisher": "Wikipedia",
+          "supports": "\"The Bolivian Chess Championship is organized by the Bolivian Chess Federation (Spanish: Federación Boliviana de Ajedrez)\", an annual tournament."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "No membership total for the Federación Boliviana de Ajedrez was found; the olympiad figures cover organized youth and club play, not casual play."
+    },
+    {
+      "rank": 3,
+      "name": "Rummy (Loba)",
+      "localName": "Loba, Carioca, Telefunken",
+      "slug": "rummy",
+      "kind": "card",
+      "why": "Rummy games are Bolivia's popular card games, and El Deber calls loba a very popular card game in Santa Cruz.",
+      "evidence": [
+        {
+          "url": "https://eldeber.com.bo/170900_vuelven-los-juegos-de-mesa-en-la-cuarentena",
+          "title": "Vuelven los juegos de mesa en la cuarentena",
+          "publisher": "El Deber (24 March 2020)",
+          "supports": "\"La loba, un juego de cartas muy popular en Santa Cruz.\""
+        },
+        {
+          "url": "https://www.pagat.com/national/bolivia.html",
+          "title": "Card games in Bolivia",
+          "publisher": "Pagat.com (John McLeod)",
+          "supports": "\"Various forms of Rummy are popular: Loba, Carioca and Telefunken.\" Also, second hand: \"in Bolivia the name Rummy itself actually refers to the game elsewhere known as Canasta.\""
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Loba_(card_game)",
+          "title": "Loba (card game)",
+          "publisher": "Wikipedia",
+          "supports": "Loba \"is popular in Argentina and Bolivia\" and \"is a variant of Rummy.\""
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Filed under the shared `rummy` slug because loba is a plain rummy variant, as Peru's golpeado is. Carioca and Telefunken have their own slugs elsewhere (carioca in Chile, telefunken in Ecuador and Venezuela), but no Bolivian source separates their popularity from loba's. Pagat's note that Bolivians call canasta \"rummy\" is second hand and unverified."
+    },
+    {
+      "rank": 4,
+      "name": "Ludo",
+      "localName": "Ludo",
+      "slug": "ludo",
+      "kind": "board",
+      "why": "El Deber names ludo among the games, with cards and dice, that have survived technology in Bolivian homes.",
+      "evidence": [
+        {
+          "url": "https://eldeber.com.bo/170900_vuelven-los-juegos-de-mesa-en-la-cuarentena",
+          "title": "Vuelven los juegos de mesa en la cuarentena",
+          "publisher": "El Deber (24 March 2020)",
+          "supports": "\"Cartas, dados, ludo y los rompecabezas han sobrevivido a la tecnología.\" \"Ludo, monopolio, truco, uno o jenga también hacen volar el tiempo.\""
+        }
+      ],
+      "confidence": "low",
+      "notes": "Traditional (a renamed pachisi). One source, a lockdown feature from Santa Cruz, with no figures."
+    },
+    {
+      "rank": 5,
+      "name": "Truco",
+      "localName": "Truco",
+      "slug": "truco",
+      "kind": "card",
+      "why": "El Deber names truco among the games Bolivian families played during the 2020 lockdown.",
+      "evidence": [
+        {
+          "url": "https://eldeber.com.bo/170900_vuelven-los-juegos-de-mesa-en-la-cuarentena",
+          "title": "Vuelven los juegos de mesa en la cuarentena",
+          "publisher": "El Deber (24 March 2020)",
+          "supports": "\"Ludo, monopolio, truco, uno o jenga también hacen volar el tiempo.\""
+        }
+      ],
+      "confidence": "low",
+      "notes": "One passing mention in one source; Pagat's Bolivia page does not mention truco. Rocambor survives in Bolivia per Pagat (\"In Bolivia and Peru the game of Rocambor has survived\"), but nothing shows wide play. Dominoes (dominó) and damas were checked, but no Bolivian federation, tournament or press source was found; cuarenta has no Bolivian source either."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "Monopoly",
+      "localName": "Monopolio, Monopoly",
+      "slug": "monopoly",
+      "kind": "board",
+      "why": "Bolivian papers in Santa Cruz and Cochabamba both name Monopoly among the board games families and friends play.",
+      "evidence": [
+        {
+          "url": "https://eldeber.com.bo/170900_vuelven-los-juegos-de-mesa-en-la-cuarentena",
+          "title": "Vuelven los juegos de mesa en la cuarentena",
+          "publisher": "El Deber (24 March 2020)",
+          "supports": "\"Ludo, monopolio, truco, uno o jenga también hacen volar el tiempo.\""
+        },
+        {
+          "url": "https://www.lostiempos.com/oh/actualidad/20240207/juegos-mesa-estimulan-mente-acercan-familiares-amigos",
+          "title": "Los juegos de mesa estimulan la mente y acercan a familiares y amigos",
+          "publisher": "Los Tiempos (7 February 2024)",
+          "supports": "\"Los jugadores de Catán, Dixit, Risck, Ajedrez, Monopoly y muchos otros aseguran\" that the games sharpen the mind."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Passing mentions only; no Bolivian sales data, survey, or official Bolivia edition was found (Wikipedia's list of South American Monopoly editions has no Bolivia section)."
+    },
+    {
+      "rank": 2,
+      "name": "Jenga",
+      "localName": "Jenga",
+      "slug": "jenga",
+      "kind": "dexterity",
+      "why": "Jenga is named by El Deber among lockdown games and by Los Tiempos as a classic passed down through generations.",
+      "evidence": [
+        {
+          "url": "https://www.lostiempos.com/oh/actualidad/20240207/juegos-mesa-estimulan-mente-acercan-familiares-amigos",
+          "title": "Los juegos de mesa estimulan la mente y acercan a familiares y amigos",
+          "publisher": "Los Tiempos (7 February 2024)",
+          "supports": "\"Entre los juegos clásicos que pasan por generaciones están el jenga, conecta 4, go, damas chinas\"; photo caption: \"Un grupo de amigos disfrutan del Jenga, un juego de mesa clásico.\""
+        },
+        {
+          "url": "https://eldeber.com.bo/170900_vuelven-los-juegos-de-mesa-en-la-cuarentena",
+          "title": "Vuelven los juegos de mesa en la cuarentena",
+          "publisher": "El Deber (24 March 2020)",
+          "supports": "\"Ludo, monopolio, truco, uno o jenga también hacen volar el tiempo.\""
+        }
+      ],
+      "confidence": "low",
+      "notes": "Placed below Monopoly on judgment; the two could swap."
+    },
+    {
+      "rank": 3,
+      "name": "UNO",
+      "localName": "UNO",
+      "slug": "uno",
+      "kind": "card",
+      "why": "El Deber names UNO among the games Bolivian families played during the 2020 lockdown.",
+      "evidence": [
+        {
+          "url": "https://eldeber.com.bo/170900_vuelven-los-juegos-de-mesa-en-la-cuarentena",
+          "title": "Vuelven los juegos de mesa en la cuarentena",
+          "publisher": "El Deber (24 March 2020)",
+          "supports": "\"Ludo, monopolio, truco, uno o jenga también hacen volar el tiempo.\""
+        }
+      ],
+      "confidence": "low",
+      "notes": "One source, no figures."
+    }
+  ],
+  "openQuestions": "Only three modern games could be defended. Catan was left out: its only Bolivian support is one game café's claim (Los Tiempos, 2024: \"El juego de mesa Catán, el más solicitado en Antikuna\") and a publisher's release about the Goethe-Institut ludoteca in La Paz (Devir Americas, 2018, with a Catan tournament by the shop TM Games), which the rules do not accept alone. No Bolivian survey of games played, no sales data by title, and no federation membership figures (chess, dominoes, draughts) were found. Almost all evidence is from three papers (El Deber, Los Tiempos, Correo del Sur); La Razón, Página Siete and Opinión turned up nothing usable on tabletop games. Pokémon, Magic and Yu-Gi-Oh! organized play in Bolivia could not be documented. Whether Bolivians use \"rummy\" for canasta or for Rummikub-style tile play is unsettled; if a source confirms tile rummy, Rummikub may belong on the modern list. Pagat's Bolivia page names rocambor, but no evidence of current wide play was found."
+}

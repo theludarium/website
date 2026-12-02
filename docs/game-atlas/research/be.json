@@ -1,0 +1,287 @@
+{
+  "iso2": "BE",
+  "country": "Belgium",
+  "researchedOn": "2026-12-01",
+  "summary": "Belgium is a card-playing country. Wiezen and its bidding form kleurenwiezen are the Flemish favourites, manille is the trick-taking game of Wallonia and West Flanders, and Turnhout, home of the card maker Cartamundi, still runs a world wiezen championship. At home, Monopoly is still a best seller, while Catan, Ticket to Ride and Azul are the modern games Belgian wholesalers name, and a 2024 iVOX poll for the distributor Asmodee found 71% of Belgians see family gatherings as the moment to bring out a game.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Wiezen and kleurenwiezen (Belgian whist)",
+      "localName": "Wiezen, Kleurenwiezen (Whist à la couleur)",
+      "slug": "wiezen",
+      "kind": "card",
+      "why": "Wiezen and kleurenwiezen top the card games named in the Speelgoedmuseum Mechelen survey of Flanders' favourite games, and the organizers of the world wiezen championship estimate about 60,000 players in Belgium.",
+      "evidence": [
+        {
+          "url": "https://immaterieelerfgoed.be/nl/erfgoederen/kaarten",
+          "title": "Kaarten",
+          "publisher": "Immaterieel Erfgoed Vlaanderen (entry by Speelgoedmuseum Mechelen, project Iedereen Speelt!)",
+          "supports": "\"Een bevraging vanuit het Speelgoedmuseum Mechelen bracht de meeste geliefde spelletjes in Vlaanderen in kaart.\" The survey named \"wiezen en kleurenwiezen, hartenjagen en kingen, manillen en patience\" as very popular card games; card games are called \"een geliefd caféspel\"."
+        },
+        {
+          "url": "https://www.vrt.be/vrtnws/nl/2024/11/10/wereldkampioenschap-wiezen-turnhout/",
+          "title": "312 spelers strijden om wereldtitel kaartspel Wiezen in Turnhout",
+          "publisher": "VRT NWS (10 November 2024)",
+          "supports": "Organizer Freddy Verhuizen: \"Volgens onze berekeningen zijn er in totaal zo'n 60.000 mensen in ons land die Wiezen.\" \"Wiezen is een kaartspel dat vooral populair is in de provincie Antwerpen en een aantal delen van Nederland.\" 312 players took part in the world championship."
+        },
+        {
+          "url": "https://immaterieelerfgoed.be/nl/erfgoederen/wiezen-in-vlaanderen",
+          "title": "Wiezen in Vlaanderen",
+          "publisher": "Immaterieel Erfgoed Vlaanderen",
+          "supports": "\"In de Whist familie zijn er 4 kaartspelen: bridge, kleurenwiezen, rikken en wiezen.\" \"In Vlaanderen is Wiezen het bekendst.\" It is usually learned in the family and played with colleagues and friends."
+        },
+        {
+          "url": "https://www.pagat.com/boston/kleurenwiezen.html",
+          "title": "Kleurenwiezen / Whist à la Couleur",
+          "publisher": "Pagat.com (John McLeod)",
+          "supports": "Kleurenwiezen is \"popular throughout most of Belgium and there are numerous local variations\"; it is \"a Belgian variation of Whist with bidding\" in the Boston family, related to Solo Whist."
+        },
+        {
+          "url": "https://www.pagat.com/national/belgium.html",
+          "title": "Card games in Belgium",
+          "publisher": "Pagat.com (John McLeod)",
+          "supports": "\"One of the most popular games is Kleurenwiezen or Whist à la Couleur (Suit Whist)\"; it also names the \"simpler game Wiezen\" and the fixed partnership game Boomke Wies."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "New slug `wiezen`, not `whist`. Wiezen and kleurenwiezen are Boston-family games where bidding picks the trump suit and partnerships and players can bid solo, abondance and miserie, so they play differently from classic partnership whist (the same reason Romania's whist has its own slug). Belgians say wiezen for the family as a whole, so both forms share one entry. The 60,000 figure is the organizer's own estimate, and the Speelgoedmuseum survey gives no counts and covers Flanders only. Turnhout and Cartamundi were promoting wiezen in cafés in 2026 (VRT NWS, 29 June 2026)."
+    },
+    {
+      "rank": 2,
+      "name": "Manille",
+      "localName": "Manille (Manillen)",
+      "slug": "manille",
+      "kind": "card",
+      "why": "Manille is the trick-taking card game of French-speaking Belgium, and as manillen it is also among the card games the Flemish survey named, especially in West Flanders.",
+      "evidence": [
+        {
+          "url": "https://www.pagat.com/national/belgium.html",
+          "title": "Card games in Belgium",
+          "publisher": "Pagat.com (John McLeod)",
+          "supports": "\"The French game Manille is played in the French part of Belgium, and as Manillen in the Flemish part, around Ypres.\""
+        },
+        {
+          "url": "https://immaterieelerfgoed.be/nl/erfgoederen/kaarten",
+          "title": "Kaarten",
+          "publisher": "Immaterieel Erfgoed Vlaanderen (entry by Speelgoedmuseum Mechelen)",
+          "supports": "Manillen is among the very popular card games named in the survey; \"Manillen is voornamelijk in West-Vlaanderen populair.\""
+        },
+        {
+          "url": "https://fr.wikipedia.org/wiki/Manille_(jeu)",
+          "title": "Manille (jeu)",
+          "publisher": "Wikipedia (French)",
+          "supports": "Played \"en France et en Belgique avec un jeu de 32 cartes aux enseignes françaises\"; the Belgian variant manillen is played mainly in the province of West Flanders and around Mons."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "New slug `manille`. No source measures how many people play it, and no Walloon survey or press piece was found, so its rank over chess is judgment based on its place in café and family card play in both language communities."
+    },
+    {
+      "rank": 3,
+      "name": "Chess",
+      "localName": "Schaken / Échecs",
+      "slug": "chess",
+      "kind": "board",
+      "why": "Belgium's chess federation, founded in 1920, has about 5,000 licensed players, and Flemish organizers say chess has been on the rise since the pandemic and The Queen's Gambit.",
+      "evidence": [
+        {
+          "url": "https://www.lalibre.be/debats/ripostes/resultats-scolaires-sante-mentale-cohesion-sociale-les-vertus-du-jeu-d-echecs-5fcfaffad8ad5844d1709c54",
+          "title": "Résultats scolaires, santé mentale, cohésion sociale : les vertus du jeu d'échecs",
+          "publisher": "La Libre Belgique (opinion, 9 December 2020)",
+          "supports": "\"La fédération nationale belge compte quelque 5 000 licenciés\"; the count leaves out club players who do not play tournaments and children who play at school."
+        },
+        {
+          "url": "https://www.fide.com/royal-belgian-chess-federation-100th-anniversary/",
+          "title": "Royal Belgian Chess Federation: 100th anniversary",
+          "publisher": "FIDE (20 December 2020)",
+          "supports": "The federation was founded on 17 December 1920 by four leading clubs from Antwerp, Ghent, Liège and Brussels, with regional federations under it since 1970."
+        },
+        {
+          "url": "https://www.vrt.be/vrtnws/nl/2026/04/10/vlaams-jeugdkampioenschap-schaken-mechelen-jongeren/",
+          "title": "190 jongeren strijden in Mechelen om de titel Vlaams kampioen schaken",
+          "publisher": "VRT NWS (11 April 2026)",
+          "supports": "\"Er nemen zo'n 190 jongeren uit heel Vlaanderen het tegen elkaar op.\" \"Volgens de organisatie zit schaken in de lift\", crediting The Queen's Gambit and the pandemic."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "The 5,000 figure is from an opinion piece in 2020, not a federation report; no current membership count for the national or regional federations was found."
+    },
+    {
+      "rank": 4,
+      "name": "King (Kingen)",
+      "localName": "Kingen",
+      "slug": "king",
+      "kind": "card",
+      "why": "Kingen, the Flemish form of the compendium game King, was often named in the Speelgoedmuseum survey and has its own Belgian championship in Turnhout.",
+      "evidence": [
+        {
+          "url": "https://immaterieelerfgoed.be/nl/erfgoederen/kaarten",
+          "title": "Kaarten",
+          "publisher": "Immaterieel Erfgoed Vlaanderen (entry by Speelgoedmuseum Mechelen)",
+          "supports": "\"Verder werden hartenjagen en kingen vaak genoemd in de bevraging.\""
+        },
+        {
+          "url": "https://www.vrt.be/vrtnws/nl/2026/09/28/start-to-card-turnhout-speelkaartenmuseum-jong-en-oud/",
+          "title": "Turnhout wil jong en oud weer aan het kaarten krijgen: 'Wiezen, rikken en kingen zijn voor alle leeftijden'",
+          "publisher": "VRT NWS (29 September 2026)",
+          "supports": "\"Eind november organiseert het museum het BK Kingen en het WK Wiezen in de nieuwe sporthal van Turnhout.\" The city adds that card playing \"bij jongeren minder in trek is\"."
+        },
+        {
+          "url": "https://www.pagat.com/national/belgium.html",
+          "title": "Card games in Belgium",
+          "publisher": "Pagat.com (John McLeod)",
+          "supports": "Describes Kingen as \"the Flemish version of the compendium game King\"."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Uses the `king` slug shared with Portugal's King, the same compendium family. Evidence is Flemish only and no source measures play."
+    },
+    {
+      "rank": 5,
+      "name": "Hearts",
+      "localName": "Hartenjagen",
+      "slug": "hearts",
+      "kind": "card",
+      "why": "Hartenjagen was one of the two card games most often named, with kingen, in the Speelgoedmuseum survey of Flanders' favourite games.",
+      "evidence": [
+        {
+          "url": "https://immaterieelerfgoed.be/nl/erfgoederen/kaarten",
+          "title": "Kaarten",
+          "publisher": "Immaterieel Erfgoed Vlaanderen (entry by Speelgoedmuseum Mechelen)",
+          "supports": "\"Verder werden hartenjagen en kingen vaak genoemd in de bevraging.\""
+        }
+      ],
+      "confidence": "low",
+      "notes": "New slug `hearts`. One source, Flemish only, with no counts. Close alternatives with no better evidence: patience (solitaire, also named in the survey), rikken, couillon (Kwajongen in Flanders, per Pagat), belote (Pagat: \"played in parts of Belgium\") and international draughts (dammen), which has a Belgian federation but no membership figure was found. Klaverjassen and Mens erger je niet (ludo) were leads, but no Belgian source on either was found."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "Monopoly",
+      "localName": "Monopoly",
+      "slug": "monopoly",
+      "kind": "board",
+      "why": "Belgian wholesalers name Monopoly among their best sellers, and Belgian toy retailers report a comeback of classics like Monopoly with adult buyers.",
+      "evidence": [
+        {
+          "url": "https://brf.be/national/1561956",
+          "title": "Brettspiele in Pandemie immer beliebter - auch Darts im Aufwind",
+          "publisher": "BRF Nachrichten (4 January 2022), reporting wholesalers quoted in Het Nieuwsblad",
+          "supports": "\"Bei den meistverkauften Spielen sind noch Klassiker dabei, wie Monopoly zum Beispiel.\" \"Aber die Klassiker werden von moderneren Spielen so langsam überholt.\""
+        },
+        {
+          "url": "https://www.lalibre.be/economie/2024/12/04/lego-peluche-jeux-de-societe-pourquoi-les-belges-sont-parmi-les-plus-grands-amateurs-de-jouets-pour-adultes-LWHMDH5DHZAHFNQ6EU2R3VVTKA/",
+          "title": "Lego, peluche, jeux de société... Pourquoi les Belges sont parmi les plus grands amateurs de \"jouets\" pour adultes",
+          "publisher": "La Libre Belgique (4 December 2024)",
+          "supports": "\"Moins étonnant, les jeux de société cartonnent chez les Kidultes, avec un retour en force de classiques Monopoly ou Hotel.\""
+        },
+        {
+          "url": "https://www.dhnet.be/conso/consommation/2017/12/21/la-belgique-pion-majeur-de-lindustrie-des-jeux-de-societe-IJFBEUNTY5HHVMSMX6NROYU5D4/",
+          "title": "La Belgique, pion majeur de l'industrie des jeux de société",
+          "publisher": "La DH (21 December 2017)",
+          "supports": "Lists Monopoly first among the classics selling at Christmas, with Cluedo, Puissance 4, Qui est-ce ?, Mille Bornes, Dobble and Scrabble; Cartamundi in Turnhout manufactures Monopoly."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "No sales figures are given in any source. A Belgian Monopoly championship final with 16 finalists was held in Ghent in 2015 (VRT NWS, 21 June 2015), which shows organized play but not popularity."
+    },
+    {
+      "rank": 2,
+      "name": "Catan",
+      "localName": "De Kolonisten van Catan / Catane",
+      "slug": "catan",
+      "kind": "board",
+      "why": "Belgian wholesalers say Catan stays popular, and its Dutch-language publisher says one in five Dutch and Belgian households owns a copy.",
+      "evidence": [
+        {
+          "url": "https://brf.be/national/1561956",
+          "title": "Brettspiele in Pandemie immer beliebter - auch Darts im Aufwind",
+          "publisher": "BRF Nachrichten (4 January 2022), reporting wholesalers quoted in Het Nieuwsblad",
+          "supports": "\"Auch die Siedler von Catan oder Carcassonne bleiben beliebt.\""
+        },
+        {
+          "url": "https://www.maxvandaag.nl/?p=91506",
+          "title": "De verzonnen regels van Monopoly en andere weetjes over bordspellen",
+          "publisher": "MAX Vandaag (29 July 2021)",
+          "supports": "Citing 999 Games, \"1 op de 5 huishoudens in Nederland en België een versie van Kolonisten van Catan in de kast liggen\"."
+        },
+        {
+          "url": "https://sites.google.com/view/belgische-spellenfederatie/homepage",
+          "title": "Belgische Spellenfederatie",
+          "publisher": "Belgische Federatie voor Simulatiespellen",
+          "supports": "\"Verder organiseren wij ook spel specifieke tornooien zoals het BK Catan en het BK Carcassonne.\" \"Hiervoor werken wij samen met de speluitgever, 999 games.\""
+        }
+      ],
+      "confidence": "medium",
+      "notes": "The household figure is the publisher's claim and covers the Netherlands and Belgium together; the Belgian championship is supporting only."
+    },
+    {
+      "rank": 3,
+      "name": "Ticket to Ride",
+      "localName": "Zug um Zug / Les Aventuriers du Rail / Ticket to Ride",
+      "slug": "ticket-to-ride",
+      "kind": "board",
+      "why": "Belgian wholesalers put Ticket to Ride among the newer games ranking very high, and La DH listed it among the strategy hits of a Belgian Christmas season.",
+      "evidence": [
+        {
+          "url": "https://brf.be/national/1561956",
+          "title": "Brettspiele in Pandemie immer beliebter - auch Darts im Aufwind",
+          "publisher": "BRF Nachrichten (4 January 2022), reporting wholesalers quoted in Het Nieuwsblad",
+          "supports": "\"Azul, Qwixx oder Zug um Zug sind jüngere Spiele, die ebenso ganz hoch oben in der Gunst stehen.\""
+        },
+        {
+          "url": "https://www.dhnet.be/conso/consommation/2017/12/21/la-belgique-pion-majeur-de-lindustrie-des-jeux-de-societe-IJFBEUNTY5HHVMSMX6NROYU5D4/",
+          "title": "La Belgique, pion majeur de l'industrie des jeux de société",
+          "publisher": "La DH (21 December 2017)",
+          "supports": "Names Les Aventuriers du Rail among the strategy games that sold well at Christmas, with Magic: The Gathering and Risk Game of Thrones."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Neither source gives figures. Asmodee Belgium put Ticket to Ride Europe and US in its 2022 Unbox Now range, a publisher's choice and not evidence of play."
+    },
+    {
+      "rank": 4,
+      "name": "Dobble (Spot It!)",
+      "localName": "Dobble",
+      "slug": "dobble",
+      "kind": "card",
+      "why": "La DH named Dobble among the classics selling at Christmas in 2017 and among the games popular with Belgian teenagers and children in 2016.",
+      "evidence": [
+        {
+          "url": "https://www.dhnet.be/conso/consommation/2017/12/21/la-belgique-pion-majeur-de-lindustrie-des-jeux-de-societe-IJFBEUNTY5HHVMSMX6NROYU5D4/",
+          "title": "La Belgique, pion majeur de l'industrie des jeux de société",
+          "publisher": "La DH (21 December 2017)",
+          "supports": "Lists Dobble among the classics selling at Christmas, with Monopoly, Cluedo, Puissance 4 and Scrabble."
+        },
+        {
+          "url": "https://www.dhnet.be/actu/societe/2016/09/24/la-folie-des-jeux-de-societe-6NACS3UHM5H3DL3W63MDFKHIFQ/",
+          "title": "La folie des jeux de société",
+          "publisher": "La DH (24 September 2016)",
+          "supports": "Names Dobble with Imagine, Les Aventuriers du Rail Autour du monde, Pandemic Legacy and Isle of Skye as games popular with teenagers and children, based on Liège shop and game café owners."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Both sources are from La DH and are dated; the 2016 piece rests on two Liège venues. No Belgian sales figure was found."
+    },
+    {
+      "rank": 5,
+      "name": "Azul",
+      "localName": "Azul",
+      "slug": "azul",
+      "kind": "tile",
+      "why": "Belgian wholesalers named Azul first among the newer games ranking very high in sales.",
+      "evidence": [
+        {
+          "url": "https://brf.be/national/1561956",
+          "title": "Brettspiele in Pandemie immer beliebter - auch Darts im Aufwind",
+          "publisher": "BRF Nachrichten (4 January 2022), reporting wholesalers quoted in Het Nieuwsblad",
+          "supports": "\"Azul, Qwixx oder Zug um Zug sind jüngere Spiele, die ebenso ganz hoch oben in der Gunst stehen.\""
+        }
+      ],
+      "confidence": "low",
+      "notes": "New slug `azul`. One source from early 2022. Close alternatives with similar or weaker evidence: Qwixx (same BRF sentence), Carcassonne (BRF: \"bleiben beliebt\"), Skyjo (La Libre 2024: a newcomer selling well at King Jouet Belgium), Magic: The Gathering (La DH 2016 and 2017, from shop owners), Rummikub and UNO (no Belgian source found)."
+    }
+  ],
+  "openQuestions": "No independent Belgian survey of which games people play was found, and no Circana, Statbel or trade body ranking by title. Asmodee Belgium commissions yearly iVOX polls of 1,000 Belgians (for example 13 to 20 May 2024, release at https://cdn.uc.assets.prezly.com/8317cd10-33bf-4f9c-b061-e037c1271ef2/-/inline/no/Persbericht%20Asmodee%20EOY_NL.pdf, source of the 71% in the summary), but the published releases give game types, not titles; the 2022 release found Belgians prefer board games to card games (54% against 30%). The Speelgoedmuseum Mechelen survey behind the card game picks covers Flanders only and publishes no counts or year on the heritage site, so Walloon card play (manille, belote, couillon) is under-measured. The modern list leans on one BRF report of wholesalers quoted in Het Nieuwsblad (2022) plus La DH and La Libre coverage. Single-venue claims (a Brussels shop's 2015 top five in Gus and Co) and tournament listings (BK Catan, the 2015 Monopoly final) were not used as primary evidence. Belgian publishers such as Repos Production (7 Wonders, Time's Up) are big exporters, but no source shows their games lead play in Belgium."
+}
