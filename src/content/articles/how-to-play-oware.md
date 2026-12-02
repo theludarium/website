@@ -16,7 +16,7 @@ Oware has many local rule sets. This guide teaches **abapa**, the rule set that 
 
 ## What do you need to play oware?
 
-- **An oware board:** two rows of six **houses**. Each player owns the row nearest them. Many boards also have a larger **score house** at each end for captured seeds, but you can just set captures aside.
+- **An [oware board](https://www.amazon.com/dp/B08667XSZ3?tag=cubecommonw0a-20):** two rows of six **houses**. Each player owns the row nearest them. Many boards also have a larger **score house** at each end for captured seeds, but you can just set captures aside.
 - **48 seeds.** Seeds, beans, pebbles, or marbles all work.
 - **Two players.**
 

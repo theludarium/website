@@ -14,7 +14,7 @@ Snakes and Ladders is a race to the top of a numbered board, and it may be the f
 
 ## What do you need to play Snakes and Ladders?
 
-- **A board.** Most boards are a 10 by 10 grid numbered 1 to 100, though 8 by 8 and 12 by 12 boards exist too. Ladders and snakes are printed across the squares, each one linking two squares. Where they sit changes from board to board, so no two sets play quite alike.
+- **[A board](https://www.amazon.com/dp/B08GBRY1VK?tag=cubecommonw0a-20).** Most boards are a 10 by 10 grid numbered 1 to 100, though 8 by 8 and 12 by 12 boards exist too. Ladders and snakes are printed across the squares, each one linking two squares. Where they sit changes from board to board, so no two sets play quite alike.
 - **A token for each player.** Any small marker works.
 - **One standard six-sided die.**
 - **Two or more players.**

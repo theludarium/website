@@ -15,7 +15,7 @@ Pishti (in Turkish, **pişti**, also called pişpirik) is one of Turkey's most p
 ## What do you need to play pishti?
 
 - **Two to four players.** Pagat describes four players in two partnerships, partners sitting opposite, as the usual game. Two players, or four playing alone, use exactly the same rules.
-- **A standard 52-card deck**, no jokers.
+- **A [standard 52-card deck](https://www.amazon.com/dp/B071RKMN5T?tag=cubecommonw0a-20)**, no jokers.
 - **Paper and pencil** for the score.
 
 Suits do not matter for capturing. Only the rank of a card does.

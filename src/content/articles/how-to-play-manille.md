@@ -17,7 +17,7 @@ This guide teaches the Belgian game as Pagat, the card game reference, describes
 ## What do you need to play manille?
 
 - **Four players** in two fixed partnerships, partners sitting opposite each other.
-- **A 32-card deck:** ace, king, queen, jack, 10, 9, 8, and 7 in each suit. Take a standard deck and remove the 2s through 6s.
+- **A 32-card deck:** ace, king, queen, jack, 10, 9, 8, and 7 in each suit. Take a [standard deck](https://www.amazon.com/dp/B071RKMN5T?tag=cubecommonw0a-20) and remove the 2s through 6s.
 - **Paper and a pencil** for the score.
 
 ### How do the cards rank and score?

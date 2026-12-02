@@ -14,7 +14,7 @@ President is the card game where the table has a pecking order. Everyone races t
 
 ## What do you need to play President?
 
-- **One standard 52-card deck.**
+- **One [standard 52-card deck](https://www.amazon.com/dp/B071RKMN5T?tag=cubecommonw0a-20).**
 - **Four to seven players** is the usual range.
 - Paper and a pencil if you want to keep score.
 

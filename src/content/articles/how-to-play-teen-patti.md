@@ -14,7 +14,7 @@ Teen Patti means "three cards" in Hindi, and that is the whole kit: three cards 
 
 ## What do you need to play Teen Patti?
 
-- **A standard 52-card deck**, no jokers. Aces are high.
+- **A [standard 52-card deck](https://www.amazon.com/dp/B071RKMN5T?tag=cubecommonw0a-20)**, no jokers. Aces are high.
 - **Three or more players.** Pagat suggests four to seven.
 - **Chips, counters, or a score sheet.** Poker chips, matchsticks, or dried beans all work. Agree that they are just for keeping score.
 

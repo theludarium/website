@@ -17,7 +17,7 @@ Prší is played many ways, and families add their own twists. This guide teache
 ## What do you need to play prší?
 
 - **Two to five players.** Czech Wikipedia gives this range. Everyone plays for themselves.
-- **A 32-card German-suited pack**, the *mariášky* used for mariáš. Each of the four suits (hearts, bells, acorns, and leaves) has an ace, king, **over** (*svršek*), **under** (*spodek*), 10, 9, 8, and 7. A standard deck with the 2s through 6s removed works too, with queens as overs and jacks as unders.
+- **A [32-card German-suited pack](https://www.amazon.com/dp/B010WC7JOK?tag=cubecommonw0a-20)**, the *mariášky* used for mariáš. Each of the four suits (hearts, bells, acorns, and leaves) has an ace, king, **over** (*svršek*), **under** (*spodek*), 10, 9, 8, and 7. A standard deck with the 2s through 6s removed works too, with queens as overs and jacks as unders.
 - **Paper and pencil**, only if you play the points version below.
 
 ## How is prší different from Macao?

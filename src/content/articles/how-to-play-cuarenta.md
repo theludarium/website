@@ -16,7 +16,7 @@ Rules vary by city and by table. This guide teaches the version most sources agr
 
 ## What do you need to play cuarenta?
 
-- **A standard 52-card deck.** Remove all the 8s, 9s, and 10s. The 40 cards left run ace, 2, 3, 4, 5, 6, 7, jack, queen, king.
+- **A [standard 52-card deck](https://www.amazon.com/dp/B071RKMN5T?tag=cubecommonw0a-20).** Remove all the 8s, 9s, and 10s. The 40 cards left run ace, 2, 3, 4, 5, 6, 7, jack, queen, king.
 - **Two or four players.** Four play as two teams, with partners sitting opposite each other.
 - **The 12 cards you removed**, which serve as score markers (see scoring).
 

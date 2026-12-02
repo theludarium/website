@@ -14,7 +14,7 @@ Chicago is a Swedish card game that mixes poker hands with trick-taking, and you
 
 ## What do you need to play Chicago?
 
-- **A standard 52-card deck,** no jokers.
+- **A [standard 52-card deck](https://www.amazon.com/dp/B071RKMN5T?tag=cubecommonw0a-20),** no jokers.
 - **Two to four players.** Pagat says five or more can play, though the draw pile may run out.
 - **Paper and a pencil.** Swedish Wikipedia suggests choosing one scorekeeper.
 

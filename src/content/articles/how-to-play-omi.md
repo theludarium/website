@@ -15,7 +15,7 @@ Omi is a four-player partnership card game from Sri Lanka, known in some regions
 ## What do you need to play omi?
 
 - **Four players** in two fixed partnerships. Partners sit opposite each other.
-- **A standard 52-card deck.** Only 32 cards are played: 7, 8, 9, 10, J, Q, K, A in each suit.
+- **A [standard 52-card deck](https://www.amazon.com/dp/B071RKMN5T?tag=cubecommonw0a-20).** Only 32 cards are played: 7, 8, 9, 10, J, Q, K, A in each suit.
 - **Tokens.** The 20 leftover cards, the 2s through 6s, are the tokens. One side keeps the black ones (clubs and spades) and the other side the red ones (hearts and diamonds), 10 each. You can use coins or counters instead.
 
 Cards rank in the usual order in each suit: **A (high), K, Q, J, 10, 9, 8, 7 (low)**.

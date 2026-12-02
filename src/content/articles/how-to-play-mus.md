@@ -14,7 +14,7 @@ Mus is the card game of Spanish bars, student flats, and family tables. Four pla
 
 ## What do you need to play mus?
 
-- **A 40-card Spanish deck**, with suits of coins, cups, swords, and batons. Each suit has a king (*rey*), horse (*caballo*), jack (*sota*), 7, 6, 5, 4, 3, 2, and ace (*as*).
+- **A [40-card Spanish deck](https://www.amazon.com/dp/B01MG2OXTP?tag=cubecommonw0a-20)**, with suits of coins, cups, swords, and batons. Each suit has a king (*rey*), horse (*caballo*), jack (*sota*), 7, 6, 5, 4, 3, 2, and ace (*as*).
 - **Four players** in two fixed partnerships, partners sitting opposite. Play goes **anticlockwise**.
 - **Something to count with.** Spanish tables use 22 small stones or beans (*piedras*), with one player per team keeping ones and the other keeping fives (*amarracos*). Pen and paper work too.
 

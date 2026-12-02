@@ -16,7 +16,7 @@ A note on sources: Carioca has no governing body. Spanish Wikipedia says it spre
 
 ## What do you need to play Carioca?
 
-- **Two standard decks with their jokers.** Spanish Wikipedia gives 108 cards for up to four players (two 54-card decks). Pagat treats Carioca as a variant of Loba and gives Loba the same pack: two 52-card decks plus four jokers.
+- **[Two standard decks](https://www.amazon.com/dp/B071RKMN5T?tag=cubecommonw0a-20) with their jokers.** Spanish Wikipedia gives 108 cards for up to four players (two 54-card decks). Pagat treats Carioca as a variant of Loba and gives Loba the same pack: two 52-card decks plus four jokers.
 - **Two to four players** is the range Spanish Wikipedia gives for two decks.
 - **Paper and pen** for a running score.
 

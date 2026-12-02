@@ -16,7 +16,7 @@ This guide teaches **podkidnoy durak**, "throw-in" durak, the most common form, 
 
 ## What do you need to play durak?
 
-- **A 36-card deck:** 6 through ace in each suit. Remove the 2s through 5s from a standard deck.
+- **A 36-card deck:** 6 through ace in each suit. Remove the 2s through 5s from a [standard deck](https://www.amazon.com/dp/B071RKMN5T?tag=cubecommonw0a-20).
 - **Two to six players.** Four can also play as two teams of partners sitting opposite.
 
 Cards rank ace (high), king, queen, jack, 10, 9, 8, 7, 6. Any card of the trump suit beats any card of another suit.

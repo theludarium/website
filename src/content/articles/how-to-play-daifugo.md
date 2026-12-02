@@ -14,7 +14,7 @@ Daifugo is the Japanese card game where the goal is simple: get rid of your card
 
 ## What do you need to play Daifugo?
 
-- **One standard 52-card deck plus one joker**, 53 cards in all.
+- **One [standard 52-card deck](https://www.amazon.com/dp/B071RKMN5T?tag=cubecommonw0a-20) plus one joker**, 53 cards in all.
 - **Three to six players** is the usual range, and the game stretches to eight with one deck.
 - A way to remember who finished where. Most groups just remember; you can jot it down.
 

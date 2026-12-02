@@ -14,7 +14,7 @@ Burraco is the team card game that spread to every corner of Italy. Two partners
 
 ## What do you need to play burraco?
 
-- **Two standard 52-card decks plus 4 jokers**, 108 cards in all.
+- **[Two standard 52-card decks](https://www.amazon.com/dp/B071RKMN5T?tag=cubecommonw0a-20) plus 4 jokers**, 108 cards in all.
 - **Four players** in two teams, partners sitting opposite. (Two- and three-player versions are below.)
 - **Pen and paper.** Scores run into the thousands.
 

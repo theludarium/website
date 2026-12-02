@@ -16,7 +16,7 @@ If you grew up on [checkers](/articles/how-to-play-checkers/), most of this will
 
 ## What do you need to play international draughts?
 
-- **A draughts board** of 100 squares, 10 by 10, alternating dark and light. Only the 50 dark squares are used.
+- **A [draughts board](https://www.amazon.com/dp/B074P2G3WQ?tag=cubecommonw0a-20)** of 100 squares, 10 by 10, alternating dark and light. Only the 50 dark squares are used.
 - **40 pieces:** 20 white or light men and 20 black or dark men.
 
 A chessboard will not do, since it is only 8 by 8. Spare men are useful for crowning kings.

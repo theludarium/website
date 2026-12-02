@@ -16,7 +16,7 @@ There are many forms of truco. This guide teaches **Truco Paulista**, the São P
 
 ## What do you need to play truco?
 
-- **A standard deck with the 8s, 9s, and 10s removed**, and no jokers. That leaves 40 cards, called the **dirty deck** (*baralho sujo*).
+- **A [standard deck](https://www.amazon.com/dp/B071RKMN5T?tag=cubecommonw0a-20) with the 8s, 9s, and 10s removed**, and no jokers. That leaves 40 cards, called the **dirty deck** (*baralho sujo*).
 - **Four players** in two fixed partnerships, partners sitting opposite.
 - **A way to keep score.** Points are called **tentos**. Beans, matchsticks, or pen and paper all work.
 

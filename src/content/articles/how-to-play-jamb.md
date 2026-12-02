@@ -16,7 +16,7 @@ This guide follows the basic version described on Serbian Wikipedia. Jamb comes 
 
 ## What do you need to play jamb?
 
-- **Five standard six-sided dice.** Some groups play with six; see the variations.
+- **[Five standard six-sided dice](https://www.amazon.com/dp/B000IZYVD4?tag=cubecommonw0a-20).** Some groups play with six; see the variations.
 - **A score sheet and a pen** for each player. Players draw or print their own.
 - **Two or more players.** Serbian Wikipedia says any number from two up; Croatian Wikipedia gives two to five.
 

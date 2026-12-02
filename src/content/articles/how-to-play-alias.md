@@ -16,7 +16,7 @@ Alias is the word game where you explain as fast as you can without ever saying 
 
 The rules for Tactic's Alias Original list:
 
-- **A game board**
+- **[A game board](https://www.amazon.com/dp/B019XWRZ8U?tag=cubecommonw0a-20)**
 - **400 cards** with **3,200 words**
 - **A sand timer**
 - **6 game pieces**

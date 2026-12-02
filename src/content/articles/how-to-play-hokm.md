@@ -14,7 +14,7 @@ Hokm is one of the most popular card games in Iran. Four players in two teams ra
 
 ## What do you need to play hokm?
 
-- **A standard 52-card deck**, no jokers. Cards rank from high to low: A, K, Q, J, 10, 9, 8, 7, 6, 5, 4, 3, 2.
+- **A [standard 52-card deck](https://www.amazon.com/dp/B071RKMN5T?tag=cubecommonw0a-20)**, no jokers. Cards rank from high to low: A, K, Q, J, 10, 9, 8, 7, 6, 5, 4, 3, 2.
 - **Four players** in two fixed partnerships, sitting opposite each other.
 - **Paper and pen** to keep score, though at 7 points a game, most people keep it in their heads.
 

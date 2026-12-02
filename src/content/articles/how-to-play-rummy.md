@@ -14,7 +14,7 @@ Rummy is not one game but a whole family of card games built on one simple idea:
 
 ## What do you need to play rummy?
 
-- **One standard 52-card deck**, no jokers. Cards rank from Ace (low) up through 2 to 10, Jack, Queen, King.
+- **One [standard 52-card deck](https://www.amazon.com/dp/B071RKMN5T?tag=cubecommonw0a-20)**, no jokers. Cards rank from Ace (low) up through 2 to 10, Jack, Queen, King.
 - **Two to six players.** Basic rummy is best with two to four.
 - **A pencil and paper** for the score.
 

@@ -16,7 +16,7 @@ This guide teaches the rules on Pagat, which agree on the main points with Engli
 
 ## What do you need to play paskahousu?
 
-- **A standard 52-card deck.** No jokers.
+- **A [standard 52-card deck](https://www.amazon.com/dp/B071RKMN5T?tag=cubecommonw0a-20).** No jokers.
 - **Three to five players** is best, Pagat says, though two or six and more can play.
 
 Suits do not matter at all. Cards rank from high to low:

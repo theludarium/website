@@ -15,7 +15,7 @@ Mahjong is a game for four players built around a set of engraved tiles. Each pl
 ## What do you need to play mahjong?
 
 - **Four players.** Three-player versions exist in some countries, but four is the standard.
-- **A mahjong set.** The traditional set has 144 tiles:
+- **A [mahjong set](https://www.amazon.com/dp/B074YHLXJM?tag=cubecommonw0a-20).** The traditional set has 144 tiles:
 
 | Group | Tiles | How many |
 | --- | --- | --- |

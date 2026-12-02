@@ -14,7 +14,7 @@ Pasur is a fishing game widely played in Iran. You play one card at a time to ca
 
 ## What do you need to play pasur?
 
-- **A standard 52-card deck**, no jokers.
+- **A [standard 52-card deck](https://www.amazon.com/dp/B071RKMN5T?tag=cubecommonw0a-20)**, no jokers.
 - **Two players** is the usual game. Three can play, each alone. Four usually play in two partnerships, with partners sitting opposite.
 - **Paper and pen** for the running score.
 

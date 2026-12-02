@@ -16,7 +16,7 @@ This guide follows the rules on Pagat, the card game reference, and notes where 
 
 ## What do you need to play tablić?
 
-- **A standard 52-card deck**, no jokers. Suits do not matter for capturing.
+- **A [standard 52-card deck](https://www.amazon.com/dp/B071RKMN5T?tag=cubecommonw0a-20)**, no jokers. Suits do not matter for capturing.
 - **Two or four players.** Four play as two partnerships, partners sitting opposite. Three can play, each alone, but Pagat calls that less usual.
 - **Paper and pen** for the score. Tablas are often marked as tally marks as they happen.
 

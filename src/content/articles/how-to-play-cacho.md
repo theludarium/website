@@ -15,7 +15,7 @@ Cacho is Bolivia's table game: five dice shaken in a leather cup, thrown onto th
 ## What do you need to play cacho?
 
 - **Five standard six-sided dice.**
-- **A dice cup.** English Wikipedia describes a leather cup, and El Deber calls it a **cubilete**. Spanish Wikipedia notes the cup itself is called a cacho.
+- **A [dice cup](https://www.amazon.com/dp/B000IZYVD4?tag=cubecommonw0a-20).** English Wikipedia describes a leather cup, and El Deber calls it a **cubilete**. Spanish Wikipedia notes the cup itself is called a cacho.
 - **Paper and a pencil** for each player's grid.
 - **Two or more players.** Wikipedia notes that one person can play alone, and that pairs can play as a single player.
 

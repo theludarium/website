@@ -21,7 +21,7 @@ Euchre was probably derived from Jucker, a card game once played in Alsace, and 
 ## What do you need to play euchre?
 
 - **Four players** in two partnerships. Partners sit opposite each other.
-- **A 24-card deck:** the 9, 10, jack, queen, king, and ace of each suit. Pull these from a standard deck of cards.
+- **A [24-card deck](https://www.amazon.com/dp/B09D464QFY?tag=cubecommonw0a-20):** the 9, 10, jack, queen, king, and ace of each suit. Pull these from a standard deck of cards.
 - **Two spare low cards per team** to keep score, such as a 4 and a 6. Slide one over the other to show more pips as the score grows.
 
 ## How do you deal in euchre?

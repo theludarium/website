@@ -14,7 +14,7 @@ Shogi is Japanese chess, a two-player battle to checkmate the enemy king on a bo
 
 ## What do you need to play shogi?
 
-- **A board** of 9 by 9 squares. Pieces sit inside the squares, as in Western chess.
+- **[A board](https://www.amazon.com/dp/B003M2O1KI?tag=cubecommonw0a-20)** of 9 by 9 squares. Pieces sit inside the squares, as in Western chess.
 - **40 pieces**, 20 for each player. All the pieces are the same color. You tell them apart by direction: each piece is a flat, five-sided wedge, and its point faces the opponent. When a piece changes sides, you turn it around.
 - **A space beside the board for captured pieces**, called **pieces in hand**.
 

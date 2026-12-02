@@ -17,7 +17,7 @@ Vri åtter has no official rulebook. This guide teaches the version in the Klikk
 ## What do you need to play vri åtter?
 
 - **Two to six players.** Everyone plays for themselves.
-- **A standard 52-card deck**, without jokers.
+- **A [standard 52-card deck](https://www.amazon.com/dp/B071RKMN5T?tag=cubecommonw0a-20)**, without jokers.
 - **Paper and a pencil**, only if you keep score over several rounds.
 
 ## How do you set up vri åtter?

@@ -16,7 +16,7 @@ Afrikan tähti, "the Star of Africa," is the board game generations of Finns gre
 
 Rules vary a little between editions. This guide follows the rulebook of Piatnik's licensed German edition, *Stern von Afrika*, which closely matches the classic game as Finnish and English Wikipedia describe it. That box lists:
 
-- **A game board**, a map of Africa with cities marked as red circles
+- **[A game board](https://www.amazon.com/dp/B089NQ9D9L?tag=cubecommonw0a-20)**, a map of Africa with cities marked as red circles
 - **5 pawns**
 - **33 tokens**: 1 Star of Africa, 2 rubies, 3 emeralds, 4 topazes, 3 robbers, 5 horseshoes, and 15 blanks, 3 of them spares
 - **35 banknotes**: three 1,000s, twelve 500s, and twenty 100s

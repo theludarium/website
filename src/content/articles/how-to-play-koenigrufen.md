@@ -17,7 +17,7 @@ This guide follows Pagat, the card game reference site, which says Königrufen h
 ## What do you need to play Königrufen?
 
 - **Four players.** Five can play, with the dealer sitting out each hand.
-- **A 54-card Tarock pack.** It has 22 tarocks: I to XXI in Roman numerals, plus the **Sküs**, which looks like a joker. It also has four suits of eight cards, two red and two black.
+- **A [54-card Tarock pack](https://www.amazon.com/dp/B0002HYTA8?tag=cubecommonw0a-20).** It has 22 tarocks: I to XXI in Roman numerals, plus the **Sküs**, which looks like a joker. It also has four suits of eight cards, two red and two black.
 - **Paper and pen** for the score.
 
 Three tarocks have names. The **Sküs** is the highest, the **Mond** (XXI) is second, and the **Pagat** (I) is the lowest. Together they are the **Trull**. Tarocks I to IIII are called the birds, *Vogerl*.

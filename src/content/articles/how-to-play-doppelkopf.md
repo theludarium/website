@@ -16,7 +16,7 @@ This guide teaches the normal game under the tournament rules of the **German Do
 
 ## What do you need to play Doppelkopf?
 
-- **48 cards:** two each of the ace, 10, king, queen, jack and 9 in all four suits. Two standard decks with the 2s through 8s removed will do.
+- **48 cards:** two each of the ace, 10, king, queen, jack and 9 in all four suits. Two [standard decks](https://www.amazon.com/dp/B071RKMN5T?tag=cubecommonw0a-20) with the 2s through 8s removed will do.
 - **Four players.** More can join a table and rotate in, but each hand is played by four.
 - **A score sheet** with a column for each player.
 

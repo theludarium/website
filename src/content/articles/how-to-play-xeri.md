@@ -16,7 +16,7 @@ This guide follows the rules on Pagat.
 
 ## What do you need to play xeri?
 
-- **A standard 52-card deck.** Suits never matter for capturing.
+- **A [standard 52-card deck](https://www.amazon.com/dp/B071RKMN5T?tag=cubecommonw0a-20).** Suits never matter for capturing.
 - **Two players.** Four can play as two partnerships; see the variations.
 - **Paper and pencil**, or just a good memory, to keep track of rounds won.
 

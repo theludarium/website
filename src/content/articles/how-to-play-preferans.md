@@ -16,7 +16,7 @@ Pagat names four main forms of Russian Preferans: **Sochi**, **Leningrad**, **Cl
 
 ## What do you need to play Preferans?
 
-- **A 32-card deck:** ace, king, queen, jack, 10, 9, 8 and 7 in each suit. Strip the 2s through 6s from a standard deck.
+- **A 32-card deck:** ace, king, queen, jack, 10, 9, 8 and 7 in each suit. Strip the 2s through 6s from a [standard deck](https://www.amazon.com/dp/B071RKMN5T?tag=cubecommonw0a-20).
 - **Three players.** Four can play: the dealer sits out each hand.
 - **A score sheet and a pen.** Preferans players draw their own sheet, with a section for each player.
 

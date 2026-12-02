@@ -14,7 +14,7 @@ Tressette is the thinking player's game among Italy's classic card games. Four p
 
 ## What do you need to play tressette?
 
-- **A 40-card Italian deck**, with suits of coins, cups, swords, and batons. Each suit has an ace, 2 to 7, a jack (*fante*), a horse (*cavallo*), and a king (*re*).
+- **A [40-card Italian deck](https://www.amazon.com/dp/B001KPU996?tag=cubecommonw0a-20)**, with suits of coins, cups, swords, and batons. Each suit has an ace, 2 to 7, a jack (*fante*), a horse (*cavallo*), and a king (*re*).
 - **Or a standard deck** with the 8s, 9s, and 10s removed. The queen takes the place of the horse.
 - **Four players** in two teams, partners sitting opposite. Play goes **anticlockwise**.
 

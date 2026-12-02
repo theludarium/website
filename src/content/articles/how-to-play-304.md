@@ -17,7 +17,7 @@ This guide follows Pagat's rules and names the regional versions after.
 ## What do you need to play 304?
 
 - **Four players** in two fixed partnerships. Partners sit opposite each other.
-- **A standard 52-card deck.** Only 32 cards are used: 7, 8, 9, 10, J, Q, K, A in each suit.
+- **A [standard 52-card deck](https://www.amazon.com/dp/B071RKMN5T?tag=cubecommonw0a-20).** Only 32 cards are used: 7, 8, 9, 10, J, Q, K, A in each suit.
 - **Tokens**, 11 per side. Counters, coins, or paper all work.
 
 ### How do the cards rank and score?

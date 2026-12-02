@@ -15,7 +15,7 @@ Contract bridge is a card game for four players in two partnerships. Each hand h
 ## What do you need to play bridge?
 
 - **Four players**, in two fixed partnerships. Partners sit across from each other. By custom the seats are called North, South, East, and West, so North-South play against East-West.
-- **One standard 52-card deck**, no jokers. Aces are high.
+- **One [standard 52-card deck](https://www.amazon.com/dp/B071RKMN5T?tag=cubecommonw0a-20)**, no jokers. Aces are high.
 - **A score pad**, or a bridge scoring app.
 
 Contract bridge grew out of an earlier game, auction bridge, in the 1920s, and the main change was the scoring. Pagat credits Ely Culbertson with doing much to popularize it in the United States.

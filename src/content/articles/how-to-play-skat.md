@@ -16,7 +16,7 @@ This guide follows the **International Skat Order** (ISkO), the rules agreed bet
 
 ## What do you need to play Skat?
 
-- **A 32-card deck:** ace, king, queen, jack, 10, 9, 8 and 7 in each suit. Strip a standard deck if you need to. German-suited packs work too: acorns, leaves, hearts and bells match clubs, spades, hearts and diamonds.
+- **A 32-card deck:** ace, king, queen, jack, 10, 9, 8 and 7 in each suit. Strip a [standard deck](https://www.amazon.com/dp/B071RKMN5T?tag=cubecommonw0a-20) if you need to. German-suited packs work too: acorns, leaves, hearts and bells match clubs, spades, hearts and diamonds.
 - **Three players.** With four, the dealer sits out each hand.
 - **A score sheet.** Skat keeps a running total for each player.
 

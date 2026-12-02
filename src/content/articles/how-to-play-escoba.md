@@ -14,7 +14,7 @@ Escoba de 15 is the card game where every capture adds up to 15. You play one ca
 
 ## What do you need to play escoba de 15?
 
-- **A 40-card Spanish deck**, with suits of coins (*oros*), cups (*copas*), swords (*espadas*), and batons (*bastos*). Each suit runs ace to 7, then the jack (*sota*), the horse (*caballo*), and the king (*rey*).
+- **A [40-card Spanish deck](https://www.amazon.com/dp/B01MG2OXTP?tag=cubecommonw0a-20)**, with suits of coins (*oros*), cups (*copas*), swords (*espadas*), and batons (*bastos*). Each suit runs ace to 7, then the jack (*sota*), the horse (*caballo*), and the king (*rey*).
 - **Two to four players.** Four can play alone or as two partnerships, with partners sitting opposite each other.
 - **Paper and a pencil** for the running score.
 

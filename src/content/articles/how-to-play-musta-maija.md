@@ -20,7 +20,7 @@ No. The name means roughly "Black Maria," and the British game Black Maria is a 
 
 ## What do you need to play Musta-Maija?
 
-- **A standard 52-card deck.** No jokers.
+- **A [standard 52-card deck](https://www.amazon.com/dp/B071RKMN5T?tag=cubecommonw0a-20).** No jokers.
 - **Two to six players**, according to Pagat. English and Finnish Wikipedia suggest three to five.
 
 Cards rank in their normal order, with the ace high: A, K, Q, J, 10, 9, 8, 7, 6, 5, 4, 3, 2.

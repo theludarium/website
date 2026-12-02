@@ -14,7 +14,7 @@ Carrom is a tabletop game of flicks and angles. Two players, or two teams of two
 
 ## What do you need to play carrom?
 
-- **A carrom board.** The official playing surface is a smooth square of 73.5 to 74 centimetres, with a raised wooden frame and a round **pocket** in each corner. Smaller boards are common at home.
+- **A [carrom board](https://www.amazon.com/dp/B076HFLDXF?tag=cubecommonw0a-20).** The official playing surface is a smooth square of 73.5 to 74 centimetres, with a raised wooden frame and a round **pocket** in each corner. Smaller boards are common at home.
 - **Baselines.** In front of each player are two parallel lines with a small **base circle** at each end. This is where you place your striker.
 - **The circles.** A small **centre circle** in the middle and a larger **outer circle** around it.
 - **Arrows.** Diagonal lines run from each corner toward the center. They limit where your arm can go.

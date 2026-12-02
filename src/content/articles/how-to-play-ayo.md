@@ -16,7 +16,7 @@ One honest note before you start. Written rules for Ayo disagree on how you capt
 
 ## What do you need to play Ayo?
 
-- **A board** with two rows of six cups. Each player owns the row nearest them. Ayo boards have no stores in the sowing path; you set captured seeds aside.
+- **[A board](https://www.amazon.com/dp/B08667XSZ3?tag=cubecommonw0a-20)** with two rows of six cups. Each player owns the row nearest them. Ayo boards have no stores in the sowing path; you set captured seeds aside.
 - **48 seeds.** Traditional sets use hard seeds, but beans, pebbles, or buttons work fine.
 - **Two players.**
 

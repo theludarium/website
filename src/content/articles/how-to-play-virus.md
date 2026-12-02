@@ -21,7 +21,7 @@ Virus! was created by Domingo Cabrero, Carlos López, and Santi Santisteban, wit
 ## What do you need to play Virus!?
 
 - **Players:** 2 to 6. The publisher recommends ages 8 and up.
-- **The deck:** 68 cards.
+- **[The deck](https://www.amazon.com/dp/B07PVWNPY6?tag=cubecommonw0a-20):** 68 cards.
   - **21 organs** (órganos): 5 each in red, green, blue, and yellow, plus 1 multicolor.
   - **17 viruses** (virus): 4 in each color, plus 1 multicolor.
   - **20 medicines** (medicinas): 4 in each color, plus 4 multicolor.

@@ -14,7 +14,7 @@ Hearts is the card game where winning tricks is the problem. Four players each g
 
 ## What do you need to play Hearts?
 
-- **A standard 52-card deck.** Each suit ranks ace (high), king, queen, jack, 10, down to 2.
+- **A [standard 52-card deck](https://www.amazon.com/dp/B071RKMN5T?tag=cubecommonw0a-20).** Each suit ranks ace (high), king, queen, jack, 10, down to 2.
 - **Four players**, each playing for themselves. There are no partnerships.
 - **Paper and a pencil** for the score.
 

@@ -18,7 +18,7 @@ This guide follows the rulebook for the tabletop edition from Mayday Games, whic
 
 The box holds:
 
-- **60 loot cards** in **ten suits**, six cards per suit. Most suits run from **2 to 7**; the **Mermaids** run from **4 to 9**.
+- **[60 loot cards](https://www.amazon.com/dp/B00T3XFCGW?tag=cubecommonw0a-20)** in **ten suits**, six cards per suit. Most suits run from **2 to 7**; the **Mermaids** run from **4 to 9**.
 - **17 trait cards**, which give players special abilities in an optional mode.
 - **6 game variant cards**, **3 Mermaid variant cards**, **4 suit ability reference cards**, and **4 gameplay cards** that double as player aids.
 

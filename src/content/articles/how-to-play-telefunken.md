@@ -16,7 +16,7 @@ This guide teaches the Venezuelan form, which Pagat describes first. Ecuador, Pe
 
 ## What do you need to play Telefunken?
 
-- **Two standard 52-card decks plus four jokers**, 108 cards shuffled together.
+- **[Two standard 52-card decks](https://www.amazon.com/dp/B071RKMN5T?tag=cubecommonw0a-20) plus four jokers**, 108 cards shuffled together.
 - **Four players** is the usual number.
 - **Seven chips per player.** Coins or buttons work. Chips are spent to buy discards.
 - **Paper and pen** to keep a running score.

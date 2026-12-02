@@ -14,7 +14,7 @@ Lotería is Mexico's picture bingo. Instead of numbers, it uses a deck of 54 ill
 
 ## What do you need to play lotería?
 
-- **A lotería deck.** The traditional deck has **54 cards**. Each shows a picture, its name and a number, though players mostly ignore the number. Some sets swap a card or add two more, for a deck of 56.
+- **A [lotería deck](https://www.amazon.com/dp/B00P4KW3XI?tag=cubecommonw0a-20).** The traditional deck has **54 cards**. Each shows a picture, its name and a number, though players mostly ignore the number. Some sets swap a card or add two more, for a deck of 56.
 - **Tablas.** Each board shows sixteen of the deck's pictures in a 4 by 4 grid, in a different mix on every board. Sets come with a stack of different boards to choose from.
 - **Markers.** Pinto beans, coins and bottle caps are traditional. Corks, pebbles or little balls of paper work too. A game played just for beans has a name: *de a frijolito*.
 - **A caller.** In Spanish the caller is the *cantor* (singer) or *gritón* (shouter). The caller can play a tabla too.

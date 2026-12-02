@@ -14,7 +14,7 @@ Janggi is Korean chess, a two-player battle of generals played on the lines of a
 
 ## What do you need to play janggi?
 
-- **A janggi board**: 9 lines by 10 lines, 90 points where the lines cross. Each side has a **palace**, a 3 by 3 box at the middle of its back edge with diagonal lines drawn corner to corner.
+- **A [janggi board](https://www.amazon.com/dp/B01DEWLVYE?tag=cubecommonw0a-20)**: 9 lines by 10 lines, 90 points where the lines cross. Each side has a **palace**, a 3 by 3 box at the middle of its back edge with diagonal lines drawn corner to corner.
 - **32 pieces**, 16 per side, each marked with a Chinese character. One side is **Cho**, in blue or green. The other is **Han**, in red.
 
 Each side has:

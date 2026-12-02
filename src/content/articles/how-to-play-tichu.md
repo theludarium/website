@@ -14,7 +14,7 @@ Tichu is a card game for four players in two partnerships. Everyone tries to get
 
 ## What do you need to play Tichu?
 
-- **A Tichu deck of 56 cards.** There are four suits, Jade, Swords, Pagodas, and Stars, each running from 2 up to the ace. On top of those come four **special cards**: the Mah Jong, the Dog, the Phoenix, and the Dragon. Wikipedia notes that a standard 52-card deck with four marked jokers can stand in.
+- **A [Tichu deck](https://www.amazon.com/dp/3905603055?tag=cubecommonw0a-20) of 56 cards.** There are four suits, Jade, Swords, Pagodas, and Stars, each running from 2 up to the ace. On top of those come four **special cards**: the Mah Jong, the Dog, the Phoenix, and the Dragon. Wikipedia notes that a standard 52-card deck with four marked jokers can stand in.
 - **Four players**, in two teams of two. Partners sit opposite each other.
 - **Paper and a pencil** for the running score.
 

@@ -14,7 +14,7 @@ Dummy (ดัมมี่) is Thailand's own rummy game. You draw, meld sets and
 
 ## What do you need to play Dummy?
 
-- **One standard 52-card deck**, no jokers.
+- **One [standard 52-card deck](https://www.amazon.com/dp/B071RKMN5T?tag=cubecommonw0a-20)**, no jokers.
 - **Two to four players.** The Thai Dummy Club's rules are written for four.
 - Paper and a pencil for points.
 

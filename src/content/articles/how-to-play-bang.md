@@ -18,7 +18,7 @@ This guide follows the official Bang! rules, fourth edition, from dV Giochi, the
 
 The box contains:
 
-- **7 role cards:** 1 Sheriff, 2 Deputies, 3 Outlaws, 1 Renegade
+- **[7 role cards](https://www.amazon.com/dp/B001Q4XWB8?tag=cubecommonw0a-20):** 1 Sheriff, 2 Deputies, 3 Outlaws, 1 Renegade
 - **16 character cards**
 - **80 playing cards**
 - **7 summary cards** and **7 playing boards**

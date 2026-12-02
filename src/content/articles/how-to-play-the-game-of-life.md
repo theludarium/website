@@ -18,7 +18,7 @@ One note before you start: there have been many editions since 1960, and the rul
 
 The current edition is for **2 to 4 players**, ages 8 and up. The box has:
 
-- **The gameboard** with the **spinner** built in, numbered 1 to 10.
+- **[The gameboard](https://www.amazon.com/dp/B06XY48MK1?tag=cubecommonw0a-20)** with the **spinner** built in, numbered 1 to 10.
 - **90 cards:** 55 **Action cards**, 20 **Career cards**, 11 **House cards**, and 4 **Invest cards**.
 - **4 cars** and **36 pegs**.
 - **Play money.**

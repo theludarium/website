@@ -16,7 +16,7 @@ A note before you start: Estimation has no single rulebook. Written rules agree 
 
 ## What do you need to play Estimation?
 
-- **A standard 52-card deck.** Cards rank A, K, Q, J, 10, down to 2.
+- **A [standard 52-card deck](https://www.amazon.com/dp/B071RKMN5T?tag=cubecommonw0a-20).** Cards rank A, K, Q, J, 10, down to 2.
 - **Four players,** each playing alone.
 - **Paper and pen.** Every hand changes every score.
 

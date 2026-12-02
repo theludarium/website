@@ -22,7 +22,7 @@ Chris Haney and Scott Abbott created Trivial Pursuit in Montreal on December 15,
 
 The Classic Edition box contains:
 
-- **A gameboard** shaped like a wheel, with six spokes running to a central **hub**.
+- **[A gameboard](https://www.amazon.com/dp/B00NQQTXNK?tag=cubecommonw0a-20)** shaped like a wheel, with six spokes running to a central **hub**.
 - **400 question cards**, each with one question for every category, 2,400 questions in all.
 - **One die.**
 - **Six wedge holders**, the round playing pieces.

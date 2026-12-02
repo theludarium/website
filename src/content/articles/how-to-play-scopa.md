@@ -14,7 +14,7 @@ Scopa is the Italian game of capturing cards from the table. You play one card f
 
 ## What do you need to play scopa?
 
-- **A 40-card Italian deck**, with suits of coins (*denari*), cups, swords, and batons. Each suit has an ace, 2 to 7, a jack (*fante*), a horse (*cavallo*), and a king (*re*).
+- **A [40-card Italian deck](https://www.amazon.com/dp/B001KPU996?tag=cubecommonw0a-20)**, with suits of coins (*denari*), cups, swords, and batons. Each suit has an ace, 2 to 7, a jack (*fante*), a horse (*cavallo*), and a king (*re*).
 - **Or a standard deck** with the 8s, 9s, and 10s removed. The queen takes the place of the horse, and diamonds take the place of coins.
 - **Two players** is the classic game. Three can play, each alone. Four or six can play in two teams, though most groups of four play **Scopone** instead (see variations).
 

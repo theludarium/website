@@ -14,7 +14,7 @@ Tiến lên is often called Vietnam's national card game. Its name means "go for
 
 ## What do you need to play Tiến lên?
 
-- **One standard 52-card deck**, no jokers.
+- **One [standard 52-card deck](https://www.amazon.com/dp/B071RKMN5T?tag=cubecommonw0a-20)**, no jokers.
 - **Four players** is the standard game. Two or three can play too, and bigger groups shuffle two decks together.
 - Paper and pencil if you want to keep score across hands.
 

@@ -14,7 +14,7 @@ Brisca is one of the quickest card games you can learn with a Spanish deck. Ever
 
 ## What do you need to play brisca?
 
-- **A 40-card Spanish deck**, with suits of coins, cups, swords, and batons. Each suit has an ace, 2 to 7, a jack (*sota*), a horse (*caballo*), and a king (*rey*).
+- **A [40-card Spanish deck](https://www.amazon.com/dp/B01MG2OXTP?tag=cubecommonw0a-20)**, with suits of coins, cups, swords, and batons. Each suit has an ace, 2 to 7, a jack (*sota*), a horse (*caballo*), and a king (*rey*).
 - **Two or four players.** Two play head to head. Four play in two teams, partners sitting opposite, and that is the most common way to play.
 
 ### How do the cards rank and score?

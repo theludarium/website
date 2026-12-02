@@ -14,7 +14,7 @@ Kasino is the Swedish form of Casino, a fishing card game. Cards lie face up on 
 
 ## What do you need to play Kasino?
 
-- **A standard 52-card deck.** No jokers.
+- **A [standard 52-card deck](https://www.amazon.com/dp/B071RKMN5T?tag=cubecommonw0a-20).** No jokers.
 - **Two to four players.** Pagat says it is best with two, three, or four, each playing for themselves.
 - **Paper and a pencil** for the score.
 

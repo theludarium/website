@@ -16,7 +16,7 @@ This guide teaches the standard game as Pagat, the card game reference site, des
 
 ## What do you need to play Sevens?
 
-- **A standard 52-card deck.** No jokers.
+- **A [standard 52-card deck](https://www.amazon.com/dp/B071RKMN5T?tag=cubecommonw0a-20).** No jokers.
 - **Three to about eight players**, with four to six the sweet spot, according to Pagat. Finnish Wikipedia plays ristiseiska with two or more.
 - **Paper and pencil**, only if you keep score across several hands.
 

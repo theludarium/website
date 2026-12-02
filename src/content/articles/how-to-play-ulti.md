@@ -17,7 +17,7 @@ This guide teaches the modern rules Pagat gives, also called *rablóulti*, robbe
 ## What do you need to play ulti?
 
 - **Three players.** With four, the dealer sits out each hand.
-- **A 32-card Hungarian pack** (*magyar kártya*), the William Tell pattern. The suits are hearts (*piros*), bells (*tök*), acorns (*makk*), and leaves (*zöld*). Each has an ace, king, **over** (*felső*), **under** (*alsó*), 10, 9, 8, and 7. A standard deck with the 2s through 6s removed also works.
+- **A [32-card Hungarian pack](https://www.amazon.com/dp/B010WC7JOK?tag=cubecommonw0a-20)** (*magyar kártya*), the William Tell pattern. The suits are hearts (*piros*), bells (*tök*), acorns (*makk*), and leaves (*zöld*). Each has an ace, king, **over** (*felső*), **under** (*alsó*), 10, 9, 8, and 7. A standard deck with the 2s through 6s removed also works.
 - **Paper and pen** to keep score.
 
 ### How do the cards rank in ulti?

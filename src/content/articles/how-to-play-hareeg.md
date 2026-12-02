@@ -17,7 +17,7 @@ Hareeg has no single published rulebook, so here is what we could confirm. Pagat
 ## What do you need to play fourteen?
 
 - **Two to five players.** The Lansing description says four is best. With six, split into two games of three.
-- **Two standard decks** shuffled together, 104 cards, no jokers.
+- **[Two standard decks](https://www.amazon.com/dp/B071RKMN5T?tag=cubecommonw0a-20)** shuffled together, 104 cards, no jokers.
 - **Paper and pencil** for the penalty scores.
 
 Card values matter for laying down, and may also set the penalties (see the table variations below):

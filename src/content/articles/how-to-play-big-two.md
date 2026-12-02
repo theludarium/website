@@ -14,7 +14,7 @@ Pusoy Dos is the Filipino name for **Big Two**, a card game where four players r
 
 ## What do you need to play Pusoy Dos?
 
-- **One standard 52-card deck**, no jokers.
+- **One [standard 52-card deck](https://www.amazon.com/dp/B071RKMN5T?tag=cubecommonw0a-20)**, no jokers.
 - **Four players** is best, each playing alone. Pagat also describes versions for two and three.
 - Paper and a pencil for the score.
 

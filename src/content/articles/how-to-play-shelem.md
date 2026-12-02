@@ -14,7 +14,7 @@ Shelem is an Iranian partnership game that builds on Hokm. You still play tricks
 
 ## What do you need to play shelem?
 
-- **A standard 52-card deck.** Cards rank from high to low: A, K, Q, J, 10, 9, 8, 7, 6, 5, 4, 3, 2. Some groups add two jokers (see variations).
+- **A [standard 52-card deck](https://www.amazon.com/dp/B071RKMN5T?tag=cubecommonw0a-20).** Cards rank from high to low: A, K, Q, J, 10, 9, 8, 7, 6, 5, 4, 3, 2. Some groups add two jokers (see variations).
 - **Four players** in two partnerships, partners sitting opposite.
 - **Paper and pen.** The scores get big.
 

@@ -14,7 +14,7 @@ Old Maid is the card game of pairs and poker faces. Everyone throws away matchin
 
 ## What do you need to play Old Maid?
 
-- **One standard 52-card deck plus one joker** for Babanuki, 53 cards in all.
+- **One [standard 52-card deck](https://www.amazon.com/dp/B071RKMN5T?tag=cubecommonw0a-20) plus one joker** for Babanuki, 53 cards in all.
 - **Two or more players.** Three or more is better.
 
 The Western game, as Pagat describes it, uses no joker. Instead you take out one queen, leaving 51 cards, and the unmatched queen is the "old maid." The two versions play exactly the same way.

@@ -14,7 +14,7 @@ Basra is a fishing game: you play one card at a time to capture cards from the m
 
 ## What do you need to play basra?
 
-- **A standard 52-card deck**, no jokers.
+- **A [standard 52-card deck](https://www.amazon.com/dp/B071RKMN5T?tag=cubecommonw0a-20)**, no jokers.
 - **Two or four players.** With four, partners sit opposite each other and keep one shared capture pile. Some Lebanese tables also play with three.
 - **Paper and pen** for a running score.
 

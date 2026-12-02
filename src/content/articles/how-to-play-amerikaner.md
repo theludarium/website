@@ -17,7 +17,7 @@ Amerikaner has many versions. This guide teaches the four-player game as Pagat d
 ## What do you need to play Amerikaner?
 
 - **Four players.** Everyone keeps their own score, because partnerships last only one hand.
-- **A standard 52-card deck.** Each suit ranks ace (high), king, queen, jack, 10, down to 2.
+- **A [standard 52-card deck](https://www.amazon.com/dp/B071RKMN5T?tag=cubecommonw0a-20).** Each suit ranks ace (high), king, queen, jack, 10, down to 2.
 - **Paper and a pencil** for the running scores.
 
 Versions for three to six players exist too. See the variations below.

@@ -14,7 +14,7 @@ Guandan is a four-player partnership card game from Huai'an in Jiangsu Province,
 
 ## What do you need to play Guandan?
 
-- **Two standard 52-card decks plus four jokers**: two red (big) jokers and two black (small) jokers, 108 cards in all.
+- **[Two standard 52-card decks](https://www.amazon.com/dp/B071RKMN5T?tag=cubecommonw0a-20) plus four jokers**: two red (big) jokers and two black (small) jokers, 108 cards in all.
 - **Four players** in two fixed partnerships. Partners sit across from each other.
 - A way to track each team's level. A slip of paper works.
 

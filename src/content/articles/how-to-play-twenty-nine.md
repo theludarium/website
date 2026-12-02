@@ -15,7 +15,7 @@ Twenty-nine is a four-player partnership card game from South Asia, and it turns
 ## What do you need to play twenty-nine?
 
 - **Four players** in two fixed partnerships, partners sitting opposite each other.
-- **A standard 52-card deck.** Only 32 cards are used in play: the 7, 8, 9, 10, jack, queen, king, and ace of each suit.
+- **A [standard 52-card deck](https://www.amazon.com/dp/B071RKMN5T?tag=cubecommonw0a-20).** Only 32 cards are used in play: the 7, 8, 9, 10, jack, queen, king, and ace of each suit.
 - **The leftover cards** have jobs. Traditionally the twos to fives serve as **trump indicators**, one set of four suits per player, and each team uses a red six and a black six to keep score. Paper and pencil work just as well.
 
 ### How do the cards rank and score?

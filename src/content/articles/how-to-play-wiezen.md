@@ -17,7 +17,7 @@ This guide teaches plain wiezen as Pagat describes it, then kleurenwiezen. Rules
 ## What do you need to play wiezen?
 
 - **Four players.** Everyone scores for themselves, even when they team up for a deal.
-- **A standard 52-card deck.** Each suit ranks ace (high), king, queen, jack, 10, down to 2. Belgian cards often mark the ace, king, queen, and jack as 1, R, D, and V.
+- **A [standard 52-card deck](https://www.amazon.com/dp/B071RKMN5T?tag=cubecommonw0a-20).** Each suit ranks ace (high), king, queen, jack, 10, down to 2. Belgian cards often mark the ace, king, queen, and jack as 1, R, D, and V.
 - **Paper and a pencil.** Scores always balance: what the winners gain, the losers lose.
 
 ## How do you set up wiezen?

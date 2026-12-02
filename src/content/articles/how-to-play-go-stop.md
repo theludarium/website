@@ -14,7 +14,7 @@ Go-Stop is the best-known card game in Korea's flower-card family, played with s
 
 ## What do you need to play Go-Stop?
 
-- **A hwatu deck**: 48 cards in 12 months, four cards to a month. Each month has its own plant or scene, such as pine for January, cherry blossom for March, the moon over the hills for August, paulownia for November, and rain for December.
+- **A [hwatu deck](https://www.amazon.com/dp/B00GSN15P2?tag=cubecommonw0a-20)**: 48 cards in 12 months, four cards to a month. Each month has its own plant or scene, such as pine for January, cherry blossom for March, the moon over the hills for August, paulownia for November, and rain for December.
 - **Two or three players.** With more people, three play each hand and the rest sit out.
 - **Paper and pencil** to keep score in points.
 

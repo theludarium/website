@@ -15,7 +15,7 @@ Seep (also called sip or sweep) is a four-player partnership game of capturing c
 ## What do you need to play seep?
 
 - **Four players** in two fixed partnerships, partners sitting opposite. Seep also has a two-player form.
-- **A standard 52-card deck**, no jokers.
+- **A [standard 52-card deck](https://www.amazon.com/dp/B071RKMN5T?tag=cubecommonw0a-20)**, no jokers.
 - **Paper and pencil** for the running score.
 
 Deal and play go **counter-clockwise**, to the right.

@@ -16,7 +16,7 @@ These rules are **buraco aberto**, the open game described on Pagat. Brazil also
 
 ## What do you need to play buraco?
 
-- **Two standard 52-card decks plus 4 jokers**, 108 cards in all.
+- **[Two standard 52-card decks](https://www.amazon.com/dp/B071RKMN5T?tag=cubecommonw0a-20) plus 4 jokers**, 108 cards in all.
 - **Four players** in two teams, partners sitting opposite.
 - **Pen and paper** for a running score.
 

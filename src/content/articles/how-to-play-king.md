@@ -15,7 +15,7 @@ King is a four-player card game made of ten different hands. In the first six, t
 ## What do you need to play King?
 
 - **Four players**, each playing alone.
-- **A standard 52-card deck.** Cards rank in the usual order: **A (high), K, Q, J, 10 down to 2**.
+- **A [standard 52-card deck](https://www.amazon.com/dp/B071RKMN5T?tag=cubecommonw0a-20).** Cards rank in the usual order: **A (high), K, Q, J, 10 down to 2**.
 - **A score pad** with two columns for each player, one for negative points and one for positive points.
 
 ## How do you set up a game of King?

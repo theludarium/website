@@ -15,7 +15,7 @@ Albastini is a card game from Tanzania where you win tricks to **eat** the valua
 ## What do you need to play albastini?
 
 - **Two, three, four, or six players.** With four or six, you can play in teams of two, partners sitting opposite. With six, you can also play two teams of three, each player sitting between two opponents.
-- **A standard deck** with all the 2s, 8s, 9s, 10s, and jokers taken out. That leaves **36 cards**.
+- **A [standard deck](https://www.amazon.com/dp/B071RKMN5T?tag=cubecommonw0a-20)** with all the 2s, 8s, 9s, 10s, and jokers taken out. That leaves **36 cards**.
 - **Paper and pencil** to tally victory points.
 
 ## How do albastini cards rank?

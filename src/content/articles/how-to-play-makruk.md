@@ -15,7 +15,7 @@ Makruk is the chess of Thailand, and in Thailand it is far more common than inte
 ## What do you need to play makruk?
 
 - **An 8x8 board.** A chessboard works.
-- **Sixteen pieces each.** A chess set works if you remember which piece stands for what.
+- **Sixteen pieces each.** A [chess set](https://www.amazon.com/dp/B0CB5SWL3K?tag=cubecommonw0a-20) works if you remember which piece stands for what.
 - **Two players.**
 
 ## How do you set up a makruk board?

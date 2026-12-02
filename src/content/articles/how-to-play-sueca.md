@@ -15,7 +15,7 @@ Sueca is the card game of Portugal. Pagat, the card game reference site, calls i
 ## What do you need to play sueca?
 
 - **Four players** in two fixed partnerships. Partners sit opposite each other.
-- **A 40-card deck.** Take a standard 52-card deck and remove the 8s, 9s, and 10s. French suits are in general use in Portugal today.
+- **A 40-card deck.** Take a [standard 52-card deck](https://www.amazon.com/dp/B071RKMN5T?tag=cubecommonw0a-20) and remove the 8s, 9s, and 10s. French suits are in general use in Portugal today.
 - **Paper and pen** to mark games won.
 
 ### How do the cards rank and score in sueca?

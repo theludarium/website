@@ -16,7 +16,7 @@ A note on sources: desmoche has no governing body, and Pagat, our usual rules re
 
 ## What do you need to play desmoche?
 
-- **One standard 52-card deck**, no jokers.
+- **One [standard 52-card deck](https://www.amazon.com/dp/B071RKMN5T?tag=cubecommonw0a-20)**, no jokers.
 - **Two to four players.**
 - **Paper and pen**, if your table agrees on a way to keep score.
 

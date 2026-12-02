@@ -14,7 +14,7 @@ Whist is the classic trick-taking game for four players in two partnerships. Eve
 
 ## What do you need to play whist?
 
-- **A standard 52-card deck.** Each suit ranks ace (high), king, queen, jack, 10, down to 2.
+- **A [standard 52-card deck](https://www.amazon.com/dp/B071RKMN5T?tag=cubecommonw0a-20).** Each suit ranks ace (high), king, queen, jack, 10, down to 2.
 - **Four players** in two fixed partnerships, partners sitting opposite each other.
 - **Paper and a pencil** for the score.
 

@@ -14,7 +14,7 @@ Cangkul is one of the best-known games Indonesians play with an ordinary deck of
 
 ## What do you need to play Cangkul?
 
-- **One standard 52-card deck.**
+- **One [standard 52-card deck](https://www.amazon.com/dp/B071RKMN5T?tag=cubecommonw0a-20).**
 - **Three to five players** is best.
 
 Cards rank in the usual way, ace high: **A, K, Q, J, 10, 9, 8, 7, 6, 5, 4, 3, 2.** Suits do not rank against each other.

@@ -17,7 +17,7 @@ This guide follows the rules on Pagat, checked against Wikipedia.
 ## What do you need to play Romanian whist?
 
 - **Three to six players.** Pagat says it plays best with four to six. Everyone plays alone, with no partners.
-- **A standard deck, trimmed to eight cards per player.** Keep the highest cards and set the rest aside:
+- **A [standard deck](https://www.amazon.com/dp/B071RKMN5T?tag=cubecommonw0a-20), trimmed to eight cards per player.** Keep the highest cards and set the rest aside:
 
 | Players | Cards | Ranks used |
 | --- | --- | --- |

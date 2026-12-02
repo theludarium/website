@@ -16,7 +16,7 @@ A note before you start: Kadi has no official rulebook, and the rules really do 
 
 ## What do you need to play Kadi?
 
-- **A standard deck.** Some groups add the two jokers.
+- **A [standard deck](https://www.amazon.com/dp/B071RKMN5T?tag=cubecommonw0a-20).** Some groups add the two jokers.
 - **Two to five players.**
 
 ## How do you set up Kadi?

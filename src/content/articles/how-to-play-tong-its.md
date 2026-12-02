@@ -14,7 +14,7 @@ Tong-its is the Philippines' own rummy game, made for exactly three players. You
 
 ## What do you need to play Tong-its?
 
-- **One standard 52-card deck**, no jokers.
+- **One [standard 52-card deck](https://www.amazon.com/dp/B071RKMN5T?tag=cubecommonw0a-20)**, no jokers.
 - **Exactly three players.**
 - Something to keep score with, such as paper, chips, or counters.
 

@@ -15,7 +15,7 @@ Whot is a fast card game about getting rid of your hand first. You match the car
 ## What do you need to play Whot?
 
 - **Two or more players.** For a big group, some shuffle two packs together so the market lasts.
-- **A Whot pack.** Nigerian packs have **54 cards**: 49 cards in five shapes plus five Whot cards.
+- **A [Whot pack](https://www.amazon.com/dp/B0C8PT55H8?tag=cubecommonw0a-20).** Nigerian packs have **54 cards**: 49 cards in five shapes plus five Whot cards.
 
 | Shape | Nigerian name | Numbers in the pack |
 | --- | --- | --- |

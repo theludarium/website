@@ -16,7 +16,7 @@ An honest note before you start: **gebeta is a name for a family of games, not o
 
 ## What do you need to play gebeta?
 
-- **A board** with **two rows of six holes**, 12 in all. Each player owns the six holes on their side, which this version calls **homes**. A carved board is lovely, but small round holes dug in the ground work just as well.
+- **[A board](https://www.amazon.com/dp/B08667XSZ3?tag=cubecommonw0a-20)** with **two rows of six holes**, 12 in all. Each player owns the six holes on their side, which this version calls **homes**. A carved board is lovely, but small round holes dug in the ground work just as well.
 - **48 seeds**, stones, or beads.
 - **Two players.** The version described here can also be adapted for three or more.
 

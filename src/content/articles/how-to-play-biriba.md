@@ -16,7 +16,7 @@ This guide follows the standard four-player rules on Pagat. Pagat warns that bir
 
 ## What do you need to play biriba?
 
-- **Two standard 52-card decks plus four jokers**, 108 cards shuffled together.
+- **[Two standard 52-card decks](https://www.amazon.com/dp/B071RKMN5T?tag=cubecommonw0a-20) plus four jokers**, 108 cards shuffled together.
 - **Four players** in two fixed partnerships, partners sitting opposite. Pagat calls this the standard form, though two to six or more can play with adjusted rules.
 - **Paper and pencil** for a score that runs into the thousands.
 

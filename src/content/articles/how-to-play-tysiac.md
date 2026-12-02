@@ -14,7 +14,7 @@ Tysiąc, Polish for "thousand," is a card game for three players and a small dec
 
 ## What do you need to play tysiąc?
 
-- **A 24-card deck:** the ace, ten, king, queen, jack, and nine of each suit. Take them from a standard deck.
+- **A 24-card deck:** the ace, ten, king, queen, jack, and nine of each suit. Take them from a [standard deck](https://www.amazon.com/dp/B071RKMN5T?tag=cubecommonw0a-20).
 - **Three players**, each playing alone. Four can play with one sitting out each hand (see variations).
 - **Pen and paper.** You will be adding and subtracting hundreds.
 

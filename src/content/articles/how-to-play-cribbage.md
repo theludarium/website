@@ -17,7 +17,7 @@ This guide teaches the standard game: **six-card cribbage for two players**.
 ## What do you need to play cribbage?
 
 - **A standard 52-card deck**, no jokers. Kings are high, aces are low.
-- **A cribbage board** and **two pegs** for each player. Most boards are laid out so a game of 121 takes you around the track twice.
+- **A [cribbage board](https://www.amazon.com/dp/B000I5NW66?tag=cubecommonw0a-20)** and **two pegs** for each player. Most boards are laid out so a game of 121 takes you around the track twice.
 
 For counting, aces are worth 1, number cards their face value, and jacks, queens, and kings 10 each.
 

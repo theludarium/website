@@ -15,7 +15,7 @@ War is the card game many people learn first. Split the deck, flip a card each, 
 ## What do you need to play War?
 
 - **Two players** for the classic game. Three or four can play too (see below).
-- **A standard deck.** In France people play bataille with either a **32-card** or a **52-card** pack.
+- **A [standard deck](https://www.amazon.com/dp/B071RKMN5T?tag=cubecommonw0a-20).** In France people play bataille with either a **32-card** or a **52-card** pack.
 
 Cards rank from high to low: **A, K, Q, J, 10, 9, 8, 7, 6, 5, 4, 3, 2.** Suits do not matter.
 

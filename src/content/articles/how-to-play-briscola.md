@@ -14,7 +14,7 @@ Briscola is one of Italy's great everyday card games. It uses a 40-card deck, th
 
 ## What do you need to play briscola?
 
-- **A 40-card Italian deck**, with suits of coins, cups, swords, and batons. Each suit runs ace, 2 to 7, jack (*fante*), horse (*cavallo*), and king (*re*).
+- **A [40-card Italian deck](https://www.amazon.com/dp/B001KPU996?tag=cubecommonw0a-20)**, with suits of coins, cups, swords, and batons. Each suit runs ace, 2 to 7, jack (*fante*), horse (*cavallo*), and king (*re*).
 - **Or a standard deck** with the jokers, 8s, 9s, and 10s removed. The queen takes the place of the horse.
 - **Two to six players.** Two play head to head, three play each for themselves, and four or six play in two teams.
 

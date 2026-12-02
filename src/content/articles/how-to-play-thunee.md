@@ -14,7 +14,7 @@ Thunee is a fast partnership card game from Durban, South Africa, played above a
 
 ## What do you need to play thunee?
 
-- **A 24-card pack:** the 9, 10, J, Q, K, and A of each suit, taken from a standard deck.
+- **A 24-card pack:** the 9, 10, J, Q, K, and A of each suit, taken from a [standard deck](https://www.amazon.com/dp/B071RKMN5T?tag=cubecommonw0a-20).
 - **The four sixes** from the same deck, used as **ball cards** to keep score. One team uses the six of clubs and the six of hearts; the other uses spades and diamonds.
 - **Four players** in two fixed partnerships, sitting opposite. Deal and play go **anticlockwise**.
 

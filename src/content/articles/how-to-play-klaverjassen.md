@@ -16,7 +16,7 @@ This guide teaches the standard four-player game as Pagat, the long-running card
 
 ## What do you need to play Klaverjassen?
 
-- **A 32-card deck:** ace, king, queen, jack, 10, 9, 8 and 7 in each suit. Take the 2s through 6s out of a standard deck.
+- **A 32-card deck:** ace, king, queen, jack, 10, 9, 8 and 7 in each suit. Take the 2s through 6s out of a [standard deck](https://www.amazon.com/dp/B071RKMN5T?tag=cubecommonw0a-20).
 - **Four players** in two teams, partners facing each other.
 - **Paper and pen** to keep score, with room for card points and roem.
 

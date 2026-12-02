@@ -14,7 +14,7 @@ Omok is five in a row, played with black and white stones on a grid. In Korea it
 
 ## What do you need to play omok?
 
-- **A board.** Gomoku is traditionally played on a **15x15** grid. In Korea, games are sometimes played on a **19x19** baduk (Go) board, while formal games usually use 15x15.
+- **[A board](https://www.amazon.com/dp/B07GR155XR?tag=cubecommonw0a-20).** Gomoku is traditionally played on a **15x15** grid. In Korea, games are sometimes played on a **19x19** baduk (Go) board, while formal games usually use 15x15.
 - **Stones.** Black and white Go stones are ideal. Pen and paper with X and O work too.
 - **Two players.**
 

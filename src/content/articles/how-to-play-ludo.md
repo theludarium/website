@@ -14,7 +14,7 @@ Ludo is a race. Two to four players each move four tokens around a cross-shaped 
 
 ## What do you need to play Ludo?
 
-- **A Ludo board.** It is square, with a cross-shaped track. Each arm of the cross has three columns of squares. The middle column of each arm is colored and leads to the center: that is one player's **home column**. A colored **start square** sits just outside it.
+- **A [Ludo board](https://www.amazon.com/dp/B08GBRY1VK?tag=cubecommonw0a-20).** It is square, with a cross-shaped track. Each arm of the cross has three columns of squares. The middle column of each arm is colored and leads to the center: that is one player's **home column**. A colored **start square** sits just outside it.
 - **Four yards**, one large corner area per color, where tokens wait to enter. The colors are usually red, green, yellow and blue.
 - **Sixteen tokens**, four in each color.
 - **One six-sided die**, often with a cup to shake it in.

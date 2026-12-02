@@ -16,7 +16,7 @@ Romanian Wikipedia stresses that Macao has no official rules and no federation b
 
 ## What do you need to play Macao?
 
-- **A standard 52-card deck plus the two jokers**, 54 cards in all. Pagat says the jokers may be added; the Romanian guides play with both. In Macao the jokers have colors, one black and one red, and the color matters.
+- **A [standard 52-card deck](https://www.amazon.com/dp/B071RKMN5T?tag=cubecommonw0a-20) plus the two jokers**, 54 cards in all. Pagat says the jokers may be added; the Romanian guides play with both. In Macao the jokers have colors, one black and one red, and the color matters.
 - **Two or more players.** Romanian Wikipedia gives two to six. Everyone plays for themselves.
 - **Paper and pencil**, only if you play the points version below.
 

@@ -16,7 +16,7 @@ Marriage belongs to the rummy family. If draw-and-discard games are new to you, 
 
 ## What do you need to play Marriage?
 
-- **Three standard 52-card decks**, 156 cards in all, shuffled together. Pagat's rules use no printed jokers; Wikipedia says jokers are optional.
+- **[Three standard 52-card decks](https://www.amazon.com/dp/B071RKMN5T?tag=cubecommonw0a-20)**, 156 cards in all, shuffled together. Pagat's rules use no printed jokers; Wikipedia says jokers are optional.
 - **Two to five players.**
 - **Paper and pen** to keep score.
 

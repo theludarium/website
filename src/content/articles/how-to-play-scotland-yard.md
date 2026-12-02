@@ -16,7 +16,7 @@ Scotland Yard is a chase across London. One player is **Mister X**, a fugitive w
 
 Ravensburger's current edition contains:
 
-- **A board** showing a map of London with 199 numbered stations, linked by taxi, bus and underground routes, plus ferry lines.
+- **[A board](https://www.amazon.com/dp/B00C3SFFEI?tag=cubecommonw0a-20)** showing a map of London with 199 numbered stations, linked by taxi, bus and underground routes, plus ferry lines.
 - **Six playing pieces**: a transparent one for Mister X and colored ones for detectives.
 - **29 start cards**, marked **D** for detectives or **X** for Mister X on the back.
 - **130 tickets**: 57 taxi, 45 bus, 23 underground, 5 black and 3 double-move.

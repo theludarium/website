@@ -14,7 +14,7 @@ Chinchón is the rummy game of the Spanish deck, and in Argentina it is a fixtur
 
 ## What do you need to play chinchón?
 
-- **A Spanish deck.** Groups play with 40 cards, 48 cards (with the 8s and 9s), or 50 cards (48 plus two jokers). The official Buenos Aires provincial rules use the 50-card deck.
+- **A [Spanish deck](https://www.amazon.com/dp/B01MG273RN?tag=cubecommonw0a-20).** Groups play with 40 cards, 48 cards (with the 8s and 9s), or 50 cards (48 plus two jokers). The official Buenos Aires provincial rules use the 50-card deck.
 - **Two to four players** with one deck. The card maker Fournier says five to eight can play with two decks.
 - **Paper and a pencil.** Chinchón is a running-score game, so someone keeps the sheet where everyone can see it.
 

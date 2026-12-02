@@ -15,7 +15,7 @@ Call bridge, also known as **call break**, is a trick-taking game for four playe
 ## What do you need to play call bridge?
 
 - **Four players**, each playing for themselves. There are no partners.
-- **A standard 52-card deck**, no jokers.
+- **A [standard 52-card deck](https://www.amazon.com/dp/B071RKMN5T?tag=cubecommonw0a-20)**, no jokers.
 - **Paper and pencil** to keep a running score.
 
 Cards rank in the usual order in every suit, from ace (high) down to 2. **Spades are permanent trumps:** any spade beats any card of another suit.

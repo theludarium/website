@@ -14,7 +14,7 @@ Poker is a card game about making the best five-card hand, or convincing everyon
 
 ## What do you need to play poker?
 
-- **A standard 52-card deck**, no jokers.
+- **A [standard 52-card deck](https://www.amazon.com/dp/B071RKMN5T?tag=cubecommonw0a-20)**, no jokers.
 - **Two to ten players.**
 - **Chips.** Give everyone the same stack at the start. You are playing for chips, and the player with the most at the end of the night wins.
 - **A dealer button**, any marker that shows who is dealing this hand. It moves one seat to the left after every hand.

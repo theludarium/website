@@ -16,7 +16,7 @@ One honest note before we start: batak has no governing body, and the written ru
 
 ## What do you need to play batak?
 
-- **A standard 52-card deck.** Cards rank from ace (high) down to 2.
+- **A [standard 52-card deck](https://www.amazon.com/dp/B071RKMN5T?tag=cubecommonw0a-20).** Cards rank from ace (high) down to 2.
 - **Four players.** The basic game is every player for themselves. A partnership version, *eşli batak*, is also played.
 - **Pen and paper.** Turkish players call the score sheet the *yazboz*.
 

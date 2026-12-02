@@ -14,7 +14,7 @@ Go is a game of black and white stones on a grid, and it may be the purest strat
 
 ## What do you need to play Go?
 
-- **A board.** The full-size board is a grid of 19 by 19 lines. Beginners often play on a **9x9** or 13x13 board, and this guide teaches the 9x9 game. You can draw one on paper if you need to.
+- **[A board](https://www.amazon.com/dp/B07GR155XR?tag=cubecommonw0a-20).** The full-size board is a grid of 19 by 19 lines. Beginners often play on a **9x9** or 13x13 board, and this guide teaches the 9x9 game. You can draw one on paper if you need to.
 - **Stones.** A bowl of black stones and a bowl of white stones. Coins or buttons work in a pinch.
 - **Someone to play.** Go is a two-player game.
 

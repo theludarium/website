@@ -17,7 +17,7 @@ The name means "uprooted," and Pagat notes it could also be read as "blown away,
 ## What do you need to play shlla'at?
 
 - **Three to five players** works best, says Pagat, though more can play. Everyone plays for themselves.
-- **A standard 52-card deck plus two jokers**, 54 cards in all.
+- **A [standard 52-card deck](https://www.amazon.com/dp/B071RKMN5T?tag=cubecommonw0a-20) plus two jokers**, 54 cards in all.
 - **Paper and pencil** for the running score.
 
 Like [basra](/articles/how-to-play-basra/), shlla'at is a fishing game: you capture table cards by matching their rank. Unlike basra, there is no adding cards together, and you can capture from the other players as well as from the table.

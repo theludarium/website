@@ -14,7 +14,7 @@ Xiangqi, often called Chinese chess, is a battle between two armies across a riv
 
 ## What do you need to play xiangqi?
 
-- **A board** of 9 vertical lines (**files**) and 10 horizontal lines (**ranks**). Pieces sit on the intersections, not in the squares.
+- **[A board](https://www.amazon.com/dp/B000Y92XXO?tag=cubecommonw0a-20)** of 9 vertical lines (**files**) and 10 horizontal lines (**ranks**). Pieces sit on the intersections, not in the squares.
 - **32 pieces**, flat round discs marked with Chinese characters, 16 red and 16 black. Several pieces use different characters for each side, so it helps to learn both.
 
 Two features shape the board. The **river** runs across the middle, between the fifth and sixth ranks. Each side also has a **palace**: the 3 by 3 block of points at the center of its back edge, marked with an X of diagonal lines.

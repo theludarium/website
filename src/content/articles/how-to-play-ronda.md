@@ -14,7 +14,7 @@ Ronda is the card game Morocco learns first. Pagat, the card game reference, cal
 
 ## What do you need to play ronda?
 
-- **A 40-card Spanish deck.** The suits are clubs (*khal*), cups (*copas*), swords (*chbada*), and coins (*dhab* or *dinar*). Each suit has 1 to 7, then the jack (10), horse (11), and king (12). There are no 8s or 9s. Morocco is one of the last countries still using the old Spanish National pattern of cards, according to The World of Playing Cards.
+- **A [40-card Spanish deck](https://www.amazon.com/dp/B01MG2OXTP?tag=cubecommonw0a-20).** The suits are clubs (*khal*), cups (*copas*), swords (*chbada*), and coins (*dhab* or *dinar*). Each suit has 1 to 7, then the jack (10), horse (11), and king (12). There are no 8s or 9s. Morocco is one of the last countries still using the old Spanish National pattern of cards, according to The World of Playing Cards.
 - **Two or four players.** Four play as two partnerships, partners sitting opposite. Three can also play, each for themselves.
 - **Paper and a pencil**, or chips, for the score.
 

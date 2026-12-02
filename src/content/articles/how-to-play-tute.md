@@ -14,7 +14,7 @@ Tute is the classic trick-taking game of the Spanish deck. Four players in two t
 
 ## What do you need to play tute?
 
-- **A 40-card Spanish deck**, with suits of coins, cups, swords, and batons. Each suit has an ace, 2 to 7, a jack (*sota*), a horse (*caballo*), and a king (*rey*).
+- **A [40-card Spanish deck](https://www.amazon.com/dp/B01MG2OXTP?tag=cubecommonw0a-20)**, with suits of coins, cups, swords, and batons. Each suit has an ace, 2 to 7, a jack (*sota*), a horse (*caballo*), and a king (*rey*).
 - **Four players** in two teams, partners sitting opposite. This partnership game is the one taught here. Two and three players have their own versions (see variations).
 - **Pen and paper** for the score.
 

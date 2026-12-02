@@ -14,7 +14,7 @@ Spar, also written **spa**, is a quick trick-taking card game from Ghana, and Pa
 
 ## What do you need to play spar?
 
-- **A standard 52-card deck**, cut down to 35 cards: in each suit keep A, K, Q, J, 10, 9, 8, 7, 6, then remove the **ace of spades**. The king is the highest spade. Pagat's Card games in Ghana page describes a 36-card pack instead, so agree before you deal.
+- **A [standard 52-card deck](https://www.amazon.com/dp/B071RKMN5T?tag=cubecommonw0a-20)**, cut down to 35 cards: in each suit keep A, K, Q, J, 10, 9, 8, 7, 6, then remove the **ace of spades**. The king is the highest spade. Pagat's Card games in Ghana page describes a 36-card pack instead, so agree before you deal.
 - **Two to four players** is usual. Pagat says up to seven can play.
 - **Something to keep score:** paper and pen, or a pile of stones (see the variations below).
 

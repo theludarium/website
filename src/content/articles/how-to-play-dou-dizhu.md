@@ -14,7 +14,7 @@ Dou Dizhu (斗地主) means "Fight the Landlord," and that is exactly what happe
 
 ## What do you need to play Dou Dizhu?
 
-- **A standard 52-card deck plus both jokers**, 54 cards in all. Suits never matter.
+- **A [standard 52-card deck](https://www.amazon.com/dp/B071RKMN5T?tag=cubecommonw0a-20) plus both jokers**, 54 cards in all. Suits never matter.
 - **Three players.** A four-player version exists (see variations).
 - **Something to keep score**, such as chips or pen and paper.
 

@@ -14,7 +14,7 @@ Conquián is a Mexican card game for two or three players, and the game historia
 
 ## What do you need to play conquián?
 
-- **A 40-card Spanish deck.** It has four suits: *oros* (coins), *copas* (cups), *espadas* (swords) and *bastos* (clubs). Each suit runs 1 to 7, then the *sota* (numbered 10), the *caballo* (11) and the *rey* (12). There are no 8s or 9s.
+- **A [40-card Spanish deck](https://www.amazon.com/dp/B01MG2OXTP?tag=cubecommonw0a-20).** It has four suits: *oros* (coins), *copas* (cups), *espadas* (swords) and *bastos* (clubs). Each suit runs 1 to 7, then the *sota* (numbered 10), the *caballo* (11) and the *rey* (12). There are no 8s or 9s.
 - **Two or three players.** The three-player game is sometimes called *tercerilla*.
 
 If you only have a standard 52-card deck, take out the 8s, 9s and 10s. Then 7 sits next to the jack, just as it sits next to the sota in the Spanish deck.

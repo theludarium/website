@@ -16,7 +16,7 @@ A note before you start: touti is a family game with house rules, and no full ru
 
 ## What do you need to play touti?
 
-- **A 40-card Spanish deck**, with suits of coins, cups, swords, and clubs. Each suit runs 1 to 7, then the jack (*sota*), horse (*caballo*), and king (*rey*). The words at the table come from Spanish: Wikipedia gives *shbada* for swords and *cobas* for cups.
+- **A [40-card Spanish deck](https://www.amazon.com/dp/B01MG2OXTP?tag=cubecommonw0a-20)**, with suits of coins, cups, swords, and clubs. Each suit runs 1 to 7, then the jack (*sota*), horse (*caballo*), and king (*rey*). The words at the table come from Spanish: Wikipedia gives *shbada* for swords and *cobas* for cups.
 - **Four players**, two against two, partners sitting opposite. H24info says two or three can play, but four is best.
 - **Paper and a pencil** for the score.
 

@@ -14,7 +14,7 @@ Solitaire is the card game you play by yourself, and the version most people mea
 
 ## What do you need to play solitaire?
 
-- **One standard 52-card deck**, jokers removed.
+- **One [standard 52-card deck](https://www.amazon.com/dp/B071RKMN5T?tag=cubecommonw0a-20)**, jokers removed.
 - **A flat space** about the width of seven cards side by side, with room above for a row of four.
 
 That is all. Solitaire is a **one-player game**.

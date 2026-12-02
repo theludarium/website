@@ -14,7 +14,7 @@ Phỏm is a rummy game from northern Vietnam, also known as **tá lả**. You dr
 
 ## What do you need to play Phỏm?
 
-- **One standard 52-card deck**, no jokers.
+- **One [standard 52-card deck](https://www.amazon.com/dp/B071RKMN5T?tag=cubecommonw0a-20)**, no jokers.
 - **Two to four players.** Four is considered best.
 - Paper and a pencil for points.
 

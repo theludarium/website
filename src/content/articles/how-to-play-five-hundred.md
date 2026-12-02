@@ -17,7 +17,7 @@ This guide teaches the **Australian standard rules for four players**, which are
 ## What do you need to play 500?
 
 - **Four players**, in two teams of two. Partners sit opposite each other.
-- **A 43-card deck.** Start from a standard deck with one joker. Remove the 2s and 3s of every suit and the 4s of the black suits. That leaves the red suits running from ace down to 4, the black suits from ace down to 5, and the joker. Australian 500 packs come ready-made, and their joker shows a kookaburra instead of a jester.
+- **A 43-card deck.** Start from a [standard deck](https://www.amazon.com/dp/B071RKMN5T?tag=cubecommonw0a-20) with one joker. Remove the 2s and 3s of every suit and the 4s of the black suits. That leaves the red suits running from ace down to 4, the black suits from ace down to 5, and the joker. Australian 500 packs come ready-made, and their joker shows a kookaburra instead of a jester.
 - **Pen and paper** for the score.
 
 ## How do the cards rank in 500?

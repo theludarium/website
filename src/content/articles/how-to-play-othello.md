@@ -24,7 +24,7 @@ Once the opening is over, the flipping rules are the same. This guide teaches Ot
 
 ## What do you need to play Othello?
 
-- **A board** of 64 squares in an 8 by 8 grid, usually green.
+- **[A board](https://www.amazon.com/dp/B0042ET8OO?tag=cubecommonw0a-20)** of 64 squares in an 8 by 8 grid, usually green.
 - **64 discs**, each black on one side and white on the other. Each player takes 32 and plays one color.
 
 That is all. Any 8 by 8 board, including a chessboard, works if you have discs or counters you can flip.

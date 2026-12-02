@@ -17,7 +17,7 @@ This guide teaches the three-player game Pagat calls the basic and most popular 
 ## What do you need to play mariáš?
 
 - **Three players.** Four can play too; see the variations.
-- **A 32-card German-suited pack.** The suits are hearts (*červené*), bells (*kule*), acorns (*žaludy*), and leaves (*zelené*). Each suit has an ace, king, **over** (*svršek*), **under** (*spodek*), 10, 9, 8, and 7. If you only have a standard deck, take out the 2s through 6s and use queens as overs, jacks as unders, clubs as acorns, spades as leaves, and diamonds as bells.
+- **A [32-card German-suited pack](https://www.amazon.com/dp/B010WC7JOK?tag=cubecommonw0a-20).** The suits are hearts (*červené*), bells (*kule*), acorns (*žaludy*), and leaves (*zelené*). Each suit has an ace, king, **over** (*svršek*), **under** (*spodek*), 10, 9, 8, and 7. If you only have a standard deck, take out the 2s through 6s and use queens as overs, jacks as unders, clubs as acorns, spades as leaves, and diamonds as bells.
 - **Paper and pen** to keep score.
 
 ### How do the cards rank in mariáš?

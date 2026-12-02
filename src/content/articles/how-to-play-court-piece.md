@@ -15,7 +15,7 @@ Rung is a four-player partnership card game of tricks and trumps, best known in 
 ## What do you need to play rung?
 
 - **Four players** in two fixed partnerships, partners sitting opposite each other.
-- **A standard 52-card deck**, no jokers. Cards rank in the usual order in each suit, from ace (high) down to 2.
+- **A [standard 52-card deck](https://www.amazon.com/dp/B071RKMN5T?tag=cubecommonw0a-20)**, no jokers. Cards rank in the usual order in each suit, from ace (high) down to 2.
 - **A way to count courts**, such as paper and pencil.
 
 Deal and play go **anticlockwise**, to the right, in the rules Pagat describes. Some groups play clockwise.

@@ -14,7 +14,7 @@ Every game on The Game Atlas links to an introduction. When the game has no Acad
 
 - No em dashes anywhere. Plain words, short sentences. Warm, smart, a little playful. Never gatekeepy.
 - Never say "non-gamers". No prices.
-- Affiliate links: at most one Amazon link, on the first mention of the product in "What you need", and only with an ASIN already on the site (the morning Amazon check watches those). Never open Amazon pages to find one.
+- Affiliate links: exactly one Amazon link (tag `cubecommonw0a-20`), on the first mention of the gear or game in "What you need": the deck, board, set or box the reader needs to play. Use an ASIN already on the site, or find one by web search restricted to amazon.com. Never open Amazon pages. Prefer the specific item (a Spanish deck for a Spanish-deck game, a mancala board for a mancala game); a standard deck covers games stripped from one. The morning Amazon check picks up new links from main on its own.
 - Bold the key terms the first time they appear.
 - Sentence-case headings phrased as the question a searcher asks: "How do you set up a carrom board?"
 
