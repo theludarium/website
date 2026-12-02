@@ -3,7 +3,9 @@ import { center } from '../../../../src/lib/where-we-play/engine.ts';
 import { WWP_GROUP } from '../../../../src/lib/where-we-play/shared.ts';
 import type { Context } from '../../../../src/server/where-we-play/env.ts';
 import { countDriveTimes, countMembers, listMembers, listVenues, parseAvailability } from '../../../../src/server/where-we-play/db.ts';
+import { zipCentroid } from '../../../../src/server/where-we-play/geocode.ts';
 import { json } from '../../../../src/server/where-we-play/http.ts';
+import { countByZip } from '../../../../src/lib/where-we-play/share-map.ts';
 
 export async function onRequestGet({ env }: Context): Promise<Response> {
   const db = env.DB!;
@@ -30,6 +32,8 @@ export async function onRequestGet({ env }: Context): Promise<Response> {
         source: m.geocode_source,
         availability: parseAvailability(m.availability),
       })),
+    // For the shareable map: members counted per zip, placed at the zip's center. Nothing finer.
+    zipCounts: countByZip(members.map((m) => m.zip), zipCentroid),
     venuePoints: venues
       .filter((v) => v.lat !== null && v.lng !== null)
       .map((v) => ({ id: v.id, name: v.name, lat: v.lat, lng: v.lng, status: v.status, approved: v.approved === 1 })),
