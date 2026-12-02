@@ -19,7 +19,7 @@ export const STOPS: Stop[] = [
   { id: 'mars', eyebrow: 'Mars', title: 'Future Mars Ludarium Lounge', text: 'A day on Mars runs about 40 minutes longer than ours. That is time for one more round.', size: 0.17 },
   { id: 'jupiter', eyebrow: 'Jupiter', title: 'Future Jupiter Ludarium Lounge', text: 'A day on Jupiter lasts under 10 hours, so game night starts early.', size: 0.24 },
   { id: 'saturn', eyebrow: 'Saturn', title: 'Future Saturn Ludarium Lounge', text: 'Saturn is less dense than water, so the whole lounge practically floats.', size: 0.17 },
-  { id: 'uranus', eyebrow: 'Uranus', title: 'Future Uranus Ludarium Lounge', text: 'Uranus spins tipped on its side, so every table here leans a little. Roll carefully.', size: 0.18 },
+  { id: 'uranus', eyebrow: 'Uranus', title: 'Future Uranus Ludarium Lounge', text: 'Uranus spins tipped on its side, so every table here leans a little. And yes, we have heard every joke about the seating.', size: 0.18 },
   { id: 'neptune', eyebrow: 'Neptune', title: 'Future Neptune Ludarium Lounge', text: 'One year on Neptune lasts about 165 Earth years. Long enough to finish the campaign.', size: 0.18 },
   { id: 'venus', eyebrow: 'Venus', title: 'Future Venus Ludarium Lounge', text: 'A day on Venus is longer than its year. Game night has never gone later.', size: 0.18 },
   { id: 'mercury', eyebrow: 'Mercury', title: 'Future Mercury Ludarium Lounge', text: 'A year on Mercury lasts 88 Earth days, so birthday game night comes around four times as often.', size: 0.13 },
