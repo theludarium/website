@@ -69,9 +69,22 @@ const LEAFLET = {
         <label class="wwp-admin__toggle">
           <input type="checkbox" data-public-view /> Public view (members snapped to cross street or zip)
         </label>
+        <button type="button" class="wwp-btn" data-share-make>Make share image</button>
       </div>
       <div class="wwp-map" data-map></div>
       <p class="wwp-admin__legend" data-legend></p>
+      <div class="wwp-share" data-share hidden>
+        <h3>Share image</h3>
+        <p class="wwp-admin__legend">
+          One circle per zip code, sized by how many people shared from it. No addresses, cross streets, or venues.
+          Safe to post in the Discord.
+        </p>
+        <img class="wwp-share__img" data-share-img alt="Map of where members drive from, one circle per zip code" />
+        <div class="wwp-share__actions">
+          <a class="wwp-btn" data-share-download download="cube-commonwealth-where-we-play.png">Download PNG</a>
+          <button type="button" class="wwp-btn" data-share-copy>Copy image</button>
+        </div>
+      </div>
     </section>
 
     <section id="venues" class="wwp-admin__section" aria-labelledby="venues-title">
@@ -466,6 +479,25 @@ const LEAFLET = {
     }
   }
 
+  .wwp-share {
+    display: grid;
+    gap: var(--space-3);
+    margin-top: var(--space-5);
+  }
+  .wwp-share h3 {
+    margin: 0;
+  }
+  .wwp-share__img {
+    width: 100%;
+    height: auto;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-card);
+  }
+  .wwp-share__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+  }
   .wwp-admin__legend {
     margin: var(--space-3) 0 0;
     font-size: var(--text-sm);

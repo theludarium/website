@@ -1,6 +1,7 @@
 // The Where We Play admin page. Reads everything from /api/where-we-play/admin
 // and builds the sections in place. See src/pages/cube-commonwealth/where-we-play/admin.astro.
 import { fullName, SLOTS, VENUE_STATUSES } from '@/lib/where-we-play/shared';
+import { drawShareMap, type ZipCount } from '@/lib/where-we-play/share-map';
 
 declare global {
   interface Window {
@@ -14,6 +15,7 @@ interface Summary {
   center: { lat: number; lng: number } | null;
   memberPoints: { id: number; lat: number; lng: number; publicLat: number | null; publicLng: number | null; source: string }[];
   venuePoints: { id: number; name: string; lat: number; lng: number; status: string; approved: boolean }[];
+  zipCounts: ZipCount[];
 }
 
 interface RankedVenue {
@@ -361,6 +363,59 @@ if (root) {
   }
 
   publicView.addEventListener('change', renderMap);
+
+  // Share image: zip-level circles only, for posting in the Discord.
+  const shareBox = $('[data-share]');
+  const shareImg = $<HTMLImageElement>('[data-share-img]');
+  const shareDownload = $<HTMLAnchorElement>('[data-share-download]');
+  let shareBlob: Blob | null = null;
+
+  $('[data-share-make]').addEventListener('click', () =>
+    guard(async () => {
+      const zips = summary?.zipCounts ?? [];
+      if (!zips.length) {
+        say('No one has shared a zip code yet, so there is nothing to map.');
+        return;
+      }
+      say('Drawing the share image…');
+      const people = zips.reduce((sum, z) => sum + z.count, 0);
+      const css = getComputedStyle(document.documentElement);
+      const font = (selector: string, fallback: string) => {
+        const node = document.querySelector(selector);
+        return node ? getComputedStyle(node).fontFamily : fallback;
+      };
+      const color = (name: string, fallback: string) => css.getPropertyValue(name).trim() || fallback;
+      const canvas = await drawShareMap(zips, {
+        title: 'Where the Cube Commonwealth drives from',
+        subtitle: `${people} ${people === 1 ? 'player' : 'players'} across ${zips.length} zip ${zips.length === 1 ? 'code' : 'codes'}. One circle per zip; bigger means more players.`,
+        footer: 'Add yours: theludarium.com/cube-commonwealth/where-we-play',
+        // Always the light palette, so the image reads the same in any Discord theme.
+        colors: { ink: '#2B1E16', paper: '#F6EFE3', dot: color('--color-primary', '#2F5D50'), dotEdge: '#F6EFE3', label: '#F6EFE3' },
+        fonts: { heading: font('h1, h2', 'Georgia, serif'), body: getComputedStyle(document.body).fontFamily },
+      });
+      shareBlob = await new Promise<Blob | null>((resolve) => canvas.toBlob(resolve, 'image/png'));
+      if (!shareBlob) throw new Error('The image could not be made. Map tiles may have been blocked.');
+      if (shareImg.src.startsWith('blob:')) URL.revokeObjectURL(shareImg.src);
+      const url = URL.createObjectURL(shareBlob);
+      shareImg.src = url;
+      shareDownload.href = url;
+      shareBox.hidden = false;
+      shareBox.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      say('');
+    }),
+  );
+
+  $('[data-share-copy]').addEventListener('click', () =>
+    guard(async () => {
+      if (!shareBlob) return;
+      try {
+        await navigator.clipboard.write([new ClipboardItem({ 'image/png': shareBlob })]);
+        say('Image copied. Paste it into Discord.');
+      } catch {
+        say('This browser would not copy the image. Use Download PNG instead.', true);
+      }
+    }),
+  );
 
   // Venues
 

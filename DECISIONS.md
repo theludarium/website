@@ -645,3 +645,9 @@ Levi approved three new morning jobs. ChatGPT search leans on Bing's index and A
 - **Every game links to an introduction.** Existing Academy courses (first lesson) and how-to articles first; otherwise a new intro article, `how-to-play-<slug>`, written to `docs/game-atlas/INTRO-ARTICLES.md`. No affiliate links in those articles for now: ASINs cannot be checked without opening Amazon pages.
 
 - **2026-12-01: Amazon links in Atlas articles.** Twelve modern game articles now carry one Amazon link each, in "What you need", reusing ASINs already on the site so the morning link check covers them. New ASINs come only from WebSearch, never from opening Amazon pages.
+
+## 2026-12-02: Where We Play share image
+
+- Levi wanted to post the member map in the Cube Commonwealth Discord without giving anyone away. The admin's "Make share image" button draws a PNG with one circle per zip code, sized by how many people shared from it, placed at the zip's center.
+- The image never uses street addresses, cross streets, single member points, or venues. The summary endpoint sends only zip, count, and the zip's center for it.
+- Drawn in the browser on OpenStreetMap tiles (they allow image export), with the attribution OpenStreetMap requires. No new dependency.
