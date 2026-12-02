@@ -47,7 +47,7 @@ interface Payload {
   index: IndexEntry[];
 }
 
-import { STOPS, PLACES, SPACE_END, stopAt, nextStop, drawSpaceBackdrop, drawSpaceWorlds, type Layout } from './game-atlas-space';
+import { STOPS, PLACES, SPACE_END, stopAt, nextStop, loadWorlds, drawSpaceWorlds, type Layout } from './game-atlas-space';
 
 const DEG = Math.PI / 180;
 const ZMIN = 0.8; // the smallest Earth; below this the view is in space
@@ -131,6 +131,7 @@ function start(root: HTMLElement, data: Payload) {
       hover: s.getPropertyValue('--atlas-hover').trim() || '#e0a23b',
       sphere: s.getPropertyValue('--atlas-sphere').trim() || '#eee5d6',
       rim: s.getPropertyValue('--atlas-rim').trim() || '#ddd3c3',
+      dark: isDark(s.getPropertyValue('--atlas-sphere').trim() || '#eee5d6'),
     };
   }
   window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => {
@@ -184,7 +185,7 @@ function start(root: HTMLElement, data: Payload) {
     const [cx, cy] = centre();
     const t = spaceT();
     const layout: Layout = { width, height, cx, cy, wide: width > 700 };
-    drawSpaceBackdrop(ctx, t, layout);
+    if (zoom < 1) loadWorlds(draw); // fetch the other worlds once the view starts pulling back
 
     ctx.beginPath();
     ctx.arc(cx, cy, Math.max(R, 1.5), 0, Math.PI * 2);
@@ -194,7 +195,7 @@ function start(root: HTMLElement, data: Payload) {
     ctx.strokeStyle = colors.rim;
     ctx.stroke();
     if (ready && R > 4) drawDots(R, cx, cy);
-    drawSpaceWorlds(ctx, t, layout);
+    drawSpaceWorlds(ctx, t, layout, colors, performance.now());
     showStop(t, layout);
   }
 
@@ -644,6 +645,18 @@ function start(root: HTMLElement, data: Payload) {
       lon0 = c.focus[0] - 60;
     }
   }
+}
+
+// Whether a CSS color is dark, read by painting it on a one-pixel canvas.
+function isDark(color: string) {
+  const c = document.createElement('canvas');
+  c.width = c.height = 1;
+  const x = c.getContext('2d');
+  if (!x) return false;
+  x.fillStyle = color;
+  x.fillRect(0, 0, 1, 1);
+  const [r, g, b] = x.getImageData(0, 0, 1, 1).data;
+  return 0.299 * r + 0.587 * g + 0.114 * b < 128;
 }
 
 function clamp(v: number, lo: number, hi: number) {

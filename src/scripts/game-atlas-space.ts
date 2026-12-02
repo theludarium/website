@@ -1,9 +1,14 @@
 // The Game Atlas: what lies past the globe.
 //
-// Zooming out past the smallest Earth keeps going into space. Each stop is a
-// world that drifts in from the edge, holds while its card shows, then shrinks
-// toward the vanishing point as the next one arrives. `t` is how far past the
-// globe's normal minimum zoom the viewer has gone, in log-zoom units.
+// Zooming out past the smallest Earth keeps going. Each stop is a world that
+// drifts in from the edge, holds while its card shows, then shrinks toward the
+// vanishing point as the next one arrives. `t` is how far past the globe's
+// normal minimum zoom the viewer has gone, in log-zoom units.
+//
+// The worlds are drawn the way the Earth is: a plain sphere with a stipple of
+// dots. Each dot carries one of four tones from /world/planets.bin, which
+// scripts/game-atlas-planets.mjs samples from public-domain NASA maps, so the
+// Moon shows its seas, Mars its dark plains, Jupiter its belts and Red Spot.
 
 export interface Stop {
   id: string;
@@ -15,20 +20,20 @@ export interface Stop {
 }
 
 export const STOPS: Stop[] = [
-  { id: 'moon', eyebrow: 'The Moon', title: 'Future Lunar Ludarium Lounge', text: "Gravity here is about a sixth of Earth's, so every dice roll takes its time landing.", size: 0.15 },
-  { id: 'mars', eyebrow: 'Mars', title: 'Future Mars Ludarium Lounge', text: 'A day on Mars runs about 40 minutes longer than ours. That is time for one more round.', size: 0.17 },
-  { id: 'jupiter', eyebrow: 'Jupiter', title: 'Future Jupiter Ludarium Lounge', text: 'A day on Jupiter lasts under 10 hours, so game night starts early.', size: 0.24 },
-  { id: 'saturn', eyebrow: 'Saturn', title: 'Future Saturn Ludarium Lounge', text: 'Saturn is less dense than water, so the whole lounge practically floats.', size: 0.17 },
-  { id: 'uranus', eyebrow: 'Uranus', title: 'Future Uranus Ludarium Lounge', text: 'Uranus spins tipped on its side, so every table here leans a little. And yes, we have heard every joke about the seating.', size: 0.18 },
-  { id: 'neptune', eyebrow: 'Neptune', title: 'Future Neptune Ludarium Lounge', text: 'One year on Neptune lasts about 165 Earth years. Long enough to finish the campaign.', size: 0.18 },
-  { id: 'venus', eyebrow: 'Venus', title: 'Future Venus Ludarium Lounge', text: 'A day on Venus is longer than its year. Game night has never gone later.', size: 0.18 },
-  { id: 'mercury', eyebrow: 'Mercury', title: 'Future Mercury Ludarium Lounge', text: 'A year on Mercury lasts 88 Earth days, so birthday game night comes around four times as often.', size: 0.13 },
+  { id: 'moon', eyebrow: 'The Moon', title: 'Future Lunar Ludarium Lounge', text: "Gravity here is about a sixth of Earth's, so every dice roll takes its time landing.", size: 0.17 },
+  { id: 'mars', eyebrow: 'Mars', title: 'Future Mars Ludarium Lounge', text: 'A day on Mars runs about 40 minutes longer than ours. That is time for one more round.', size: 0.19 },
+  { id: 'jupiter', eyebrow: 'Jupiter', title: 'Future Jupiter Ludarium Lounge', text: 'A day on Jupiter lasts under 10 hours, so game night starts early.', size: 0.27 },
+  { id: 'saturn', eyebrow: 'Saturn', title: 'Future Saturn Ludarium Lounge', text: 'Saturn is less dense than water, so the whole lounge practically floats.', size: 0.2 },
+  { id: 'uranus', eyebrow: 'Uranus', title: 'Future Uranus Ludarium Lounge', text: 'Uranus spins tipped on its side, so every table here leans a little. And yes, we have heard every joke about the seating.', size: 0.2 },
+  { id: 'neptune', eyebrow: 'Neptune', title: 'Future Neptune Ludarium Lounge', text: 'One year on Neptune lasts about 165 Earth years. Long enough to finish the campaign.', size: 0.2 },
+  { id: 'venus', eyebrow: 'Venus', title: 'Future Venus Ludarium Lounge', text: 'A day on Venus is longer than its year. Game night has never gone later.', size: 0.2 },
+  { id: 'mercury', eyebrow: 'Mercury', title: 'Future Mercury Ludarium Lounge', text: 'A year on Mercury lasts 88 Earth days, so birthday game night comes around four times as often.', size: 0.15 },
   {
     id: 'sun',
     eyebrow: 'End of the line',
     title: 'The first Ludarium Lounge is coming to Indianapolis',
     text: 'That is every planet. For now, the real table is back on Earth.',
-    size: 0.3,
+    size: 0.27,
     cta: { href: '/lounges/indianapolis/', label: 'Join the Indianapolis waitlist' },
   },
 ];
@@ -52,19 +57,9 @@ export function stopAt(t: number): number {
   return Math.abs(t / SEG - (k + 1)) < 0.34 ? k : -1;
 }
 
-const smooth = (x: number) => x * x * (3 - 2 * x);
-const clamp01 = (x: number) => Math.max(0, Math.min(1, x));
 
-// A fixed star field, spread in log radius so it can stream inward forever.
-const STARS = Array.from({ length: 220 }, (_, i) => {
-  const r = fract(Math.sin(i * 12.9898) * 43758.5453);
-  const a = fract(Math.sin(i * 78.233) * 12345.6789) * Math.PI * 2;
-  const s = fract(Math.sin(i * 39.425) * 24634.6345);
-  return { u: r, a, size: 0.5 + s * 1.3, tw: s };
-});
-function fract(x: number) {
-  return x - Math.floor(x);
-}
+const smooth = (x: number) => x * x * (3 - 2 * x);
+const DEG = Math.PI / 180;
 
 export interface Layout {
   width: number;
@@ -74,6 +69,13 @@ export interface Layout {
   wide: boolean; // card beside the world rather than under it
 }
 
+// The page's own sphere colors, so the worlds sit on the same background as the Earth.
+export interface Theme {
+  sphere: string;
+  rim: string;
+  dark: boolean;
+}
+
 // Where stop k rests on screen.
 export function restFor(k: number, L: Layout): { x: number; y: number } {
   if (!L.wide) return { x: L.width / 2, y: L.height * 0.4 };
@@ -81,34 +83,146 @@ export function restFor(k: number, L: Layout): { x: number; y: number } {
   return { x: L.width * (left ? 0.3 : 0.7), y: L.height * 0.48 };
 }
 
-// Background and every world in view. Call before drawing Earth's dots.
-export function drawSpaceBackdrop(ctx: CanvasRenderingContext2D, t: number, L: Layout) {
-  const a = smooth(clamp01(t / 0.55));
-  if (a <= 0) return;
-  ctx.save();
-  ctx.globalAlpha = a;
-  ctx.fillStyle = '#100c09';
-  roundRect(ctx, 0, 0, L.width, L.height, 24);
-  ctx.fill();
-  ctx.clip();
-  // Stars stream toward the vanishing point as the view pulls back.
-  const maxR = Math.hypot(L.width, L.height) * 0.62;
-  for (const s of STARS) {
-    const p = fract(s.u - t * 0.28);
-    const r = maxR * Math.exp(-3.2 * (1 - p));
-    const x = L.cx + Math.cos(s.a) * r;
-    const y = L.cy + Math.sin(s.a) * r * 0.8;
-    if (x < 0 || x > L.width || y < 0 || y > L.height) continue;
-    ctx.globalAlpha = a * clamp01(p * 3) * (0.45 + s.tw * 0.55);
-    ctx.fillStyle = '#f6efe3';
-    ctx.beginPath();
-    ctx.arc(x, y, s.size * (0.6 + p * 0.6), 0, Math.PI * 2);
-    ctx.fill();
+// ---- The dot grid, shared by every world. Keep ROWS and NLON in step with the build script.
+
+const ROWS = 144;
+const NLON = 288;
+let dots = 0;
+let sinLat = new Float32Array(0);
+let cosLat = new Float32Array(0);
+let sinLon = new Float32Array(0);
+let cosLon = new Float32Array(0);
+let tones: Uint8Array[] | null = null; // per world, per dot: 0 none .. 3 darkest
+let loading = false;
+
+function buildGrid() {
+  const lat: number[] = [];
+  const lon: number[] = [];
+  for (let i = 0; i < ROWS; i++) {
+    const a = 90 - (i + 0.5) * (180 / ROWS);
+    const count = Math.max(1, Math.round(NLON * Math.cos(a * DEG)));
+    for (let j = 0; j < count; j++) {
+      lat.push(a * DEG);
+      lon.push((-180 + ((j + 0.5) * 360) / count) * DEG);
+    }
   }
-  ctx.restore();
+  dots = lat.length;
+  sinLat = Float32Array.from(lat, Math.sin);
+  cosLat = Float32Array.from(lat, Math.cos);
+  sinLon = Float32Array.from(lon, Math.sin);
+  cosLon = Float32Array.from(lon, Math.cos);
 }
 
-export function drawSpaceWorlds(ctx: CanvasRenderingContext2D, t: number, L: Layout) {
+// Fetch the tones once, the first time the view heads for space.
+export function loadWorlds(done: () => void) {
+  if (tones || loading) return;
+  loading = true;
+  fetch('/world/planets.bin')
+    .then((r) => {
+      if (!r.ok) throw new Error(String(r.status));
+      return r.arrayBuffer();
+    })
+    .then((buf) => {
+      buildGrid();
+      if (new DataView(buf).getUint32(0, true) !== dots) throw new Error('grid mismatch');
+      const per = Math.ceil(dots / 4);
+      const bytes = new Uint8Array(buf, 4);
+      tones = STOPS.map((_, w) => {
+        const out = new Uint8Array(dots);
+        for (let k = 0; k < dots; k++) out[k] = (bytes[w * per + (k >> 2)] >> ((k & 3) * 2)) & 3;
+        return out;
+      });
+      done();
+    })
+    .catch(() => {
+      loading = false; // the worlds stay plain spheres; a later zoom tries again
+    });
+}
+
+// ---- How each world is seen: three dot shades (light to dark), the tilt of its
+// axis toward the viewer, the roll of that axis on screen, and any rings.
+
+interface RingBand {
+  from: number; // in planet radii
+  to: number;
+  keep: number; // share of dots kept, 0..1
+  shade: number;
+}
+interface View {
+  shades: [string, string, string];
+  tilt: number; // degrees
+  roll: number; // radians
+  lon: number; // starting longitude, degrees
+  rings?: RingBand[];
+}
+
+const VIEW: Record<string, View> = {
+  moon: { shades: ['#b3aca0', '#8a8378', '#5e584f'], tilt: 4, roll: 0, lon: 10 },
+  mars: { shades: ['#d59a72', '#b5653d', '#853d22'], tilt: 12, roll: 0.25, lon: -60 },
+  jupiter: { shades: ['#d3b58c', '#b0835a', '#845636'], tilt: 3, roll: 0.05, lon: -90 },
+  saturn: {
+    shades: ['#d6c08f', '#b89b63', '#8f7243'],
+    tilt: 17,
+    roll: -0.22,
+    lon: 0,
+    // C ring, B ring, the Cassini Division left empty, then the A ring with the Encke Gap.
+    rings: [
+      { from: 1.24, to: 1.52, keep: 0.3, shade: 0 },
+      { from: 1.53, to: 1.95, keep: 0.95, shade: 1 },
+      { from: 2.03, to: 2.2, keep: 0.75, shade: 1 },
+      { from: 2.23, to: 2.27, keep: 0.75, shade: 1 },
+    ],
+  },
+  uranus: {
+    shades: ['#9fcfd3', '#72b3bb', '#4f949e'],
+    tilt: 24,
+    roll: 1.28, // it rolls around the Sun on its side
+    lon: 0,
+    rings: [
+      { from: 1.62, to: 1.66, keep: 0.45, shade: 0 },
+      { from: 1.97, to: 2.01, keep: 0.9, shade: 1 },
+    ],
+  },
+  neptune: { shades: ['#8aa5db', '#5878c2', '#334d96'], tilt: -18, roll: 0.3, lon: 30 },
+  venus: { shades: ['#dcbd84', '#c0954f', '#946c30'], tilt: 2, roll: 0, lon: 40 },
+  mercury: { shades: ['#b5a99b', '#897d70', '#5d5248'], tilt: 0, roll: 0, lon: 0 },
+  sun: { shades: ['#f0c672', '#e0a23b', '#c07f1c'], tilt: 6, roll: 0.12, lon: 0 },
+};
+
+// Ring dots in the ring plane: x across, s toward the viewer, in planet radii.
+const ringCache = new Map<string, { x: Float32Array; s: Float32Array; shade: Uint8Array }>();
+function ringDots(id: string, bands: RingBand[]) {
+  let hit = ringCache.get(id);
+  if (hit) return hit;
+  const xs: number[] = [];
+  const ss: number[] = [];
+  const sh: number[] = [];
+  const step = 0.032;
+  let n = 0;
+  for (const b of bands) {
+    for (let r = b.from; r <= b.to + 1e-6; r += step) {
+      const count = Math.round((2 * Math.PI * r) / (step * 1.08));
+      const offset = ((n * 0.37) % 1) * ((2 * Math.PI) / count);
+      for (let j = 0; j < count; j++, n++) {
+        const f = Math.sin(n * 12.9898) * 43758.5453;
+        if (f - Math.floor(f) > b.keep) continue;
+        const a = offset + (j / count) * 2 * Math.PI;
+        xs.push(r * Math.cos(a));
+        ss.push(r * Math.sin(a));
+        sh.push(b.shade);
+      }
+    }
+  }
+  hit = { x: Float32Array.from(xs), s: Float32Array.from(ss), shade: Uint8Array.from(sh) };
+  ringCache.set(id, hit);
+  return hit;
+}
+
+const BANDS = [0.12, 0.45, 1.01];
+const ALPHAS = [0.35, 0.65, 1];
+const SPIN = 4; // degrees per second
+
+export function drawSpaceWorlds(ctx: CanvasRenderingContext2D, t: number, L: Layout, theme: Theme, now: number) {
   if (t <= 0) return;
   const short = Math.min(L.width, L.height);
   for (let k = 0; k < STOPS.length; k++) {
@@ -143,212 +257,118 @@ export function drawSpaceWorlds(ctx: CanvasRenderingContext2D, t: number, L: Lay
       R = R0 * (1 - 0.88 * e);
       alpha = 1 - e;
     }
-    ctx.save();
-    ctx.globalAlpha = alpha;
-    PAINT[STOPS[k].id](ctx, x, y, R);
-    ctx.restore();
+    const reach = R * (VIEW[STOPS[k].id].rings ? 2.4 : 1.1);
+    if (x + reach < 0 || x - reach > L.width || y + reach < 0 || y - reach > L.height) continue;
+    drawWorld(ctx, k, x, y, R, alpha, theme, now);
   }
 }
 
-// ---- The worlds, painted in a few strokes each. Light comes from the upper left.
+function drawWorld(ctx: CanvasRenderingContext2D, k: number, x: number, y: number, R: number, alpha: number, theme: Theme, now: number) {
+  const id = STOPS[k].id;
+  const v = VIEW[id];
+  // Dot size follows the dot spacing, as on the Earth.
+  const size = Math.max(1.2, Math.min(9, R * 0.0153));
+  const sinB = Math.sin(v.tilt * DEG);
+  const ring = v.rings && R > 12 ? ringDots(id, v.rings) : null;
 
-type Painter = (ctx: CanvasRenderingContext2D, x: number, y: number, R: number) => void;
-
-function ball(ctx: CanvasRenderingContext2D, x: number, y: number, R: number, light: string, dark: string) {
-  const g = ctx.createRadialGradient(x - R * 0.4, y - R * 0.45, R * 0.1, x, y, R * 1.05);
-  g.addColorStop(0, light);
-  g.addColorStop(1, dark);
-  ctx.beginPath();
-  ctx.arc(x, y, R, 0, Math.PI * 2);
-  ctx.fillStyle = g;
-  ctx.fill();
-}
-
-function shade(ctx: CanvasRenderingContext2D, x: number, y: number, R: number) {
-  // A soft terminator on the lower right, so every world reads as a sphere.
-  const g = ctx.createRadialGradient(x - R * 0.5, y - R * 0.5, R * 0.6, x - R * 0.2, y - R * 0.2, R * 1.6);
-  g.addColorStop(0, 'rgba(0,0,0,0)');
-  g.addColorStop(1, 'rgba(0,0,0,0.55)');
-  ctx.beginPath();
-  ctx.arc(x, y, R, 0, Math.PI * 2);
-  ctx.fillStyle = g;
-  ctx.fill();
-}
-
-function clipBall(ctx: CanvasRenderingContext2D, x: number, y: number, R: number, body: () => void) {
   ctx.save();
+  ctx.translate(x, y);
+  ctx.rotate(v.roll);
+
+  if (id === 'sun') {
+    // Lamplight, spilling a little past the edge.
+    const glow = ctx.createRadialGradient(0, 0, R * 0.95, 0, 0, R * 1.5);
+    glow.addColorStop(0, 'rgba(224,162,59,0.3)');
+    glow.addColorStop(1, 'rgba(224,162,59,0)');
+    ctx.globalAlpha = alpha;
+    ctx.fillStyle = glow;
+    ctx.beginPath();
+    ctx.arc(0, 0, R * 1.5, 0, Math.PI * 2);
+    ctx.fill();
+  }
+
+  if (ring) drawRing(ctx, ring, R, sinB, size, v.shades, alpha, false);
+
+  ctx.globalAlpha = alpha;
   ctx.beginPath();
-  ctx.arc(x, y, R, 0, Math.PI * 2);
-  ctx.clip();
-  body();
+  ctx.arc(0, 0, R, 0, Math.PI * 2);
+  ctx.fillStyle = theme.sphere;
+  ctx.fill();
+  ctx.lineWidth = 1;
+  ctx.strokeStyle = theme.rim;
+  ctx.stroke();
+
+  if (tones && R > 6) {
+    const tone = tones[k];
+    const lon0 = (v.lon + (now / 1000) * SPIN) * DEG;
+    const sl0 = sinB;
+    const cl0 = Math.cos(v.tilt * DEG);
+    const sL = Math.sin(lon0);
+    const cL = Math.cos(lon0);
+    const half = size / 2;
+    const round = size > 3;
+    // Paths: [shade][band]. On a light sphere the dark ground gets the dots;
+    // on a dark sphere the bright ground does.
+    const paths: Path2D[][] = [0, 1, 2].map(() => BANDS.map(() => new Path2D()));
+    for (let i = 0; i < dots; i++) {
+      const tn = tone[i];
+      const shade = theme.dark ? (tn === 3 ? -1 : tn) : tn - 1;
+      if (shade < 0) continue;
+      const cd = cosLon[i] * cL + sinLon[i] * sL;
+      const sd = sinLon[i] * cL - cosLon[i] * sL;
+      const facing = sl0 * sinLat[i] + cl0 * cosLat[i] * cd;
+      if (facing <= 0) continue;
+      const px = R * cosLat[i] * sd;
+      const py = -R * (cl0 * sinLat[i] - sl0 * cosLat[i] * cd);
+      const band = facing < BANDS[0] ? 0 : facing < BANDS[1] ? 1 : 2;
+      if (round) {
+        paths[shade][band].moveTo(px + half, py);
+        paths[shade][band].arc(px, py, half, 0, Math.PI * 2);
+      } else paths[shade][band].rect(px - half, py - half, size, size);
+    }
+    for (let s = 0; s < 3; s++) {
+      ctx.fillStyle = v.shades[s];
+      for (let b = 0; b < BANDS.length; b++) {
+        ctx.globalAlpha = alpha * ALPHAS[b];
+        ctx.fill(paths[s][b]);
+      }
+    }
+  }
+
+  if (ring) drawRing(ctx, ring, R, sinB, size, v.shades, alpha, true);
   ctx.restore();
 }
 
-function craters(ctx: CanvasRenderingContext2D, x: number, y: number, R: number, color: string, spots: number[][]) {
-  ctx.fillStyle = color;
-  for (const [ox, oy, r] of spots) {
-    ctx.beginPath();
-    ctx.arc(x + ox * R, y + oy * R, r * R, 0, Math.PI * 2);
-    ctx.fill();
+// Half of a ring: the far half goes down before the planet (and hides behind it),
+// the near half after.
+function drawRing(
+  ctx: CanvasRenderingContext2D,
+  ring: { x: Float32Array; s: Float32Array; shade: Uint8Array },
+  R: number,
+  sinB: number,
+  size: number,
+  shades: [string, string, string],
+  alpha: number,
+  front: boolean,
+) {
+  const paths = [new Path2D(), new Path2D(), new Path2D()];
+  const half = size / 2;
+  const round = size > 3;
+  for (let i = 0; i < ring.x.length; i++) {
+    const s = ring.s[i];
+    if (s > 0 !== front) continue;
+    const px = R * ring.x[i];
+    const py = R * s * sinB;
+    if (!front && px * px + py * py < R * R) continue;
+    const p = paths[ring.shade[i]];
+    if (round) {
+      p.moveTo(px + half, py);
+      p.arc(px, py, half, 0, Math.PI * 2);
+    } else p.rect(px - half, py - half, size, size);
   }
-}
-
-function bands(ctx: CanvasRenderingContext2D, x: number, y: number, R: number, rows: [number, number, string][]) {
-  for (const [top, h, color] of rows) {
-    ctx.fillStyle = color;
-    ctx.fillRect(x - R, y + top * R, R * 2, h * R);
+  ctx.globalAlpha = alpha * 0.9;
+  for (let s = 0; s < 3; s++) {
+    ctx.fillStyle = shades[s];
+    ctx.fill(paths[s]);
   }
-}
-
-const PAINT: Record<string, Painter> = {
-  moon(ctx, x, y, R) {
-    ball(ctx, x, y, R, '#e9e6df', '#8d8a84');
-    clipBall(ctx, x, y, R, () =>
-      craters(ctx, x, y, R, 'rgba(90,86,80,0.35)', [
-        [-0.35, -0.2, 0.22],
-        [0.25, -0.45, 0.12],
-        [0.15, 0.25, 0.28],
-        [-0.45, 0.45, 0.1],
-        [0.55, 0.05, 0.09],
-      ]),
-    );
-    shade(ctx, x, y, R);
-  },
-  mars(ctx, x, y, R) {
-    ball(ctx, x, y, R, '#e08a5a', '#8a3a1e');
-    clipBall(ctx, x, y, R, () => {
-      craters(ctx, x, y, R, 'rgba(100,40,20,0.35)', [
-        [-0.2, 0.05, 0.35],
-        [0.45, -0.25, 0.2],
-        [0.1, 0.55, 0.18],
-      ]);
-      ctx.fillStyle = 'rgba(250,245,240,0.85)';
-      ctx.beginPath();
-      ctx.ellipse(x - R * 0.1, y - R * 0.93, R * 0.42, R * 0.16, 0, 0, Math.PI * 2);
-      ctx.fill();
-    });
-    shade(ctx, x, y, R);
-  },
-  jupiter(ctx, x, y, R) {
-    ball(ctx, x, y, R, '#f1dcc0', '#b08a63');
-    clipBall(ctx, x, y, R, () => {
-      bands(ctx, x, y, R, [
-        [-0.75, 0.14, 'rgba(160,110,70,0.45)'],
-        [-0.42, 0.18, 'rgba(190,130,85,0.5)'],
-        [-0.05, 0.1, 'rgba(240,225,200,0.5)'],
-        [0.12, 0.2, 'rgba(170,115,75,0.5)'],
-        [0.5, 0.12, 'rgba(150,105,70,0.4)'],
-      ]);
-      ctx.fillStyle = 'rgba(190,85,55,0.85)';
-      ctx.beginPath();
-      ctx.ellipse(x + R * 0.3, y + R * 0.24, R * 0.2, R * 0.11, 0, 0, Math.PI * 2);
-      ctx.fill();
-    });
-    shade(ctx, x, y, R);
-  },
-  saturn(ctx, x, y, R) {
-    const tilt = -0.32;
-    const ring = (from: number, to: number) => {
-      for (const [r, w, c] of [
-        [2.15, 0.22, 'rgba(225,205,165,0.55)'],
-        [1.75, 0.3, 'rgba(240,220,180,0.75)'],
-        [1.42, 0.12, 'rgba(200,180,140,0.45)'],
-      ] as [number, number, string][]) {
-        ctx.beginPath();
-        ctx.ellipse(x, y, R * r, R * r * 0.32, tilt, from, to);
-        ctx.lineWidth = R * w;
-        ctx.strokeStyle = c;
-        ctx.stroke();
-      }
-    };
-    ring(Math.PI, Math.PI * 2); // back half, behind the planet
-    ball(ctx, x, y, R, '#f3e2b8', '#b49766');
-    clipBall(ctx, x, y, R, () =>
-      bands(ctx, x, y, R, [
-        [-0.55, 0.16, 'rgba(180,150,100,0.35)'],
-        [-0.1, 0.14, 'rgba(200,170,120,0.35)'],
-        [0.35, 0.18, 'rgba(170,140,95,0.35)'],
-      ]),
-    );
-    shade(ctx, x, y, R);
-    ring(0, Math.PI); // front half, over the planet
-  },
-  uranus(ctx, x, y, R) {
-    // Its faint rings stand almost upright, because the planet rolls on its side.
-    const ring = (from: number, to: number) => {
-      ctx.beginPath();
-      ctx.ellipse(x, y, R * 0.28, R * 1.6, 0.25, from, to);
-      ctx.lineWidth = R * 0.05;
-      ctx.strokeStyle = 'rgba(200,235,240,0.45)';
-      ctx.stroke();
-    };
-    ring(Math.PI / 2, Math.PI * 1.5); // far side
-    ball(ctx, x, y, R, '#d4f1f2', '#6fb3bd');
-    shade(ctx, x, y, R);
-    ring(-Math.PI / 2, Math.PI / 2); // near side
-  },
-  neptune(ctx, x, y, R) {
-    ball(ctx, x, y, R, '#7fa6f0', '#22397f');
-    clipBall(ctx, x, y, R, () => {
-      bands(ctx, x, y, R, [
-        [-0.3, 0.08, 'rgba(200,220,255,0.18)'],
-        [0.35, 0.06, 'rgba(200,220,255,0.15)'],
-      ]);
-      ctx.fillStyle = 'rgba(15,30,80,0.6)';
-      ctx.beginPath();
-      ctx.ellipse(x - R * 0.2, y + R * 0.1, R * 0.18, R * 0.1, 0, 0, Math.PI * 2);
-      ctx.fill();
-    });
-    shade(ctx, x, y, R);
-  },
-  venus(ctx, x, y, R) {
-    ball(ctx, x, y, R, '#fbf0cf', '#c9a865');
-    clipBall(ctx, x, y, R, () =>
-      bands(ctx, x, y, R, [
-        [-0.5, 0.2, 'rgba(255,250,235,0.35)'],
-        [0.05, 0.25, 'rgba(210,180,120,0.3)'],
-      ]),
-    );
-    shade(ctx, x, y, R);
-  },
-  mercury(ctx, x, y, R) {
-    ball(ctx, x, y, R, '#cfc6bb', '#6f655b');
-    clipBall(ctx, x, y, R, () =>
-      craters(ctx, x, y, R, 'rgba(70,62,55,0.35)', [
-        [-0.3, -0.3, 0.16],
-        [0.3, -0.1, 0.2],
-        [-0.1, 0.4, 0.14],
-        [0.5, 0.45, 0.08],
-        [-0.55, 0.15, 0.09],
-      ]),
-    );
-    shade(ctx, x, y, R);
-  },
-  sun(ctx, x, y, R) {
-    const glow = ctx.createRadialGradient(x, y, R * 0.6, x, y, R * 2.2);
-    glow.addColorStop(0, 'rgba(224,162,59,0.55)');
-    glow.addColorStop(1, 'rgba(224,162,59,0)');
-    ctx.fillStyle = glow;
-    ctx.beginPath();
-    ctx.arc(x, y, R * 2.2, 0, Math.PI * 2);
-    ctx.fill();
-    const g = ctx.createRadialGradient(x - R * 0.2, y - R * 0.2, R * 0.1, x, y, R);
-    g.addColorStop(0, '#fff6d8');
-    g.addColorStop(0.6, '#f5c25a');
-    g.addColorStop(1, '#e0a23b');
-    ctx.beginPath();
-    ctx.arc(x, y, R, 0, Math.PI * 2);
-    ctx.fillStyle = g;
-    ctx.fill();
-  },
-};
-
-function roundRect(ctx: CanvasRenderingContext2D, x: number, y: number, w: number, h: number, r: number) {
-  ctx.beginPath();
-  ctx.moveTo(x + r, y);
-  ctx.arcTo(x + w, y, x + w, y + h, r);
-  ctx.arcTo(x + w, y + h, x, y + h, r);
-  ctx.arcTo(x, y + h, x, y, r);
-  ctx.arcTo(x, y, x + w, y, r);
-  ctx.closePath();
 }
