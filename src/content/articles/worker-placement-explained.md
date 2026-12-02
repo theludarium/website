@@ -10,7 +10,7 @@ Worker placement board games give each player a handful of pieces, a shared boar
 
 **The quick answer:** In worker placement, each player has a few workers and sends them to shared action spaces on the board. A taken space is blocked for everyone else this round. Lords of Waterdeep is the best game to start with.
 
-Rather than survey a dozen titles, this article walks through one game in detail. [Lords of Waterdeep](https://www.amazon.com/dp/0786959916?tag=cubecommonw0a-20) is the best teaching example because it is clean, popular, and does nothing fancy. Once you can see the machinery there, you will recognize it in [Agricola](https://www.amazon.com/dp/B07JZFN8WS?tag=cubecommonw0a-20), [Viticulture](https://www.amazon.com/dp/B018GRSLK4?tag=cubecommonw0a-20), [Everdell](https://www.amazon.com/dp/B09ZWQTTNR?tag=cubecommonw0a-20), and most of the euro-game shelf.
+Rather than survey a dozen titles, this article walks through one game in detail. [Lords of Waterdeep](https://www.amazon.com/dp/0786959916?tag=cubecommonw0a-20) is the best teaching example because it is clean, popular, and does nothing fancy. Once you can see the machinery there, you will recognize it in [Agricola](https://www.amazon.com/dp/B07JZFN8WS?tag=cubecommonw0a-20), Viticulture, [Everdell](https://www.amazon.com/dp/B09ZWQTTNR?tag=cubecommonw0a-20), and most of the euro-game shelf.
 
 ## What is worker placement, in plain terms?
 

@@ -24,7 +24,7 @@ Here is the short list, each with the game that teaches it best. The rest of the
 | Losing and recovering | Grades punish failure | Any short game, played often | 5+ |
 | Planning under uncertainty | Assignments have fixed inputs | [Ticket to Ride](https://www.amazon.com/dp/0975277324?tag=cubecommonw0a-20), [Wingspan](https://www.amazon.com/dp/B07YQ641NQ?tag=cubecommonw0a-20), [Pandemic](https://www.amazon.com/dp/B00A2HD40E?tag=cubecommonw0a-20) | 8+ |
 | Resource trade-offs | Rarely made concrete | [Splendor](https://www.amazon.com/dp/B00IZEUFIA?tag=cubecommonw0a-20), [Century: Spice Road](https://www.amazon.com/dp/B071DXCT5L?tag=cubecommonw0a-20), Catan | 8+ |
-| Spatial reasoning | Limited to geometry units | [Blokus](https://www.amazon.com/dp/B07PYDK18P?tag=cubecommonw0a-20), [Patchwork](https://www.amazon.com/dp/B0FPXTLZ21?tag=cubecommonw0a-20), [Carcassonne](https://www.amazon.com/dp/B00NX627HW?tag=cubecommonw0a-20) | 6+ |
+| Spatial reasoning | Limited to geometry units | [Blokus](https://www.amazon.com/dp/B079TCL3J4?tag=cubecommonw0a-20), [Patchwork](https://www.amazon.com/dp/B0FPXTLZ21?tag=cubecommonw0a-20), [Carcassonne](https://www.amazon.com/dp/B00NX627HW?tag=cubecommonw0a-20) | 6+ |
 | Explaining your thinking | Mostly in writing, alone | Any cooperative game, [Hanabi](https://www.amazon.com/dp/B01MXTGT21?tag=cubecommonw0a-20), The Crew | 8+ |
 | Rules as a shared agreement | Rules are imposed, not negotiated | Any game with a rules dispute | 6+ |
 

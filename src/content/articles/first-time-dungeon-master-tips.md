@@ -28,7 +28,7 @@ Notice what is not on the list. Winning. The DM does not play against the player
 
 Less than you fear. For a first session with new players, here is the full list.
 
-- **A published beginner adventure.** Do not write your own. Many [starter sets](https://www.amazon.com/dp/B0FDJFR245?tag=cubecommonw0a-20) include an adventure designed for exactly this situation, and we explain the format in [the one-shot article](/articles/dnd-one-shot-for-beginners/). Read it twice. Make a one-page outline of the scenes in order.
+- **A published beginner adventure.** Do not write your own. Many [starter sets](https://www.amazon.com/dp/B0DN4ZRCH8?tag=cubecommonw0a-20) include an adventure designed for exactly this situation, and we explain the format in [the one-shot article](/articles/dnd-one-shot-for-beginners/). Read it twice. Make a one-page outline of the scenes in order.
 - **Pre-made characters.** One per player plus one spare. Hand them out at the table. Do not let anyone build from scratch on night one.
 - **The three rules you will use most.** How to make a basic check (roll the twenty-sided die, add the bonus, beat a target number). How a turn works in combat. How damage and hit points work. Everything else you can look up when it comes up, and you should say so out loud.
 - **A list of ten names.** For the characters you did not plan. Players will always talk to the one guard you did not name.
