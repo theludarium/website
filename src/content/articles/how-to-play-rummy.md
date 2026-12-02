@@ -105,7 +105,7 @@ Canasta, played with two decks and in partnerships, and Rummikub, played with nu
 
 ## Where the world plays it
 
-Rummy travels under many names, and The Game Atlas ranks it among the top games of [Germany](/world/germany/), where it goes by Rommé, the [United Kingdom](/world/united-kingdom/), [India](/world/india/), and the [United States](/world/united-states/). Each country page shows how rummy fits in with the other games people play there. The Atlas also ranks it in [Algeria](/world/algeria/), [Bolivia](/world/bolivia/), [Czechia](/world/czechia/), [Hungary](/world/hungary/), [Iraq](/world/iraq/), [Morocco](/world/morocco/), and [Peru](/world/peru/). Explore every country on [The Game Atlas](/world/).
+Rummy travels under many names, and The Game Atlas ranks it among the top games of [Germany](/world/germany/), where it goes by Rommé, the [United Kingdom](/world/united-kingdom/), [India](/world/india/), and the [United States](/world/united-states/). Each country page shows how rummy fits in with the other games people play there. The Atlas also ranks it in [Algeria](/world/algeria/), [Austria](/world/austria/), [Bolivia](/world/bolivia/), [Czechia](/world/czechia/), [Hungary](/world/hungary/), [Iraq](/world/iraq/), [Morocco](/world/morocco/), and [Peru](/world/peru/). Explore every country on [The Game Atlas](/world/).
 
 Card games like this one are made for a shared table. The Ludarium is building toward a [membership game lounge in Indianapolis](/lounges/indianapolis/), a home for every kind of game group. Looking for more to play with a deck of cards? See our picks of the [best two-player card games](/articles/best-two-player-card-games/).
 

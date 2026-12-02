@@ -1,0 +1,305 @@
+{
+  "iso2": "PY",
+  "country": "Paraguay",
+  "researchedOn": "2026-12-02",
+  "summary": "Paraguay plays with the 40 card Spanish deck, and truco, in its own Paraguayan form played by teams of three, is the national card game, with a nonprofit circuit, Todo Truco Paraguay, running ranked tournaments across the country. Chess is growing fast through the federation and school play, and families still bring out escoba de quince and chinchón. On the modern side the table belongs to UNO, which Paraguayans also play as Peteĩ, a Guarani named edition, to El Banquero, the local property trading game, and to the Tembleque block tower, with Catan leading a small hobby scene in Asunción.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Truco (Paraguayan truco)",
+      "localName": "Truco",
+      "slug": "truco",
+      "kind": "card",
+      "why": "Truco is named the most popular card game in Paraguay, and a nationwide nonprofit circuit runs ranked team tournaments with dozens of teams from many departments.",
+      "evidence": [
+        {
+          "url": "https://www.pagat.com/national/paraguay.html",
+          "title": "Card games in Paraguay",
+          "publisher": "Pagat (John McLeod)",
+          "supports": "\"The most popular game in Paraguay is Truco, of which there is a special Paraguayan version.\""
+        },
+        {
+          "url": "https://www.ultimahora.com/diversion-pandemia-trucovid-n2922120.html",
+          "title": "Article on Trucovid, a pandemic themed truco deck (headline not captured)",
+          "publisher": "Última Hora",
+          "supports": "8 January 2021: calls truco \"uno de los juegos más populares del país\"; the local Trucovid deck \"tiene las mismas reglas que el truco tradicional\"."
+        },
+        {
+          "url": "https://www.abc.com.py/deportes/polideportivo/2026/01/09/todo-truco-paraguay-cierra-un-estupendo-2025-y-este-domingo-abre-la-nueva-temporada/",
+          "title": "Todo Truco Paraguay cierra un estupendo 2025 y este domingo abre la nueva temporada",
+          "publisher": "ABC Color",
+          "supports": "9 January 2026: 72 teams qualified for Todo Truco Paraguay's year end Copa Libertadores and Copa Sudamericana, with teams of three from Asunción, Central, Guairá, Ñeembucú, Caazapá, Alto Paraná and other areas; the 2026 ranked season opened on 11 January."
+        },
+        {
+          "url": "https://www.abc.com.py/deportes/polideportivo/2026/03/04/carapegua-recibe-a-todo-truco-paraguay-este-domingo/",
+          "title": "La \"Capital del Poyvi\" en la ruta de Todo Truco Paraguay este domingo",
+          "publisher": "ABC Color",
+          "supports": "4 March 2026: the Carapeguá event expected \"mas de 60 equipos integrados por tres competidores\"; Capiatá's tournament on 1 February drew \"56 equipos\"; Todo Truco Paraguay \"es una entidad sin fines de lucro\" that \"nunca otorga dinero en efectivo como premio\"."
+        },
+        {
+          "url": "https://www.abc.com.py/deportes/polideportivo/bcp-campeon-del-torneo-de-truco-abc-1739768.html",
+          "title": "BCP, campeón del torneo de Truco ABC",
+          "publisher": "ABC Color",
+          "supports": "September 2018: the newspaper's anniversary cup drew \"50 equipos de 3 integrantes\", \"150 truqueros\" in all; Todo Truco Paraguay groups clubs and branches from across the country."
+        },
+        {
+          "url": "https://www.abc.com.py/estilo-de-vida/2026/03/25/prepara-estos-cinco-juegos-de-mesa-para-revivir-el-espiritu-familiar-en-semana-santa/",
+          "title": "Prepará estos cinco juegos de mesa para revivir el espíritu familiar en Semana Santa",
+          "publisher": "ABC Color (Estilo de vida)",
+          "supports": "25 March 2026: in a list of family games for Paraguay's Holy Week, truco is \"casi una institución\"."
+        }
+      ],
+      "confidence": "high",
+      "notes": "Shares the truco slug with Argentina, Uruguay, Brazil and others. The Paraguayan form is played with the Spanish deck, and organized play uses teams of three; no source opened gave the full Paraguayan rule differences (the Pagat page for the Paraguayan version was not found). Rated high on the size and spread of the Todo Truco Paraguay circuit plus several sources calling it the country's most popular card game; there is no survey or registered player count. Todo Truco Paraguay awards cups and medals, not cash."
+    },
+    {
+      "rank": 2,
+      "name": "Chess",
+      "localName": "Ajedrez",
+      "slug": "chess",
+      "kind": "board",
+      "why": "The Paraguayan Chess Federation reports about 1,400 registered players and record youth championships, with chess spreading through schools.",
+      "evidence": [
+        {
+          "url": "https://infonegocios.com.py/infodeportes/paraguay-mueve-sus-piezas-el-ajedrez-crece-con-fuerza-y-conquista-nuevas-generaciones",
+          "title": "Paraguay mueve sus piezas: el ajedrez crece con fuerza y conquista nuevas generaciones",
+          "publisher": "InfoNegocios Paraguay",
+          "supports": "21 July 2025: \"actualmente hay alrededor de 1.400 jugadores registrados\", \"con un incremento de la base activa de jugadores del 10% mensual\" (federation president Víctor González Gauto); in Alto Paraná the game \"alcanza más de 3.500 jugadores escolares\", which he calls an estimate."
+        },
+        {
+          "url": "https://www.abc.com.py/deportes/polideportivo/2025/03/06/ajedrez-consagran-a-campeones-nacionales-infantojuveniles/",
+          "title": "Ajedrez: Consagran a campeones nacionales infantojuveniles",
+          "publisher": "ABC Color",
+          "supports": "6 March 2025: national youth championships for ages 7 to 17, organized by Feparaj and the Club Internacional de Tenis, \"con participación récord de casi 230 tableros jóvenes de todo el país\"."
+        },
+        {
+          "url": "https://infonegocios.com.py/infodeportes/federacion-se-enfoca-en-el-ajedrez-social-y-escolar-para-la-difusion-del-juego",
+          "title": "Federación se enfoca en el ajedrez social y escolar para la difusión del juego",
+          "publisher": "InfoNegocios Paraguay",
+          "supports": "10 September 2021: the federation \"cuenta con 2.000 jugadores registrados\", of whom \"300 aproximadamente son regulares o federados\", and is focusing on social and school chess."
+        }
+      ],
+      "confidence": "high",
+      "notes": "The two federation figures (2,000 registered in 2021, about 1,400 in 2025) are not on the same basis and should not be read as a decline; the 2021 article separates registered from regular players. Ranked below truco because chess is mostly organized play, while truco is the everyday social card game."
+    },
+    {
+      "rank": 3,
+      "name": "Escoba de quince (Escoba)",
+      "localName": "Escoba del quince",
+      "slug": "escoba",
+      "kind": "card",
+      "why": "Escoba, the Spanish deck fishing game where cards add up to 15, is reported as popular in Paraguay and remembered in national papers as the weekend family card game.",
+      "evidence": [
+        {
+          "url": "https://www.pagat.com/national/paraguay.html",
+          "title": "Card games in Paraguay",
+          "publisher": "Pagat (John McLeod)",
+          "supports": "\"Steven Abernathy reports that Escoba is also popular in Paraguay.\""
+        },
+        {
+          "url": "https://www.abc.com.py/periodismo-joven/grita-uno-antes-de-que-tus-adversarios-lo-hagan-primero-y-te-tiren-un--4-1693922.html",
+          "title": "Gritá \"¡Uno!\" antes de que tus adversarios lo hagan primero y te tiren un +4",
+          "publisher": "ABC Color (Periodismo Joven)",
+          "supports": "17 April 2018: \"Antes de que existiera el UNO, los fines de semana eran destinados a jugar escoba del quince en la casa de algún familiar\", while children played casita robada."
+        },
+        {
+          "url": "https://www.abc.com.py/edicion-impresa/suplementos/abc-revista/2025/06/29/la-canasta-mecanica/",
+          "title": "La Canasta Mecánica",
+          "publisher": "ABC Color (ABC Revista, Carla Fabri)",
+          "supports": "29 June 2025: at a family home \"aparecían las cartas españolas para el chinchón, el truco y la escoba de quince\"."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Same game family as Argentina's escoba de 15 and Spain's escoba. Pagat's line is a secondhand report; the ABC pieces are a youth column and a memoir, so this is cultural evidence only. No tournaments or counts were found."
+    },
+    {
+      "rank": 4,
+      "name": "Chinchón",
+      "localName": "Chinchón",
+      "slug": "chinchon",
+      "kind": "card",
+      "why": "Chinchón, the Spanish deck rummy game, is named beside truco and escoba as one of the card games brought out at Paraguayan family tables.",
+      "evidence": [
+        {
+          "url": "https://www.abc.com.py/edicion-impresa/suplementos/abc-revista/2025/06/29/la-canasta-mecanica/",
+          "title": "La Canasta Mecánica",
+          "publisher": "ABC Color (ABC Revista, Carla Fabri)",
+          "supports": "29 June 2025: \"Allí se apelaba a los juegos de mesa y aparecían las cartas españolas para el chinchón, el truco y la escoba de quince.\""
+        }
+      ],
+      "confidence": "low",
+      "notes": "One memoir mention in a national paper. A search for chinchón tournaments in Paraguay found none, and English Wikipedia's chinchón article does not list Paraguay. Casita robada, the children's fishing game, has a similar weight of evidence (named in the 2018 ABC youth column and the 2021 Última Hora Trucovid article) and could replace it."
+    },
+    {
+      "rank": 5,
+      "name": "Ludo",
+      "localName": "Ludo",
+      "slug": "ludo",
+      "kind": "board",
+      "why": "Ludo appears in ABC Color's 2026 list of family games for Paraguay's Holy Week as a classic that never goes out of style.",
+      "evidence": [
+        {
+          "url": "https://www.abc.com.py/estilo-de-vida/2026/03/25/prepara-estos-cinco-juegos-de-mesa-para-revivir-el-espiritu-familiar-en-semana-santa/",
+          "title": "Prepará estos cinco juegos de mesa para revivir el espíritu familiar en Semana Santa",
+          "publisher": "ABC Color (Estilo de vida)",
+          "supports": "25 March 2026: ludo is \"un clásico que nunca pasa de moda\", listed with Peteí, Tembleque, tuti fruti and truco as games that bring the family together at Semana Santa."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Single source, a lifestyle list. Damas (checkers) is the main alternative: an ABC youth column says \"En otros hogares, los habitantes prefieren las damas\" and a 2016 ABC Revista piece lists \"dama\" among pastimes, but neither ties it clearly to how widely it is played."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "UNO (and Peteĩ, its Paraguayan edition)",
+      "localName": "UNO / Peteĩ",
+      "slug": "uno",
+      "kind": "card",
+      "why": "UNO is the classic card game of Paraguayan family gatherings, popular enough to have a Guarani named local edition, Peteĩ ('one'), played with identical rules.",
+      "evidence": [
+        {
+          "url": "https://www.abc.com.py/estilo-de-vida/2026/03/25/prepara-estos-cinco-juegos-de-mesa-para-revivir-el-espiritu-familiar-en-semana-santa/",
+          "title": "Prepará estos cinco juegos de mesa para revivir el espíritu familiar en Semana Santa",
+          "publisher": "ABC Color (Estilo de vida)",
+          "supports": "25 March 2026: opens with \"el clásico Peteí\", \"la versión paraguaya del UNO\", described as \"tan conocido como polémico\"."
+        },
+        {
+          "url": "https://www.abc.com.py/periodismo-joven/grita-uno-antes-de-que-tus-adversarios-lo-hagan-primero-y-te-tiren-un--4-1693922.html",
+          "title": "Gritá \"¡Uno!\" antes de que tus adversarios lo hagan primero y te tiren un +4",
+          "publisher": "ABC Color (Periodismo Joven)",
+          "supports": "17 April 2018: \"Existe una versión paraguayizada que se llama 'Peteĩ' y las reglas son idénticas\"; it says UNO replaced escoba del quince as the weekend family game."
+        },
+        {
+          "url": "https://www.abc.com.py/estilo-de-vida/2024/03/27/cuatro-juegos-de-mesa-perfectos-para-jugar-en-familia-en-semana-santa/",
+          "title": "Cuatro juegos de mesa perfectos para jugar en familia en Semana Santa",
+          "publisher": "ABC Color (Estilo de vida)",
+          "supports": "URL dated 27 March 2024: \"Clásico de clásicos. El Uno nunca falla.\""
+        },
+        {
+          "url": "https://infonegocios.com.py/y-ademas/hay-negocio-en-los-juegos-de-mesa-la-modalidad-offline-sigue-congregando-jugadores",
+          "title": "Hay negocio en los juegos de mesa: la modalidad offline sigue congregando jugadores",
+          "publisher": "InfoNegocios Paraguay",
+          "supports": "3 May 2024: an Asunción board game seller describes his range as \"alejadas de los clásicos como Monopoly o Uno\"."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Peteĩ is filed under `uno` because the sources call it the Paraguayan version with identical rules; who publishes Peteĩ was not found. No sales or survey data."
+    },
+    {
+      "rank": 2,
+      "name": "Monopoly (El Banquero)",
+      "localName": "El Banquero",
+      "slug": "monopoly",
+      "kind": "board",
+      "why": "Monopoly, which Paraguayans know as El Banquero, is called one of the most popular games in the country and part of family life.",
+      "evidence": [
+        {
+          "url": "https://www.lanacion.com.py/revista-vos/2022/04/24/los-mejores-juegos-de-mesa-para-compartir-con-la-familia-y-amigos/",
+          "title": "Los mejores juegos de mesa para compartir con la familia y amigos",
+          "publisher": "La Nación (Revista Vos)",
+          "supports": "24 April 2022: on Banquero, \"Es uno de los más populares en nuestro país\"; players aim to become millionaires and one player acts as the banker."
+        },
+        {
+          "url": "https://www.ultimahora.com/un-juego-contra-la-corrupcion-n1035982",
+          "title": "Un juego contra la corrupción",
+          "publisher": "Última Hora",
+          "supports": "31 October 2016: a new game \"está inspirado en el conocido juego Monopolio, que en la versión paraguaya se llama El Banquero, aunque con diferencias\"; \"En El Banquero, uno cae en una propiedad y ya la puede comprar\"."
+        },
+        {
+          "url": "https://www.ultimahora.com/tiempo-juegos-n1102107",
+          "title": "Article on how children's games have changed (headline not captured; URL slug tiempo-juegos)",
+          "publisher": "Última Hora",
+          "supports": "14 August 2017: \"Un ejemplo es la nueva versión del banquero, que permite contabilizar el dinero en la computadora\"."
+        },
+        {
+          "url": "https://www.abc.com.py/periodismo-joven/grita-uno-antes-de-que-tus-adversarios-lo-hagan-primero-y-te-tiren-un--4-1693922.html",
+          "title": "Gritá \"¡Uno!\" antes de que tus adversarios lo hagan primero y te tiren un +4",
+          "publisher": "ABC Color (Periodismo Joven)",
+          "supports": "17 April 2018: \"El banquero forma parte de la vida de algunas familias\"."
+        },
+        {
+          "url": "https://infonegocios.com.py/y-ademas/hay-negocio-en-los-juegos-de-mesa-la-modalidad-offline-sigue-congregando-jugadores",
+          "title": "Hay negocio en los juegos de mesa: la modalidad offline sigue congregando jugadores",
+          "publisher": "InfoNegocios Paraguay",
+          "supports": "3 May 2024: modern games described as \"alejadas de los clásicos como Monopoly o Uno\"."
+        },
+        {
+          "url": "https://www.abc.com.py/estilo-de-vida/2024/03/27/cuatro-juegos-de-mesa-perfectos-para-jugar-en-familia-en-semana-santa/",
+          "title": "Cuatro juegos de mesa perfectos para jugar en familia en Semana Santa",
+          "publisher": "ABC Color (Estilo de vida)",
+          "supports": "URL dated 27 March 2024: Monopoly \"es un rito de paso en muchas familias\" (a general claim, not Paraguay specific)."
+        },
+        {
+          "url": "https://www.abc.com.py/periodismo-joven/con-variados-juegos-de-mesa-enfrenta-aprende-y-lucite-como-todo-un-campeon-1641347.html",
+          "title": "Con variados juegos de mesa, enfrentá, aprendé y lucite como todo un campeón",
+          "publisher": "ABC Color (Periodismo Joven)",
+          "supports": "17 October 2017: \"Uno, Monopoly y Twister son algunos de los juegos de tableros más conocidos\"."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "El Banquero was first researched as its own game, then merged here: Ultima Hora (31 October 2016) says Monopoly 'en la version paraguaya se llama El Banquero', and no source names a separate maker or rule set. Overlaps with El Banquero, which Última Hora calls the Paraguayan version of Monopoly; some families may know the property game mainly through Banquero. None of these sources measures play in Paraguay."
+    },
+    {
+      "rank": 3,
+      "name": "Jenga (Tembleque)",
+      "localName": "Tembleque",
+      "slug": "jenga",
+      "kind": "dexterity",
+      "why": "The block tower game, called Tembleque in Paraguay and often homemade, is named a favorite at family gatherings.",
+      "evidence": [
+        {
+          "url": "https://www.abc.com.py/estilo-de-vida/2026/03/25/prepara-estos-cinco-juegos-de-mesa-para-revivir-el-espiritu-familiar-en-semana-santa/",
+          "title": "Prepará estos cinco juegos de mesa para revivir el espíritu familiar en Semana Santa",
+          "publisher": "ABC Color (Estilo de vida)",
+          "supports": "25 March 2026: Tembleque, the homemade version of Jenga (\"Jenga criollo\"), is \"uno de los favoritos en reuniones familiares\"."
+        },
+        {
+          "url": "https://www.abc.com.py/periodismo-joven/grita-uno-antes-de-que-tus-adversarios-lo-hagan-primero-y-te-tiren-un--4-1693922.html",
+          "title": "Gritá \"¡Uno!\" antes de que tus adversarios lo hagan primero y te tiren un +4",
+          "publisher": "ABC Color (Periodismo Joven)",
+          "supports": "17 April 2018: refers to \"el clásico tembleque\" and says the \"jenga o tembleque\" can steal the attention at a party."
+        },
+        {
+          "url": "https://www.lanacion.com.py/revista-vos/2022/04/24/los-mejores-juegos-de-mesa-para-compartir-con-la-familia-y-amigos/",
+          "title": "Los mejores juegos de mesa para compartir con la familia y amigos",
+          "publisher": "La Nación (Revista Vos)",
+          "supports": "24 April 2022: lists Jenga (Hasbro) among the best games for family and friends."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Filed under `jenga` because players use the names interchangeably, but many Paraguayan sets are homemade wooden towers rather than the branded product. Lifestyle articles only; no sales data."
+    },
+    {
+      "rank": 4,
+      "name": "Catan",
+      "localName": "Catan",
+      "slug": "catan",
+      "kind": "board",
+      "why": "Catan leads Asunción's small modern board game scene: the most requested game at a local store, a tournament game at a game bar, and the face of ABC Color's piece on the board game revival.",
+      "evidence": [
+        {
+          "url": "https://infonegocios.com.py/y-ademas/hay-negocio-en-los-juegos-de-mesa-la-modalidad-offline-sigue-congregando-jugadores",
+          "title": "Hay negocio en los juegos de mesa: la modalidad offline sigue congregando jugadores",
+          "publisher": "InfoNegocios Paraguay",
+          "supports": "3 May 2024: at Paraguay Tabletop, \"entre los juegos más solicitados se encuentran Catan, Avalon, Coup y el peculiar Taco Gato Cabra Queso Pizza\"."
+        },
+        {
+          "url": "https://www.abc.com.py/edicion-impresa/suplementos/abc-revista/2025/06/15/un-revival-en-los-juegos-de-mesa/",
+          "title": "Un revival en los juegos de mesa",
+          "publisher": "ABC Color (ABC Revista, José González Mazo)",
+          "supports": "15 June 2025: photo caption \"Catan es uno de los juegos de mesa más populares\"; a local group runs game meetups \"el primer y tercer sábado de cada mes\" in cafés and cultural spaces."
+        },
+        {
+          "url": "https://www.hoy.com.py/especiales/2026/02/15/burgame-el-local-donde-convergen-el-amor-por-los-videojuegos-y-la-comida-rapida",
+          "title": "Burgame, el local donde convergen el amor por los videojuegos y la comida rápida",
+          "publisher": "Hoy",
+          "supports": "URL dated 15 February 2026: the Asunción venue hosts tournaments \"tanto de juegos de mesa como también de consolas\", naming Yu-Gi-Oh!, Dungeons & Dragons and Catan among others."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Hobby scene evidence from three different Asunción venues and groups, not a measure of national play. Avalon and Coup were each named at two venues (Paraguay Tabletop in 2024 and the Liga de Aventureros game café in Última Hora, 1 April 2018), but that is not enough for a place."
+    }
+  ],
+  "openQuestions": "No survey, sales figure, or toy trade data by title was found for Paraguay. Dominoes had no Paraguayan federation, league, or press coverage, so it is left out. Generala (the five dice game, which would share the `cacho` slug) is mentioned once, in the 2025 ABC Revista memoir, which is not enough. Casita robada and damas are close to chinchón and ludo in evidence and could swap in. The Paraguayan truco rules (how they differ from Argentine truco) were not documented in any source opened. El Banquero's maker and history were not found, so whether it is a distinct product or a local name for Monopoly is unsettled. Peteĩ's publisher was not found. Apart from the Peteĩ name, no Guarani language sources were found or searched in depth. El Banquero is treated as the Paraguayan name for Monopoly; if a source shows a separate maker and its own rules, it can be split out again."
+}

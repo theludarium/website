@@ -83,7 +83,7 @@ Chinchón is part of the big [rummy](/articles/how-to-play-rummy/) family, so if
 
 ## Where the world plays it
 
-Chinchón ranks fourth among traditional games on our page for [Argentina](/world/argentina/), and it is a competition discipline in the Buenos Aires provincial games. See what the rest of the world plays on [The Game Atlas](/world/).
+Chinchón ranks fourth among traditional games on our page for [Argentina](/world/argentina/), and it is a competition discipline in the Buenos Aires provincial games. The Atlas also ranks it in [Paraguay](/world/paraguay/). See what the rest of the world plays on [The Game Atlas](/world/).
 
 ## Sources
 

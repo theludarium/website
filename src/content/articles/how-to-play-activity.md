@@ -106,7 +106,7 @@ Piatnik's history of the game says its four inventors were tired of the games th
 
 ## Where the world plays it
 
-Activity ranks among the modern favorites on our page for [Czechia](/world/czechia/). A Nielsen Admosphere survey reported by MediaGuru in December 2022 named it, with Monopoly, as an example of the modern board games that were the favorite type of 20% of Czech players. Seznam Zprávy lists it among the cult games especially loved in Czechia. Explore more countries on [The Game Atlas](/world/).
+Activity ranks among the modern favorites on our page for [Czechia](/world/czechia/). A Nielsen Admosphere survey reported by MediaGuru in December 2022 named it, with Monopoly, as an example of the modern board games that were the favorite type of 20% of Czech players. Seznam Zprávy lists it among the cult games especially loved in Czechia. The Atlas also ranks it in [Austria](/world/austria/). Explore more countries on [The Game Atlas](/world/).
 
 ## Sources
 

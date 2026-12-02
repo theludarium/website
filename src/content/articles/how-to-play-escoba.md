@@ -114,7 +114,7 @@ Add each hand's points to a running total. Pagat gives **21 points** as the targ
 
 ## Where the world plays it
 
-Escoba de 15 ranks third among traditional games on our page for [Argentina](/world/argentina/), after truco and chess. It is a competition discipline in the Buenos Aires provincial games, and Pagat lists it among the card games played in the country. The Atlas also ranks it in [Chile](/world/chile/). See what the rest of the world plays on [The Game Atlas](/world/).
+Escoba de 15 ranks third among traditional games on our page for [Argentina](/world/argentina/), after truco and chess. It is a competition discipline in the Buenos Aires provincial games, and Pagat lists it among the card games played in the country. The Atlas also ranks it in [Chile](/world/chile/) and [Paraguay](/world/paraguay/). See what the rest of the world plays on [The Game Atlas](/world/).
 
 ## Sources
 

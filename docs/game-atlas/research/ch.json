@@ -1,0 +1,209 @@
+{
+  "iso2": "CH",
+  "country": "Switzerland",
+  "researchedOn": "2026-12-02",
+  "summary": "Nearly three quarters of people in Switzerland play card or board games, well ahead of video games, according to the Federal Statistical Office. Jass is the national card game: a 2012 gfs survey found that 63% of German-speaking Swiss can play it, and SRF's Samschtig-Jass, on air since 1968, passed its 1000th episode in January 2025. Next to it sit two home-grown race games, Dog and Eile mit Weile, and a fast-moving card game shelf led by UNO, Skyjo and the Swiss-made Frantic.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Jass",
+      "localName": "Jass (Schieber); jass, chibre",
+      "slug": "jass",
+      "kind": "card",
+      "why": "Jass is Switzerland's national card game: most German-speaking Swiss can play it, it is played almost everywhere from pubs to alpine huts and trains, and it has had its own national TV show since 1968.",
+      "evidence": [
+        {
+          "url": "https://www.swissmint.ch/dam/fr/sd-web/ZULdogKtXhvQ/2014-jassen-flyer-f.pdf",
+          "title": "Le jass: Les sports populaires suisses (commemorative coin flyer, 22 May 2014)",
+          "publisher": "Swissmint, the Swiss federal mint",
+          "supports": "\"D'après un sondage réalisé en 2012 par l'Institut de recherche GfS de Zurich, 63 % des Suisses allemands savent jouer au jass, et 41 % d'entre eux y jouent régulièrement.\" The most popular form, \"dite «classique», s'appelle le chibre\" (Schieber)."
+        },
+        {
+          "url": "https://www.swissinfo.ch/eng/jass-anyone-_swiss-enjoy-culture-hiking-and-games/42092238",
+          "title": "Swiss enjoy culture, hiking… and games",
+          "publisher": "SWI swissinfo.ch (15 April 2016), on the Federal Statistical Office survey of 2014",
+          "supports": "\"playing card and parlour games like Jass, a highly popular Swiss card game\" were played by \"more than three-quarters of those asked\", ahead of video and computer games."
+        },
+        {
+          "url": "https://www.srf.ch/sendungen/hallosrf/1000-sendung-samschtig-jass-am-jasstisch-verschwinden-alle-unterschiede",
+          "title": "1000. Sendung Samschtig-Jass: Am Jasstisch verschwinden alle Unterschiede (title taken from the URL)",
+          "publisher": "SRF (1000th episode broadcast 4 January 2025)",
+          "supports": "\"Der «Samschtig-Jass» ist so tief mit Tradition verankert in der Schweiz\"; the show has run for six decades."
+        },
+        {
+          "url": "https://www.blick.ch/people-tv/schweiz/das-coolste-spiel-der-welt-dominique-rinderknecht-bringt-freunden-in-suedafrika-das-jassen-bei-id19799227.html",
+          "title": "«Das coolste Spiel der Welt»",
+          "publisher": "Blick (31 May 2024)",
+          "supports": "\"Jassen ist angesagter denn je\"; now played in trendy bars in Zürich and Bern as well as pubs, and \"die junge Generation das Jassen für sich entdeckt\"."
+        }
+      ],
+      "confidence": "high",
+      "notes": "New slug jass, covering Schieber (chibre) and its many forms (Differenzler, Coiffeur, Handjass, Pandur). The gfs figure is from 2012 and covers German-speaking Switzerland only; Romandie plays the same game with French-suited cards. Ticino reportedly prefers scopa and tressette (Historisches Lexikon der Schweiz, seen only in search result text because the page refused automated access)."
+    },
+    {
+      "rank": 2,
+      "name": "Dog",
+      "localName": "Dog (Brändi Dog)",
+      "slug": "dog",
+      "kind": "board",
+      "why": "Dog, a partnership race game played with cards on a cross-shaped board, is known all over Switzerland, sits in many Swiss households' cupboards, and is said to rival even Jass.",
+      "evidence": [
+        {
+          "url": "https://www.srf.ch/news/panorama/braendi-dog-und-braendi-grill-menschen-mit-beeintraechtigung-produzieren-kassenschlager",
+          "title": "Brändi Dog und Brändi Grill: Menschen mit Beeinträchtigung produzieren Kassenschlager",
+          "publisher": "SRF News (22 August 2021)",
+          "supports": "\"Das Spiel ist in der ganzen Schweiz bekannt und liegt in vielen Schränken von Schweizer Haushalten.\" and \"Brändi Dog ist ein Verkaufsrenner.\""
+        },
+        {
+          "url": "https://www.watson.ch/bern/baerntoday/784385933-sie-fragen-schon-wann-das-naechste-turnier-stattfindet",
+          "title": "«Sie fragen schon, wann das nächste Turnier stattfindet»",
+          "publisher": "watson / BärnToday (25 May 2023)",
+          "supports": "\"Brändi Dog ist das Schweizer Spiel, das sogar Jassen Konkurrenz macht.\" Tournaments in Bern \"sind immer schnell ausgebucht\"; about 50 people played the first one."
+        },
+        {
+          "url": "https://de.wikipedia.org/wiki/Tock",
+          "title": "Tock",
+          "publisher": "Wikipedia (German)",
+          "supports": "Christine Trösch of St. Gallen discovered Tock in Canada in 1982; in Switzerland it is called Dog and \"hat sich in der Schweiz in leicht veränderter Form etabliert\", with rules first written down in 1987 and tournaments since 1993; Schmidt Spiele published DOG in 2008 based on the Swiss version."
+        },
+        {
+          "url": "https://www.exlibris.ch/de/hobby-spiele-brettspiele/charts-dauerbrenner/",
+          "title": "Charts Dauerbrenner: Hobby, Spiele, Brettspiele",
+          "publisher": "Ex Libris (Swiss retailer, viewed 2026-12-02)",
+          "supports": "Brändi Dog Grundversion 6-er Set at number 24 of the long-running bestsellers. Retailer page, support only."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "New slug dog, not jackaroo. Dog comes from the Canadian game Tock (German Wikipedia) and grew its own Swiss rule set and name; Jackaroo, played in the Gulf, shares the cards-instead-of-dice mechanics, but no source found documents Jackaroo's origin, so the two are kept apart. Filed as traditional because the game has no credited designer and is played on many makers' and homemade boards; Brändi Dog (Stiftung Brändi, Lucerne) and Schmidt's DOG are brand editions. No sales figure was found."
+    },
+    {
+      "rank": 3,
+      "name": "Eile mit Weile",
+      "localName": "Eile mit Weile",
+      "slug": "eile-mit-weile",
+      "kind": "board",
+      "why": "Eile mit Weile, a pachisi-family race game with safe benches and blockades, counts as one of the best-known board games in Switzerland and is named by SRF as an example of games still loved by young and old.",
+      "evidence": [
+        {
+          "url": "https://de.wikipedia.org/wiki/Eile_mit_Weile",
+          "title": "Eile mit Weile",
+          "publisher": "Wikipedia (German)",
+          "supports": "In Switzerland \"gilt es sogar als eines der bekanntesten Brettspiele\"; a pachisi derivative closely related to Parchís and Parqués; pieces on a \"Bank\" cannot be captured, and two pieces of one colour on a field form a blockade."
+        },
+        {
+          "url": "https://www.srf.ch/kids/eltern/gesellschaftsspiele-und-co-wie-entsteht-eigentlich-ein-spiel",
+          "title": "Gesellschaftsspiele und Co.: Wie entsteht eigentlich ein Spiel? (title taken from the URL)",
+          "publisher": "SRF Kids (27 August 2024)",
+          "supports": "\"Ob «Eile mit Weile» oder «Siedler von Catan»: Gesellschaftsspiele sind nach wie vor sehr beliebt bei Jung und Alt.\""
+        }
+      ],
+      "confidence": "low",
+      "notes": "New slug eile-mit-weile, not ludo. The Mensch ärgere Dich nicht to ludo rule does not carry over: Eile mit Weile keeps the safe benches and two-piece blockades of Parchís and Parqués on its own board, and those games already have their own slugs (parchis, parques). Traditional: a folk pachisi game sold by many makers. Sources agree it is a Swiss classic, but none measures play."
+    },
+    {
+      "rank": 4,
+      "name": "Chess",
+      "localName": "Schach; échecs; scacchi",
+      "slug": "chess",
+      "kind": "board",
+      "why": "The Swiss Chess Federation has 212 clubs and about 6,200 members, the largest organized base of any board game in Switzerland.",
+      "evidence": [
+        {
+          "url": "https://swissolympic.ch/dam/jcr:7d75e9e5-ed16-49fc-bde8-762d80b0d443/Anzahl%20Vereine%20und%20(Aktiv-)Mitglieder%20pro%20Verband%202024_DE+FR.pdf",
+          "title": "Verbandsbefragung 2024: Anzahl Vereine und (Aktiv-)Mitglieder pro Verband",
+          "publisher": "Swiss Olympic (federation survey 2024)",
+          "supports": "Schweizerischer Schachbund / Fédération Suisse des Echecs: 212 clubs, 6'163 active members, 6'184 members."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "One source, but it is federation data. Club chess is small next to Jass, so it ranks below the home games."
+    },
+    {
+      "rank": 5,
+      "name": "Tschau Sepp (Swiss Crazy Eights)",
+      "localName": "Tschau Sepp",
+      "slug": "tschau-sepp",
+      "kind": "card",
+      "why": "Tschau Sepp, the Swiss shedding game played with the Jass pack, is described by one source as probably the best-known card game in Switzerland, known to young and old.",
+      "evidence": [
+        {
+          "url": "https://www.pagat.com/national/switzerland.html",
+          "title": "Card games in Switzerland",
+          "publisher": "Pagat.com (John McLeod)",
+          "supports": "\"Tschau Sepp is the Swiss version of Crazy Eights.\""
+        },
+        {
+          "url": "https://swissgames.garden/games/tschau-sepp",
+          "title": "Tschau Sepp",
+          "publisher": "Swiss Games Garden (database of Swiss-made games)",
+          "supports": "\"Tschau Sepp is probably the best-known card game in Switzerland.\" and \"Whether young or old, everyone knows it and loves it.\" The entry describes a digital version of the game."
+        }
+      ],
+      "confidence": "low",
+      "notes": "New slug tschau-sepp, following the Czech prsi ruling: a Crazy Eights family game with its own deck (the 36-card Jass pack) and name, so not merged with macao or prsi. Both sources are thin; Rommé, canasta and Ticino's scopa are alternatives with no better Swiss evidence."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "UNO",
+      "localName": "UNO",
+      "slug": "uno",
+      "kind": "card",
+      "why": "UNO is by far the most popular card game on the trend list of Galaxus, Switzerland's largest online retailer, and UNO and UNO Flip both sit in another Swiss retailer's top sellers of the year.",
+      "evidence": [
+        {
+          "url": "https://www.blick.ch/wirtschaft/der-boese-bruder-von-uno-kleine-st-galler-spielschmiede-fordert-die-grossen-heraus-id19877036.html",
+          "title": "Der böse Bruder von Uno: Kleine St. Galler Spielschmiede fordert die Grossen heraus",
+          "publisher": "Blick (24 June 2024)",
+          "supports": "\"Das weitaus beliebteste Kartenspiel in der Galaxus-Trendliste ist Uno.\""
+        },
+        {
+          "url": "https://www.srf.ch/news/schweiz/monopoly-frantic-und-co-von-wuerfeln-und-karten-spiele-im-hoehenflug",
+          "title": "Monopoly, Frantic und Co.: Von Würfeln und Karten, Spiele im Höhenflug",
+          "publisher": "SRF News (25 December 2021)",
+          "supports": "At Digitec Galaxus, Frantic \"führt derzeit die Liste der beliebtesten Spiele an, vor «Uno»\"."
+        },
+        {
+          "url": "https://www.exlibris.ch/de/inspirations-welt/aktuell-im-gespraech/jahresbestseller/karten-brettspiele/",
+          "title": "Die meistgekauften Spiele des Jahres 2026",
+          "publisher": "Ex Libris (Swiss retailer, viewed 2026-12-02)",
+          "supports": "UNO Flip at number 5, UNO at number 8 and UNO Junior at number 12 in the displayed list. Retailer page, support only."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "All evidence comes from two retailers' rankings, reported by national media in two different years. No survey or market-wide sales data by title was found."
+    },
+    {
+      "rank": 2,
+      "name": "Frantic",
+      "localName": "Frantic",
+      "slug": "frantic",
+      "kind": "card",
+      "why": "Frantic, a chaotic UNO-style card game from the St. Gallen studio Rulefactory, has sold more than 100,000 copies in Switzerland and has topped or placed near the top of Galaxus's card game rankings.",
+      "evidence": [
+        {
+          "url": "https://www.srf.ch/news/schweiz/monopoly-frantic-und-co-von-wuerfeln-und-karten-spiele-im-hoehenflug",
+          "title": "Monopoly, Frantic und Co.: Von Würfeln und Karten, Spiele im Höhenflug",
+          "publisher": "SRF News (25 December 2021)",
+          "supports": "\"In der Schweiz sind bereits über 100'000 Exemplare verkauft worden\" (figure from the designers); Frantic then led Digitec Galaxus's list of the most popular games, ahead of UNO."
+        },
+        {
+          "url": "https://www.blick.ch/wirtschaft/der-boese-bruder-von-uno-kleine-st-galler-spielschmiede-fordert-die-grossen-heraus-id19877036.html",
+          "title": "Der böse Bruder von Uno: Kleine St. Galler Spielschmiede fordert die Grossen heraus",
+          "publisher": "Blick (24 June 2024)",
+          "supports": "\"Auf Platz 3 im Ranking der Kartenspiele von Galaxus ist Frantic.\" \"International wurde es fast eine halbe Million Mal verkauft, in der Schweiz ist bereits die 27. Auflage im Handel.\""
+        },
+        {
+          "url": "https://www.exlibris.ch/de/hobby-spiele-brettspiele/charts-dauerbrenner/",
+          "title": "Charts Dauerbrenner: Hobby, Spiele, Brettspiele",
+          "publisher": "Ex Libris (Swiss retailer, viewed 2026-12-02)",
+          "supports": "\"Frantic. CH - DE\" third on the long-running bestseller chart. Retailer page, support only."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "New slug frantic. The Swiss sales figure comes from the designers via SRF, not audited data."
+    }
+  ],
+  "openQuestions": "The Federal Statistical Office's 2024 culture survey says \"Karten- oder Gesellschaftsspiele wurden von nahezu drei Vierteln der Bevölkerung gespielt und waren damit deutlich beliebter als Video- und Computerspiele (52%)\" (BFS, Kultur- und Freizeitverhalten in der Schweiz, ESRK 2024, https://dam-api.bfs.admin.ch/hub/api/dam/assets/36186984/master), but it does not break out games. No Swiss survey ranks titles, and no Spielwarenverband Schweiz or Franz Carl Weber sales ranking by title was found, so the modern list rests on Galaxus and Ex Libris rankings as reported by Blick and SRF and stops at four. Hitster (third on Ex Libris's 2026 list, with a Swiss edition seventh) was dropped because it rests on a single retailer; Catan has only a passing SRF Kids mention. Galaxus's own December 2025 card game report (galaxus.ch page 40498) never loaded. The Historisches Lexikon der Schweiz entry on Jass, which reportedly says Ticino prefers tressette and scopa, refused automated access. French- and Italian-language press added nothing beyond the Swissmint flyer. Skyjo and Monopoly were dropped on review: both rested on retailer rankings alone (Galaxus, Ex Libris), plus one child's favourites list for Monopoly, and retail evidence cannot stand alone."
+}

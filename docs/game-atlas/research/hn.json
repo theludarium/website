@@ -1,0 +1,65 @@
+{
+  "iso2": "HN",
+  "country": "Honduras",
+  "researchedOn": "2026-12-02",
+  "summary": "Honduras has a thin public record of what people play at the table. Chess is the best documented game, with a national federation founded in 1975, a national school championship, and school tournaments covered in the national press. Lotería, the Mexican picture card game, has its own Honduran edition, the Lotería Catracha, with cards like La Baleada, and Monopoly is the household classic named in the national papers.",
+  "traditional": [
+    {
+      "rank": 1,
+      "name": "Chess",
+      "localName": "Ajedrez",
+      "slug": "chess",
+      "kind": "board",
+      "why": "Chess is the one table game in Honduras with a national federation, a national school championship, and steady press coverage of school play.",
+      "evidence": [
+        {
+          "url": "https://www.laprensa.hn/sociales/eis-liderazgo-iii-edicion-aasca-ajedrez-AM29432543",
+          "title": "EIS reafirma su liderazgo en el AASCA Ajedrez",
+          "publisher": "La Prensa",
+          "supports": "23 February 2026: a school tournament gathered \"102 ajedrecistas de seis escuelas de Honduras y Nicaragua\"; \"En Honduras, el ajedrez ha crecido de manera sostenida gracias al trabajo de federaciones, clubes y centros educativos\"; the Federación Nacional de Ajedrez de Honduras (Fenah) was founded in 1975."
+        },
+        {
+          "url": "https://s3.chess-results.com/tnr1210054.aspx?lan=1",
+          "title": "Campeonato Nacional Escolar CONDEPOR 2025 (U-14 Masc.)",
+          "publisher": "Chess-Results (tournament database)",
+          "supports": "The 2025 national school championship run under CONDEPOR, the state sports commission, lists 51 players from Honduras in the under 14 boys section alone (last updated 6 July 2025)."
+        },
+        {
+          "url": "https://www.elheraldo.hn/revistas/siempre/los-ninos-de-erandique-tejen-vinculos-a-traves-del-juego-GH30262343",
+          "title": "Los niños de Erandique tejen vínculos a través del juego",
+          "publisher": "El Heraldo (Siempre)",
+          "supports": "21 April 2026: schools in Erandique, Lempira, received \"un set de juegos de mesa que incluye bingos, rompecabezas, ajedrez, dominó, entre otros\" after a board game day."
+        }
+      ],
+      "confidence": "medium",
+      "notes": "No membership total for Fenah was found. The FIDE development report for Honduras (2024) was downloaded but could not be read as text, so nothing from it is cited. The El Heraldo donation is supporting only. Ranked first because it is the only traditional game with organized play on record, not because it is shown to be the most played."
+    }
+  ],
+  "modern": [
+    {
+      "rank": 1,
+      "name": "Monopoly",
+      "localName": "Monopoly",
+      "slug": "monopoly",
+      "kind": "board",
+      "why": "Monopoly is the household classic named in family game guides in both El Heraldo and La Prensa.",
+      "evidence": [
+        {
+          "url": "https://www.elheraldo.hn/utilidad/saludybelleza/es-tiempo-de-jugar-todos-en-familia-y-sobre-la-mesa-MPEH1392691",
+          "title": "Es tiempo de jugar todos en familia y sobre la mesa (headline taken from the URL)",
+          "publisher": "El Heraldo",
+          "supports": "9 July 2020: \"el eterno Monopoly, que todos habremos jugado en casa de la abuela\", named with Risk, Pictionary and Jenga as the most popular options."
+        },
+        {
+          "url": "https://www.laprensa.hn/amiga/familiayhogar/7-juegos-de-mesa-para-fortalecer-el-lazo-familiar-LBLP1403549",
+          "title": "7 juegos de mesa para fortalecer el lazo familiar",
+          "publisher": "La Prensa (Amiga)",
+          "supports": "24 August 2020: \"De reinventar la jugada se encargan el Monopoly con sus diversas versiones\", in a list with Risk, Catán, Concept, Dixit and Sequence."
+        }
+      ],
+      "confidence": "low",
+      "notes": "Both are general lifestyle pieces from the 2020 lockdown; neither measures play in Honduras. No Honduran edition, championship, or sales figure was found."
+    }
+  ],
+  "openQuestions": "Only two traditional games and one modern game could be defended. Dominoes was searched in Honduran outlets (La Prensa, El Heraldo, La Tribuna, Proceso Digital, TuNota, Diez) and by city; no federation, league, tournament, or feature turned up, only its place in the Erandique donation set, so it is left out. Card games: English Wikipedia and an unsourced rules site mention a Honduran variant of desmoche called conquién (and the rules site (catsatcards.com) calls desmoche Honduras's most popular card game), but no Honduran source confirms it. Checkers, parchís, ludo, UNO and Jenga had no Honduran coverage beyond Jenga's one mention in the 2020 El Heraldo piece, which is not enough on its own; Risk and Pictionary appear in the same piece. Yu-Gi-Oh! was dropped: La Prensa reported 152 players at a Konami Regional Qualifier in San Pedro Sula on 5 January 2025, and Diez covered another in 2024, but all the events come from one store, Industrial Illusions Company, which the single venue rule does not allow. A Diez headline about Honduran players heading to One Piece Card Game regional championships is likewise not enough. No board game café was found in Tegucigalpa or San Pedro Sula. Tiempo and La Tribuna blocked automated access, and the Secretaría de Educación page that lists chess among school sports disciplines timed out, so none of them is cited. A Honduran survey of leisure or toy sales by title, a Fenah membership count, or ethnographic work from UNAH on card games would change this file the most. Lotería was dropped on review: all its evidence was coverage of one product launch (the Lotería Catracha deck), which shows a product exists, not how widely the game is played."
+}
