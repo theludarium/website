@@ -106,7 +106,7 @@ Start on graph paper. You can use the free template pack at the end of this arti
 4. **Guess a tier.** Write easy, tricky, or nasty on it. You will check that guess when you test.
 5. **Avoid fragile parts.** Thin necks and long skinny points snap in wood, especially across the grain. Keep any narrow part at least 1/2 inch wide, or 2 squares.
 
-Give every piece a name. Names make a set easier to teach and much more fun to bid on.
+Give every piece a name. Names make a set easier to teach and much more fun to bid on. When your set is done, send us a photo for the [reader gallery](/stacking-set/#gallery).
 
 ## Should you make a cardboard prototype first?
 

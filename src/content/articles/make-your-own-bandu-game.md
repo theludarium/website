@@ -37,7 +37,7 @@ The bidding is what makes it a game and not just a toy. On each turn a piece is 
 
 **2. Build it with no power tools.** Unfinished wood shapes, balls, eggs, and dowel offcuts from a craft store can be glued and sanded into a fine set in an afternoon. This is the best route with kids. See [How to Make a DIY Stacking Game With No Saw](/articles/no-saw-diy-stacking-game/).
 
-**3. Build it in a shop.** With a coping saw, scroll saw, or band saw, you can cut a full set of profile pieces from a single board. Our step-by-step guide, with a cut list and tips for clean cuts, is [How to Build a Bandu-Style Stacking Set](/articles/build-a-bandu-style-stacking-set/).
+**3. Build it in a shop.** With a coping saw, scroll saw, or band saw, you can cut a full set of profile pieces from a single board. Our step-by-step guide, with a cut list and tips for clean cuts, is [How to Build a Bandu-Style Stacking Set](/articles/build-a-bandu-style-stacking-set/). If you have a laser cutter, CNC router, or 3D printer, the [Stacking Set Maker Pack](/stacking-set/#maker-pack) has the same pieces as ready-to-cut files.
 
 ## What is in The Ludarium stacking set?
 
@@ -73,6 +73,9 @@ Yes, and it is the most fun part. A good stacking piece is not just a weird shap
 3. [How to Build a Bandu-Style Stacking Set](/articles/build-a-bandu-style-stacking-set/): the shop build, with templates and a cut list.
 4. [How to Design Your Own Stacking Game Pieces](/articles/design-stacking-game-pieces/): what makes a piece hard, and how to balance a set.
 5. [How to Make a DIY Stacking Game With No Saw](/articles/no-saw-diy-stacking-game/): craft-store shapes, glue, and sandpaper.
+6. [How to Make a Giant Yard Stacking Game](/articles/giant-yard-stacking-game/): the whole set at three times the size, for parties and picnics.
+
+The templates, the maker files, the guides, and a gallery of reader sets all live on one page: [The Ludarium stacking set](/stacking-set/).
 
 If you enjoy making game pieces, our guide on [how to make your own board game](/articles/how-to-make-your-own-board-game/) is a good next step, and [how to play Jenga](/articles/how-to-play-jenga/) covers the stacking game almost everyone already owns.
 

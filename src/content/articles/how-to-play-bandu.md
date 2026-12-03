@@ -119,7 +119,7 @@ Several of these come straight from Bausack's own list of games. The rest are si
 
 ## How do you play with a homemade set?
 
-Bandu works with any pile of stackable odd shapes, which is why it makes such a good build project. Our [shop build guide](/articles/build-a-bandu-style-stacking-set/) walks through cutting a full set, and the [no-saw version](/articles/no-saw-diy-stacking-game/) uses things you can buy or find.
+Bandu works with any pile of stackable odd shapes, which is why it makes such a good build project. Our [shop build guide](/articles/build-a-bandu-style-stacking-set/) walks through cutting a full set, and the [no-saw version](/articles/no-saw-diy-stacking-game/) uses things you can buy or find. For a backyard party, try the [giant yard version](/articles/giant-yard-stacking-game/).
 
 To play with a homemade set:
 

@@ -1,0 +1,362 @@
+---
+// The Ludarium stacking set: home for the Bandu-style DIY project. Free templates (Kit offer),
+// the paid maker pack (Lemon Squeezy), the build guides, and a reader gallery.
+// Data lives in src/lib/stacking-set.ts; the free offer copy in KIT_OFFER_FORMS['stacking-set'].
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import NewsletterForm from '@/components/NewsletterForm.astro';
+import { Image } from 'astro:assets';
+import type { ImageMetadata } from 'astro';
+import { SITE } from '@/lib/site';
+import { CONTACT_EMAIL, KIT_OFFER_FORMS } from '@/lib/config';
+import { MAKER_PACK as pack, STACKING_GALLERY, STACKING_GUIDES } from '@/lib/stacking-set';
+import packImage from '@/assets/stacking-set/maker-pack.jpg';
+
+const offer = KIT_OFFER_FORMS['stacking-set'];
+const buyLabel = `Buy the maker pack, ${pack.price}`;
+
+const galleryFiles = import.meta.glob<{ default: ImageMetadata }>('/src/assets/stacking-set/gallery/*', { eager: true });
+const gallery = STACKING_GALLERY.map((g) => ({ ...g, image: galleryFiles[`/src/assets/stacking-set/gallery/${g.file}`]?.default })).filter((g) => g.image);
+
+const mailSubject = encodeURIComponent('My stacking set');
+const mailBody = encodeURIComponent('Hi! Here are photos of my stacking set.\n\nFirst name:\nCity:\nWhat I made it from:\n\nYou may share these photos on theludarium.com with my first name and city.');
+
+const ways = [
+  {
+    title: 'Paper templates',
+    price: 'Free',
+    body: 'Full-size patterns for 24 pieces, a cut list, a design grid, and the rules on one card. Trace them onto a board and cut with a coping saw, scroll saw, or band saw.',
+    href: '#templates',
+    cta: 'Get the free templates',
+  },
+  {
+    title: 'Maker files',
+    price: pack.price,
+    body: 'Laser SVG and CNC DXF files for every piece, plus STL files to 3D print all 30 pieces, from the base block to the egg.',
+    href: '#maker-pack',
+    cta: 'See the maker pack',
+  },
+  {
+    title: 'Giant yard set',
+    price: 'In the maker pack',
+    body: 'Every piece at three times full size, cut from 2x lumber, with poster patterns to print at a copy shop. Built for parties, picnics, and team days.',
+    href: '/articles/giant-yard-stacking-game/',
+    cta: 'Read the giant set guide',
+  },
+];
+
+const packContents = [
+  'Laser SVG files for all 24 profile pieces and the base block, plus every piece nested on one 24 inch sheet',
+  'CNC DXF files in millimeters, plus a nested sheet',
+  'STL files for all 30 pieces: 24 profile pieces at 3/4 inch thick, the base block, and the column, drum, cube, ball, and egg',
+  'The giant yard set: every piece at 3 times full size as SVG and DXF, and 24 by 36 inch poster patterns',
+  'A README with cutting, 3D printing, and giant-build notes',
+];
+
+const faqs = [
+  {
+    q: 'Is this the real Bandu?',
+    a: 'No. It is a Bandu-style set: the same kind of balance and bidding game, with 24 original pieces we designed. Bandu and Bausack are trademarks of their owners, and The Ludarium is not affiliated with either.',
+  },
+  {
+    q: 'What do I need to use the maker files?',
+    a: 'A laser cutter or CNC router that can cut your chosen stock, or a 3D printer and slicer software. The profile pieces are designed for 3/4 inch stock. Many hobby lasers cut only 1/4 inch, so the README explains how to laminate three layers into one piece.',
+  },
+  {
+    q: 'Can I sell sets I make?',
+    a: `Make as many sets as you like for yourself, your family, your classroom, your club, or as gifts. Please do not share or resell the files. If you would like to sell finished sets, email ${CONTACT_EMAIL} and ask first.`,
+  },
+  {
+    q: 'Do the free templates and the maker pack have the same pieces?',
+    a: 'Yes. Both have the same 24 original shapes at the same size. The templates are paper patterns to trace; the maker pack is digital files for machines, plus the giant set.',
+  },
+  {
+    q: 'How do I share photos of my set?',
+    a: `Email your photos to ${CONTACT_EMAIL} with your first name, your city, and a line saying we may share them. We show first names and cities only.`,
+  },
+];
+
+const productLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Product',
+  name: pack.name,
+  description: 'Laser SVG, CNC DXF, and 3D print STL files for an original 24-piece Bandu-style stacking game, plus giant yard-set patterns.',
+  image: new URL(packImage.src, SITE.url).href,
+  brand: { '@type': 'Brand', name: SITE.name },
+  offers: {
+    '@type': 'Offer',
+    price: pack.price.replace('$', ''),
+    priceCurrency: 'USD',
+    availability: 'https://schema.org/InStock',
+    url: new URL('/stacking-set/', SITE.url).href,
+  },
+};
+
+const faqLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+};
+---
+
+<BaseLayout
+  title="The Ludarium Stacking Set: Make a Bandu-Style Game"
+  description="Make your own Bandu-style stacking game: free full-size templates, laser, CNC, and 3D print files, a giant yard set, build guides, and a gallery of reader sets."
+  image={packImage.src}
+  imageAlt={pack.alt}
+>
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(productLd)} />
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(faqLd)} />
+
+  <section class="ss-hero">
+    <div class="container ss-hero__grid">
+      <div>
+        <p class="eyebrow">Make your own game</p>
+        <h1>Build a stacking game your table will fight over.</h1>
+        <p class="lede">
+          Odd wooden shapes, a bowl of beans, and one goal: be the last tower standing. Make the whole set yourself, from
+          one board, a laser cutter, a 3D printer, or a pile of 2x12s for the yard.
+        </p>
+        <p class="ss-hero__links">
+          <a class="button" href="#templates">Get the free templates</a>
+          <a class="ss-hero__secondary" href="#maker-pack">Maker files, {pack.price}</a>
+        </p>
+      </div>
+      <img
+        class="ss-hero__pieces"
+        src="/articles/stacking-set/pieces.svg"
+        alt="The 24 stacking set pieces in three rows: easy, tricky, and nasty."
+        width="1100"
+        height="975"
+        loading="eager"
+      />
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="ss-ways-title">
+    <div class="container">
+      <h2 id="ss-ways-title">Three ways to build it</h2>
+      <ul class="ss-ways">
+        {ways.map((w) => (
+          <li class="card ss-way">
+            <p class="eyebrow">{w.price}</p>
+            <h3>{w.title}</h3>
+            <p>{w.body}</p>
+            <a href={w.href}>{w.cta}</a>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <section class="section ss-templates" id="templates" aria-labelledby="ss-templates-title">
+    <div class="container ss-narrow">
+      <div class="card ss-offer">
+        <h2 id="ss-templates-title">{offer.heading}</h2>
+        <p>{offer.lede}</p>
+        <NewsletterForm id="stacking-templates" buttonLabel={offer.buttonLabel} formAction={offer.action} />
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="maker-pack" aria-labelledby="ss-pack-title">
+    <div class="container ss-pack">
+      <a class="ss-pack__image" href={pack.checkout} rel="noopener" aria-label={`${buyLabel} on Lemon Squeezy`}>
+        <Image src={packImage} alt={pack.alt} widths={[480, 800, 1200]} sizes="(max-width: 52rem) 100vw, 32rem" />
+      </a>
+      <div>
+        <p class="eyebrow">{pack.eyebrow}</p>
+        <h2 id="ss-pack-title">The {pack.name}</h2>
+        <p>Cut the set on a laser or CNC, print it in plastic, or build it giant. One zip file with:</p>
+        <ul class="ss-list">
+          {packContents.map((c) => <li>{c}</li>)}
+        </ul>
+        <div class="ss-buy">
+          <a class="button" href={pack.checkout} rel="noopener">{buyLabel}</a>
+          <span class="ss-small">Checkout by Lemon Squeezy. Instant download.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="ss-guides-title">
+    <div class="container">
+      <h2 id="ss-guides-title">The guides</h2>
+      <ol class="ss-guides">
+        {STACKING_GUIDES.map((g) => (
+          <li class="card">
+            <a href={g.href}><strong>{g.title}</strong></a>
+            <p>{g.line}</p>
+          </li>
+        ))}
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" id="gallery" aria-labelledby="ss-gallery-title">
+    <div class="container">
+      <h2 id="ss-gallery-title">Sets our readers made</h2>
+      {gallery.length > 0 ? (
+        <ul class="ss-gallery">
+          {gallery.map((g) => (
+            <li class="card">
+              <figure>
+                <Image src={g.image!} alt={g.alt} widths={[320, 640]} sizes="(max-width: 36rem) 100vw, 20rem" />
+                <figcaption>
+                  <strong>{g.name}, {g.city}.</strong> {g.caption}
+                </figcaption>
+              </figure>
+            </li>
+          ))}
+        </ul>
+      ) : (
+        <p class="ss-gallery__empty">No sets here yet. Yours could be the first.</p>
+      )}
+      <div class="card ss-share">
+        <h3>Show us your set</h3>
+        <p>
+          Made a set from our templates, your own designs, or a box of craft shapes? Email a photo or two to{' '}
+          <a href={`mailto:${CONTACT_EMAIL}?subject=${mailSubject}&body=${mailBody}`}>{CONTACT_EMAIL}</a> with your first
+          name, your city, and a line saying we may share it. We show first names and cities only.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="ss-faq-title">
+    <div class="container ss-narrow">
+      <h2 id="ss-faq-title">Questions</h2>
+      {faqs.map((f) => (
+        <details class="ss-faq">
+          <summary>{f.q}</summary>
+          <p>{f.a}</p>
+        </details>
+      ))}
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .ss-hero {
+    padding-block: var(--space-9) var(--space-7);
+  }
+  .ss-hero__grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+    gap: var(--space-8);
+    align-items: center;
+  }
+  .ss-hero h1 {
+    font-size: var(--text-4xl);
+    max-width: 16ch;
+  }
+  .ss-hero__links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-4);
+    align-items: center;
+    margin-top: var(--space-5);
+  }
+  .ss-hero__secondary {
+    font-weight: 600;
+  }
+  .ss-hero__pieces {
+    width: 100%;
+    height: auto;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-lg);
+    background: #fff;
+  }
+  .ss-ways,
+  .ss-guides,
+  .ss-gallery {
+    list-style: none;
+    padding: 0;
+    margin: var(--space-5) 0 0;
+    display: grid;
+    gap: var(--space-5);
+    grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+  }
+  .ss-way h3 {
+    margin: 0 0 var(--space-2);
+  }
+  .ss-way a {
+    font-weight: 600;
+  }
+  .ss-guides li p {
+    margin: var(--space-2) 0 0;
+    color: var(--color-text-muted);
+  }
+  .ss-narrow {
+    max-width: 44rem;
+  }
+  .ss-offer h2 {
+    margin-top: 0;
+  }
+  .ss-pack {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: var(--space-8);
+    align-items: center;
+  }
+  .ss-pack__image img {
+    width: 100%;
+    height: auto;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-lg);
+  }
+  .ss-pack h2 {
+    margin-top: 0;
+  }
+  .ss-list {
+    padding-left: 1.2em;
+  }
+  .ss-list li {
+    margin-bottom: var(--space-2);
+  }
+  .ss-buy {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-4);
+    align-items: center;
+    margin-top: var(--space-5);
+  }
+  .ss-small {
+    font-size: var(--text-sm);
+    color: var(--color-text-muted);
+  }
+  .ss-gallery figure {
+    margin: 0;
+  }
+  .ss-gallery img {
+    width: 100%;
+    height: auto;
+    border-radius: var(--radius-md);
+  }
+  .ss-gallery figcaption {
+    margin-top: var(--space-3);
+    font-size: var(--text-sm);
+  }
+  .ss-gallery__empty {
+    color: var(--color-text-muted);
+  }
+  .ss-share {
+    margin-top: var(--space-6);
+  }
+  .ss-share h3 {
+    margin-top: 0;
+  }
+  .ss-faq {
+    border-bottom: 1px solid var(--color-border);
+    padding-block: var(--space-4);
+  }
+  .ss-faq summary {
+    cursor: pointer;
+    font-weight: 600;
+  }
+  @media (max-width: 52rem) {
+    .ss-hero__grid,
+    .ss-pack {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

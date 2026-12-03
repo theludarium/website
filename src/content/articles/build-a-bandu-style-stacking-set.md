@@ -126,7 +126,13 @@ No. Small wobbles in a cut are fine, and they make each set its own. What matter
 All the profile pieces are 3/4 inch thick, the thickness of a 1x4. Thinner pieces stand on less wood and fall more easily. Thicker ones make the game gentler.
 
 **Can I use a laser cutter or a CNC?**
-Yes, if the machine can cut 3/4 inch hardwood. Trace the shapes from the templates into your design software, checking each one against the cut list.
+Yes, if the machine can cut 3/4 inch hardwood. You can trace the shapes from the templates into your design software, checking each one against the cut list, or skip the tracing: the [Stacking Set Maker Pack](/stacking-set/#maker-pack) has laser SVG and CNC DXF files for every piece, plus STL files for a 3D printer.
+
+**Can I make a bigger set for the yard?**
+Yes. Our guide to a [giant yard stacking game](/articles/giant-yard-stacking-game/) scales every piece up three times and cuts them from 2x lumber.
+
+**Can I show you my set?**
+Please do. Send a photo for the [reader gallery](/stacking-set/#gallery).
 
 **How do I store the set?**
 In a cloth bag, with the beans in a small pouch or jar. Drawing pieces from a bag also keeps the game a surprise.

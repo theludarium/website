@@ -16,6 +16,8 @@ import holoceneImage from '@/assets/calendars/holocene-2027.jpg';
 import deepCut from '@/assets/board-games/deep-cut.jpg';
 import { SHOP_URL } from '@/lib/merch';
 import teesImage from '@/assets/merch/tees.jpg';
+import { MAKER_PACK } from '@/lib/stacking-set';
+import makerPackImage from '@/assets/stacking-set/maker-pack.jpg';
 const boardGameImages: Record<string, ImageMetadata> = { 'deep-cut': deepCut };
 const calendarImages: Record<string, ImageMetadata> = { 'holocene-2027': holoceneImage };
 
@@ -52,9 +54,9 @@ const GROUPS = [
 
 // "New at the table": the three newest things. Change these as new products land.
 const NEW_PICKS = [
+  { href: '/stacking-set/#maker-pack', image: makerPackImage, alt: MAKER_PACK.alt, eyebrow: 'Build it yourself', name: 'Stacking Set Maker Pack', line: 'Laser, CNC, and 3D print files for a wooden stacking game.' },
   { href: '/store/deep-cut/', image: deepCut, alt: 'The Deep Cut cover and game sheets fanned out', eyebrow: 'Board game', name: 'Deep Cut', line: 'A cooperative print-and-play game set in Arkham.' },
   { href: '/store/holocene-calendar-2027/', image: holoceneImage, alt: 'Pages from the 12,000 Years of Play calendar', eyebrow: 'Calendar', name: '12,000 Years of Play', line: 'A 2027 calendar of the games that shaped play.' },
-  { href: '#tees', image: teesImage, alt: 'A brown tee printed with a small bird and a lightning bolt', eyebrow: 'Tees and hoodies', name: 'The Ludarium shop', line: '25 designs other players will recognize.' },
 ];
 ---
 
@@ -119,6 +121,25 @@ const NEW_PICKS = [
               </div>
             </li>
           ))}
+        </ul>
+      </div>
+
+      <div class="store-sub" id="build-it">
+        <h3 class="store-sub__title">Build it yourself</h3>
+        <p class="store-sub__lede">Files to make a wooden stacking game on a laser cutter, CNC router, or 3D printer. The paper templates are free.</p>
+        <ul class="store-pdfs__grid">
+          <li class="card store-pdf store-card">
+            <Image src={makerPackImage} alt={MAKER_PACK.alt} widths={[200, 400]} sizes="200px" />
+            <div class="store-pdf__body">
+              <p class="eyebrow">{MAKER_PACK.eyebrow}</p>
+              <h4>{MAKER_PACK.name}</h4>
+              <p class="store-pdf__meta">{MAKER_PACK.blurb}</p>
+              <div class="store-pdf__actions">
+                <a class="button" href={MAKER_PACK.checkout} rel="noopener">Buy the files, {MAKER_PACK.price}</a>
+                <a href="/stacking-set/">Free templates and guides</a>
+              </div>
+            </div>
+          </li>
         </ul>
       </div>
 
@@ -557,8 +578,13 @@ const NEW_PICKS = [
   }
 
 
+  .store-pdf__body {
+    min-width: 0;
+  }
+
   @media (max-width: 36rem) {
-    .store-book {
+    .store-book,
+    .store-pdf {
       flex-direction: column;
       align-items: flex-start;
     }

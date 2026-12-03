@@ -188,7 +188,7 @@ About five per player, plus a few spares. Make sure roughly a quarter are easy a
 
 ## Bring it to a table
 
-A stacking game made from craft-store wood plays just as loud as one from a woodshop. Spend an afternoon gluing and sanding, then bring the bag to a table and let the bidding begin. If you want to draw your own shapes next, start with our guide to [designing stacking game pieces](/articles/design-stacking-game-pieces/).
+A stacking game made from craft-store wood plays just as loud as one from a woodshop. Spend an afternoon gluing and sanding, then bring the bag to a table and let the bidding begin. If you want to draw your own shapes next, start with our guide to [designing stacking game pieces](/articles/design-stacking-game-pieces/). Proud of how it turned out? Send a photo for the [reader gallery](/stacking-set/#gallery).
 
 Bandu and Bausack are trademarks of their owners, and The Ludarium is not affiliated with either.
 
