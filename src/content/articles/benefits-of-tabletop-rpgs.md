@@ -75,6 +75,8 @@ Compare that with the other common adult escape, which is watching something alo
 
 Americans report [fewer close friends than they did in 1990](https://www.americansurveycenter.org/research/the-state-of-american-friendship-change-challenges-and-loss/): the share with no close friends rose from 3 to 12 percent, and the share with ten or more fell from a third to about one in eight. The third places where people used to meet by habit have thinned out. A weekly RPG group is a third place that fits in a dining room. It is one reason we are building a lounge in Indianapolis, and one reason this category of our writing exists at all.
 
+The streaming side keeps growing too. Critical Role, a group of voice actors who play D&D on camera, turned its first two campaigns into animated series on Prime Video: [The Legend of Vox Machina](https://www.amazon.com/gp/video/detail/B09PZG2979?tag=cubecommonw0a-20) and [The Mighty Nein](https://www.amazon.com/gp/video/detail/B0F5MNKJZ9?tag=cubecommonw0a-20). A home game became a television series, which says a lot about how much people want to watch friends tell a story together.
+
 People are not playing pretend because they have regressed. They are playing because it is one of the few structures left that reliably gets a group of adults in a room, paying attention to each other, every week, for years.
 
 ## What should a skeptic do with this?

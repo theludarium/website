@@ -96,6 +96,8 @@ For most kids ten and up, yes. It teaches reading, math, patience, and losing gr
 
 Because the game is deep enough to reward decades of play, and because the table is where their friends are.
 
+**Want the origin story?** [Igniting the Spark: The Story of Magic: The Gathering](https://www.amazon.com/gp/video/detail/B0FHBS47Q9?tag=cubecommonw0a-20) is a 2025 documentary about how Richard Garfield and a tiny Wizards of the Coast made the game. It premiered at Gen Con in Indianapolis and streams free with ads on Prime Video. Here is [what the Magic documentary covers](/articles/igniting-the-spark-magic-documentary/).
+
 ## Keep the lessons, keep the table
 
 If Magic taught you something that stuck, we would like to hear it. The Ludarium newsletter sends new pieces on what games teach and why playing together matters, If you are a former player who wants back in, [Cube Commonwealth](/articles/cube-draft-indianapolis/), our Indianapolis Cube group, is relaunching as part of The Ludarium. Subscribe to hear when the first night is set.

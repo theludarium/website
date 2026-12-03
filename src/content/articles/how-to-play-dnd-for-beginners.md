@@ -91,6 +91,8 @@ It also helps to know what D&D is not. It is not improv theater with a grade at 
 
 **Looking for a book that reads like a campaign?** [Dungeon Crawler Carl](/articles/dungeon-crawler-carl-for-rpg-players/) is a novel series built from everything RPG players know: levels, loot, a party, and a game master who enjoys the chaos.
 
+**Want a taste before game night?** [The Legend of Vox Machina](https://www.amazon.com/gp/video/detail/B09PZG2979?tag=cubecommonw0a-20) on Prime Video is an animated series based on a real D&D campaign played by the voice actors of Critical Role. It shows the story side of the game, the friendships and the chaos, rather than the rules. It is made for adults.
+
 ## Where the world plays it
 
 Dungeons & Dragons ranks among the most popular modern games in [Australia](/world/australia/) on The Game Atlas. The Atlas also ranks it in [New Zealand](/world/new-zealand/). Explore what every country plays on [The Game Atlas](/world/).

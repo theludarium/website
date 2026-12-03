@@ -100,6 +100,8 @@ The cheapest way in is a [one page RPG](/articles/one-page-rpgs/): print a sheet
 
 **Looking for a book that reads like a campaign?** [Dungeon Crawler Carl](/articles/dungeon-crawler-carl-for-rpg-players/) is a novel series built from everything RPG players know: levels, loot, a party, and a game master who enjoys the chaos.
 
+**Want to see where a long campaign can go?** [The Legend of Vox Machina](https://www.amazon.com/gp/video/detail/B09PZG2979?tag=cubecommonw0a-20) is an animated series on Prime Video based on the first D&D campaign of Critical Role, a group of voice actors who play on camera. [The Mighty Nein](https://www.amazon.com/gp/video/detail/B0F5MNKJZ9?tag=cubecommonw0a-20) adapts their second campaign. Vox Machina is rated TV-MA, and both are made for adults. They show the story a table can build over years, not what a session looks like, so treat them as inspiration rather than a lesson.
+
 ## FAQ
 
 ### Is D&D the same thing as a tabletop RPG?

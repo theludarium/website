@@ -658,3 +658,10 @@ Levi approved three new morning jobs. ChatGPT search leans on Bing's index and A
 - **One click, no second form.** Students are already confirmed, so the links are Kit link triggers (rules 5743249 to 5743252) that add the `LL:` tag and start that letter's welcome. They land on `/newsletter/joined/<letter>/`.
 - **Lead letter by course:** Cube for Magic and Cube draft, Tabletop for the rest, with all four letters offered.
 - **Known risk:** some work email scanners open links, which could add someone who never clicked. The joined page and the welcome email let them reply to be taken off.
+
+## 2026-12-02: Prime Video links go to the title page
+
+- Levi asked to promote Prime Video (he had seen a $6 bounty). Amazon's rate card (Associates Central, Rate Plan) pays $5 for a Prime member's first eligible stream and $0.25 a stream after that, from a link to the title's own page; the $6 is for add-on channel trials such as Paramount+, and a Prime trial pays $12 until 2026-12-31 from `amazon.com/prime`.
+- So every mention links the show's page: `https://www.amazon.com/gp/video/detail/<ASIN>?tag=cubecommonw0a-20`. The rehype plugin marks it sponsored and the article page adds the disclosure, as with game links. ASINs come from web search restricted to amazon.com, never from fetching Amazon pages.
+- Prefer titles included with Prime (only those earn the stream bounties). Status checked on JustWatch US 2026-12-02: The Hobby, Under the Boardwalk, Going Cardboard, Vox Machina and The Mighty Nein included; Igniting the Spark free with ads; Gamemaster, The Game Designers and The Next Great American Game rent or buy. Catalogs change: recheck before relying on a status.
+- Mentions in six existing articles plus four new ones (`board-game-documentaries`, `the-hobby-tales-from-the-tabletop`, `igniting-the-spark-magic-documentary`, `under-the-boardwalk-monopoly-documentary`), added during the new-page pause at Levi's request.
