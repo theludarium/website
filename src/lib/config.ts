@@ -97,6 +97,15 @@ export const KIT_OFFER_FORMS = {
     lede: 'A free print-and-play kit: an 8 by 8 board, a bonus 7 by 8 board, 32 pieces to cut out, and the rules on one page. Confirm your email and the PDF downloads right away.',
     buttonLabel: 'Send me the board',
   },
+  'stacking-set': {
+    // Kit form "Offer: Stacking set templates" (10277238, duplicated from the Ludus Latrunculorum offer):
+    // double opt-in, incentive download ludarium-stacking-set-templates.pdf (built by
+    // tools/print-and-play/stacking-set/build.mjs; upload it again after a rebuild).
+    action: 'https://app.kit.com/forms/10277238/subscriptions',
+    heading: 'Get the free stacking set templates.',
+    lede: 'Full-size patterns for 24 wooden pieces, a cut list, a blank design grid, and the rules on one card. Confirm your email and the PDF downloads right away.',
+    buttonLabel: 'Send me the templates',
+  },
 } satisfies Record<string, { action: string; heading: string; lede: string; buttonLabel: string }>;
 
 export type KitOfferKey = keyof typeof KIT_OFFER_FORMS;
