@@ -8,6 +8,8 @@ draft: false
 ---
 A good Cube designer interview is not about which cards are in the Cube. The list is public; anyone can read it. The interview is for the things the list cannot tell you: what the designer was trying to do, what they tried that failed, how they decide, and what they would tell themselves five years ago. These twenty questions are built for that, grouped in five sets of four, with a note on what each answer tends to reveal.
 
+**The quick answer:** Ask about what the list cannot tell you: what the designer was trying to do, what failed, and how they decide. The twenty questions come in five sets of four: origin, structure, decisions, power, and reflection. Start with what was wrong with the first version, end with the next change, and stop after forty-five minutes to an hour.
+
 Use them for a podcast, a member spotlight, a Discord AMA or a long conversation at the bar after the draft. Ask them in roughly this order. The early ones are easy and build trust; the later ones only work once the designer has relaxed.
 
 ## Set 1: Origin

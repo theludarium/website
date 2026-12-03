@@ -6,7 +6,9 @@ category: Magic & Cube
 tags: ["The Hobbit Cube", "Hobbit MTG Cube", "Smaug the Magnificent Cube", "Bilbo Thief in the Night", "Universes Beyond Cube", "equipment in Cube", "Cube Commonwealth"]
 draft: false
 ---
-Magic: The Gathering | The Hobbit released on August 14, 2026 as a Standard-legal Universes Beyond set, and for The Hobbit Cube question the short answer is: a handful of strong legendary creatures, an equipment package that is better than most, and a lot of Limited-only tribal glue. If your Cube has an opinion about Universes Beyond cards, that opinion matters more here than any single rating; we cover the policy question in [supplemental sets and Cube](/articles/supplemental-sets-for-cube/). If you run them, read on for the slot calls.
+Magic: The Gathering | The Hobbit released on August 14, 2026 as a Standard-legal Universes Beyond set, and for The Hobbit Cube question the verdict is: a handful of strong legendary creatures, an equipment package that is better than most, and a lot of Limited-only tribal glue. If your Cube has an opinion about Universes Beyond cards, that opinion matters more here than any single rating; we cover the policy question in [supplemental sets and Cube](/articles/supplemental-sets-for-cube/). If you run them, read on for the slot calls.
+
+**The quick answer:** One keep and seven tests. Smaug the Magnificent is a keep at Legacy and Modern power and a test at Vintage. Bilbo, Thief in the Night and Gandalf, Goblins' Bane are worth testing, and Glamdring, Foe-hammer is the Equipment to try in spells Cubes. The Dwarf tribal and Treasure-matters cards stay in the box.
 
 Set facts from the [Wizards collecting article](https://magic.wizards.com/en/news/feature/collecting-the-hobbit): tabletop release August 14, 2026, code HOB, 183 cards in the main set plus five common dual lands, legal in all formats including Standard. Card text below was confirmed against Card Kingdom and mtg.wtf listings and is paraphrased.
 

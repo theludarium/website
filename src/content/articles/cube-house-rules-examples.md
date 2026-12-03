@@ -8,6 +8,8 @@ draft: false
 ---
 The best Cube house rules examples share one trait: they are written down. A rule that lives in the owner's head is a surprise for every new drafter. A rule in the primer is a promise. Below are twelve rules we have borrowed, adapted, or envied from public Cube primers, with wording you can use and the reason each exists.
 
+**The quick answer:** The twelve rules cover pre-dealt packs, late players, declared proxies, one table clock, face-down picks, an announced hate-draft, two-art basics, a 25-minute build, the duplicate voucher, a free first mulligan, best of three with a main-deck reset, and timed rounds. Start with pre-dealt packs, the 25-minute build, the free mulligan, and the reset, and write them into your primer.
+
 None of these is a standard. Every one is a choice, and the point of collecting them is to show what the choices are. For how to write the rules into your own primer, see [house rules worth writing down](/articles/cube-house-rules/); this article is the list that article asks you to fill in.
 
 ## Why do Cubes need house rules at all?

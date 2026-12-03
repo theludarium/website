@@ -8,6 +8,8 @@ draft: false
 ---
 A rotisserie draft lays the entire Cube face up on the table and has players pick one card at a time, in snake order, until everyone has a deck. It is the slowest way to draft a Cube and, for the right group, the most fun. Cube sealed is the fastest: deal everyone a pile and build. Team formats sit between, and turn an individual game into something a table does together.
 
+**The quick answer:** Cube sealed deals each player a pool, commonly 90 cards, and suits short nights, new players, and odd counts. Rotisserie lays the whole Cube face up for snake-order picks, 45 each, and takes four to six hours live. Team draft and Two-Headed Giant give the table a shared result. As a rule of thumb, run standard draft three weeks out of four.
+
 A weekly group that only ever runs eight-player booster-style draft is missing some of the best nights a Cube can offer. This article covers the three families of alternative formats, how to run each one, and which situations call for them. It assumes you already know [how to run a standard Cube draft](/articles/how-to-run-a-cube-draft/).
 
 ## How does Cube sealed work?

@@ -8,6 +8,8 @@ draft: false
 ---
 A Cube visual spoiler is the whole list laid out as card images, sorted by color and cost, on one scrolling page. For a drafter it is worth more than the primer and the changelog combined, because Magic players read card frames faster than they read card names. Ten seconds over a visual spoiler tells you how aggressive the red section is, how many planeswalkers blue has, and whether the gold cards are signposts or good-stuff.
 
+**The quick answer:** A visual spoiler shows the whole Cube as card images, sorted by color and then mana value, so a drafter sees its shape at a glance. On CubeCobra, use the visual spoiler view with the default sort, click Save as Default Sort, and link it from the primer. Print one for new-player nights and venues without phone signal.
+
 This article covers what a visual spoiler is for, how to sort it so it answers the right questions, how CubeCobra builds one from your list, and the cases where a printed version earns its paper. It sits in the middle of a series on Cube primers; the primer links to the spoiler, and the spoiler is where most readers end up.
 
 ## Why does a visual spoiler matter more than the text list?

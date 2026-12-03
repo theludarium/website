@@ -8,6 +8,8 @@ draft: false
 ---
 Glimpse draft is a pack-passing format for small groups where every pick costs the pack three cards: you keep one and remove two from the draft face down. The burned cards never come back. With two to four players, that single rule turns a thin draft into one that feels like a full pod, because the cards you pass are the cards you chose to let through.
 
+**The quick answer:** In Glimpse draft, each pick you take one card, burn two face down, and pass the rest. The standard two-player version deals 18 packs of 15, nine per player, and uses 270 cards. Each player ends with 45 cards, the same pool as a full eight-player draft, and builds a 40-card deck. For three or four players, our house guidelines use six or nine packs each.
+
 This article gives the procedure, the pack math for two, three, and four players, and the decisions that make the format interesting. It is the format we reach for when a Cube night draws four people instead of eight.
 
 ## Where does Glimpse draft come from?

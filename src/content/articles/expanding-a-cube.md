@@ -8,6 +8,8 @@ draft: false
 ---
 To expand a Cube well, add cards to roles, not to the pile. The failure mode is familiar: a tight 360 grows to 540 over a year of "this is too good to leave out," and the result drafts worse than the 360 did. Aggro gets thinner, lanes get vaguer, and the owner cannot say why. The cause is almost always the same. The new 180 cards were chosen for quality and the old 360 was chosen for structure, and structure is what a draft feels.
 
+**The quick answer:** Scale every section and every role by the same ratio. Going from 360 to 540 means multiplying each count by 1.5. Add lands first, deepen the lanes you have before adding new ones, and fill gaps from your bench before new sets. Then test over at least three drafts and expect to swap ten to twenty cards.
+
 Here is how to grow a Cube so that the bigger version is a bigger version of the same thing.
 
 ## Should you expand at all?

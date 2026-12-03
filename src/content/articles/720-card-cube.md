@@ -8,6 +8,8 @@ draft: false
 ---
 A 720 card Cube is two full eight-player drafts in one box: sixteen players, two pods, no card opened twice. That is its best argument and, for most groups, its only necessary one. The other reasons people build big (variety, room for every pet card, never having to cut) are real but come with costs that are easy to underestimate until you have drafted the thing a dozen times.
 
+**The quick answer:** A 720 card Cube helps most when your group regularly seats sixteen, because it runs two full eight-player pods at once and adds real variety. It hurts when lanes are sized like a 540, since each pod sees only half the cards and aggro suffers first. As a house guideline, give each lane 20 to 30 cards and keep the lane count at 8 to 10.
+
 This article is for owners considering 720, 810, 900, or larger. It covers what a big Cube does well, where it breaks, and how to build one that stays coherent.
 
 ## What does a 720-card Cube do that a 540 cannot?

@@ -8,6 +8,8 @@ draft: false
 ---
 Cube community design sounds like a contradiction, and it half is. A Cube with one owner has a point of view. A Cube built by committee has an average. But the owner who ignores the people drafting the list every week ends up with a Cube that is theirs and nobody else's, and then nobody else shows up. The useful position is in between, and it is more specific than "listen to feedback."
 
+**The quick answer:** Take input from the group, but keep one editor. Drafters know which lanes feel unbuildable, which cards are miserable to face, and which decks they love, so weigh those requests most. Ask every request to name a problem and a replacement, then post monthly swaps with reasons. The owner makes the final call on cards. The group can vote on structure once a year.
+
 This is about how to take input from a group without handing them the pen. It is written from the experience of running a Cube for a community that has opinions, and from watching other owners get this wrong in both directions.
 
 ## Why not just let the group decide?

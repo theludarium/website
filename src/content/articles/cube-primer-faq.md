@@ -8,6 +8,8 @@ draft: false
 ---
 The Cube primer FAQ is where the questions go that are asked at the table every week by someone new. It is the most practical section of the primer and the easiest to write, because you do not invent the questions; you collect them. If a question has been asked twice in a month, it goes in the FAQ, with a two-sentence answer and a link if the answer is longer than that.
 
+**The quick answer:** Fill the FAQ with the questions drafters ask at your table, not ones you invent. If a question has been asked twice in a month, it goes in. Answer each in two sentences: the direct answer, then the reason or exception. As a house guideline, keep it to eight to twelve questions, and reread it every three months to delete the ones nobody asks any more.
+
 This article covers how to collect the questions, how to answer them so they stop being asked, the fifteen or so that nearly every Cube's FAQ ends up holding, and the ones that belong elsewhere. It is part of a series on writing a Cube primer; the FAQ closes the primer, right after the philosophy and before the links.
 
 ## Where do FAQ questions come from?

@@ -8,6 +8,8 @@ draft: false
 ---
 Cube slot design is the habit of deciding what a card is for before deciding which card it is. A Cube with 540 good cards and no structure plays like a pile. A Cube with 540 named slots, each filled by the best card for that job, plays like a format. The difference is not the cards. It is the spreadsheet behind them.
 
+**The quick answer:** Split the Cube into sections, then name a job for every slot inside each section before you choose a card. In the spreadsheet, track at least name, section, mana value, role, lane, and creature or non-creature. Then every update is a swap. A new card goes in only if it beats the card already holding that slot.
+
 This article covers how to break a Cube into sections, how to turn sections into slots, and what columns your list needs so that every future update is a decision instead of a guess.
 
 ## What is the difference between a section and a slot?

@@ -8,6 +8,8 @@ draft: false
 ---
 The Cube primer archetypes section is the part drafters actually use. They skim the introduction, nod at the house rules, and then read the archetype list twice: once before their first draft, and again after they lose with a deck that was not a deck. If this section is good, your Cube teaches itself. If it is bad, the regulars teach it, badly, by word of mouth.
 
+**The quick answer:** Write one paragraph per lane, four to six sentences and under a hundred words. Each one gives the plan in one sentence, two or three signpost cards, the one count a drafter should hit, and what beats the deck. List only the lanes the Cube really supports, usually ten to fourteen for 540 cards and eight to ten for 360.
+
 The format we use is one paragraph per lane, built from four pieces: the plan in one sentence, two or three signpost cards, the curve or count that makes it work, and what beats it. This article explains each piece, shows worked examples, and lists the mistakes that turn the section into a wall.
 
 ## What is a lane, and how many should the section list?

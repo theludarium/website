@@ -8,6 +8,8 @@ draft: false
 ---
 Cutting the Power Nine is the easy part. The cards that are too strong for Cube once the Moxen are gone are the ones that were hiding behind them: Sol Ring, Mana Crypt, Library of Alexandria, Strip Mine, and a short list of engines that are fine in a Vintage lottery but take over a Legacy-band table. This is a list worth holding against every card you consider adding, and why each one is on it.
 
+**The quick answer:** Once the Power Nine are gone, three groups of cards still warp an unpowered Cube: fast mana like Sol Ring and Mana Crypt, lands like Library of Alexandria and Strip Mine, and engines like Necropotence, Tinker and Oath of Druids. Newer cards such as The One Ring and Oko, Thief of Crowns do the same work. This is a house guideline. Any you keep should be a deliberate, tested choice.
+
 The test for every card below is the same. Does it win games on its own when nothing else in the deck is broken? In a powered Cube, the answer is hidden because everything is broken. Remove Power and the answer becomes obvious at the table.
 
 ## Why does removing the Power Nine not fix the problem?

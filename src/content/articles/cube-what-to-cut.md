@@ -8,6 +8,8 @@ draft: false
 ---
 Cube cuts are where a list gets good. Adding cards is easy and fun; every owner has a stack of candidates. Cutting is where you learn what your Cube is for, because every cut is a statement about which cards did not serve it. This piece is a method for taking an overgrown Cube, in this case 600 cards, down to a tight 540, without gutting an archetype or losing a color's depth by accident.
 
+**The quick answer:** Cut by section first, then by role. Count each section against your target layout. In each over-full section, cut duplicated roles, cards that wheel, cards that never make a main deck, and cards outside the power band. Never cut cheap creatures in aggro colors, fixing lands, or an archetype's only enabler. Draft the 540 for two or three nights before the cuts are final.
+
 Sixty cuts sounds like a lot. Done by section and by role, it is an afternoon.
 
 ## Why does a Cube grow past its size?

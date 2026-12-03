@@ -8,6 +8,8 @@ draft: false
 ---
 Card advantage in Cube is the resource that decides long games, and in most Cubes one color has far more of it than the other four. Blue draws cards. Black pays life for them. Green attaches them to creatures. Red and white get a Wheel of Fortune and a Land Tax if they are lucky. When the engines are too strong or too concentrated, every long game becomes the same game, and the draft funnels into whichever color has the draw.
 
+**The quick answer:** Count the card advantage in each color and keep blue at roughly one and a half to two times the next color, not three or four times. As a house guideline for a 540-card Cube, that is about 14 slots for blue and 7 to 9 for each other color. Cap repeatable engines at three per color, move draw onto creatures, and give every color one true engine.
+
 This article names the engines that matter, sorts them by how much they take over, and lays out a per-color count that keeps the long game available to every drafter.
 
 ## Why is card advantage the hidden power level?

@@ -8,6 +8,8 @@ draft: false
 ---
 A chaos Cube is a Cube built to produce games nobody can predict. Where a normal Cube flattens variance so that skill decides more games, a chaos Cube turns variance up on purpose: coin flips, Warp World, cards that trade your deck for your opponent's, Un-set cards that ask you to do a dance, and a few honest bombs that end the game out of nowhere. It is the Cube for the night when eight competitive people want to laugh instead of grind.
 
+**The quick answer:** A chaos Cube is a curated singleton Cube built for high variance on purpose. Fill it with board-shuffling effects like Warp World, coin flips, dice, Un-cards, and a few big, slow bombs. As a house guideline, keep about 200 of 360 cards as ordinary playables at about peasant power so decks still function. Leave out locks that single out one player.
+
 Building one well is harder than it looks, because "put in all the silly cards" produces a box that is funny for one draft and tedious after. This article covers what a chaos Cube is and is not, the categories of card that create good chaos, the Un-card decision, and the structural slots that keep the games from falling over. For the rules-level side of draft-matters cards, see our [Conspiracy and draft-matters guide](/articles/conspiracy-cards-in-cube/).
 
 ## Chaos Cube or chaos draft?

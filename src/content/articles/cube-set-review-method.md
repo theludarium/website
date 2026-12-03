@@ -8,6 +8,8 @@ draft: false
 ---
 A Cube set review is not a ranking. Rankings are for people who have to pick one card from a pack. A Cube owner has to decide, for each candidate, whether it beats a specific card already in the list, and then prove it at the table. So our reviews follow one form for every card: name the slot, name the incumbent, call it pass, test, or keep, and log what happened. This article is that form, with the reasoning behind each field, so you can copy it.
 
+**The quick answer:** For every candidate, name its slot and the two to four incumbents it competes with, then call it pass, test, or keep. A test is proxied, swapped in for a named card, and drafted two or three times. Then keep it or cut it, and log the result so you never review the same card twice.
+
 If you have not read [how we evaluate new cards](/articles/how-to-evaluate-new-cards-for-cube/), start there. This is the paperwork that follows it.
 
 ## What does one card entry look like?

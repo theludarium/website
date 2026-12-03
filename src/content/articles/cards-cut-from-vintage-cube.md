@@ -8,6 +8,8 @@ draft: false
 ---
 The most interesting Vintage Cube cuts are not the weak cards. They are the famous ones: Tarmogoyf, Grave Titan, Wrath of God, Time Warp, Bazaar of Baghdad, Survival of the Fittest, Craterhoof Behemoth, Eternal Witness, Channel. Each left the MTGO Vintage Cube between August 2025 and October 2026, each with a one-line reason in the changelist, and each tells you something about what a powered Cube looks like now.
 
+**The quick answer:** Mostly yes, in our view. Of the twenty notable cuts in the table below, from Tarmogoyf and Grave Titan to Wrath of God, Time Warp and Bazaar of Baghdad, we call most deserved. Four are debatable: Survival of the Fittest, Crucible of Worlds, Glorybringer and Monastery Mentor. The common thread is that cards that do not act on entry are leaving, and package cards leave with their package.
+
 This article takes the notable cuts from the six 2026 update posts (plus the three late-2025 ones that set them up), gives the curator's stated reason, and adds our verdict. Dates are the update's go-live date. Sources are the mtgo.com posts linked in each section. The current list is at [mtgo.com/vintage-cube-cardlist](https://www.mtgo.com/vintage-cube-cardlist), effective October 7, 2026, and none of the cards below are on it unless noted.
 
 ## Which old staples did the Vintage Cube cut in 2026?

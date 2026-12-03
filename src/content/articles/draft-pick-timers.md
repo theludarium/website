@@ -8,6 +8,8 @@ draft: false
 ---
 A draft timer is the difference between a Cube night that ends at ten and one that ends at midnight. Eight players, three packs of fifteen, 45 picks each: at the official tournament pace that is about 30 minutes of drafting. Most casual tables take 50 to 70, and the extra time comes from a handful of picks and a handful of people.
 
+**The quick answer:** Our house schedule gives 60 seconds a pick with 15 to 12 cards left in the pack, then 40, 20, and 10 as the pack shrinks. That is about 25 minutes of picking across three packs, and the draft still fits under 45 with the usual delays. One visible timer run by the table, or a 40-minute hard stop, keeps the pace without timing anyone individually.
+
 This article gives the official per-pick times, the casual schedule we recommend, how to run a clock with no judge and no hard feelings, and the places a draft loses minutes that have nothing to do with picks.
 
 ## What is the official draft timer?

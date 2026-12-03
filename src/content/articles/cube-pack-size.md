@@ -8,6 +8,8 @@ draft: false
 ---
 Cube pack size is the quiet variable behind every draft. The standard is fifteen cards per pack, three packs, forty-five picks per player, because that is what retail boosters were when Cube was invented and it is what eight drafters times 360 cards divides into. Change the pack size and you change how many playables a deck sees, how loud signals are, how long the draft takes, and how much of the Cube gets opened. None of those are side effects. They are the draft.
 
+**The quick answer:** The standard Cube pack is fifteen cards. Three packs give each player 45 picks, about two picks for each of the 23 spells in a 40-card deck. Twelve-card packs let a 360 Cube seat ten players, with weaker decks and a faster draft. Eighteen-card packs give stronger decks, but eight players then open 432 cards, so you need a 540 Cube.
+
 This article gives the arithmetic for any pod and Cube size, then the design reasons to depart from fifteen.
 
 ## Why is 15 cards and 45 picks the standard?

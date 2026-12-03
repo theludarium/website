@@ -8,6 +8,8 @@ draft: false
 ---
 You can build a Cube fast if you stop treating it as a design project and treat it as an assembly job. Friday night you pick a skeleton and a list. Saturday you pull and buy cards. Sunday you sleeve, you draft it once, and you write down what broke. The Cube that exists on Sunday night is worth more than the perfect Cube that never leaves the spreadsheet.
 
+**The quick answer:** Treat the build as an assembly job, not a design project. On Friday, pick a 360-card skeleton and a published list to copy. On Saturday, pull cards from your collection and fill the gaps by buying, substituting, or proxying. On Sunday, sleeve the cards, run one test draft, and write down five to ten changes.
+
 This is a plan for anyone who wants to bring a Cube to the table within the week. It assumes a 360-card Cube at peasant or budget-legacy power. If you want the longer, more deliberate version, start with [how to build your first Cube](/articles/how-to-build-a-cube-mtg/) and come back here when you are ready to sprint.
 
 ## Why a weekend, and not a month?

@@ -8,6 +8,8 @@ draft: false
 ---
 The honest Cube archetypes count for a 360-card list is lower than most owners think. Ten two-color pairs is the default, and ten lanes is about what 360 cards can carry if every lane shares most of its cards with its neighbors. Add a storm deck, a Lands deck, and a five-color domain pile on top and something stops working. Usually it is the quiet lane nobody checks, and it is discovered by the drafter who ends up in it on Thursday night.
 
+**The quick answer:** A 360-card Cube can carry about ten lanes, one per two-color pair, with perhaps two or three stacked variants on top. As a house guideline, each lane needs 15 to 20 cards that are clearly for it, plus 30 or more that are fine in it. A 540 can hold ten pairs plus five or six separate strategies, but each deck gets slightly harder to assemble.
+
 This piece is about the arithmetic behind that. How many cards a lane needs, how overlap stretches a list, and how to tell when you have added a deck that cannot actually be drafted.
 
 ## How many cards does a lane need?

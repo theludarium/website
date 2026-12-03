@@ -8,6 +8,8 @@ draft: false
 ---
 Your Cube sideboard is every card you drafted that is not in your main deck, plus any basic lands you want. There is no 15-card limit, you do not have to swap one for one, and you may change your deck between every game of a match. Those three facts settle most arguments at a Cube table, and the rest of this article covers the ones they do not.
 
+**The quick answer:** Your sideboard is every card you drafted and did not play, plus any number of basic lands. There is no size limit and no one-for-one swap, as long as the deck stays at 40 cards or more. The rest of the Cube does not count. Before game one of each match, your deck goes back to the version you built.
+
 Sideboarding is also the most under-used skill in Cube. Most drafters build a deck and play it unchanged all night. The ones who win more often spent five minutes thinking about the 22 cards they did not play.
 
 ## What are the actual Limited sideboard rules?

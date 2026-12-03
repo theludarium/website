@@ -8,6 +8,8 @@ draft: false
 ---
 The Cube gold section is the set of multicolor cards, and its size does more to shape a draft than any other single count. Too small and color pairs have no identity; drafters take the best card in every pack and the decks all look alike. Too large and gold cards go late, drafters feel punished for committing to two colors, and the "wrong" pairs feel unsupported. The common range is 5 to 12 percent of the Cube, and where you land inside it depends on your fixing and your archetype count.
 
+**The quick answer:** As a house guideline, a medium-fixing 360 runs about 30 gold cards, three per color pair, and a medium-fixing 540 runs about 50, five per pair. Lighter fixing argues for fewer and heavier fixing for more. Split them evenly across pairs unless the Cube has a stated identity that supports some pairs more than others.
+
 This article gives numbers by Cube size, a method for splitting the section across pairs, and a note on the colorless section, which is the gold section's quiet partner.
 
 ## What does the gold section do in a draft?

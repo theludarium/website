@@ -8,6 +8,8 @@ draft: false
 ---
 Cube design trends move slower than Standard and faster than most owners notice. A Cube built from the best public lists in 2014 and left alone would feel strange today: too many planeswalkers, too few one-drops, a storm deck nobody can assemble, a gold section twice the size it needs to be, and almost no fixing for aggressive decks. None of those were mistakes at the time. They were the consensus.
 
+**The quick answer:** Since the early 2010s, aggro got real support, planeswalker counts fell, gold sections shrank, and fixing got broader. Power creep made maintenance heavier, and tools like CubeCobra made design more data-driven. A paper Cube should follow the trends that are about structure and be skeptical of the ones that are about the newest cards.
+
 This is a look at what shifted, why, and which of the shifts a paper Cube owner should take seriously. It is written from the public record, mostly the MTGO Vintage Cube updates and the lists on CubeCobra, and from a decade of running our own. Where we state a specific change from memory, it is tagged for the editor to confirm.
 
 ## What did a typical Cube look like around 2014?

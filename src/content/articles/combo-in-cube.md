@@ -8,6 +8,8 @@ draft: false
 ---
 Combo in Cube is a policy decision, not a card decision. Every Cube owner lands in one of three places: combo is a supported archetype with enough redundancy to draft on purpose, combo is tolerated as something that occasionally assembles itself, or combo is designed out. All three are defensible. What is not defensible is pretending to be in one place while the card list says another.
 
+**The quick answer:** All three policies are defensible, so pick one and make the list match it. Supported combo needs at least three cards for each half and, as a house guideline, takes 30 to 40 slots in a 540. Tolerated combo keeps only pieces that are playable on their own, so Splinter Twin stays and Thassa's Oracle goes. Designed out means each two-card kill loses one half, which suits a teaching Cube.
+
 This article names the combos that actually show up in Cube, counts how many pieces each one needs, and lays out what each of the three policies requires of your list.
 
 ## What counts as combo in a Cube?

@@ -8,6 +8,8 @@ draft: false
 ---
 Cube land count is three separate numbers that owners tend to blur into one. There is the fixing count (dual lands and their relatives, which decide how many colors a deck can play), the utility land count (lands that do something besides make mana), and the basic land count (the stack you bring to the table, which is not part of the Cube at all but decides whether a draft can finish). Each has its own logic.
 
+**The quick answer:** Count three things separately. Fixing lands come in cycles of ten. In a 360-card Cube, one cycle keeps decks to two colors, two cycles allow a splash, and three make three-color decks normal. As house guidelines, run 5 to 8 utility lands at 360 and bring 25 to 30 of each basic for eight players. Basics are not part of the Cube.
+
 Our companion piece on [Cube mana fixing](/articles/cube-mana-fixing/) covers which land cycles play best and what each fixing level does to the draft. This article is about the counts: how many of each kind, by Cube size, and how the land section fits into the rest of the list.
 
 ## How many fixing lands does a Cube need?

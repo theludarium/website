@@ -8,6 +8,8 @@ draft: false
 ---
 An artifact Cube is a Cube where artifacts are the main event instead of the colorless filler. Most cards are artifacts or care about artifacts; the colored cards exist to power them, protect them, or answer them. It is the clearest example of a Cube built around a card type rather than a color structure, and it drafts unlike anything else because the deepest column in the Cube is the one every drafter can play.
 
+**The quick answer:** Make the colorless section the biggest column and curve it like a color. As a house guideline, that is around 110 cards at 360 and 170 at 540. Keep green very small or drop it, and run only the strongest gold cards. Most lists are singleton, though the MTGO Artifact Cube ran four copies of each nongreen Bridge so artifact lands showed up in most packs.
+
 Magic Online ran an Artifact Cube for one week in December 2021, and Ryan Overturf's [Star City Games preview](https://articles.starcitygames.com/select/everything-i-know-about-artifact-cubes-debut-on-magic-online/) of it is the best public account of how such a Cube drafts. This article uses that Cube and a well-documented paper list as the reference points and covers the four decisions an artifact Cube owner has to make that no other Cube asks.
 
 ## What makes an artifact Cube different?

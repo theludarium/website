@@ -8,6 +8,8 @@ draft: false
 ---
 Signpost cards in a Cube do one job: they tell a drafter, in the middle of pack one, that a particular deck exists and these are its colors. A drafter who opens Mayhem Devil learns that Rakdos in this Cube is a sacrifice deck. One who opens Figure of Destiny learns that Boros is aggressive. The card does not have to be the best card in the lane. It has to be the clearest.
 
+**The quick answer:** A signpost card tells a drafter which deck a color pair supports. Pick cards that are unmistakably for one deck, show up early, and are worth taking. Clarity matters more than power. As a house guideline, run three to five gold cards per pair in a 360 Cube and five to seven in a 540, and make sure the Cube holds the deck each one promises.
+
 That distinction is the whole topic. A lot of Cubes treat the gold section as a place for the strongest two-color cards. The better use is as a set of labels, and labels are judged on legibility, not power.
 
 ## What makes a card a signpost?

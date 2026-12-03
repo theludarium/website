@@ -8,6 +8,8 @@ draft: false
 ---
 Lorwyn Eclipsed released on January 23, 2026, and the Lorwyn Eclipsed Cube question is the one we were asked most during spoiler season: are the new Incarnations as good as the originals? Mostly no, with one exception, and the set's best Cube cards are elsewhere: a Bitterblossom on a body, a returning Bloom Tender, a two-mana red creature that turns off counterspells, and five shock land reprints that lower the price of fixing. Calls below follow [the slot method](/articles/how-to-evaluate-new-cards-for-cube/).
 
+**The quick answer:** The two keeps are Bitterbloom Bearer, a Bitterblossom on a body, and the Bloom Tender reprint. Hexing Squelcher, Glen Elendra Guardian, Ajani, Oko and Deceit are tests. The new Incarnations are deliberately weaker than the originals, because evoking costs two colored mana rather than a card. The five shock land reprints help any Cube that runs shocks.
+
 Set facts from the [MTG Wiki](https://mtg.wiki/page/Lorwyn_Eclipsed): tabletop release January 23, 2026, set code ECL, 283 regular cards including 15 basics, with a separate 20-card Special Guests sheet. Card text is paraphrased from Card Kingdom and mtg.wtf listings.
 
 ## What does the set do, in one paragraph?

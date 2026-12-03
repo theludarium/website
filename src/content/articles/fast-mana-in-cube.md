@@ -8,6 +8,8 @@ draft: false
 ---
 Fast mana in a Cube is any card that gives you more mana this turn than it cost. The decision about how much of it to include is the single biggest lever on how fast your games end and how much the draft rewards the player who opened the right pack. This article lists the fast mana by tier, says what each tier does to a table, and gives four defensible places to stop.
 
+**The quick answer:** Fast mana is any card that gives you more mana this turn than it cost. More of it means more games decided by who drew the accelerant. For a weekly Cube with mixed experience levels, we recommend cutting the Moxen, Sol Ring and Mana Vault, and keeping Signets, Talismans, Elves and Dark Ritual. Write your line in the primer and apply it to new printings.
+
 A quick definition first. A land is not fast mana; it is your one drop per turn. A Signet is barely fast mana; it costs two and gives one back the same turn, netting zero, and only accelerates from turn three. A Mox is fast mana in its purest form: zero in, one out, every turn, forever.
 
 ## Why does fast mana matter more in Cube than in constructed?

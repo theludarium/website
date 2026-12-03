@@ -8,6 +8,8 @@ draft: false
 ---
 Secrets of Strixhaven released on April 24, 2026, and the Secrets of Strixhaven Cube story is the prepare mechanic: creatures that carry a famous spell, including Lightning Bolt, Swords to Plowshares, Demonic Tutor, Ancestral Recall and Regrowth. That premise is catnip for Cube owners, and the answer is more measured than the spoiler-season excitement. A few of these creatures are real. One white removal spell is the best card in the set for Cube. The dragons are for Commander. Calls below follow [the slot method](/articles/how-to-evaluate-new-cards-for-cube/).
 
+**The quick answer:** Erode is the best card in the set for Cube and a keep at every tier. Emeritus of Conflict is the other keep at Legacy and Modern power, a 2/2 first striker for two that can carry a Lightning Bolt. Emeritus of Woe, Ideation and Truce, Grave Researcher and Professor Dellian Fel are tests. The Elder Dragons and the Lessons pass.
+
 Set facts from the [Wizards collecting article](https://magic.wizards.com/en/news/feature/collecting-secrets-of-strixhaven): tabletop release April 24, 2026, main set code SOS, with a separate 65-card Mystical Archive sheet (SOA) and ten Special Guests; MTGGoldfish's set index counts 276 cards in the main set. Card text is paraphrased from Card Kingdom and mtg.wtf listings.
 
 ## What does the set do, in one paragraph?

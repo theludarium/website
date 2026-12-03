@@ -8,6 +8,8 @@ draft: false
 ---
 Cube maintenance is the part of owning a Cube nobody warns you about. The build is a project with an end. The upkeep is a practice with none. Six or more sets a year, each with a handful of cards that might be better than something in the list; a group whose tastes shift; a format whose consensus moves under you. The Cube that was finished in March is behind by October, and the owner who does not accept that either burns out trying to keep up or quietly stops.
 
+**The quick answer:** A Cube is never finished because new cards, the group, and the owner's own view keep changing. Set a cadence instead of chasing every set. As a house guideline, take notes after each draft, make three to eight swaps a month, test two to four cards per set, and do a full audit once a year. Keep a watch list, and freeze the Cube on purpose if upkeep stops being fun.
+
 This is about how to run a Cube as a thing that is never done, without it becoming a second job. Most of it is about deciding in advance how much the Cube is allowed to change, and then holding to that.
 
 ## Why is a Cube never finished?

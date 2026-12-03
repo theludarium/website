@@ -6,7 +6,9 @@ category: Magic & Cube
 tags: ["Cube draft strategy", "how to draft a Cube", "reading signals in draft", "Cube pick order", "draft signals", "Cube drafting tips", "Magic: The Gathering and Cube"]
 draft: false
 ---
-Good Cube draft strategy comes down to three habits: take powerful, flexible cards early, pay attention to what is and is not being passed to you, and commit to two colors by the middle of the first pack. Everything else is detail. This article explains the detail, because the gap between a player who knows those three habits and one who truly applies them is about two match wins a night.
+Good Cube draft strategy comes down to three habits: take powerful, flexible cards early, pay attention to what is and is not being passed to you, and commit to two colors by the middle of the second pack. Everything else is detail. This article explains the detail, because the gap between a player who knows those three habits and one who truly applies them is about two match wins a night.
+
+**The quick answer:** Take powerful, flexible cards early, such as colorless bombs and premium removal. Watch which colors keep arriving late, because that shows what the players passing to you are not drafting. Have a primary color by the end of pack one and a two-color pair by the middle of pack two. Then draft a deck with a curve and a plan, not a pile.
 
 Cube rewards drafting more than booster draft does. The card pool is fixed, every pack is strong, and the seven people around you are making real decisions. Learning to read them is most of the game.
 

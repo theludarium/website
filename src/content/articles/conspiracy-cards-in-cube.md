@@ -8,6 +8,8 @@ draft: false
 ---
 A Conspiracy Cube adds cards that do something during the draft itself: a creature that lets you take two cards from one pack, a land whose colors are chosen by your neighbors, a card that starts the game in the command zone. Only two sets ever printed these, Conspiracy in 2014 and Conspiracy: Take the Crown in 2016, and most of what they do works in any Cube.
 
+**The quick answer:** A normal Cube should include one to three draft-matters cards. Cogwork Librarian is the usual pick, and Paliano, the High City and Deal Broker are the next two. Skip Lore Seeker, Agent of Acquisitions, and Canal Dredger. Announce the cards before the draft and keep packs moving together so the table does not stall.
+
 This article explains how the cards work, which belong in a normal Cube, how to run them without stalls, and where chaos fits. It assumes you know [how a Cube is built](/articles/cube-card-selection/).
 
 ## What are draft-matters cards?

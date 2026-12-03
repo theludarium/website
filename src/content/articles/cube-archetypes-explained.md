@@ -8,6 +8,8 @@ draft: false
 ---
 Cube archetypes are the decks a Cube is designed to produce. Most Cubes aim for ten of them, one for each two-color pair, so that every seat at an eight-player draft has a lane that is open and a deck that works. If you have drafted a retail set, you already know the idea: Boros is aggro, Dimir is control, Golgari is graveyard. A Cube just makes the designer responsible for all ten, forever, with no set designers to lean on.
 
+**The quick answer:** Most Cubes plan ten lanes, one per two-color pair, such as Boros aggro, Izzet spells, Golgari graveyard, and Rakdos sacrifice. As a rule of thumb for a 360-card Cube, each color gets about 50 cards and each pair gets 5 to 8 gold cards. Aggro and sacrifice are the hardest lanes to support, so count their pieces.
+
 This article walks the ten lanes, names the cards that signal each one, and gives rough card counts for supporting them. It assumes you know how to play Magic and may be building or drafting your first Cube. For the format itself, start with [what a Cube is](/articles/what-is-a-magic-cube/).
 
 ## Why do Cubes organize around two-color pairs?

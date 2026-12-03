@@ -8,6 +8,8 @@ draft: false
 ---
 Cube identity is the thing a drafter can describe about your Cube a month after playing it. "That's the one where Boros is always open." "That's the one with the Sneak Attack deck." "That's the one with no planeswalkers." If nobody can finish the sentence "that's the one where...", the Cube does not have an identity yet. It has a list.
 
+**The quick answer:** Cube identity lives in four places: the lanes, the exclusions, the power band, and the texture of the games. To give a staples list one, pick two lanes to make unmistakably yours, write down one exclusion and mean it, choose a texture, and keep a few good but unusual cards that other lists do not run. It usually takes a year or more of regular drafting.
+
 That is not a crisis. Most first Cubes are staples lists, and staples lists play fine. But the Cubes people drive across town for are the ones with a point of view, and a point of view can be designed on purpose. This piece is about where identity actually lives in a Cube and how to put some there.
 
 ## Why does a Cube need an identity?

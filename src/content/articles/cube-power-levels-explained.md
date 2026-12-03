@@ -8,6 +8,8 @@ draft: false
 ---
 Cube power level is the one decision that shapes every other one. It sets how fast games end, which cards are even eligible, and what a drafter can expect from a random pack. The four names people use most, Vintage, Legacy, Modern and Pauper, are not formal tiers. They are loose bands with fuzzy edges, borrowed from constructed formats and from the Cubes Magic Online runs.
 
+**The quick answer:** Vintage allows everything, including the Power Nine. Legacy, or unpowered, cuts the Power Nine and often more fast mana. Modern uses cards from Eighth Edition onward. Pauper is commons only. These are conventions, not rules. Pick a band by how well your players know the old cards, how long you want games to run, and whether you want a flat power curve or a lottery.
+
 This article explains what each band actually contains, which specific cards sit on each boundary, and how to choose one. If you want the card-by-card method for filling a Cube once the band is set, start with [Cube card selection](/articles/cube-card-selection/).
 
 ## What does "power level" mean in a Cube?
