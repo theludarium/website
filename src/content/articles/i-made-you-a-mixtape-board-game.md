@@ -226,7 +226,7 @@ Every real mixtape had a J-card: the folded paper insert where you wrote the tra
 
 We made a printable one for game night. It is a real-size cassette insert with lines for Side A and Side B, a front cover for the champion's name and score, and a spine for the title. Print it, fill in the winning tape, and fold it up. It even fits a real cassette case, if you still have one.
 
-**Download the free Mixtape J-card** by joining The Ludarium newsletter below. You'll get it right away, plus game night ideas, guides, and first word on the Ludarium Game Lounge in Indianapolis.
+**Download the free Mixtape J-card** with the form below. Enter your email and it arrives as soon as you confirm.
 
 ## Where to find the community
 

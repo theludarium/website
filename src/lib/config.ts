@@ -58,19 +58,22 @@ export const KIT_NEWSLETTER_FORM = {
 };
 
 /**
- * Newsletter offers: a free download delivered by its own Kit form. An article
- * opts in with `offer: <key>` in its frontmatter, and its end-of-article signup
- * then shows this copy and posts to this form. In Kit, each form uses double
- * opt-in with the download as its incentive, tags subscribers with the key,
- * and redirects to /newsletter/thanks/. While `action` is blank, the signup
- * posts to the general newsletter form and previews show a reminder.
+ * Offers: a free download or email series delivered by its own Kit form. An
+ * article opts in with `offer: <key>` in its frontmatter, and its end-of-article
+ * signup then shows this copy and posts to this form. In Kit, each form uses
+ * double opt-in with the offer as its incentive, tags subscribers with the key,
+ * and redirects to /newsletter/thanks/. Signing up for an offer does not join
+ * Ludarium Letters (decided 2026-10-29): the offer's confirmation email invites
+ * readers to pick their letters at /newsletter/ instead. While `action` is
+ * blank, the signup posts to the general newsletter form and previews show a
+ * reminder.
  */
 export const KIT_OFFER_FORMS = {
   'mixtape-j-card': {
     // Kit form "Offer: Mixtape J-card" (10088125); rule 5664112 tags mixtape-j-card.
     action: 'https://app.kit.com/forms/10088125/subscriptions',
     heading: 'Get the free Mixtape J-card.',
-    lede: 'A printable, real-size cassette insert for the winning tape. Join The Ludarium newsletter and it arrives when you confirm your email.',
+    lede: 'A printable, real-size cassette insert for the winning tape. Enter your email and it arrives when you confirm.',
     buttonLabel: 'Send me the free J-card',
   },
   'under-the-couch': {
@@ -82,10 +85,10 @@ export const KIT_OFFER_FORMS = {
   },
   'game-shelf': {
     // Kit form "Offer: Game Shelf series" (10089038). Its rule tags game-shelf and
-    // game-shelf-shared-shelf (which starts the six chained sequences) and adds Welcome.
+    // game-shelf-shared-shelf (which starts the six chained sequences).
     action: 'https://app.kit.com/forms/10089038/subscriptions',
     heading: 'Get the whole series by email.',
-    lede: 'All six series, two short emails a week, each one a quick read that links to the full article. Join The Ludarium newsletter and the first one arrives the next Tuesday or Friday morning.',
+    lede: 'All six series, two short emails a week, each one a quick read that links to the full article. Confirm your email and the first one arrives the next Tuesday or Friday morning.',
     buttonLabel: 'Send me the series',
   },
   'ludus-latrunculorum': {

@@ -677,3 +677,9 @@ Levi approved three new morning jobs. ChatGPT search leans on Bing's index and A
 - **`/stacking-set/` is the series home:** free templates signup, maker pack, guides, FAQ, and a reader gallery. Gallery photos arrive by email to hello@ with first name, city, and permission; add them to `STACKING_GALLERY` in `src/lib/stacking-set.ts` with the image in `src/assets/stacking-set/gallery/`. First names and cities only. No upload form, so no new service.
 - **Giant yard set** is a sixth article (`/articles/giant-yard-stacking-game/`) at 3x scale from 2x lumber; its posters are in the maker pack, and the free route is scaling the templates with a grid.
 - **Four Pinterest pins** (revenue-ops batch `stacking-set-2026-12`) scheduled Dec 18 to 21 at 1 PM, after the gift-guide push.
+
+## 2026-10-29: Offers do not join Ludarium Letters
+
+- **Signing up for an offer (Mixtape J-card, Game Shelf series) is not agreeing to a newsletter.** Levi's call. The two offer rules in Kit no longer start Welcome - General, and offer signups get no `LL:` tag.
+- **The offer's confirmation email invites instead.** Both confirmation emails had said "You're also joining The Ludarium newsletter"; that line now asks readers to pick their letters at `/newsletter/#letters`, and says the letters are separate from the offer.
+- **Site copy matches:** the offer ledes in `KIT_OFFER_FORMS` no longer say "Join The Ludarium newsletter".

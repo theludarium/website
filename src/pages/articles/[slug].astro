@@ -20,6 +20,7 @@ import {
   wordCount,
   type Article,
 } from '@/lib/articles';
+import { articleProduct } from '@/lib/article-products';
 import { SITE } from '@/lib/site';
 import { nextInSeries } from '@/lib/series';
 import '@/styles/prose.css';
@@ -50,6 +51,8 @@ const letter = KIT_LETTERS_FORMS[lettersKey];
 // The lounge series keeps readers longest, so it points them at the Indianapolis waitlist too.
 const LOUNGE_SERIES = ['Game lounges and third places', 'Building The Ludarium'];
 const loungeSeries = tags.some((t) => LOUNGE_SERIES.includes(t));
+// One quiet product card when the article covers a game we sell something for (no prices in articles).
+const product = articleProduct(games, tags, title);
 const { Content, headings } = await render(article);
 // Markdown articles with Amazon links get the disclosure automatically; MDX
 // articles that place <AffiliateNotice /> themselves keep their own.
@@ -186,6 +189,25 @@ if (faq.length >= 2) {
                 <li>{tag}</li>
               ))}
             </ul>
+          )
+        }
+
+        {
+          product && (
+            <aside class="article__product" aria-labelledby="article-product-title" data-pagefind-ignore>
+              <p class="eyebrow">{product.eyebrow}</p>
+              <h2 id="article-product-title">{product.heading}</h2>
+              <p>{product.body}</p>
+              <a
+                class="text-link"
+                href={product.href}
+                rel={product.href.startsWith('http') ? 'noopener' : undefined}
+                data-ott-event="store_click"
+                data-ott-pos="article-card"
+              >
+                {product.linkLabel}
+              </a>
+            </aside>
           )
         }
 
