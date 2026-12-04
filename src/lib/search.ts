@@ -12,6 +12,6 @@ export function searchSection(pathname: string): SearchSection {
   if (/^\/(play|world|card-catalogue|rpg-demo-library|game-night-madness|cube-commonwealth)\//.test(pathname)) return 'Play';
   if (pathname.startsWith('/lounges/')) return 'Lounges';
   if (/^\/(services|corporate-events|game-theory-workshops)\//.test(pathname)) return 'Services';
-  if (pathname.startsWith('/store/')) return 'Store';
+  if (/^\/(store|game-night-kit)\//.test(pathname)) return 'Store';
   return 'About';
 }

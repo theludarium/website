@@ -1,0 +1,96 @@
+---
+// Signup for the free Game Night Planning Kit. Posts straight to Kit (no JavaScript);
+// Kit sends the confirmation email, then the kit by email once they confirm.
+// Three fields: first name, last name, email (Levi's ask, 2026-12-04).
+import { KIT_GAME_NIGHT_KIT_FORM } from '@/lib/config';
+
+interface Props {
+  id?: string;
+}
+
+const { id = 'gnk' } = Astro.props;
+---
+
+<form class="gnk-form" action={KIT_GAME_NIGHT_KIT_FORM.action} method="post">
+  <div class="gnk-form__row">
+    <label for={`${id}-first`}>
+      First name
+      <input id={`${id}-first`} name="fields[first_name]" autocomplete="given-name" maxlength="80" required />
+    </label>
+    <label for={`${id}-last`}>
+      Last name
+      <input id={`${id}-last`} name="fields[last_name]" autocomplete="family-name" maxlength="80" required />
+    </label>
+  </div>
+
+  <label for={`${id}-email`}>
+    Email
+    <input id={`${id}-email`} name="email_address" type="email" autocomplete="email" maxlength="200" required placeholder="you@example.com" />
+  </label>
+
+  <button class="button gnk-form__submit" type="submit">Email me the free kit</button>
+  <p class="gnk-form__fine">
+    Free. Two PDFs by email, plus one note about our weekly letters. Unsubscribe anytime. <a href="/privacy/">Privacy</a>
+  </p>
+</form>
+
+<style>
+  .gnk-form {
+    display: grid;
+    gap: var(--space-4);
+    padding: var(--space-6);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-card);
+    background: var(--color-surface);
+    box-shadow: var(--shadow-md);
+  }
+
+  .gnk-form__row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-4);
+  }
+
+  .gnk-form label {
+    display: grid;
+    gap: var(--space-2);
+    font-size: var(--text-sm);
+    font-weight: 600;
+  }
+
+  .gnk-form input {
+    width: 100%;
+    padding: 0.7em 0.9em;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    background: var(--color-bg);
+    color: var(--color-text);
+    font: inherit;
+    font-weight: 400;
+  }
+
+  .gnk-form input:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
+  }
+
+  .gnk-form__submit {
+    justify-self: start;
+  }
+
+  .gnk-form__fine {
+    margin: 0;
+    font-size: var(--text-sm);
+    color: var(--color-text-muted);
+  }
+
+  @media (max-width: 30rem) {
+    .gnk-form__row {
+      grid-template-columns: 1fr;
+    }
+
+    .gnk-form__submit {
+      justify-self: stretch;
+    }
+  }
+</style>

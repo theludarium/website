@@ -52,7 +52,7 @@ const letter = KIT_LETTERS_FORMS[lettersKey];
 const LOUNGE_SERIES = ['Game lounges and third places', 'Building The Ludarium'];
 const loungeSeries = tags.some((t) => LOUNGE_SERIES.includes(t));
 // One quiet product card when the article covers a game we sell something for (no prices in articles).
-const product = articleProduct(games, tags, title);
+const product = articleProduct(games, tags, title, category);
 const { Content, headings } = await render(article);
 // Markdown articles with Amazon links get the disclosure automatically; MDX
 // articles that place <AffiliateNotice /> themselves keep their own.
@@ -202,7 +202,7 @@ if (faq.length >= 2) {
                 class="text-link"
                 href={product.href}
                 rel={product.href.startsWith('http') ? 'noopener' : undefined}
-                data-ott-event="store_click"
+                data-ott-event={product.key === 'game-night-kit' ? undefined : 'store_click'}
                 data-ott-pos="article-card"
               >
                 {product.linkLabel}

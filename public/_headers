@@ -15,3 +15,8 @@ https://:version.:project.pages.dev/*
 
 /rpg-demo-library/buy.js
   Cache-Control: public, max-age=0, must-revalidate
+
+# Free downloads sent by email (the Game Night Planning Kit). Keep the files
+# out of search results so the landing page is what ranks.
+/downloads/*
+  X-Robots-Tag: noindex

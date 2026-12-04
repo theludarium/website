@@ -1,4 +1,5 @@
 ---
+import gameNightKitCover from '@/assets/game-night-kit/cover.png';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import { STORE_URL } from '@/lib/config';
 import { Image } from 'astro:assets';
@@ -210,6 +211,23 @@ const NEW_PICKS = [
       <p class="store-group__lede">
         For whoever runs game night. Each teach card pack pairs with a free <a href="/academy/">Academy</a> course.
       </p>
+
+      <div class="store-sub" id="game-night-kit">
+        <h3 class="store-sub__title">Free for hosts</h3>
+        <ul class="store-pdfs__grid">
+          <li class="card store-pdf store-card">
+            <Image src={gameNightKitCover} alt="The cover of The Game Night Planning Kit" widths={[200, 400]} sizes="200px" />
+            <div class="store-pdf__body">
+              <p class="eyebrow">Free printable</p>
+              <h4>The Game Night Planning Kit</h4>
+              <p class="store-pdf__meta">15 fill-in pages to plan the night, invite people, pick the games, and keep score. Free by email.</p>
+              <div class="store-pdf__actions">
+                <a class="button" href="/game-night-kit/">Get the free kit</a>
+              </div>
+            </div>
+          </li>
+        </ul>
+      </div>
 
       <div class="store-sub" id="teach-cards">
         <h3 class="store-sub__title">Teach cards</h3>

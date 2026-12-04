@@ -168,6 +168,16 @@ export const GA_MEASUREMENT_ID = 'G-38F1N7Q117';
  */
 export const KIT_MALAPHOR_FORM = { action: 'https://app.kit.com/forms/10080181/subscriptions' };
 
+/**
+ * The free Game Night Planning Kit at /game-night-kit/ (Levi made it free, 2026-12-04).
+ * Kit form "Offer: Game Night Planning Kit" (10284941): double opt-in, first name,
+ * last_name and email; redirects to /game-night-kit/thanks/, then /game-night-kit/confirmed/.
+ * Rule 5746817 tags game-night-kit and starts sequence 2999758, which emails the PDFs
+ * (public/downloads/) and, two days later, the one-click letter links.
+ * Map: docs/newsletter/game-night-kit-emails.md.
+ */
+export const KIT_GAME_NIGHT_KIT_FORM = { action: 'https://app.kit.com/forms/10284941/subscriptions' };
+
 /** The malaphor field guide on Amazon (paperback page; it links the Kindle edition too). A plain link, not an affiliate link. */
 export const MALAPHOR_BOOK_URL = 'https://www.amazon.com/dp/B0HNTSXVS6';
 

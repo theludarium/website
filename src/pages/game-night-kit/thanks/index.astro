@@ -1,0 +1,40 @@
+---
+// Where Kit sends Game Night Planning Kit signups (the form's redirect after subscribing).
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PageIntro from '@/components/PageIntro.astro';
+---
+
+<BaseLayout
+  title="Check your email for the kit"
+  description="One more step: confirm your email and The Ludarium sends your free Game Night Planning Kit right after."
+  noindex
+>
+  <PageIntro
+    eyebrow="Almost there"
+    title="Check your email to get the kit."
+    lede="Open the email we just sent and click the button inside. Your Game Night Planning Kit arrives right after."
+  >
+    <ul class="thanks-tips">
+      <li>Don't see it? Check your spam or promotions folder.</li>
+      <li>It comes from The Ludarium, hello@theludarium.com.</li>
+    </ul>
+    <div class="thanks-actions">
+      <a class="button button--ghost" href="/articles/category/game-night/">Game night ideas while you wait</a>
+    </div>
+  </PageIntro>
+</BaseLayout>
+
+<style>
+  .thanks-tips {
+    max-width: var(--width-content);
+    padding-left: 1.2em;
+    color: var(--color-text-muted);
+  }
+
+  .thanks-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+    margin-top: var(--space-6);
+  }
+</style>

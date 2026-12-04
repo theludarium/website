@@ -1,0 +1,32 @@
+---
+// Where Kit sends Game Night Planning Kit signups after they confirm (the form's
+// "after confirming" redirect). The sequence emails the kit at once.
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PageIntro from '@/components/PageIntro.astro';
+---
+
+<BaseLayout
+  title="Your kit is on its way"
+  description="Your email is confirmed. The Game Night Planning Kit is on its way to your inbox."
+  noindex
+>
+  <PageIntro
+    eyebrow="Confirmed"
+    title="Your kit is on its way."
+    lede="Look for an email from The Ludarium in the next few minutes, with both PDFs: full color, and an ink saver for the home printer."
+  >
+    <div class="confirmed-actions">
+      <a class="button" href="/articles/game-night-lineup/">Plan your lineup</a>
+      <a class="button button--ghost" href="/articles/category/game-night/">More game night ideas</a>
+    </div>
+  </PageIntro>
+</BaseLayout>
+
+<style>
+  .confirmed-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+    margin-top: var(--space-6);
+  }
+</style>

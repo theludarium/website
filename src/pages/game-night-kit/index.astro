@@ -1,0 +1,188 @@
+---
+// Free download: the Game Night Planning Kit (Levi made it free, 2026-12-04).
+// Follows the landing page rules in CLAUDE.md: one outcome, one action, three
+// objections, legal links. Kit emails the PDFs once the visitor confirms
+// (docs/newsletter/game-night-kit-emails.md).
+import { Image } from 'astro:assets';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import GameNightKitForm from '@/components/GameNightKitForm.astro';
+import cover from '@/assets/game-night-kit/cover.png';
+import hostsPlan from '@/assets/game-night-kit/hosts-plan.png';
+import scorePad from '@/assets/game-night-kit/score-pad.png';
+---
+
+<BaseLayout
+  title="Free Game Night Planning Kit"
+  description="A free printable kit for hosting a game night people want to come back to: plan the night, invite people, pick the games, keep score. 15 pages, by email."
+>
+  <section class="gnk-hero">
+    <div class="container gnk-hero__grid">
+      <div class="gnk-hero__copy">
+        <p class="eyebrow">Free printable kit</p>
+        <h1>Host a game night people want to come back to.</h1>
+        <p class="gnk-hero__sub">
+          The Game Night Planning Kit is 15 fill-in pages to plan the night, invite people, pick games that fit
+          your table, keep score, and do it again next month. Free, straight to your inbox.
+        </p>
+        <GameNightKitForm />
+      </div>
+
+      <figure class="gnk-pages" aria-label="Pages from the Game Night Planning Kit">
+        <Image class="gnk-pages__page gnk-pages__page--back" src={scorePad} alt="The kit's score pad page, with rows for eight players and twelve rounds" widths={[240, 480]} sizes="(max-width: 56rem) 45vw, 15rem" />
+        <Image class="gnk-pages__page gnk-pages__page--mid" src={hostsPlan} alt="The kit's host's plan page, with spaces for the date, guests, games and food" widths={[240, 480]} sizes="(max-width: 56rem) 45vw, 15rem" />
+        <Image class="gnk-pages__page gnk-pages__page--front" src={cover} alt="The cover of The Game Night Planning Kit" widths={[280, 560]} sizes="(max-width: 56rem) 55vw, 18rem" loading="eager" />
+        <figcaption>15 pages. Full color, plus an ink-saver version.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section gnk-faq" aria-labelledby="gnk-faq-title">
+    <div class="container">
+      <h2 id="gnk-faq-title" class="visually-hidden">Common questions</h2>
+      <ul class="gnk-faq__list">
+        <li>
+          <h3>Is it really free?</h3>
+          <p>Yes. No card and no catch. Your email is just how the kit gets to you.</p>
+        </li>
+        <li>
+          <h3>Will you fill my inbox?</h3>
+          <p>
+            Two emails: the kit, then one note about our weekly letters. You only join a letter if you click to.
+            Read the <a href="/privacy/">privacy policy</a>.
+          </p>
+        </li>
+        <li>
+          <h3>Do I need a good printer?</h3>
+          <p>No. Every page works in black and white, and the ink-saver version has a white background.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .gnk-hero {
+    padding-block: var(--space-8) var(--space-7);
+  }
+
+  .gnk-hero__grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+    align-items: center;
+    gap: var(--space-8);
+  }
+
+  .gnk-hero h1 {
+    max-width: 16ch;
+    font-size: var(--text-4xl);
+  }
+
+  .gnk-hero__sub {
+    max-width: 34rem;
+    margin-bottom: var(--space-6);
+    font-size: var(--text-lg);
+    color: var(--color-text-muted);
+  }
+
+  /* The proof: three pages from the kit, fanned like a hand of cards */
+  .gnk-pages {
+    position: relative;
+    min-height: 31rem;
+    margin: 0;
+  }
+
+  .gnk-pages__page {
+    position: absolute;
+    height: auto;
+    border-radius: var(--radius-sm);
+    box-shadow: var(--shadow-lg);
+  }
+
+  .gnk-pages__page--back {
+    top: 0.5rem;
+    right: 0;
+    width: 15rem;
+    transform: rotate(6deg);
+  }
+
+  .gnk-pages__page--mid {
+    top: 2rem;
+    right: 6rem;
+    width: 15rem;
+    transform: rotate(-3deg);
+  }
+
+  .gnk-pages__page--front {
+    top: 4rem;
+    left: 0;
+    width: 18rem;
+    transform: rotate(-8deg);
+  }
+
+  .gnk-pages figcaption {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    font-size: var(--text-xs);
+    color: var(--color-text-muted);
+    text-align: center;
+  }
+
+  .gnk-faq {
+    padding-top: var(--space-6);
+  }
+
+  .gnk-faq__list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+    gap: var(--space-5);
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .gnk-faq__list li {
+    padding: var(--space-5);
+    border-top: 3px solid var(--color-primary);
+    background: var(--color-surface);
+    border-radius: 0 0 var(--radius-card) var(--radius-card);
+  }
+
+  .gnk-faq__list h3 {
+    margin: 0 0 var(--space-2);
+    font-size: var(--text-lg);
+  }
+
+  .gnk-faq__list p {
+    margin: 0;
+    color: var(--color-text-muted);
+  }
+
+  @media (max-width: 56rem) {
+    .gnk-hero__grid {
+      grid-template-columns: 1fr;
+      gap: var(--space-7);
+    }
+
+    .gnk-pages {
+      min-height: 26rem;
+      max-width: 26rem;
+      width: 100%;
+      margin-inline: auto;
+    }
+
+    .gnk-pages__page--back,
+    .gnk-pages__page--mid {
+      width: 45%;
+    }
+
+    .gnk-pages__page--mid {
+      right: 25%;
+    }
+
+    .gnk-pages__page--front {
+      width: 55%;
+    }
+  }
+</style>

@@ -683,3 +683,11 @@ Levi approved three new morning jobs. ChatGPT search leans on Bing's index and A
 - **Signing up for an offer (Mixtape J-card, Game Shelf series) is not agreeing to a newsletter.** Levi's call. The two offer rules in Kit no longer start Welcome - General, and offer signups get no `LL:` tag.
 - **The offer's confirmation email invites instead.** Both confirmation emails had said "You're also joining The Ludarium newsletter"; that line now asks readers to pick their letters at `/newsletter/#letters`, and says the letters are separate from the offer.
 - **Site copy matches:** the offer ledes in `KIT_OFFER_FORMS` no longer say "Join The Ludarium newsletter".
+
+## 2026-12-04: The Game Night Planning Kit is free
+
+- **Free, not $12.** Levi's call. The kit (15 pages, full color plus ink saver) lives at `/game-night-kit/`, a landing page that asks for first name, last name and email.
+- **Delivered by email, not by a download button.** Kit form 10284941 (double opt-in) → rule 5746817 tags `game-night-kit` and starts sequence 2999758: the kit at once, then one email two days later that offers the four Ludarium Letters with one-click join links. The offer still never joins a letter by itself (2026-10-29). PDFs sit in `public/downloads/` with `X-Robots-Tag: noindex`. Map: `docs/newsletter/game-night-kit-emails.md`.
+- **Where it shows:** the store's "Teach and host" section, and the end-of-article card on Game Night articles that have no paid product match (that card is not counted as a store click).
+- **Later (Levi, 2026-12-04):** when Levi's book on teaching people to play games is published, add a third email to the sequence that pitches the book.
+- New-page pause note: this page is Levi's direct request, so it is outside the pause to 2027-01-08.

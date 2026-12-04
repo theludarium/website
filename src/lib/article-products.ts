@@ -2,7 +2,8 @@
 // The Ludarium sells something for. Articles never show prices (Levi's rule), so the
 // card names the product and links to it: teach cards straight to checkout, the
 // others to their store section. /ott.js counts every click as store_click, with
-// link_position "article-card".
+// link_position "article-card". Game Night articles with no paid match get the free
+// Game Night Planning Kit, which earns a subscriber instead.
 import { TEACH_CARD_BUNDLE, TEACH_CARD_PACKS } from '@/lib/teach-cards';
 
 export interface ArticleProduct {
@@ -30,7 +31,7 @@ const NOT_DEEP_CUT = /kid|child|family|year-old|toddler|preschool|team|leader|co
 const RPG_TAGS = /(^|\W)rpgs?($|\W)|role-?playing|one page rpg/i;
 const NOT_RPG_TAGS = /litrpg/i;
 
-export function articleProduct(games: string[] = [], tags: string[] = [], title = ''): ArticleProduct | undefined {
+export function articleProduct(games: string[] = [], tags: string[] = [], title = '', category = ''): ArticleProduct | undefined {
   const packs = TEACH_CARD_PACKS.filter((p) => games.includes(p.slug));
   if (packs.length > 1) {
     return {
@@ -75,6 +76,16 @@ export function articleProduct(games: string[] = [], tags: string[] = [], title 
       body: 'Game Night One-Pagers: ten complete tabletop RPGs about the night you play, each on a single printable page. No prep, no rulebook.',
       linkLabel: 'See the one-pagers',
       href: '/store/#one-pagers',
+    };
+  }
+  if (category === 'Game Night') {
+    return {
+      key: 'game-night-kit',
+      eyebrow: 'Free for hosts',
+      heading: 'Plan your next game night on paper',
+      body: 'The Game Night Planning Kit: 15 fill-in pages to plan the night, invite people, pick the games, and keep score. Free by email.',
+      linkLabel: 'Get the free kit',
+      href: '/game-night-kit/',
     };
   }
   return undefined;
