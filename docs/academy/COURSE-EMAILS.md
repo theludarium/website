@@ -58,7 +58,7 @@ Shared: tag `academy-paused` 25038863, pause rule 5668327, automation Academy: P
 
 ## Adding a course
 
-1. `node scripts/course-emails.mjs <slug> [<slug> ...] <out-dir>` writes one JSON file per course (subject, preview text, HTML per lesson) and an HTML preview to read through first.
+1. `node scripts/course-emails.mjs <slug> [<slug> ...] <out-dir>` writes one JSON file per course (subject, preview text, HTML per lesson) and an HTML preview to read through first. Each subject already starts with `<Game> Course: ` and each body with the series label (see docs/newsletter/KIT-SETUP.md, "Series labels").
 2. In Kit: create the tag (`course-<slug>`, or `tcg-<slug>`), duplicate an existing "Academy: <Game>" form, then change its two redirect URLs, the confirmation email's subject, course title, game name and button text, and rename it.
 3. Create the sequence "Course: <Game>" with the same settings as the others (8 a.m. Indiana (East), exclude `academy-paused`), delete the blank email Kit adds, and load the lessons: lesson 1 "as soon as possible" every day, every other lesson "after 1 day" on Tuesday and Friday only. Publish every email.
 4. Add a rule: subscribes to the form, then subscribe to the sequence and add the tag.

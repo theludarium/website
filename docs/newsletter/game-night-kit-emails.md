@@ -27,7 +27,7 @@ The four one-click join links are `letterJoinUrl()` in `src/lib/letters.ts`. Kit
 
 ## Email 1: the kit (sends at once)
 
-**Subject:** Your Game Night Planning Kit
+**Subject:** Game Night Kit: Your Game Night Planning Kit (body opens with GAME NIGHT KIT · EMAIL 1 OF 2)
 **Preview:** Two PDFs: full color, and an ink saver for the home printer.
 
 > Hi {{ subscriber.first_name | default: "there" }},
@@ -51,7 +51,7 @@ The four one-click join links are `letterJoinUrl()` in `src/lib/letters.ts`. Kit
 
 ## Email 2: the letters (two days later)
 
-**Subject:** Want more nights like this one?
+**Subject:** Game Night Kit: Want more nights like this one? (body opens with GAME NIGHT KIT · EMAIL 2 OF 2)
 **Preview:** Four short weekly letters. Pick any of them, or none.
 
 > Hi {{ subscriber.first_name | default: "there" }},

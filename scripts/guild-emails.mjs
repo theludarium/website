@@ -89,6 +89,13 @@ const emails = lessons.map((l, i) => {
   return { n, subject: l.emailSubject, preview, html: parts.join('\n') };
 });
 
+// Series label (Levi, 2026-12-04): subjects start with "Guild: " and bodies open with
+// "GUILD OF GAME GUIDES · EMAIL X OF N". Recount N if Kit's sequence holds extra emails.
+emails.forEach((e, i) => {
+  e.subject = `Guild: ${e.subject}`;
+  e.html = `<p><span style="font-size:12px"><span style="color:#7f5510"><strong>GUILD OF GAME GUIDES · EMAIL ${i + 1} OF ${emails.length}</strong></span></span></p>\n${e.html}`;
+});
+
 fs.mkdirSync(out, { recursive: true });
 fs.writeFileSync(path.join(out, 'guild.json'), JSON.stringify({ slug: 'guild', title: 'The Ludarium Guild of Game Guides', emails }, null, 1));
 fs.writeFileSync(

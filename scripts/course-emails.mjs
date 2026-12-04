@@ -26,6 +26,7 @@ const letterOrder = (lead) => [lead, ...['tabletop', 'general', 'cube', 'industr
 const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+const seriesLabel = (t) => `<p><span style="font-size:12px"><span style="color:#7f5510"><strong>${esc(t)}</strong></span></span></p>`;
 const plain = (md) =>
   md
     .replace(/<!--[\s\S]*?-->/g, '')
@@ -113,6 +114,14 @@ for (const slug of args) {
     ].join('\n'),
   };
   if (emails.length > 3) emails.splice(3, 0, lettersEmail);
+  // Series label (Levi, 2026-12-04): every subject starts with "<Game> Course: " and every body opens
+  // with "<GAME> COURSE · EMAIL X OF N", so a reader with many Ludarium emails can tell them apart.
+  const SHORT = { 'Magic: The Gathering': 'Magic', 'Dune: Imperium': 'Dune Imperium', 'Brass: Birmingham': 'Brass Birmingham', 'Cube draft': 'Cube Draft' };
+  const series = `${SHORT[game] || game} Course`;
+  emails.forEach((e, i) => {
+    e.subject = `${series}: ${e.subject}`;
+    e.html = `${seriesLabel(`${series.toUpperCase()} · EMAIL ${i + 1} OF ${emails.length}`)}\n${e.html}`;
+  });
   fs.writeFileSync(path.join(out, `${slug}.json`), JSON.stringify({ slug, game: course.game, title: course.title, emails }, null, 1));
   fs.writeFileSync(
     path.join(out, `${slug}.html`),

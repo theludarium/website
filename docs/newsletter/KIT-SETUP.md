@@ -119,3 +119,24 @@ Kit wraps links for click tracking, which strips the referrer, so without tags e
 - Course and Guild emails: added by `scripts/course-emails.mjs` and `scripts/guild-emails.mjs`.
 
 Links to other sites stay untagged.
+
+## Series labels on every automated email (2026-12-04)
+
+Levi gets every Ludarium email and could not tell them apart, so every sequence email now says which series it is from, in two places:
+
+- **Subject prefix:** `<Series>: <subject>`, for example `Wingspan Course: The mistakes every new Wingspan table makes`.
+- **Body label:** a small bold line above the greeting, Lamplight dark (`#7f5510`), 12px, for example `WINGSPAN COURSE · EMAIL 4 OF 19`. The count is the live (published) emails in that sequence, in order.
+
+| Sequence | Subject prefix | Body label |
+| --- | --- | --- |
+| Course: <Game> | `<Game> Course` (short names: Magic, Dune Imperium, Brass Birmingham, Cube Draft) | `<GAME> COURSE · EMAIL X OF N` |
+| Course: Guild of Game Guides | `Guild` | `GUILD OF GAME GUIDES · EMAIL X OF N` |
+| Catan: Welcome / Catan L0 to L5 | `Catan Ladder` / `Catan L0` ... `Catan L5` | `CATAN LADDER WELCOME` / `CATAN LADDER · L0 SETTLER · EMAIL X OF N` |
+| Game Shelf 1 to 6 | `Game Shelf N` | `GAME SHELF N · <SERIES NAME> · EMAIL X OF N` |
+| Welcome - General, Cube, Tabletop, Industry | `General Letter`, `Cube Letter`, ... | `GENERAL LETTER WELCOME · EMAIL X OF N` |
+| Welcome: Indianapolis waitlist | `Indy Lounge` | `INDIANAPOLIS LOUNGE WAITLIST · EMAIL 1 OF 1` |
+| Offer: Game Night Planning Kit | `Game Night Kit` | `GAME NIGHT KIT · EMAIL X OF N` |
+
+Letter broadcasts get the prefix too (`Tabletop Letter: ...`); their header already names the letter (revenue-ops `letters/README.md`).
+
+**Any new sequence or email follows the same pattern.** `scripts/course-emails.mjs` and `scripts/guild-emails.mjs` add both for courses. When an email is added to or removed from a sequence, renumber the `X OF N` labels in that sequence. The 2026-12-04 pass kept a copy of every email as it was in the browser's IndexedDB on app.kit.com (database `ludarium-label-backup`), and Kit's own version history holds the earlier versions.
