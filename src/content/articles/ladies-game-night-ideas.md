@@ -65,7 +65,7 @@ Each pick lists its player count and roughly how long one game takes. We chose g
 
 #### 6. Dixit (3 to 8 players, 30 minutes)
 
-[Dixit](https://www.amazon.com/dp/2914849656?tag=cubecommonw0a-20) uses dreamlike art cards. The storyteller gives a clue for one card, everyone else adds a card from their hand that fits the clue, and the group votes on which was the original. Give a clue that is too obvious and you score nothing, so the art sparks real conversation. The current edition supports up to 8 players; older boxes stop at 6.
+[Dixit](https://www.amazon.com/dp/B09BSP7B7V?tag=cubecommonw0a-20) uses dreamlike art cards. The storyteller gives a clue for one card, everyone else adds a card from their hand that fits the clue, and the group votes on which was the original. Give a clue that is too obvious and you score nothing, so the art sparks real conversation. The current edition supports up to 8 players; older boxes stop at 6.
 
 #### 7. Hues and Cues (3 to 10 players, 30 minutes)
 

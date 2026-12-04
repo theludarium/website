@@ -16,7 +16,7 @@ This guide follows the official Dixit rulebook from Libellud, the game's publish
 
 ## What do you need to play Dixit?
 
-The current edition of the [Dixit base game](https://www.amazon.com/dp/2914849656?tag=cubecommonw0a-20) comes with:
+The current edition of the [Dixit base game](https://www.amazon.com/dp/B09BSP7B7V?tag=cubecommonw0a-20) comes with:
 
 - **84 Dixit cards**, each with its own illustration.
 - **8 voting dials** and **8 wooden rabbit pawns**, one of each per player.

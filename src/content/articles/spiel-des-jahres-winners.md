@@ -132,7 +132,7 @@ An award is a snapshot of one year. Some winners from the 1980s are hard to find
 
 **[Just One](https://www.amazon.com/dp/B07GJ7NDZQ?tag=cubecommonw0a-20) (2019).** A cooperative word game for 3 to 7: everyone writes a one-word clue, and matching clues cancel. The gentlest way to bring a whole group into a game.
 
-**[Dixit](https://www.amazon.com/dp/2914849656?tag=cubecommonw0a-20) (2010).** Dreamlike art cards and clues that should be neither too obvious nor too obscure. Still the best "creative" party game for mixed groups.
+**[Dixit](https://www.amazon.com/dp/B09BSP7B7V?tag=cubecommonw0a-20) (2010).** Dreamlike art cards and clues that should be neither too obvious nor too obscure. Still the best "creative" party game for mixed groups.
 
 **[Camel Up](https://www.amazon.com/dp/B09KWZMXLX?tag=cubecommonw0a-20) (2014).** Bet on a camel race where camels stack and ride on each other. Loud, silly, and great with a crowd.
 

@@ -55,7 +55,7 @@ Spring cleaning, applied to games. Everyone brings one game they own and have ne
 
 ### May: Outdoor and Dexterity
 
-The first evenings warm enough to open the door. Move the tables to a patio, a yard, or a park shelter. Dexterity games that do not mind wind: [Crokinole](https://www.amazon.com/dp/B07N5G1MK4?tag=cubecommonw0a-20) if anyone owns a board, [Klask](https://www.amazon.com/dp/B07PKJZQ9G?tag=cubecommonw0a-20), [Jenga](https://www.amazon.com/dp/B09TBG3G5L?tag=cubecommonw0a-20), [Rhino Hero](https://www.amazon.com/dp/B01M8LF7IA?tag=cubecommonw0a-20), [Mölkky](https://www.amazon.com/dp/B0BMKQ2KQT?tag=cubecommonw0a-20) or cornhole for the lawn. Card games stay inside this month.
+The first evenings warm enough to open the door. Move the tables to a patio, a yard, or a park shelter. Dexterity games that do not mind wind: [Crokinole](https://www.amazon.com/dp/B07N5G1MK4?tag=cubecommonw0a-20) if anyone owns a board, [Klask](https://www.amazon.com/dp/B07PKJZQ9G?tag=cubecommonw0a-20), [Jenga](https://www.amazon.com/dp/B09TBG3G5L?tag=cubecommonw0a-20), [Rhino Hero](https://www.amazon.com/dp/B006ZBLFHA?tag=cubecommonw0a-20), [Mölkky](https://www.amazon.com/dp/B0BMKQ2KQT?tag=cubecommonw0a-20) or cornhole for the lawn. Card games stay inside this month.
 
 ### June: Two-Player Night
 
@@ -77,7 +77,7 @@ School starts, schedules settle, and people want a routine. Start a ten-week lea
 
 ### October: Social Deduction
 
-Bluffing, hidden roles, and lying to your friends have a month, and it is this one. One big table: [The Resistance: Avalon](https://www.amazon.com/dp/B009SAAV0C?tag=cubecommonw0a-20), [Blood on the Clocktower](https://www.amazon.com/dp/B0BRSTMP2V?tag=cubecommonw0a-20) if someone can run it, Werewolf if the group is big. Phones in a bowl. Run it the weekend before Halloween with the lights lower than usual.
+Bluffing, hidden roles, and lying to your friends have a month, and it is this one. One big table: [The Resistance: Avalon](https://www.amazon.com/dp/B009SAAV0C?tag=cubecommonw0a-20), Blood on the Clocktower if someone can run it, Werewolf if the group is big. Phones in a bowl. Run it the weekend before Halloween with the lights lower than usual.
 
 ### November: Family Table
 

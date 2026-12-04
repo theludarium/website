@@ -55,7 +55,7 @@ Large groups need either a party-scale game or something that splits into tables
 13. **[Werewords](https://www.amazon.com/dp/B06XWTTD2Y?tag=cubecommonw0a-20)** (4 to 10). Twenty Questions with a hidden traitor. Fast, social, and easy to run in rounds.
 14. **[Spyfall](https://www.amazon.com/dp/B00Y4TYRT8?tag=cubecommonw0a-20)** (3 to 8). Everyone knows the location except the spy, who must bluff through questions. Good for sales and customer-facing teams who already read people for a living.
 15. **[Monikers](https://www.amazon.com/dp/B00M07OQ1U?tag=cubecommonw0a-20)** (4 to 16). Three rounds of describing, one-word clues, then charades, all using the same deck of cards. Supports huge groups and gets funnier each round.
-16. **[Blood on the Clocktower](https://www.amazon.com/dp/B0BRSTMP2V?tag=cubecommonw0a-20)** (5 to 20). A social deduction game with a storyteller who keeps everyone involved, even after "death." Needs a confident host and ninety minutes, but nothing else on this list handles fifteen people this well.
+16. **Blood on the Clocktower** (5 to 20). A social deduction game with a storyteller who keeps everyone involved, even after "death." Needs a confident host and ninety minutes, but nothing else on this list handles fifteen people this well.
 
 ## Which games are right for a thoughtful, smaller team?
 

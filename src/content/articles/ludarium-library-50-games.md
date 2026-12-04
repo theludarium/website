@@ -116,7 +116,7 @@ Heavier games for a group that has an evening and wants to use it.
 | [Dominion](https://www.amazon.com/dp/B01LYLIS2U?tag=cubecommonw0a-20) | 2 to 4 | 30 min | Where deck building started |
 | [Heat: Pedal to the Metal](https://www.amazon.com/dp/B0BGXPZG4B?tag=cubecommonw0a-20) | 1 to 6 | 45 to 60 min | A race that feels like a race |
 | [Scythe](https://www.amazon.com/dp/B01IPUGYK6?tag=cubecommonw0a-20) | 1 to 5 | 90 to 120 min | Table presence that pulls in passersby |
-| [Dixit](https://www.amazon.com/dp/2914849656?tag=cubecommonw0a-20) | 3 to 8 | 30 min | Storytelling with pictures, works for anyone |
+| [Dixit](https://www.amazon.com/dp/B09BSP7B7V?tag=cubecommonw0a-20) | 3 to 8 | 30 min | Storytelling with pictures, works for anyone |
 | [Dungeons & Dragons Starter Set](https://www.amazon.com/dp/B09V84WNPK?tag=cubecommonw0a-20) | 3 to 5 | 1 to 2 hr | One box, one evening, a first adventure |
 | Chess | 2 | varies | Some guests just want a board and a clock |
 

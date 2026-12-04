@@ -16,7 +16,7 @@ That is a strange thing to build a game around. Most games give you pieces to mo
 
 A social deduction game is one where players are secretly assigned to teams or roles, and the core activity is figuring out who is who through discussion, voting, and partial information. One side usually knows more than the other. The informed minority tries to blend in. The uninformed majority tries to find them before it is too late.
 
-The pattern goes back to Mafia, a parlor game created in the 1980s by Dimitry Davidoff, a psychology student at Moscow State University. Werewolf is the same game with a horror skin. Everything since, from Avalon to [Secret Hitler](https://www.amazon.com/dp/B01JKD4HYC?tag=cubecommonw0a-20) to [Blood on the Clocktower](https://www.amazon.com/dp/B0BRSTMP2V?tag=cubecommonw0a-20), is a variation on that one idea: a hidden team inside a visible group.
+The pattern goes back to Mafia, a parlor game created in the 1980s by Dimitry Davidoff, a psychology student at Moscow State University. Werewolf is the same game with a horror skin. Everything since, from Avalon to [Secret Hitler](https://www.amazon.com/dp/B01JKD4HYC?tag=cubecommonw0a-20) to Blood on the Clocktower, is a variation on that one idea: a hidden team inside a visible group.
 
 A few shapes the genre takes:
 

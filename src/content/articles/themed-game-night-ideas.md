@@ -54,13 +54,13 @@ Pairs only. Set up four or five two-player tables and rotate opponents every gam
 
 ### 6. Dexterity Night
 
-Flicking, stacking, balancing. [Crokinole](https://www.amazon.com/dp/B07N5G1MK4?tag=cubecommonw0a-20) if anyone owns a board, [Junk Art](https://www.amazon.com/dp/B07PXN8MKR?tag=cubecommonw0a-20), [Klask](https://www.amazon.com/dp/B07PKJZQ9G?tag=cubecommonw0a-20), [Rhino Hero](https://www.amazon.com/dp/B01M8LF7IA?tag=cubecommonw0a-20), [Jenga](https://www.amazon.com/dp/B09TBG3G5L?tag=cubecommonw0a-20).
+Flicking, stacking, balancing. [Crokinole](https://www.amazon.com/dp/B07N5G1MK4?tag=cubecommonw0a-20) if anyone owns a board, [Junk Art](https://www.amazon.com/dp/B07PXN8MKR?tag=cubecommonw0a-20), [Klask](https://www.amazon.com/dp/B07PKJZQ9G?tag=cubecommonw0a-20), [Rhino Hero](https://www.amazon.com/dp/B006ZBLFHA?tag=cubecommonw0a-20), [Jenga](https://www.amazon.com/dp/B09TBG3G5L?tag=cubecommonw0a-20).
 
 **The rule:** standing is allowed. Move the chairs out. This theme works for groups with wide age ranges because skill at reading rulebooks does not help.
 
 ### 7. Social Deduction Night
 
-One big table, one game of bluffing. [The Resistance: Avalon](https://www.amazon.com/dp/B009SAAV0C?tag=cubecommonw0a-20), [Blood on the Clocktower](https://www.amazon.com/dp/B0BRSTMP2V?tag=cubecommonw0a-20) if you have a storyteller, Werewolf if you have fifteen people and nothing else.
+One big table, one game of bluffing. [The Resistance: Avalon](https://www.amazon.com/dp/B009SAAV0C?tag=cubecommonw0a-20), Blood on the Clocktower if you have a storyteller, Werewolf if you have fifteen people and nothing else.
 
 **The rule:** phones go in a bowl. Social deduction dies when half the table is scrolling between rounds.
 

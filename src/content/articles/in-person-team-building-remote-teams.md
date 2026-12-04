@@ -63,7 +63,7 @@ The constraint is time. Nobody should spend twenty minutes learning rules when t
 **For the main activity (60 to 120 min):**
 
 - A hosted game session with three or four games rotating across mixed tables. This works for any headcount and lets people find their own pace.
-- [Blood on the Clocktower](https://www.amazon.com/dp/B0BRSTMP2V?tag=cubecommonw0a-20) for groups of ten to twenty, with a skilled storyteller. It is the single most memorable large-group game we know.
+- Blood on the Clocktower for groups of ten to twenty, with a skilled storyteller. It is the single most memorable large-group game we know.
 - A cooperative game like Pandemic or [Forbidden Desert](https://www.amazon.com/dp/B00B4ECHJI?tag=cubecommonw0a-20) at each table, with a shared debrief. Good for teams that want to see how they handle pressure together.
 
 **For the evening (open):**

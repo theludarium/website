@@ -46,7 +46,7 @@ Ask a grandparent to teach the game they played as a kid: rummy, dominoes, cribb
 
 ### 6. Floor picnic night
 
-Spread a blanket on the living room floor, eat dinner picnic style, and play a game on the floor. Dexterity games like [Rhino Hero](https://www.amazon.com/dp/B01M8LF7IA?tag=cubecommonw0a-20) and [Jenga](https://www.amazon.com/dp/B09TBG3G5L?tag=cubecommonw0a-20) work especially well down there.
+Spread a blanket on the living room floor, eat dinner picnic style, and play a game on the floor. Dexterity games like [Rhino Hero](https://www.amazon.com/dp/B006ZBLFHA?tag=cubecommonw0a-20) and [Jenga](https://www.amazon.com/dp/B09TBG3G5L?tag=cubecommonw0a-20) work especially well down there.
 
 ### 7. The game cafe menu
 

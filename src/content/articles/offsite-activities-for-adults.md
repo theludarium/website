@@ -54,7 +54,7 @@ Here is a shortlist of options that have worked for real teams, grouped by that 
 ### For a shared memory
 
 - **A tournament with absurd stakes.** A bracket of a quick game, a trophy from a thrift store, and a ceremony. The competition is light; the ceremony is what people remember.
-- **[Monikers](https://www.amazon.com/dp/B00M07OQ1U?tag=cubecommonw0a-20) or a large-group social deduction game.** [Blood on the Clocktower](https://www.amazon.com/dp/B0BRSTMP2V?tag=cubecommonw0a-20) with a good storyteller can hold twenty people for ninety minutes and will be quoted for a year.
+- **[Monikers](https://www.amazon.com/dp/B00M07OQ1U?tag=cubecommonw0a-20) or a large-group social deduction game.** Blood on the Clocktower with a good storyteller can hold twenty people for ninety minutes and will be quoted for a year.
 - **Something physical but fair.** Bowling, curling, or axe throwing where skill levels are irrelevant. Avoid anything that requires fitness.
 
 ## How do these options compare?

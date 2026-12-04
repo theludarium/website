@@ -44,7 +44,7 @@ Four stages. Move to the next when the current one is going smoothly most of the
 
 ### Stage 2: Short, luck-heavy competitive games, played in sets
 
-Sushi Go, [Dragomino](https://link.amazon/B09WKyU19), [Rhino Hero](https://www.amazon.com/dp/B01M8LF7IA?tag=cubecommonw0a-20), [Zingo!](https://www.amazon.com/dp/B01DY818JG?tag=cubecommonw0a-20), [Monza](https://www.amazon.com/dp/B0002HYHT6?tag=cubecommonw0a-20). Ten minutes each. Play three or four in a row, and treat the set as the event, not any single game. A child who loses the first, wins the second, and loses the third has just had a normal evening. Luck-heavy means they win a real share without help.
+Sushi Go, [Dragomino](https://link.amazon/B09WKyU19), [Rhino Hero](https://www.amazon.com/dp/B006ZBLFHA?tag=cubecommonw0a-20), [Zingo!](https://www.amazon.com/dp/B01DY818JG?tag=cubecommonw0a-20), [Monza](https://www.amazon.com/dp/B0002HYHT6?tag=cubecommonw0a-20). Ten minutes each. Play three or four in a row, and treat the set as the event, not any single game. A child who loses the first, wins the second, and loses the third has just had a normal evening. Luck-heavy means they win a real share without help.
 
 ### Stage 3: Games with hidden scores
 

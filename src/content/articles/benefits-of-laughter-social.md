@@ -50,7 +50,7 @@ Because they manufacture the exact conditions that make people laugh: shared att
 
 Different games hit different notes. Party games like Telestrations, Wavelength, and [Just One](https://www.amazon.com/dp/B07GJ7NDZQ?tag=cubecommonw0a-20) are built almost entirely to produce laughter, and they're the fastest way to get a stiff group loose. Cooperative games like The Crew and Pandemic produce the laughter of shared disaster, which bonds people faster than shared victory. Even quiet strategy games like [Azul](https://www.amazon.com/dp/B077MZ2MPW?tag=cubecommonw0a-20) and [Wingspan](https://www.amazon.com/dp/B07YQ641NQ?tag=cubecommonw0a-20) produce it, usually when someone realizes three turns too late what they should have done.
 
-Social deduction games, like [The Resistance](https://www.amazon.com/dp/B01J16HNKS?tag=cubecommonw0a-20) or [Blood on the Clocktower](https://www.amazon.com/dp/B0BRSTMP2V?tag=cubecommonw0a-20), produce a particular kind: the laughter of the reveal, when the person everyone trusted turns out to have been lying the whole time. Our piece on [why social deduction games work](/articles/why-social-deduction-games-work/) goes into why that moment is so satisfying.
+Social deduction games, like [The Resistance](https://www.amazon.com/dp/B01J16HNKS?tag=cubecommonw0a-20) or Blood on the Clocktower, produce a particular kind: the laughter of the reveal, when the person everyone trusted turns out to have been lying the whole time. Our piece on [why social deduction games work](/articles/why-social-deduction-games-work/) goes into why that moment is so satisfying.
 
 ## How do you get more of the good kind of laughter at your table?
 

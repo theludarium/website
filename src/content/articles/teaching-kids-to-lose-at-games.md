@@ -37,7 +37,7 @@ Do this every time. Make the shrug and the reset the normal response to losing, 
 
 ### 2. Play short games, many times
 
-A forty-minute game that ends in a loss is one big loss. Four ten-minute games are four small results, and the losing child is usually holding cards for the next game before the sting of the last one has set in. Sushi Go, [Dragomino](https://link.amazon/B09WKyU19), [Rhino Hero](https://www.amazon.com/dp/B01M8LF7IA?tag=cubecommonw0a-20), and [Sleeping Queens](https://www.amazon.com/dp/B0009XBY3A?tag=cubecommonw0a-20) are all good for this.
+A forty-minute game that ends in a loss is one big loss. Four ten-minute games are four small results, and the losing child is usually holding cards for the next game before the sting of the last one has set in. Sushi Go, [Dragomino](https://link.amazon/B09WKyU19), [Rhino Hero](https://www.amazon.com/dp/B006ZBLFHA?tag=cubecommonw0a-20), and [Sleeping Queens](https://www.amazon.com/dp/B0009XBY3A?tag=cubecommonw0a-20) are all good for this.
 
 Luck helps too. In a game with a healthy dose of randomness, a child beats a parent often enough that losing does not feel like a verdict.
 

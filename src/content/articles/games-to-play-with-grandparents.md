@@ -48,7 +48,7 @@ Each of these has been tested at tables with a sixty-year age spread. Ages and p
 | Ticket to Ride | 8+ | 2 to 5 | 60 min | A train map. Set collection they can picture. |
 | Azul | 8+ | 2 to 4 | 30 to 40 min | Tile laying. Heavy, pretty pieces that feel good in the hand. |
 | [Sequence](https://www.amazon.com/dp/B09FSGVW4X?tag=cubecommonw0a-20) | 7+ | 2 to 12 | 30 min | Cards plus a board. Five in a row. Practically a classic already. |
-| [Dixit](https://www.amazon.com/dp/2914849656?tag=cubecommonw0a-20) | 8+ | 3 to 8 | 30 min | Storytelling with pictures. Rewards a lifetime of references. |
+| [Dixit](https://www.amazon.com/dp/B09BSP7B7V?tag=cubecommonw0a-20) | 8+ | 3 to 8 | 30 min | Storytelling with pictures. Rewards a lifetime of references. |
 | [Wingspan](https://www.amazon.com/dp/B07YQ641NQ?tag=cubecommonw0a-20) | 10+ | 1 to 5 | 60 to 90 min | Birds. Any grandparent with a feeder outside will stop pretending not to care. |
 | [Skull King](https://www.amazon.com/dp/B00CK1EJG8?tag=cubecommonw0a-20) | 8+ | 2 to 6 | 30 min | Trick-taking like euchre or spades, with pirates. Bidding feels familiar. |
 | [Telestrations](https://www.amazon.com/dp/B0F699VTB2?tag=cubecommonw0a-20) | 12+ (younger kids manage fine) | 4 to 8 | 30 min | Telephone with drawings. Nobody is good at it, which is the point. |
