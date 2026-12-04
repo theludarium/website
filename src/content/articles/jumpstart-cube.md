@@ -8,6 +8,8 @@ draft: false
 ---
 A Jumpstart Cube is a box of themed 20-card half-decks. Each player grabs two, shuffles them together, and has a 40-card deck in the time it takes to find dice. No draft, no deckbuilding, no forty-five minutes of picks before anyone casts a spell. For a weeknight when two people show up late and one has to leave early, a Jumpstart Cube is the format that still gets played.
 
+**The quick answer:** The standard Jumpstart Cube is 20 packs of 20 cards, 400 cards including lands, with four themes per color. Each player takes two packs and shuffles them into a 40-card deck. Keep packs one color so any two combine, and make about half of each pack good cards that work outside the theme. Keep the power level below a draft Cube. Games run 15 to 25 minutes.
+
 This article is about building one: how many packs, what goes in each, how to convert a Cube you already own, and the mistakes that make Jumpstart decks feel like piles instead of decks. If you want the general case for constrained Cubes, [our themed Cube overview](/articles/themed-cube-ideas/) covers it. This is the specific one.
 
 ## What is a Jumpstart Cube, exactly?

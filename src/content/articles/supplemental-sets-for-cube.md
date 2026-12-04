@@ -8,6 +8,8 @@ draft: false
 ---
 Commander cards in Cube are a question every owner answers eventually, usually the first time a friend hands them a Commander-only card and asks why it is not in the list. The answer is that supplemental sets follow different rules from Standard sets, both in how they are designed and in how a Cube should read them. Some of the most important Cube cards of the last decade came from non-Standard products. Most cards in those same products are built for four-player, 40-life games and do nothing in a draft. This article is how we sort them.
 
+**The quick answer:** Supplemental sets are worth reading, each kind in its own way. Modern Horizons sets matter most, because they are designed for the older formats Cube borrows from. Commander cards belong only when they do their job against one opponent at 20 life. Masters sets add nothing new, though a reprint can lower a price and a rarity downshift can open a card to Pauper or Peasant lists. For Universes Beyond, decide once and apply it to every set.
+
 For the method itself, see [how we evaluate new cards](/articles/how-to-evaluate-new-cards-for-cube/). This is about how the method changes when the set was never meant for Standard.
 
 ## What counts as a supplemental set?

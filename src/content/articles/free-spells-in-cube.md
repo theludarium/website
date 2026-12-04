@@ -8,6 +8,8 @@ draft: false
 ---
 Free spells in a Cube break the one rule the rest of the game is built on: you get one land a turn, so you get one turn's worth of action a turn. A spell that costs zero mana, or that lets you exile a card from hand instead of paying, gives its caster two actions in a turn where everyone else gets one. In a singleton draft format, the players who end up with those cards are playing with a different clock.
 
+**The quick answer:** Free spells let a player act while tapped out, which breaks the one-land-a-turn clock everyone else plays on. They come in four families: pitch counterspells like Force of Will, the evoke elementals, zero-mana cantrips and pump, and free permanents such as Mox Diamond and Lotus Petal. In an unpowered Cube, Force of Will is playable but weaker than its reputation, and Solitude and Fury change games the most. Count Phyrexian-mana spells as free. More than a dozen zero-mana cards in a Legacy-band Cube is more than you think.
+
 This article sorts the free spells into families, says what each family does to a table, and gives a line that keeps the best of them without letting them run the format.
 
 ## What makes a free spell different from a cheap one?

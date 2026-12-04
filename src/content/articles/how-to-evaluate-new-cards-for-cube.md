@@ -8,6 +8,8 @@ draft: false
 ---
 The fastest way to evaluate cards for Cube is to stop asking "is this card good?" and start asking "which card in my Cube does this replace?" A new set has 250 to 300 cards. Your Cube has a fixed number of slots, and almost all of them are already filled by something that earned its place. A new card has to beat an incumbent, in that color, at that cost, doing that job. Once you frame it that way, 95 percent of a spoiler season evaluates itself in an afternoon.
 
+**The quick answer:** Ask what the new card replaces, not whether it is good. Name its slot in one line: color, mana value and role. Then compare it with the card already holding that slot. For a typical 540-card Cube at Legacy or Vintage power, two to four cards from a new set make the list, and zero is a fine result. Proxy the candidates and run two or three drafts before you buy.
+
 This article is the method. The next one, [a set review template](/articles/cube-set-review-method/), is the form to fill out. Together they let a Cube owner read six or seven sets a year without panicking or missing anything.
 
 ## Why is Cube evaluation different from Standard or Limited?

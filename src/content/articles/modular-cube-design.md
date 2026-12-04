@@ -8,6 +8,8 @@ draft: false
 ---
 A modular Cube is one fixed core of cards plus two or more labeled modules that can be added or swapped to change the draft. Monday's casual night gets the core plus the low-power module. Saturday's grudge match gets the core plus power and fast mana. New-player night gets the core alone. The Cube is one box, the maintenance is one list, and the group gets several formats without the owner building several Cubes.
 
+**The quick answer:** A modular Cube is a fixed core plus labeled modules you add or remove to change the draft's size, power level or theme. The core must draft well on its own, usually 360 cards for eight players. Build each module as a 90- or 180-card set with one stated effect, in the same proportions as the core. Mark modules with sleeve colors or stickers and a column in the spreadsheet. If your group drafts one setup nine times out of ten, a fixed Cube is the better answer.
+
 This article covers how to size the core, how to build modules that change the draft without breaking it, and the bookkeeping that keeps the whole thing from turning into a pile.
 
 ## What problem does a modular Cube solve?

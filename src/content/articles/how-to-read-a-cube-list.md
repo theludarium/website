@@ -8,6 +8,8 @@ draft: false
 ---
 Learning to read a Cube list is the fastest way to get better at building one. A list is 360 to 600 card names, and a new Cube owner usually reads it the wrong way: scanning for the cards they recognize and judging the Cube by whether it has their favorites. A designer reads it the way a chef reads a menu, for structure first and ingredients second.
 
+**The quick answer:** Read a Cube list for structure before cards. Count the sections first, then find the curve in one color, count the fixing lands, read the gold cards for what each color pair is meant to do, look for packages, and note what is left out. Only then read the cards. If the list has a primer, read it after the list and compare the two.
+
 This is a ten-minute method, in order, with two public lists as worked examples: the [MTGO Vintage Cube](https://www.mtgo.com/vintage-cube-cardlist) and the [MTGO Legacy Cube](https://www.mtgo.com/legacy-cube-cardlist). You can run it on any CubeCobra page, and on your own Cube, which is the real reason to learn it.
 
 ## Step 1: Count the sections before you read a single card

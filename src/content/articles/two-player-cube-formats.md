@@ -8,6 +8,8 @@ draft: false
 ---
 Winston draft is the oldest and best-known way to draft a Cube with two people: a shared stack of cards, three small face-down piles, and a series of take-it-or-pass decisions that turn into a forty-card deck. Grid draft and Winchester draft solve the same problem differently, with open information and fewer blind picks. All three turn a Cube built for eight into a great evening for two.
 
+**The quick answer:** Three formats let two people draft a Cube. Winston uses 90 cards with hidden piles and rewards reading your opponent. Grid uses 162 cards, is fully open, and is the easiest to teach. Winchester uses 90 cards, is open like Grid, and is the quickest at 15 to 25 minutes. After the draft, play best of three, then swap decks and play again.
+
 Most weeks a Cube group draws a full pod. Some weeks it is you and one friend and the box. This article explains the three formats step by step, with the card counts that work, and says which one fits which kind of night. It assumes you already know [how a Cube works](/articles/what-is-a-magic-cube/).
 
 ## How does Winston draft work?

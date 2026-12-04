@@ -8,6 +8,8 @@ draft: false
 ---
 Preconstructed decks and Cubes are the two ways a group plays Magic without anyone building a deck at home. A precon is a finished deck in a box: open it, shuffle, play. A Cube is a box of singles you draft into decks at the table. One takes two minutes to start and the other takes an hour before the first game, and the hour is the part Cube players love and precon players dread.
 
+**The quick answer:** Precons win when the table is mixed in skill or the night is short, because a game starts in 2 to 5 minutes. A Cube wins when the same six to eight people play every week, because every draft makes new decks, but it takes 45 to 75 minutes to draft and build. Three formats sit between them: a battle box, Jumpstart, and a precon Cube. Most lasting groups end up with both.
+
 This article compares the two across the things that decide a game night: setup time, cost, player count, how a mixed-skill table feels, and what happens after the tenth session. It then covers the three formats that sit between them, because for most groups the right answer is one of those.
 
 ## What are the options, exactly?

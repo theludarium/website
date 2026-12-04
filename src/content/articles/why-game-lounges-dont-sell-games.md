@@ -8,6 +8,8 @@ draft: false
 ---
 The board game cafe vs store question is usually answered with "both." Most cafes sell a shelf of games, and most stores have tables in the back. The Ludarium is answering it with "neither, and specifically not the store part." We will teach games, recommend them, and tell you exactly where in Indianapolis to buy them. We will not stock a single one for sale. This article explains why, including the money we are leaving on the table and why we think it is the right money to leave.
 
+**The quick answer:** The Ludarium will teach and recommend games but never stock them for sale. A retail shelf changes the room's priorities, competes with the local stores we want as allies, and pulls hosts toward selling instead of recommending. Our revenue is membership, events, and food and drink. When you fall for a game, the host will tell you which Indianapolis shop carries it.
+
 ## What is the difference between a board game cafe and a store?
 
 A store is a retailer. Revenue is product. The play space exists to move product.

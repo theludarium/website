@@ -8,6 +8,8 @@ draft: false
 ---
 A good Cube update changes a handful of cards for a reason you can state, swaps them slot for slot, and gets written down so you can undo it. A bad one adds twenty new cards from the latest set, cuts whatever was nearest to hand, and leaves the group wondering why the Rakdos deck stopped working.
 
+**The quick answer:** Update a Cube less often than new sets come out. A planned update of ten to twenty cards every two or three months is a comfortable pace for a 360, and swaps of one to three cards can happen anytime. Change a card only when a specific slot is underperforming, and swap slot for slot. Judge the result over three drafts, and post a dated changelog with the reason for each change. With a new set, note the Cube-worthy cards and wait a month.
+
 Cubes drift. Every new set brings cards that look better than what you have, drafters ask for their favorites, and a list that was tight three years ago is a loose collection of "good cards" today. This is a process for keeping a weekly Cube current without losing the structure that made it fun. It assumes you have a list and have drafted it; if not, start with [how to build a Cube](/articles/how-to-build-a-cube-mtg/).
 
 ## How often should a Cube be updated?

@@ -8,6 +8,8 @@ draft: false
 ---
 Old cards in a Cube are there for one of two reasons, and the owner should know which. Some are old and still good: Lightning Bolt, Swords to Plowshares, Counterspell, Wrath of God, Dark Ritual. They would be in the Cube if they were printed yesterday. Others are old and loved: Shivan Dragon, Serra Angel, Sengir Vampire, Erhnam Djinn. They are in because someone at the table will see them and remember being eleven.
 
+**The quick answer:** Old cards belong in a Cube in two groups. Some are still strong and need no excuse: Lightning Bolt, Swords to Plowshares, Counterspell, Wrath of God, Dark Ritual. Others are there for the memory, like Shivan Dragon and Serra Angel. As a house guideline, keep the second group to 4 or 5 percent of the list, roughly 12 to 15 cards in a 360 and 20 to 25 in a 540, and make sure each one can still make a deck.
+
 Both reasons are legitimate. The trouble starts when an owner confuses them, keeps a card for the memory while telling themselves it is for the power, and then wonders why it is picked fourteenth every week.
 
 ## Why do old cards matter to a Cube at all?

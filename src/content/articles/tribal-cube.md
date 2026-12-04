@@ -8,6 +8,8 @@ draft: false
 ---
 A tribal Cube is a Cube where the archetypes are creature types instead of strategies. Elves are the ramp deck. Goblins are the aggro deck. Zombies grind, Merfolk tempo, Spirits fly. A drafter who picks up a Goblin lord on pick two knows exactly what the next 43 picks are for, which makes tribal Cubes the easiest kind of Cube to draft on sight and one of the hardest to build correctly.
 
+**The quick answer:** A tribal Cube should support fewer tribes than you want: six at 360 cards and eight at 540. Each tribe needs 25 to 30 members and 6 to 10 payoffs. Run eight to twelve changelings in a 360, favoring cheap ones. Elves, Goblins, Zombies, Merfolk, Spirits, Vampires, and Soldiers or Knights have the depth. Slivers and Dragons are usually left out or kept as small packages.
+
 The difficulty is math. Tribal payoffs are only good when the tribe is in the deck, and a 40-card deck with 15 creatures needs roughly ten of them to share a type before a lord is better than a bear. That means every tribe needs a lot of members, and a Cube only has so many slots. This article is about that math: how many tribes, how many cards each, where changelings go, and what the Lorwyn-era Cubes learned by getting it slightly wrong.
 
 ## How many tribes should a tribal Cube support?

@@ -8,6 +8,8 @@ draft: false
 ---
 Every Vintage Cube controversy is the same argument in a different costume: is the MTGO Vintage Cube a museum of Magic's most powerful cards, or a play environment that happens to contain them? The August 2023 overhaul answered that question in writing, and most of the fights since have been about what follows from the answer.
 
+**The quick answer:** Most arguments about the MTGO Vintage Cube are one argument: is it a museum of Magic's most powerful cards, or a play environment that contains them? The August 2023 overhaul, a 108-card change, answered in writing that it "is not a card museum." Since then the fights have been over Time Vault, Hullbreacher, mid-league changes, packages, aggro, Universes Beyond, and whether the client should decide what gets in.
+
 This is a dated tour of the arguments that recur, with sources. Where a position is ours, we say so. Where it belongs to a named writer, we link them. We have not invented any quotes and we have not guessed at what the curator thinks beyond what the posts say.
 
 ## Was the 2023 overhaul too much?

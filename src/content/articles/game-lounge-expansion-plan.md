@@ -6,7 +6,9 @@ category: Game Culture
 tags: ["game lounge franchise", "game lounge expansion", "multi-city membership", "board game cafe chain", "game lounge network", "The Ludarium long plan", "Building The Ludarium"]
 draft: false
 ---
-People ask whether The Ludarium is a game lounge franchise in the making. The short answer is that we are not planning a franchise, but we are planning more than one room. The long plan is a single membership that works in every city we are in, so a member who moves from Indianapolis to Columbus or travels to Chicago for work walks into a Ludarium there and is already home. This article lays out that plan, the order we intend to do it in, and the many ways it could fail. We are a long way from any of it. We think it is worth saying out loud anyway.
+People ask whether The Ludarium is a game lounge franchise in the making. We are not planning a franchise, but we are planning more than one room. The long plan is a single membership that works in every city we are in, so a member who moves from Indianapolis to Columbus or travels to Chicago for work walks into a Ludarium there and is already home. This article lays out that plan, the order we intend to do it in, and the many ways it could fail. We are a long way from any of it. We think it is worth saying out loud anyway.
+
+**The quick answer:** The Ludarium is not a franchise. The plan is one organization that opens and runs its own lounges, with a single membership that works at all of them. No second city comes until the Indianapolis lounge proves the model, covers its costs on membership and holds churn low. There are no dates and no named cities beyond Indianapolis.
 
 ## Why think about expansion before the first lounge opens?
 

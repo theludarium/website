@@ -8,6 +8,8 @@ draft: false
 ---
 Magic: The Gathering | Teenage Mutant Ninja Turtles released on March 6, 2026, and the Teenage Mutant Ninja Turtles Cube question has a clear answer: a small set with a few sharp cards and a mechanic, sneak, that Cubes with ninja-style tempo decks will like. It is a shorter review than most because the set is smaller, 190 cards in the draftable main set per [Beckett's checklist](https://www.beckett.com/news/magic-the-gathering-teenage-mutant-ninja-turtles-tcg-checklist-and-set-details/), and because most of its legends are built for Commander. Calls below follow [the slot method](/articles/how-to-evaluate-new-cards-for-cube/).
 
+**The quick answer:** Teenage Mutant Ninja Turtles is a modest set for Cube, with two or three real candidates. Test Super Shredder, Casey Jones, Vigilante and Cool but Rude first. Sneak plays like ninjutsu, so it fits Cubes that already support tempo decks with evasive one- and two-drops. Most of the legends are Commander cards, and Krang is only a cheat target.
+
 Set code TMT, tabletop release March 6, 2026, legal in Standard, Pioneer, Modern, Legacy and Vintage, per the [Wizards collecting article](https://magic.wizards.com/en/news/feature/collecting-teenage-mutant-ninja-turtles). Card text is paraphrased from Card Kingdom and mtg.wtf listings.
 
 ## What does the set do, in one paragraph?

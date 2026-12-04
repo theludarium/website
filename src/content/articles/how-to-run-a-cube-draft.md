@@ -8,6 +8,8 @@ draft: false
 ---
 Knowing how to run a Cube draft well is mostly knowing how to manage time and people. The cards take care of themselves. A good Cube night fits eight players into about three hours: forty-five minutes to draft, twenty to build, and three rounds of fifty minutes with a little slack. The host's job is to keep that schedule without anyone feeling rushed, and to make the evening feel like something people want to repeat.
 
+**The quick answer:** Plan on three to three and a half hours for eight players: about forty-five minutes to draft, twenty to build, and three rounds of fifty minutes. Deal the packs before anyone arrives, twenty-four piles of fifteen. Call the first few picks out loud to set the pace. Pair at random or use Swiss, and skip prizes for a casual group.
+
 I have hosted Cube nights that ran until one in the morning and Cube nights that ended at ten with everyone asking about next week. The difference was never the card list. It was the hosting.
 
 ## How much time does a Cube night need?

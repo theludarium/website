@@ -8,6 +8,8 @@ draft: false
 ---
 A Cube primer is the short document that tells a drafter what your Cube is, what it rewards, and how your table plays it. A card list says what is in the box. The primer says why. Most primers fail for one reason: they are written for the owner, not the drafter, and they run three thousand words when the drafter has four minutes in the car before the night starts.
 
+**The quick answer:** A good Cube primer runs about 1,200 to 1,500 words before the FAQ. Open with size, power level and the one design choice that makes the Cube yours, then describe a night in five lines or fewer. Give each archetype one paragraph, list only the house rules that change a decision, and keep the philosophy to three paragraphs at the bottom. Skip the pick order, and date the top.
+
 This article is the first of ten on writing one. It covers what goes in, in what order, and how long each part should be. The later pieces go deep on the archetype section, house rules, the changelog, the visual spoiler, the first-timer guide, the FAQ, themed Cubes, and where to publish. The tenth is the primer for our own Cube, written to this plan.
 
 ## Who is the primer for?

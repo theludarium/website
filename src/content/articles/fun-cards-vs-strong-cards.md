@@ -8,6 +8,8 @@ draft: false
 ---
 Fun cards in a Cube are the ones drafters remember after the night, and strong cards are the ones that win it. The two overlap less than a power-ranked list suggests. Every Cube owner, at every slot, is choosing between a card that is slightly stronger and a card that produces a better game, and the choice compounds across 540 slots into the feel of the whole Cube.
 
+**The quick answer:** The strongest card is often the wrong pick, because a Cube is trying to produce good decks and good games, not one winning deck. Cut strong cards that remove the opponent from the game or offer no decisions, one at a time. A card is fun to play against when the opponent gets a choice, a way to answer it, and a chance to see it coming: Fact or Fiction and Glorybringer pass, Grief and Stasis do not. Build-arounds like Sneak Attack and Birthing Pod earn slots in small numbers per lane.
+
 This article is about making that choice on purpose. It names cards that are strong and dull, cards that are fun and weak, and the smaller set that are both. Then it offers a test for the borderline picks.
 
 ## Why is the strongest card often the wrong one?

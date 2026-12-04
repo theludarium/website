@@ -8,6 +8,8 @@ draft: false
 ---
 To demo a board game at a convention well, you need to do three things in order: get a stranger to stop, get them to sit, and get them to the first interesting decision inside ten minutes. Everything else, from the booth graphics to the sell sheet, exists to support those three moments.
 
+**The quick answer:** A good convention demo gets a stranger to stop, gets them to sit, and gets them to one interesting decision inside ten minutes. Aim for ten to fifteen minutes from sit-down to exit. Teach only the turn structure and the win condition, then add other rules as they come up. Set the game to a mid-game state before the doors open. If the aisle is quiet, start a game with a friend so the table looks alive.
+
 This guide is for designers and small publishers running their first convention table, and for volunteers who have been handed a game and a stack of demo copies. It applies to Gen Con, Origins, and the dozen smaller regional shows around the Midwest where most new games get their first hundred plays.
 
 ## What is the goal of a demo?

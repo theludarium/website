@@ -8,6 +8,8 @@ draft: false
 ---
 Lucky Paper is a small Magic site and podcast that, over about seven years, did more to turn Cube design into a discipline than any card list ever has. The Lucky Paper Cube writing gave the hobby a shared set of questions, a few named tests, and the first large data sets about how Cubes actually get drafted. The site's [about page](https://luckypaper.co/about/) names four people behind it: Andy Mangold, Jett Crowdis, Anthony Mattox and Parker LaMascus.
 
+**The quick answer:** Lucky Paper is a small Magic site and podcast run by Andy Mangold, Jett Crowdis, Anthony Mattox and Parker LaMascus. Its best-known ideas are the four questions every Cube designer should ask first, the Vindicate Test for judging a card against removal, land data drawn from more than 75,000 draft decks, and the Cube Map, which arranges public Cubes by the cards they share. Together they treat Cube design as a method, not a card list.
+
 This article is not a fan letter. It is an inventory of the specific ideas that came out of [luckypaper.co](https://luckypaper.co/) and have since become standard vocabulary at Cube tables, each linked to the piece it came from.
 
 ## What is Lucky Paper, exactly?

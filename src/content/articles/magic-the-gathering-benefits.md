@@ -9,6 +9,8 @@ draft: false
 ---
 Ask anyone who played [Magic: The Gathering](https://www.amazon.com/dp/B0D9KXBNBB?tag=cubecommonw0a-20) seriously for a few years what they got out of it, and the Magic the Gathering benefits they describe rarely involve cards. They talk about learning to build a system from parts. Learning to read a person across a table. Learning to lose forty times in a row and come back. The game has been around since [1993](https://en.wikipedia.org/wiki/Magic:_The_Gathering), more than three decades, and the people who grew up on it carry its lessons into rooms that have nothing to do with dragons.
 
+**The quick answer:** Magic teaches systems thinking through deckbuilding, probability and resource management, reading opponents and bluffing, and how to lose well and review your own decisions. For most kids ten and up it is a good game that builds reading, math and patience. Adults stay because the game is deep enough to reward decades of play, and because the table is where their friends are.
+
 I am one of them, and this article is an attempt to name those lessons plainly, for people who played and for people wondering what their kid, partner, or coworker sees in it.
 
 ## What does deckbuilding teach?

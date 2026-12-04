@@ -8,6 +8,8 @@ draft: false
 ---
 The most recent Vintage Cube changes went live on Magic Online on October 7, 2026, a week after Reality Fracture launched on MTGO. The update swaps 35 cards: the madness package leaves, landfall returns with real support, two infinite-mana combos come in, and red gets a prowess and spellslinger push. The curator's article is [Magic Online Vintage Cube | Reality Fracture Update](https://www.mtgo.com/news/fra-vintage-cube-update), posted October 2, 2026, and the full list is at [mtgo.com/vintage-cube-cardlist](https://www.mtgo.com/vintage-cube-cardlist).
 
+**The quick answer:** The October 7, 2026 update swapped 35 cards in the 540-card MTGO Vintage Cube. Madness is rested for now, landfall returns with real support, two infinite-mana combos come in, including Auriok Salvagers with Pyrite Spellbomb, and red gets a prowess and spellslinger push. That league ran until the November 4 downtime. For what is running now, see [when Vintage Cube is on MTGO](/articles/when-is-vintage-cube-on-mtgo/).
+
 This piece walks through the four themes and every swap. Dates and card names are taken from that post. Where we add opinion, we say so.
 
 ## What are the four themes of the October 2026 update?

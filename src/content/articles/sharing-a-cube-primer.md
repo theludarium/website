@@ -8,6 +8,8 @@ draft: false
 ---
 You wrote the primer. Now the question is how to share a Cube primer so the people who need it find it, in the thirty seconds they are willing to spend looking. The answer is almost always three places, each holding a different amount: the full document on CubeCobra, a short version pinned in Discord, and one printed sheet in the box.
 
+**The quick answer:** Put a Cube primer in three places. The full version goes on the Cube's CubeCobra primer. A summary of about three hundred words, with a link to the full text, gets pinned in the group's Discord. A one-page first-timer guide is printed and kept in the box. Treat the CubeCobra copy as the source, and update the other two whenever the rules, lanes or size change.
+
 This article covers what belongs in each place, how to keep three copies from drifting apart, and the mistakes that leave a good primer unread. It closes the how-to part of a series on writing one; the next and last piece is the primer for our own Cube, published the way this article recommends.
 
 ## Why three places and not one?

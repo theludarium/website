@@ -8,6 +8,8 @@ draft: false
 ---
 Power creep in Cube is not a complaint; it is a maintenance fact. The cards printed since 2019 are stronger per mana than the cards printed before, and a Cube that updates every set drifts upward in power without anyone deciding it should. A Legacy-band Cube built in 2015 and kept current is a different Cube now, and the difference is not the cards it added. It is the cards those additions made obsolete.
 
+**The quick answer:** Power creep is real: cards printed since 2019 are stronger per mana, and a Cube that updates every set drifts upward without anyone deciding it should. Modern Horizons 2 is the usual answer for the set that moved things most, with Ragavan, the evoke elementals and Urza's Saga. Owners have four responses to choose from. For most, the best is to pin a floor: when you add a stronger card, cut the card it replaces in its slot, not the weakest card in the Cube.
+
 This article names the printings that did the most to move each band, uses the MTGO Vintage Cube's own update posts to show the drift in real time, and gives four responses an owner can choose between.
 
 ## Which cards actually moved the bands?

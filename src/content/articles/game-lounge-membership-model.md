@@ -8,6 +8,8 @@ draft: false
 ---
 The game lounge membership model is simple to describe and hard to get right: enough people pay a monthly fee that the room covers its own costs before anyone buys a coffee. This article works through the math as we are using it to plan The Ludarium in Indianapolis. The numbers below are illustrative, not quotes, because we have not signed a lease or set a price. But the shape of the arithmetic is the shape of the business, and we would rather show it than hide it.
 
+**The quick answer:** A game lounge works when enough members pay a monthly fee to cover the room's costs before anyone buys a coffee. As an illustrative range, a few hundred full-price members cover fixed costs in a modest space, and food, drink and events provide the profit on top. Churn matters more than price. The main risks are a lease the membership cannot carry and opening before there is a community to fill the room. We have not signed a lease or set a price yet.
+
 ## What does a game lounge have to pay for?
 
 Every venue's costs are different, but the categories are the same. Here is ours, in rough order of size.

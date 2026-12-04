@@ -10,6 +10,8 @@ draft: false
 
 The best Catan creators aren't just teaching you to win. They're building the tables where people meet to play. Catan has sold more than 45 million copies in over 40 languages, and Netflix now holds the rights to Catan films and series ([Variety](https://au.variety.com/2025/film/news/catan-movies-tv-series-netflix-29170)). Yet the people shaping how the game is played day to day are a handful of YouTubers and streamers with audiences in the thousands, not millions.
 
+**The quick answer:** Four creators anchor the English-language Catan scene: DyLighted, the teacher with the biggest channel; DandyDrew, the 2024 CATAN US National Champion and coach; ThePhantom, the steady grinder; and Catan Jack, the entertainer. Most creators play on Colonist.io, the free browser version. The scene around them runs on Discord servers, weekly tournaments and classes.
+
 That smallness is the point. This scene grew up online during the pandemic. Colonist.io, the free browser version most creators play on, went from about 53,000 active users in January 2020 to roughly 702,000 a year later ([Inverse](https://inverse.com/gaming/colonist-settlers-of-catan-online-free-game)). What came out of it looks less like an influencer economy and more like a network of clubhouses: Discord servers, weekly tournaments, classes, and a pipeline where viewers become rivals and rivals become champions.
 
 So this guide ranks creators by more than subscriber counts. For each one, we look at three things: how they play, how they talk about the game, and what they do to bring people together. <span class="brand-line">The game is the reason. The people are the point.</span>

@@ -8,6 +8,8 @@ draft: false
 ---
 If you plan to pitch a game at Gen Con, the most important work happens in June, not August. Publishers who take pitches fill their meeting slots before the show, decide in the first two minutes of a meeting whether a game fits their line, and remember the designers who made the meeting easy. This guide covers how to get the meeting, what to bring, how to run the ten minutes you get, and what happens after.
 
+**The quick answer:** Most of the work happens before the show, because publishers who take pitches fill their meeting slots ahead of time. Check each publisher's site from May onward. A pitch slot is ten to fifteen minutes: set up in under a minute, pitch in one, and play two or three turns. Bring a clean, readable prototype, not professional art. Leave royalties for a later talk, and expect to wait weeks or months for an answer.
+
 None of this guarantees a signing. It does raise the odds that a publisher remembers your name the next time you email.
 
 ## Should you pitch at Gen Con at all?

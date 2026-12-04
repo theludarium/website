@@ -8,6 +8,8 @@ draft: false
 ---
 Picking a game cafe location is the decision we are most afraid of getting wrong, because it is the hardest one to undo. A bad library can be rebuilt. A bad price can be changed. A bad lease sits there for five years. So before we tour anything, we wrote down what the first Ludarium space in Indianapolis needs, what it would be nice to have, and what we will walk away from no matter how good the light is. This is that list.
 
+**The quick answer:** The best spot for a game lounge is a neighborhood with evening foot traffic, a mix of households within a short drive, parking or transit that works after 6 p.m., and rent the membership can carry. The room needs a mix of table sizes, a quiet zone, and storage for the library, but not a full kitchen. We plan to size the first Ludarium space to first-year membership, not to our ambitions. We have not chosen between downtown and the suburbs.
+
 ## What does a game lounge need that a restaurant does not?
 
 Start with what makes the use case unusual. A game lounge is not a restaurant, a bar, a coworking space, or a retail store, though it borrows from all four.

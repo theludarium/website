@@ -8,6 +8,8 @@ draft: false
 ---
 A themed Cube is a Cube built around a constraint instead of around raw card quality: every card from one plane, every creature a member of a tribe, every spell at a single mana value, every card printed before 1998. The constraint is the point. It produces drafts that a "best cards" Cube cannot, and it gives a Cube owner a reason to build a second box that is not just a worse version of the first.
 
+**The quick answer:** A themed Cube is built around a constraint, such as one plane, one tribe, one era or one rarity, not around the best cards at a power level. Pauper Cube is the most popular by a wide margin, then set Cubes built on Innistrad or Ravnica and old-border Cubes. 360 cards is right for most themes. A pauper or peasant Cube can be a group's only Cube. Most other themes work better as a second box that comes out about once a month.
+
 This article walks through the kinds of themed Cubes that hold up at a weekly table, the design rules that keep a constraint from becoming a chore, and a few ideas we have seen work. It assumes you know [how a Cube is built](/articles/how-to-build-a-cube-mtg/) and are wondering what to build next.
 
 ## Why build a themed Cube at all?

@@ -8,6 +8,8 @@ draft: false
 ---
 The week after Gen Con has a shape. Sunday night you are tired and happy. Monday you are tired. By Wednesday there is a stack of shrink-wrapped boxes on the dining table, a phone full of photos of people whose names you half remember, and a flat feeling that the fun is over for another year.
 
+**The quick answer:** The flat feeling after Gen Con is common and usually eases with rest, regular meals and a game night on the calendar. In the first week, unpack on purpose and message the people you met. In the first month, play what you bought, with a night planned for each game. Then keep the people: suggest a specific game or date, and plan to meet at a regional convention or online before next August.
+
 It does not have to be. The convention is a concentrated dose of something you can have in smaller amounts all year. This is a plan for the first week, the first month, and the long stretch until badges go on sale again in February.
 
 ## Why does the post-convention crash happen?

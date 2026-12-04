@@ -8,6 +8,8 @@ draft: false
 ---
 The Ludarium is a game lounge business, not a game store, and the difference is the whole plan. A store sells boxes and gives the tables away. A lounge sells the tables, the people at them, and the habit of coming back, and it does not sell boxes at all. This is the first in a series of articles where we explain, as plainly as we can, what we are building in Indianapolis and why. We will get some of it wrong. We would rather do that in public.
 
+**The quick answer:** A game lounge sells membership to tables, a curated game library and a community of regulars. It does not charge per visit or sell products. Revenue comes from membership, events, and food and drink. The Ludarium will recommend and teach games and point you to local stores to buy them. There is no opening date yet: the community, the content and the corporate events service come first.
+
 ## What is the difference between a game store and a game lounge?
 
 A game store is a retailer. Its revenue is product: board games, card packs, miniatures, paint. The play space in the back exists to move product, and it is a cost line, not a revenue line.

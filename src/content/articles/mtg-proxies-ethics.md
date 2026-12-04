@@ -9,7 +9,7 @@ draft: false
 ---
 MTG proxies are stand-in cards that represent a real Magic card you do not own. A proxy can be a basic land with "Black Lotus" written on it in marker, a color printout in a sleeve, or a professionally printed card that looks nearly like the original. They are not legal in sanctioned tournaments, apart from a judge-issued stand-in for a card damaged during the event. In casual play, which is most Magic, whether they belong at the table is a question of ethics and etiquette, and this article tries to answer it plainly.
 
-The short version: proxies for personal play are fine, proxies sold as real cards are fraud, and the gray area between is smaller than the internet makes it sound.
+**The quick answer:** Proxies for personal play are fine, proxies sold as real cards are fraud, and the gray area between is smaller than the internet makes it sound. A proxy is openly a stand-in, and a counterfeit is made to deceive. In casual play, including most Commander and Cube games, proxies are allowed wherever the group or store permits them. Tell opponents before the game starts.
 
 ## What is a proxy, and how is it different from a counterfeit?
 

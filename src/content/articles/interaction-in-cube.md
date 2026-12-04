@@ -8,6 +8,8 @@ draft: false
 ---
 Cube interaction is the set of cards that let one player affect what the other is doing: removal, counterspells, discard, bounce, combat tricks, and the creatures that fight. How many of those cards a Cube carries, and which kinds, decides more about how the games feel than any other single design choice. Too little and every game is two players goldfishing at each other. Too much and nothing sticks and nobody gets to do their thing.
 
+**The quick answer:** As a house guideline, 25 to 30 percent of a Cube's non-land cards should be interaction, which is roughly 80 to 95 cards in a 360. Blue, black and red carry the most, white a little less, green the least. The mix matters more than the count: cheap conditional removal like Fatal Push and Lightning Bolt creates the most decisions, soft counters keep blue interactive, and sweepers should be rationed. Too little interaction makes games a race, and too much makes them attrition.
+
 This is a piece about the middle, and about why "how much removal" is the wrong question. The better question is what the interaction lets the other player do in response.
 
 ## What does interaction do for a game?

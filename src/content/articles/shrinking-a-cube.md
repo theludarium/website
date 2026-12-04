@@ -8,6 +8,8 @@ draft: false
 ---
 Most owners never shrink a Cube. Adding is fun and cutting is not, so Cubes drift upward until the owner declares a size and stops counting. But the best thing many 540s could do is lose ninety cards. A tighter Cube drafts more consistently, supports its lanes more reliably, and is easier to keep sharp. And 450, the size nobody plans to build, is often where a Cube that grew too far should land.
 
+**The quick answer:** Shrink a Cube when it has stopped being sharp: repeated last picks, cards with no clear role, lanes that show up only some nights, and unreliable aggro. For many 540s the right size is 450, which seats ten players at fifteen-card packs and fits in one box. Cut the ninety cards in four passes: last-pick data, role duplicates, narrow build-arounds, then section ratio. Keep fixing lands close to their original ratio. Stay at 540 if you often need two pods or your group values surprise over consistency.
+
 This article makes the case for 450, explains how to tell whether your Cube is bloated, and gives a method for cutting that removes cards without removing what works.
 
 ## Why 450?

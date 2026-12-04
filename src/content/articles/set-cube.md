@@ -8,6 +8,8 @@ draft: false
 ---
 A set Cube is a Cube that rebuilds one retail draft format so you can draft it whenever you like, long after the boosters are gone. Triple Innistrad. Khans of Tarkir. Rise of the Eldrazi. Modern Horizons 2. The best draft formats last about three months in stores, and a set Cube is how a playgroup keeps one.
 
+**The quick answer:** A set Cube rebuilds one retail draft format so your group can draft it again and again. It is not singleton: commons run three or more copies, rares usually one, and packs are built ahead to follow the real booster's rarity slots. Plan on about 480 to 500 cards for an eight-player draft, or 800 and more for a full-fidelity build. Innistrad is the most-built, then Khans of Tarkir and Rise of the Eldrazi.
+
 A set Cube is not a singleton Cube with a flavor restriction. It deliberately includes duplicates, keeps the bad commons, and builds packs that look like real boosters. That makes it different in construction from everything else in a Cube collection, and this article is about those differences: the rarity math, the pack build, what to cut, and when to cheat.
 
 ## Why not just buy a box?

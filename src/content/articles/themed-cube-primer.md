@@ -8,6 +8,8 @@ draft: false
 ---
 A themed Cube primer carries one job a standard primer does not: it has to explain the restriction before a drafter can understand anything else. A Pauper Cube, a set Cube, a tribal Cube, a Cube with no cards printed after 2003, an artifact Cube: in each, the rule that limits the card pool also rewrites what the archetypes are, what "a good card" means, and which questions the FAQ will field every week.
 
+**The quick answer:** A themed Cube primer puts the restriction first, stated precisely, in the one-line description and the first paragraph. Then say what the restriction costs: which removal, finishers and fixing are missing, and what it buys in return. Redraw the archetype section around the theme's own lanes, such as tribes or a set's archetypes. Add a legality check, such as a Scryfall search string or set codes.
+
 This article covers how to state the restriction, how to say what it costs, how the archetype section changes shape, and the sections a themed primer needs that a standard one does not. For a survey of theme ideas and which ones hold up, see [themed Cube ideas](/articles/themed-cube-ideas/). This is about writing the document once you have picked one.
 
 ## Where does the restriction go in the primer?

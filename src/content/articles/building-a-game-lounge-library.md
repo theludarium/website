@@ -8,6 +8,8 @@ draft: false
 ---
 A game lounge library is not a collection. It is a menu. The difference is that a collection grows by what the owner likes, and a menu is designed around who is going to sit down and what they will want in the first five minutes. We are planning The Ludarium's opening library at about 100 games, chosen by job rather than by hype, and this article lays out how we are choosing them. The specific titles will shift before we open. The structure will not.
 
+**The quick answer:** The Ludarium plans to open with about 100 games, chosen by the job each one does at a table, not by hype. Games that teach in minutes and play in under an hour do most of the work, and deeper games for regulars stay a minority. The handful that are always in use get two copies. Members can bring their own games too.
+
 ## Why only 100 games?
 
 Because a shelf of 600 games is a wall of noise to the person we are building for.

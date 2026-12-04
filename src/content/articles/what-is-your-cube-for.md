@@ -8,6 +8,8 @@ draft: false
 ---
 Every Cube design philosophy fits in one sentence, and the sentence is an answer to a question: what is this Cube for? Not "what power level" or "which archetypes," those come later. The first question is who sits down to draft it, how often, and what you want them to feel when they shuffle up. Answer that and most card decisions answer themselves. Skip it and you end up with a list of good cards and no idea why Mana Leak beats Counterspell for the slot.
 
+**The quick answer:** The first decision in Cube design is who the Cube is for and what you want them to feel. Power level, size and archetypes all follow from that answer. Pick one main purpose to break ties, and write it in a sentence or two at the top of the primer. If you cannot say in one sentence why each of your last five swaps was better for your drafters, the purpose is unclear.
+
 This piece is about that first question. It is the one worth asking before any swap, and it is the one most first-time builders never ask out loud.
 
 ## Why does a Cube need a purpose?

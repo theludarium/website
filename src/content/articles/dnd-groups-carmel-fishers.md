@@ -8,6 +8,8 @@ draft: false
 ---
 Finding D&D in Carmel, Indiana, or anywhere else in Hamilton County, is easier than it was five years ago and harder than it should be. The players are here. The suburbs north of Indianapolis are full of people who played in college, parents whose kids want to try it, and adults who watched a streaming show and wondered. What is thin is the public infrastructure that connects them. This guide lists the confirmed places to sit down at a table, then explains how to find a group when no public table fits.
 
+**The quick answer:** In Carmel, ask at Hero's Emporium and Next Level Games, the two stores with RPG stock and events. Near Fishers, Gray Gauntlet Games has play space and an events calendar, and Moonshot Games in Noblesville is a short drive. We could not confirm a dedicated store in Westfield as of October 2026. Most local D&D happens at kitchen tables, so one-shots, library programs, Meetup and r/lfg are the way in.
+
 Venues change. Everything below was checked against its own site or a current listing in October 2026.
 
 ## Which stores in Carmel and Fishers host D&D?

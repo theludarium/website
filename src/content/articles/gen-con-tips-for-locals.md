@@ -8,6 +8,8 @@ draft: false
 ---
 For Gen Con, Indianapolis locals fall into two camps: the ones who have a badge and take the week off, and the ones who avoid downtown entirely until the costumes leave. There is a third option. You can have a good Gen Con without a badge, spend almost nothing, and still end up at a table with strangers who want to teach you a game. This guide is for the third camp: what is free, what is worth a single-day badge, and how to use the week to find the people who play here all year.
 
+**The quick answer:** You can enjoy Gen Con without a badge. The Block Party (free in 2026), the downtown costumes, themed menus, pop-ups, and the city's game stores and public game nights are open to everyone. If you want inside, Sunday is the cheapest and quietest day, with end-of-show deals in the Exhibit Hall. If you are driving through downtown, avoid roughly 9 to 11 a.m. and 5 to 7 p.m., Thursday through Sunday. Park east toward Mass Ave or north of Washington Street and walk.
+
 Details below reflect the 2026 show (July 30 to August 2) and the published dates for 2027 ([August 5 to 8](https://www.gencon.com/)). Policies change; check gencon.com and Visit Indy before you go.
 
 ## What can you do at Gen Con without a badge?

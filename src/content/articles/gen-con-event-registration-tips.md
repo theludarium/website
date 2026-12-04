@@ -8,6 +8,8 @@ draft: false
 ---
 Gen Con event registration is a single moment in May that decides much of your August. Thousands of ticketed events go on sale at the same time, the popular ones sell out in minutes, and the people who did their homework get the seats. This guide explains how the system works, what to do before the day, and what to do when your first choice is already gone.
 
+**The quick answer:** You need a badge before you can buy event tickets. Build a wish list of up to 50 events before registration day and rank it with care, because it is processed top to bottom. When registration opens, submit the list once and wait. In 2026 it opened May 17 at noon Eastern, and Gen Con has not announced the 2027 date yet. If an event sells out, generic tickets can sometimes get you a seat when someone does not show.
+
 Everything here is based on Gen Con's own published rules. Where the show has not posted next year's dates, we say so.
 
 ## How does Gen Con event registration work?
