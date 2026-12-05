@@ -109,6 +109,15 @@
 }
 
 /* Quiet product card for articles about a game we sell something for (src/lib/article-products.ts). */
+.article__gift-note {
+  margin: 0 0 var(--space-5);
+  padding: var(--space-3) var(--space-4);
+  border-left: 4px solid var(--color-accent);
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+  font-size: var(--text-sm);
+}
+
 .article__product {
   margin-top: var(--space-7);
   padding: var(--space-5) var(--space-6);

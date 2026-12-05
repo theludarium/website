@@ -1,7 +1,7 @@
 /* The Ludarium's game interest counter, explained at /privacy/. No cookies or
    storage, and nothing sent with Global Privacy Control or Do Not Track on. */
 (function (w, d, n) {
-  // Google Analytics also gets affiliate, download and store clicks as events. Store clicks are
+  // Google Analytics also gets affiliate, download, store and gift-hub clicks as events. Store clicks are
   // Lemon Squeezy links, plus links to our own store pages marked data-ott-event="store_click".
   // gtag only exists on the live site and follows the visitor's cookie choice
   // (src/components/ConsentBanner.astro), so this sits apart from the counter below.
@@ -9,7 +9,7 @@
     var a = typeof w.gtag == 'function' && ev.target.closest && ev.target.closest('a[href]');
     if (!a) return;
     var e = a.getAttribute('data-ott-event');
-    if (e != 'affiliate_click' && e != 'download' && e != 'store_click') e = a.hostname == 'theludarium.lemonsqueezy.com' ? 'store_click' : '';
+    if (e != 'affiliate_click' && e != 'download' && e != 'store_click' && e != 'gift_hub_click') e = a.hostname == 'theludarium.lemonsqueezy.com' ? 'store_click' : '';
     if (!e) return;
     var p = { link_url: a.href };
     if (a.getAttribute('data-ott-game')) p.game = a.getAttribute('data-ott-game');

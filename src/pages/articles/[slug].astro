@@ -58,6 +58,12 @@ const { Content, headings } = await render(article);
 // articles that place <AffiliateNotice /> themselves keep their own.
 const body = article.body ?? '';
 const autoNotice = /\]\(https:\/\/(www\.amazon\.com|link\.amazon|amzn\.to)\//.test(body) && !body.includes('<AffiliateNotice');
+// Holiday season: one quiet line pointing readers at the gift guide hub.
+// Builds after Dec 25, 2026 drop it on their own; gift guides skip it.
+const GIFT_HUB = 'holiday-board-game-gift-guide-2026';
+const buildDay = new Date().toISOString().slice(0, 10);
+const giftNote =
+  buildDay <= '2026-12-25' && article.id !== GIFT_HUB && !tags.includes('Gift guides') && !body.includes(`/articles/${GIFT_HUB}/`);
 
 const minutes = readingMinutes(article);
 const showToc = headings.filter((h) => h.depth === 2).length >= 3;
@@ -178,6 +184,14 @@ if (faq.length >= 2) {
       }
       <div class="article__body">
         {autoNotice && <div style="margin-block-end: var(--space-5)"><AffiliateNotice /></div>}
+        {
+          giftNote && (
+            <p class="article__gift-note" data-pagefind-ignore>
+              <strong>Shopping for someone who plays?</strong>{' '}
+              <a href={`/articles/${GIFT_HUB}/`} data-ott-event="gift_hub_click" data-ott-pos="article-top">Our holiday gift guide</a> sorts every pick by who you're buying for.
+            </p>
+          )
+        }
         <div class="prose-article">
           <Content />
         </div>
