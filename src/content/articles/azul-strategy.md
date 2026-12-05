@@ -11,6 +11,8 @@ draft: false
 
 **The quick answer:** build columns from the middle of your wall, since a column is worth seven points and a row only two. Take exact tile counts, accept a floor penalty when it buys the first pick or completes a line, and deny opponents the colors they need, especially at two players.
 
+**Get the game:** this guide uses the original [Azul](https://www.amazon.com/dp/B077MZ2MPW?tag=cubecommonw0a-20). The usual next box is [Azul Crystal Mosaic](https://www.amazon.com/dp/B081KW92PK?tag=cubecommonw0a-20). It needs the original game and swaps in new double-sided player boards with overlays that fit on top. Our [expansions lesson](/academy/azul/azul-expansions/) covers the rest of the Azul family.
+
 This guide covers the original Azul. The sequels (Stained Glass of Sintra, Summer Pavilion, Queen's Garden) share the drafting but score differently.
 
 ## How does Azul scoring work?

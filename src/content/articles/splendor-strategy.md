@@ -13,6 +13,8 @@ Splendor is small enough that the whole thing fits in your head, and that is wha
 
 **The quick answer:** win Splendor on tempo. Skip points for the first five turns and buy cheap tier one cards in the two or three colors that the tier three cards and nobles reward. Reserve only to deny a card, grab a gold token, or lock in a buy, and aim for one noble.
 
+**Get the game:** this guide uses the base [Splendor](https://www.amazon.com/dp/B00IZEUFIA?tag=cubecommonw0a-20). The usual next box is [Splendor: The Silk Road](https://www.amazon.com/dp/B0DHW3GTDN?tag=cubecommonw0a-20). It needs the base game and adds two modules, the Cities and the Trading Posts. Our [expansions lesson](/academy/splendor/splendor-expansions/) covers the other boxes.
+
 ## How does Splendor work?
 
 On your turn you do one of three things: take gem tokens (three different colors, or two of the same color if at least four of that color remain), reserve a development card (take it into your hand plus one gold token, which is a wild), or buy a development card from the table or from your reserved cards.

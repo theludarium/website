@@ -11,6 +11,8 @@ draft: false
 
 **The quick answer:** place no farmers early, one around the midpoint on the farm touching the most completed cities, and every spare meeple as a farmer in the last few tiles. Steal big cities by merging a separate city into them. Place monasteries early, in gaps that will fill in.
 
+**Get the game:** this guide uses the base [Carcassonne](https://www.amazon.com/dp/B00NX627HW?tag=cubecommonw0a-20). The natural first expansion is Inns & Cathedrals, which adds 18 land tiles, a large meeple worth two normal ones, and pieces for a sixth player. Our [expansions lesson](/academy/carcassonne/carcassonne-expansions/) covers it and the others.
+
 It covers the base game with the standard rules for farms (the scoring in the current edition, where each completed city touching a farm scores three points for the farm's majority holder). Older editions scored farms differently, and the River and Abbot additions in newer boxes do not change the strategy much.
 
 ## How does Carcassonne scoring work?

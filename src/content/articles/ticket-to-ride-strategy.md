@@ -13,6 +13,8 @@ This guide covers the base game on the USA map, which is what most people own. T
 
 **The quick answer:** keep starting tickets that overlap, favor long routes, and claim contested chokepoints before safe ones. Draw new tickets only when you have at least fifteen trains and the leader has ten or more. Block only when the route is short and clearly the opponent's only path, and trigger the end only when your tickets are done.
 
+**Get the game:** this guide uses the base [Ticket to Ride](https://www.amazon.com/dp/0975277324?tag=cubecommonw0a-20) on the USA map. The usual next box is [Ticket to Ride: USA 1910](https://www.amazon.com/dp/B000K8FYAS?tag=cubecommonw0a-20). It needs the base game and adds 35 new tickets and a full replacement deck in a larger card size. Our [expansions lesson](/academy/ticket-to-ride/ticket-to-ride-expansions/) covers the other maps.
+
 ## How does scoring actually work in Ticket to Ride?
 
 You need the arithmetic before the strategy makes sense. Claiming a route scores points by length, and the scale is not linear.

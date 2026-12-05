@@ -13,6 +13,8 @@ This guide assumes you know the rules and have beaten the game at the standard s
 
 **The quick answer:** on Heroic, stop chasing cubes and control the infection discard pile. Keep every city in that pile at two cubes or fewer, park the Quarantine Specialist on the danger cluster, save Resilient Population for right after an epidemic, and cure whatever color your cards give you.
 
+**Get the game:** this guide uses the base [Pandemic](https://www.amazon.com/dp/B00A2HD40E?tag=cubecommonw0a-20). The usual next box is [Pandemic: On the Brink](https://www.amazon.com/dp/B00CAG5LJ2?tag=cubecommonw0a-20), which needs the base game and adds more roles, a fifth player, and a Bio-Terrorist variant. Our [expansions lesson](/academy/pandemic/pandemic-expansions/) covers the rest of the line.
+
 Rules are described generally for the base game, second edition. The number of epidemic cards for each difficulty is printed in the [Z-Man rulebook](https://aadl.org/files/catalog_guides/Pandemic_Rules.pdf): four for Introductory, five for Standard, six for Heroic.
 
 ## Why is Heroic difficulty so much harder?

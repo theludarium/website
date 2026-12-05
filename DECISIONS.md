@@ -691,3 +691,9 @@ Levi approved three new morning jobs. ChatGPT search leans on Bing's index and A
 - **Where it shows:** the store's "Teach and host" section, and the end-of-article card on Game Night articles that have no paid product match (that card is not counted as a store click).
 - **Later (Levi, 2026-12-04):** when Levi's book on teaching people to play games is published, add a third email to the sequence that pitches the book.
 - New-page pause note: this page is Levi's direct request, so it is outside the pause to 2027-01-08.
+
+## 2026-12-05: Lesson links work again, and strategy guides say what to buy
+
+- **Links to course lessons were rendering as plain text on the live site.** `src/plugins/rehype-unpublished-links.mjs` only knew the Catan lessons folder (`src/content/lessons`), so every Markdown link to a game course lesson, a Guild lesson, a teach sheet or the Guild toolkit was treated as unpublished and unlinked: about 640 different targets from articles and lessons. The plugin now also reads `src/content/course-lessons` (skipping courses marked draft), `src/content/guild-lessons`, and the non-lesson pages under `src/pages/academy`. Checked against a full build: every link target it keeps has a page, and the only ones it still unlinks are the draft Riftbound course and one draft Catan lesson.
+- **Cache note:** Astro keeps rendered Markdown in `node_modules/.astro/data-store.json` and does not notice a changed plugin. After editing a rehype plugin, build once with `npx astro build --force`.
+- **"Get the game" line on the eight strategy guides** (Ticket to Ride, Azul, Carcassonne, Dominion, Pandemic, Splendor, Wingspan, 7 Wonders): the base game, the usual next expansion, and a link to the course's expansions lesson. All Amazon links reuse listings already on the site. Carcassonne's Inns & Cathedrals is named but not linked, because Amazon search showed its listing as unavailable.

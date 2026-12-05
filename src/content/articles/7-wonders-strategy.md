@@ -11,6 +11,8 @@ Most [7 Wonders](https://www.amazon.com/dp/B08F65MX4L?tag=cubecommonw0a-20) stra
 
 **The quick answer:** draft resources in age one, then blue civic buildings in ages two and three. Take one or two military cards when a neighbor has none, and win by one shield, not five. Do not plan science; take it only when it falls to you, and pivot when neighbors cut you off.
 
+**Get the game:** this guide uses the base [7 Wonders](https://www.amazon.com/dp/B08F65MX4L?tag=cubecommonw0a-20). The natural first expansion is [7 Wonders: Leaders](https://www.amazon.com/dp/B08FRTVGFV?tag=cubecommonw0a-20). It needs the base game and adds 49 Leader cards and two new Wonders. Our [expansions lesson](/academy/7-wonders/7-wonders-expansions/) covers the rest.
+
 This guide covers the base game, first or second edition. The second edition changed some card art and a few balance points but the shape of the game is the same.
 
 ## How does 7 Wonders work in one paragraph?
