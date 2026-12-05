@@ -60,7 +60,7 @@ Player counts are the publishers'. Play times are our estimates with a five-year
 | [Hoot Owl Hoot!](https://www.amazon.com/dp/B004HVKAAI?tag=cubecommonw0a-20) | 2 to 4 | 15 min | Cooperative color-matching | Get all the owls home before sunrise. Simple, and the choice of which owl matters. |
 | [Sneaky Snacky Squirrel](https://www.amazon.com/dp/B00486ZVC4?tag=cubecommonw0a-20) | 2 to 4 | 15 min | Spinner, fine motor | Low on decisions, high on tweezers. Good for a four-and-a-half-year-old. |
 | [Monza](https://www.amazon.com/dp/B0002HYHT6?tag=cubecommonw0a-20) | 2 to 6 | 10 min | Dice, color racing | Roll six dice, chain colors to move your race car. Little planning puzzle each turn. |
-| [Go Away Monster!](https://www.amazon.com/dp/1888439084?tag=cubecommonw0a-20) | 2 to 4 | 10 min | Feel-and-match | Reach into a bag, feel for the right shape. Pure delight at this age. |
+| Go Away Monster! | 2 to 4 | 10 min | Feel-and-match | Reach into a bag, feel for the right shape. Pure delight at this age. |
 
 If you buy only two, make them Outfoxed! and Dragomino. One is cooperative and one is competitive, and between them they cover most moods.
 

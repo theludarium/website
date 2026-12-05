@@ -18,7 +18,7 @@ Solo TTRPGs come in three broad families:
 
 - **Solo-first adventure games.** Games designed from the start to be played alone, with rules for oracles and progress built in. Ironsworn and Starforged are the best known.
 - **Game master emulators.** Toolkits that replace the game master in any RPG. You keep your favorite system and bolt the emulator on.
-- **Journaling RPGs.** Games driven by written prompts, where the main activity is writing your character's story. [Thousand Year Old Vampire](https://www.amazon.com/dp/1988943701?tag=cubecommonw0a-20) is the famous example.
+- **Journaling RPGs.** Games driven by written prompts, where the main activity is writing your character's story. Thousand Year Old Vampire is the famous example.
 
 The rest of this guide explains how each one works and how to start.
 
