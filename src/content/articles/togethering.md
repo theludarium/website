@@ -62,11 +62,11 @@ Because a board game supplies all three features in a box.
 
 It is recurring by nature. A standing game night is one of the easiest commitments to keep because there is never a question of what to do when you get there.
 
-It draws the same people. Games have a natural group size, four to six, and reward familiarity. The group that has played Codenames together for a year is better at it, and better at each other.
+It draws the same people. Games have a natural group size, four to six, and reward familiarity. The group that has played [Codenames](https://www.amazon.com/dp/B014Q1XX9S?tag=cubecommonw0a-20) together for a year is better at it, and better at each other.
 
-It is something to do. You never arrive at a game night wondering how to start a conversation. You start by setting up Wingspan. The conversation arrives on its own somewhere around the second round.
+It is something to do. You never arrive at a game night wondering how to start a conversation. You start by setting up [Wingspan](https://www.amazon.com/dp/B07YQ641NQ?tag=cubecommonw0a-20). The conversation arrives on its own somewhere around the second round.
 
-It also works across differences that defeat other formats. A game of Ticket to Ride accommodates a 9-year-old and a 79-year-old, an extrovert and someone who barely speaks, a new neighbor and a friend of thirty years. Few other activities do.
+It also works across differences that defeat other formats. A game of [Ticket to Ride](https://www.amazon.com/dp/0975277324?tag=cubecommonw0a-20) accommodates a 9-year-old and a 79-year-old, an extrovert and someone who barely speaks, a new neighbor and a friend of thirty years. Few other activities do.
 
 And it is low cost. One game, one table, one night a week. No tickets, no reservations, no host cooking for eight. If you want a starting point, [how to start a game night group](/articles/how-to-start-a-game-night-group/) covers the practical steps.
 

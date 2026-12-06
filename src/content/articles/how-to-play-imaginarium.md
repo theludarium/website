@@ -16,7 +16,7 @@ This guide follows Cosmodrome Games' rulebook for the base game.
 
 ## Is Imaginarium the same as Dixit?
 
-Not quite. Russian sources such as Lifehacker describe Imaginarium as a Russian adaptation of the French game Dixit, with a similar core idea but different rules, components, and art. If you know Dixit, the clue-and-vote loop will feel familiar. The scoring is different, the score board has special spaces, and the cards are Imaginarium's own. Our guide to [how to play Dixit](/articles/how-to-play-dixit/) covers that game.
+Not quite. Russian sources such as Lifehacker describe Imaginarium as a Russian adaptation of the French game [Dixit](https://www.amazon.com/dp/B09BSP7B7V?tag=cubecommonw0a-20), with a similar core idea but different rules, components, and art. If you know Dixit, the clue-and-vote loop will feel familiar. The scoring is different, the score board has special spaces, and the cards are Imaginarium's own. Our guide to [how to play Dixit](/articles/how-to-play-dixit/) covers that game.
 
 ## What do you need to play Imaginarium?
 

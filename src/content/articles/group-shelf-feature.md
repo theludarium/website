@@ -21,7 +21,7 @@ A group shelf has five jobs. If your list does all five, you have one, whatever 
 
 ### Pool every member's collection
 
-Each person adds their games to the same list, tagged with their name. That is the foundation. The moment the list exists, the group can see that it owns forty games rather than four shelves of ten, and that number changes the conversation. "Should I buy Azul?" becomes "do we already have Azul?"
+Each person adds their games to the same list, tagged with their name. That is the foundation. The moment the list exists, the group can see that it owns forty games rather than four shelves of ten, and that number changes the conversation. "Should I buy [Azul](https://www.amazon.com/dp/B077MZ2MPW?tag=cubecommonw0a-20)?" becomes "do we already have Azul?"
 
 ### Flag duplicates
 
@@ -33,7 +33,7 @@ Each member takes a role or genre to collect: one person owns the party games, o
 
 ### Answer "who has it?"
 
-Game night is at Sam's place and the group wants to play Wingspan. Who owns Wingspan? With a group shelf, that is a filter, not a group text. The same lookup handles loans: the list shows where a game lives right now, which is not always the same as who owns it.
+Game night is at Sam's place and the group wants to play [Wingspan](https://www.amazon.com/dp/B07YQ641NQ?tag=cubecommonw0a-20). Who owns Wingspan? With a group shelf, that is a filter, not a group text. The same lookup handles loans: the list shows where a game lives right now, which is not always the same as who owns it.
 
 ### Route wishlists to base-game owners
 
@@ -45,7 +45,7 @@ You need one spreadsheet that every member can edit. Any cloud spreadsheet works
 
 ### The collection tab
 
-One row per copy of a game. If two people own Catan, Catan gets two rows, and the duplicate becomes obvious the moment you sort by title. Here is the template:
+One row per copy of a game. If two people own [Catan](https://www.amazon.com/dp/B0DYK1ZH2D?tag=cubecommonw0a-20), Catan gets two rows, and the duplicate becomes obvious the moment you sort by title. Here is the template:
 
 | Game | Owner | Role | Ludarium code | Players (real) | Minutes (real) | Lives at | Lane owner | Status |
 |---|---|---|---|---|---|---|---|---|

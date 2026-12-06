@@ -15,7 +15,7 @@ Sittuyin is the traditional chess of Myanmar. Like Western chess, it descends fr
 ## What do you need to play sittuyin?
 
 - **An 8x8 board.** A traditional sittuyin board has no light and dark squares. Instead, two lines run corner to corner, called the **sit-ke-myin** (general's lines). A chessboard works if you remember where those diagonals are.
-- **Sixteen pieces each.** The official colors are **red** and **black**. A chess set works as a stand-in.
+- **Sixteen pieces each.** The official colors are **red** and **black**. A [chess set](https://www.amazon.com/dp/B0CB5SWL3K?tag=cubecommonw0a-20) works as a stand-in.
 - **Two players.**
 
 ## What are the sittuyin pieces?

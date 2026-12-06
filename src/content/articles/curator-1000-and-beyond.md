@@ -69,7 +69,7 @@ Complete can mean several things. Completing a lane, if you have [claimed one](/
 
 What it never means is completing a publisher's line, a designer's catalog, or a ranked list. Those collections belong to someone else; your library belongs to your table.
 
-A good test before any purchase past $1,000: can you say, in one sentence, what this game completes? "It is the co-op for six that we did not have." "It is the step between Ticket to Ride and Wingspan for the kids." If the sentence is "it looks great," wait a month.
+A good test before any purchase past $1,000: can you say, in one sentence, what this game completes? "It is the co-op for six that we did not have." "It is the step between [Ticket to Ride](https://www.amazon.com/dp/0975277324?tag=cubecommonw0a-20) and [Wingspan](https://www.amazon.com/dp/B07YQ641NQ?tag=cubecommonw0a-20) for the kids." If the sentence is "it looks great," wait a month.
 
 ## The annual review ritual
 
