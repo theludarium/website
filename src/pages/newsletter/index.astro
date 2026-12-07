@@ -1,7 +1,7 @@
 ---
 // Landing page: follows the landing page rules in CLAUDE.md.
 // One outcome and one action above the fold (the General letter), then the
-// four letters with a form each (the welcome emails link to #cube and friends),
+// five letters with a form each (the welcome emails link to #cube and friends),
 // three objections, legal links. Nothing else.
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import NewsletterForm from '@/components/NewsletterForm.astro';
@@ -14,7 +14,7 @@ import { MARK_PATH, MARK_VIEWBOX } from '@/lib/brand';
 
 <BaseLayout
   title="Ludarium Letters"
-  description="Ludarium Letters: four weekly emails on tabletop games, Magic Cube, and the tabletop industry, plus the big-picture General letter. Pick what you want. Free."
+  description="Ludarium Letters: five weekly emails on tabletop games, game design, Magic Cube, and the tabletop industry, plus the big-picture General letter. Pick what you want. Free."
 >
   <section class="nl-hero">
     <div class="container nl-hero__grid">
@@ -30,7 +30,7 @@ import { MARK_PATH, MARK_VIEWBOX } from '@/lib/brand';
           Every issue: one game worth trying, one idea for your next night, and the newest guides.
         </p>
         <p class="nl-hero__why">
-          This is the General letter, every Friday. Want just Cube, tabletop games, or the industry?{' '}
+          This is the General letter, every Friday. Want just game design, Cube, tabletop games, or the industry?{' '}
           <a href="#letters">Pick your letters below.</a>
         </p>
         {
@@ -72,8 +72,8 @@ import { MARK_PATH, MARK_VIEWBOX } from '@/lib/brand';
   <section class="section nl-letters" id="letters" aria-labelledby="nl-letters-title">
     <div class="container">
       <div class="section-head">
-        <h2 id="nl-letters-title">Four letters. Pick yours.</h2>
-        <p>Each one is its own weekly email. Sign up for one or all four, and you only get what you pick.</p>
+        <h2 id="nl-letters-title">Five letters. Pick yours.</h2>
+        <p>Each one is its own weekly email. Sign up for one or all five, and you only get what you pick.</p>
       </div>
       <ul class="nl-letters__list">
         {

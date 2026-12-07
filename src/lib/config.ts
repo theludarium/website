@@ -4,10 +4,10 @@
 
 /**
  * Ludarium Letters: one Kit form per newsletter, each posting straight from
- * NewsletterForm.astro (no script, no API key). All four use double opt-in,
+ * NewsletterForm.astro (no script, no API key). All five use double opt-in,
  * send people to /newsletter/thanks/ after signup and /newsletter/confirmed/
  * after they confirm. In Kit, each form gets a rule that adds its tag
- * (LL: General, LL: Cube, LL: Tabletop, LL: Industry) and starts its welcome
+ * (LL: General, LL: Cube, LL: Tabletop, LL: Design, LL: Industry) and starts its welcome
  * sequence; each letter's broadcasts go to the segment built on that tag.
  * Setup notes: docs/newsletter/KIT-SETUP.md ("Ludarium Letters").
  * `buttonLabel`, `note` and `lede` are the signup copy a page gets unless it
@@ -34,6 +34,13 @@ export const KIT_LETTERS_FORMS = {
     buttonLabel: 'Send me the Tabletop letter',
     note: 'Board game picks and guides. Free. Unsubscribe anytime.',
     lede: 'Board game picks, strategy, and shelf advice from The Ludarium.',
+  },
+  design: {
+    name: 'Ludarium Letters - Design',
+    action: 'https://app.kit.com/forms/10298358/subscriptions',
+    buttonLabel: 'Send me the Design letter',
+    note: 'Tabletop game design, every Monday. Free. Unsubscribe anytime.',
+    lede: 'Design ideas, games taken apart, and playtesting tips for people who make tabletop games.',
   },
   industry: {
     name: 'Ludarium Letters - Industry',

@@ -64,9 +64,9 @@ In **Automate > Sequences**, create a sequence **Welcome**, paste the welcome em
 
 Paste the two `action` addresses into the chat. Claude puts them in `src/lib/config.ts`, builds a preview, and tests a real signup with you. Nothing goes live until you approve the merge.
 
-## Ludarium Letters: four newsletters, four forms (2026-10-28)
+## Ludarium Letters: five newsletters, five forms (2026-10-28; Design added 2026-12-07)
 
-Ludarium Letters is four newsletters, each a weekly broadcast on its own day to its own Kit segment, so a reader only gets the letters they asked for. Course signups (the Academy forms) never join a letter.
+Ludarium Letters is five newsletters, each a weekly broadcast on its own day to its own Kit segment, so a reader only gets the letters they asked for. Course signups (the Academy forms) never join a letter.
 
 | Letter | Kit form | Tag | Segment | Send day |
 | --- | --- | --- | --- | --- |
@@ -74,10 +74,13 @@ Ludarium Letters is four newsletters, each a weekly broadcast on its own day to 
 | Ludarium Letters - Cube | 10111145 | `LL: Cube` | LL - Cube | Wednesday |
 | Ludarium Letters - Industry | 10111152 | `LL: Industry` | LL - Industry | Thursday |
 | Ludarium Letters - Tabletop | 10111160 | `LL: Tabletop` | LL - Tabletop | Tuesday |
+| Ludarium Letters - Design (2026-12-07) | 10298358 | `LL: Design` (27003481) | LL - Design (615126) | Monday |
+
+The Design form (10298358) is a copy of the Tabletop form; its rule 5751795 adds `LL: Design` and starts Welcome - Design (3003799). Game Design articles offer the Design letter at their end.
 
 All four forms are inline (Clare template; the site uses its own design), with **Send confirmation email** on (double opt-in), success redirect `https://theludarium.com/newsletter/thanks/`, and after-confirmation redirect `https://theludarium.com/newsletter/confirmed/`. The tags and the segments (each one filter: has that tag) already exist in Kit.
 
-On the site, `KIT_LETTERS_FORMS` in `src/lib/config.ts` holds the four form addresses. `NewsletterForm.astro` takes `letters="cube"` (or `tabletop`, `industry`); with nothing passed it joins General. `/newsletter/` has the General form in its hero and a card with a form for each letter below it (anchors `#general`, `#cube`, `#tabletop`, `#industry`). Article pages pick the letter from the category (`letters` on each entry in `src/lib/site.ts`: Magic & Cube joins Cube; Game Guides, Game Shelf and Game Design join Tabletop; the rest join General), and an article can override that with `letters:` in its frontmatter.
+On the site, `KIT_LETTERS_FORMS` in `src/lib/config.ts` holds the five form addresses. `NewsletterForm.astro` takes `letters="cube"` (or `tabletop`, `design`, `industry`); with nothing passed it joins General. `/newsletter/` has the General form in its hero and a card with a form for each letter below it (anchors `#general`, `#design`, `#cube`, `#tabletop`, `#industry`). Article pages pick the letter from the category (`letters` on each entry in `src/lib/site.ts`: Magic & Cube joins Cube; Game Design joins Design; What to Play, How to Play and Game Shelf join Tabletop; the rest join General), and an article can override that with `letters:` in its frontmatter.
 
 Still to do in Kit, one per letter:
 
@@ -87,7 +90,7 @@ Still to do in Kit, one per letter:
 
 ## One-click join (2026-12-02)
 
-Course students are already confirmed subscribers, so a link in a course email can add them to a letter with one click and no second form. Four Kit link-trigger rules, one per letter, each matching an exact URL from `letterJoinUrl()` in `src/lib/letters.ts`:
+Course students are already confirmed subscribers, so a link in a course email can add them to a letter with one click and no second form. Five Kit link-trigger rules, one per letter, each matching an exact URL from `letterJoinUrl()` in `src/lib/letters.ts`:
 
 | Rule | Link | Actions |
 | --- | --- | --- |
@@ -95,6 +98,7 @@ Course students are already confirmed subscribers, so a link in a course email c
 | 5743250 Letters: join Tabletop | same pattern, `tabletop` | `LL: Tabletop`, Welcome - Tabletop |
 | 5743251 Letters: join Cube | same pattern, `cube` | `LL: Cube`, Welcome - Cube |
 | 5743252 Letters: join Industry | same pattern, `industry` | `LL: Industry`, Welcome - Industry |
+| 5751796 Letters: join Design | same pattern, `design` | `LL: Design`, Welcome - Design (3003799) |
 
 Kit matches the whole URL, so the links must keep these exact UTM tags. The link lands on `/newsletter/joined/<letter>/`, which only confirms; Kit has already tagged them by then. The page tells anyone who clicked by mistake to reply to the welcome email (Kit's own unsubscribe link would also end their lessons).
 
@@ -118,7 +122,7 @@ The waitlist, malaphor, and Academy forms ask for first and last name. Kit store
 
 Kit wraps links for click tracking, which strips the referrer, so without tags every newsletter click lands in Google Analytics as Direct. Every link to theludarium.com in a Kit email carries UTM tags:
 
-- Weekly letters (broadcasts): `?utm_source=kit&utm_medium=email&utm_campaign=letters-<letter>&utm_content=<yyyy-mm-dd>`, where `<letter>` is general, cube, tabletop, or industry.
+- Weekly letters (broadcasts): `?utm_source=kit&utm_medium=email&utm_campaign=letters-<letter>&utm_content=<yyyy-mm-dd>`, where `<letter>` is general, design, cube, tabletop, or industry.
 - Welcome sequences: `utm_campaign=welcome-<letter>` (or `welcome-indianapolis`) and `utm_content=email-<n>`; already in `letters-welcome-emails.md` and `emails.md`.
 - Course and Guild emails: added by `scripts/course-emails.mjs` and `scripts/guild-emails.mjs`.
 
