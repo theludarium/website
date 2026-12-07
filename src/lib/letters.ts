@@ -1,6 +1,6 @@
 import type { LettersKey } from '@/lib/config';
 
-// The four Ludarium Letters. Send days are also named in the welcome emails
+// The five Ludarium Letters. Send days are also named in the welcome emails
 // (docs/newsletter/letters-welcome-emails.md); change both together.
 export const LETTERS: { key: LettersKey; title: string; day: string; blurb: string }[] = [
   {
@@ -8,7 +8,14 @@ export const LETTERS: { key: LettersKey; title: string; day: string; blurb: stri
     title: 'The General letter',
     day: 'Friday',
     blurb:
-      'The big picture. One idea about playing together, one game and who it is for, the best of what we published, and the week\'s highlights from the other three letters.',
+      'The big picture. One idea about playing together, one game and who it is for, the best of what we published, and the week\'s highlights from the other letters.',
+  },
+  {
+    key: 'design',
+    title: 'The Design letter',
+    day: 'Monday',
+    blurb:
+      'Tabletop game design. One design idea worth stealing, one game taken apart to see why it works, a prototyping or playtesting tip, and calls for designers and contests.',
   },
   {
     key: 'tabletop',
@@ -38,7 +45,7 @@ export const LETTERS: { key: LettersKey; title: string; day: string; blurb: stri
  * In Kit, a link-trigger rule per letter matches that exact URL (with these
  * UTM tags), adds the letter's tag and starts its welcome sequence, so a
  * confirmed subscriber joins with one click and no second form. Kit matches
- * the whole URL, so change it here and in the four Kit rules together.
+ * the whole URL, so change it here and in the five Kit rules together.
  * Setup: docs/newsletter/KIT-SETUP.md ("One-click join").
  */
 export const letterJoinUrl = (key: LettersKey) =>

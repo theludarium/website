@@ -1,6 +1,6 @@
 # Ludarium Letters: welcome sequences
 
-Four Kit sequences, one per letter, three emails each. A reader who joins one letter gets that letter's welcome only. Someone who joins two letters gets two welcomes, which is fine: they asked for both.
+Five Kit sequences, one per letter, three emails each. A reader who joins one letter gets that letter's welcome only. Someone who joins two letters gets two welcomes, which is fine: they asked for both.
 
 Why three emails: email 1 says what the letter is and gives the first thing to read. Email 2 gives one idea worth the click. Email 3 sets the weekly expectation, asks one question, and names the other letters once. Nothing sells. Each email has one ask: read this, try this, or reply.
 
@@ -13,8 +13,8 @@ Written 2026-10-28. Companion to `KIT-SETUP.md` (forms, tags, segments) and `ema
 - Plain words, short sentences, no em dashes. Sent as Levi, replies to hello@theludarium.com.
 - Greeting: `Hi {{ subscriber.first_name | default: "there" }},` (Kit's Liquid tag; the site's forms collect only an email, so most readers see "there").
 - Every link below is a live page as of 2026-10-28. Draft articles are not linked.
-- Send days (decided 2026-10-28): Tabletop on Tuesday, Cube on Wednesday, Industry on Thursday, General on Friday. General recaps the week's three letters, so it goes last. The emails name these days; change them here and in `/newsletter/` together.
-- The "other letters" paragraph in each email 3 points at theludarium.com/newsletter/, which has a signup form for each letter (anchors `#general`, `#cube`, `#tabletop`, `#industry`).
+- Send days (decided 2026-10-28; Design added 2026-12-07): Design on Monday, Tabletop on Tuesday, Cube on Wednesday, Industry on Thursday, General on Friday. General recaps the week's other letters, so it goes last. The emails name these days; change them here and in `/newsletter/` together.
+- The "other letters" paragraph in each email 3 points at theludarium.com/newsletter/, which has a signup form for each letter (anchors `#general`, `#design`, `#cube`, `#tabletop`, `#industry`).
 - Kit timing: email 1 "as soon as possible", email 2 "after 2 days", email 3 "after 3 days" (day 5). Publish every email and set the sequence to Active, or nothing sends.
 - To replace an email's body in Kit's editor, select all twice (the first select-all only takes the current paragraph) before deleting or pasting.
 
@@ -26,6 +26,7 @@ Written 2026-10-28. Companion to `KIT-SETUP.md` (forms, tags, segments) and `ema
 | Cube | **Welcome - Cube**, new | New rule: trigger **Subscribes to a form: Ludarium Letters - Cube**; actions **Add tag: `LL: Cube`** and **Subscribe to sequence: Welcome - Cube**. |
 | Tabletop | **Welcome - Tabletop**, new | Same shape, with the Tabletop form, `LL: Tabletop` and Welcome - Tabletop. |
 | Industry | **Welcome - Industry**, new | Same shape, with the Industry form, `LL: Industry` and Welcome - Industry. |
+| Design | **Welcome - Design**, new (2026-12-07) | Same shape, with the Design form, `LL: Design` and Welcome - Design. |
 
 Kit runs form rules only after the reader confirms, so email 1 lands right after the confirm click. The weekly letters themselves are broadcasts to each letter's segment (LL - General, LL - Cube, LL - Tabletop, LL - Industry), never to All subscribers.
 
@@ -326,6 +327,103 @@ Kit runs form rules only after the reader confirms, so email 1 lands right after
 > The Ludarium also writes a **General** letter (the big picture and the best of everything we publish), a **Cube** letter (Magic Cube drafting and building), and an **Industry** letter (the business of tabletop). Each is its own weekly email. Pick any of them at [theludarium.com/newsletter](https://theludarium.com/newsletter/?utm_source=kit&utm_medium=email&utm_campaign=welcome-tabletop&utm_content=email-3), and you get only what you pick.
 >
 > One question: what game got you into this? Not the best game you own. The first one that made you think, "I want to do that again with these people." Reply with one title. The best answers end up in the letter, with your first name if you say yes.
+>
+> See you at the table,
+>
+> Levi
+> The Ludarium
+
+---
+
+## Design
+
+Added 2026-12-07 (Levi: a fifth letter "solely focused on Tabletop Game Design", published on Mondays).
+
+### Email 1, day 0: Welcome to the Design letter
+
+**Subject:** Design Letter: Welcome to the Design letter
+
+**Preview text:** What this letter covers, four guides to start with, and a free workbook for your first game.
+
+**Body:**
+
+> Hi {{ subscriber.first_name | default: "there" }},
+>
+> Welcome to Ludarium Letters: Design. This is the letter for people who make tabletop games, or want to: board games, card games, one-page RPGs, anything that ends up on a table.
+>
+> **What you get**
+>
+> One email every Monday with one design idea worth stealing, one published game taken apart to see why it works, one prototyping or playtesting tip you can use that week, and calls for designers, contests, and new guides from theludarium.com.
+>
+> **Start here**
+>
+> - [How to make your own board game](https://theludarium.com/articles/how-to-make-your-own-board-game/?utm_source=kit&utm_medium=email&utm_campaign=welcome-design&utm_content=email-1), every step from the idea to choosing how to publish.
+> - [How to prototype a board game in one weekend](https://theludarium.com/articles/how-to-prototype-a-board-game/?utm_source=kit&utm_medium=email&utm_campaign=welcome-design&utm_content=email-1), with index cards and a marker.
+> - [How to playtest a board game without fooling yourself](https://theludarium.com/articles/how-to-playtest-a-board-game/?utm_source=kit&utm_medium=email&utm_campaign=welcome-design&utm_content=email-1): watch what the table does, not what it says.
+> - [Board game mechanics explained](https://theludarium.com/articles/board-game-mechanics-explained/?utm_source=kit&utm_medium=email&utm_campaign=welcome-design&utm_content=email-1), a field guide to the parts games are built from.
+>
+> **Make something this week**
+>
+> - [One-page RPGs](https://theludarium.com/articles/one-page-rpgs/?utm_source=kit&utm_medium=email&utm_campaign=welcome-design&utm_content=email-1): short games that fit on a single sheet, and the easiest first design project there is. (Swap in the free one-page RPG workbook, /downloads/make-your-own-one-page-rpg/, once the free downloads are live.)
+> - [Print and play board games](https://theludarium.com/articles/print-and-play-board-games/?utm_source=kit&utm_medium=email&utm_campaign=welcome-design&utm_content=email-1): how to test and share a game for the cost of paper.
+>
+> One favor: reply and tell me what you are designing, even if it is only an idea so far. I read every reply.
+>
+> See you at the table,
+>
+> Levi
+> The Ludarium
+
+### Email 2, day 2: Theme or mechanics first?
+
+**Subject:** Design Letter: Theme or mechanics first?
+
+**Preview text:** The question most new designers ask, and why it is the wrong fight.
+
+**Body:**
+
+> Hi {{ subscriber.first_name | default: "there" }},
+>
+> The first email was about getting started. This one is about a question most new designers ask early: do you start with the theme or with the mechanics?
+>
+> It is a false fight. Good games have started from both ends. What matters is that the two meet early, so the rules tell the story and the story helps players remember the rules.
+>
+> Read: [Theme vs mechanics in board game design](https://theludarium.com/articles/theme-vs-mechanics/?utm_source=kit&utm_medium=email&utm_campaign=welcome-design&utm_content=email-2)
+>
+> The other fight new designers pick is luck against skill. The games that last tend to let luck set the problem and skill solve it.
+>
+> Read: [Luck vs skill in board games](https://theludarium.com/articles/luck-vs-skill-board-games/?utm_source=kit&utm_medium=email&utm_campaign=welcome-design&utm_content=email-2)
+>
+> One small ask: write one sentence about your game. What do the players do, and why do they want to? If you can't write it yet, that sentence is your next design task.
+>
+> See you at the table,
+>
+> Levi
+> The Ludarium
+
+### Email 3, day 5: What arrives every Monday
+
+**Subject:** Design Letter: What arrives every Monday
+
+**Preview text:** The weekly letter's shape, what to read before you pitch, and the other letters we write.
+
+**Body:**
+
+> Hi {{ subscriber.first_name | default: "there" }},
+>
+> Two emails in, you have a way to start and a way to think about the big choices. Here is what comes next.
+>
+> **What arrives from now on**
+>
+> Every Monday, one Design letter: one design idea, one game taken apart, one prototyping or playtesting tip, and calls for designers and new guides. No sales emails in between.
+>
+> When your game is ready for other people, two guides help most: [How to write a board game rulebook people will read](https://theludarium.com/articles/how-to-write-a-board-game-rulebook/?utm_source=kit&utm_medium=email&utm_campaign=welcome-design&utm_content=email-3) and [How to pitch a board game to a publisher](https://theludarium.com/articles/how-to-pitch-a-board-game/?utm_source=kit&utm_medium=email&utm_campaign=welcome-design&utm_content=email-3).
+>
+> **The other letters**
+>
+> The Ludarium also writes a **General** letter (the big picture and the best of everything we publish), a **Tabletop** letter (board game picks, strategy, and shelf advice), a **Cube** letter (Magic Cube drafting and building), and an **Industry** letter (the business of tabletop). Each is its own weekly email. Pick any of them at [theludarium.com/newsletter](https://theludarium.com/newsletter/?utm_source=kit&utm_medium=email&utm_campaign=welcome-design&utm_content=email-3), and you get only what you pick.
+>
+> One question: what is the game you wish existed? Reply with one line. The best answers may end up in the letter, with your first name if you say yes.
 >
 > See you at the table,
 >

@@ -11,7 +11,7 @@ import { KIT_LETTERS_FORMS, KIT_NEWSLETTER_FORM, LETTERS_KEYS } from '../src/lib
 const KIT_FORM_ACTION = /^https:\/\/app\.kit\.com\/forms\/\d+\/subscriptions$/;
 
 test('there is a Kit form for each of the four letters', () => {
-  assert.deepEqual([...LETTERS_KEYS].sort(), ['cube', 'general', 'industry', 'tabletop']);
+  assert.deepEqual([...LETTERS_KEYS].sort(), ['cube', 'design', 'general', 'industry', 'tabletop']);
   for (const key of LETTERS_KEYS) {
     const letter = KIT_LETTERS_FORMS[key];
     assert.match(letter.action, KIT_FORM_ACTION, `${key} action`);

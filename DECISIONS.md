@@ -732,10 +732,17 @@ Levi approved three new morning jobs. ChatGPT search leans on Bing's index and A
 - **One tag, `job-applicant`.** Role-by-role tags can be added later if Levi wants to email one group. The role is in the notice Levi gets.
 - Kit IDs and the wording of both emails: `docs/newsletter/careers-emails.md`.
 
+## 2026-12-07: A fifth letter, Design
+
+- **Ludarium Letters: Design, every Monday** (Levi: a newsletter "solely focused on Tabletop Game Design"). One design idea worth stealing, one game taken apart, a prototyping or playtesting tip, and calls for designers and contests.
+- **Monday, so the week runs Design, Tabletop, Cube, Industry, then General** on Friday as the recap.
+- **Game Design articles now offer the Design letter** at their end instead of Tabletop.
+- Kit: form 10298358, tag `LL: Design`, segment LL - Design, welcome sequence Welcome - Design (three emails, in `docs/newsletter/letters-welcome-emails.md`), and a one-click join rule.
+
 ## 2026-12-07: Downloads are free for an email address
 
 - **Every PDF and zip that sold on Lemon Squeezy is now free** for an email address (Levi: grow the newsletters and earn from email instead). That is the ten adventure PDFs, the teach cards and bundle, Game Night One-Pagers, Make Your Own One-Page RPG, Deep Cut, the Stacking Set Maker Pack, and 12,000 Years of Play. The Guild capstone review (a service) and the Fourthwall tees (physical) stay paid.
 - **One Kit form per download, double opt-in.** Confirming opens `/downloads/ready/?item=<slug>`; tags `free-download` and `download-<slug>` record what each person took, for later email offers.
-- **A download does not join a letter.** One email a day later offers the four weekly letters, one click each (Levi's pick, like the Game Night Kit).
+- **A download does not join a letter.** One email a day later offers the weekly letters, one click each (Levi's pick, like the Game Night Kit).
 - **The Lemon Squeezy products are unpublished, not deleted** (Levi's pick), so sales history stays.
 - **The files sit in `public/downloads/`**, so the gate is soft. Accepted, as with the Game Night Kit. Kit setup and emails: `docs/newsletter/free-downloads.md`.

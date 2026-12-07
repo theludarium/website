@@ -17,7 +17,7 @@ The list of downloads, their files and their Kit form IDs is `src/lib/downloads.
    buttons. Files live in `public/downloads/` (served noindex).
 4. **Rule** (one per form, trigger: subscribes to the form) adds tag `free-download`, tag
    `download-<slug>`, and sequence **Free Downloads: Letters invite**.
-5. **A day later** the sequence sends its one email: one-click joins for the four weekly letters.
+5. **A day later** the sequence sends its one email: one-click joins for the weekly letters.
    A download never joins a letter by itself.
 
 ## Kit IDs

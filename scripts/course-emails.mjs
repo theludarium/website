@@ -17,12 +17,13 @@ const PAUSE = `${SITE}/academy/?utm_source=kit&amp;utm_medium=email&amp;utm_camp
 const joinUrl = (k) => `${SITE}/newsletter/joined/${k}/?utm_source=kit&amp;utm_medium=email&amp;utm_campaign=letters&amp;utm_content=join-${k}`;
 const LETTERS = {
   tabletop: { name: 'the Tabletop letter', day: 'Tuesday', blurb: 'One game worth trying and who it is for, one hosting or teaching idea, the newest guides, and new free Academy lessons.', short: 'one game worth trying, hosting ideas, and new free Academy lessons' },
-  general: { name: 'the General letter', day: 'Friday', blurb: 'The big picture. One idea about playing together, one game and who it is for, the best of what we published, and the highlights from the other three letters.', short: 'the big picture and the best of the week' },
+  general: { name: 'the General letter', day: 'Friday', blurb: 'The big picture. One idea about playing together, one game and who it is for, the best of what we published, and the highlights from the other letters.', short: 'the big picture and the best of the week' },
   cube: { name: 'the Cube letter', day: 'Wednesday', blurb: 'Magic Cube, every week. What is new from us, one Cube or creator worth your attention, and Cube Commonwealth news.', short: 'Magic Cube news, guides, and Cube Commonwealth' },
+  design: { name: 'the Design letter', day: 'Monday', blurb: 'Tabletop game design. One design idea worth stealing, one game taken apart to see why it works, and a prototyping or playtesting tip.', short: 'tabletop game design, ideas, and playtesting tips' },
   industry: { name: 'the Industry letter', day: 'Thursday', blurb: "The business of tabletop. The week's news and what it means, one number worth knowing, and one company or creator doing something smart.", short: 'the business of tabletop' },
 };
 const CUBE_LEAD = ['magic', 'cube-draft'];
-const letterOrder = (lead) => [lead, ...['tabletop', 'general', 'cube', 'industry'].filter((k) => k !== lead)];
+const letterOrder = (lead) => [lead, ...['tabletop', 'design', 'general', 'cube', 'industry'].filter((k) => k !== lead)];
 const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
@@ -98,11 +99,11 @@ for (const slug of args) {
   const lettersEmail = {
     n: 'letters',
     subject: `Want more than ${game}?`,
-    preview: 'Four free weekly letters from The Ludarium. One click adds you, and your lessons keep coming.',
+    preview: 'Five free weekly letters from The Ludarium. One click adds you, and your lessons keep coming.',
     html: [
       `<p>Hi {{ subscriber.first_name | default: "there" }},</p>`,
       `<p>A quick break from your ${esc(game)} lessons. The next one comes on its usual day.</p>`,
-      `<p>Besides the Academy, The Ludarium sends four free weekly letters. Each one is its own email, and you only get the ones you pick. Since you are learning ${esc(game)}, ${LETTERS[lead].name} is the natural next step.</p>`,
+      `<p>Besides the Academy, The Ludarium sends five free weekly letters. Each one is its own email, and you only get the ones you pick. Since you are learning ${esc(game)}, ${LETTERS[lead].name} is the natural next step.</p>`,
       ...letterOrder(lead).flatMap((k) => [
         `<p><strong>${cap(LETTERS[k].name)}, every ${LETTERS[k].day}.</strong> ${esc(LETTERS[k].blurb)}</p>`,
         `<p><a href="${joinUrl(k)}"><strong>Add me to ${LETTERS[k].name} &rarr;</strong></a></p>`,
