@@ -76,7 +76,7 @@ export default defineConfig({
       filter: (page) => {
         const path = new URL(page).pathname;
         // Every game course's signup pages (/academy/<course>/thanks/ and /confirmed/) stay out too, and so do the one-click letter join pages.
-        return !NOT_IN_SITEMAP.includes(path) && !/^\/academy\/[^/]+\/(thanks|confirmed)\/$/.test(path) && !path.startsWith('/newsletter/joined/');
+        return !NOT_IN_SITEMAP.includes(path) && !/^\/academy\/[^/]+\/(thanks|confirmed)\/$/.test(path) && !path.startsWith('/newsletter/joined/') && !path.startsWith('/downloads/');
       },
     }),
   ],

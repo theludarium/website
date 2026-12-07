@@ -1,9 +1,10 @@
 ---
 // Quiet offer for a printable teach-card pack, shown on an Academy course page
-// when src/lib/teach-cards.ts has a pack for that course.
+// when src/lib/teach-cards.ts has a pack for that course. Free for an email address.
 import { Image } from 'astro:assets';
 import type { ImageMetadata } from 'astro';
 import { TEACH_CARD_BUNDLE, type TeachCardPack } from '@/lib/teach-cards';
+import DownloadForm from '@/components/DownloadForm.astro';
 
 interface Props {
   pack: TeachCardPack;
@@ -25,11 +26,8 @@ const image = images[`/src/assets/teach-cards/${pack.slug}.jpg`]?.default;
           18 print-and-cut cards for {pack.game}. {pack.blurb} Unofficial, written in our own words, and checked
           against the current rules.
         </p>
-        <div class="teach-cards__actions">
-          <a class="button" href={pack.checkout} rel="noopener">Get the cards, {pack.price}</a>
-          <a href={TEACH_CARD_BUNDLE.checkout} rel="noopener">All four games, {TEACH_CARD_BUNDLE.price}</a>
-        </div>
-        <p class="teach-cards__fine">Instant PDF download. The course and teach sheet stay free.</p>
+        <DownloadForm item={`teach-cards-${pack.slug}`} cta="Email me the free cards" />
+        <p class="teach-cards__fine">Teaching more than one? <a href={TEACH_CARD_BUNDLE.download}>Get all four packs free</a>.</p>
       </div>
     </div>
   </div>
@@ -60,14 +58,6 @@ const image = images[`/src/assets/teach-cards/${pack.slug}.jpg`]?.default;
 
   .teach-cards .eyebrow {
     margin: 0 0 var(--space-2);
-  }
-
-  .teach-cards__actions {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: var(--space-3) var(--space-5);
-    margin-top: var(--space-5);
   }
 
   .teach-cards__fine {

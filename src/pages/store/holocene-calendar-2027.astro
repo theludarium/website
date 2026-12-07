@@ -14,7 +14,7 @@ import october from '@/assets/calendars/holocene-2027/page-12.jpg';
 import glance from '@/assets/calendars/holocene-2027/page-15.jpg';
 
 const cal = CALENDAR_PRODUCTS.find((p) => p.slug === 'holocene-2027')!;
-const buyLabel = `Buy the PDF, ${cal.price}`;
+const buyLabel = 'Get the PDF free';
 
 const facts = [
   ['Year', '12,027 HE, which is 2027 CE'],
@@ -107,7 +107,7 @@ const productLd = {
   brand: { '@type': 'Brand', name: SITE.name },
   offers: {
     '@type': 'Offer',
-    price: cal.price.replace('$', ''),
+    price: '0',
     priceCurrency: 'USD',
     availability: 'https://schema.org/InStock',
     url: new URL('/store/holocene-calendar-2027/', SITE.url).href,
@@ -139,11 +139,11 @@ const faqLd = {
           Twelve months, twelve games, and 12,000 years of people gathering around a table to play.
         </p>
         <div class="hc-buy">
-          <a class="button" href={cal.checkout} rel="noopener">{buyLabel}</a>
-          <span class="hc-buy__note">Instant download. Print at home and hang it by the game shelf.</span>
+          <a class="button" href={cal.download}>{buyLabel}</a>
+          <span class="hc-buy__note">Free with your email address. Print at home and hang it by the game shelf.</span>
         </div>
       </div>
-      <a class="hc-hero__link" href={cal.checkout} rel="noopener" aria-label={`${buyLabel} on Lemon Squeezy`}>
+      <a class="hc-hero__link" href={cal.download} aria-label={buyLabel}>
         <Image
           class="hc-hero__image"
           src={storeImage}
@@ -339,8 +339,8 @@ const faqLd = {
           <p>Download the calendar, print it tonight, and see your year on a 12,000-year line.</p>
         </div>
         <div class="hc-buy">
-          <a class="button" href={cal.checkout} rel="noopener">{buyLabel}</a>
-          <span class="hc-buy__note">Checkout by Lemon Squeezy. Instant download.</span>
+          <a class="button" href={cal.download}>{buyLabel}</a>
+          <span class="hc-buy__note">Free with your email address.</span>
         </div>
       </div>
       <p class="hc-small hc-final__more">Looking for more? <a href="/store/">See everything in the store</a>.</p>

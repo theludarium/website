@@ -1,0 +1,102 @@
+---
+// Where the confirm button in a free download's Kit email lands: /downloads/ready/?item=<slug>.
+// Every item is in the page, hidden; a small script shows the one named in the address.
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { FREE_DOWNLOADS } from '@/lib/downloads';
+---
+
+<BaseLayout
+  title="Your free download"
+  description="Your email is confirmed. Your free download from The Ludarium is ready."
+  noindex
+>
+  <section class="ready">
+    <div class="container ready__inner">
+    <p class="ready__eyebrow">Confirmed</p>
+    {FREE_DOWNLOADS.map((d) => (
+      <div class="ready__item" data-item={d.slug} hidden>
+        <h1>{d.name} is ready.</h1>
+        <p class="ready__blurb">{d.blurb}</p>
+        <ul class="ready__files">
+          {d.files.map((f) => (
+            <li>
+              <a class="button" href={f.href} download data-ott-event="download" data-ott-pos={d.slug}>{f.label}</a>
+              <span>{f.size}</span>
+            </li>
+          ))}
+        </ul>
+        <p class="ready__note">Bookmark this page to download it again later.</p>
+      </div>
+    ))}
+    <div class="ready__item" data-item="none">
+      <h1>Your email is confirmed.</h1>
+      <p class="ready__blurb">We couldn't tell which download you picked. Open the email again and click its button, or find it in the <a href="/store/">store</a>.</p>
+    </div>
+    <div class="ready__more">
+      <a class="button button--ghost" href="/store/">More free downloads</a>
+      <a class="button button--ghost" href="/newsletter/">Our weekly letters</a>
+    </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<script>
+  const slug = new URLSearchParams(location.search).get('item');
+  const match = slug ? document.querySelector<HTMLElement>(`.ready__item[data-item="${CSS.escape(slug)}"]`) : null;
+  if (match) {
+    match.hidden = false;
+    document.querySelector<HTMLElement>('.ready__item[data-item="none"]')!.hidden = true;
+  }
+</script>
+
+<style>
+  .ready {
+    padding-block: var(--section-pad);
+  }
+
+  .ready__inner {
+    max-width: var(--width-content);
+  }
+
+  .ready__eyebrow {
+    margin: 0 0 var(--space-2);
+    font-size: var(--text-sm);
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--color-text-muted);
+  }
+
+  .ready__blurb {
+    font-size: var(--text-lg);
+    color: var(--color-text-muted);
+  }
+
+  .ready__files {
+    display: grid;
+    gap: var(--space-3);
+    margin: var(--space-6) 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .ready__files li {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-3);
+  }
+
+  .ready__files span,
+  .ready__note {
+    font-size: var(--text-sm);
+    color: var(--color-text-muted);
+  }
+
+  .ready__more {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+    margin-top: var(--space-8);
+  }
+</style>

@@ -124,7 +124,7 @@ Yes. The Ludarium's [RPG Demo Library](/rpg-demo-library/) has a free 24XX demo 
 
 The page plays the GM and you make the choices. Every roll follows the 24XX rules: you pick your skill die, decide whether to bring in a helper who shares the risk, break gear to absorb a hit, and watch an adventure clock called the Count tick toward zero. Because it is solo, it uses an "Ice Oracle" for questions nobody at the table can answer, rolled with the same keep-the-highest dice.
 
-Act One is free and takes about 20 minutes. You can show or hide rule notes as you play, and choose whether to click each roll yourself. The full three-act adventure is a PDF for group play, available in our [store](/store/). The demo is built on the 24XX SRD and is not an official 24XX product or part of the 2400 series.
+Act One is free and takes about 20 minutes. You can show or hide rule notes as you play, and choose whether to click each roll yourself. The full three-act adventure is [a free PDF](/downloads/silence-at-well-nine/) for group play. The demo is built on the 24XX SRD and is not an official 24XX product or part of the 2400 series.
 
 ## How do you make your own 24XX game with the SRD?
 

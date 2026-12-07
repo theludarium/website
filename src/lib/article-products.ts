@@ -1,7 +1,7 @@
 // One quiet product card at the end of an article, when the article covers a game
 // The Ludarium sells something for. Articles never show prices (Levi's rule), so the
-// card names the product and links to it: teach cards straight to checkout, the
-// others to their store section. /ott.js counts every click as store_click, with
+// card names the product and links to it: teach cards straight to their free download
+// page, the others to their store section. /ott.js counts every click as store_click, with
 // link_position "article-card". Game Night articles with no paid match get the free
 // Game Night Planning Kit, which earns a subscriber instead.
 import { TEACH_CARD_BUNDLE, TEACH_CARD_PACKS } from '@/lib/teach-cards';
@@ -39,8 +39,8 @@ export function articleProduct(games: string[] = [], tags: string[] = [], title 
       eyebrow: 'Printable teach cards',
       heading: 'Teach any of these in ten minutes',
       body: `Print-and-cut teach cards for ${packs.map((p) => p.game).join(', ')} and more: the turn in every hand, a short teach script, and the final count. Unofficial and in our own words.`,
-      linkLabel: 'Get the teach card bundle',
-      href: TEACH_CARD_BUNDLE.checkout,
+      linkLabel: 'Get all four packs free',
+      href: TEACH_CARD_BUNDLE.download,
     };
   }
   if (packs.length === 1) {
@@ -50,8 +50,8 @@ export function articleProduct(games: string[] = [], tags: string[] = [], title 
       eyebrow: 'Printable teach cards',
       heading: `Teach ${p.game} in ten minutes`,
       body: `18 print-and-cut cards. ${p.blurb} Unofficial and in our own words.`,
-      linkLabel: `Get the ${p.game} teach cards`,
-      href: p.checkout,
+      linkLabel: `Get the ${p.game} teach cards free`,
+      href: p.download,
     };
   }
   const deepCutFit =

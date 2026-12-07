@@ -104,6 +104,10 @@ Where the links appear: every course sequence (the 35 "Course:" sequences, plus 
 
 The application form on each `/careers/[slug]/` page adds applicants to Kit through Kit's API (secret `KIT_API_KEY` on the Pages project). They are confirmed at once, tagged `job-applicant`, and put in the sequence **Careers: Job applications**, which sends two emails: "we received your application" right away, and the letters invitation a day later. Full map and wording: `careers-emails.md`.
 
+## Free downloads (2026-12-07)
+
+Twenty Kit forms, one per free download, plus the sequence "Free Downloads: Letters invite" (3003706). IDs, emails and how to add one: `docs/newsletter/free-downloads.md`.
+
 ## Later
 
 - **Malaphors form: done 2026-10-22.** Form 10080181 "Malaphor submissions" (fields `last_name`, `malaphor`, `parents`, `context`; rule tags `malaphors`; success redirect `/malaphors/thanks/`, after confirmation `/malaphors/confirmed/`).

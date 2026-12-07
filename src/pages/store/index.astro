@@ -1,7 +1,6 @@
 ---
 import gameNightKitCover from '@/assets/game-night-kit/cover.png';
 import BaseLayout from '@/layouts/BaseLayout.astro';
-import { STORE_URL } from '@/lib/config';
 import { Image } from 'astro:assets';
 import { MALAPHOR_BOOK as book } from '@/lib/books';
 import cover from '@/assets/books/malaphors-cover.jpg';
@@ -25,7 +24,7 @@ const calendarImages: Record<string, ImageMetadata> = { 'holocene-2027': holocen
 const onePagerImages: Record<string, ImageMetadata> = { bundle: onePagerBundle, kit: onePagerKit };
 
 // Adventure PDFs: one per RPG Demo Library game whose store.js entry has a
-// Lemon Squeezy checkout link. Covers live in src/assets/rpg-pdfs/<demo slug>.jpg.
+// free download page (store.js "checkout"). Covers live in src/assets/rpg-pdfs/<demo slug>.jpg.
 const covers = import.meta.glob<{ default: ImageMetadata }>('/src/assets/rpg-pdfs/*.jpg', { eager: true });
 const pdfs = getDemos()
   .filter((d) => d.product?.checkout)
@@ -72,7 +71,7 @@ const NEW_PICKS = [
       <p class="lede">
         Games to print and play tonight, cards that make teaching easy, and shirts other players will recognize.
       </p>
-      <p class="store__promise">Try free first, play tonight, and every purchase helps build the Indianapolis lounge.</p>
+      <p class="store__promise">Every printable here is free. Tees and books help build the Indianapolis lounge.</p>
       <nav class="store__jump" aria-label="Store sections">
         {GROUPS.map((g) => <a class="store__chip" href={`#${g.id}`}>{g.label}</a>)}
       </nav>
@@ -116,7 +115,7 @@ const NEW_PICKS = [
                 <h4>{p.name}</h4>
                 <p class="store-pdf__meta">{p.blurb}</p>
                 <div class="store-pdf__actions">
-                  <a class="button" href={p.checkout} rel="noopener">Buy the PDF, {p.price}</a>
+                  <a class="button" href={p.download}>Get the PDF free</a>
                   <a href={`/store/${p.slug}/`}>More about the game</a>
                 </div>
               </div>
@@ -136,7 +135,7 @@ const NEW_PICKS = [
               <h4>{MAKER_PACK.name}</h4>
               <p class="store-pdf__meta">{MAKER_PACK.blurb}</p>
               <div class="store-pdf__actions">
-                <a class="button" href={MAKER_PACK.checkout} rel="noopener">Buy the files, {MAKER_PACK.price}</a>
+                <a class="button" href={MAKER_PACK.download}>Get the files free</a>
                 <a href="/stacking-set/">Free templates and guides</a>
               </div>
             </div>
@@ -158,7 +157,7 @@ const NEW_PICKS = [
                 <h4>{p.name}</h4>
                 <p class="store-pdf__meta">{p.blurb}</p>
                 <div class="store-pdf__actions">
-                  <a class="button" href={p.checkout} rel="noopener">Buy the PDF, {p.price}</a>
+                  <a class="button" href={p.download}>Get the PDF free</a>
                 </div>
               </div>
             </li>
@@ -184,7 +183,7 @@ const NEW_PICKS = [
                         <h4>{d.product.name}</h4>
                         <p class="store-pdf__meta">PDF{d.product.pages ? `, ${d.product.pages} pages` : ''}</p>
                         <div class="store-pdf__actions">
-                          <a class="button" href={d.product.checkout} rel="noopener">Buy the PDF, {d.product.price}</a>
+                          <a class="button" href={`/downloads/${d.product.slug}/`}>Get the PDF free</a>
                           <a href={d.href}>Play Act One free</a>
                         </div>
                       </div>
@@ -241,7 +240,7 @@ const NEW_PICKS = [
                 <h4>{p.name}</h4>
                 <p class="store-pdf__meta">{p.blurb}</p>
                 <div class="store-pdf__actions">
-                  <a class="button" href={p.checkout} rel="noopener">Buy the PDF, {p.price}</a>
+                  <a class="button" href={p.download}>Get the PDF free</a>
                   {p.slug !== 'bundle' && <a href={`/academy/${p.slug}/`}>Free course</a>}
                 </div>
               </div>
@@ -260,7 +259,7 @@ const NEW_PICKS = [
               <h4>{designKit.name}</h4>
               <p class="store-pdf__meta">{designKit.blurb}</p>
               <div class="store-pdf__actions">
-                <a class="button" href={designKit.checkout} rel="noopener">Buy the PDF, {designKit.price}</a>
+                <a class="button" href={designKit.download}>Get the PDF free</a>
               </div>
             </div>
           </li>
@@ -309,7 +308,7 @@ const NEW_PICKS = [
                 <h4>{p.name}</h4>
                 <p class="store-pdf__meta">{p.blurb}</p>
                 <div class="store-pdf__actions">
-                  <a class="button" href={p.checkout} rel="noopener">Buy the PDF, {p.price}</a>
+                  <a class="button" href={p.download}>Get the PDF free</a>
                   <a href={`/store/${p.slug === 'holocene-2027' ? 'holocene-calendar-2027' : p.slug}/`}>More about the calendar</a>
                 </div>
               </div>
@@ -335,7 +334,7 @@ const NEW_PICKS = [
   <section class="section store-fine">
     <div class="container">
       <p>
-        Digital goods check out through Lemon Squeezy, which processes payments and sales tax securely{STORE_URL ? <>. You can also <a href={STORE_URL} rel="noopener">browse the whole Lemon Squeezy store</a>.</> : '.'} Tees and hoodies are printed to order and shipped by Fourthwall. Books are sold on Amazon.
+        Printables are free: enter your email, confirm it, and the download opens. Tees and hoodies are printed to order and shipped by Fourthwall. Books are sold on Amazon.
       </p>
     </div>
   </section>

@@ -40,10 +40,9 @@ const quoted = (label: string) => label.match(/"(.+)"/)?.[1];
             ))}
           </ul>
           <span class="card__more">{d.product ? 'Play Act One free' : 'Play it free'}</span>
-          {d.product?.price && (
+          {d.product && (
             <span class="rdl-pdf">
-              Full adventure PDF, {d.product.price}
-              {!d.product.checkout && ', coming soon'}
+              {d.product.checkout ? 'Full adventure PDF free' : 'Full adventure PDF coming soon'}
               {d.product.paperback && '. Also in paperback.'}
             </span>
           )}

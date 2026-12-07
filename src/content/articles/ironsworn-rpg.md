@@ -104,7 +104,7 @@ Yes. The RPG Demo Library has a free demo called [The Bell Beneath the Fen](/rpg
 
 The demo is Act One of a three-act solo adventure and takes about 20 minutes. You choose a character, and the page keeps your stats, health, spirit, supply, momentum, assets, and vow on screen while you play. By default, you click to roll each die, so you feel the result land.
 
-It is an unofficial adventure made under Ironsworn's open license, with credit to Shawn Tomkin, and it is not a Tomkin Press product. The full adventure is available as a PDF in [our store](/store/), and the core Ironsworn rules stay free from the creator. The wider [RPG Demo Library](/rpg-demo-library/) has demos for other systems if you want to compare.
+It is an unofficial adventure made under Ironsworn's open license, with credit to Shawn Tomkin, and it is not a Tomkin Press product. The full adventure is [a free PDF](/downloads/bell-beneath-the-fen/), and the core Ironsworn rules stay free from the creator. The wider [RPG Demo Library](/rpg-demo-library/) has demos for other systems if you want to compare.
 
 ## FAQ
 
