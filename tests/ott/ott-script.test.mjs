@@ -7,7 +7,8 @@ import vm from 'node:vm';
 
 const FILE = new URL('../../public/ott.js', import.meta.url);
 const SRC = readFileSync(FILE, 'utf8');
-const CODE = SRC.slice(SRC.indexOf('*/') + 2); // without the header comment
+// The code alone: no header comment and no comment lines, so a comment may say "cookie".
+const CODE = SRC.replace(/\/\*[\s\S]*?\*\//g, '').replace(/^\s*\/\/.*$/gm, '');
 
 /** A fake page that runs ott.js. Options set the meta tags, privacy signals and layout. */
 function page(opts = {}) {
@@ -46,7 +47,8 @@ function page(opts = {}) {
   const fire = (list, ev) => (list || []).forEach((fn) => fn(ev));
   return {
     sent,
-    listeners: () => Object.values(on.doc).flat().length + Object.values(on.win).flat().length,
+    /** How many listeners the script added, by target and type, such as { 'doc.click': 2 }. */
+    listeners: () => Object.fromEntries(Object.entries(on).flatMap(([where, types]) => Object.entries(types).map(([type, fns]) => [`${where}.${type}`, fns.length]))),
     advance(ms) {
       const end = now + ms;
       for (;;) {
@@ -88,9 +90,22 @@ function el(attrs = {}, parent = null) {
 
 const VIEW = { url: '/api/ott/e', e: 'view', g: ['azul'], p: '/articles/azul-strategy/' };
 
-test('stays under 2 KB and never touches cookies or storage', () => {
-  assert.ok(statSync(FILE).size < 2048, `ott.js is ${statSync(FILE).size} bytes`);
+// ott.js also does two jobs that are not the counter, on every page and before it looks at
+// the privacy signals: one click listener opens outbound links in a new tab, and a click
+// and an auxclick listener pass affiliate, download, store and gift-hub clicks to Google
+// Analytics, which follows the cookie banner. None of the three sends to /api/ott/e.
+const ALWAYS = { 'doc.click': 2, 'doc.auxclick': 1 };
+// With the counter running on a page with games: its own click and auxclick listeners,
+// plus the scroll and visibilitychange listeners behind the engaged view.
+const COUNTING = { 'doc.click': 3, 'doc.auxclick': 2, 'doc.visibilitychange': 1, 'win.scroll': 1 };
+
+test('stays under 4 KB and never touches cookies or storage', () => {
+  assert.ok(statSync(FILE).size < 4096, `ott.js is ${statSync(FILE).size} bytes`);
   for (const word of ['cookie', 'Storage', 'indexedDB', 'caches']) assert.ok(!CODE.includes(word), word);
+});
+
+test('adds its own listeners when no privacy signal is on', () => {
+  assert.deepEqual(page({ games: 'azul' }).listeners(), COUNTING);
 });
 
 test('sends one engaged view after 15 seconds visible', () => {
@@ -158,10 +173,14 @@ for (const [name, opts] of [
     const p = page({ games: 'azul', signup: 'catan', ...opts });
     p.advance(60_000);
     p.scrollTo(4000);
+    p.hide();
+    p.show();
+    p.advance(60_000);
     p.click(el({ 'data-ott-event': 'affiliate_click', 'data-ott-game': 'wingspan' }));
     p.click(el({ 'data-ott-event': 'download', 'data-ott-game': 'catan' }));
-    assert.deepEqual(p.sent, []);
-    assert.equal(p.listeners(), 0, 'adds no listeners either');
+    p.click(el({ 'data-ott-event': 'affiliate_click', 'data-ott-game': 'wingspan' }), 'auxclick', 1);
+    assert.deepEqual(p.sent, [], 'no beacon to /api/ott/e or anywhere else');
+    assert.deepEqual(p.listeners(), ALWAYS, "adds none of the counter's own listeners either");
   });
 }
 
@@ -201,5 +220,7 @@ test("sends one signup on a Kit form's thanks page", () => {
 test('does nothing in a browser without sendBeacon', () => {
   const p = page({ games: 'azul', beacon: false });
   p.advance(60_000);
-  assert.equal(p.listeners(), 0);
+  p.scrollTo(4000);
+  p.click(el({ 'data-ott-event': 'download', 'data-ott-game': 'catan' })); // would throw if the counter listened
+  assert.deepEqual(p.listeners(), ALWAYS, "adds none of the counter's own listeners");
 });

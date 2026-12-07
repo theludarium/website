@@ -73,7 +73,7 @@ test('admin edits are checked', () => {
 test('the seed list has no private fields, em dashes,', () => {
   const text = JSON.stringify(seed);
   assert.ok(!text.includes('—') && !text.includes('"email"'));
-  assert.equal(seed.length, 40);
+  assert.equal(seed.length, 41);
 });
 
 test('the email to Levi has the details and the queue link', () => {
