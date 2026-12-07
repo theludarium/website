@@ -692,6 +692,13 @@ Levi approved three new morning jobs. ChatGPT search leans on Bing's index and A
 - **Later (Levi, 2026-12-04):** when Levi's book on teaching people to play games is published, add a third email to the sequence that pitches the book.
 - New-page pause note: this page is Levi's direct request, so it is outside the pause to 2027-01-08.
 
+## 2026-12-07: GitHub runs the tests on every push
+
+- **Why:** the Cloudflare Pages build does not run the tests, so six of them had gone stale on `main` without anyone seeing (fixed in `2bc9641`). Levi said yes to a check.
+- **What:** `.github/workflows/tests.yml` runs `npm test` on every push to any branch, on the Node version in `.nvmrc`. There is no install step, because the tests use only Node's built-in modules. The repo is public, so the minutes are free.
+- **It warns, it does not block.** A failing run puts a red mark on the commit; Cloudflare still deploys. The BGG worker's own tests (`workers/bgg`, Vitest) are not part of it.
+- This entry sits above the one below, out of date order, so branches that add to the end of this file still merge cleanly.
+
 ## 2026-12-05: Lesson links work again, and strategy guides say what to buy
 
 - **Links to course lessons were rendering as plain text on the live site.** `src/plugins/rehype-unpublished-links.mjs` only knew the Catan lessons folder (`src/content/lessons`), so every Markdown link to a game course lesson, a Guild lesson, a teach sheet or the Guild toolkit was treated as unpublished and unlinked: about 640 different targets from articles and lessons. The plugin now also reads `src/content/course-lessons` (skipping courses marked draft), `src/content/guild-lessons`, and the non-lesson pages under `src/pages/academy`. Checked against a full build: every link target it keeps has a page, and the only ones it still unlinks are the draft Riftbound course and one draft Catan lesson.
