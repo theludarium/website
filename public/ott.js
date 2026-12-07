@@ -16,6 +16,14 @@
     if (a.getAttribute('data-ott-pos')) p.link_position = a.getAttribute('data-ott-pos');
     w.gtag('event', e, p);
   };
+  // Outbound links open in a new tab (scripts/outbound-links.mjs does this for the built
+  // HTML; this catches links that pages build in the browser).
+  d.addEventListener('click', function (ev) {
+    var a = ev.target.closest && ev.target.closest('a[href]');
+    if (!a || a.target || !/^https?:$/.test(a.protocol) || /(^|\.)theludarium\.com$/i.test(a.hostname) || a.hostname == location.hostname) return;
+    a.target = '_blank';
+    if (!/\bnoopener\b/.test(a.rel)) a.rel = (a.rel + ' noopener').trim();
+  }, true);
   d.addEventListener('click', ga, true);
   d.addEventListener('auxclick', function (ev) { if (ev.button == 1) ga(ev); }, true);
 
