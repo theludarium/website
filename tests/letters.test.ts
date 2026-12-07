@@ -7,6 +7,7 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { KIT_LETTERS_FORMS, KIT_NEWSLETTER_FORM, LETTERS_KEYS } from '../src/lib/config.ts';
+import { LETTERS } from '../src/lib/letters.ts';
 
 const KIT_FORM_ACTION = /^https:\/\/app\.kit\.com\/forms\/\d+\/subscriptions$/;
 
@@ -37,4 +38,9 @@ test('no signup copy uses an em dash', () => {
       assert.ok(!text.includes('\u2014'), `${key}: ${text}`);
     }
   }
+});
+
+test('letters are listed Monday to Friday', () => {
+  const week = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'];
+  assert.deepEqual(LETTERS.map((l) => l.day), week);
 });

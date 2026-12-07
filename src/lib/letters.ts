@@ -2,14 +2,8 @@ import type { LettersKey } from '@/lib/config';
 
 // The five Ludarium Letters. Send days are also named in the welcome emails
 // (docs/newsletter/letters-welcome-emails.md); change both together.
+// Listed in send order, Monday to Friday: the newsletter page shows them this way.
 export const LETTERS: { key: LettersKey; title: string; day: string; blurb: string }[] = [
-  {
-    key: 'general',
-    title: 'The General letter',
-    day: 'Friday',
-    blurb:
-      'The big picture. One idea about playing together, one game and who it is for, the best of what we published, and the week\'s highlights from the other letters.',
-  },
   {
     key: 'design',
     title: 'The Design letter',
@@ -37,6 +31,13 @@ export const LETTERS: { key: LettersKey; title: string; day: string; blurb: stri
     day: 'Thursday',
     blurb:
       'The business of tabletop. The week\'s news and what it means, one number worth knowing, one company or creator doing something smart, and open jobs when we find them.',
+  },
+  {
+    key: 'general',
+    title: 'The General letter',
+    day: 'Friday',
+    blurb:
+      'The big picture. One idea about playing together, one game and who it is for, the best of what we published, and the week\'s highlights from the other letters.',
   },
 ];
 
