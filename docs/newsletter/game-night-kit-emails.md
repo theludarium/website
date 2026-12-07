@@ -52,15 +52,17 @@ The four one-click join links are `letterJoinUrl()` in `src/lib/letters.ts`. Kit
 ## Email 2: the letters (two days later)
 
 **Subject:** Game Night Kit: Want more nights like this one? (body opens with GAME NIGHT KIT · EMAIL 2 OF 2)
-**Preview:** Four short weekly letters. Pick any of them, or none.
+**Preview:** Five short weekly letters. Pick any of them, or none.
 
 > Hi {{ subscriber.first_name | default: "there" }},
 >
-> Getting the kit didn't sign you up for anything else. But if you'd like more ideas like the ones in it, The Ludarium writes four short weekly letters. Join any of them with one click, or none at all.
+> Getting the kit didn't sign you up for anything else. But if you'd like more ideas like the ones in it, The Ludarium writes five short weekly letters. Join any of them with one click, or none at all.
 >
-> **The General letter** (Fridays). The big picture: one idea about playing together, one game and who it's for, the best of what we published, and the highlights from the other three letters. → Join the General letter
+> **The General letter** (Fridays). The big picture: one idea about playing together, one game and who it's for, the best of what we published, and the highlights from the other letters. → Join the General letter
 >
 > **The Tabletop letter** (Tuesdays). The games themselves: one game worth trying, one hosting or teaching idea, the newest guides, and new free Academy lessons. → Join the Tabletop letter
+>
+> **The Design letter** (Mondays). Tabletop game design: one design idea worth stealing, one game taken apart to see why it works, and a prototyping or playtesting tip. → Join the Design letter
 >
 > **The Cube letter** (Wednesdays). Magic Cube, every week: what's new from us, one Cube or creator worth your attention, and Cube Commonwealth news. → Join the Cube letter
 >

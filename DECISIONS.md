@@ -731,3 +731,10 @@ Levi approved three new morning jobs. ChatGPT search leans on Bing's index and A
 - **No double opt-in for applicants.** The Kit form confirms them at once, so the "received" email is the first thing they get, not a "confirm your subscription" email. They join no letter unless they click a join link in the second email.
 - **One tag, `job-applicant`.** Role-by-role tags can be added later if Levi wants to email one group. The role is in the notice Levi gets.
 - Kit IDs and the wording of both emails: `docs/newsletter/careers-emails.md`.
+
+## 2026-12-07: A fifth letter, Design
+
+- **Ludarium Letters: Design, every Monday** (Levi: a newsletter "solely focused on Tabletop Game Design"). One design idea worth stealing, one game taken apart, a prototyping or playtesting tip, and calls for designers and contests.
+- **Monday, so the week runs Design, Tabletop, Cube, Industry, then General** on Friday as the recap.
+- **Game Design articles now offer the Design letter** at their end instead of Tabletop.
+- Kit: form 10298358, tag `LL: Design`, segment LL - Design, welcome sequence Welcome - Design (three emails, in `docs/newsletter/letters-welcome-emails.md`), and a one-click join rule.

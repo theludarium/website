@@ -41,16 +41,18 @@ A person who applies twice gets the two emails once. Kit does not restart a sequ
 
 ## Email 2: the letters (one day later)
 
-**Subject:** Careers: Four short letters, if you want them (body opens with THE LUDARIUM CAREERS · EMAIL 2 OF 2)
+**Subject:** Careers: Five short letters, if you want them (body opens with THE LUDARIUM CAREERS · EMAIL 2 OF 2)
 **Preview:** Pick any of them, or none. It has no effect on your application.
 
 > Hi {{ subscriber.first_name | default: "there" }},
 >
-> Applying didn't sign you up for anything else, and joining or not has no effect on your application. But if you'd like to see what we do week to week, The Ludarium writes four short weekly letters. Join any of them with one click, or none at all.
+> Applying didn't sign you up for anything else, and joining or not has no effect on your application. But if you'd like to see what we do week to week, The Ludarium writes five short weekly letters. Join any of them with one click, or none at all.
 >
-> **The General letter** (Fridays). The big picture: one idea about playing together, one game and who it's for, the best of what we published, and the highlights from the other three letters. → Join the General letter
+> **The General letter** (Fridays). The big picture: one idea about playing together, one game and who it's for, the best of what we published, and the highlights from the other letters. → Join the General letter
 >
 > **The Tabletop letter** (Tuesdays). The games themselves: one game worth trying, one hosting or teaching idea, the newest guides, and new free Academy lessons. → Join the Tabletop letter
+>
+> **The Design letter** (Mondays). Tabletop game design: one design idea worth stealing, one game taken apart to see why it works, and a prototyping or playtesting tip. → Join the Design letter
 >
 > **The Cube letter** (Wednesdays). Magic Cube, every week: what's new from us, one Cube or creator worth your attention, and Cube Commonwealth news. → Join the Cube letter
 >

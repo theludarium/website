@@ -91,7 +91,7 @@ export const CATEGORIES: ArticleCategory[] = [
   },
   {
     slug: 'game-design',
-    letters: 'tabletop',
+    letters: 'design',
     name: 'Game Design',
     description: 'How games work, and how to make your own.',
     tint: '#9a7b5f',
