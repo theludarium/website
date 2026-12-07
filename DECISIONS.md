@@ -716,6 +716,7 @@ Levi approved three new morning jobs. ChatGPT search leans on Bing's index and A
 - **No pay figures on the pages** (Levi, 2026-12-07). Each role says how pay works in words: a flat fee per workshop, or one amount per session. The numbers stay in the Corporate Workshops sales plan and are shared on the first call. The JobPosting data carries no salary either. A test keeps dollar amounts, percentages and hourly rates out of `src/lib/careers.ts`.
 - **Applications come through a form** on each role's page (see the next entry). The first draft used a mailto link; Levi asked for a form the same day.
 - **Open roles carry JobPosting structured data** so Google's job search can list them. Footer link under The Ludarium; the privacy page gained a short "When you apply for a role" note.
+- **Published 2026-12-07** on Levi's word ("Publish all of the career pages"). The application thanks page is marked noindex and kept out of the sitemap, like the other thanks pages.
 
 ## 2026-12-07: Job application form
 
@@ -723,6 +724,7 @@ Levi approved three new morning jobs. ChatGPT search leans on Bing's index and A
 - **How it works:** the form posts to a Pages Function (`functions/api/apply.ts`). The Function emails the application to Levi with the resume attached, then adds name and email to Kit. Kit cannot take file uploads and the site has no Kit API key, so the Function posts to a Kit form's public address, the same one a browser would use.
 - **Nothing is stored.** The resume and phone number go only to Levi's inbox. Kit gets name and email. No database table, no file storage.
 - **The notify Worker gained attachments.** `ludarium-notify` now takes one optional file per notice (up to about 5 MB) and sends it as a second MIME part. Notices without a file are byte for byte what they were.
+- **The Worker has to be redeployed for resumes to attach** (`npx wrangler deploy -c workers/notify/wrangler.toml`). Until then an application still arrives, and a second notice says the resume did not come through so Levi can ask for it.
 - **Resume is optional** (PDF or Word, up to 5 MB, checked by its first bytes as well as its name). Levi asked for the ability to attach one, and the Table Facilitator role is casual work where many good people will not have one ready. One line makes it required.
 - **The three short questions moved to the first call.** The mailto draft asked them up front. The form keeps to the five fields Levi listed, and the page shows the questions under "What happens next" so people can think ahead.
 - **No double opt-in for applicants.** The Kit form confirms them at once, so the "received" email is the first thing they get, not a "confirm your subscription" email. They join no letter unless they click a join link in the second email.
