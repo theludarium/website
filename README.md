@@ -117,7 +117,7 @@ They run against real SQL: Node's built-in SQLite, loaded with the same migratio
 
 ## Form notices
 
-The corporate inquiry form, the Guild capstone form, the shirt idea form and the job application form email each submission to the site owner. A job application can carry one attached file, the resume (up to about 5 MB). Pages Functions cannot send email, so they call a small Worker, `ludarium-notify` (`workers/notify/`), through the `NOTIFY` service binding. The Worker sends through Cloudflare Email Routing, which only delivers to verified destination addresses, so it can only ever reach the owner's inbox. It has no public URL.
+The corporate inquiry form, the Guild capstone form, the shirt idea form and the job application form email each submission to the site owner. A job application can carry one attached file, the resume (up to about 5 MB). The job application form also adds the applicant to Kit through Kit's API; that needs the secret `KIT_API_KEY` on the Pages project (Production and Preview), a Kit v4 API key (details in `docs/newsletter/careers-emails.md`). Pages Functions cannot send email, so they call a small Worker, `ludarium-notify` (`workers/notify/`), through the `NOTIFY` service binding. The Worker sends through Cloudflare Email Routing, which only delivers to verified destination addresses, so it can only ever reach the owner's inbox. It has no public URL.
 
 ```bash
 npx wrangler deploy -c workers/notify/wrangler.toml

@@ -15,16 +15,18 @@
 export const CAREERS_EMAIL = 'hello@theludarium.com';
 
 /**
- * Kit form "Careers: Job applications" (10297268). The Function posts the
- * applicant's first name, last name and email to it, and nothing else. In Kit the
- * form confirms people at once (no double opt-in email), and rule 5751284 tags
- * them `job-applicant` (26999456) and starts the sequence "Careers: Job
- * applications" (3003235): email 1 at once (we received your application), email 2
- * a day later (the four letters, one-click join). Applicants join no letter unless
- * they click. Setup and wording: docs/newsletter/careers-emails.md.
+ * Where applicants go in Kit. The Function creates the subscriber through Kit's API
+ * (first name, last name and email, nothing else; confirmed at once, so no double
+ * opt-in email), adds the tag `job-applicant`, and starts the sequence "Careers: Job
+ * applications": email 1 at once (we received your application), email 2 a day
+ * later (the four letters, one-click join). Applicants join no letter unless they
+ * click. Setup and wording: docs/newsletter/careers-emails.md.
  */
 export const KIT_APPLICATIONS = {
-  action: 'https://app.kit.com/forms/10297268/subscriptions',
+  /** Tag `job-applicant`. */
+  tagId: 26999456,
+  /** Sequence "Careers: Job applications". */
+  sequenceId: 3003235,
 };
 
 export type Position = {

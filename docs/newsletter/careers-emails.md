@@ -6,8 +6,8 @@ Each open role at `/careers/[slug]/` has an application form: first name, last n
 
 1. The form posts to the Pages Function `functions/api/apply.ts`, which checks the honeypot and Turnstile, then the fields and the file.
 2. The Function emails the application to Levi through the `ludarium-notify` Worker, with the resume attached and reply-to set to the applicant. Subject: `Application: <Role>, <First Last>`.
-3. The Function adds the applicant to Kit through the form below, sending only first name, last name, and email. The phone number and the resume never go to Kit, and the site stores nothing.
-4. Kit tags them and starts the two emails. If Kit refuses, the application still counts and Levi gets a second short notice saying the automatic emails did not start.
+3. The Function adds the applicant to Kit through Kit's API, sending only first name, last name, and email. The phone number and the resume never go to Kit, and the site stores nothing.
+4. The same step adds the tag and starts the two emails. If Kit refuses, or the API key is missing, the application still counts and Levi gets a second short notice saying the automatic emails did not start.
 5. The applicant lands on `/careers/thanks/`.
 
 ## Kit setup
@@ -15,9 +15,9 @@ Each open role at `/careers/[slug]/` has an application form: first name, last n
 | Piece | Kit | Notes |
 | --- | --- | --- |
 | Tag | `job-applicant` 26999456 | Tells applicants apart from every other subscriber. |
-| Form | **Careers: Job applications** 10297268 | Duplicated from the Game Night Planning Kit form. No confirmation email: the form confirms people at once (Incentive email off, auto-confirm on), so email 1 can go right away. Kit badge off. The site never shows this form; the Function posts to its address. |
+| API key | A Kit v4 key, stored as the secret `KIT_API_KEY` on the Cloudflare Pages project (Production and Preview) | Created in Kit under Settings > Developer. The Function makes three calls with it: create the subscriber (already confirmed, so no confirmation email), add the tag, start the sequence. |
 | Sequence | **Careers: Job applications** 3003235 | Template The Ludarium (5748835), 8:00 AM Eastern. Email 1 at once, email 2 after 1 day. |
-| Rule | 5751284: form 10297268 subscribes → tag `job-applicant` + sequence 3003235 | |
+| Form and rule (not used) | Form **Careers: Job applications** 10297268 and rule 5751284 | The first version posted to this form's public address. Kit holds sign-ups that come from a server as suspected bots, so the site moved to the API on 2026-12-07. Both can stay in Kit or be deleted. |
 
 Applicants join no letter unless they click a join link in email 2. The four one-click join links are `letterJoinUrl()` in `src/lib/letters.ts`. Kit's link-trigger rules match the exact URL, so copy them from there, never by hand.
 
@@ -68,6 +68,8 @@ The four letter paragraphs are the same ones the Game Night Planning Kit's secon
 ## Changing things
 
 - **Wording:** edit the email in Kit (Sequences, Careers: Job applications), publish the change, and update this file.
+- **Kit key:** to replace it, make a new key in Kit (Settings > Developer), run `npx wrangler pages secret put KIT_API_KEY --project-name theludarium` (and again with `--env preview`), then redeploy the site so the Function picks it up. Never put the key in this repo.
+- **Tag or sequence:** the IDs are `KIT_APPLICATIONS` in `src/lib/careers.ts`.
 - **Fields or file rules:** `functions/api/apply.ts` (limits, file types) and `src/components/ApplicationForm.astro` (the form and its messages). Tests: `tests/apply.test.ts`.
 - **Require a resume:** today it is optional. To require it, add `required` to the file input and return `missing` from `parseApplication` when `resume` is null.
 - **Attachments:** the `ludarium-notify` Worker takes one optional file per notice (`workers/notify/src/mime.ts`). Redeploy the Worker after changing it: `npx wrangler deploy -c workers/notify/wrangler.toml`.

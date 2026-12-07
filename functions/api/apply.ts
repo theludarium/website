@@ -7,14 +7,16 @@
 //    resume attached and reply-to set to the applicant. The phone number and the
 //    resume go nowhere else: they are not stored, and Kit never sees them. If the
 //    Worker does not confirm the attachment, Levi gets a second notice saying so.
-// 4. Adds the applicant's name and email to Kit through the "Careers: Job applications"
-//    form, which tags them `job-applicant` and starts the two automatic emails
-//    (we received it, then a day later the letters invitation).
-//    If Kit refuses, the application still counts and Levi gets a second short notice.
+// 4. Adds the applicant's name and email to Kit through Kit's API, tags them
+//    `job-applicant`, and starts the two automatic emails (we received it, then a
+//    day later the letters invitation). If Kit refuses, or the key is not set, the
+//    application still counts and Levi gets a second short notice.
 // 5. Redirects to /careers/thanks/, or back to the form with an error code.
 //
-// Settings (Cloudflare Pages project): NOTIFY (service binding to ludarium-notify)
-// and TURNSTILE_SECRET_KEY (secret). The Kit form is public and needs no key.
+// Settings (Cloudflare Pages project): NOTIFY (service binding to ludarium-notify),
+// TURNSTILE_SECRET_KEY (secret) and KIT_API_KEY (secret, a Kit v4 API key).
+// Kit's public form address is not used here: it is built for browsers and holds
+// sign-ups that come from a server as suspected bots (found 2026-12-07).
 // Kit setup and email wording: docs/newsletter/careers-emails.md.
 import { KIT_APPLICATIONS, POSITIONS, type Position } from '../../src/lib/careers.ts';
 import { notify, sendNotice, type NotifyBinding } from '../../src/server/notify.ts';
@@ -23,6 +25,8 @@ import { clientIp, field, oneLine, redirect, verifyTurnstile } from '../../src/s
 export interface Env {
   NOTIFY?: NotifyBinding;
   TURNSTILE_SECRET_KEY?: string;
+  /** A Kit v4 API key. Without it nobody is added to Kit, and Levi is told each time. */
+  KIT_API_KEY?: string;
 }
 
 interface Context {
@@ -149,26 +153,42 @@ export function toBase64(bytes: Uint8Array): string {
 
 type Fetcher = (input: string, init?: RequestInit) => Promise<Response>;
 
+const KIT_API = 'https://api.kit.com/v4';
+
 /**
- * Adds the applicant to Kit through the public form endpoint. The form confirms
- * them at once (no double opt-in email), so the "received" email can go right away.
- * True when Kit accepted. Never throws.
+ * Adds the applicant to Kit through its API, in three calls: create the subscriber
+ * (already confirmed, so Kit sends no "confirm your subscription" email), add the
+ * `job-applicant` tag, and start the "Careers: Job applications" sequence.
+ * Kit gets the name and the email and nothing else.
+ * True only when Kit accepted all three. False with no key. Never throws.
  */
-export async function subscribeApplicant(a: Application, fetcher: Fetcher = fetch): Promise<boolean> {
-  if (!KIT_APPLICATIONS.action) return false;
-  const body = new URLSearchParams();
-  body.set('email_address', a.email);
-  body.set('fields[first_name]', a.firstName);
-  body.set('fields[last_name]', a.lastName);
-  try {
-    const res = await fetcher(KIT_APPLICATIONS.action, {
+export async function subscribeApplicant(a: Application, apiKey: string | undefined, fetcher: Fetcher = fetch): Promise<boolean> {
+  if (!apiKey) return false;
+  const call = async (path: string, body: Record<string, unknown>) => {
+    const res = await fetcher(`${KIT_API}${path}`, {
       method: 'POST',
-      headers: { Accept: 'application/json', 'Content-Type': 'application/x-www-form-urlencoded' },
-      body: body.toString(),
+      headers: { 'X-Kit-Api-Key': apiKey, Accept: 'application/json', 'Content-Type': 'application/json' },
+      body: JSON.stringify(body),
     });
-    if (!res.ok) return false;
-    const data = (await res.json().catch(() => null)) as { status?: string } | null;
-    return data?.status === 'success';
+    // The status is enough to find the cause. Never log the key or the applicant.
+    if (!res.ok) console.error(`Kit answered ${res.status} to ${path} for a job application`);
+    return res.ok;
+  };
+  try {
+    // `last_name` is the custom field's key on the account (docs/newsletter/KIT-SETUP.md).
+    const created = await call('/subscribers', {
+      email_address: a.email,
+      first_name: a.firstName,
+      state: 'active',
+      fields: { last_name: a.lastName },
+    });
+    if (!created) return false;
+    // Both need the subscriber to exist, so they come second.
+    const [tagged, started] = await Promise.all([
+      call(`/tags/${KIT_APPLICATIONS.tagId}/subscribers`, { email_address: a.email }),
+      call(`/sequences/${KIT_APPLICATIONS.sequenceId}/subscribers`, { email_address: a.email }),
+    ]);
+    return tagged && started;
   } catch (err) {
     console.error('Kit could not be reached for a job application', err);
     return false;
@@ -239,14 +259,16 @@ export async function onRequestPost({ request, env }: Context): Promise<Response
 
   // Levi has the application. The automatic emails are a courtesy: if Kit says no,
   // say so in a second notice instead of failing the applicant.
-  if (!(await subscribeApplicant(application))) {
+  if (!(await subscribeApplicant(application, env.KIT_API_KEY))) {
     await notify(env.NOTIFY, {
       replyTo: application.email,
       subject: `Kit did not take the application from ${name}`,
       text: [
         `${name} (${application.email}) applied for ${application.position.title}, and you have their application.`,
         '',
-        'Kit did not accept them, so they did not get the automatic "we received your application" email.',
+        env.KIT_API_KEY
+          ? 'Kit did not accept them, so they may not have gotten the automatic "we received your application" email.'
+          : 'The site has no Kit API key yet (KIT_API_KEY on the Pages project), so they did not get the automatic "we received your application" email.',
         'Reply to this email to let them know you have it.',
       ].join('\n'),
     });

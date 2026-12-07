@@ -102,7 +102,7 @@ Where the links appear: every course sequence (the 35 "Course:" sequences, plus 
 
 ## Job applications (2026-12-07)
 
-The application form on each `/careers/[slug]/` page adds applicants to Kit through the form **Careers: Job applications** (10297268), which confirms them at once, tags them `job-applicant`, and sends two emails: "we received your application" right away, and the letters invitation a day later. Full map and wording: `careers-emails.md`.
+The application form on each `/careers/[slug]/` page adds applicants to Kit through Kit's API (secret `KIT_API_KEY` on the Pages project). They are confirmed at once, tagged `job-applicant`, and put in the sequence **Careers: Job applications**, which sends two emails: "we received your application" right away, and the letters invitation a day later. Full map and wording: `careers-emails.md`.
 
 ## Later
 

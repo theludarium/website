@@ -97,37 +97,62 @@ test('toBase64 round-trips bytes, including files larger than one chunk', () => 
   assert.equal(toBase64(PDF), Buffer.from(PDF).toString('base64'));
 });
 
-test('subscribeApplicant posts name and email to Kit, never the phone or resume', async () => {
+test('subscribeApplicant creates, tags and starts the sequence through the Kit API, name and email only', async () => {
   const application = (await parseApplication(formOf(good, new File([PDF], 'cv.pdf')))) as Application;
-  const was = KIT_APPLICATIONS.action;
-  KIT_APPLICATIONS.action = 'https://app.kit.com/forms/1/subscriptions';
-  try {
-    let seen: { url: string; body: URLSearchParams } | null = null;
-    const ok = await subscribeApplicant(application, async (url, init) => {
-      seen = { url, body: new URLSearchParams(String(init?.body)) };
-      return new Response('{"status":"success"}');
-    });
-    assert.equal(ok, true);
-    assert.equal(seen!.url, 'https://app.kit.com/forms/1/subscriptions');
-    assert.deepEqual(Object.fromEntries(seen!.body), {
-      email_address: 'sam@example.com',
-      'fields[first_name]': 'Sam',
-      'fields[last_name]': 'Rivera',
-    });
+  const calls: { url: string; key: string | null; body: Record<string, unknown> }[] = [];
+  const accept = async (url: string, init?: RequestInit) => {
+    calls.push({ url, key: new Headers(init?.headers).get('X-Kit-Api-Key'), body: JSON.parse(String(init?.body)) });
+    return new Response('{}', { status: 201 });
+  };
 
-    assert.equal(await subscribeApplicant(application, async () => new Response('{"status":"quarantined"}')), false);
-    assert.equal(await subscribeApplicant(application, async () => new Response('no', { status: 500 })), false);
-    const quiet = console.error;
-    console.error = () => {};
-    try {
-      assert.equal(await subscribeApplicant(application, async () => { throw new Error('down'); }), false);
-    } finally {
-      console.error = quiet;
+  assert.equal(await subscribeApplicant(application, 'key-1', accept), true);
+  assert.deepEqual(
+    calls.map((c) => c.url),
+    [
+      'https://api.kit.com/v4/subscribers',
+      `https://api.kit.com/v4/tags/${KIT_APPLICATIONS.tagId}/subscribers`,
+      `https://api.kit.com/v4/sequences/${KIT_APPLICATIONS.sequenceId}/subscribers`,
+    ],
+  );
+  assert.ok(calls.every((c) => c.key === 'key-1'));
+  // Confirmed at once, so Kit sends no "confirm your subscription" email.
+  assert.deepEqual(calls[0].body, {
+    email_address: 'sam@example.com',
+    first_name: 'Sam',
+    state: 'active',
+    fields: { last_name: 'Rivera' },
+  });
+  assert.deepEqual(calls[1].body, { email_address: 'sam@example.com' });
+  assert.deepEqual(calls[2].body, { email_address: 'sam@example.com' });
+  assert.ok(!JSON.stringify(calls).includes('317'), 'the phone number never goes to Kit');
+
+  // No key: nothing is sent.
+  calls.length = 0;
+  assert.equal(await subscribeApplicant(application, undefined, accept), false);
+  assert.equal(calls.length, 0);
+
+  const quiet = console.error;
+  console.error = () => {};
+  try {
+    // Kit refuses the subscriber: stop there.
+    let count = 0;
+    const refuse = async () => {
+      count += 1;
+      return new Response('no', { status: 401 });
+    };
+    assert.equal(await subscribeApplicant(application, 'key-1', refuse), false);
+    assert.equal(count, 1);
+    // The tag or the sequence is refused: not a full success.
+    for (const part of ['/tags/', '/sequences/']) {
+      const partly = async (url: string) => new Response('{}', { status: url.includes(part) ? 422 : 201 });
+      assert.equal(await subscribeApplicant(application, 'key-1', partly), false);
     }
-    KIT_APPLICATIONS.action = '';
-    assert.equal(await subscribeApplicant(application, async () => new Response('{"status":"success"}')), false);
+    const down = async () => {
+      throw new Error('down');
+    };
+    assert.equal(await subscribeApplicant(application, 'key-1', down), false);
   } finally {
-    KIT_APPLICATIONS.action = was;
+    console.error = quiet;
   }
 });
 
@@ -169,19 +194,20 @@ test('a real application emails Levi with the resume, joins Kit, and flags a dro
   const realFetch = globalThis.fetch;
   const calls: string[] = [];
   let kitBody = '';
-  // Stand in for Turnstile (always human) and Kit (always accepts).
+  // Stand in for Turnstile (always human) and the Kit API (always accepts).
   globalThis.fetch = (async (input: unknown, init?: RequestInit) => {
     const url = String(input);
     calls.push(url);
     if (url.includes('turnstile')) return new Response('{"success":true}');
-    kitBody = String(init?.body);
-    return new Response('{"status":"success"}');
+    kitBody += String(init?.body);
+    return new Response('{}', { status: 201 });
   }) as typeof fetch;
 
-  const run = async (workerReply: string) => {
+  const run = async (workerReply: string, kitKey: string | null = 'key-1') => {
     const notices: Record<string, any>[] = [];
     const env = {
       TURNSTILE_SECRET_KEY: 'x',
+      KIT_API_KEY: kitKey ?? undefined,
       NOTIFY: {
         fetch: async (_url: string, init?: RequestInit) => {
           notices.push(JSON.parse(String(init?.body)));
@@ -205,8 +231,8 @@ test('a real application emails Levi with the resume, joins Kit, and flags a dro
       contentType: 'application/pdf',
       base64: Buffer.from(PDF).toString('base64'),
     });
-    assert.ok(calls.some((url) => url === KIT_APPLICATIONS.action));
-    assert.ok(kitBody.includes('email_address=sam%40example.com'));
+    assert.equal(calls.filter((url) => url.startsWith('https://api.kit.com/v4/')).length, 3);
+    assert.ok(kitBody.includes('"email_address":"sam@example.com"'));
     assert.ok(!kitBody.includes('317'), 'the phone number never goes to Kit');
 
     // An older Worker sends the email without the file and does not say `attached`.
@@ -215,6 +241,15 @@ test('a real application emails Levi with the resume, joins Kit, and flags a dro
     assert.equal(dropped.notices.length, 2);
     assert.equal(dropped.notices[1].subject, "Resume missing from Sam Rivera's application");
     assert.ok(dropped.notices[1].text.includes('wrangler deploy'));
+
+    // No Kit key on the project: the application still counts, Kit is not called, and Levi is told why.
+    calls.length = 0;
+    const noKey = await run('{"sent":true,"attached":true}', null);
+    assert.equal(noKey.location, 'https://theludarium.com/careers/thanks/');
+    assert.ok(!calls.some((url) => url.includes('kit.com')));
+    assert.equal(noKey.notices.length, 2);
+    assert.equal(noKey.notices[1].subject, 'Kit did not take the application from Sam Rivera');
+    assert.ok(noKey.notices[1].text.includes('KIT_API_KEY'));
   } finally {
     globalThis.fetch = realFetch;
   }
