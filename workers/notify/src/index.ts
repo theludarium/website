@@ -45,7 +45,9 @@ export default {
     });
     try {
       await env.MAILER.send(new EmailMessage(env.NOTIFY_FROM, env.NOTIFY_TO, raw));
-      return reply(200, { sent: true });
+      // `attached` lets the caller confirm its file went out. A Worker deployed before
+      // attachments existed leaves the key out, and the caller can say the file was lost.
+      return reply(200, { sent: true, attached: isAttachment(attachment) });
     } catch (err) {
       console.error('send_email failed', err);
       return reply(502, { error: 'Send failed' });

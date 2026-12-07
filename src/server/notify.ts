@@ -16,11 +16,23 @@ export interface Notice {
   attachment?: { filename: string; contentType: string; base64: string };
 }
 
-/** True when the Worker accepted the notice. Never throws. */
-export async function notify(binding: NotifyBinding | undefined, notice: Notice): Promise<boolean> {
+export interface NoticeResult {
+  /** The Worker accepted the notice and sent the email. */
+  sent: boolean;
+  /** The Worker confirmed it attached the file. False when there was none to attach. */
+  attached: boolean;
+}
+
+/**
+ * Sends the notice and says whether the attachment went with it. A Worker
+ * deployed before attachments existed sends the email without the file and
+ * does not say `attached`, so a caller with a file must check. Never throws.
+ */
+export async function sendNotice(binding: NotifyBinding | undefined, notice: Notice): Promise<NoticeResult> {
+  const failed = { sent: false, attached: false };
   if (!binding) {
     console.error('Form notices need the NOTIFY service binding (ludarium-notify)');
-    return false;
+    return failed;
   }
   try {
     const res = await binding.fetch('https://notify/', {
@@ -28,10 +40,19 @@ export async function notify(binding: NotifyBinding | undefined, notice: Notice)
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify(notice),
     });
-    if (!res.ok) console.error('ludarium-notify refused the notice', res.status, await res.text());
-    return res.ok;
+    if (!res.ok) {
+      console.error('ludarium-notify refused the notice', res.status, await res.text());
+      return failed;
+    }
+    const data = (await res.json().catch(() => null)) as { attached?: unknown } | null;
+    return { sent: true, attached: data?.attached === true };
   } catch (err) {
     console.error('ludarium-notify could not be reached', err);
-    return false;
+    return failed;
   }
+}
+
+/** True when the Worker accepted the notice. Never throws. */
+export async function notify(binding: NotifyBinding | undefined, notice: Notice): Promise<boolean> {
+  return (await sendNotice(binding, notice)).sent;
 }

@@ -66,3 +66,33 @@ test('file names cannot break out of their header', () => {
   const raw = buildMime({ ...base, attachment: { ...pdf, filename: sneaky } }, new Date(), 'x');
   assert.ok(!/\r\nBcc:/.test(raw));
 });
+
+test('sendNotice says whether the Worker confirmed the attachment', async () => {
+  const { sendNotice } = await import('../../src/server/notify.ts');
+  const notice = { subject: 'S', text: 'T', attachment: pdf };
+  let body: Record<string, unknown> = {};
+  const current = await sendNotice(
+    {
+      fetch: async (_url, init) => {
+        body = JSON.parse(String(init?.body));
+        return new Response('{"sent":true,"attached":true}');
+      },
+    },
+    notice,
+  );
+  assert.deepEqual(current, { sent: true, attached: true });
+  assert.deepEqual(body.attachment, pdf);
+
+  // A Worker from before attachments: the email goes, the file does not, and it does not say so.
+  const old = await sendNotice({ fetch: async () => new Response('{"sent":true}') }, notice);
+  assert.deepEqual(old, { sent: true, attached: false });
+
+  const quiet = console.error;
+  console.error = () => {};
+  try {
+    assert.deepEqual(await sendNotice({ fetch: async () => new Response('no', { status: 400 }) }, notice), { sent: false, attached: false });
+    assert.deepEqual(await sendNotice(undefined, notice), { sent: false, attached: false });
+  } finally {
+    console.error = quiet;
+  }
+});
