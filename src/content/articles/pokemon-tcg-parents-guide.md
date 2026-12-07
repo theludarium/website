@@ -3,6 +3,7 @@ title: "A Parent's Guide to the Pokémon Trading Card Game"
 seoTitle: "Pokémon TCG Parent's Guide: What to Buy First"
 description: "A parent's guide to the Pokémon Trading Card Game: what it is, what to buy first, what to skip, how to spot fake cards, where kids play, and what age to start."
 pubDate: 2026-10-24
+updatedDate: 2026-12-07
 category: How to Play
 tags: ["Pokémon TCG for parents", "Pokémon cards for kids", "best Pokémon TCG starter", "Pokémon Battle Academy", "how to spot fake Pokémon cards", "Pokémon League", "Gift guides"]
 draft: false
@@ -88,7 +89,7 @@ You do not need to be an expert. A few general checks catch most fakes.
 
 - **The price is too good.** A big bundle of "rare" or shiny cards for a few dollars is the biggest warning sign of all.
 - **The seller is unknown.** Buy sealed product from established stores, major retailers, or a local game store. Be careful with unfamiliar marketplace sellers, and look for clear reviews and a return policy.
-- **The pack looks tampered with.** Some scammers reseal packs after taking the good cards out. Wrapping that looks loose, wrinkled, or glued is a reason to pass.
+- **The pack looks tampered with.** Some scammers reseal packs after taking the good cards out. Wrapping that looks loose, wrinkled, or glued is a reason to pass. For a closer look at crimps, wrapping, and shrink wrap seams, see The Trainer Stash's [guide to spotting resealed packs](https://thetrainerstash.com/guides/how-to-tell-if-pokemon-packs-are-resealed/).
 - **The text looks wrong.** Spelling mistakes, odd fonts, blurry print, or strange numbers on a card are common in fakes.
 - **The colors are off.** Fakes often look washed out, too dark, or too glossy. The back of the card is a good place to compare.
 - **The card feels wrong.** Real cards have a familiar stiffness. Fakes often feel thin, flimsy, or plasticky.
