@@ -1,6 +1,6 @@
 ---
 // The Ludarium stacking set: home for the Bandu-style DIY project. Free templates (Kit offer),
-// the paid maker pack (Lemon Squeezy), the build guides, and a reader gallery.
+// the free maker pack (for an email address), the build guides, and a reader gallery.
 // Data lives in src/lib/stacking-set.ts; the free offer copy in KIT_OFFER_FORMS['stacking-set'].
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import NewsletterForm from '@/components/NewsletterForm.astro';
@@ -12,7 +12,7 @@ import { MAKER_PACK as pack, STACKING_GALLERY, STACKING_GUIDES } from '@/lib/sta
 import packImage from '@/assets/stacking-set/maker-pack.jpg';
 
 const offer = KIT_OFFER_FORMS['stacking-set'];
-const buyLabel = `Buy the maker pack, ${pack.price}`;
+const buyLabel = 'Get the maker pack free';
 
 const galleryFiles = import.meta.glob<{ default: ImageMetadata }>('/src/assets/stacking-set/gallery/*', { eager: true });
 const gallery = STACKING_GALLERY.map((g) => ({ ...g, image: galleryFiles[`/src/assets/stacking-set/gallery/${g.file}`]?.default })).filter((g) => g.image);
@@ -30,7 +30,7 @@ const ways = [
   },
   {
     title: 'Maker files',
-    price: pack.price,
+    price: 'Free',
     body: 'Laser SVG and CNC DXF files for every piece, plus STL files to 3D print all 30 pieces, from the base block to the egg.',
     href: '#maker-pack',
     cta: 'See the maker pack',
@@ -84,7 +84,7 @@ const productLd = {
   brand: { '@type': 'Brand', name: SITE.name },
   offers: {
     '@type': 'Offer',
-    price: pack.price.replace('$', ''),
+    price: '0',
     priceCurrency: 'USD',
     availability: 'https://schema.org/InStock',
     url: new URL('/stacking-set/', SITE.url).href,
@@ -118,7 +118,7 @@ const faqLd = {
         </p>
         <p class="ss-hero__links">
           <a class="button" href="#templates">Get the free templates</a>
-          <a class="ss-hero__secondary" href="#maker-pack">Maker files, {pack.price}</a>
+          <a class="ss-hero__secondary" href="#maker-pack">Maker files, free</a>
         </p>
       </div>
       <img
@@ -160,7 +160,7 @@ const faqLd = {
 
   <section class="section" id="maker-pack" aria-labelledby="ss-pack-title">
     <div class="container ss-pack">
-      <a class="ss-pack__image" href={pack.checkout} rel="noopener" aria-label={`${buyLabel} on Lemon Squeezy`}>
+      <a class="ss-pack__image" href={pack.download} aria-label={buyLabel}>
         <Image src={packImage} alt={pack.alt} widths={[480, 800, 1200]} sizes="(max-width: 52rem) 100vw, 32rem" />
       </a>
       <div>
@@ -171,8 +171,8 @@ const faqLd = {
           {packContents.map((c) => <li>{c}</li>)}
         </ul>
         <div class="ss-buy">
-          <a class="button" href={pack.checkout} rel="noopener">{buyLabel}</a>
-          <span class="ss-small">Checkout by Lemon Squeezy. Instant download.</span>
+          <a class="button" href={pack.download}>{buyLabel}</a>
+          <span class="ss-small">Free with your email address.</span>
         </div>
       </div>
     </div>

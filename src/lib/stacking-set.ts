@@ -1,15 +1,14 @@
 // The Ludarium stacking set: a Bandu-style balance and bidding game readers build themselves.
-// Free paper templates come from the Kit offer KIT_OFFER_FORMS['stacking-set']; the paid maker
-// pack is a Lemon Squeezy product. Sources and builds: tools/print-and-play/stacking-set/
-// (build.mjs for the free PDF, maker.mjs for the paid zip). Page: /stacking-set/.
+// Free paper templates come from the Kit offer KIT_OFFER_FORMS['stacking-set']; the maker
+// pack is free for an email address (src/lib/downloads.ts). Sources and builds: tools/print-and-play/stacking-set/
+// (build.mjs for the free PDF, maker.mjs for the maker pack zip). Page: /stacking-set/.
 
 export const MAKER_PACK = {
-  // Lemon Squeezy product 1538340, tax category Digital Graphic / Template.
+  // Was Lemon Squeezy product 1538340 until 2026-12-07; free for an email address since.
   name: 'Stacking Set Maker Pack',
   eyebrow: 'Laser, CNC, and 3D print files',
   blurb: 'SVG and DXF files for all 24 pieces, STL files for 30, and giant yard-set patterns. One zip file.',
-  price: '$12',
-  checkout: 'https://theludarium.lemonsqueezy.com/checkout/buy/a42e506f-037e-4d8d-a332-2c4cc9e561e4',
+  download: '/downloads/stacking-set-maker-pack/',
   alt: 'The Stacking Set Maker Pack: a row of wooden piece outlines with the labels Laser SVG, CNC DXF, 3D print STL, and Giant yard set',
 } as const;
 

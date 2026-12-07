@@ -1,0 +1,40 @@
+---
+// Where Kit sends free-download signups (each download form's redirect after subscribing).
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PageIntro from '@/components/PageIntro.astro';
+---
+
+<BaseLayout
+  title="Check your email for your download"
+  description="One more step: confirm your email and your free download from The Ludarium opens right away."
+  noindex
+>
+  <PageIntro
+    eyebrow="Almost there"
+    title="Check your email to get your download."
+    lede="Open the email we just sent and click the button inside. Your download opens right away."
+  >
+    <ul class="thanks-tips">
+      <li>Don't see it? Check your spam or promotions folder.</li>
+      <li>It comes from The Ludarium, hello@theludarium.com.</li>
+    </ul>
+    <div class="thanks-actions">
+      <a class="button button--ghost" href="/articles/">Read something while you wait</a>
+    </div>
+  </PageIntro>
+</BaseLayout>
+
+<style>
+  .thanks-tips {
+    max-width: var(--width-content);
+    padding-left: 1.2em;
+    color: var(--color-text-muted);
+  }
+
+  .thanks-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+    margin-top: var(--space-6);
+  }
+</style>

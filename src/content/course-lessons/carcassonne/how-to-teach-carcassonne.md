@@ -15,7 +15,7 @@ nextTeaser: "Next, the last piece of Level 0: scoring a full game by hand, so th
 
 The fix is to teach the turn, play the turn, and let the game do the rest. Here is a script in the order you would say it, with the moments to stop talking. Print the [Carcassonne teach sheet](/academy/carcassonne/teach-sheet/) and set it where everyone can see it.
 
-Want a reference card at every seat too? Our [printable Carcassonne teach cards](https://theludarium.lemonsqueezy.com/checkout/buy/0ffa4aff-f88b-4058-8255-6631c424114f) put the turn and the scoring in each player's hand, with a ten-minute teach script for you.
+Want a reference card at every seat too? Our [free printable Carcassonne teach cards](/downloads/teach-cards-carcassonne/) put the turn and the scoring in each player's hand, with a ten-minute teach script for you.
 
 ## Before anyone sits down
 

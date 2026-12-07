@@ -96,7 +96,7 @@ Yes. The RPG Demo Library has a free browser demo called [The Long Sleep of the 
 
 The demo is Act One of a three-act solo adventure. You pick a character, and the page tracks your stats, health, spirit, supply, starship integrity, momentum, assets, and vow as you play. Dice rolls wait for your click by default, so you feel each roll land. It takes about 20 minutes.
 
-It is an unofficial adventure built on the openly licensed Starforged Reference Guide, with credit to Shawn Tomkin, and it is not a Tomkin Press product. If you want to finish the story, the complete adventure is sold as a PDF in [our store](/store/). If you want to compare it with other games first, the full [RPG Demo Library](/rpg-demo-library/) has demos for several systems.
+It is an unofficial adventure built on the openly licensed Starforged Reference Guide, with credit to Shawn Tomkin, and it is not a Tomkin Press product. If you want to finish the story, the complete adventure is [a free PDF](/downloads/long-sleep-of-the-lodestar/). If you want to compare it with other games first, the full [RPG Demo Library](/rpg-demo-library/) has demos for several systems.
 
 ## FAQ
 

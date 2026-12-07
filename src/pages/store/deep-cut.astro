@@ -1,6 +1,6 @@
 ---
 // Deep Cut product page: what the game is, what the buyer gets, and why we made it.
-// Facts come from ludarium-ops/research/deep-cut/v1 (DESIGN.md, build.py). Price and checkout live in src/lib/board-games.ts.
+// Facts come from ludarium-ops/research/deep-cut/v1 (DESIGN.md, build.py). The free download page is set in src/lib/board-games.ts.
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import { Image } from 'astro:assets';
 import { SITE } from '@/lib/site';
@@ -16,7 +16,7 @@ import cards from '@/assets/board-games/deep-cut/page-25.jpg';
 import tokens from '@/assets/board-games/deep-cut/page-57.jpg';
 
 const game = BOARD_GAME_PRODUCTS.find((p) => p.slug === 'deep-cut')!;
-const buyLabel = `Buy the PDF, ${game.price}`;
+const buyLabel = 'Get the PDF free';
 
 const facts = [
   ['Players', '1 to 4'],
@@ -108,12 +108,12 @@ const productLd = {
   '@context': 'https://schema.org',
   '@type': 'Product',
   name: 'Deep Cut',
-  description: 'An original cooperative board game of cosmic horror for 1 to 4 players, sold as a 58-page print-and-play PDF.',
+  description: 'An original cooperative board game of cosmic horror for 1 to 4 players, free as a 58-page print-and-play PDF.',
   image: new URL(storeImage.src, SITE.url).href,
   brand: { '@type': 'Brand', name: SITE.name },
   offers: {
     '@type': 'Offer',
-    price: game.price.replace('$', ''),
+    price: '0',
     priceCurrency: 'USD',
     availability: 'https://schema.org/InStock',
     url: new URL('/store/deep-cut/', SITE.url).href,
@@ -145,11 +145,11 @@ const faqLd = {
           actually beat.
         </p>
         <div class="dc-buy">
-          <a class="button dc-buy__button" href={game.checkout} rel="noopener">{buyLabel}</a>
-          <span class="dc-buy__note">Instant download. Print at home and play tonight.</span>
+          <a class="button dc-buy__button" href={game.download}>{buyLabel}</a>
+          <span class="dc-buy__note">Free with your email address. Print at home and play tonight.</span>
         </div>
       </div>
-      <a class="dc-hero__link" href={game.checkout} rel="noopener" aria-label={`${buyLabel} on Lemon Squeezy`}>
+      <a class="dc-hero__link" href={game.download} aria-label={buyLabel}>
         <Image
           class="dc-hero__image"
           src={storeImage}
@@ -311,8 +311,8 @@ const faqLd = {
       </p>
       <p>
         We also wanted to go through the whole journey ourselves: design a game, test it, make it look the part, and put
-        it in front of real players. Deep Cut is The Ludarium's first board game. Every copy sold helps fund the next
-        one, and our first game lounge in Indianapolis.
+        it in front of real players. Deep Cut is The Ludarium's first board game. Every table that plays it helps us make the
+        next one, and build our first game lounge in Indianapolis.
       </p>
     </div>
   </section>
@@ -337,8 +337,8 @@ const faqLd = {
           <p>Download Deep Cut, print it tonight, and find out what is under the quarry.</p>
         </div>
         <div class="dc-buy">
-          <a class="button dc-buy__button" href={game.checkout} rel="noopener">{buyLabel}</a>
-          <span class="dc-buy__note">Checkout by Lemon Squeezy. Instant download.</span>
+          <a class="button dc-buy__button" href={game.download}>{buyLabel}</a>
+          <span class="dc-buy__note">Free with your email address.</span>
         </div>
       </div>
       <p class="dc-small dc-final__more">Looking for more? <a href="/store/">See everything in the store</a>.</p>

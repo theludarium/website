@@ -11,7 +11,7 @@ import vm from 'node:vm';
 export const RDL_DIR = path.resolve('vendor/rpg-demo-library');
 export const RDL_BASE = '/rpg-demo-library/';
 
-export type RdlProduct = { name: string; game: string; price?: string; pages?: number; demo?: string; checkout?: string; paperback?: string };
+export type RdlProduct = { slug: string; name: string; game: string; price?: string; pages?: number; demo?: string; checkout?: string; paperback?: string };
 
 export type RdlDemo = {
   slug: string;
@@ -39,9 +39,10 @@ const decode = (s: string) =>
 function readStore(): Record<string, RdlProduct> {
   const file = path.join(RDL_DIR, 'store.js');
   if (!fs.existsSync(file)) return {};
-  const sandbox = { window: {} as { RDL_STORE?: { products?: Record<string, RdlProduct> } } };
+  const sandbox = { window: {} as { RDL_STORE?: { products?: Record<string, Omit<RdlProduct, 'slug'>> } } };
   vm.runInNewContext(fs.readFileSync(file, 'utf8'), sandbox);
-  return sandbox.window.RDL_STORE?.products ?? {};
+  const products = sandbox.window.RDL_STORE?.products ?? {};
+  return Object.fromEntries(Object.entries(products).map(([slug, p]) => [slug, { ...p, slug }]));
 }
 
 /** Every playable demo, in the order the library's own front page lists them. */
