@@ -704,3 +704,27 @@ Levi approved three new morning jobs. ChatGPT search leans on Bing's index and A
 - **Links to course lessons were rendering as plain text on the live site.** `src/plugins/rehype-unpublished-links.mjs` only knew the Catan lessons folder (`src/content/lessons`), so every Markdown link to a game course lesson, a Guild lesson, a teach sheet or the Guild toolkit was treated as unpublished and unlinked: about 640 different targets from articles and lessons. The plugin now also reads `src/content/course-lessons` (skipping courses marked draft), `src/content/guild-lessons`, and the non-lesson pages under `src/pages/academy`. Checked against a full build: every link target it keeps has a page, and the only ones it still unlinks are the draft Riftbound course and one draft Catan lesson.
 - **Cache note:** Astro keeps rendered Markdown in `node_modules/.astro/data-store.json` and does not notice a changed plugin. After editing a rehype plugin, build once with `npx astro build --force`.
 - **"Get the game" line on the eight strategy guides** (Ticket to Ride, Azul, Carcassonne, Dominion, Pandemic, Splendor, Wingspan, 7 Wonders): the base game, the usual next expansion, and a link to the course's expansions lesson. All Amazon links reuse listings already on the site. Carcassonne's Inns & Cathedrals is named but not linked, because Amazon search showed its listing as unavailable.
+
+## 2026-12-07: Outbound links open in a new tab
+
+- **Levi's call.** `scripts/outbound-links.mjs` runs after the build and the tool copies and sets `target="_blank"` and `rel="noopener"` on every link to a host outside theludarium.com (subdomains count as ours), keeping `rel="sponsored"`. `/ott.js` applies the same rule to links pages build in the browser. Internal links are unchanged.
+
+## 2026-12-07: Careers page
+
+- **Levi's request, so it is outside the new-page pause to 2027-01-08.** `/careers/` lists open positions and `/careers/[slug]/` shows each one. Positions live in `src/lib/careers.ts`; set `open: false` to close one.
+- **First two roles:** Workshop Leader and Table Facilitator, both independent contractors in Indianapolis.
+- **No pay figures on the pages** (Levi, 2026-12-07). Each role says how pay works in words: a flat fee per workshop, or one amount per session. The numbers stay in the Corporate Workshops sales plan and are shared on the first call. The JobPosting data carries no salary either. A test keeps dollar amounts, percentages and hourly rates out of `src/lib/careers.ts`.
+- **Applications come through a form** on each role's page (see the next entry). The first draft used a mailto link; Levi asked for a form the same day.
+- **Open roles carry JobPosting structured data** so Google's job search can list them. Footer link under The Ludarium; the privacy page gained a short "When you apply for a role" note.
+
+## 2026-12-07: Job application form
+
+- **Levi's request:** a form with first name, last name, email, phone, and a resume upload; the applicant goes to Kit under a new tag and gets an automatic "we received your application" email, then one a day later inviting them to the newsletters.
+- **How it works:** the form posts to a Pages Function (`functions/api/apply.ts`). The Function emails the application to Levi with the resume attached, then adds name and email to Kit. Kit cannot take file uploads and the site has no Kit API key, so the Function posts to a Kit form's public address, the same one a browser would use.
+- **Nothing is stored.** The resume and phone number go only to Levi's inbox. Kit gets name and email. No database table, no file storage.
+- **The notify Worker gained attachments.** `ludarium-notify` now takes one optional file per notice (up to about 5 MB) and sends it as a second MIME part. Notices without a file are byte for byte what they were.
+- **Resume is optional** (PDF or Word, up to 5 MB, checked by its first bytes as well as its name). Levi asked for the ability to attach one, and the Table Facilitator role is casual work where many good people will not have one ready. One line makes it required.
+- **The three short questions moved to the first call.** The mailto draft asked them up front. The form keeps to the five fields Levi listed, and the page shows the questions under "What happens next" so people can think ahead.
+- **No double opt-in for applicants.** The Kit form confirms them at once, so the "received" email is the first thing they get, not a "confirm your subscription" email. They join no letter unless they click a join link in the second email.
+- **One tag, `job-applicant`.** Role-by-role tags can be added later if Levi wants to email one group. The role is in the notice Levi gets.
+- Kit IDs and the wording of both emails: `docs/newsletter/careers-emails.md`.

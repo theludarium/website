@@ -1,0 +1,181 @@
+---
+// Careers: every open position, one card each, from src/lib/careers.ts.
+// Each card opens the position's own page, where the application form lives.
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PageIntro from '@/components/PageIntro.astro';
+import { CAREERS_EMAIL, openPositions, positionUrl } from '@/lib/careers';
+
+const positions = openPositions();
+---
+
+<BaseLayout
+  title="Careers"
+  description="Work with The Ludarium. See our open positions in Indianapolis, from leading team workshops to teaching a table its first game, and apply in about a minute."
+>
+  <PageIntro
+    eyebrow="Careers"
+    title="Work at the table."
+    lede="The Ludarium brings people together around games. If you are the one who teaches the game at your own table, we would like to meet you."
+  />
+
+  <section class="container careers" aria-labelledby="careers-open-title">
+    <p class="careers__error" role="alert" data-careers-error hidden>
+      Your application did not go through. Please open the role and try again. A resume can be a PDF or a Word file, up to 5 MB.
+    </p>
+    <h2 id="careers-open-title">
+      Open positions <span class="careers__count">{positions.length}</span>
+    </h2>
+
+    {
+      positions.length > 0 ? (
+        <ul class="careers__list">
+          {positions.map((p) => (
+            <li>
+              <a class="card position" href={positionUrl(p)}>
+                <div>
+                  <p class="eyebrow">{p.team}</p>
+                  <h3>{p.title}</h3>
+                  <p>{p.summary}</p>
+                  <ul class="chips" aria-label="Details">
+                    <li>{p.location}</li>
+                    <li>{p.type}</li>
+                    <li>{p.payLine}</li>
+                  </ul>
+                </div>
+                <span class="position__go">See the role</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      ) : (
+        <p class="careers__none">
+          Nothing is open right now. <a href="/newsletter/">Join the newsletter</a> to hear when that changes.
+        </p>
+      )
+    }
+
+    <div class="careers__more">
+      <h2>Do not see your role?</h2>
+      <p>
+        We are small and growing, with a game lounge planned for Indianapolis. If you think you can help, write to
+        <a href={`mailto:${CAREERS_EMAIL}?subject=${encodeURIComponent('Working with The Ludarium')}`}>{CAREERS_EMAIL}</a>
+        and tell us how. You can also <a href="/about/">read what we are building</a>.
+      </p>
+    </div>
+  </section>
+</BaseLayout>
+
+<script>
+  // The application Function sends people here only when it cannot tell which role they wanted.
+  if (new URLSearchParams(location.search).has('error')) {
+    document.querySelector<HTMLElement>('[data-careers-error]')!.hidden = false;
+  }
+</script>
+
+<style>
+  .careers__error {
+    margin: 0 0 var(--space-5);
+    padding: var(--space-3) var(--space-4);
+    border-radius: var(--radius-md);
+    background: var(--color-accent-soft);
+    font-weight: 600;
+  }
+
+  .careers {
+    padding-bottom: var(--space-8);
+  }
+
+  .careers h2 {
+    margin: 0 0 var(--space-5);
+    font-size: var(--text-2xl);
+  }
+
+  .careers__count {
+    display: inline-block;
+    min-width: 1.75em;
+    margin-left: var(--space-2);
+    padding: 0.1em 0.5em;
+    border-radius: var(--radius-pill);
+    background: var(--color-primary);
+    color: var(--color-on-primary);
+    font-family: var(--font-body, inherit);
+    font-size: var(--text-sm);
+    font-weight: 650;
+    text-align: center;
+    vertical-align: middle;
+  }
+
+  .careers__list {
+    display: grid;
+    gap: var(--space-5);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .position {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: var(--space-5);
+    align-items: center;
+    color: var(--color-text);
+    text-decoration: none;
+  }
+
+  .position h3 {
+    margin: 0 0 var(--space-2);
+    font-size: var(--text-2xl);
+  }
+
+  .position p:not(.eyebrow) {
+    margin: 0;
+  }
+
+  .position__go {
+    color: var(--color-primary);
+    font-weight: 650;
+    white-space: nowrap;
+  }
+
+  .position__go::after {
+    content: ' \2192';
+  }
+
+  .chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+    margin: var(--space-4) 0 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .chips li {
+    padding: 0.25em 0.75em;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-pill);
+    color: var(--color-text-muted);
+    font-size: var(--text-sm);
+  }
+
+  .careers__more {
+    max-width: 44rem;
+    margin-top: var(--space-8);
+  }
+
+  .careers__more h2 {
+    margin-bottom: var(--space-3);
+  }
+
+  .careers__more p,
+  .careers__none {
+    color: var(--color-text-muted);
+  }
+
+  @media (max-width: 40rem) {
+    .position {
+      grid-template-columns: 1fr;
+      gap: var(--space-4);
+    }
+  }
+</style>

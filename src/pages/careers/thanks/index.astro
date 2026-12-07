@@ -1,0 +1,31 @@
+---
+// Where functions/api/apply.ts sends people after a job application.
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PageIntro from '@/components/PageIntro.astro';
+---
+
+<BaseLayout
+  title="Application received"
+  description="Thanks for applying to work with The Ludarium. We have your application, we read every one ourselves, and we will be in touch by email."
+  noindex
+>
+  <PageIntro
+    eyebrow="Application received"
+    title="Thanks. We have your application."
+    lede="We read every application ourselves. Look for an email from us saying we got yours. If you are a fit, we will write to set up a short call."
+  >
+    <div class="thanks-actions">
+      <a class="button" href="/careers/">See all open positions</a>
+      <a class="button button--ghost" href="/about/">About The Ludarium</a>
+    </div>
+  </PageIntro>
+</BaseLayout>
+
+<style>
+  .thanks-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+    margin-top: var(--space-5);
+  }
+</style>

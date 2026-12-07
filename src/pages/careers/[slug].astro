@@ -1,0 +1,235 @@
+---
+// One position from src/lib/careers.ts: what the role is, who fits, the pay, and
+// the application form (ApplicationForm, which posts to functions/api/apply.ts).
+// Open roles carry JobPosting structured data so job search engines can list them.
+import ApplicationForm from '@/components/ApplicationForm.astro';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { CAREERS_EMAIL, POSITIONS, type Position } from '@/lib/careers';
+import { SITE } from '@/lib/site';
+
+export function getStaticPaths() {
+  return POSITIONS.map((position) => ({ params: { slug: position.slug }, props: { position } }));
+}
+
+interface Props {
+  position: Position;
+}
+
+const { position: p } = Astro.props;
+
+// Pay is described in words only. No figures on the page or in the structured data (Levi, 2026-12-07).
+const PAY_NOTE = 'We share the figures on the first call, before you commit to anything.';
+
+const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+const list = (items: string[]) => `<ul>${items.map((i) => `<li>${esc(i)}</li>`).join('')}</ul>`;
+const jobLd = {
+  '@context': 'https://schema.org',
+  '@type': 'JobPosting',
+  title: p.title,
+  description: [
+    ...p.intro.map((t) => `<p>${esc(t)}</p>`),
+    '<p><strong>What you will do</strong></p>',
+    list(p.duties.map((d) => `${d.lead} ${d.text}`)),
+    '<p><strong>You might be a fit if</strong></p>',
+    list(p.fit),
+    '<p><strong>Pay</strong></p>',
+    list(p.pay.map((d) => `${d.lead} ${d.text}`)),
+    `<p>${esc(PAY_NOTE)}</p>`,
+  ].join(''),
+  datePosted: p.datePosted,
+  employmentType: 'CONTRACTOR',
+  directApply: true,
+  url: `${SITE.url}/careers/${p.slug}/`,
+  hiringOrganization: { '@type': 'Organization', name: SITE.name, sameAs: SITE.url, logo: `${SITE.url}/brand/ludarium-logo.png` },
+  jobLocation: {
+    '@type': 'Place',
+    address: { '@type': 'PostalAddress', addressLocality: 'Indianapolis', addressRegion: 'IN', addressCountry: 'US' },
+  },
+};
+---
+
+<BaseLayout title={`${p.title}: Careers`} description={p.description}>
+  {p.open && <script slot="head" type="application/ld+json" set:html={JSON.stringify(jobLd)} />}
+
+  <article class="job">
+    <header class="container job__head">
+      <p class="eyebrow"><a href="/careers/">Careers</a> · {p.team}</p>
+      <h1>{p.title}</h1>
+      <ul class="chips" aria-label="Details">
+        <li>{p.location}</li>
+        <li>{p.type}</li>
+        <li>{p.payLine}</li>
+      </ul>
+      {
+        p.open ? (
+          <p class="job__cta">
+            <a class="button" href="#apply">Apply now</a>
+          </p>
+        ) : (
+          <p class="job__closed">This position is closed. <a href="/careers/">See what is open.</a></p>
+        )
+      }
+    </header>
+
+    <div class="container">
+    <div class="job__body">
+      <section aria-labelledby="job-role">
+        <h2 id="job-role">The role</h2>
+        {p.intro.map((t) => <p>{t}</p>)}
+      </section>
+
+      <section aria-labelledby="job-duties">
+        <h2 id="job-duties">What you will do</h2>
+        <ul>
+          {p.duties.map((d) => <li><strong>{d.lead}</strong> {d.text}</li>)}
+        </ul>
+      </section>
+
+      <section aria-labelledby="job-fit">
+        <h2 id="job-fit">You might be a fit if</h2>
+        <ul>
+          {p.fit.map((f) => <li>{f}</li>)}
+        </ul>
+        {p.niceToHave && <p><strong>Nice to have:</strong> {p.niceToHave}</p>}
+      </section>
+
+      <section aria-labelledby="job-pay">
+        <h2 id="job-pay">Pay</h2>
+        <ul>
+          {p.pay.map((d) => <li><strong>{d.lead}</strong> {d.text}</li>)}
+        </ul>
+        <p>{PAY_NOTE}</p>
+      </section>
+
+      <section aria-labelledby="job-how">
+        <h2 id="job-how">How it works</h2>
+        <ul>
+          {p.howItWorks.map((d) => <li><strong>{d.lead}</strong> {d.text}</li>)}
+        </ul>
+      </section>
+
+      {
+        p.open && (
+          <section class="card job__apply" id="apply" aria-labelledby="job-apply">
+            <h2 id="job-apply">Apply for this role</h2>
+            <p>Tell us who you are and how to reach you. Attach a resume if you have one. It takes about a minute.</p>
+            <ApplicationForm position={p} />
+            <div class="job__next">
+              <h3>What happens next</h3>
+              <p>We read every application ourselves. {p.nextSteps}</p>
+              <p>On the first call we will ask:</p>
+              <ul>
+                {p.questions.map((q) => <li>{q}</li>)}
+              </ul>
+              <p class="job__fine">
+                Trouble with the form? Write to <a href={`mailto:${CAREERS_EMAIL}?subject=${encodeURIComponent(p.title)}`}>{CAREERS_EMAIL}</a>.
+              </p>
+            </div>
+          </section>
+        )
+      }
+
+      <p class="job__see">
+        See what we teach: <a href="/corporate-events/">Team and Leadership Workshops</a> and
+        <a href="/game-theory-workshops/">Game Theory Workshops</a>. Or go back to <a href="/careers/">all open positions</a>.
+      </p>
+    </div>
+    </div>
+  </article>
+</BaseLayout>
+
+<style>
+  .job__head {
+    padding-block: var(--space-8) var(--space-6);
+  }
+
+  .job__head h1 {
+    margin: 0;
+    font-size: var(--text-3xl);
+  }
+
+  .job__head .eyebrow a {
+    color: inherit;
+  }
+
+  .chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+    margin: var(--space-4) 0 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .chips li {
+    padding: 0.25em 0.75em;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-pill);
+    color: var(--color-text-muted);
+    font-size: var(--text-sm);
+  }
+
+  .job__cta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-4);
+    align-items: center;
+    margin: var(--space-5) 0 0;
+  }
+
+  .job__closed {
+    margin: var(--space-5) 0 0;
+    color: var(--color-text-muted);
+  }
+
+  .job__body {
+    max-width: 46rem;
+    padding-bottom: var(--space-8);
+  }
+
+  .job__body section + section {
+    margin-top: var(--space-7);
+  }
+
+  .job__body h2 {
+    margin: 0 0 var(--space-3);
+    font-size: var(--text-2xl);
+  }
+
+  .job__body ul,
+  .job__body ol {
+    display: grid;
+    gap: var(--space-2);
+    padding-left: 1.25em;
+  }
+
+  .job__apply {
+    scroll-margin-top: var(--space-8);
+  }
+
+  .job__next {
+    margin-top: var(--space-6);
+    padding-top: var(--space-5);
+    border-top: 1px solid var(--color-border);
+  }
+
+  .job__next h3 {
+    margin: 0 0 var(--space-2);
+    font-size: var(--text-xl);
+  }
+
+  .job__next p {
+    margin: 0 0 var(--space-3);
+  }
+
+  .job__fine {
+    margin: var(--space-4) 0 0;
+    color: var(--color-text-muted);
+    font-size: var(--text-sm);
+  }
+
+  .job__see {
+    margin-top: var(--space-7);
+    color: var(--color-text-muted);
+  }
+</style>

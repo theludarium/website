@@ -128,6 +128,9 @@ Keep it simple. No CMS, database, or user accounts. Add a dependency only when i
 | `/lounges/` | The Lounges | The membership lounge vision and the network idea |
 | `/lounges/indianapolis/` | Indianapolis | The first lounge: what it will be, plus a waitlist signup |
 | `/about/` | About | Togethering, the mission, the story |
+| `/careers/` | Careers | Open positions, one card each, from `src/lib/careers.ts` |
+| `/careers/[slug]/` | Position | One role: duties, fit, how pay works (in words; no pay figures on these pages, Levi 2026-12-07), and the application form (name, email, phone, optional resume), which posts to `functions/api/apply.ts`; JobPosting structured data while it is open. Kit tag `job-applicant` and two automatic emails: `docs/newsletter/careers-emails.md` |
+| `/careers/thanks/` | Application received | Where the form sends people; not indexed |
 | `/newsletter/` | Newsletter | Dedicated signup page |
 | `/store/` | Store | Short intro, then a link to the Lemon Squeezy store |
 | `/search/` | Search | Site search on Pagefind, built from the finished site at build time (`src/lib/search.ts` sets each page's section); search analytics later |

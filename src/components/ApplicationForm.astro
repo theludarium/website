@@ -1,0 +1,235 @@
+---
+// Job application form for one position. Posts to the Cloudflare Function at
+// functions/api/apply.ts, which emails Levi (resume attached) and adds the
+// applicant to Kit for the two automatic emails. Works without JavaScript; with
+// it, the page checks the resume before the upload and keeps what was typed if
+// the server sends the visitor back with a problem.
+import { TURNSTILE_SITE_KEY } from '@/lib/config';
+import { IS_PREVIEW } from '@/lib/env';
+import type { Position } from '@/lib/careers';
+
+interface Props {
+  position: Position;
+}
+
+const { position } = Astro.props;
+
+const TEST_SITE_KEY = '1x00000000000000000000AA'; // Cloudflare's always-pass test key
+const siteKey = IS_PREVIEW ? TEST_SITE_KEY : TURNSTILE_SITE_KEY;
+const RESUME_ACCEPT =
+  '.pdf,.doc,.docx,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document';
+---
+
+<form class="apply" action="/api/apply" method="post" enctype="multipart/form-data" data-apply>
+  <input type="hidden" name="role" value={position.slug} />
+  <p class="apply__error" role="alert" data-apply-error hidden></p>
+
+  <div class="apply__row">
+    <label>
+      First name
+      <input name="first_name" autocomplete="given-name" maxlength="60" required />
+    </label>
+    <label>
+      Last name
+      <input name="last_name" autocomplete="family-name" maxlength="60" required />
+    </label>
+  </div>
+  <div class="apply__row">
+    <label>
+      Email address
+      <input name="email" type="email" autocomplete="email" maxlength="200" required />
+    </label>
+    <label>
+      Phone number
+      <input name="phone" type="tel" autocomplete="tel" maxlength="30" required />
+    </label>
+  </div>
+  <label>
+    <span>Resume <span class="apply__hint">Optional. PDF or Word, up to 5 MB.</span></span>
+    <input name="resume" type="file" accept={RESUME_ACCEPT} data-apply-resume />
+  </label>
+
+  <div class="apply__trap" aria-hidden="true">
+    <label>Leave this empty <input name="website" tabindex="-1" autocomplete="off" /></label>
+  </div>
+
+  {siteKey && <div class="cf-turnstile" data-sitekey={siteKey} data-theme="auto"></div>}
+
+  <div class="apply__actions">
+    <button class="button" type="submit" data-apply-submit>Send my application</button>
+  </div>
+  <p class="apply__fine">
+    We will email you to say we got it. What you send is used only to consider you for this role. <a href="/privacy/">Privacy</a>
+  </p>
+</form>
+
+{siteKey && <script is:inline src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>}
+
+<style>
+  .apply {
+    display: grid;
+    gap: var(--space-4);
+    margin-top: var(--space-5);
+  }
+
+  .apply__row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+    gap: var(--space-4);
+  }
+
+  .apply label {
+    display: grid;
+    gap: var(--space-2);
+    font-size: var(--text-sm);
+    font-weight: 600;
+  }
+
+  .apply__hint {
+    margin-left: var(--space-2);
+    color: var(--color-text-muted);
+    font-weight: 400;
+  }
+
+  .apply input {
+    width: 100%;
+    padding: 0.7em 0.9em;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    background: var(--color-bg);
+    color: var(--color-text);
+    font: inherit;
+    font-weight: 400;
+  }
+
+  .apply input[type='file'] {
+    padding: 0.55em 0.6em;
+  }
+
+  .apply input::file-selector-button {
+    margin-right: var(--space-3);
+    padding: 0.35em 0.9em;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-pill);
+    background: var(--color-surface);
+    color: var(--color-text);
+    font: inherit;
+    font-size: var(--text-sm);
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  .apply input:focus-visible {
+    outline: 3px solid var(--color-focus);
+    outline-offset: 1px;
+  }
+
+  .apply__trap {
+    position: absolute;
+    left: -10000px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+  }
+
+  .apply__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+  }
+
+  .apply__fine {
+    margin: 0;
+    font-size: var(--text-sm);
+    color: var(--color-text-muted);
+  }
+
+  .apply__error {
+    margin: 0;
+    padding: var(--space-3) var(--space-4);
+    border-radius: var(--radius-md);
+    background: var(--color-accent-soft);
+    font-weight: 600;
+  }
+</style>
+
+<script>
+  const MESSAGES: Record<string, string> = {
+    missing: 'Please fill in your name, email, and phone number.',
+    email: 'That email address does not look right. Please check it.',
+    phone: 'That phone number does not look right. Please check it.',
+    long: 'One of your answers is a little long. Please shorten it.',
+    resume_type: 'Your resume needs to be a PDF or a Word file.',
+    resume_size: 'Your resume is over 5 MB. Please attach a smaller file.',
+    verify: 'We could not confirm you are human. Please try again.',
+    unavailable: 'Sorry, the form is not working right now. Please try again later.',
+    role: 'Sorry, something went wrong with the form. Please reload the page and try again.',
+  };
+  const MAX_BYTES = 5 * 1024 * 1024;
+  const KEPT = ['first_name', 'last_name', 'email', 'phone'];
+  const DRAFT = 'apply-draft';
+
+  const form = document.querySelector<HTMLFormElement>('[data-apply]');
+  if (form) {
+    const errorBox = form.querySelector<HTMLElement>('[data-apply-error]')!;
+    const resume = form.querySelector<HTMLInputElement>('[data-apply-resume]')!;
+    const submit = form.querySelector<HTMLButtonElement>('[data-apply-submit]')!;
+    const input = (name: string) => form.querySelector<HTMLInputElement>(`input[name="${name}"]`);
+
+    const showError = (code: string | null) => {
+      const message = code ? (MESSAGES[code] ?? MESSAGES.unavailable) : '';
+      errorBox.textContent = message;
+      errorBox.hidden = !message;
+    };
+
+    /** The problem with the chosen file, if it has one. */
+    const resumeProblem = () => {
+      const file = resume.files?.[0];
+      if (!file) return null;
+      if (!/\.(pdf|docx?)$/i.test(file.name)) return 'resume_type';
+      if (file.size > MAX_BYTES) return 'resume_size';
+      return null;
+    };
+
+    resume.addEventListener('change', () => showError(resumeProblem()));
+
+    form.addEventListener('submit', (event) => {
+      const problem = resumeProblem();
+      if (problem) {
+        event.preventDefault();
+        showError(problem);
+        resume.focus();
+        return;
+      }
+      // Keep what was typed in this tab, in case the server sends them back.
+      try {
+        sessionStorage.setItem(DRAFT, JSON.stringify(Object.fromEntries(KEPT.map((name) => [name, input(name)?.value ?? '']))));
+      } catch {
+        // Private browsing can refuse storage. The form still works.
+      }
+      submit.disabled = true;
+      submit.textContent = 'Sending...';
+    });
+
+    // Back from the server with a problem: say what happened and refill the form.
+    const error = new URLSearchParams(location.search).get('error');
+    if (error) {
+      showError(error);
+      try {
+        const draft = JSON.parse(sessionStorage.getItem(DRAFT) ?? '{}') as Record<string, string>;
+        for (const name of KEPT) {
+          const el = input(name);
+          if (el && !el.value && typeof draft[name] === 'string') el.value = draft[name];
+        }
+      } catch {
+        // Nothing saved. Leave the form empty.
+      }
+    }
+
+    // The back button can bring the page back with the button still disabled.
+    window.addEventListener('pageshow', () => {
+      submit.disabled = false;
+      submit.textContent = 'Send my application';
+    });
+  }
+</script>

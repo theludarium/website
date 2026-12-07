@@ -117,7 +117,7 @@ They run against real SQL: Node's built-in SQLite, loaded with the same migratio
 
 ## Form notices
 
-The corporate inquiry form and the Guild capstone form email each submission to the site owner. Pages Functions cannot send email, so they call a small Worker, `ludarium-notify` (`workers/notify/`), through the `NOTIFY` service binding. The Worker sends through Cloudflare Email Routing, which only delivers to verified destination addresses, so it can only ever reach the owner's inbox. It has no public URL.
+The corporate inquiry form, the Guild capstone form, the shirt idea form and the job application form email each submission to the site owner. A job application can carry one attached file, the resume (up to about 5 MB). Pages Functions cannot send email, so they call a small Worker, `ludarium-notify` (`workers/notify/`), through the `NOTIFY` service binding. The Worker sends through Cloudflare Email Routing, which only delivers to verified destination addresses, so it can only ever reach the owner's inbox. It has no public URL.
 
 ```bash
 npx wrangler deploy -c workers/notify/wrangler.toml
@@ -127,7 +127,7 @@ npx wrangler deploy -c workers/notify/wrangler.toml
 npx wrangler secret put NOTIFY_TO -c workers/notify/wrangler.toml
 ```
 
-`NOTIFY_TO` is a destination address verified under Email Routing; it is a secret only to keep it out of this public repo. Then bind the Worker to the Pages project as `NOTIFY` (Settings > Bindings > Service binding) for Production and Preview. Locally, without the binding, both forms answer "not working right now".
+`NOTIFY_TO` is a destination address verified under Email Routing; it is a secret only to keep it out of this public repo. Then bind the Worker to the Pages project as `NOTIFY` (Settings > Bindings > Service binding) for Production and Preview. Locally, without the binding, these forms answer "not working right now".
 
 ### Tests
 

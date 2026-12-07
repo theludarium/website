@@ -100,6 +100,10 @@ Kit matches the whole URL, so the links must keep these exact UTM tags. The link
 
 Where the links appear: every course sequence (the 35 "Course:" sequences, plus Catan L0) has a standalone email "Want more than <Game>?" right after lesson 3, and every last lesson (Catan: "Six levels. Forty lessons. You did it.") has a short letters block above the signature. Magic and Cube draft lead with the Cube letter; everything else leads with Tabletop. `scripts/course-emails.mjs` builds both for new courses. Use the same links anywhere else a confirmed subscriber reads, such as offer series or broadcasts.
 
+## Job applications (2026-12-07)
+
+The application form on each `/careers/[slug]/` page adds applicants to Kit through the form **Careers: Job applications** (10297268), which confirms them at once, tags them `job-applicant`, and sends two emails: "we received your application" right away, and the letters invitation a day later. Full map and wording: `careers-emails.md`.
+
 ## Later
 
 - **Malaphors form: done 2026-10-22.** Form 10080181 "Malaphor submissions" (fields `last_name`, `malaphor`, `parents`, `context`; rule tags `malaphors`; success redirect `/malaphors/thanks/`, after confirmation `/malaphors/confirmed/`).
@@ -136,6 +140,7 @@ Levi gets every Ludarium email and could not tell them apart, so every sequence 
 | Welcome - General, Cube, Tabletop, Industry | `General Letter`, `Cube Letter`, ... | `GENERAL LETTER WELCOME · EMAIL X OF N` |
 | Welcome: Indianapolis waitlist | `Indy Lounge` | `INDIANAPOLIS LOUNGE WAITLIST · EMAIL 1 OF 1` |
 | Offer: Game Night Planning Kit | `Game Night Kit` | `GAME NIGHT KIT · EMAIL X OF N` |
+| Careers: Job applications | `Careers` | `THE LUDARIUM CAREERS · EMAIL X OF N` |
 
 Letter broadcasts get the prefix too (`Tabletop Letter: ...`); their header already names the letter (revenue-ops `letters/README.md`).
 
