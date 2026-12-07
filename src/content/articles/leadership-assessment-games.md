@@ -111,7 +111,7 @@ The game is the reason. The people are the point.
 
 ### What is the best board game for assessing leadership?
 
-Pandemic is the standard choice because its roles are asymmetric and its pressure escalates. Forbidden Desert is simpler, and The Crew tests communication under tight constraints.
+Pandemic is the standard choice because its roles are asymmetric and its pressure escalates. Forbidden Desert is simpler, and [The Crew](https://www.amazon.com/dp/B084GP7X3P?tag=cubecommonw0a-20) tests communication under tight constraints.
 
 ### How many people should be at each table?
 

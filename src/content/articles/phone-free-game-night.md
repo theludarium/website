@@ -59,7 +59,7 @@ The first thing people notice is that the games run faster. Turns do not stall. 
 
 The second thing is that the gaps fill with talk. Setup, shuffling, waiting for someone to count their score in [Azul](https://www.amazon.com/dp/B077MZ2MPW?tag=cubecommonw0a-20): all of those used to be scroll breaks. Now they are conversation. This is where most of the real connection at a game night happens, in the margins around the game, and phones had been quietly eating those margins.
 
-The third thing is harder to describe. The room feels different. People lean in. They watch each other's turns. They react. A good play in The Crew gets a cheer because everyone saw it. The table becomes a place where attention is shared, and shared attention is most of what friendship is made of.
+The third thing is harder to describe. The room feels different. People lean in. They watch each other's turns. They react. A good play in [The Crew](https://www.amazon.com/dp/B084GP7X3P?tag=cubecommonw0a-20) gets a cheer because everyone saw it. The table becomes a place where attention is shared, and shared attention is most of what friendship is made of.
 
 A few more things regulars report:
 

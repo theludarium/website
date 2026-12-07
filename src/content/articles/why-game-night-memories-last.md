@@ -94,7 +94,7 @@ Games create emotionally charged moments with surprise and a clear resolution, w
 
 ### Which board games create the most memorable moments?
 
-Games with negotiation, shared failure, or mind reading: Catan, Pandemic, The Crew, Codenames and Wavelength. Long campaign games like Gloomhaven and D&D produce the deepest stories of all.
+Games with negotiation, shared failure, or mind reading: Catan, Pandemic, [The Crew](https://www.amazon.com/dp/B084GP7X3P?tag=cubecommonw0a-20), Codenames and Wavelength. Long campaign games like Gloomhaven and D&D produce the deepest stories of all.
 
 ### How often should friends play board games together?
 

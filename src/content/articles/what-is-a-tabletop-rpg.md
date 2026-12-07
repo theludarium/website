@@ -82,7 +82,7 @@ Total cost for a first evening can be zero if someone at the table already owns 
 
 Three differences matter.
 
-First, there is no fixed list of moves. In Catan you can build, trade, or play a card. In an RPG you can do anything you can describe, and the GM decides how to resolve it. This freedom is the main source of first-session paralysis, and it fades fast.
+First, there is no fixed list of moves. In [Catan](https://www.amazon.com/dp/B0DYK1ZH2D?tag=cubecommonw0a-20) you can build, trade, or play a card. In an RPG you can do anything you can describe, and the GM decides how to resolve it. This freedom is the main source of first-session paralysis, and it fades fast.
 
 Second, there is a human referee. The rules are interpreted by a person at the table, not enforced by cardboard. This makes RPGs more flexible and, occasionally, more arguable. Good tables agree up front that the GM makes the call and moves on.
 

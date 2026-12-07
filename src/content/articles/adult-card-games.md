@@ -99,7 +99,7 @@ If you want the same shape, a judge or a group picking the funniest answer, a fe
 
 - **Snake Oil.** Combine two word cards into an invented product and pitch it to a customer, who picks the best pitch. The judge structure of CAH, but you write the joke.
 - **Monikers.** The same loud, quotable energy, with a deck of names instead of punchlines, and three rounds where the jokes build.
-- **Telestrations.** Write, draw, pass, guess. The funny part is what your friends drew, not what a card said.
+- **[Telestrations](https://www.amazon.com/dp/B0F699VTB2?tag=cubecommonw0a-20).** Write, draw, pass, guess. The funny part is what your friends drew, not what a card said.
 - **Wavelength.** Every round ends in an argument about one answer, which is the best part of a CAH round without the prewritten cards.
 - **Apples to Apples.** The original judge game, and the clean choice when the table includes kids or coworkers.
 
@@ -133,7 +133,7 @@ Snake Oil and Apples to Apples keep the judge structure. Monikers, Telestrations
 
 ### Are there adult card games that are not party games?
 
-Yes. The Crew, Hanabi, Love Letter, and The Mind are all quiet, clever card games for two to five players.
+Yes. [The Crew](https://www.amazon.com/dp/B084GP7X3P?tag=cubecommonw0a-20), Hanabi, Love Letter, and The Mind are all quiet, clever card games for two to five players.
 
 ### What card games work for a large group of adults?
 

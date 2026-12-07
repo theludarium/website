@@ -13,7 +13,7 @@ Every play group needs a small set of board games you can teach in five minutes 
 
 The Teacher's Shelf is not a beginner's shelf. Experienced groups use it more than new ones, because they know the first fifteen minutes of a session set the tone for the next three hours.
 
-**The quick answer:** Codenames, Just One, Sushi Go!, Love Letter, The Crew, Wavelength, Azul, and Ticket to Ride all teach in five minutes or less. Teach the goal first, then the turn, then one example turn, then start playing. One person in the group owns the shelf and brings it to every session.
+**The quick answer:** Codenames, Just One, Sushi Go!, Love Letter, [The Crew](https://www.amazon.com/dp/B084GP7X3P?tag=cubecommonw0a-20), Wavelength, Azul, and Ticket to Ride all teach in five minutes or less. Teach the goal first, then the turn, then one example turn, then start playing. One person in the group owns the shelf and brings it to every session.
 
 ## What belongs on a Teacher's Shelf?
 

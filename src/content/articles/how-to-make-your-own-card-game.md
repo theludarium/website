@@ -49,7 +49,7 @@ Nearly every card game is built on one or two well-known mechanics. Borrowing on
 | Bluffing | Claim what a card is; others may call you out | [Coup](https://www.amazon.com/dp/B00GDI4HX4?tag=cubecommonw0a-20) | Groups who love to talk |
 | Cooperative limited talk | Work together with restricted communication | [The Mind](https://www.amazon.com/dp/B07C4F3KLF?tag=cubecommonw0a-20), [Hanabi](https://www.amazon.com/dp/B01MXTGT21?tag=cubecommonw0a-20) | Quiet, focused groups |
 
-Pick one mechanic as the spine. Add your twist on top. The Crew is a good model: classic trick-taking, except everyone plays on the same team. One twist is plenty.
+Pick one mechanic as the spine. Add your twist on top. [The Crew](https://www.amazon.com/dp/B084GP7X3P?tag=cubecommonw0a-20) is a good model: classic trick-taking, except everyone plays on the same team. One twist is plenty.
 
 ## Step 3: How many cards does a card game need?
 

@@ -28,7 +28,7 @@ Streaming status is for the United States as of December 2026. Catalogs change, 
 
 ## The Hobby: Tales from the Tabletop (2024)
 
-Director Simon Ennis, a longtime board gamer, made the most complete portrait of the hobby so far. It premiered at SXSW in 2024 and opens wide, at conventions and new releases, before narrowing to a few people: Ennis's friend Dan Corbett, who competes in the World Series of Board Games, Wingspan designer Elizabeth Hargrave, Tom Vasel of The Dice Tower, and Irving Finkel of the British Museum. It runs about an hour and a half and is rated TV-14.
+Director Simon Ennis, a longtime board gamer, made the most complete portrait of the hobby so far. It premiered at SXSW in 2024 and opens wide, at conventions and new releases, before narrowing to a few people: Ennis's friend Dan Corbett, who competes in the World Series of Board Games, [Wingspan](https://www.amazon.com/dp/B07YQ641NQ?tag=cubecommonw0a-20) designer Elizabeth Hargrave, Tom Vasel of The Dice Tower, and Irving Finkel of the British Museum. It runs about an hour and a half and is rated TV-14.
 
 Critics liked it, with 85 percent positive reviews on Rotten Tomatoes, and several said the small personal stories land harder than the tournament thread. It is the one to show a friend who wonders why you care so much about cardboard. We wrote a [full guide to The Hobby](/articles/the-hobby-tales-from-the-tabletop/).
 
@@ -44,7 +44,7 @@ Reviews were friendly but mixed, and Variety thought it sometimes plays like a p
 
 ## Going Cardboard (2012)
 
-Lorien Green raised about five thousand dollars on Kickstarter to make this film about how German-style board games, the kind with farms and trains and nobody eliminated, found an audience in the United States. Much of it was shot at the 2009 Spiel fair in Essen, Germany, and it features a remarkable list of designers: Klaus Teuber of Catan, Reiner Knizia, Alan R. Moon of Ticket to Ride, Donald X. Vaccarino of Dominion, and Matt Leacock of Pandemic.
+Lorien Green raised about five thousand dollars on Kickstarter to make this film about how German-style board games, the kind with farms and trains and nobody eliminated, found an audience in the United States. Much of it was shot at the 2009 Spiel fair in Essen, Germany, and it features a remarkable list of designers: Klaus Teuber of [Catan](https://www.amazon.com/dp/B0DYK1ZH2D?tag=cubecommonw0a-20), Reiner Knizia, Alan R. Moon of [Ticket to Ride](https://www.amazon.com/dp/0975277324?tag=cubecommonw0a-20), Donald X. Vaccarino of Dominion, and Matt Leacock of [Pandemic](https://www.amazon.com/dp/B00A2HD40E?tag=cubecommonw0a-20).
 
 It sat in post-production for years, so it stops in 2009 and some reviewers found it dated. Watch it as a time capsule of the moment the hobby was about to grow.
 
@@ -60,7 +60,7 @@ It premiered at Gen Con in Indianapolis in August 2025, where the festival jury 
 
 ## Gamemaster (2020)
 
-Charles Mruz spent about two years following four first-time designers trying to make and publish a game, including Nashra Balagamwala and her game about arranged marriage. Between their stories are interviews with the people they hope to join: Klaus Teuber, Reiner Knizia, Bruno Cathala, Matt Leacock, and Elan Lee of Exploding Kittens. It also explains the money side, from Kickstarter to manufacturing.
+Charles Mruz spent about two years following four first-time designers trying to make and publish a game, including Nashra Balagamwala and her game about arranged marriage. Between their stories are interviews with the people they hope to join: Klaus Teuber, Reiner Knizia, Bruno Cathala, Matt Leacock, and Elan Lee of [Exploding Kittens](https://www.amazon.com/dp/B010TQY7A8?tag=cubecommonw0a-20). It also explains the money side, from Kickstarter to manufacturing.
 
 Reviews were warm but noted it wanders. If you have ever thought about [making your own board game](/articles/how-to-make-your-own-board-game/), it is the most useful film on this list.
 
@@ -68,7 +68,7 @@ Reviews were warm but noted it wanders. If you have ever thought about [making y
 
 ## The Game Designers (2019)
 
-Eric Rayl wrote, shot, and edited this look at five designers, including Antoine Bauza of 7 Wonders and Matt Leacock, who looks back at designs from his youth. BoardGameGeek helped fund it. Board Game Quest found it a loose set of interviews, best for people who want to design games themselves.
+Eric Rayl wrote, shot, and edited this look at five designers, including Antoine Bauza of [7 Wonders](https://www.amazon.com/dp/B08F65MX4L?tag=cubecommonw0a-20) and Matt Leacock, who looks back at designs from his youth. BoardGameGeek helped fund it. Board Game Quest found it a loose set of interviews, best for people who want to design games themselves.
 
 **Watch it:** [rent or buy on Prime Video](https://www.amazon.com/gp/video/detail/B0813QGJ2D?tag=cubecommonw0a-20).
 

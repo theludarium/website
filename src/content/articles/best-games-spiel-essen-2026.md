@@ -118,7 +118,7 @@ The Fairplay family winner is a 15-minute cooperative racing game designed by An
 
 Cascadia: Alpine Lakes is a standalone follow-up to the 2022 Spiel des Jahres winner from Randy Flynn and Flatout Games. Habitat tiles are now double hexes that can stack to add elevation, and scoring looks at how well wildlife and lakes are surrounded and raised. Flatout pitches it for the whole family, and like the original it plays well at two.
 
-**Who it's for:** families, couples, and anyone who already loves Cascadia. **US timing:** it launched on Kickstarter first; check Flatout Games for retail timing. New to the original? Start with [how to play Cascadia](/academy/cascadia/how-to-play-cascadia/).
+**Who it's for:** families, couples, and anyone who already loves [Cascadia](https://www.amazon.com/dp/B093H8RGXX?tag=cubecommonw0a-20). **US timing:** it launched on Kickstarter first; check Flatout Games for retail timing. New to the original? Start with [how to play Cascadia](/academy/cascadia/how-to-play-cascadia/).
 
 ## Which SPIEL 2026 game is right for your table?
 

@@ -51,7 +51,7 @@ Players use the word loosely, and that is fine. But there is a rough hierarchy, 
 | Miniature | A sculpted plastic figure with detail | Gloomhaven, Zombicide |
 | Token | Any small flat marker | Coins, resource chips |
 
-Strictly, a Catan settlement is not a meeple and neither is a Ticket to Ride train. They are wooden pieces, but they are not people. Most players will not correct you. A few will, and now you know why.
+Strictly, a [Catan](https://www.amazon.com/dp/B0DYK1ZH2D?tag=cubecommonw0a-20) settlement is not a meeple and neither is a [Ticket to Ride](https://www.amazon.com/dp/0975277324?tag=cubecommonw0a-20) train. They are wooden pieces, but they are not people. Most players will not correct you. A few will, and now you know why.
 
 The "animeeple" coinage shows how productive the word became. There are also "beeples" (bee meeples), "sheeple," and other puns that only make sense once the base word is universal.
 

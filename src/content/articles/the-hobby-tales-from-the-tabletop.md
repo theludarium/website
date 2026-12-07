@@ -10,7 +10,7 @@ draft: false
 ---
 The Hobby: Tales from the Tabletop is a feature documentary about modern board games and the people who can't stop playing them. Director Simon Ennis, a board gamer himself, spends most of its ninety-odd minutes on a few people: a friend chasing a tournament title, a designer, a reviewer, a scholar, and a newcomer trying to get a game published. It is the best film yet about why this hobby matters to the people in it.
 
-**The quick answer:** The Hobby is a 2024 documentary by Simon Ennis, released in the United States in 2025 and included with Prime Video. It features Wingspan designer Elizabeth Hargrave, Tom Vasel of The Dice Tower, and the British Museum's Irving Finkel. It holds 85 percent positive reviews on Rotten Tomatoes. Watch it, then play a game.
+**The quick answer:** The Hobby is a 2024 documentary by Simon Ennis, released in the United States in 2025 and included with Prime Video. It features [Wingspan](https://www.amazon.com/dp/B07YQ641NQ?tag=cubecommonw0a-20) designer Elizabeth Hargrave, Tom Vasel of The Dice Tower, and the British Museum's Irving Finkel. It holds 85 percent positive reviews on Rotten Tomatoes. Watch it, then play a game.
 
 [Watch The Hobby: Tales from the Tabletop on Prime Video](https://www.amazon.com/gp/video/detail/B0FGF5TXBX?tag=cubecommonw0a-20)
 

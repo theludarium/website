@@ -6,7 +6,7 @@ category: Game Night
 tags: ["cooperative games for kids", "co-op board games for siblings", "sibling rivalry games", "team games for kids", "cooperative board games ages 6 and up", "games that reduce fighting", "Family and intergenerational play"]
 draft: false
 ---
-Cooperative games for kids work on fighting siblings because they change the question from "who won?" to "did we win?" In Outfoxed!, Forbidden Island, [My First Castle Panic](https://www.amazon.com/dp/B07KMLHPMK?tag=cubecommonw0a-20), and The Crew, every player is on the same side against the game. A brother who would normally gloat over a sister's loss is instead cheering her draw, because her card is his card too.
+Cooperative games for kids work on fighting siblings because they change the question from "who won?" to "did we win?" In Outfoxed!, Forbidden Island, [My First Castle Panic](https://www.amazon.com/dp/B07KMLHPMK?tag=cubecommonw0a-20), and [The Crew](https://www.amazon.com/dp/B084GP7X3P?tag=cubecommonw0a-20), every player is on the same side against the game. A brother who would normally gloat over a sister's loss is instead cheering her draw, because her card is his card too.
 
 That does not end sibling rivalry. Nothing ends sibling rivalry. But it gives two kids who mostly compete a regular, structured reason to collaborate, and the habit shows up outside the game sooner than you would expect.
 

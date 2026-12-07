@@ -125,7 +125,7 @@ Match the game to the complaint, not the person.
 
 - "Too long." Start with Sushi Go!, Skull, or Codenames. All under 20 minutes.
 - "Too complicated." Just One or Wavelength. The rules fit on one card.
-- "I'm bad at games." Cooperative picks: The Crew, Just One. Nobody loses alone.
+- "I'm bad at games." Cooperative picks: [The Crew](https://www.amazon.com/dp/B084GP7X3P?tag=cubecommonw0a-20), Just One. Nobody loses alone.
 - "I don't like competing with friends." Cascadia or Azul. Low interaction, high satisfaction.
 - "I like thinking." Decrypto, Splendor, or Patchwork.
 

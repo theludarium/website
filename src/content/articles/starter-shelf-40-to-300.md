@@ -47,7 +47,7 @@ Sooner or later eight people are in your living room, half of whom do not think 
 
 ### Co-op
 
-A cooperative game puts everyone on the same side against the board. It changes the social temperature of the table: no one loses to a friend, quiet players get pulled in, and a mixed group of competitive and gentle people can all have a good night. Pandemic is the standard; The Crew is a shorter, card-based option. Every shelf needs one.
+A cooperative game puts everyone on the same side against the board. It changes the social temperature of the table: no one loses to a friend, quiet players get pulled in, and a mixed group of competitive and gentle people can all have a good night. Pandemic is the standard; [The Crew](https://www.amazon.com/dp/B084GP7X3P?tag=cubecommonw0a-20) is a shorter, card-based option. Every shelf needs one.
 
 ### Stretch
 

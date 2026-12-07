@@ -93,7 +93,7 @@ Rommé uses two decks with jokers, 110 cards in all. Each player gets 13 cards a
 
 ### More of the family
 
-Canasta, played with two decks and in partnerships, and Rummikub, played with numbered tiles instead of cards, belong to the same family and share the draw, meld, and discard idea.
+Canasta, played with two decks and in partnerships, and [Rummikub](https://www.amazon.com/dp/B00000IZJB?tag=cubecommonw0a-20), played with numbered tiles instead of cards, belong to the same family and share the draw, meld, and discard idea.
 
 ## Tips for your first game of rummy
 

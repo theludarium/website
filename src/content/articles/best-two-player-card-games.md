@@ -151,7 +151,7 @@ It is mostly cards, but it uses a board for military and science, so it sits clo
 
 ### Are there cooperative two-player card games?
 
-Yes. The Fox in the Forest Duet and The Crew both work for two on the same team, and [The Crew](/articles/the-crew-card-game/) has a two-player mode in the rulebook. Our [two-player cooperative games](/articles/two-player-cooperative-board-games/) list has a dozen more.
+Yes. The Fox in the Forest Duet and [The Crew](https://www.amazon.com/dp/B084GP7X3P?tag=cubecommonw0a-20) both work for two on the same team, and [The Crew](/articles/the-crew-card-game/) has a two-player mode in the rulebook. Our [two-player cooperative games](/articles/two-player-cooperative-board-games/) list has a dozen more.
 
 ### What is the quickest two-player card game here?
 

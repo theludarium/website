@@ -136,7 +136,7 @@ Yes. A short game lowers the cost of a bad first impression, and most of the gam
 
 ### What is a filler game?
 
-A filler is a short game played between or around longer ones. The term comes from the hobby, but the best fillers, like Azul and The Crew, are full games in their own right.
+A filler is a short game played between or around longer ones. The term comes from the hobby, but the best fillers, like Azul and [The Crew](https://www.amazon.com/dp/B084GP7X3P?tag=cubecommonw0a-20), are full games in their own right.
 
 ## More game ideas, quick to read
 

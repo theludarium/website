@@ -22,7 +22,7 @@ A table where people can see, sit, and hear is one where attention goes to the g
 
 Directly, evenly, and from above. That is the whole principle. Everything else is detail.
 
-**Direct.** The light should fall on the table surface, not bounce off a wall. A living room lit by a floor lamp in the corner is pleasant for conversation and terrible for reading a Wingspan card. If the table is not under a ceiling fixture, bring a lamp to it.
+**Direct.** The light should fall on the table surface, not bounce off a wall. A living room lit by a floor lamp in the corner is pleasant for conversation and terrible for reading a [Wingspan](https://www.amazon.com/dp/B07YQ641NQ?tag=cubecommonw0a-20) card. If the table is not under a ceiling fixture, bring a lamp to it.
 
 **Even.** One bright source casts shadows from hands and heads. Two or three softer sources from different angles cancel the shadows. A pendant over the center plus an adjustable lamp or two at the edges is the home version of what a lounge does with track lighting.
 

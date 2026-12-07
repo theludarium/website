@@ -64,7 +64,7 @@ Year two is where the two habits really separate, because the Maples' duplicates
 
 Some Maples slow down. A few buy games they saw online and never bring to the group. Two of them buy Wingspan expansions for their own copies, so the group now owns two expanded Wingspans, one of which never leaves its owner's house. Rough tally for year two:
 
-- Seven new distinct titles across the group (illustration: Dominion, [Root](https://www.amazon.com/dp/B07F454YF3?tag=cubecommonw0a-20), The Crew, Just One, Patchwork, Splendor expansion, a Wingspan expansion).
+- Seven new distinct titles across the group (illustration: Dominion, [Root](https://www.amazon.com/dp/B07F454YF3?tag=cubecommonw0a-20), [The Crew](https://www.amazon.com/dp/B084GP7X3P?tag=cubecommonw0a-20), Just One, Patchwork, Splendor expansion, a Wingspan expansion).
 - Six more duplicate base games, because three people bought [Dominion](https://www.amazon.com/dp/B01LYLIS2U?tag=cubecommonw0a-20) after one good night and two bought Root.
 - Seven purchases that were duplicates of expansions or games bought solo and never played at the group table.
 

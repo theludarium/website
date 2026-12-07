@@ -72,7 +72,7 @@ A few practical rules for the conversation:
 
 ## What about games that do not fit a lane?
 
-Some games straddle lanes. Is The Crew a co-op or a filler? Is [Azul](https://www.amazon.com/dp/B077MZ2MPW?tag=cubecommonw0a-20) a strategy game or a gateway? Do not overthink it. Put it in whichever lane's owner wants it most, and move on. The lanes are there to spread purchases out, not to classify the universe.
+Some games straddle lanes. Is [The Crew](https://www.amazon.com/dp/B084GP7X3P?tag=cubecommonw0a-20) a co-op or a filler? Is [Azul](https://www.amazon.com/dp/B077MZ2MPW?tag=cubecommonw0a-20) a strategy game or a gateway? Do not overthink it. Put it in whichever lane's owner wants it most, and move on. The lanes are there to spread purchases out, not to classify the universe.
 
 Expansions follow the base game. If the strategy owner has Wingspan and the group wants an expansion, the expansion goes to the strategy owner, ideally as a gift from the rest of the group. That is the whole idea behind [Gifting as Library Strategy](/articles/gifting-as-library-strategy/).
 

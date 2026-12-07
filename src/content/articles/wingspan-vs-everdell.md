@@ -7,7 +7,7 @@ games: [wingspan, everdell]
 tags: ["Wingspan vs Everdell", "best engine building board game", "Everdell or Wingspan", "Wingspan vs Everdell for couples", "medium weight board games", "beautiful board games for adults", "Comparisons"]
 draft: false
 ---
-[Wingspan](https://www.amazon.com/dp/B07YQ641NQ?tag=cubecommonw0a-20) vs [Everdell](https://www.amazon.com/dp/B09ZWQTTNR?tag=cubecommonw0a-20) is a comparison between two of the most popular medium-weight games of the last decade, and two of the best-looking. Both are engine builders: you spend the game assembling cards that make each later turn more productive than the last. Both have gorgeous art, a nature theme, and a reputation as the game that moved people from Catan into the deeper end of the hobby.
+[Wingspan](https://www.amazon.com/dp/B07YQ641NQ?tag=cubecommonw0a-20) vs [Everdell](https://www.amazon.com/dp/B09ZWQTTNR?tag=cubecommonw0a-20) is a comparison between two of the most popular medium-weight games of the last decade, and two of the best-looking. Both are engine builders: you spend the game assembling cards that make each later turn more productive than the last. Both have gorgeous art, a nature theme, and a reputation as the game that moved people from [Catan](https://www.amazon.com/dp/B0DYK1ZH2D?tag=cubecommonw0a-20) into the deeper end of the hobby.
 
 They play differently. Wingspan is a card-tableau game with a dice tower and a gentle rhythm. Everdell is a worker-placement game with a cardboard tree and a sharper edge. Here is what that means at the table.
 

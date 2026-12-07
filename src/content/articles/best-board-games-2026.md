@@ -56,7 +56,7 @@ To make the standard concrete, here are games from the last few years that passe
 | [Heat: Pedal to the Metal](https://www.amazon.com/dp/B0BGXPZG4B?tag=cubecommonw0a-20) | 1 to 6 | 45 to 60 min | Racing with hand management, loud and close |
 | [Ark Nova](https://www.amazon.com/dp/B09L6FCP9S?tag=cubecommonw0a-20) | 1 to 4 | 90 to 150 min | A heavy game that still earns the second play |
 
-Cascadia is the model for a light game: two actions, a changing scoring puzzle, and it won the Spiel des Jahres for exactly that. The Crew proved a trick-taking game could be cooperative, and won the 2020 Kennerspiel des Jahres doing it. Sky Team showed that a two-player cooperative game could create more tension in fifteen minutes than most games manage in two hours.
+Cascadia is the model for a light game: two actions, a changing scoring puzzle, and it won the Spiel des Jahres for exactly that. [The Crew](https://www.amazon.com/dp/B084GP7X3P?tag=cubecommonw0a-20) proved a trick-taking game could be cooperative, and won the 2020 Kennerspiel des Jahres doing it. Sky Team showed that a two-player cooperative game could create more tension in fifteen minutes than most games manage in two hours.
 
 Wavelength is the party game that converted the people who hated party games. Heat made a racing game that is both a real strategy game and a shouting match. Ark Nova is the exception on the list, a heavy game, included because it proved that a 2-hour game can still pass the "did anyone ask for it again" test.
 
@@ -102,7 +102,7 @@ A 2026 game does not need to beat these. It needs to belong next to them.
 
 ### Duel of Meloch
 
-[Duel of Meloch](https://www.amazon.com/dp/B0H7TF38VP?tag=cubecommonw0a-20) is Jamey Stegmaier's standalone two-player game in the Scythe world, released in August: five-minute setup, a small map, a race to four stars. The heaviest game here, and short enough that a tense game is easy to run back. For couples who have worn out Sky Team.
+[Duel of Meloch](https://www.amazon.com/dp/B0H7TF38VP?tag=cubecommonw0a-20) is Jamey Stegmaier's standalone two-player game in the [Scythe](https://www.amazon.com/dp/B01IPUGYK6?tag=cubecommonw0a-20) world, released in August: five-minute setup, a small map, a race to four stars. The heaviest game here, and short enough that a tense game is easy to run back. For couples who have worn out Sky Team.
 
 ## Which 2026 board game is best for your table?
 

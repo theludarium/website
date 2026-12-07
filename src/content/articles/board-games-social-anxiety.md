@@ -10,7 +10,7 @@ People who look for board games for social anxiety are usually looking for somet
 
 A note before anything else. Social anxiety is a real condition, and this is not a treatment article. Games are not therapy. If social situations cause you distress that gets in the way of your life, a therapist or doctor can help, and the approaches they use are well studied. What follows is about why many people, anxious or not, find a game table easier than a party, and how to use that.
 
-**The quick answer:** a game table gives you a set topic, turn order, somewhere to look, and a clear ending, which many people find easier than a party. Start with quiet games like Azul, The Crew, Hanabi, or Ticket to Ride, and skip social deduction and performance games at first. Games are not therapy.
+**The quick answer:** a game table gives you a set topic, turn order, somewhere to look, and a clear ending, which many people find easier than a party. Start with quiet games like Azul, [The Crew](https://www.amazon.com/dp/B084GP7X3P?tag=cubecommonw0a-20), Hanabi, or Ticket to Ride, and skip social deduction and performance games at first. Games are not therapy.
 
 ## Why is a game table easier than a party?
 
@@ -65,7 +65,7 @@ Some games are built around exactly the things social anxiety makes hard. They a
 
 - **Social deduction games** (Werewolf, The Resistance, Avalon, Secret Hitler). These require lying to a table of people and being accused in return. Later, maybe. Not first.
 - **Performance games** (charades, Cranium, most drawing or acting games). Being watched while doing something badly is the specific thing to avoid.
-- **Spotlight word games** (Codenames as the clue-giver, Wavelength as the psychic). These are fine as a team member, and uncomfortable in the lead role. If you play them, ask to be a guesser.
+- **Spotlight word games** (Codenames as the clue-giver, [Wavelength](https://www.amazon.com/dp/B07T446163?tag=cubecommonw0a-20) as the psychic). These are fine as a team member, and uncomfortable in the lead role. If you play them, ask to be a guesser.
 - **Elimination games.** Being knocked out early and sitting apart from the table is isolating.
 - **Negotiation-heavy games** (Catan's trading phase, Diplomacy). Unstructured talk under pressure.
 

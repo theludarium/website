@@ -10,7 +10,7 @@ draft: false
 ---
 Most parents of teenagers want the same thing: a way to be in the same room, doing something together, where the conversation can happen without being forced. Board games for teenagers and parents work because they supply exactly that. The game gives you both a reason to sit down, a place to look, and something to talk about that is not grades or curfew. This article covers which games work, how to propose them without getting an eye roll, and what to expect once you are at the table.
 
-**The quick answer:** The best board games for teens and parents have real decisions, fit in under an hour, and let the teen win. Codenames, The Crew, Wavelength, Skull, Catan, and Coup are good places to start. Side-by-side play also makes conversation easier than a direct question at dinner.
+**The quick answer:** The best board games for teens and parents have real decisions, fit in under an hour, and let the teen win. Codenames, [The Crew](https://www.amazon.com/dp/B084GP7X3P?tag=cubecommonw0a-20), Wavelength, Skull, Catan, and Coup are good places to start. Side-by-side play also makes conversation easier than a direct question at dinner.
 
 ## Why is it so hard to talk to a teenager?
 

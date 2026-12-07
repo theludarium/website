@@ -44,7 +44,7 @@ There are four main ways to play board games together at a distance. Most groups
 Not every game works remotely. The ones that do tend to share a profile: limited hidden information, short turns, and interaction that happens through talking rather than through a crowded shared board.
 
 **Best on Board Game Arena:**
-- **The Crew**: cooperative, short missions, excellent implementation.
+- **[The Crew](https://www.amazon.com/dp/B084GP7X3P?tag=cubecommonw0a-20)**: cooperative, short missions, excellent implementation.
 - **7 Wonders**: simultaneous turns, so no waiting.
 - **Azul**: visual, quick, perfectly suited to the screen.
 - **Carcassonne**: the digital version removes the only annoying part (counting farms).
@@ -69,7 +69,7 @@ A group spread across the country has a scheduling problem, not a game problem. 
 
 1. **Pick the night and never move it.** Second Tuesday, 8 p.m. Eastern. If one person cannot make it, play without them. A group that reschedules every session will eventually schedule itself out of existence.
 2. **Use turn-based games for the gaps.** A slow BGA game running all month keeps the group in light contact between live sessions.
-3. **Keep the group chat alive with the game, not with small talk.** "Your turn" messages are low-effort and keep the thread warm. Photos of a new game, a bad roll, a child who just beat you at Sushi Go.
+3. **Keep the group chat alive with the game, not with small talk.** "Your turn" messages are low-effort and keep the thread warm. Photos of a new game, a bad roll, a child who just beat you at [Sushi Go](https://www.amazon.com/dp/B00J57VU44?tag=cubecommonw0a-20).
 4. **Rotate who hosts the call.** The host picks the game, sends the link, and starts on time. Shared ownership prevents the group from depending on one person's energy.
 5. **Shorten, do not cancel.** A 45-minute session with three of five people is a session. A cancelled one is a precedent.
 

@@ -10,7 +10,7 @@ draft: false
 ---
 The best team building games for work are board games, and they share one trait: nobody at the table remembers that they are supposed to be bonding. They are too busy trying to guess a clue, pass a hand of cards without talking, or keep a city from falling. The teamwork happens anyway. That is the whole trick.
 
-**The quick answer:** Cooperative and clue-giving board games work best for team building. Codenames, Wavelength, Just One, and Sky Team get a quiet team talking, while Pandemic and The Crew build cooperation. Pick games that teach in under five minutes and never knock anyone out.
+**The quick answer:** Cooperative and clue-giving board games work best for team building. Codenames, Wavelength, Just One, and Sky Team get a quiet team talking, while Pandemic and [The Crew](https://www.amazon.com/dp/B084GP7X3P?tag=cubecommonw0a-20) build cooperation. Pick games that teach in under five minutes and never knock anyone out.
 
 This list is for HR leads and managers who need an activity for a staff meeting, an offsite, or a Thursday afternoon that has gone quiet. Every game here plays in under an hour, teaches in under five minutes, and has been tested on rooms full of people who said they "don't really do games."
 

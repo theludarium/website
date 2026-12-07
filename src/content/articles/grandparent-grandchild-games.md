@@ -73,7 +73,7 @@ There is also something the studies do not measure. A grandparent at a game tabl
 
 They usually are. A quiet grandmother and a loud nine-year-old, or a competitive grandfather and a child who hates losing. The game handles most of it.
 
-Cooperative games such as [Forbidden Island](https://www.amazon.com/dp/B003D7F4YY?tag=cubecommonw0a-20) or The Crew put both players on the same side, which helps with a child who cannot yet lose gracefully. Games with hidden information, like Codenames or euchre, give the quiet player a role that does not require talking much. Dexterity games and tile games suit a grandparent whose hands or eyes are changing, because there is little to read.
+Cooperative games such as [Forbidden Island](https://www.amazon.com/dp/B003D7F4YY?tag=cubecommonw0a-20) or [The Crew](https://www.amazon.com/dp/B084GP7X3P?tag=cubecommonw0a-20) put both players on the same side, which helps with a child who cannot yet lose gracefully. Games with hidden information, like Codenames or euchre, give the quiet player a role that does not require talking much. Dexterity games and tile games suit a grandparent whose hands or eyes are changing, because there is little to read.
 
 And if the first game does not take, try a second. The point was never the game.
 

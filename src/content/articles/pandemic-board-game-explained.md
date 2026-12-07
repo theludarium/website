@@ -77,7 +77,7 @@ It does, with two caveats.
 
 First, the theme has a different weight after 2020 than it did before. Some groups find it too close to home; others find it cathartic. Know your table. Forbidden Island plays almost identically with a treasure-hunt theme if the disease angle is a problem.
 
-Second, there are now co-ops that do specific things better. [Spirit Island](https://www.amazon.com/dp/B01MUHP51S?tag=cubecommonw0a-20) is deeper. The Crew is a better teaching game. [Sky Team](https://www.amazon.com/dp/B0CHD8RCSJ?tag=cubecommonw0a-20) is a better two-player experience. But Pandemic is still the best general-purpose co-op for four adults who have forty-five minutes and want a fair fight.
+Second, there are now co-ops that do specific things better. [Spirit Island](https://www.amazon.com/dp/B01MUHP51S?tag=cubecommonw0a-20) is deeper. [The Crew](https://www.amazon.com/dp/B084GP7X3P?tag=cubecommonw0a-20) is a better teaching game. [Sky Team](https://www.amazon.com/dp/B0CHD8RCSJ?tag=cubecommonw0a-20) is a better two-player experience. But Pandemic is still the best general-purpose co-op for four adults who have forty-five minutes and want a fair fight.
 
 That is why it belongs on the shelf of any game lounge, including ours. It is the game you hand to a table that has never played together, because by the end they will have.
 

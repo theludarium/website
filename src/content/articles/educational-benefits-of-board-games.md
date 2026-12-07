@@ -66,7 +66,7 @@ The key is volume and low stakes. Short games, played often, with a parent who l
 
 How to explain your reasoning to someone who disagrees with it, and how to be overruled without sulking. In Pandemic or [Forbidden Island](https://www.amazon.com/dp/B003D7F4YY?tag=cubecommonw0a-20), four people have to agree on a plan, and the plan is usually wrong in some way. Kids learn to say "I think we should go here because..." and to listen when someone else says "but then we lose the bridge."
 
-Hanabi and The Crew add a twist: limited communication. In Hanabi you hold your cards facing out and can only give narrow clues. In The Crew you can signal one card per mission. Both force a child to think about what information their teammate most needs, which is a sophisticated skill. Most meetings would go better if the adults in them had played The Crew.
+Hanabi and [The Crew](https://www.amazon.com/dp/B084GP7X3P?tag=cubecommonw0a-20) add a twist: limited communication. In Hanabi you hold your cards facing out and can only give narrow clues. In The Crew you can signal one card per mission. Both force a child to think about what information their teammate most needs, which is a sophisticated skill. Most meetings would go better if the adults in them had played The Crew.
 
 ## What about the obvious stuff: math, reading, memory?
 

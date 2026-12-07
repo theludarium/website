@@ -115,7 +115,7 @@ If both teams reach 11, nobody looks at their cards. Each player plays by turnin
 
 - **Truco Mineiro**, from Minas Gerais, uses **fixed manilhas** instead of a vira: the 4 of clubs (*zap*), 7 of hearts, ace of spades, and 7 of diamonds. A truco in Mineiro is a bet on the current trick, not the whole hand, and it allows playing cards face down in later tricks.
 - **Truco Gaúcho**, played in Rio Grande do Sul, uses Spanish-suited cards and is close to the Argentine game.
-- **Argentine and Uruguayan truco** use a 40-card Spanish deck and add bets of their own, such as the **envido**, a side bet on your best two cards of one suit, and in some games the **flor**, for three cards of one suit. Uruguay also turns up a card called the **muestra**, which makes certain cards of its suit extra strong. These are different enough to learn on their own.
+- **Argentine and Uruguayan truco** use a [40-card Spanish deck](https://www.amazon.com/dp/B01MG2OXTP?tag=cubecommonw0a-20) and add bets of their own, such as the **envido**, a side bet on your best two cards of one suit, and in some games the **flor**, for three cards of one suit. Uruguay also turns up a card called the **muestra**, which makes certain cards of its suit extra strong. These are different enough to learn on their own.
 - **Two points per tento:** some groups double every number, so a hand is 2, a truco 4, and so on to 12. The hand of 11 becomes a hand of 10.
 
 ## Tips for your first game of truco

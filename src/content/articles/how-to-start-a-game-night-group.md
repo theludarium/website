@@ -57,7 +57,7 @@ A small shelf covers most nights. Something like this:
 
 Notice what is missing. No four-hour games. Nothing with a forty-minute rules teach. Those have a place, but not on the recurring night. Save the big boxes for a scheduled Saturday once the group has proven it exists.
 
-Repetition is a feature. A group that has played The Crew twenty times is playing a different and richer game than a group playing it for the first time. The inside jokes, the known tendencies, the running tallies all come from playing the same games again. Novelty is overrated. Depth comes from the fourth play, not the fourth game.
+Repetition is a feature. A group that has played [The Crew](https://www.amazon.com/dp/B084GP7X3P?tag=cubecommonw0a-20) twenty times is playing a different and richer game than a group playing it for the first time. The inside jokes, the known tendencies, the running tallies all come from playing the same games again. Novelty is overrated. Depth comes from the fourth play, not the fourth game.
 
 ## How do you grow a game group without breaking it?
 

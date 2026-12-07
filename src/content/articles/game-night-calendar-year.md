@@ -43,7 +43,7 @@ The year starts with the door open. Every regular brings one person who has neve
 
 ### February: Co-op Night
 
-The shortest month, the coldest weather, and the fewest reasons to leave the house. Everyone on one side: [Pandemic](https://www.amazon.com/dp/B00A2HD40E?tag=cubecommonw0a-20), The Crew, [Forbidden Island](https://www.amazon.com/dp/B003D7F4YY?tag=cubecommonw0a-20) for the newer players. Run it the week after Valentine's Day with the rule that at least one table has to lose. The groups who were a little tense in January are not by the end of this one.
+The shortest month, the coldest weather, and the fewest reasons to leave the house. Everyone on one side: [Pandemic](https://www.amazon.com/dp/B00A2HD40E?tag=cubecommonw0a-20), [The Crew](https://www.amazon.com/dp/B084GP7X3P?tag=cubecommonw0a-20), [Forbidden Island](https://www.amazon.com/dp/B003D7F4YY?tag=cubecommonw0a-20) for the newer players. Run it the week after Valentine's Day with the rule that at least one table has to lose. The groups who were a little tense in January are not by the end of this one.
 
 ### March: Bracket Night
 

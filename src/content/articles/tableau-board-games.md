@@ -60,7 +60,7 @@ Other well-known tableau builders:
 
 - **Wingspan**, where the tableau is three rows of birds, one per habitat, and each row's powers trigger together.
 - **[7 Wonders](https://www.amazon.com/dp/B08F65MX4L?tag=cubecommonw0a-20)**, where every drafted card goes into a tableau grouped by color, and scoring reads straight off it.
-- **Everdell**, where the tableau is your city, limited to fifteen cards, which makes every placement a choice about what not to build.
+- **[Everdell](https://www.amazon.com/dp/B09ZWQTTNR?tag=cubecommonw0a-20)**, where the tableau is your city, limited to fifteen cards, which makes every placement a choice about what not to build.
 - **Terraforming Mars**, where the tableau holds your played project cards and their ongoing effects.
 - **[San Juan](https://www.amazon.com/dp/B01LW1TQ80?tag=cubecommonw0a-20)**, the card-only cousin of [Puerto Rico](https://www.amazon.com/dp/B00008URUT?tag=cubecommonw0a-20), where buildings go into a tableau and cards double as currency.
 - **[Imperial Settlers](https://www.amazon.com/dp/B00M9HUOK8?tag=cubecommonw0a-20)** and **[Res Arcana](https://www.amazon.com/dp/B07PFRTSB2?tag=cubecommonw0a-20)**, both tighter tableau games with strong card interaction.

@@ -85,7 +85,7 @@ Leads to: [Queendomino](https://www.amazon.com/dp/B076N3VQJG?tag=cubecommonw0a-2
 
 Four diseases spread across a world map, and your team has to cure them before the outbreaks cascade. Pandemic is the gateway to cooperative play. Winning together, or losing together on the last turn, changes how a group feels about each other. We wrote a full piece on [why Pandemic still works](/articles/pandemic-board-game-explained/).
 
-Leads to: [Forbidden Island](https://www.amazon.com/dp/B003D7F4YY?tag=cubecommonw0a-20), The Crew, [Spirit Island](https://www.amazon.com/dp/B01MUHP51S?tag=cubecommonw0a-20), and the legacy format.
+Leads to: [Forbidden Island](https://www.amazon.com/dp/B003D7F4YY?tag=cubecommonw0a-20), [The Crew](https://www.amazon.com/dp/B084GP7X3P?tag=cubecommonw0a-20), [Spirit Island](https://www.amazon.com/dp/B01MUHP51S?tag=cubecommonw0a-20), and the legacy format.
 
 ### King of Tokyo
 

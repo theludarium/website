@@ -108,7 +108,7 @@ Pick a weekly lunch slot, buy five to eight short games, send a recurring option
 
 ### What are the best board games for a lunch-hour game club?
 
-Codenames, Just One, Sushi Go!, Azul, and The Crew. All teach in minutes and play in under forty.
+Codenames, Just One, Sushi Go!, Azul, and [The Crew](https://www.amazon.com/dp/B084GP7X3P?tag=cubecommonw0a-20). All teach in minutes and play in under forty.
 
 ### How much does it cost to start a workplace game club?
 

@@ -44,11 +44,11 @@ If you want more options, [solo board games](/articles/best-solo-board-games/) g
 
 Sometimes the hour off is better spent changing the shape of the time together than escaping it. A game can turn an afternoon of managing into an afternoon of company.
 
-**If they are cognitively well but physically limited.** Card games with large-print decks and card holders, Rummikub with the large-number edition, dominoes, [Yahtzee](https://www.amazon.com/dp/B00TLEMRKM?tag=cubecommonw0a-20) with a dice cup, [Qwirkle](https://www.amazon.com/dp/1933054395?tag=cubecommonw0a-20). Good light on the table matters more than the game.
+**If they are cognitively well but physically limited.** Card games with large-print decks and card holders, [Rummikub](https://www.amazon.com/dp/B00000IZJB?tag=cubecommonw0a-20) with the large-number edition, dominoes, [Yahtzee](https://www.amazon.com/dp/B00TLEMRKM?tag=cubecommonw0a-20) with a dice cup, [Qwirkle](https://www.amazon.com/dp/1933054395?tag=cubecommonw0a-20). Good light on the table matters more than the game.
 
 **If they have memory loss.** Play for the moment, not the score. Dominoes, matching games, sorting a deck by suit, large picture cards, balloon volleyball. Familiar old games often survive long after new rules cannot be learned; a lifelong euchre player may still play a passable hand with a little prompting. Expect the rules to drift and let them. If the game produces frustration, stop and do something else. The goal is a pleasant half hour, and a pleasant half hour is a success.
 
-**If they are a child with a serious illness.** Cooperative games remove the sting of losing on a bad day: [Outfoxed!](https://link.amazon/B0hYNduxd), [Forbidden Island](https://www.amazon.com/dp/B003D7F4YY?tag=cubecommonw0a-20), The Crew for older kids. Short games are better than long ones, because energy can vanish mid-turn.
+**If they are a child with a serious illness.** Cooperative games remove the sting of losing on a bad day: [Outfoxed!](https://link.amazon/B0hYNduxd), [Forbidden Island](https://www.amazon.com/dp/B003D7F4YY?tag=cubecommonw0a-20), [The Crew](https://www.amazon.com/dp/B084GP7X3P?tag=cubecommonw0a-20) for older kids. Short games are better than long ones, because energy can vanish mid-turn.
 
 In every case, let the game be shorter than you planned and stop while it is still good.
 

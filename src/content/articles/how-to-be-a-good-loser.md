@@ -42,7 +42,7 @@ These are things to do, not attitudes to have. Do them enough and the attitude f
 4. **Keep your hands busy.** Reach for the box. Sort the tokens. Shuffle the deck for the next game. Physical work short-circuits the brooding and signals that the night is not over.
 5. **Save the analysis for yourself.** You are allowed to think about what went wrong. You are not allowed to make the table listen to it. Write it down later if you must.
 
-There is a sixth habit for cooperative games, where everyone loses together. In [Pandemic](https://www.amazon.com/dp/B00A2HD40E?tag=cubecommonw0a-20) or The Crew, the good loser resists the urge to assign blame, even when one move clearly sank the team. "We'll get it next time" is the whole script.
+There is a sixth habit for cooperative games, where everyone loses together. In [Pandemic](https://www.amazon.com/dp/B00A2HD40E?tag=cubecommonw0a-20) or [The Crew](https://www.amazon.com/dp/B084GP7X3P?tag=cubecommonw0a-20), the good loser resists the urge to assign blame, even when one move clearly sank the team. "We'll get it next time" is the whole script.
 
 *More like this in the newsletter.*
 

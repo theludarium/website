@@ -8,7 +8,7 @@ draft: false
 ---
 Good game night snacks pass a simple test: can you eat them with one hand, without a napkin, and then pick up a card without leaving a mark? Pretzels pass. Cheese puffs fail. Grapes pass. Buffalo wings fail in every way a food can fail.
 
-This is a guide to feeding a table of people who are also trying to play Wingspan. The goal is food that people enjoy and forget about, so the game and the conversation stay in the center.
+This is a guide to feeding a table of people who are also trying to play [Wingspan](https://www.amazon.com/dp/B07YQ641NQ?tag=cubecommonw0a-20). The goal is food that people enjoy and forget about, so the game and the conversation stay in the center.
 
 **The quick answer:** serve dry, one-handed, low-crumb snacks with no powder: pretzels, grapes, cheese cubes with toothpicks, cut vegetables, shelled nuts, and wrapped chocolate. Skip cheese puffs and wings, eat dinner before the game, and keep food and drinks off the game table.
 
@@ -16,7 +16,7 @@ This is a guide to feeding a table of people who are also trying to play Wingspa
 
 Because the two things people remember about an evening are how they felt and what they ate. Snacks set the tone before the first card is dealt. A bowl of something good on the counter says "stay a while."
 
-Food is also the main threat to your games. Oils transfer. Crumbs get into card sleeves. A single spilled drink can warp a board that costs more than the dinner. Hosts who have lost a copy of Ticket to Ride to a glass of red wine tend to have strong opinions about coasters.
+Food is also the main threat to your games. Oils transfer. Crumbs get into card sleeves. A single spilled drink can warp a board that costs more than the dinner. Hosts who have lost a copy of [Ticket to Ride](https://www.amazon.com/dp/0975277324?tag=cubecommonw0a-20) to a glass of red wine tend to have strong opinions about coasters.
 
 So the question is not whether to serve food. It is how to serve food that makes the night better without putting the games at risk.
 

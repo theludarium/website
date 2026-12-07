@@ -182,7 +182,7 @@ Game night is also one of the easiest ways to grow a friend group. Our article o
 
 ### What are the best games for a ladies game night?
 
-Wavelength, Just One, Codenames, and Herd Mentality are great for big groups and lots of laughter. Azul, Cascadia, and Ticket to Ride suit smaller tables that want a bit of strategy. So Clover! and The Crew are great if your friends like working together.
+Wavelength, Just One, Codenames, and Herd Mentality are great for big groups and lots of laughter. Azul, Cascadia, and Ticket to Ride suit smaller tables that want a bit of strategy. So Clover! and [The Crew](https://www.amazon.com/dp/B084GP7X3P?tag=cubecommonw0a-20) are great if your friends like working together.
 
 ### What games are good for a big group of women?
 

@@ -8,7 +8,7 @@ draft: false
 ---
 The best co op card games put everyone on the same side and then hide information from each other, so the group has to read each other instead of one person running the show. Our top picks are The Crew: Mission Deep Sea for three to five players, Hanabi and The Mind for quick play at almost any table, Codenames: Duet for two, and Marvel Champions for groups who want a deep, ongoing game. All thirteen games below are played with cards, and every one of them is a real cooperative game: you win or lose together.
 
-**The quick answer:** for a game night with friends who don't play much, start with The Mind or The Crew. For two players, Codenames: Duet or The Fox in the Forest Duet. For adults who want something to dig into for months, Marvel Champions or Arkham Horror: The Card Game.
+**The quick answer:** for a game night with friends who don't play much, start with The Mind or [The Crew](https://www.amazon.com/dp/B084GP7X3P?tag=cubecommonw0a-20). For two players, Codenames: Duet or The Fox in the Forest Duet. For adults who want something to dig into for months, Marvel Champions or Arkham Horror: The Card Game.
 
 ## Best co op card games at a glance
 

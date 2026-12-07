@@ -68,7 +68,7 @@ The constraint is time. Nobody should spend twenty minutes learning rules when t
 
 **For the evening (open):**
 
-- A shelf of games with a host who can teach them. [Azul](https://www.amazon.com/dp/B077MZ2MPW?tag=cubecommonw0a-20), [Ticket to Ride](https://www.amazon.com/dp/0975277324?tag=cubecommonw0a-20), The Crew, [Sushi Go!](https://www.amazon.com/dp/B00J57VU44?tag=cubecommonw0a-20). No obligation. The people who want to play will, and they will be the last to leave.
+- A shelf of games with a host who can teach them. [Azul](https://www.amazon.com/dp/B077MZ2MPW?tag=cubecommonw0a-20), [Ticket to Ride](https://www.amazon.com/dp/0975277324?tag=cubecommonw0a-20), [The Crew](https://www.amazon.com/dp/B084GP7X3P?tag=cubecommonw0a-20), [Sushi Go!](https://www.amazon.com/dp/B00J57VU44?tag=cubecommonw0a-20). No obligation. The people who want to play will, and they will be the last to leave.
 
 Avoid long strategy games and anything with a steep teach. A remote team's day is too short for Gloomhaven.
 

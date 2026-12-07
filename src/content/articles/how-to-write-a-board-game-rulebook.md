@@ -37,7 +37,7 @@ The order most publishers converge on is the order in which a new player needs i
 7. **Game end and scoring.** Exactly when it ends and exactly how to count.
 8. **Reference.** Icon glossary, card clarifications, index, and a one-page summary.
 
-[Wingspan](https://www.amazon.com/dp/B07YQ641NQ?tag=cubecommonw0a-20)'s rulebook is a good model. It opens with the goal, walks through the four actions one at a time with a worked example for each, and puts card-specific clarifications in a separate appendix so they never interrupt the teach. Pandemic does the same with its roles and events.
+[Wingspan](https://www.amazon.com/dp/B07YQ641NQ?tag=cubecommonw0a-20)'s rulebook is a good model. It opens with the goal, walks through the four actions one at a time with a worked example for each, and puts card-specific clarifications in a separate appendix so they never interrupt the teach. [Pandemic](https://www.amazon.com/dp/B00A2HD40E?tag=cubecommonw0a-20) does the same with its roles and events.
 
 ## How do you write a rule so it cannot be misread?
 

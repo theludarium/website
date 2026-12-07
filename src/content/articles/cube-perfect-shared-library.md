@@ -37,7 +37,7 @@ Think back to cost per play: price ÷ plays ÷ players ÷ hours. A Cube stretche
 - **Eight players, every time.** Every draft night divides the owner's cost across eight people. Over a year of weekly drafts, that is hundreds of player-sessions from one box.
 - **Hours, not minutes.** A draft plus three rounds of games is a full evening.
 
-Compare that to a four-person board game group sharing a copy of Catan. That is a great deal, about fifty cents per player per play by the illustration in the pillar. A Cube is the same idea with twice the players and no ceiling on plays.
+Compare that to a four-person board game group sharing a copy of [Catan](https://www.amazon.com/dp/B0DYK1ZH2D?tag=cubecommonw0a-20). That is a great deal, about fifty cents per player per play by the illustration in the pillar. A Cube is the same idea with twice the players and no ceiling on plays.
 
 And the social structure is the Shared Shelf exactly. One person owns it. Everyone plays from it. Nobody at the table needs to own anything, and the owner is not giving anything up, because a Cube with one player is not a Cube at all. The seven other drafters are not freeloaders; they are the reason the Cube exists.
 

@@ -39,7 +39,7 @@ We use seven roles. The first six come from our [starter shelf](/articles/starte
 6. **Stretch.** One step up in complexity from your group's comfort zone. The game that makes the group better. [Wingspan](https://www.amazon.com/dp/B07YQ641NQ?tag=cubecommonw0a-20) or [Terraforming Mars](https://www.amazon.com/dp/B01GSYA4K2?tag=cubecommonw0a-20) for a group that has outgrown [Catan](https://www.amazon.com/dp/B0DYK1ZH2D?tag=cubecommonw0a-20).
 7. **Campaign.** Games that continue across sessions: [Gloomhaven](https://www.amazon.com/dp/B01LZXVN4P?tag=cubecommonw0a-20), a [Sherlock Holmes Consulting Detective](https://www.amazon.com/dp/2370990074?tag=cubecommonw0a-20) casebook, a long-running Magic Cube. These need their own space because a half-finished campaign is a different object from a game you can pull down on any night.
 
-A game can qualify for more than one role. Jaipur is a filler and a 2-player game. The Crew is a co-op and a filler. That is fine. You shelve it under the role your group actually uses it for, and you note the second role on the label.
+A game can qualify for more than one role. Jaipur is a filler and a 2-player game. [The Crew](https://www.amazon.com/dp/B084GP7X3P?tag=cubecommonw0a-20) is a co-op and a filler. That is fine. You shelve it under the role your group actually uses it for, and you note the second role on the label.
 
 ## How to label and arrange a role-based board game shelf
 

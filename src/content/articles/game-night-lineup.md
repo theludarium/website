@@ -31,7 +31,7 @@ A good opener is:
 - **Forgiving.** New players should not be able to lose badly. Low stakes, high interaction.
 - **Social.** Something that prompts talking, not silent calculation.
 
-[Codenames](https://www.amazon.com/dp/B014Q1XX9S?tag=cubecommonw0a-20), [Just One](https://www.amazon.com/dp/B07GJ7NDZQ?tag=cubecommonw0a-20), [Sushi Go](https://www.amazon.com/dp/B00J57VU44?tag=cubecommonw0a-20), [Azul](https://www.amazon.com/dp/B077MZ2MPW?tag=cubecommonw0a-20), and [Wavelength](https://www.amazon.com/dp/B07T446163?tag=cubecommonw0a-20) are classic openers. Each one gets the table laughing or leaning in before anyone has finished their first drink. For a smaller or quieter group, The Crew works beautifully: cooperative, quick, and it teaches people to communicate without words.
+[Codenames](https://www.amazon.com/dp/B014Q1XX9S?tag=cubecommonw0a-20), [Just One](https://www.amazon.com/dp/B07GJ7NDZQ?tag=cubecommonw0a-20), [Sushi Go](https://www.amazon.com/dp/B00J57VU44?tag=cubecommonw0a-20), [Azul](https://www.amazon.com/dp/B077MZ2MPW?tag=cubecommonw0a-20), and [Wavelength](https://www.amazon.com/dp/B07T446163?tag=cubecommonw0a-20) are classic openers. Each one gets the table laughing or leaning in before anyone has finished their first drink. For a smaller or quieter group, [The Crew](https://www.amazon.com/dp/B084GP7X3P?tag=cubecommonw0a-20) works beautifully: cooperative, quick, and it teaches people to communicate without words.
 
 The opener also tells you something. If the table is chatty and fast, you can go heavier for the main event. If it is slow and careful, pick a lighter main course. The opener is a diagnostic.
 

@@ -122,7 +122,7 @@ Yes. Each player takes one or two roles. The game is slightly easier at two beca
 
 ### Are there two-player co-op games under 20 minutes?
 
-Codenames: Duet and Sky Team both fit, and a single mission of The Crew (with the two-player variant) is faster still.
+Codenames: Duet and Sky Team both fit, and a single mission of [The Crew](https://www.amazon.com/dp/B084GP7X3P?tag=cubecommonw0a-20) (with the two-player variant) is faster still.
 
 ### What is a good two-player campaign game for couples?
 

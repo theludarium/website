@@ -87,7 +87,7 @@ The underlying move is the same every time: make the structure explicit so no si
 
 When the same two people keep having it. When disputes get louder across sessions instead of quieter. When someone leaves a game night over a ruling.
 
-At that point the rule is not the issue. Competitive pressure, a mismatch in how seriously people take the game, or an old grievance is finding an outlet. The fix is a quieter conversation away from the table, or a shift toward cooperative games for a while. [Why cooperative games build teamwork](/articles/cooperative-games-teamwork/) is worth reading if your group has hit this wall. Pandemic does not produce many rules fights, because everyone is on the same side.
+At that point the rule is not the issue. Competitive pressure, a mismatch in how seriously people take the game, or an old grievance is finding an outlet. The fix is a quieter conversation away from the table, or a shift toward cooperative games for a while. [Why cooperative games build teamwork](/articles/cooperative-games-teamwork/) is worth reading if your group has hit this wall. [Pandemic](https://www.amazon.com/dp/B00A2HD40E?tag=cubecommonw0a-20) does not produce many rules fights, because everyone is on the same side.
 
 The rulebook is a tool for having a good evening. The moment it becomes more important than the evening, put it down. The game is the reason. The people are the point.
 

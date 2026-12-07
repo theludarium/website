@@ -48,7 +48,7 @@ A phase is something you do when conditions allow. A practice is something you a
 | How it is judged | By whether it was fun | By whether you kept showing up |
 | What it builds | Memories | Relationships, skill, identity |
 
-The middle row is the one that matters. In a phase, a new baby or a new job ends play for a decade. In a practice, it shrinks the game from [Gloomhaven](https://www.amazon.com/dp/B01LZXVN4P?tag=cubecommonw0a-20) to a 20-minute round of The Crew and keeps the people. Our piece on games for new parents is a case study in exactly that.
+The middle row is the one that matters. In a phase, a new baby or a new job ends play for a decade. In a practice, it shrinks the game from [Gloomhaven](https://www.amazon.com/dp/B01LZXVN4P?tag=cubecommonw0a-20) to a 20-minute round of [The Crew](https://www.amazon.com/dp/B084GP7X3P?tag=cubecommonw0a-20) and keeps the people. Our piece on games for new parents is a case study in exactly that.
 
 ## How do you build a play practice that lasts?
 

@@ -121,7 +121,7 @@ Thirty to forty-five minutes for a mixed-age table. Younger children do best wit
 
 ### Are cooperative games good for families?
 
-Yes, especially for families where competition causes fights. Outfoxed!, Forbidden Island, and The Crew put everyone on one side, so the hard conversation after the game is about the plan, not the person.
+Yes, especially for families where competition causes fights. Outfoxed!, Forbidden Island, and [The Crew](https://www.amazon.com/dp/B084GP7X3P?tag=cubecommonw0a-20) put everyone on one side, so the hard conversation after the game is about the plan, not the person.
 
 ## More game-night ideas
 

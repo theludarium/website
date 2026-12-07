@@ -8,7 +8,7 @@ draft: false
 ---
 The quarterback problem in cooperative games is simple to describe and hard to fix. One player, usually the most experienced or the most confident, starts telling everyone else what to do. The rest of the table nods, moves the pieces they are told to move, and spends the evening as spectators to someone else's game. The team might win. Nobody but the quarterback had much fun.
 
-**The quick answer:** The quarterback problem happens when a co-op game shows everyone everything, allows unlimited talk, and gives the team one shared goal. Designers fix it with hidden hands as in Hanabi and The Crew, limited talk as in Magic Maze, real-time pressure, secret goals, or deep asymmetric roles like Spirit Island. At the table, let the active player decide.
+**The quick answer:** The quarterback problem happens when a co-op game shows everyone everything, allows unlimited talk, and gives the team one shared goal. Designers fix it with hidden hands as in Hanabi and [The Crew](https://www.amazon.com/dp/B084GP7X3P?tag=cubecommonw0a-20), limited talk as in Magic Maze, real-time pressure, secret goals, or deep asymmetric roles like Spirit Island. At the table, let the active player decide.
 
 Designers have spent the last fifteen years attacking this problem from every angle, and the solutions tell you a lot about what makes a cooperative game actually cooperative. Here is why the problem exists, why it is not the loud player's fault, and the design patterns that prevent it.
 

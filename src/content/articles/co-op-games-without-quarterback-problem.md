@@ -23,7 +23,7 @@ We wrote a full piece on the [quarterback problem](/articles/quarterback-problem
 Four main tools show up again and again.
 
 1. **Hidden hands.** You hold cards nobody else can see. [Hanabi](https://www.amazon.com/dp/B01MXTGT21?tag=cubecommonw0a-20) inverts this so you cannot see your own.
-2. **Restricted talk.** The rules forbid discussing your cards, or allow only a scripted signal. The Crew and [The Mind](https://www.amazon.com/dp/B07C4F3KLF?tag=cubecommonw0a-20) are the clearest examples.
+2. **Restricted talk.** The rules forbid discussing your cards, or allow only a scripted signal. [The Crew](https://www.amazon.com/dp/B084GP7X3P?tag=cubecommonw0a-20) and [The Mind](https://www.amazon.com/dp/B07C4F3KLF?tag=cubecommonw0a-20) are the clearest examples.
 3. **Time pressure.** A real-time clock means nobody has time to compute everyone's move. [Space Alert](https://www.amazon.com/dp/B015OFWN6Y?tag=cubecommonw0a-20) and [Kitchen Rush](https://www.amazon.com/dp/B079VWWHB2?tag=cubecommonw0a-20) do this.
 4. **Asymmetric roles with private goals.** Each player has a secret objective or a unique view of the board, so no single person has the full picture. [Mysterium](https://www.amazon.com/dp/B0F4YNPYQM?tag=cubecommonw0a-20)'s ghost knows the answer but cannot speak.
 

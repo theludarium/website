@@ -8,7 +8,7 @@ games: [catan, ticket-to-ride, wingspan, 7-wonders, dominion, splendor, terrafor
 tags: ["best card sleeves", "card sleeves for board games", "board game sleeve sizes", "best board game sleeves", "do board games need sleeves", "mini euro sleeves", "matte card sleeves"]
 draft: false
 ---
-The best card sleeves for board games depend on two things: the size of the cards and how hard your group plays them. For standard-size cards (the size of a Magic or poker card, used by Splendor, Root, Terraforming Mars, and many more), [Dragon Shield Matte](https://www.amazon.com/dp/B01G25NEW2?tag=cubecommonw0a-20) is the safe pick, with [Ultimate Guard Katana](https://www.amazon.com/dp/B00J5H1E9K?tag=cubecommonw0a-20), [KMC Hyper Matte](https://www.amazon.com/dp/B07FYNZNJ2?tag=cubecommonw0a-20), and [Ultra Pro Eclipse Matte](https://www.amazon.com/dp/B08WX4Y25G?tag=cubecommonw0a-20) close behind. For the odd sizes board games love, like Ticket to Ride's small train cards or 7 Wonders' tall ones, [Mayday Games](https://www.amazon.com/dp/B003Y7VK82?tag=cubecommonw0a-20) and [Sleeve Kings](https://www.amazon.com/dp/B07PVV1WD6?tag=cubecommonw0a-20) make sleeves in nearly every size, and [Gamegenic](https://www.amazon.com/dp/B0FDXX9WL5?tag=cubecommonw0a-20) and [Dragon Shield](https://www.amazon.com/dp/B0F68ZR4CX?tag=cubecommonw0a-20) both sell board game lines too.
+The best card sleeves for board games depend on two things: the size of the cards and how hard your group plays them. For standard-size cards (the size of a Magic or poker card, used by Splendor, Root, [Terraforming Mars](https://www.amazon.com/dp/B01GSYA4K2?tag=cubecommonw0a-20), and many more), [Dragon Shield Matte](https://www.amazon.com/dp/B01G25NEW2?tag=cubecommonw0a-20) is the safe pick, with [Ultimate Guard Katana](https://www.amazon.com/dp/B00J5H1E9K?tag=cubecommonw0a-20), [KMC Hyper Matte](https://www.amazon.com/dp/B07FYNZNJ2?tag=cubecommonw0a-20), and [Ultra Pro Eclipse Matte](https://www.amazon.com/dp/B08WX4Y25G?tag=cubecommonw0a-20) close behind. For the odd sizes board games love, like Ticket to Ride's small train cards or 7 Wonders' tall ones, [Mayday Games](https://www.amazon.com/dp/B003Y7VK82?tag=cubecommonw0a-20) and [Sleeve Kings](https://www.amazon.com/dp/B07PVV1WD6?tag=cubecommonw0a-20) make sleeves in nearly every size, and [Gamegenic](https://www.amazon.com/dp/B0FDXX9WL5?tag=cubecommonw0a-20) and [Dragon Shield](https://www.amazon.com/dp/B0F68ZR4CX?tag=cubecommonw0a-20) both sell board game lines too.
 
 **The quick answer:** look up your game's card size first (the chart below covers the popular ones). Then buy a matte sleeve from any major brand in that size, plus about ten percent extra. Sleeve the games you shuffle most and the cards you hold in your hand. Skip the rest.
 
@@ -42,11 +42,11 @@ Card sizes below come from the Sleeve Kings card size chart, which lists the mea
 | Lost Cities | 70 x 110 | Lost Cities, Scythe's large cards |
 | Tarot | 70 x 120 | [Cascadia](https://www.amazon.com/dp/B093H8RGXX?tag=cubecommonw0a-20), [Harmonies](https://www.amazon.com/dp/B0CVNPHPZY?tag=cubecommonw0a-20) |
 
-A few games use several sizes in one box. Codenames uses three: small word cards, a few larger cards, and square key cards. Dune: Imperium has mini Euro, standard, and a few oversized cards. The Crew mixes mini Euro and standard USA. When a game needs more than one size, Mayday Games and Sleeve Kings both sell bundles sorted by game, which saves the math.
+A few games use several sizes in one box. Codenames uses three: small word cards, a few larger cards, and square key cards. Dune: Imperium has mini Euro, standard, and a few oversized cards. [The Crew](https://www.amazon.com/dp/B084GP7X3P?tag=cubecommonw0a-20) mixes mini Euro and standard USA. When a game needs more than one size, Mayday Games and Sleeve Kings both sell bundles sorted by game, which saves the math.
 
 ### How many sleeves do you need?
 
-Count the cards in the rulebook's component list, then add about ten percent. A sleeve tears now and then, and an expansion will need matching sleeves later. For reference, the chart lists 144 cards in Ticket to Ride, 126 in Catan, 222 in Wingspan, 90 in Splendor, and about 500 in Dominion's second edition base game.
+Count the cards in the rulebook's component list, then add about ten percent. A sleeve tears now and then, and an expansion will need matching sleeves later. For reference, the chart lists 144 cards in [Ticket to Ride](https://www.amazon.com/dp/0975277324?tag=cubecommonw0a-20), 126 in Catan, 222 in Wingspan, 90 in Splendor, and about 500 in Dominion's second edition base game.
 
 ## The best sleeves for standard-size cards
 
@@ -111,8 +111,8 @@ Not every game needs them. Sleeves cost money, take time, and make cards thicker
 **Sleeve these:**
 
 - **Deck-building games.** In Dominion, Clank!, and Star Realms you shuffle your own deck over and over. Cards wear at the edges fast. Our [Dominion course](/academy/dominion/) and the explainer on [deck-building games](/articles/deck-building-games-explained/) cover how much shuffling these games involve.
-- **Card drafting games.** In 7 Wonders and Sushi Go Party! hands pass around the table every round. Our guide to [card drafting](/articles/card-drafting-explained/) explains why.
-- **Games with hidden hands.** A bent or stained card can be spotted from across the table. That spoils The Crew, Love Letter, and any game where you hold secrets.
+- **Card drafting games.** In [7 Wonders](https://www.amazon.com/dp/B08F65MX4L?tag=cubecommonw0a-20) and Sushi Go Party! hands pass around the table every round. Our guide to [card drafting](/articles/card-drafting-explained/) explains why.
+- **Games with hidden hands.** A bent or stained card can be spotted from across the table. That spoils The Crew, [Love Letter](https://www.amazon.com/dp/B07PHHBWM9?tag=cubecommonw0a-20), and any game where you hold secrets.
 - **Living card games.** Arkham Horror: The Card Game and Marvel Champions are rebuilt and reshuffled every play. See the [Arkham Horror LCG course](/academy/arkham-horror-lcg/) and the [Marvel Champions course](/academy/marvel-champions/).
 - **Games with snacks.** If there is food at the table, sleeves are cheap insurance. Our guide to [game night snacks](/articles/game-night-snacks/) has the rest of the plan.
 - **Games you want to keep for years,** or sell later. Clean cards matter to a buyer, as our guide on [buying used board games](/articles/how-to-buy-used-board-games/) points out.
@@ -141,7 +141,7 @@ Not sure which game on your shelf earns sleeves first? The [Card Catalogue](/car
 
 ### What size card sleeves do most board games use?
 
-Standard card game size, 63.5 by 88 millimeters, is the most common. It fits Splendor, Root, Terraforming Mars, Ark Nova, and Pandemic. Mini Euro (about 44 by 68) and Chimera (about 57.5 by 89) are the next most common. Ticket to Ride uses mini Euro and Wingspan uses Chimera.
+Standard card game size, 63.5 by 88 millimeters, is the most common. It fits Splendor, Root, Terraforming Mars, Ark Nova, and [Pandemic](https://www.amazon.com/dp/B00A2HD40E?tag=cubecommonw0a-20). Mini Euro (about 44 by 68) and Chimera (about 57.5 by 89) are the next most common. Ticket to Ride uses mini Euro and Wingspan uses Chimera.
 
 ### Are Magic sleeves the same as board game sleeves?
 

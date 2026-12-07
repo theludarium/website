@@ -10,7 +10,7 @@ Choosing games for people who don't like games starts with a question most hosts
 
 This article names the five most common objections and matches each with games that sidestep it. Then it covers how to make the invitation, because the game is only half the problem.
 
-**The quick answer:** find out what they dislike and pick around it. Wavelength is the best single pick; Just One and Telestrations need almost no rules, The Crew removes the losing, and Sushi Go! or Love Letter respect the clock. Start a round without asking, and stop after one.
+**The quick answer:** find out what they dislike and pick around it. Wavelength is the best single pick; Just One and Telestrations need almost no rules, [The Crew](https://www.amazon.com/dp/B084GP7X3P?tag=cubecommonw0a-20) removes the losing, and Sushi Go! or Love Letter respect the clock. Start a round without asking, and stop after one.
 
 ## What do people who "don't like games" actually dislike?
 

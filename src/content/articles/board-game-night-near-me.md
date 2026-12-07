@@ -88,7 +88,7 @@ This is the practical path into a third place, somewhere that is neither home no
 
 Then a game night is the best possible room for you. The game does the talking. Nobody expects you to introduce yourself with a story. You just need to say "I'll play" and then play.
 
-Codenames gives you a team and a job. [Wavelength](https://www.amazon.com/dp/B07T446163?tag=cubecommonw0a-20) gives you a reason to argue. The Crew makes you a crewmate on a mission within thirty seconds of sitting down. Conversation happens as a side effect of the game, which is how most people prefer it anyway.
+Codenames gives you a team and a job. [Wavelength](https://www.amazon.com/dp/B07T446163?tag=cubecommonw0a-20) gives you a reason to argue. [The Crew](https://www.amazon.com/dp/B084GP7X3P?tag=cubecommonw0a-20) makes you a crewmate on a mission within thirty seconds of sitting down. Conversation happens as a side effect of the game, which is how most people prefer it anyway.
 
 Cooperative games are especially good on a first visit. You and the strangers are on the same side from the first turn. Losing to the game together is a better bonding experience than beating each other.
 
