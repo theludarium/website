@@ -1,4 +1,4 @@
-# ludarium-notify: sends form notices (corporate inquiries, Guild capstones)
+# ludarium-notify: sends form notices (corporate inquiries, Guild capstones, job applications)
 # to the site owner's inbox through Cloudflare Email Routing. Pages Functions
 # cannot send email themselves, so the site calls this Worker through the
 # NOTIFY service binding on the Pages project. It has no public URL.

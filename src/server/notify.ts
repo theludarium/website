@@ -12,6 +12,8 @@ export interface Notice {
   text: string;
   /** The person who filled out the form, so replying goes straight to them. */
   replyTo?: string;
+  /** One file to attach, up to about 5 MB (a resume from /careers/). */
+  attachment?: { filename: string; contentType: string; base64: string };
 }
 
 /** True when the Worker accepted the notice. Never throws. */
