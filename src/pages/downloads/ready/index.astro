@@ -13,9 +13,10 @@ import { FREE_DOWNLOADS } from '@/lib/downloads';
   <section class="ready">
     <div class="container ready__inner">
     <p class="ready__eyebrow">Confirmed</p>
+    <h1>Your download is ready.</h1>
     {FREE_DOWNLOADS.map((d) => (
       <div class="ready__item" data-item={d.slug} hidden>
-        <h1>{d.name} is ready.</h1>
+        <h2>{d.name}</h2>
         <p class="ready__blurb">{d.blurb}</p>
         <ul class="ready__files">
           {d.files.map((f) => (
@@ -29,8 +30,7 @@ import { FREE_DOWNLOADS } from '@/lib/downloads';
       </div>
     ))}
     <div class="ready__item" data-item="none">
-      <h1>Your email is confirmed.</h1>
-      <p class="ready__blurb">We couldn't tell which download you picked. Open the email again and click its button, or find it in the <a href="/store/">store</a>.</p>
+      <p class="ready__blurb">Your email is confirmed, but we couldn't tell which download you picked. Open the email again and click its button, or find it in the <a href="/store/">store</a>.</p>
     </div>
     <div class="ready__more">
       <a class="button button--ghost" href="/store/">More free downloads</a>
