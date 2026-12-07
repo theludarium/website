@@ -364,7 +364,7 @@ Added 2026-12-07 (Levi: a fifth letter "solely focused on Tabletop Game Design",
 >
 > **Make something this week**
 >
-> - [One-page RPGs](https://theludarium.com/articles/one-page-rpgs/?utm_source=kit&utm_medium=email&utm_campaign=welcome-design&utm_content=email-1): short games that fit on a single sheet, and the easiest first design project there is. (Swap in the free one-page RPG workbook, /downloads/make-your-own-one-page-rpg/, once the free downloads are live.)
+> - [Make Your Own One-Page RPG](https://theludarium.com/downloads/make-your-own-one-page-rpg/?utm_source=kit&utm_medium=email&utm_campaign=welcome-design&utm_content=email-1): a free weekend workbook from first idea to a finished, playtested one-pager.
 > - [Print and play board games](https://theludarium.com/articles/print-and-play-board-games/?utm_source=kit&utm_medium=email&utm_campaign=welcome-design&utm_content=email-1): how to test and share a game for the cost of paper.
 >
 > One favor: reply and tell me what you are designing, even if it is only an idea so far. I read every reply.
