@@ -54,7 +54,7 @@ Pairs only. Set up four or five two-player tables and rotate opponents every gam
 
 ### 6. Dexterity Night
 
-Flicking, stacking, balancing. [Crokinole](https://www.amazon.com/dp/B07N5G1MK4?tag=cubecommonw0a-20) if anyone owns a board, [Junk Art](https://www.amazon.com/dp/B07PXN8MKR?tag=cubecommonw0a-20), [Klask](https://www.amazon.com/dp/B07PKJZQ9G?tag=cubecommonw0a-20), [Rhino Hero](https://www.amazon.com/dp/B006ZBLFHA?tag=cubecommonw0a-20), [Jenga](https://www.amazon.com/dp/B09TBG3G5L?tag=cubecommonw0a-20).
+Flicking, stacking, balancing. [Crokinole](https://www.amazon.com/dp/B0CZ2BJFCV?tag=cubecommonw0a-20) if anyone owns a board, [Junk Art](https://www.amazon.com/dp/B07PXN8MKR?tag=cubecommonw0a-20), [Klask](https://www.amazon.com/dp/B07PKJZQ9G?tag=cubecommonw0a-20), [Rhino Hero](https://www.amazon.com/dp/B006ZBLFHA?tag=cubecommonw0a-20), [Jenga](https://www.amazon.com/dp/B09TBG3G5L?tag=cubecommonw0a-20).
 
 **The rule:** standing is allowed. Move the chairs out. This theme works for groups with wide age ranges because skill at reading rulebooks does not help.
 

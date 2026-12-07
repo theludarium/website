@@ -28,8 +28,8 @@ These are the calendars we could confirm on sale or on preorder at US retailers 
 
 | Calendar | Kind | Age guide | About | Best for |
 |---|---|---|---|---|
-| [EXIT Advent Calendar: The Magic of Christmas](https://www.amazon.com/dp/B0HMGDD7YB?tag=cubecommonw0a-20) | Puzzle story | 10+ | $40 to $50 | Puzzle-loving families and couples |
-| [EXIT Advent Calendar: The Intergalactic Race](https://www.amazon.com/dp/B0DSCM42VK?tag=cubecommonw0a-20) | Puzzle story | 10+ | $50 | First-time EXIT players |
+| [EXIT Advent Calendar: The Magic of Christmas](https://www.amazon.com/dp/B0GF49FZQF?tag=cubecommonw0a-20) | Puzzle story | 10+ | $40 to $50 | Puzzle-loving families and couples |
+| EXIT Advent Calendar: The Intergalactic Race | Puzzle story | 10+ | $50 | First-time EXIT players |
 | Chessex 2026 Holiday Calendar | Dice | See box | $47 to $60 | RPG players who want lots of dice |
 | FanRoll D&D Advent Dice Calendar: Red Robes & Winter Woes | Dice | See box | $48 to $65 | D&D fans who want fancy dice |
 

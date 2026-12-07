@@ -41,7 +41,7 @@ Ages and player counts are the publishers' (names link to the publisher where on
 | Game | Ages | Players | Play time | What you do together |
 |---|---|---|---|---|
 | [Outfoxed!](https://link.amazon/B0hYNduxd) | 5+ | 2 to 4 | 20 min | Catch the fox who stole the pie by ruling out suspects. Gentle deduction. |
-| My First [Castle Panic](https://www.amazon.com/dp/B0B3LGW2KH?tag=cubecommonw0a-20) | 4+ | 1 to 4 | 20 min | Match cards to stop monsters reaching the castle. Simple, tense, no reading. |
+| My First [Castle Panic](https://www.amazon.com/dp/B07KMLHPMK?tag=cubecommonw0a-20) | 4+ | 1 to 4 | 20 min | Match cards to stop monsters reaching the castle. Simple, tense, no reading. |
 | [Hoot Owl Hoot!](https://www.amazon.com/dp/B004HVKAAI?tag=cubecommonw0a-20) | 4+ | 2 to 4 | 15 min | Get all the owls home before sunrise. Teaches "which move helps the team." |
 | [Race to the Treasure](https://www.amazon.com/dp/B006S9MUPU?tag=cubecommonw0a-20) | 5+ | 2 to 4 | 15 min | Build a path to the treasure before the ogre arrives. |
 | [Forbidden Island](https://www.amazon.com/dp/B003D7F4YY?tag=cubecommonw0a-20) | 10+ (8+ with help) | 2 to 4 | 30 min | Collect four treasures and escape a sinking island. The classic starter co-op. |
