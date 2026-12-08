@@ -1,0 +1,677 @@
+---
+// The explorer on /articles/: say what brought you here, or pick a topic tile, and three
+// articles are dealt onto the felt. Deal again for three more; a topic opens its series.
+// One short hand at a time instead of a wall of links.
+// Data: src/lib/articles-explore.ts. Dealing rules: src/lib/articles-deal.ts.
+// Behavior: src/scripts/articles-explore.ts. Without JavaScript the first hand still
+// shows, and the full index below the explorer lists every article.
+import ExploreCard from '@/components/ExploreCard.astro';
+import { MARK_PATH, MARK_VIEWBOX, TILE_PATH, TILE_VIEWBOX } from '@/lib/brand';
+import { pathDeck, type DealItem } from '@/lib/articles-deal';
+import type { ExplorePayload } from '@/lib/articles-explore';
+
+interface Props {
+  items: DealItem[];
+  payload: ExplorePayload;
+}
+
+const { items, payload } = Astro.props;
+const { cats, topics, paths } = payload;
+
+// The page opens on the first reader path, already dealt.
+const first = paths[0];
+const firstPicks = first.pool ? (topics.find((t) => t.cat === first.pool!.cat)?.picks ?? []) : [];
+const firstDeck = pathDeck(items, first.slugs, first.pool, firstPicks);
+const firstHand = firstDeck.slice(0, first.slugs.length);
+const firstLeft = firstDeck.length - firstHand.length;
+---
+
+<section class="container explore" aria-labelledby="explore-title" data-explore data-pagefind-ignore>
+  <h2 id="explore-title" class="explore__title">What brings you here?</h2>
+  <p class="explore__lede">Pick one, or pick a topic tile. We will deal you three articles to start.</p>
+
+  <ul class="pills" data-selectors>
+    {
+      paths.map((p, i) => (
+        <li>
+          <button type="button" class="pill" data-deal="path" data-id={i} aria-pressed={i === 0 ? 'true' : 'false'}>
+            {p.title}
+          </button>
+        </li>
+      ))
+    }
+    <li>
+      <button type="button" class="pill pill--quiet" data-deal="new" aria-pressed="false">Just published</button>
+    </li>
+    <li>
+      <button type="button" class="pill pill--quiet" data-deal="random" aria-pressed="false">Surprise me</button>
+    </li>
+  </ul>
+
+  <h3 class="explore__label" data-selectors>Or pick a topic</h3>
+  <ul class="tiles" data-selectors>
+    {
+      topics.map((t) => (
+        <li>
+          <button type="button" class="hex" data-deal="topic" data-id={t.slug} aria-pressed="false" style={`--tint: ${cats[t.cat].tint}`}>
+            <svg class="hex__shape" viewBox={TILE_VIEWBOX} aria-hidden="true" focusable="false">
+              <path d={TILE_PATH} />
+            </svg>
+            <span class="hex__label">
+              <span class="hex__name">{t.name}</span>
+              <span class="hex__count">
+                {t.count}
+                <span class="visually-hidden"> articles</span>
+              </span>
+            </span>
+          </button>
+        </li>
+      ))
+    }
+  </ul>
+
+  <section class="felt" aria-labelledby="felt-title" data-felt>
+    <div class="felt__head">
+      <p class="felt__eyebrow" data-eyebrow>Start here</p>
+      <h3 id="felt-title" class="felt__title" data-title>{first.title}</h3>
+      <p class="felt__line" data-line>{first.line}</p>
+      <div class="chips" data-chips hidden>
+        <span class="chips__label">In this topic</span>
+        <span class="chips__list" data-chip-list></span>
+      </div>
+    </div>
+
+    <div class="felt__play">
+      <ol class="hand" data-hand>
+        {
+          firstHand.map((item, i) => (
+            <ExploreCard
+              href={`/articles/${item.slug}/`}
+              title={item.title}
+              category={cats[item.cat].name}
+              tint={cats[item.cat].tint}
+              minutes={item.min}
+              number={i + 1}
+            />
+          ))
+        }
+      </ol>
+
+      <button type="button" class="deck" data-more>
+        <span class="deck__stack" aria-hidden="true">
+          <span class="deck__card" />
+          <span class="deck__card" />
+          <span class="deck__card">
+            <svg viewBox={MARK_VIEWBOX} focusable="false">
+              <path fill="currentColor" fill-rule="evenodd" d={MARK_PATH} />
+            </svg>
+          </span>
+        </span>
+        <span class="deck__text">
+          <span class="deck__label" data-more-label>Deal three more</span>
+          <span class="deck__left" data-more-left>{firstLeft} left in this deck</span>
+        </span>
+      </button>
+    </div>
+
+    <a class="felt__all" href={first.more.href} data-all>{first.more.label}</a>
+    <p class="visually-hidden" role="status" data-status></p>
+  </section>
+
+  <template data-card-template>
+    <ExploreCard />
+  </template>
+  <template data-chip-template>
+    <button type="button" class="chip" aria-pressed="false"></button>
+  </template>
+  <script type="application/json" data-explore-json set:html={JSON.stringify(payload).replace(/</g, '\\u003c')} />
+  <noscript>
+    <style is:inline>
+      [data-explore] [data-selectors],
+      [data-explore] [data-more] {
+        display: none !important;
+      }
+    </style>
+  </noscript>
+</section>
+
+<script>
+  import '@/scripts/articles-explore';
+</script>
+
+<style>
+  .explore {
+    container-type: inline-size;
+    margin-bottom: var(--space-8);
+  }
+
+  .explore__title {
+    margin: 0 0 var(--space-2);
+    font-size: var(--text-2xl);
+  }
+
+  .explore__lede {
+    margin: 0 0 var(--space-5);
+    color: var(--color-text-muted);
+  }
+
+  .explore__label {
+    margin: 0 0 var(--space-4);
+    font-size: var(--text-lg);
+  }
+
+  /* What brought you here: one tap each */
+  .pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+    list-style: none;
+    margin: 0 0 var(--space-6);
+    padding: 0;
+  }
+
+  .pill {
+    min-height: 2.75rem;
+    padding: 0.5em 1.1em;
+    border: 1.5px solid var(--color-border);
+    border-radius: var(--radius-pill);
+    background: var(--color-surface);
+    color: var(--color-text);
+    font: inherit;
+    font-size: var(--text-sm);
+    font-weight: 600;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: background var(--transition), border-color var(--transition), color var(--transition);
+  }
+
+  .pill--quiet {
+    border-style: dashed;
+    border-color: var(--color-stone);
+    background: transparent;
+  }
+
+  .pill:hover {
+    border-color: var(--color-primary);
+  }
+
+  .pill:focus-visible {
+    outline: 2px solid var(--color-focus);
+    outline-offset: 2px;
+  }
+
+  .pill[aria-pressed='true'] {
+    border-style: solid;
+    border-color: var(--color-primary);
+    background: var(--color-primary);
+    color: var(--color-on-primary);
+  }
+
+  /* On a phone the pills are one row to swipe, so the tiles and the felt stay close. */
+  @container (max-width: 38rem) {
+    .pills {
+      flex-wrap: nowrap;
+      margin-inline: calc(-1 * var(--gutter));
+      padding: 2px var(--gutter);
+      overflow-x: auto;
+      scrollbar-width: none;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .pills::-webkit-scrollbar {
+      display: none;
+    }
+  }
+
+  /*
+    Topic tiles: flat-top hexes in a honeycomb. Each column is three quarters of a tile
+    wide, and every other column sits half a step lower. --w is the tile's width, sized
+    so the columns fill the explorer up to a cap.
+  */
+  .tiles {
+    --g: 0.5rem;
+    --cols: 3;
+    --w: min(9.25rem, calc((100vw - 2 * var(--gutter) - (var(--cols) - 1) * 0.866 * var(--g)) / (0.75 * var(--cols) + 0.25)));
+    --h: calc(var(--w) * 0.866);
+    --step: calc(var(--h) + var(--g));
+    display: grid;
+    grid-template-columns: repeat(var(--cols), calc(var(--w) * 0.75 + var(--g) * 0.866));
+    grid-auto-rows: var(--step);
+    justify-content: start;
+    list-style: none;
+    margin: 0 0 var(--space-6);
+    padding: 0 0 calc(var(--step) / 2);
+  }
+
+  @supports (width: 1cqw) {
+    .tiles {
+      --w: min(9.25rem, calc((100cqw - (var(--cols) - 1) * 0.866 * var(--g)) / (0.75 * var(--cols) + 0.25)));
+    }
+  }
+
+  .tiles > li {
+    width: var(--w);
+    height: var(--h);
+  }
+
+  .tiles > li:nth-child(3n + 2) {
+    translate: 0 calc(var(--step) / 2);
+  }
+
+  @container (min-width: 38rem) {
+    .tiles {
+      --cols: 4;
+      --w: 9.25rem;
+    }
+
+    .tiles > li:nth-child(3n + 2) {
+      translate: none;
+    }
+
+    .tiles > li:nth-child(even) {
+      translate: 0 calc(var(--step) / 2);
+    }
+  }
+
+  @container (min-width: 58rem) {
+    .tiles {
+      --cols: 8;
+      --w: min(10rem, calc((100cqw - 7 * 0.866 * var(--g)) / 6.25));
+    }
+  }
+
+  /* The tile button is cut to the hex, so a tap near a corner never lands on the tile next door. */
+  .hex {
+    position: relative;
+    display: grid;
+    place-items: center;
+    width: 100%;
+    height: 100%;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: var(--color-text);
+    font: inherit;
+    cursor: pointer;
+    clip-path: polygon(25% 0, 75% 0, 100% 50%, 75% 100%, 25% 100%, 0 50%);
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  .hex__shape {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+
+  .hex__shape path {
+    fill: color-mix(in srgb, var(--tint) 16%, var(--color-surface));
+    stroke: color-mix(in srgb, var(--tint) 70%, var(--color-text));
+    stroke-width: 1.5px;
+    vector-effect: non-scaling-stroke;
+    transition: fill 200ms ease, stroke 200ms ease;
+  }
+
+  .hex__label {
+    position: relative;
+    display: grid;
+    justify-items: center;
+    gap: 0.15em;
+    max-width: 74%;
+    font-family: var(--font-display);
+    font-size: calc(var(--w) * 0.118);
+    font-weight: 650;
+    line-height: 1.12;
+    text-align: center;
+    text-wrap: balance;
+  }
+
+  .hex__count {
+    font-family: var(--font-body);
+    font-size: 0.74em;
+    font-weight: 600;
+    color: var(--color-text-muted);
+  }
+
+  .hex:hover .hex__shape path {
+    fill: color-mix(in srgb, var(--tint) 28%, var(--color-surface));
+  }
+
+  .hex[aria-pressed='true'] .hex__shape path {
+    fill: color-mix(in srgb, var(--tint) 46%, var(--color-surface));
+    stroke: var(--color-text);
+    stroke-width: 2.5px;
+  }
+
+  .hex:hover .hex__count,
+  .hex[aria-pressed='true'] .hex__count {
+    color: var(--color-text);
+  }
+
+  .hex:focus-visible {
+    outline: none;
+  }
+
+  .hex:focus-visible .hex__shape path {
+    stroke: var(--color-focus);
+    stroke-width: 4px;
+  }
+
+  .hex:focus-visible .hex__name {
+    text-decoration: underline;
+    text-underline-offset: 0.18em;
+  }
+
+  /*
+    The brand's move: a tile turns one step (60 degrees) and lands looking the same.
+    It shrinks a little mid-turn so its points stay inside the cut-out.
+  */
+  @keyframes tile-turn {
+    0% {
+      transform: rotate(0deg) scale(1);
+      animation-timing-function: ease-in;
+    }
+    25% {
+      transform: rotate(15deg) scale(0.9);
+      animation-timing-function: linear;
+    }
+    50% {
+      transform: rotate(30deg) scale(0.86);
+      animation-timing-function: linear;
+    }
+    75% {
+      transform: rotate(45deg) scale(0.9);
+      animation-timing-function: ease-out;
+    }
+    100% {
+      transform: rotate(60deg) scale(1);
+    }
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .hex:hover .hex__shape,
+    .hex:focus-visible .hex__shape {
+      animation: tile-turn 560ms;
+    }
+  }
+
+  /* The felt: where the hand is dealt. Felt Green with lamplight falling on it. */
+  .felt {
+    --on-felt: var(--brand-parchment);
+    padding: clamp(1.25rem, 4cqw, 2.5rem);
+    border-radius: var(--radius-card);
+    background:
+      radial-gradient(60% 80% at 80% 0%, rgb(224 162 59 / 0.16), transparent 70%),
+      var(--brand-felt);
+    box-shadow: inset 0 0 0 1px rgb(0 0 0 / 0.14), inset 0 0 70px rgb(0 0 0 / 0.16);
+    color: var(--on-felt);
+    scroll-margin-block: 5.5rem 1rem;
+  }
+
+  .felt__eyebrow {
+    margin: 0 0 var(--space-2);
+    font-size: var(--text-xs);
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  .felt__title {
+    margin: 0 0 var(--space-1);
+    font-size: var(--text-2xl);
+    color: var(--on-felt);
+  }
+
+  .felt__line {
+    margin: 0;
+    max-width: 44rem;
+  }
+
+  .chips {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-2) var(--space-3);
+    margin-top: var(--space-4);
+  }
+
+  .chips[hidden] {
+    display: none;
+  }
+
+  .chips__label {
+    font-size: var(--text-xs);
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  .chips__list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+  }
+
+  .chip {
+    min-height: 2.25rem;
+    padding: 0.3em 0.9em;
+    border: 1.5px solid rgb(246 239 227 / 0.5);
+    border-radius: var(--radius-pill);
+    background: transparent;
+    color: var(--on-felt);
+    font: inherit;
+    font-size: var(--text-sm);
+    font-weight: 600;
+    cursor: pointer;
+    transition: background var(--transition), border-color var(--transition), color var(--transition);
+  }
+
+  .chip:hover {
+    border-color: var(--on-felt);
+  }
+
+  .chip:focus-visible,
+  .deck:focus-visible,
+  .felt__all:focus-visible {
+    outline: 3px solid var(--brand-lamplight);
+    outline-offset: 3px;
+  }
+
+  .chip[aria-pressed='true'] {
+    border-color: var(--on-felt);
+    background: var(--on-felt);
+    color: var(--brand-walnut);
+  }
+
+  /* On a phone a topic's series are one row to swipe, so the cards stay near the top of the felt. */
+  @container (max-width: 38rem) {
+    .chips:not([hidden]) {
+      display: block;
+    }
+
+    .chips__label {
+      display: block;
+      margin-bottom: var(--space-2);
+    }
+
+    .chips__list {
+      flex-wrap: nowrap;
+      margin-inline: calc(-1 * clamp(1.25rem, 4cqw, 2.5rem));
+      padding: 3px clamp(1.25rem, 4cqw, 2.5rem);
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+
+    .chips__list::-webkit-scrollbar {
+      display: none;
+    }
+
+    .chip {
+      flex: none;
+      white-space: nowrap;
+    }
+  }
+
+  .felt__play {
+    display: grid;
+    gap: var(--space-4);
+    margin-block: var(--space-5);
+  }
+
+  .hand {
+    display: grid;
+    gap: var(--space-3);
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  /* The deck is the button for the next hand. On a phone it is a bar under the cards. */
+  .deck {
+    display: flex;
+    align-items: center;
+    gap: var(--space-4);
+    padding: var(--space-3) var(--space-4);
+    border: 1.5px solid rgb(246 239 227 / 0.4);
+    border-radius: var(--radius-lg);
+    background: rgb(0 0 0 / 0.12);
+    color: var(--on-felt);
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
+    transition: background var(--transition), border-color var(--transition);
+  }
+
+  .deck:hover {
+    border-color: var(--on-felt);
+    background: rgb(0 0 0 / 0.2);
+  }
+
+  .deck[hidden] {
+    display: none;
+  }
+
+  .deck__stack {
+    position: relative;
+    flex: none;
+    width: 2.6rem;
+    height: 3.6rem;
+  }
+
+  .deck__card {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    border-radius: 14%/10%;
+    background: var(--brand-walnut);
+    box-shadow:
+      inset 0 0 0 2px var(--brand-walnut),
+      inset 0 0 0 3px rgb(224 162 59 / 0.75),
+      0 2px 6px rgb(0 0 0 / 0.35);
+    color: var(--brand-parchment);
+    transition: rotate 240ms cubic-bezier(0.2, 0.8, 0.2, 1), translate 240ms cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+
+  .deck__card:nth-child(1) {
+    rotate: -7deg;
+    translate: -3px 2px;
+  }
+
+  .deck__card:nth-child(2) {
+    rotate: 4deg;
+    translate: 2px 1px;
+  }
+
+  .deck__card svg {
+    width: 56%;
+    opacity: 0.92;
+  }
+
+  .deck:hover .deck__card:nth-child(3) {
+    rotate: 3deg;
+    translate: 0 -6px;
+  }
+
+  .deck__text {
+    display: grid;
+    gap: 0.1em;
+  }
+
+  .deck__label {
+    font-weight: 700;
+  }
+
+  .deck__left {
+    font-size: var(--text-sm);
+  }
+
+  .felt__all {
+    display: inline-block;
+    color: var(--on-felt);
+    font-weight: 650;
+    text-decoration: underline;
+    text-decoration-color: rgb(246 239 227 / 0.5);
+    text-underline-offset: 0.25em;
+  }
+
+  .felt__all::after {
+    content: ' \2192';
+  }
+
+  .felt__all:hover {
+    color: var(--on-felt);
+    text-decoration-color: currentColor;
+  }
+
+  /* Room for three cards in a row. */
+  @container (min-width: 48rem) {
+    .hand {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: var(--space-4);
+    }
+  }
+
+  /* Wider still: the deck stands to the right of the hand, like on a real table. */
+  @container (min-width: 62rem) {
+    .felt__play {
+      grid-template-columns: minmax(0, 1fr) auto;
+      align-items: stretch;
+      gap: var(--space-5);
+    }
+
+    .deck {
+      flex-direction: column;
+      justify-content: center;
+      width: 10rem;
+      padding: var(--space-4) var(--space-2);
+      border-color: transparent;
+      background: transparent;
+      text-align: center;
+    }
+
+    .deck:hover {
+      border-color: transparent;
+      background: rgb(0 0 0 / 0.12);
+    }
+
+    .deck__stack {
+      width: 5.25rem;
+      height: 7.25rem;
+      margin-bottom: var(--space-2);
+    }
+
+    .deck__card {
+      box-shadow:
+        inset 0 0 0 4px var(--brand-walnut),
+        inset 0 0 0 5px rgb(224 162 59 / 0.75),
+        0 3px 10px rgb(0 0 0 / 0.35);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .deck__card {
+      transition: none;
+    }
+  }
+</style>
