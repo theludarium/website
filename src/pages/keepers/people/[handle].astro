@@ -12,9 +12,11 @@ const { keeper } = Astro.props as { keeper: Keeper };
 const copies = copiesKeptBy(keeper.handle)
   .map((copy) => ({ copy, card: cardById(copy.card)! }))
   .filter((r) => r.card);
+const storied = copies.find((r) => r.copy.story);
 ---
 
 <BaseLayout
+  noindex={keeper.sample}
   title={`${keeper.name}, Keeper of Serialized Magic Cards`}
   description={`${keeper.name}${keeper.region ? ` of ${keeper.region}` : ''} keeps ${copies.length} serialized Magic ${copies.length === 1 ? 'card' : 'cards'}. Meet them and read their story on The Keepers.`.slice(0, 160)}
 >
@@ -22,9 +24,9 @@ const copies = copiesKeptBy(keeper.handle)
     <div class="container">
       <p class="eyebrow"><a href="/keepers/">The Keepers</a></p>
       <h1>{keeper.name}</h1>
-      {keeper.region && <p class="kp-muted">{keeper.region}{keeper.since && ` · keeper since ${keeper.since}`}</p>}
+      {keeper.region && <p class="kp-muted">{keeper.region}{keeper.since && ` · Keeper since ${keeper.since}`}</p>}
       {keeper.bio && <p class="lede">{keeper.bio}</p>}
-      {keeper.story && <a class="button" href={`/articles/${keeper.story}/`}>Read {keeper.name}'s story</a>}
+      {storied && <a class="button" href={`${copyUrl(storied.card, storied.copy.serial)}#interview`}>Watch {keeper.name}'s interview</a>}
     </div>
   </section>
   <section class="section">

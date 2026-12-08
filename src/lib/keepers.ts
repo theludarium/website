@@ -8,6 +8,8 @@
 import cardData from '@/data/keepers/cards.json';
 import copyData from '@/data/keepers/copies.json';
 import keeperData from '@/data/keepers/keepers.json';
+import sampleData from '@/data/keepers/sample.json';
+import { IS_PREVIEW } from '@/lib/env';
 
 export type Card = (typeof cardData.cards)[number];
 
@@ -37,7 +39,7 @@ export interface Copy {
   grade?: { company: string; grade: string; cert?: string } | null;
   /** Oldest first. The last event is how the current Keeper got it. */
   history?: OwnershipEvent[];
-  /** Slug of a Keeper Story article about this copy. */
+  /** Id of the Keeper Story (a file in src/content/keeper-stories/) about this copy. */
   story?: string | null;
   /** A line in the Keeper's own words, shown on the seat and the copy page. */
   quote?: string | null;
@@ -49,15 +51,25 @@ export interface Keeper {
   name: string;
   region: string | null;
   bio?: string;
-  /** Slug of their Keeper Story article, once published. */
-  story?: string | null;
+  /** Photo in public/keepers/people/, shown only with the Keeper's OK. */
+  photo?: string | null;
+  photoAlt?: string;
+  /** Their game store or playgroup, in their words: "Game On in Fishers". */
+  table?: string;
+  /** Magic formats they play, lowercase: "commander", "cube", "draft". */
+  formats?: string[];
+  /** Year they first appeared on The Keepers. */
   since?: string;
+  /** Made up to show the layout on previews. Never built on the live site. */
+  sample?: boolean;
 }
 
 export const CARDS: Card[] = cardData.cards;
 export const CARDS_FETCHED = cardData.fetched;
-export const COPIES = copyData.copies as Copy[];
-export const KEEPERS = keeperData.keepers as Keeper[];
+// Previews also build one made-up copy, Keeper, and story (src/data/keepers/sample.json)
+// so the copy page can be reviewed before real ones exist. The live site never does.
+export const COPIES = [...copyData.copies, ...(IS_PREVIEW ? sampleData.copies : [])] as Copy[];
+export const KEEPERS = [...keeperData.keepers, ...(IS_PREVIEW ? sampleData.keepers : [])] as Keeper[];
 
 /** Copies that count as found: someone has seen them. */
 const FOUND: CopyStatus[] = ['sighted', 'claimed', 'verified', 'disputed'];

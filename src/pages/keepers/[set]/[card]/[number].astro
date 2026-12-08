@@ -1,9 +1,30 @@
 ---
-// One physical copy: its number, its Keeper, how it changed hands, and its story.
-// Built only for copies in src/data/keepers/copies.json.
+// One physical copy: its number, its Keeper, the interview with them, how the
+// card changed hands, and where to go next. Built only for copies in
+// src/data/keepers/copies.json (plus the sample copy on previews).
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import KeepersNotice from '@/components/keepers/KeepersNotice.astro';
-import { COPIES, cardById, cardUrl, formatSerial, keeperBy, keeperUrl, notable, setUrl, type Card, type Copy } from '@/lib/keepers';
+import KeeperInterview from '@/components/keepers/KeeperInterview.astro';
+import NewsletterForm from '@/components/NewsletterForm.astro';
+import { getArticles, articleUrl } from '@/lib/articles';
+import { getKeeperStories, isoMinutes } from '@/lib/keeper-stories';
+import { SITE } from '@/lib/site';
+import {
+  COPIES,
+  cardById,
+  cardUrl,
+  copiesKeptBy,
+  copyAt,
+  copyUrl,
+  formatSerial,
+  keeperBy,
+  keeperUrl,
+  notable,
+  setUrl,
+  type Card,
+  type Copy,
+} from '@/lib/keepers';
+import '@/styles/prose.css';
 
 export function getStaticPaths() {
   return COPIES.flatMap((copy) => {
@@ -16,6 +37,11 @@ const { card, copy } = Astro.props as { card: Card; copy: Copy };
 const keeper = keeperBy(copy.keeper);
 const serial = formatSerial(copy.serial, card.run);
 const note = notable(copy.serial, card.run);
+const stories = await getKeeperStories();
+const story = stories.find((s) => s.data.card === card.id && s.data.serial === copy.serial);
+const isSample = Boolean(keeper?.sample || story?.data.sample);
+const quote = story?.data.pullQuote ?? copy.quote;
+
 const how: Record<string, string> = { pulled: 'Pulled from a pack', bought: 'Bought', traded: 'Traded for', gift: 'A gift', other: 'Changed hands' };
 const proof: Record<string, string> = {
   graded: 'Verified by its grading certificate',
@@ -31,13 +57,101 @@ const statusLine: Record<string, string> = {
   disputed: 'More than one person has claimed this copy. We are sorting it out.',
 };
 const title = `${card.name} ${serial}${keeper ? `, kept by ${keeper.name}` : ''}`;
+const description = (
+  story?.data.summary ??
+  `${card.name} number ${serial} from ${card.setName}. ${keeper ? `Kept by ${keeper.name}. ` : ''}How it was found, who holds it, and its story.`
+).slice(0, 160);
+
+// The Keeper's other cards.
+const otherCopies = keeper
+  ? copiesKeptBy(keeper.handle)
+      .filter((c) => !(c.card === copy.card && c.serial === copy.serial))
+      .map((c) => ({ copy: c, card: cardById(c.card)! }))
+      .filter((r) => r.card)
+  : [];
+
+// The seats on either side of this one on the card's board.
+const span = 5;
+const first = Math.max(1, Math.min(copy.serial - span, card.run - span * 2));
+const last = Math.min(card.run, first + span * 2);
+const neighbors = Array.from({ length: last - first + 1 }, (_, i) => first + i).map((n) => ({ n, copy: copyAt(card, n) }));
+
+// Other Keeper Stories, newest first.
+const moreStories = stories
+  .filter((s) => !(s.data.card === card.id && s.data.serial === copy.serial))
+  .sort((a, b) => b.data.publishedOn.valueOf() - a.data.publishedOn.valueOf())
+  .map((s) => {
+    const c = cardById(s.data.card);
+    const k = c ? keeperBy(copyAt(c, s.data.serial)?.keeper) : undefined;
+    return c ? { story: s, card: c, keeper: k } : null;
+  })
+  .filter((r) => r !== null)
+  .slice(0, 3);
+
+// Reading that fits what this Keeper plays: their formats first, then Magic in general.
+const formats = (keeper?.formats ?? []).map((f) => f.toLowerCase());
+const articles = await getArticles();
+const magicTag = 'Magic: The Gathering and Cube';
+const score = (tags: string[]) => {
+  const lower = tags.map((t) => t.toLowerCase());
+  const formatHits = formats.filter((f) => lower.some((t) => t.includes(f))).length;
+  return formatHits * 2 + (tags.includes(magicTag) ? 1 : 0);
+};
+const reading = articles
+  .map((a) => ({ a, s: score(a.data.tags) }))
+  .filter((r) => r.s > 0)
+  .sort((x, y) => y.s - x.s || y.a.data.pubDate.valueOf() - x.a.data.pubDate.valueOf())
+  .slice(0, 3)
+  .map((r) => r.a);
+const playsCube = formats.includes('cube');
+
+const pageUrl = new URL(Astro.url.pathname, Astro.site).href;
+const shareImage = `/og/keepers/${card.setSlug}/${card.slug}/${copy.serial}.png`;
+const structuredData = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'The Keepers', item: `${SITE.url}/keepers/` },
+      { '@type': 'ListItem', position: 2, name: card.setName, item: `${SITE.url}${setUrl(card.setSlug)}` },
+      { '@type': 'ListItem', position: 3, name: card.name, item: `${SITE.url}${cardUrl(card)}` },
+      { '@type': 'ListItem', position: 4, name: `Number ${serial}`, item: pageUrl },
+    ],
+  },
+  ...(story?.data.youtubeId
+    ? [
+        {
+          '@context': 'https://schema.org',
+          '@type': 'VideoObject',
+          name: `${keeper ? `${keeper.name} on ` : ''}${card.name} ${serial}`,
+          description: story.data.summary,
+          thumbnailUrl: [`https://i.ytimg.com/vi/${story.data.youtubeId}/hqdefault.jpg`, new URL(shareImage, Astro.site).href],
+          uploadDate: story.data.publishedOn.toISOString(),
+          ...(story.data.minutes ? { duration: isoMinutes(story.data.minutes) } : {}),
+          embedUrl: `https://www.youtube-nocookie.com/embed/${story.data.youtubeId}`,
+          contentUrl: `https://www.youtube.com/watch?v=${story.data.youtubeId}`,
+          publisher: { '@id': `${SITE.url}/#organization` },
+        },
+      ]
+    : []),
+];
+const initials = keeper ? keeper.name.split(/\s+/).map((w) => w[0]).slice(0, 2).join('').toUpperCase() : '';
 ---
 
-<BaseLayout
-  title={title}
-  description={`${card.name} number ${serial} from ${card.setName}. ${keeper ? `Kept by ${keeper.name}. ` : ''}How it was found, who holds it, and its story on The Keepers.`.slice(0, 160)}
-  image={card.image?.art}
->
+<BaseLayout title={title} description={description} image={shareImage} imageAlt={`${card.name}, number ${serial}`} noindex={isSample}>
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(structuredData)} />
+
+  {
+    isSample && (
+      <div class="kp-sample" role="note">
+        <div class="container">
+          <strong>Sample page.</strong> This Keeper and interview are made up to show the layout. It is built only on
+          previews and never appears on theludarium.com.
+        </div>
+      </div>
+    )
+  }
+
   <section class="kp-copy">
     <div class="container kp-copy__grid">
       <div class="kp-copy__img">
@@ -46,10 +160,10 @@ const title = `${card.name} ${serial}${keeper ? `, kept by ${keeper.name}` : ''}
       </div>
       <div>
         <p class="eyebrow">
-          <a href={setUrl(card.setSlug)}>{card.setName}</a> / <a href={cardUrl(card)}>{card.name}</a>
+          <a href="/keepers/">The Keepers</a> / <a href={setUrl(card.setSlug)}>{card.setName}</a> / <a href={cardUrl(card)}>{card.name}</a>
         </p>
-        <h1>Number {serial}</h1>
-        {note && <p class="kp-note">{note}</p>}
+        <h1>{card.name} <span class="kp-copy__num">{serial}</span></h1>
+        {note && <p class="kp-note">Notable number: {note.toLowerCase()}</p>}
         {
           keeper ? (
             <p class="lede">
@@ -60,47 +174,206 @@ const title = `${card.name} ${serial}${keeper ? `, kept by ${keeper.name}` : ''}
             <p class="lede">{statusLine[copy.status]}</p>
           )
         }
-        {copy.quote && <blockquote class="kp-quote">{copy.quote}</blockquote>}
+        {quote && <blockquote class="kp-quote">“{quote}”</blockquote>}
+        {story && <a class="button" href="#interview">{story.data.youtubeId ? 'Watch the interview' : 'Read the interview'}</a>}
         <dl class="kp-facts">
           <div><dt>Status</dt><dd>{statusLine[copy.status]}</dd></div>
           <div><dt>Proof</dt><dd>{proof[copy.proof]}{copy.verifiedOn && `, ${copy.verifiedOn}`}</dd></div>
           {copy.grade && <div><dt>Grade</dt><dd>{copy.grade.company} {copy.grade.grade}</dd></div>}
         </dl>
-        {
-          copy.history && copy.history.length > 0 && (
-            <>
-              <h2>How it got here</h2>
-              <ol class="kp-history">
-                {copy.history.map((e) => {
-                  const who = keeperBy(e.keeper);
-                  return (
-                    <li>
-                      <strong>{how[e.how]}</strong>
-                      {e.when && <span> · {e.when}</span>}
-                      {who && <span> · by <a href={keeperUrl(who.handle)}>{who.name}</a></span>}
-                      {e.where && <p>{e.where}</p>}
-                      {e.price && <p>{e.price.amount.toLocaleString('en-US', { style: 'currency', currency: e.price.currency, maximumFractionDigits: 0 })}</p>}
-                      {e.confidence !== 'confirmed' && <p class="kp-muted">{e.confidence === 'likely' ? 'Likely, from records' : 'As reported'}</p>}
-                    </li>
-                  );
-                })}
-              </ol>
-            </>
-          )
-        }
-        {copy.story && <a class="button" href={`/articles/${copy.story}/`}>Read the story</a>}
-        <p class="kp-muted kp-copy__fix">
-          Is this your card, or is something here wrong? <a href={`/keepers/claim/?card=${card.id}&serial=${copy.serial}`}>Tell us</a>.
-        </p>
       </div>
     </div>
   </section>
+
+  {story && <KeeperInterview story={story} card={card} keeperName={keeper?.name} />}
+
+  <section class="section kp-copy-more">
+    <div class="container kp-copy-more__grid">
+      {
+        keeper && (
+          <article class="card kp-keeper" aria-labelledby="kp-keeper-title">
+            {keeper.photo ? (
+              <img class="kp-keeper__photo" src={keeper.photo} alt={keeper.photoAlt ?? keeper.name} width="160" height="160" loading="lazy" />
+            ) : (
+              <span class="kp-keeper__photo kp-keeper__initials" aria-hidden="true">{initials}</span>
+            )}
+            <div>
+              <p class="eyebrow">The Keeper</p>
+              <h2 id="kp-keeper-title">{keeper.name}</h2>
+              {keeper.region && <p class="kp-muted">{keeper.region}{keeper.since && ` · Keeper since ${keeper.since}`}</p>}
+              {keeper.bio && <p>{keeper.bio}</p>}
+              <dl class="kp-facts kp-facts--tight">
+                {keeper.table && <div><dt>Plays at</dt><dd>{keeper.table}</dd></div>}
+                {formats.length > 0 && <div><dt>Formats</dt><dd>{(keeper.formats ?? []).join(', ')}</dd></div>}
+              </dl>
+              {otherCopies.length > 0 && (
+                <p>
+                  Also keeps{' '}
+                  {otherCopies.map(({ copy: c, card: k }, i) => (
+                    <>
+                      {i > 0 && (i === otherCopies.length - 1 ? ' and ' : ', ')}
+                      <a href={copyUrl(k, c.serial)}>{k.name} {formatSerial(c.serial, k.run)}</a>
+                    </>
+                  ))}
+                  .
+                </p>
+              )}
+              <a href={keeperUrl(keeper.handle)}>All about {keeper.name}</a>
+            </div>
+          </article>
+        )
+      }
+
+      {
+        copy.history && copy.history.length > 0 && (
+          <article class="card kp-panel" aria-labelledby="kp-history-title">
+            <h2 id="kp-history-title">How it got here</h2>
+            <ol class="kp-history">
+              {copy.history.map((e) => {
+                const who = keeperBy(e.keeper);
+                return (
+                  <li>
+                    <strong>{how[e.how]}</strong>
+                    {e.when && <span> · {e.when}</span>}
+                    {who && <span> · by <a href={keeperUrl(who.handle)}>{who.name}</a></span>}
+                    {e.where && <p>{e.where}</p>}
+                    {e.price && <p>{e.price.amount.toLocaleString('en-US', { style: 'currency', currency: e.price.currency, maximumFractionDigits: 0 })}</p>}
+                    {e.confidence !== 'confirmed' && <p class="kp-muted">{e.confidence === 'likely' ? 'Likely, from records' : 'As reported'}</p>}
+                  </li>
+                );
+              })}
+            </ol>
+          </article>
+        )
+      }
+
+      <article class="card kp-panel" aria-labelledby="kp-card-title">
+        <h2 id="kp-card-title">About the card</h2>
+        <dl class="kp-facts kp-facts--tight">
+          <div><dt>Set</dt><dd><a href={setUrl(card.setSlug)}>{card.setName}</a></dd></div>
+          <div><dt>Released</dt><dd>{card.released}</dd></div>
+          <div><dt>Collector number</dt><dd>{card.collectorNumber}</dd></div>
+          <div><dt>Print run</dt><dd>{card.run === 1 ? 'One of one' : `${card.run} numbered copies`}</dd></div>
+          {card.treatment && <div><dt>Treatment</dt><dd>{card.treatment}</dd></div>}
+          <div><dt>Artist</dt><dd>{card.artist}</dd></div>
+        </dl>
+        <p class="kp-links">
+          <a href={cardUrl(card)}>Every copy of this card</a>
+          {card.scryfall && <a href={card.scryfall} rel="noopener">See it on Scryfall</a>}
+        </p>
+      </article>
+
+      {
+        card.run > 1 && (
+          <article class="card kp-panel" aria-labelledby="kp-near-title">
+            <h2 id="kp-near-title">Its neighbors</h2>
+            <p class="kp-muted">The seats on either side of {serial} on the {card.name} board.</p>
+            <ol class="kp-near">
+              {neighbors.map(({ n, copy: c }) => {
+                const here = n === copy.serial;
+                const kept = c && (c.status === 'verified' || c.status === 'claimed');
+                const href = c ? copyUrl(card, n) : `/keepers/claim/?card=${card.id}&serial=${n}`;
+                return (
+                  <li>
+                    <a
+                      class:list={['kp-near__seat', { 'is-here': here, 'is-kept': kept, 'has-story': c?.story }]}
+                      href={href}
+                      aria-current={here ? 'page' : undefined}
+                      title={here ? 'This copy' : c ? 'Has a Keeper' : 'Still out there. Is it yours?'}
+                    >
+                      {n}
+                    </a>
+                  </li>
+                );
+              })}
+            </ol>
+          </article>
+        )
+      }
+    </div>
+  </section>
+
+  {
+    moreStories.length > 0 && (
+      <section class="section kp-stories" aria-labelledby="kp-stories-title">
+        <div class="container">
+          <h2 id="kp-stories-title">More Keeper Stories</h2>
+          <ul class="kp-story-list">
+            {moreStories.map(({ story: s, card: c, keeper: k }) => (
+              <li class="card">
+                <a href={`${copyUrl(c, s.data.serial)}#interview`}>
+                  {c.image && <img src={c.image.art} alt="" width="626" height="457" loading="lazy" />}
+                  <span class="kp-story-list__serial">{formatSerial(s.data.serial, c.run)}</span>
+                  <strong>{c.name}</strong>
+                  {k && <span class="kp-muted">Kept by {k.name}</span>}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+    )
+  }
+
+  {
+    (reading.length > 0 || playsCube) && (
+      <section class="section kp-reading" aria-labelledby="kp-reading-title">
+        <div class="container">
+          <h2 id="kp-reading-title">{keeper ? `If you play like ${keeper.name.split(' ')[0]}` : 'More Magic at The Ludarium'}</h2>
+          <ul class="kp-reading__list">
+            {playsCube && (
+              <li class="card">
+                <a href="/cube-commonwealth/">
+                  <span class="eyebrow">Community</span>
+                  <strong>The Cube Commonwealth</strong>
+                  <span class="kp-muted">Indianapolis Cube drafters, a shared Cube library, and events.</span>
+                </a>
+              </li>
+            )}
+            {reading.map((a) => (
+              <li class="card">
+                <a href={articleUrl(a)}>
+                  <span class="eyebrow">{a.data.category}</span>
+                  <strong>{a.data.title}</strong>
+                  <span class="kp-muted">{a.data.description}</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+    )
+  }
+
+  <section class="section kp-copy-cta">
+    <div class="container kp-copy-cta__grid">
+      <div class="card kp-copy-cta__claim">
+        <h2>Keep a copy of {card.name}?</h2>
+        <p>Claim your seat on its board, and if you like, tell us its story on a short video call.</p>
+        <a class="button" href={`/keepers/claim/?card=${card.id}`}>Claim your card and tell your story</a>
+      </div>
+      <div class="card kp-copy-cta__news">
+        <h2>Meet the next Keeper</h2>
+        <p>New Keeper Stories, Magic and Cube notes, and game night ideas, by email.</p>
+        <NewsletterForm letters={playsCube ? 'cube' : 'general'} id="kp-copy-newsletter" />
+      </div>
+    </div>
+    <p class="container kp-muted kp-copy__fix">
+      Is this your card, or is something here wrong? <a href={`/keepers/claim/?card=${card.id}&serial=${copy.serial}`}>Tell us</a>.
+    </p>
+  </section>
+
   <KeepersNotice />
 </BaseLayout>
 
 <style>
+  .kp-sample {
+    padding-block: var(--space-3);
+    background: var(--color-accent-soft);
+    font-size: var(--text-sm);
+  }
   .kp-copy {
-    padding-block: var(--space-8);
+    padding-block: var(--space-8) var(--space-6);
   }
   .kp-copy__grid {
     display: grid;
@@ -114,6 +387,13 @@ const title = `${card.name} ${serial}${keeper ? `, kept by ${keeper.name}` : ''}
   }
   .kp-copy__img {
     position: relative;
+    width: min(100%, 16rem);
+    margin-inline: auto;
+  }
+  @media (min-width: 800px) {
+    .kp-copy__img {
+      width: auto;
+    }
   }
   .kp-copy__img img {
     width: 100%;
@@ -137,6 +417,12 @@ const title = `${card.name} ${serial}${keeper ? `, kept by ${keeper.name}` : ''}
   .kp-copy .eyebrow a {
     color: inherit;
   }
+  .kp-copy__num {
+    display: block;
+    font-family: var(--font-mono);
+    font-size: 0.55em;
+    color: var(--color-text-muted);
+  }
   .kp-note {
     display: inline-block;
     margin: 0 0 var(--space-3);
@@ -151,14 +437,19 @@ const title = `${card.name} ${serial}${keeper ? `, kept by ${keeper.name}` : ''}
     padding-left: var(--space-4);
     border-left: 3px solid var(--color-cta);
     font-family: var(--font-display);
-    font-size: var(--text-lg);
+    font-size: var(--text-xl);
     font-style: italic;
   }
   .kp-facts {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(12rem, 1fr));
     gap: var(--space-4);
-    margin: var(--space-5) 0;
+    margin: var(--space-6) 0 0;
+  }
+  .kp-facts--tight {
+    grid-template-columns: repeat(auto-fill, minmax(10rem, 1fr));
+    gap: var(--space-3);
+    margin: var(--space-4) 0;
   }
   .kp-facts dt {
     font-size: var(--text-xs);
@@ -169,16 +460,168 @@ const title = `${card.name} ${serial}${keeper ? `, kept by ${keeper.name}` : ''}
   .kp-facts dd {
     margin: 0;
   }
+  .kp-copy-more__grid {
+    display: grid;
+    gap: var(--space-5);
+  }
+  @media (min-width: 900px) {
+    .kp-copy-more__grid {
+      grid-template-columns: 1fr 1fr;
+    }
+    .kp-keeper {
+      grid-column: 1 / -1;
+    }
+  }
+  .kp-panel,
+  .kp-keeper {
+    padding: var(--space-6);
+  }
+  .kp-panel h2,
+  .kp-keeper h2 {
+    margin-top: 0;
+  }
+  .kp-keeper {
+    display: grid;
+    gap: var(--space-5);
+    align-items: start;
+  }
+  @media (min-width: 640px) {
+    .kp-keeper {
+      grid-template-columns: 8rem 1fr;
+    }
+  }
+  .kp-keeper__photo {
+    width: 8rem;
+    height: 8rem;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+  .kp-keeper__initials {
+    display: grid;
+    place-items: center;
+    background: var(--color-primary);
+    color: var(--color-on-primary);
+    font-family: var(--font-display);
+    font-size: var(--text-3xl);
+  }
+  .kp-keeper .eyebrow {
+    margin: 0;
+  }
   .kp-history {
     display: grid;
     gap: var(--space-4);
-    margin: var(--space-4) 0 var(--space-6);
+    margin: var(--space-4) 0 0;
     padding-left: var(--space-5);
     border-left: 2px solid var(--color-border);
     list-style: none;
   }
   .kp-history p {
     margin: var(--space-1) 0 0;
+  }
+  .kp-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2) var(--space-5);
+    margin: 0;
+  }
+  .kp-near {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(2.75rem, 1fr));
+    gap: var(--space-2);
+    margin: var(--space-4) 0 0;
+    padding: 0;
+    list-style: none;
+  }
+  .kp-near__seat {
+    display: grid;
+    place-items: center;
+    aspect-ratio: 1;
+    border-radius: 30%;
+    background: var(--color-bg);
+    box-shadow: inset 0 0 0 1px var(--color-border);
+    color: var(--color-text-muted);
+    font-family: var(--font-mono);
+    font-size: var(--text-sm);
+    text-decoration: none;
+  }
+  .kp-near__seat.is-kept {
+    background: var(--color-primary);
+    box-shadow: none;
+    color: var(--color-on-primary);
+  }
+  .kp-near__seat.has-story {
+    box-shadow:
+      0 0 0 2px var(--color-surface),
+      0 0 0 4px var(--color-cta);
+  }
+  .kp-near__seat.is-here {
+    transform: scale(1.15);
+    font-weight: 700;
+  }
+  .kp-story-list,
+  .kp-reading__list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr));
+    gap: var(--space-5);
+    margin: var(--space-5) 0 0;
+    padding: 0;
+    list-style: none;
+  }
+  .kp-story-list li,
+  .kp-reading__list li {
+    padding: 0;
+    overflow: hidden;
+  }
+  .kp-story-list a,
+  .kp-reading__list a {
+    display: grid;
+    gap: var(--space-1);
+    height: 100%;
+    color: inherit;
+    text-decoration: none;
+  }
+  .kp-reading__list a {
+    padding: var(--space-5);
+  }
+  .kp-reading__list .eyebrow {
+    margin: 0;
+  }
+  .kp-reading__list .kp-muted {
+    font-size: var(--text-sm);
+  }
+  .kp-story-list img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+  }
+  .kp-story-list a > :not(img) {
+    padding-inline: var(--space-5);
+  }
+  .kp-story-list a > :last-child {
+    padding-bottom: var(--space-5);
+  }
+  .kp-story-list__serial {
+    padding-top: var(--space-4);
+    font-family: var(--font-mono);
+    font-size: var(--text-sm);
+    color: var(--color-accent);
+  }
+  .kp-copy-cta__grid {
+    display: grid;
+    gap: var(--space-5);
+  }
+  @media (min-width: 900px) {
+    .kp-copy-cta__grid {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+  .kp-copy-cta__claim,
+  .kp-copy-cta__news {
+    padding: var(--space-7);
+  }
+  .kp-copy-cta h2 {
+    margin-top: 0;
   }
   .kp-muted {
     color: var(--color-text-muted);

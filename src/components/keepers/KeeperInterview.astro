@@ -1,0 +1,274 @@
+---
+// The interview on a copy page: the YouTube video (loaded only when someone presses
+// play, from youtube-nocookie.com), its chapters, the written version, and the
+// full transcript folded at the bottom.
+import type { Card } from '@/lib/keepers';
+import { chapterSeconds, type KeeperStory } from '@/lib/keeper-stories';
+import { INTERVIEWER } from '@/lib/keepers-interview';
+import { render } from 'astro:content';
+
+interface Props {
+  story: KeeperStory;
+  card: Card;
+  keeperName?: string;
+}
+
+const { story, card, keeperName } = Astro.props;
+const { Content } = await render(story);
+const d = story.data;
+const who = keeperName ?? 'the Keeper';
+const recorded = d.recordedOn.toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
+const videoTitle = `${who} on ${card.name}, an interview from The Keepers`;
+---
+
+<section class="section kp-interview" id="interview" aria-labelledby="kp-interview-title">
+  <div class="container">
+    <p class="eyebrow">The interview</p>
+    <h2 id="kp-interview-title">A conversation with {who}</h2>
+    <p class="kp-interview__meta">
+      With {INTERVIEWER}{d.minutes && <> · {d.minutes} minutes</>} · Recorded {recorded}
+    </p>
+
+    <div class="kp-interview__grid">
+      <div class="kp-video" data-kp-video={d.youtubeId ?? ''} data-title={videoTitle}>
+        {
+          d.youtubeId ? (
+            <button class="kp-video__poster" type="button" data-kp-play="0" aria-label={`Play the interview: ${videoTitle}`}>
+              {card.image && <img src={card.image.art} alt="" width="626" height="457" loading="lazy" />}
+              <span class="kp-video__play" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="28" height="28"><path fill="currentColor" d="M8 5v14l11-7z" /></svg>
+              </span>
+              <span class="kp-video__label">Watch the interview</span>
+            </button>
+          ) : (
+            <div class="kp-video__poster kp-video__poster--soon">
+              {card.image && <img src={card.image.art} alt="" width="626" height="457" loading="lazy" />}
+              <span class="kp-video__label">Video coming soon</span>
+            </div>
+          )
+        }
+      </div>
+
+      {
+        d.chapters.length > 0 && (
+          <nav class="kp-chapters card" aria-label="Chapters">
+            <h3>Chapters</h3>
+            <ol>
+              {d.chapters.map((c) => (
+                <li>
+                  {d.youtubeId ? (
+                    <button type="button" data-kp-play={chapterSeconds(c.at)}>
+                      <span class="kp-chapters__at">{c.at}</span> {c.title}
+                    </button>
+                  ) : (
+                    <span>
+                      <span class="kp-chapters__at">{c.at}</span> {c.title}
+                    </span>
+                  )}
+                </li>
+              ))}
+            </ol>
+            {d.youtubeId && (
+              <a class="kp-chapters__yt" href={`https://www.youtube.com/watch?v=${d.youtubeId}`} rel="noopener">
+                Watch on YouTube
+              </a>
+            )}
+          </nav>
+        )
+      }
+    </div>
+
+    <div class="kp-written">
+      <h3 class="kp-written__title">The conversation, written down</h3>
+      <div class="prose-article">
+        <Content />
+      </div>
+      {
+        d.transcript && (
+          <details class="kp-transcript">
+            <summary>Read the full transcript</summary>
+            <div class="kp-transcript__text">{d.transcript}</div>
+          </details>
+        )
+      }
+    </div>
+  </div>
+</section>
+
+<script>
+  // Swap the poster for the player on the first press, then let chapters jump around.
+  for (const box of document.querySelectorAll<HTMLElement>('[data-kp-video]')) {
+    const id = box.dataset.kpVideo;
+    if (!id) continue;
+    const section = box.closest('.kp-interview');
+    const play = (start: number) => {
+      const frame = document.createElement('iframe');
+      frame.src = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0&start=${start}`;
+      frame.title = box.dataset.title ?? 'Interview';
+      frame.allow = 'accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture';
+      frame.allowFullscreen = true;
+      box.replaceChildren(frame);
+      box.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    };
+    section?.querySelectorAll<HTMLButtonElement>('[data-kp-play]').forEach((b) =>
+      b.addEventListener('click', () => play(Number(b.dataset.kpPlay) || 0)),
+    );
+  }
+</script>
+
+<style>
+  .kp-interview {
+    background: var(--color-surface-alt);
+  }
+  .kp-interview h2 {
+    margin-top: 0;
+  }
+  .kp-interview .eyebrow {
+    margin: 0;
+  }
+  .kp-interview__meta {
+    color: var(--color-text-muted);
+    font-size: var(--text-sm);
+  }
+  .kp-interview__grid {
+    display: grid;
+    gap: var(--space-5);
+    margin-top: var(--space-5);
+    align-items: start;
+  }
+  @media (min-width: 900px) {
+    .kp-interview__grid {
+      grid-template-columns: 2fr 1fr;
+    }
+  }
+  .kp-video {
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    border-radius: var(--radius-lg);
+    background: var(--brand-walnut);
+    box-shadow: var(--shadow-lg);
+  }
+  .kp-video :global(iframe) {
+    width: 100%;
+    height: 100%;
+    border: 0;
+  }
+  .kp-video__poster {
+    position: relative;
+    display: grid;
+    place-items: center;
+    width: 100%;
+    height: 100%;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: var(--brand-parchment);
+    cursor: pointer;
+  }
+  .kp-video__poster--soon {
+    cursor: default;
+  }
+  .kp-video__poster img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(0.55);
+  }
+  .kp-video__play {
+    position: relative;
+    display: grid;
+    place-items: center;
+    width: 4.5rem;
+    height: 4.5rem;
+    border-radius: 50%;
+    background: var(--color-cta);
+    color: var(--color-on-cta);
+    box-shadow: var(--shadow-md);
+    transition: transform var(--transition);
+  }
+  .kp-video__poster:hover .kp-video__play,
+  .kp-video__poster:focus-visible .kp-video__play {
+    transform: scale(1.08);
+  }
+  .kp-video__label {
+    position: absolute;
+    left: var(--space-5);
+    bottom: var(--space-4);
+    font-family: var(--font-display);
+    font-size: var(--text-lg);
+  }
+  .kp-chapters {
+    padding: var(--space-5);
+  }
+  .kp-chapters h3 {
+    margin: 0 0 var(--space-3);
+    font-size: var(--text-lg);
+  }
+  .kp-chapters ol {
+    display: grid;
+    gap: var(--space-1);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .kp-chapters button,
+  .kp-chapters li > span {
+    display: flex;
+    gap: var(--space-3);
+    width: 100%;
+    padding: var(--space-2);
+    border: 0;
+    border-radius: var(--radius-sm);
+    background: none;
+    color: inherit;
+    font: inherit;
+    text-align: left;
+  }
+  .kp-chapters button {
+    cursor: pointer;
+  }
+  .kp-chapters button:hover,
+  .kp-chapters button:focus-visible {
+    background: var(--color-accent-soft);
+  }
+  .kp-chapters__at {
+    min-width: 3.5em;
+    font-family: var(--font-mono);
+    font-size: var(--text-sm);
+    color: var(--color-text-muted);
+  }
+  .kp-chapters__yt {
+    display: inline-block;
+    margin-top: var(--space-3);
+    font-size: var(--text-sm);
+  }
+  .kp-written {
+    max-width: 44rem;
+    margin-top: var(--space-8);
+  }
+  .kp-written__title {
+    font-size: var(--text-2xl);
+  }
+  .kp-written :global(h3) {
+    font-size: var(--text-lg);
+  }
+  .kp-transcript {
+    margin-top: var(--space-7);
+    padding: var(--space-4) var(--space-5);
+    border-radius: var(--radius-md);
+    background: var(--color-bg);
+    box-shadow: inset 0 0 0 1px var(--color-border);
+  }
+  .kp-transcript summary {
+    cursor: pointer;
+    font-weight: 600;
+  }
+  .kp-transcript__text {
+    margin-top: var(--space-4);
+    white-space: pre-wrap;
+    font-size: var(--text-sm);
+    line-height: 1.7;
+  }
+</style>

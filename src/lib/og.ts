@@ -85,6 +85,59 @@ export async function shareCard({ eyebrow, title }: { eyebrow: string; title: st
   return toPng(svg, OG_WIDTH);
 }
 
+/**
+ * A Keeper's share card: the card art on the right, the number big on the left,
+ * and who keeps it. Falls back to the plain share card if the art cannot be fetched.
+ */
+export async function keeperShareCard({
+  cardName,
+  serial,
+  keeperName,
+  imageUrl,
+}: {
+  cardName: string;
+  serial: string;
+  keeperName?: string;
+  imageUrl?: string;
+}): Promise<Uint8Array> {
+  let art: string | undefined;
+  if (imageUrl) {
+    try {
+      // Scryfall turns away requests without a User-Agent and Accept header.
+      const res = await fetch(imageUrl, { headers: { 'User-Agent': 'TheLudarium/1.0 (theludarium.com)', Accept: 'image/*' } });
+      if (res.ok) art = `data:image/jpeg;base64,${Buffer.from(await res.arrayBuffer()).toString('base64')}`;
+    } catch {
+      art = undefined;
+    }
+  }
+  const who = keeperName ? `Kept by ${keeperName}` : 'Is it yours?';
+  if (!art) return shareCard({ eyebrow: 'The Keepers', title: `${cardName} ${serial}. ${who}.` });
+
+  const nameSize = cardName.length > 34 ? 46 : cardName.length > 22 ? 56 : 66;
+  const card = h(
+    'div',
+    { width: '100%', height: '100%', display: 'flex', position: 'relative', overflow: 'hidden', backgroundColor: COLORS.walnut, fontFamily: 'Fraunces' },
+    { type: 'img', props: { src: art, width: 380, height: 530, style: { position: 'absolute', right: 80, top: 50, borderRadius: 18 } } },
+    h(
+      'div',
+      { display: 'flex', flexDirection: 'column', position: 'absolute', left: 80, top: 80, width: 600 },
+      h('div', { fontSize: 26, fontWeight: 600, letterSpacing: 3, color: COLORS.lamplight, marginBottom: 24 }, 'THE KEEPERS'),
+      h('div', { fontSize: nameSize, fontWeight: 600, lineHeight: 1.08, color: COLORS.parchment }, cardName),
+      h('div', { fontSize: 64, fontWeight: 600, color: COLORS.lamplight, marginTop: 18 }, serial),
+      h('div', { fontSize: 36, fontStyle: 'italic', color: COLORS.parchment, marginTop: 18 }, who),
+    ),
+    h(
+      'div',
+      { display: 'flex', alignItems: 'center', position: 'absolute', left: 80, bottom: 64 },
+      img(markDataUri(COLORS.feltLight), 48, { marginRight: 18 }),
+      h('div', { fontSize: 32, color: COLORS.parchment, fontStyle: 'italic', marginRight: 9 }, 'The'),
+      h('div', { fontSize: 32, fontWeight: 600, color: COLORS.parchment }, 'Ludarium'),
+    ),
+  );
+  const svg = await satori(card as never, { width: OG_WIDTH, height: OG_HEIGHT, fonts: loadFonts() });
+  return toPng(svg, OG_WIDTH);
+}
+
 /** Square logo for structured data and anywhere a raster logo is required. */
 export function logoPng(size = 512): Uint8Array {
   const pad = size * 0.14;
