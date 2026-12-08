@@ -578,7 +578,7 @@ const runs = Object.fromEntries(groups.flatMap((s) => s.cards.map((c) => [c.id, 
     box-shadow: var(--shadow-md);
     list-style: none;
   }
-  .pick__list li {
+  .pick__list :global(li) {
     display: flex;
     gap: var(--space-3);
     align-items: center;
@@ -586,23 +586,23 @@ const runs = Object.fromEntries(groups.flatMap((s) => s.cards.map((c) => [c.id, 
     border-radius: var(--radius-sm);
     cursor: pointer;
   }
-  .pick__list li[aria-selected='true'],
-  .pick__list li:hover {
+  .pick__list :global(li[aria-selected='true']),
+  .pick__list :global(li:hover) {
     background: var(--color-accent-soft);
   }
-  .pick__list img,
+  .pick__list :global(img),
   .pick__chosen img {
     flex: none;
     border-radius: 4px;
   }
-  .pick__list span,
+  .pick__list :global(span),
   .pick__chosen > span {
     display: grid;
   }
-  .pick__list strong {
+  .pick__list :global(strong) {
     font-weight: 600;
   }
-  .pick__list small {
+  .pick__list :global(small) {
     color: var(--color-text-muted);
   }
   .pick__none {
