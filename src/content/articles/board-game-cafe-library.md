@@ -35,7 +35,7 @@ Start with jobs, not titles. A cafe library has to serve a handful of recurring 
 | Cooperative | Medium | [Pandemic](https://www.amazon.com/dp/B00A2HD40E?tag=cubecommonw0a-20), [The Crew](https://link.amazon/B099S9RKf), [Forbidden Island](https://www.amazon.com/dp/B003D7F4YY?tag=cubecommonw0a-20), [Hanabi](https://www.amazon.com/dp/B01MXTGT21?tag=cubecommonw0a-20), [Just One](https://www.amazon.com/dp/B07GJ7NDZQ?tag=cubecommonw0a-20) |
 | Kids and families | Medium | [Outfoxed](https://www.amazon.com/dp/B00UB7P0XY?tag=cubecommonw0a-20), [Dragomino](https://link.amazon/B09WKyU19), [Rhino Hero](https://www.amazon.com/dp/B006ZBLFHA?tag=cubecommonw0a-20), [Animal Upon Animal](https://www.amazon.com/dp/B0DD2JZSML?tag=cubecommonw0a-20) |
 | Meaty, 2 to 3 hours, for the regulars | Small | [Terraforming Mars](https://www.amazon.com/dp/B01GSYA4K2?tag=cubecommonw0a-20), [Brass: Birmingham](https://www.amazon.com/dp/1988884047?tag=cubecommonw0a-20), [Scythe](https://www.amazon.com/dp/B01IPUGYK6?tag=cubecommonw0a-20), [Spirit Island](https://www.amazon.com/dp/B01MUHP51S?tag=cubecommonw0a-20) |
-| Classics people ask for by name | Small | Chess, [Scrabble](https://www.amazon.com/dp/B00IFWSO94?tag=cubecommonw0a-20), Clue, [Uno](https://www.amazon.com/dp/B07P6MZPK3?tag=cubecommonw0a-20), a deck of cards |
+| Classics people ask for by name | Small | Chess, [Scrabble](https://www.amazon.com/dp/B09D44JH4S?tag=cubecommonw0a-20), Clue, [Uno](https://www.amazon.com/dp/B07P6MZPK3?tag=cubecommonw0a-20), a deck of cards |
 
 The shares are a starting point, and every room is different. A cafe in a college neighborhood leans party. A suburban daytime cafe leans families. Watch what gets pulled and adjust.
 
