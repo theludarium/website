@@ -105,6 +105,8 @@ Usually, yes. Sleeves, inserts, playmats, and dice are good uses for a small lef
 
 List your games with player count, play time, and kind, then look for the nights you cannot cover. The Card Catalogue also helps you find games by how they feel to play.
 
+More gift guides: [gifts for board game lovers](/articles/gifts-for-board-game-lovers/), [board game accessories](/articles/board-game-accessories-gift-guide/), and [last-minute board game gifts](/articles/last-minute-board-game-gifts/).
+
 Shopping for more than one person? Our [holiday board game gift guide](/articles/holiday-board-game-gift-guide-2026/) lists every Ludarium gift guide by who you are buying for.
 
 ## More for your shelf

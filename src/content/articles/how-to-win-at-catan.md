@@ -11,6 +11,8 @@ If you want to know how to win at [Catan](https://www.amazon.com/dp/B0DYK1ZH2D?t
 
 **The quick answer:** place your first settlement on three different resources with high-pip numbers, and use your second to fill the gap. Trade with the player in last, not the leader, and lean on the bank and ports. Put the robber on the leader's best hex, and hold your last point quietly.
 
+**Get the game:** this guide uses the base game of [Catan](https://www.amazon.com/dp/B0DYK1ZH2D?tag=cubecommonw0a-20). The usual next box is [Cities & Knights](https://www.amazon.com/dp/B0DY87W8SS?tag=cubecommonw0a-20). It needs the base game and adds knights, city upgrades, and barbarians who raid the island. Our [Catan expansions ranking](/articles/best-catan-expansions/) covers the rest of the family.
+
 This guide covers the three skills that separate players who win a third of the time from players who win once a year. None of it requires memorizing anything. It requires looking at the board a little longer than everyone else.
 
 Rules are described in general terms for the standard four-player base game. Your edition may differ in small ways.
