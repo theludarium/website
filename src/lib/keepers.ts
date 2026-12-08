@@ -156,7 +156,7 @@ export function percent(part: number, whole: number): string {
 /**
  * Serial numbers collectors prize: the first and last of the run, the number
  * that matches the run's own size (like 77 of 77), repeating digits (11, 222),
- * round hundreds, and a few favorites (7, 13, 42, 69, 123).
+ * round hundreds, 123, and a few favorites (7, 13, 42, 69, 420).
  */
 export function notable(serial: number, run: number): string | null {
   if (run <= 1) return null;
@@ -166,7 +166,7 @@ export function notable(serial: number, run: number): string | null {
   if (s.length > 1 && /^(\d)\1+$/.test(s)) return 'Repeating digits';
   if (serial >= 100 && serial % 100 === 0) return 'A round hundred';
   if (serial === 123) return 'One, two, three';
-  if ([7, 13, 42, 69].includes(serial)) return 'A favorite number';
+  if ([7, 13, 42, 69, 420].includes(serial)) return 'A favorite number';
   return null;
 }
 
