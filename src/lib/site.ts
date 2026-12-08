@@ -15,6 +15,7 @@ export const SITE = {
 export const SOCIAL = [
   { name: 'LinkedIn', href: 'https://www.linkedin.com/company/the-ludarium/', icon: 'linkedin' },
   { name: 'Pinterest', href: 'https://www.pinterest.com/theludarium/', icon: 'pinterest' },
+  { name: 'YouTube', href: 'https://www.youtube.com/@theludarium', icon: 'youtube' },
 ] as const;
 
 export const FOUNDER = {
