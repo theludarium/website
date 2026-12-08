@@ -11,19 +11,19 @@ import keeperData from '@/data/keepers/keepers.json';
 
 export type Card = (typeof cardData.cards)[number];
 
-/** unknown: nobody has reported it. sighted: seen (a sale, a photo) with no keeper on record. */
+/** unknown: nobody has reported it. sighted: seen (a sale, a photo) with no Keeper on record. */
 export type CopyStatus = 'sighted' | 'claimed' | 'verified' | 'lost' | 'disputed';
 export type Proof = 'graded' | 'claim-photo' | 'live' | 'reported';
 
 export interface OwnershipEvent {
-  /** Handle of the keeper, or null when the earlier owner is not listed. */
+  /** Handle of the Keeper, or null when the earlier owner is not listed. */
   keeper: string | null;
   how: 'pulled' | 'bought' | 'traded' | 'gift' | 'other';
   /** "2024-03" or "2024". */
   when?: string;
-  /** Where it changed hands, in the keeper's words: "my LGS in Fishers", "an eBay auction". */
+  /** Where it changed hands, in the Keeper's words: "my LGS in Fishers", "an eBay auction". */
   where?: string;
-  /** Shown only when the keeper chose to show it. */
+  /** Shown only when the Keeper chose to show it. */
   price?: { amount: number; currency: string };
   confidence: 'confirmed' | 'likely' | 'reported';
 }
@@ -35,11 +35,11 @@ export interface Copy {
   keeper: string | null;
   proof: Proof;
   grade?: { company: string; grade: string; cert?: string } | null;
-  /** Oldest first. The last event is how the current keeper got it. */
+  /** Oldest first. The last event is how the current Keeper got it. */
   history?: OwnershipEvent[];
   /** Slug of a Keeper Story article about this copy. */
   story?: string | null;
-  /** A line in the keeper's own words, shown on the seat and the copy page. */
+  /** A line in the Keeper's own words, shown on the seat and the copy page. */
   quote?: string | null;
   verifiedOn?: string;
 }
@@ -61,7 +61,7 @@ export const KEEPERS = keeperData.keepers as Keeper[];
 
 /** Copies that count as found: someone has seen them. */
 const FOUND: CopyStatus[] = ['sighted', 'claimed', 'verified', 'disputed'];
-/** Copies with a keeper on record. */
+/** Copies with a Keeper on record. */
 const KEPT: CopyStatus[] = ['claimed', 'verified'];
 
 export interface SetSummary {

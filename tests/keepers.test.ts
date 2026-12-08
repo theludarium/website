@@ -9,7 +9,7 @@ const jpeg = new Uint8Array([0xff, 0xd8, 0xff, 0xe0, 0, 0, 0, 0, 0, 0, 0, 0]);
 function form(values: Record<string, string>, photo?: Uint8Array): FormData {
   const f = new FormData();
   for (const [k, v] of Object.entries(values)) f.append(k, v);
-  if (photo) f.append('photo', new Blob([photo], { type: 'image/jpeg' }), 'card.jpg');
+  if (photo) f.append('photo', new Blob([photo as BlobPart], { type: 'image/jpeg' }), 'card.jpg');
   return f;
 }
 

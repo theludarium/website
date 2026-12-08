@@ -1,4 +1,4 @@
-# Reviewing a keeper claim
+# Reviewing a Keeper claim
 
 Claude reviews and approves claim-photo and graded claims (decision 2026-12-08). Each claim arrives as an email to Levi with the photo attached, and sits in D1 as `status = 'new'` (or `disputed`).
 
@@ -25,9 +25,9 @@ npx wrangler d1 execute ludarium-site --remote --command "SELECT id, card_id, se
 ## Approving
 
 1. Add the copy to `src/data/keepers/copies.json`: `card` (Scryfall id), `serial`, `status: "verified"`, `keeper` (handle), `proof`, `grade` if graded, `history` (one event: how, when, where, price only if `price_public`), `quote` if the story has a good line, `verifiedOn`.
-2. Add the keeper to `src/data/keepers/keepers.json` if new: `handle` (lowercase, from their display name), `name` (display name), `region` (their place, or null; for a 1 of 1 or a very valuable copy use a region at most).
+2. Add the Keeper to `src/data/keepers/keepers.json` if new: `handle` (lowercase, from their display name), `name` (display name), `region` (their place, or null; for a 1 of 1 or a very valuable copy use a region at most).
 3. Never copy the email, the photo, or anything about where the card is kept into the repo.
 4. Mark it in D1: `UPDATE keeper_claims SET status = 'approved', reviewed_at = datetime('now') WHERE id = ?`.
-5. Commit on a branch, merge, and draft Levi a short note to the keeper saying their seat is up (Levi sends).
+5. Commit on a branch, merge, and draft Levi a short note to the Keeper saying their seat is up (Levi sends).
 
 Rejected: set `status = 'rejected'` with a `review_note`, and draft a kind note asking for a better photo.

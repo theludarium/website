@@ -1,6 +1,6 @@
 ---
 // One serialized card: the card, its facts, the board of seats (one per number),
-// and the keepers who hold copies.
+// and the Keepers who hold copies.
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import SeatBoard from '@/components/keepers/SeatBoard.astro';
 import ProgressBar from '@/components/keepers/ProgressBar.astro';
@@ -43,7 +43,7 @@ const solo = card.run === 1;
           {
             solo
               ? 'There is exactly one. Somebody keeps it.'
-              : `${card.run} numbered copies. ${t.kept === 0 ? 'None has a keeper on record yet.' : `${t.kept} ${t.kept === 1 ? 'has' : 'have'} a keeper on record.`}`
+              : `${card.run} numbered copies. ${t.kept === 0 ? 'None has a Keeper on record yet.' : `${t.kept} ${t.kept === 1 ? 'has' : 'have'} a Keeper on record.`}`
           }
         </p>
         <dl class="kp-facts">
@@ -76,8 +76,8 @@ const solo = card.run === 1;
     <div class="container">
       <h2 id="kp-board-title">{solo ? 'Its seat' : `All ${card.run} seats`}</h2>
       <p class="kp-board-intro">
-        Every number gets a seat at the table. When a keeper claims a copy, its seat fills in. Select a filled seat to meet
-        its keeper.
+        Every number gets a seat at the table. When a Keeper claims a copy, its seat fills in. Select a filled seat to meet
+        its Keeper.
       </p>
       <SeatBoard card={card} />
     </div>
@@ -87,7 +87,7 @@ const solo = card.run === 1;
     kept.length > 0 && (
       <section class="section" aria-labelledby="kp-keepers-title">
         <div class="container">
-          <h2 id="kp-keepers-title">The keepers</h2>
+          <h2 id="kp-keepers-title">The Keepers</h2>
           <ul class="kp-keeper-list">
             {kept.map((copy) => {
               const keeper = keeperBy(copy.keeper)!;

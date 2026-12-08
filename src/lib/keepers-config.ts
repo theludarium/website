@@ -5,7 +5,7 @@
 export const KEEPERS_CALENDLY_URL: string | null = null;
 
 /**
- * Kit tags. A keeper who asks for updates or says yes or maybe to an interview is
+ * Kit tags. A Keeper who asks for updates or says yes or maybe to an interview is
  * added to Kit with `keeper`. Yes or maybe also gets `keeper-interview`, which starts
  * the Kit automation that emails the interview questions and the booking link.
  * null skips that tag (the claim still goes through and Levi still gets the notice).

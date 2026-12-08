@@ -1,9 +1,10 @@
 ---
-// The Keepers home: who keeps Magic's serialized cards. Stats, the latest keepers,
+// The Keepers home: who keeps Magic's serialized cards. Stats, the latest Keepers,
 // every set with its progress, and the invitation to claim a card.
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import SetRow from '@/components/keepers/SetRow.astro';
 import KeepersNotice from '@/components/keepers/KeepersNotice.astro';
+import { INTERVIEWER } from '@/lib/keepers-interview';
 import { COPIES, KEEPERS, cardById, copyUrl, formatSerial, keeperUrl, percent, sets, totals } from '@/lib/keepers';
 
 const all = sets();
@@ -16,29 +17,71 @@ const recent = COPIES.filter((c) => c.keeper && (c.status === 'verified' || c.st
 ---
 
 <BaseLayout
-  title="The Keepers: Who Owns Every Serialized Magic Card"
-  description="The Keepers tracks every serialized Magic: The Gathering card and the people who keep them: how each copy was found, who holds it now, and their story."
+  title="The Keepers: The People Behind Serialized Magic Cards"
+  description="Other trackers count serialized Magic cards. The Keepers talks to the people who own them: how each copy was found, who keeps it now, and their story."
 >
   <section class="kp-hero">
     <div class="container kp-hero__grid">
       <div>
         <p class="eyebrow">The Keepers</p>
-        <h1>Every numbered card has a keeper.</h1>
+        <h1>Every numbered card has a Keeper. We want to meet them.</h1>
         <p class="lede">
-          Magic has printed {t.slots.toLocaleString('en-US')} serial-numbered cards. Each one was pulled by somebody, and
-          most still sit in someone's binder, case, or deck box. We are finding them, one keeper and one story at a time.
+          Other trackers count serial numbers. We talk to the people who hold them. If you keep one of Magic's
+          {' '}{t.slots.toLocaleString('en-US')} numbered cards, we want to hear how you found it, where it lives now,
+          and who you play with.
         </p>
         <div class="kp-actions">
-          <a class="button" href="/keepers/claim/">Claim your card</a>
-          <a class="button button--ghost" href="/keepers/about/">How it works</a>
+          <a class="button" href="/keepers/claim/">Claim your card and tell your story</a>
+          <a class="button button--ghost" href="/keepers/interview/">See the questions we ask</a>
         </div>
       </div>
       <dl class="kp-stats card">
         <div><dt>{t.printings}</dt><dd>serialized printings</dd></div>
         <div><dt>{t.slots.toLocaleString('en-US')}</dt><dd>numbered copies</dd></div>
-        <div><dt>{t.kept.toLocaleString('en-US')}</dt><dd>with a keeper on record ({percent(t.kept, t.slots)})</dd></div>
-        <div><dt>{t.keepers}</dt><dd>{t.keepers === 1 ? 'keeper' : 'keepers'} listed</dd></div>
+        <div><dt>{t.kept.toLocaleString('en-US')}</dt><dd>with a Keeper on record ({percent(t.kept, t.slots)})</dd></div>
+        <div><dt>{t.keepers}</dt><dd>{t.keepers === 1 ? 'Keeper' : 'Keepers'} listed</dd></div>
       </dl>
+    </div>
+  </section>
+
+  <section class="section kp-why" aria-labelledby="kp-why-title">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Why The Keepers is different</p>
+        <h2 id="kp-why-title">The card is the reason. The Keeper is the point.</h2>
+        <p>
+          A serial number tells you a card is rare. It does not tell you who pulled it at a midnight release, or
+          which friend screamed when it came out of the pack. That part only the Keeper knows, so we ask.
+        </p>
+      </div>
+      <ol class="kp-steps">
+        <li class="card">
+          <span class="kp-steps__n">1</span>
+          <h3>Claim your copy</h3>
+          <p>Tell us the card and number, and show us a photo with your claim code. Your seat on the board turns green.</p>
+        </li>
+        <li class="card">
+          <span class="kp-steps__n">2</span>
+          <h3>Sit down with us</h3>
+          <p>
+            A relaxed 30-minute video call with {INTERVIEWER}. A conversation, not a test, and only if you want to.
+          </p>
+        </li>
+        <li class="card">
+          <span class="kp-steps__n">3</span>
+          <h3>Your story goes on the card</h3>
+          <p>The interview lives on your copy's page, so anyone who looks up that number meets you, not just the card.</p>
+        </li>
+      </ol>
+      <figure class="kp-asks card">
+        <figcaption>A few things we will ask</figcaption>
+        <ul>
+          <li>Walk me through the moment you got it. Where were you, and who was with you?</li>
+          <li>Would you ever let it go? What would it take?</li>
+          <li>What does Magic give you that no other game does?</li>
+        </ul>
+        <a href="/keepers/interview/">Read all the questions</a>
+      </figure>
     </div>
   </section>
 
@@ -46,7 +89,7 @@ const recent = COPIES.filter((c) => c.keeper && (c.status === 'verified' || c.st
     recent.length > 0 && (
       <section class="section kp-recent" aria-labelledby="kp-recent-title">
         <div class="container">
-          <h2 id="kp-recent-title">Newest keepers</h2>
+          <h2 id="kp-recent-title">Newest Keepers</h2>
           <ul class="kp-people">
             {recent.map(({ copy, card, keeper }) => (
               <li class="card">
@@ -73,7 +116,7 @@ const recent = COPIES.filter((c) => c.keeper && (c.status === 'verified' || c.st
       <div class="section-head">
         <h2 id="kp-sets-title">Every serialized set</h2>
         <p>
-          Green is a copy with a keeper on record. Stone is a copy that has been seen, in a sale or a photo, but nobody has
+          Green is a copy with a Keeper on record. Stone is a copy that has been seen, in a sale or a photo, but nobody has
           claimed it yet. The rest are still out there.
         </p>
       </div>
@@ -86,13 +129,13 @@ const recent = COPIES.filter((c) => c.keeper && (c.status === 'verified' || c.st
   <section class="section kp-cta">
     <div class="container kp-cta__inner card">
       <div>
-        <h2>Hold one of these?</h2>
+        <h2>Keep one of these? We would love to talk.</h2>
         <p>
-          Tell us which card and number you keep, show us it is yours, and you get a seat on its board. Keepers who want
-          to can sit down with us for a short video interview about how they found it, and their story goes on the site.
+          Claim your copy, then tell us its story on a short video call. Every Keeper we meet makes the board a little
+          less anonymous.
         </p>
       </div>
-      <a class="button" href="/keepers/claim/">Claim your card</a>
+      <a class="button" href="/keepers/claim/">Claim your card and tell your story</a>
     </div>
   </section>
 
@@ -114,7 +157,7 @@ const recent = COPIES.filter((c) => c.keeper && (c.status === 'verified' || c.st
     }
   }
   .kp-hero h1 {
-    max-width: 14ch;
+    max-width: 18ch;
     font-size: var(--text-4xl);
   }
   .kp-actions {
@@ -138,6 +181,54 @@ const recent = COPIES.filter((c) => c.keeper && (c.status === 'verified' || c.st
     margin: 0;
     font-size: var(--text-sm);
     color: var(--color-text-muted);
+  }
+  .kp-steps {
+    display: grid;
+    gap: var(--space-5);
+    margin: var(--space-6) 0 0;
+    padding: 0;
+    list-style: none;
+  }
+  @media (min-width: 800px) {
+    .kp-steps {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+  .kp-steps li {
+    padding: var(--space-6);
+  }
+  .kp-steps h3 {
+    margin: var(--space-3) 0 var(--space-2);
+  }
+  .kp-steps p {
+    margin: 0;
+  }
+  .kp-steps__n {
+    display: inline-grid;
+    place-items: center;
+    width: 2.25rem;
+    height: 2.25rem;
+    border-radius: 50%;
+    background: var(--color-primary);
+    color: var(--color-bg);
+    font-family: var(--font-display);
+  }
+  .kp-asks {
+    margin: var(--space-5) 0 0;
+    padding: var(--space-6) var(--space-7);
+  }
+  .kp-asks figcaption {
+    font-size: var(--text-sm);
+    color: var(--color-text-muted);
+  }
+  .kp-asks ul {
+    margin: var(--space-3) 0 var(--space-4);
+    padding-left: 1.1em;
+    font-family: var(--font-display);
+    font-size: var(--text-lg);
+  }
+  .kp-asks li + li {
+    margin-top: var(--space-2);
   }
   .kp-set-list {
     display: grid;

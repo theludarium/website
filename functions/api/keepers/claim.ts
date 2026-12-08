@@ -5,10 +5,10 @@
 // 2. Validates the claim, checks the claim code (real, unused, not expired) and marks it used.
 //    Limits each visitor to 10 claims a day.
 // 3. Saves it to D1 (keeper_claims, migrations/0011_keepers.sql). A number that already
-//    has a claim waiting, or a keeper on the site, is saved as disputed.
+//    has a claim waiting, or a Keeper on the site, is saved as disputed.
 // 4. Saves the photo to R2 when KEEPER_PHOTOS is bound, and always emails the claim to
-//    Levi with the photo attached, reply-to the keeper. Photos are never published.
-// 5. Adds the keeper to Kit when they asked for updates or an interview (see src/lib/keepers-config.ts).
+//    Levi with the photo attached, reply-to the Keeper. Photos are never published.
+// 5. Adds the Keeper to Kit when they asked for updates or an interview (see src/lib/keepers-config.ts).
 // 6. Redirects to /keepers/claim/thanks/ (with ?interview=yes for a yes or maybe), or back with ?error=<code>.
 //
 // Settings (Cloudflare Pages project): DB, NOTIFY, TURNSTILE_SECRET_KEY, KIT_API_KEY,
@@ -48,7 +48,7 @@ function toBase64(bytes: Uint8Array): string {
 
 type Fetcher = (input: string, init?: RequestInit) => Promise<Response>;
 
-/** Adds the keeper to Kit with the tags their answers call for. True when Kit took it, or nothing was asked. */
+/** Adds the Keeper to Kit with the tags their answers call for. True when Kit took it, or nothing was asked. */
 export async function subscribeKeeper(c: Claim, apiKey: string | undefined, fetcher: Fetcher = fetch): Promise<boolean> {
   const wantsInterview = c.interview !== 'no';
   const tags = [
@@ -63,7 +63,7 @@ export async function subscribeKeeper(c: Claim, apiKey: string | undefined, fetc
       headers: { 'X-Kit-Api-Key': apiKey, Accept: 'application/json', 'Content-Type': 'application/json' },
       body: JSON.stringify(body),
     });
-    if (!res.ok) console.error(`Kit answered ${res.status} to ${path} for a keeper claim`);
+    if (!res.ok) console.error(`Kit answered ${res.status} to ${path} for a Keeper claim`);
     return res.ok;
   };
   try {
@@ -71,7 +71,7 @@ export async function subscribeKeeper(c: Claim, apiKey: string | undefined, fetc
     const results = await Promise.all(tags.map((id) => call(`/tags/${id}/subscribers`, { email_address: c.email })));
     return results.every(Boolean);
   } catch (err) {
-    console.error('Kit could not be reached for a keeper claim', err);
+    console.error('Kit could not be reached for a Keeper claim', err);
     return false;
   }
 }
@@ -142,7 +142,7 @@ export async function onRequestPost({ request, env }: { request: Request; env: E
       await env.DB.prepare('UPDATE keeper_claims SET photo_key = ? WHERE id = ?').bind(key, id).run();
       photoStored = true;
     } catch (err) {
-      console.error('Could not save a keeper claim photo to R2', err);
+      console.error('Could not save a Keeper claim photo to R2', err);
     }
   }
 

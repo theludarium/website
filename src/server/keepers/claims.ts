@@ -178,7 +178,7 @@ export async function parseClaim(form: FormData): Promise<Claim | { error: strin
   };
 }
 
-/** True when this number already has a keeper on the public site. */
+/** True when this number already has a Keeper on the public site. */
 export const alreadyListed = (cardId: string, serial: number) =>
   (copyData.copies as { card: string; serial: number; keeper: string | null }[]).some(
     (c) => c.card === cardId && c.serial === serial && c.keeper,

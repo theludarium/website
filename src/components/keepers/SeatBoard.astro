@@ -1,7 +1,7 @@
 ---
 // The board of seats on a card page: one seat per serial number. Felt Green seats
-// have a keeper, a Lamplight ring marks a keeper with a story, Stone seats were
-// sighted with no keeper on record, and empty seats are still out there.
+// have a Keeper, a Lamplight ring marks a Keeper with a story, Stone seats were
+// sighted with no Keeper on record, and empty seats are still out there.
 // Notable numbers (the first, the last, repeating digits) get a dotted outline.
 import { copiesOf, copyUrl, formatSerial, keeperBy, notable, type Card } from '@/lib/keepers';
 
@@ -20,7 +20,7 @@ const seats = Array.from({ length: run }, (_, i) => {
   const note = notable(serial, run);
   const parts = [`Number ${formatSerial(serial, run)}`];
   if (state === 'kept') parts.push(keeper ? `kept by ${keeper.name}` : 'kept, keeper not listed');
-  if (state === 'sighted') parts.push('sighted, no keeper on record');
+  if (state === 'sighted') parts.push('sighted, no Keeper on record');
   if (state === 'lost') parts.push('reported lost');
   if (state === 'open') parts.push('still out there');
   if (copy?.story) parts.push('has a story');

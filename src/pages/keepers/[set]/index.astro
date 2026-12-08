@@ -15,7 +15,7 @@ const treatments = [...new Set(set.cards.map((c) => c.treatment))];
 
 <BaseLayout
   title={`${set.name} Serialized Cards: Keepers and Print Runs`}
-  description={`Every serialized card in ${set.name}: ${set.cards.length} ${set.cards.length === 1 ? 'printing' : 'printings'}, ${set.slots.toLocaleString('en-US')} numbered copies, and the keepers who hold them.`.slice(0, 160)}
+  description={`Every serialized card in ${set.name}: ${set.cards.length} ${set.cards.length === 1 ? 'printing' : 'printings'}, ${set.slots.toLocaleString('en-US')} numbered copies, and the Keepers who hold them.`.slice(0, 160)}
 >
   <section class="kp-set-hero">
     <div class="container">
@@ -23,7 +23,7 @@ const treatments = [...new Set(set.cards.map((c) => c.treatment))];
       <h1>{set.name}</h1>
       <p class="lede">
         {treatments.join(', ')}. {set.cards.length} {set.cards.length === 1 ? 'card' : 'cards'},
-        {set.slots.toLocaleString('en-US')} numbered copies, {set.kept.toLocaleString('en-US')} with a keeper on record.
+        {set.slots.toLocaleString('en-US')} numbered copies, {set.kept.toLocaleString('en-US')} with a Keeper on record.
       </p>
       <div class="kp-set-hero__bar">
         <p><span>{percent(set.kept, set.slots)}</span> kept</p>

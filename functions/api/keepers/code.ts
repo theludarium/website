@@ -1,6 +1,6 @@
 // Claim codes: POST /api/keepers/code
 //
-// The claim form asks for one when a keeper picks "photo with a claim code". The
+// The claim form asks for one when a Keeper picks "photo with a claim code". The
 // keeper writes it and the date on paper and photographs it beside the card, which
 // shows the photo was taken for this claim. Codes are single use and last 14 days.
 // Each visitor (by hashed IP) can make 20 a day.

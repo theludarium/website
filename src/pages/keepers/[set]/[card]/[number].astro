@@ -1,5 +1,5 @@
 ---
-// One physical copy: its number, its keeper, how it changed hands, and its story.
+// One physical copy: its number, its Keeper, how it changed hands, and its story.
 // Built only for copies in src/data/keepers/copies.json.
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import KeepersNotice from '@/components/keepers/KeepersNotice.astro';
@@ -24,9 +24,9 @@ const proof: Record<string, string> = {
   reported: 'Reported, not yet verified',
 };
 const statusLine: Record<string, string> = {
-  verified: 'Verified keeper',
+  verified: 'Verified Keeper',
   claimed: 'Claimed',
-  sighted: 'Sighted, no keeper on record',
+  sighted: 'Sighted, no Keeper on record',
   lost: 'Reported lost',
   disputed: 'More than one person has claimed this copy. We are sorting it out.',
 };
