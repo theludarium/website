@@ -759,3 +759,14 @@ Levi approved three new morning jobs. ChatGPT search leans on Bing's index and A
 - **Interviews for every keeper at launch, no value threshold.** If bookings outgrow the interviewers, add interviewers first (Levi plans to ask Ryan Byle after launch), then a threshold. Booking on Calendly; recording with Google Meet plus Fathom's free plan, since free Gmail cannot record in Meet.
 - **Sale prices shown only with the keeper's OK. No affiliate links on card pages at launch.**
 - **Print runs live in `src/data/keepers/print-runs.json`** because Scryfall flags serialized cards but has no run. A few runs are marked `verify` until a primary source confirms them.
+
+## 2026-12-08: Articles page becomes an explorer
+
+- **Levi's ask:** the reader-path and topic cards on `/articles/` were good but still too much text, and the page held every article as a card. He wanted visitors to explore their way to something to read.
+- **One hand at a time.** "What brings you here?" is now a row of pills and the topics are eight hex tiles (the logo's tile). Picking one deals three article cards onto a felt table. The deck button deals three more. A topic also shows its series as chips. "Just published" and "Surprise me" are two more pills. The page shows three titles at a time instead of forty-two links.
+- **Same organization underneath.** Reader paths, Start here picks, and series still come from `src/lib/series.ts`. A path deals its three reads, then keeps going through the series or topic it led to. A topic deals its Start here picks first, then the rest shuffled. A series with a set order (Game Shelf, Dungeon Crawler Carl) is numbered.
+- **"Every article" is now a plain index,** one line per article, sixteen showing and thirty more per press. It replaces 667 cards and the Newest section (the index is newest first, and "Just published" deals the newest). The page's HTML went from about 1.5 MB to about 0.35 MB. Every link is still in the HTML for search engines and for visitors without JavaScript.
+- **The index rows are the data.** The script reads category, reading time, and series from the rows, so the article list is on the page once. Dealing rules are pure functions in `src/lib/articles-deal.ts` with tests.
+- **The chosen hand lives in the address** (`#deal-topic-game-night`), so Back and shared links return to it. Newsletters can link straight to a hand.
+- **GA4 events:** `articles_explore` (a pill, tile, or chip), `articles_deal_more`, `articles_explore_open` (a dealt card clicked), `articles_index_more`.
+- **Not built yet:** a saved reading list ("keep this card") and a reading-time filter. Both fit the same table if the explorer earns its keep.
