@@ -1,0 +1,4 @@
+{
+  "_about": "Keepers who agreed to be listed. handle is their public URL (/keepers/people/<handle>/). region is what they chose to show: a city, a region, or null. Never put an email, street address, or where a card is kept in this file.",
+  "keepers": []
+}

@@ -1,0 +1,72 @@
+---
+// The claim form: a keeper tells us which numbered card they hold and shows it is theirs.
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import ClaimForm from '@/components/keepers/ClaimForm.astro';
+import KeepersNotice from '@/components/keepers/KeepersNotice.astro';
+---
+
+<BaseLayout
+  title="Claim Your Serialized Magic Card"
+  description="Keep a serialized Magic card? Claim its seat on The Keepers: tell us the card and number, show it is yours, and share how you found it. Takes 5 minutes."
+>
+  <section class="kp-claim">
+    <div class="container kp-claim__grid">
+      <div class="kp-claim__intro">
+        <p class="eyebrow"><a href="/keepers/">The Keepers</a></p>
+        <h1>Claim your card's seat.</h1>
+        <p class="lede">
+          Tell us which numbered card you keep and show us it is yours. Once we check it, your seat fills in on the card's
+          board, under the name you choose.
+        </p>
+        <ul class="kp-claim__points">
+          <li><strong>About 5 minutes.</strong> A photo with a code we give you, or your grading certificate number.</li>
+          <li><strong>Your privacy comes first.</strong> Show a name or a handle, and a city, a region, or nothing. We never publish your email or where the card lives.</li>
+          <li><strong>We check every claim by hand,</strong> usually within a few days, and email you when your seat is up.</li>
+        </ul>
+        <p class="kp-claim__more"><a href="/keepers/about/">How claims and checks work</a></p>
+      </div>
+      <div>
+        <noscript><p class="kp-claim__noscript">The claim form needs JavaScript to make your claim code. Please turn it on, or email us about your card.</p></noscript>
+        <ClaimForm />
+      </div>
+    </div>
+  </section>
+  <KeepersNotice />
+</BaseLayout>
+
+<style>
+  .kp-claim {
+    padding-block: var(--space-8);
+  }
+  .kp-claim__grid {
+    display: grid;
+    gap: var(--space-7);
+    align-items: start;
+  }
+  @media (min-width: 1000px) {
+    .kp-claim__grid {
+      grid-template-columns: 1fr 1.4fr;
+    }
+    .kp-claim__intro {
+      position: sticky;
+      top: var(--space-6);
+    }
+  }
+  .kp-claim .eyebrow a {
+    color: inherit;
+  }
+  .kp-claim__points {
+    display: grid;
+    gap: var(--space-3);
+    margin: var(--space-5) 0;
+    padding-left: var(--space-5);
+  }
+  .kp-claim__more {
+    font-size: var(--text-sm);
+  }
+  .kp-claim__noscript {
+    padding: var(--space-4);
+    border-radius: var(--radius-md);
+    background: var(--color-accent-soft);
+  }
+</style>

@@ -1,0 +1,70 @@
+---
+// The interview questions for keepers who said yes. Linked from the thanks page and
+// the Kit interview email. Not indexed: it is for keepers, not search.
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { INTERVIEWER, QUESTION_GROUPS } from '@/lib/keepers-interview';
+import { KEEPERS_CALENDLY_URL } from '@/lib/keepers-config';
+
+let n = 0;
+const groups = QUESTION_GROUPS.map((g) => ({ ...g, start: (n += g.questions.length) - g.questions.length + 1 }));
+---
+
+<BaseLayout title="Keeper Stories: Your Interview Questions" description="The questions for your Keepers interview: a relaxed 30-minute video call about your serialized card, how you found it, and you as a player." noindex>
+  <article class="kp-interview container">
+    <p class="eyebrow"><a href="/keepers/">The Keepers</a></p>
+    <h1>Your interview questions</h1>
+    <p class="lede">Every numbered card has a story, and we would love to hear yours.</p>
+    <p>
+      The interview is a relaxed video call of about 30 minutes with {INTERVIEWER}. It is a conversation, not a test.
+      There are no wrong answers, and you can skip any question. You do not need to prepare anything. Bring the card, if
+      it is handy, and your stories.
+    </p>
+    <p>At The Ludarium we believe the game is the reason and the people are the point. This interview is about you as much as the card.</p>
+
+    <h2>Before the call</h2>
+    <ul>
+      <li><strong>Pick a time.</strong> {KEEPERS_CALENDLY_URL ? <a href={KEEPERS_CALENDLY_URL} rel="noopener">Book your call here</a> : 'Use the booking link in your email'}. Calls run about 30 minutes.</li>
+      <li><strong>Have the card nearby.</strong> We may ask you to hold it up so we can see the serial number. If it lives in a safe or a slab, a photo is fine.</li>
+      <li><strong>Recording.</strong> With your permission, we record the call so we can quote you accurately. You can say no and still be interviewed.</li>
+      <li><strong>Your privacy.</strong> We never publish your street address, where you keep the card, or anything you ask us to leave out. You choose a full name or a handle, and your city or only your region.</li>
+      <li><strong>Photos.</strong> If you like, send a photo of yourself with the card, or of your game table. A face is optional; a hand holding the card works well too.</li>
+    </ul>
+
+    <h2>The questions</h2>
+    <p>We will follow the conversation wherever it goes, so we may not ask every question, and we may ask a few follow-ups.</p>
+    {
+      groups.map((g) => (
+        <section>
+          <h3>{g.title}</h3>
+          <ol start={g.start}>
+            {g.questions.map((q) => (
+              <li>{q}</li>
+            ))}
+          </ol>
+        </section>
+      ))
+    }
+
+    <h2>After the call</h2>
+    <ul>
+      <li><strong>You approve the story first.</strong> We write up your interview and send you the draft. Nothing is published until you say yes.</li>
+      <li><strong>Where it appears.</strong> Your story goes on your card's page in The Keepers, and it may be featured in a Ludarium article, the newsletter, or a short social post. We will tell you before any of these.</li>
+      <li><strong>Change your mind anytime.</strong> Email us to edit your story, hide your name or photo, or take it down entirely.</li>
+      <li><strong>Questions?</strong> Reply to the email this came with, and we will get back to you.</li>
+    </ul>
+    <p>Thank you for sharing your table with us.</p>
+  </article>
+</BaseLayout>
+
+<style>
+  .kp-interview {
+    max-width: var(--width-content);
+    padding-block: var(--space-8);
+  }
+  .kp-interview .eyebrow a {
+    color: inherit;
+  }
+  .kp-interview li {
+    margin-bottom: var(--space-2);
+  }
+</style>

@@ -1,0 +1,117 @@
+---
+// One set on the Keepers home: the big percent with a keeper, the three-part bar,
+// and a mini bar for each card so you can see which ones are filling in.
+import ProgressBar from './ProgressBar.astro';
+import { cardUrl, copiesOf, percent, setUrl, tally, type SetSummary } from '@/lib/keepers';
+
+interface Props {
+  set: SetSummary;
+}
+const { set } = Astro.props;
+const year = set.released.slice(0, 4);
+const minis = set.cards.length > 1 && set.cards.length <= 70;
+---
+
+<li class="kp-set card">
+  <a class="kp-set__link" href={setUrl(set.slug)}>
+    <div class="kp-set__head">
+      <div>
+        <h3>{set.name}</h3>
+        <p class="kp-set__meta">
+          {year} · {set.cards.length} {set.cards.length === 1 ? 'card' : 'cards'} · {set.slots.toLocaleString('en-US')} numbered copies
+        </p>
+      </div>
+      <p class="kp-set__pct"><span>{percent(set.kept, set.slots)}</span> kept</p>
+    </div>
+    <ProgressBar slots={set.slots} kept={set.kept} sighted={set.sighted} label={set.name} />
+  </a>
+  {
+    minis && (
+      <ol class="kp-set__minis" aria-label={`Cards in ${set.name}`}>
+        {set.cards.map((card) => {
+          const t = tally(copiesOf(card));
+          const fill = card.run ? Math.min(((t.kept + t.sighted) / card.run) * 100, 100) : 0;
+          return (
+            <li>
+              <a href={cardUrl(card)} title={`${card.name}: ${t.kept} kept of ${card.run}`}>
+                <span style={`height:${fill ? Math.max(fill, 8) : 0}%`} />
+                <span class="visually-hidden">{`${card.name}, ${t.kept} kept of ${card.run}`}</span>
+              </a>
+            </li>
+          );
+        })}
+      </ol>
+    )
+  }
+</li>
+
+<style>
+  .kp-set {
+    display: grid;
+    gap: var(--space-4);
+    padding: var(--space-5);
+  }
+  .kp-set__link {
+    display: grid;
+    gap: var(--space-4);
+    color: inherit;
+    text-decoration: none;
+  }
+  .kp-set__link:hover h3 {
+    color: var(--color-primary);
+  }
+  .kp-set__head {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: var(--space-4);
+  }
+  .kp-set h3 {
+    margin: 0;
+    font-size: var(--text-lg);
+  }
+  .kp-set__meta {
+    margin: var(--space-1) 0 0;
+    font-size: var(--text-sm);
+    color: var(--color-text-muted);
+  }
+  .kp-set__pct {
+    margin: 0;
+    white-space: nowrap;
+    font-size: var(--text-sm);
+    color: var(--color-text-muted);
+  }
+  .kp-set__pct span {
+    font-family: var(--font-display);
+    font-size: var(--text-2xl);
+    color: var(--color-text);
+  }
+  .kp-set__minis {
+    display: flex;
+    gap: 2px;
+    height: 1.5rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .kp-set__minis li {
+    flex: 1;
+    min-width: 2px;
+  }
+  .kp-set__minis a {
+    display: flex;
+    align-items: end;
+    height: 100%;
+    border-radius: 2px;
+    background: var(--color-surface-alt);
+  }
+  .kp-set__minis a:hover {
+    background: var(--color-border);
+  }
+  .kp-set__minis a span:first-child {
+    display: block;
+    width: 100%;
+    border-radius: 2px;
+    background: var(--color-primary);
+  }
+</style>

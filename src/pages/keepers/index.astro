@@ -1,0 +1,213 @@
+---
+// The Keepers home: who keeps Magic's serialized cards. Stats, the latest keepers,
+// every set with its progress, and the invitation to claim a card.
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import SetRow from '@/components/keepers/SetRow.astro';
+import KeepersNotice from '@/components/keepers/KeepersNotice.astro';
+import { COPIES, KEEPERS, cardById, copyUrl, formatSerial, keeperUrl, percent, sets, totals } from '@/lib/keepers';
+
+const all = sets();
+const t = totals();
+const recent = COPIES.filter((c) => c.keeper && (c.status === 'verified' || c.status === 'claimed'))
+  .sort((a, b) => (b.verifiedOn ?? '').localeCompare(a.verifiedOn ?? ''))
+  .slice(0, 6)
+  .map((copy) => ({ copy, card: cardById(copy.card)!, keeper: KEEPERS.find((k) => k.handle === copy.keeper)! }))
+  .filter((r) => r.card && r.keeper);
+---
+
+<BaseLayout
+  title="The Keepers: Who Owns Every Serialized Magic Card"
+  description="The Keepers tracks every serialized Magic: The Gathering card and the people who keep them: how each copy was found, who holds it now, and their story."
+>
+  <section class="kp-hero">
+    <div class="container kp-hero__grid">
+      <div>
+        <p class="eyebrow">The Keepers</p>
+        <h1>Every numbered card has a keeper.</h1>
+        <p class="lede">
+          Magic has printed {t.slots.toLocaleString('en-US')} serial-numbered cards. Each one was pulled by somebody, and
+          most still sit in someone's binder, case, or deck box. We are finding them, one keeper and one story at a time.
+        </p>
+        <div class="kp-actions">
+          <a class="button" href="/keepers/claim/">Claim your card</a>
+          <a class="button button--ghost" href="/keepers/about/">How it works</a>
+        </div>
+      </div>
+      <dl class="kp-stats card">
+        <div><dt>{t.printings}</dt><dd>serialized printings</dd></div>
+        <div><dt>{t.slots.toLocaleString('en-US')}</dt><dd>numbered copies</dd></div>
+        <div><dt>{t.kept.toLocaleString('en-US')}</dt><dd>with a keeper on record ({percent(t.kept, t.slots)})</dd></div>
+        <div><dt>{t.keepers}</dt><dd>{t.keepers === 1 ? 'keeper' : 'keepers'} listed</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  {
+    recent.length > 0 && (
+      <section class="section kp-recent" aria-labelledby="kp-recent-title">
+        <div class="container">
+          <h2 id="kp-recent-title">Newest keepers</h2>
+          <ul class="kp-people">
+            {recent.map(({ copy, card, keeper }) => (
+              <li class="card">
+                <a href={copyUrl(card, copy.serial)}>
+                  {card.image && <img src={card.image.art} alt="" width="626" height="457" loading="lazy" />}
+                  <span class="kp-people__serial">{formatSerial(copy.serial, card.run)}</span>
+                  <strong>{card.name}</strong>
+                </a>
+                <p>
+                  Kept by <a href={keeperUrl(keeper.handle)}>{keeper.name}</a>
+                  {keeper.region && <span>, {keeper.region}</span>}
+                </p>
+                {copy.quote && <blockquote>{copy.quote}</blockquote>}
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+    )
+  }
+
+  <section class="section kp-sets" aria-labelledby="kp-sets-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="kp-sets-title">Every serialized set</h2>
+        <p>
+          Green is a copy with a keeper on record. Stone is a copy that has been seen, in a sale or a photo, but nobody has
+          claimed it yet. The rest are still out there.
+        </p>
+      </div>
+      <ol class="kp-set-list">
+        {all.map((set) => <SetRow set={set} />)}
+      </ol>
+    </div>
+  </section>
+
+  <section class="section kp-cta">
+    <div class="container kp-cta__inner card">
+      <div>
+        <h2>Hold one of these?</h2>
+        <p>
+          Tell us which card and number you keep, show us it is yours, and you get a seat on its board. Keepers who want
+          to can sit down with us for a short video interview about how they found it, and their story goes on the site.
+        </p>
+      </div>
+      <a class="button" href="/keepers/claim/">Claim your card</a>
+    </div>
+  </section>
+
+  <KeepersNotice />
+</BaseLayout>
+
+<style>
+  .kp-hero {
+    padding-block: var(--space-8) var(--space-6);
+  }
+  .kp-hero__grid {
+    display: grid;
+    gap: var(--space-7);
+    align-items: center;
+  }
+  @media (min-width: 900px) {
+    .kp-hero__grid {
+      grid-template-columns: 1.4fr 1fr;
+    }
+  }
+  .kp-hero h1 {
+    max-width: 14ch;
+    font-size: var(--text-4xl);
+  }
+  .kp-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+    margin-top: var(--space-5);
+  }
+  .kp-stats {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-5);
+    margin: 0;
+    padding: var(--space-6);
+  }
+  .kp-stats dt {
+    font-family: var(--font-display);
+    font-size: var(--text-2xl);
+  }
+  .kp-stats dd {
+    margin: 0;
+    font-size: var(--text-sm);
+    color: var(--color-text-muted);
+  }
+  .kp-set-list {
+    display: grid;
+    gap: var(--space-4);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  @media (min-width: 900px) {
+    .kp-set-list {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+  .kp-people {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr));
+    gap: var(--space-5);
+    margin: var(--space-5) 0 0;
+    padding: 0;
+    list-style: none;
+  }
+  .kp-people li {
+    padding: 0;
+    overflow: hidden;
+  }
+  .kp-people li > a {
+    display: grid;
+    color: inherit;
+    text-decoration: none;
+  }
+  .kp-people img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+  }
+  .kp-people__serial,
+  .kp-people strong,
+  .kp-people p,
+  .kp-people blockquote {
+    margin: 0;
+    padding-inline: var(--space-5);
+  }
+  .kp-people__serial {
+    padding-top: var(--space-4);
+    font-family: var(--font-mono);
+    font-size: var(--text-sm);
+    color: var(--color-accent);
+  }
+  .kp-people p {
+    padding-block: var(--space-2) var(--space-5);
+    font-size: var(--text-sm);
+  }
+  .kp-people blockquote {
+    padding-bottom: var(--space-5);
+    font-family: var(--font-display);
+    font-style: italic;
+  }
+  .kp-cta__inner {
+    display: grid;
+    gap: var(--space-5);
+    align-items: center;
+    padding: var(--space-7);
+  }
+  @media (min-width: 800px) {
+    .kp-cta__inner {
+      grid-template-columns: 1fr auto;
+    }
+  }
+  .kp-cta h2 {
+    margin-top: 0;
+  }
+</style>

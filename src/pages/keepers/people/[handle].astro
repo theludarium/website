@@ -1,0 +1,91 @@
+---
+// A keeper's page: who they are, the copies they keep, and their story.
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import KeepersNotice from '@/components/keepers/KeepersNotice.astro';
+import { KEEPERS, cardById, copiesKeptBy, copyUrl, formatSerial, type Keeper } from '@/lib/keepers';
+
+export function getStaticPaths() {
+  return KEEPERS.map((keeper) => ({ params: { handle: keeper.handle }, props: { keeper } }));
+}
+
+const { keeper } = Astro.props as { keeper: Keeper };
+const copies = copiesKeptBy(keeper.handle)
+  .map((copy) => ({ copy, card: cardById(copy.card)! }))
+  .filter((r) => r.card);
+---
+
+<BaseLayout
+  title={`${keeper.name}, Keeper of Serialized Magic Cards`}
+  description={`${keeper.name}${keeper.region ? ` of ${keeper.region}` : ''} keeps ${copies.length} serialized Magic ${copies.length === 1 ? 'card' : 'cards'}. Meet them and read their story on The Keepers.`.slice(0, 160)}
+>
+  <section class="kp-person">
+    <div class="container">
+      <p class="eyebrow"><a href="/keepers/">The Keepers</a></p>
+      <h1>{keeper.name}</h1>
+      {keeper.region && <p class="kp-muted">{keeper.region}{keeper.since && ` · keeper since ${keeper.since}`}</p>}
+      {keeper.bio && <p class="lede">{keeper.bio}</p>}
+      {keeper.story && <a class="button" href={`/articles/${keeper.story}/`}>Read {keeper.name}'s story</a>}
+    </div>
+  </section>
+  <section class="section">
+    <div class="container">
+      <h2>Keeps</h2>
+      <ul class="kp-kept">
+        {
+          copies.map(({ copy, card }) => (
+            <li class="card">
+              <a href={copyUrl(card, copy.serial)}>
+                {card.image && <img src={card.image.normal} alt="" width="488" height="680" loading="lazy" />}
+                <span class="kp-kept__serial">{formatSerial(copy.serial, card.run)}</span>
+                <strong>{card.name}</strong>
+                <span class="kp-muted">{card.setName}</span>
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+  </section>
+  <KeepersNotice />
+</BaseLayout>
+
+<style>
+  .kp-person {
+    padding-block: var(--space-8) var(--space-4);
+  }
+  .kp-person .eyebrow a {
+    color: inherit;
+  }
+  .kp-muted {
+    color: var(--color-text-muted);
+    font-size: var(--text-sm);
+  }
+  .kp-kept {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr));
+    gap: var(--space-5);
+    margin: var(--space-5) 0 0;
+    padding: 0;
+    list-style: none;
+  }
+  .kp-kept li {
+    padding: var(--space-3);
+  }
+  .kp-kept a {
+    display: grid;
+    gap: var(--space-1);
+    color: inherit;
+    text-decoration: none;
+  }
+  .kp-kept img {
+    width: 100%;
+    height: auto;
+    margin-bottom: var(--space-2);
+    border-radius: 4.75% / 3.5%;
+  }
+  .kp-kept__serial {
+    font-family: var(--font-mono);
+    color: var(--color-accent);
+    font-size: var(--text-sm);
+  }
+</style>

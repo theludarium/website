@@ -1,0 +1,170 @@
+---
+// The board of seats on a card page: one seat per serial number. Felt Green seats
+// have a keeper, a Lamplight ring marks a keeper with a story, Stone seats were
+// sighted with no keeper on record, and empty seats are still out there.
+// Notable numbers (the first, the last, repeating digits) get a dotted outline.
+import { copiesOf, copyUrl, formatSerial, keeperBy, notable, type Card } from '@/lib/keepers';
+
+interface Props {
+  card: Card;
+}
+const { card } = Astro.props;
+const copies = new Map(copiesOf(card).map((c) => [c.serial, c]));
+const run = card.run;
+const scale = run <= 1 ? 'solo' : run <= 100 ? 'roomy' : run <= 300 ? 'mid' : 'dense';
+const seats = Array.from({ length: run }, (_, i) => {
+  const serial = i + 1;
+  const copy = copies.get(serial);
+  const keeper = keeperBy(copy?.keeper);
+  const state = !copy ? 'open' : copy.status === 'claimed' || copy.status === 'verified' ? 'kept' : copy.status === 'lost' ? 'lost' : 'sighted';
+  const note = notable(serial, run);
+  const parts = [`Number ${formatSerial(serial, run)}`];
+  if (state === 'kept') parts.push(keeper ? `kept by ${keeper.name}` : 'kept, keeper not listed');
+  if (state === 'sighted') parts.push('sighted, no keeper on record');
+  if (state === 'lost') parts.push('reported lost');
+  if (state === 'open') parts.push('still out there');
+  if (copy?.story) parts.push('has a story');
+  if (note) parts.push(note.toLowerCase());
+  return { serial, copy, state, note, label: parts.join(', ') };
+});
+---
+
+<div class:list={['kp-board', `kp-board--${scale}`]}>
+  <ol class="kp-seats" aria-label={`Every numbered copy of ${card.name}`}>
+    {
+      seats.map((s) =>
+        s.copy ? (
+          <li>
+            <a
+              class:list={['kp-seat', `kp-seat--${s.state}`, { 'kp-seat--story': s.copy.story, 'kp-seat--notable': s.note }]}
+              href={copyUrl(card, s.serial)}
+              title={s.label}
+              aria-label={s.label}
+            >
+              {scale !== 'dense' && <span aria-hidden="true">{s.serial}</span>}
+            </a>
+          </li>
+        ) : (
+          <li
+            class:list={['kp-seat', 'kp-seat--open', { 'kp-seat--notable': s.note }]}
+            title={s.label}
+            aria-label={scale === 'solo' || s.note ? s.label : undefined}
+          >
+            {(scale === 'roomy' || scale === 'solo') && <span aria-hidden="true">{s.serial}</span>}
+          </li>
+        ),
+      )
+    }
+  </ol>
+  <ul class="kp-legend" aria-label="What the seats mean">
+    <li><span class="kp-seat kp-seat--kept kp-seat--key"></span> Kept</li>
+    <li><span class="kp-seat kp-seat--kept kp-seat--story kp-seat--key"></span> Kept, with a story</li>
+    <li><span class="kp-seat kp-seat--sighted kp-seat--key"></span> Sighted</li>
+    <li><span class="kp-seat kp-seat--open kp-seat--key"></span> Still out there</li>
+    <li><span class="kp-seat kp-seat--open kp-seat--notable kp-seat--key"></span> Notable number</li>
+  </ul>
+</div>
+
+<style>
+  .kp-board {
+    display: grid;
+    gap: var(--space-4);
+  }
+  .kp-seats {
+    --seat: 1.125rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(var(--seat), 1fr));
+    gap: 3px;
+    margin: 0;
+    padding: var(--space-4);
+    list-style: none;
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-card);
+  }
+  .kp-board--roomy .kp-seats {
+    --seat: 2.25rem;
+    gap: 6px;
+  }
+  .kp-board--mid .kp-seats {
+    --seat: 1.5rem;
+    gap: 4px;
+  }
+  .kp-board--solo .kp-seats {
+    --seat: 8rem;
+    justify-content: start;
+    grid-template-columns: var(--seat);
+  }
+  .kp-seats li {
+    display: contents;
+  }
+  .kp-seats > li.kp-seat {
+    display: grid;
+  }
+  .kp-seat {
+    display: grid;
+    place-items: center;
+    aspect-ratio: 1;
+    border-radius: 30%;
+    font-size: 0.6875rem;
+    font-variant-numeric: tabular-nums;
+    color: var(--color-text-muted);
+    text-decoration: none;
+  }
+  .kp-board--solo .kp-seat {
+    font-family: var(--font-display);
+    font-size: var(--text-2xl);
+  }
+  .kp-seat--open {
+    background: var(--color-bg);
+    box-shadow: inset 0 0 0 1px var(--color-border);
+  }
+  .kp-seat--kept {
+    background: var(--color-primary);
+    color: var(--color-on-primary);
+  }
+  .kp-seat--sighted {
+    background: var(--color-stone);
+    color: var(--brand-walnut);
+  }
+  .kp-seat--lost {
+    background: repeating-linear-gradient(45deg, var(--color-surface-alt) 0 3px, var(--color-border) 3px 6px);
+  }
+  .kp-seat--story {
+    box-shadow:
+      0 0 0 2px var(--color-surface),
+      0 0 0 4px var(--color-cta);
+  }
+  .kp-seat--notable.kp-seat--open {
+    box-shadow: inset 0 0 0 1.5px var(--color-accent);
+    background: var(--color-accent-soft);
+  }
+  a.kp-seat {
+    transition: transform var(--transition);
+  }
+  a.kp-seat:hover,
+  a.kp-seat:focus-visible {
+    transform: scale(1.25);
+    position: relative;
+    z-index: 1;
+  }
+  .kp-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2) var(--space-5);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    font-size: var(--text-sm);
+    color: var(--color-text-muted);
+  }
+  .kp-legend li {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+  }
+  .kp-seat--key {
+    width: 0.875rem;
+    display: inline-block;
+  }
+</style>

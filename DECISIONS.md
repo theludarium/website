@@ -746,3 +746,15 @@ Levi approved three new morning jobs. ChatGPT search leans on Bing's index and A
 - **A download does not join a letter.** One email a day later offers the weekly letters, one click each (Levi's pick, like the Game Night Kit).
 - **The Lemon Squeezy products are unpublished, not deleted** (Levi's pick), so sales history stays.
 - **The files sit in `public/downloads/`**, so the gate is soft. Accepted, as with the Game Night Kit. Kit setup and emails: `docs/newsletter/free-downloads.md`.
+
+## 2026-12-08: The Keepers (serialized Magic card registry)
+
+- **Name and home: The Keepers at `/keepers/`.** A registry of every serialized Magic card built around the people who keep them, their stories, and video interviews. Existing trackers count numbers; none tracks owners or stories. Plan: Claude Doc "Serialized Card Keepers: Project Plan". Code notes: `docs/keepers/`.
+- **Launch January 12, 2027,** after the new-page pause. Built on the branch `keepers/build` and merged at launch.
+- **Static pages from repo data; only claims touch a server.** Approved copies and keepers live in `src/data/keepers/` JSON and build the pages, so the registry is fast, ranks, and needs no database reads. Claims go to a Pages Function and wait in the site's existing D1, never shown publicly.
+- **Pages Function on the existing D1, not a separate Worker.** Simpler than the plan's separate Worker: the site already has D1, Turnstile, the notify Worker, and the Kit key. Same for review: Claude reviews from the notice email and a wrangler query, instead of an admin page behind Cloudflare Access. Revisit if claims outgrow that.
+- **Photos reach Levi's inbox; R2 is optional.** Each claim photo is attached to the notice and also saved to an R2 bucket when one is bound. Photos are never published.
+- **Claude reviews and approves** claim-photo and graded claims. Proof is a single-use claim code (14 days) photographed with the card, or a grading certificate. Two claims on one number mark it disputed.
+- **Interviews for every keeper at launch, no value threshold.** If bookings outgrow the interviewers, add interviewers first (Levi plans to ask Ryan Byle after launch), then a threshold. Booking on Calendly; recording with Google Meet plus Fathom's free plan, since free Gmail cannot record in Meet.
+- **Sale prices shown only with the keeper's OK. No affiliate links on card pages at launch.**
+- **Print runs live in `src/data/keepers/print-runs.json`** because Scryfall flags serialized cards but has no run. A few runs are marked `verify` until a primary source confirms them.

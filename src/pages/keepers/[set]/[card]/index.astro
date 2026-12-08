@@ -1,0 +1,218 @@
+---
+// One serialized card: the card, its facts, the board of seats (one per number),
+// and the keepers who hold copies.
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import SeatBoard from '@/components/keepers/SeatBoard.astro';
+import ProgressBar from '@/components/keepers/ProgressBar.astro';
+import KeepersNotice from '@/components/keepers/KeepersNotice.astro';
+import { CARDS, copiesOf, copyUrl, formatSerial, keeperBy, keeperUrl, percent, runLabel, setUrl, tally, type Card } from '@/lib/keepers';
+
+export function getStaticPaths() {
+  return CARDS.map((card) => ({ params: { set: card.setSlug, card: card.slug }, props: { card } }));
+}
+
+const { card } = Astro.props as { card: Card };
+const copies = copiesOf(card);
+const t = tally(copies);
+const kept = copies.filter((c) => c.keeper && (c.status === 'verified' || c.status === 'claimed'));
+const langNames: Record<string, string> = { en: 'English', it: 'Italian', grc: 'Ancient Greek', qya: 'Elvish (Quenya) and Black Speech' };
+const solo = card.run === 1;
+---
+
+<BaseLayout
+  title={`${card.name} (${card.setName}) Serialized ${runLabel(card.run)}: Who Keeps It`}
+  description={`${card.name}, serialized ${runLabel(card.run)} from ${card.setName}. See every numbered copy, who keeps it, and how they found it, then claim yours.`.slice(0, 160)}
+  image={card.image?.art}
+  imageAlt={card.image ? `Art from ${card.name}` : undefined}
+>
+  <section class="kp-card">
+    <div class="container kp-card__grid">
+      <div class="kp-card__img">
+        {
+          card.image ? (
+            <img src={card.image.normal} alt={`${card.name}, ${card.treatment.toLowerCase()} printing from ${card.setName}`} width="488" height="680" />
+          ) : (
+            <div class="kp-card__noimg">Image coming soon</div>
+          )
+        }
+      </div>
+      <div>
+        <p class="eyebrow"><a href="/keepers/">The Keepers</a> / <a href={setUrl(card.setSlug)}>{card.setName}</a></p>
+        <h1>{card.name}</h1>
+        <p class="lede">
+          {
+            solo
+              ? 'There is exactly one. Somebody keeps it.'
+              : `${card.run} numbered copies. ${t.kept === 0 ? 'None has a keeper on record yet.' : `${t.kept} ${t.kept === 1 ? 'has' : 'have'} a keeper on record.`}`
+          }
+        </p>
+        <dl class="kp-facts">
+          <div><dt>Treatment</dt><dd>{card.treatment}</dd></div>
+          <div><dt>Print run</dt><dd>{runLabel(card.run)}{card.runVerify && <span class="kp-verify"> (being checked)</span>}</dd></div>
+          <div><dt>Collector number</dt><dd>{card.collectorNumber}</dd></div>
+          <div><dt>Released</dt><dd>{card.released}</dd></div>
+          {card.lang !== 'en' && <div><dt>Language</dt><dd>{langNames[card.lang] ?? card.lang}</dd></div>}
+          {card.artist && <div><dt>Artist</dt><dd>{card.artist}</dd></div>}
+        </dl>
+        {
+          !solo && (
+            <div class="kp-card__bar">
+              <p>
+                <span>{percent(t.kept, card.run)}</span> kept
+              </p>
+              <ProgressBar slots={card.run} kept={t.kept} sighted={t.sighted} label={card.name} />
+            </div>
+          )
+        }
+        <div class="kp-actions">
+          <a class="button" href={`/keepers/claim/?card=${card.id}`}>I keep a copy</a>
+          <a class="text-link" href={card.scryfall} rel="noopener">See it on Scryfall</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section kp-board-section" aria-labelledby="kp-board-title">
+    <div class="container">
+      <h2 id="kp-board-title">{solo ? 'Its seat' : `All ${card.run} seats`}</h2>
+      <p class="kp-board-intro">
+        Every number gets a seat at the table. When a keeper claims a copy, its seat fills in. Select a filled seat to meet
+        its keeper.
+      </p>
+      <SeatBoard card={card} />
+    </div>
+  </section>
+
+  {
+    kept.length > 0 && (
+      <section class="section" aria-labelledby="kp-keepers-title">
+        <div class="container">
+          <h2 id="kp-keepers-title">The keepers</h2>
+          <ul class="kp-keeper-list">
+            {kept.map((copy) => {
+              const keeper = keeperBy(copy.keeper)!;
+              return (
+                <li class="card">
+                  <a class="kp-keeper-list__serial" href={copyUrl(card, copy.serial)}>
+                    {formatSerial(copy.serial, card.run)}
+                  </a>
+                  <div>
+                    <a href={keeperUrl(keeper.handle)}>{keeper.name}</a>
+                    {keeper.region && <span class="kp-muted"> · {keeper.region}</span>}
+                    {copy.quote && <p>{copy.quote}</p>}
+                  </div>
+                </li>
+              );
+            })}
+          </ul>
+        </div>
+      </section>
+    )
+  }
+
+  <KeepersNotice />
+</BaseLayout>
+
+<style>
+  .kp-card {
+    padding-block: var(--space-8) var(--space-6);
+  }
+  .kp-card__grid {
+    display: grid;
+    gap: var(--space-7);
+    align-items: start;
+  }
+  @media (min-width: 800px) {
+    .kp-card__grid {
+      grid-template-columns: minmax(14rem, 22rem) 1fr;
+    }
+  }
+  .kp-card__img img {
+    width: 100%;
+    height: auto;
+    border-radius: 4.75% / 3.5%;
+    box-shadow: var(--shadow-lg);
+  }
+  .kp-card__noimg {
+    display: grid;
+    place-items: center;
+    aspect-ratio: 488 / 680;
+    border-radius: var(--radius-card);
+    background: var(--color-surface-alt);
+    color: var(--color-text-muted);
+  }
+  .kp-card .eyebrow a {
+    color: inherit;
+  }
+  .kp-card h1 {
+    font-size: var(--text-3xl);
+  }
+  .kp-facts {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(10rem, 1fr));
+    gap: var(--space-4);
+    margin: var(--space-5) 0;
+  }
+  .kp-facts dt {
+    font-size: var(--text-xs);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--color-text-muted);
+  }
+  .kp-facts dd {
+    margin: 0;
+  }
+  .kp-verify {
+    font-size: var(--text-xs);
+    color: var(--color-text-muted);
+  }
+  .kp-card__bar {
+    display: grid;
+    gap: var(--space-2);
+    max-width: 28rem;
+  }
+  .kp-card__bar p {
+    margin: 0;
+    color: var(--color-text-muted);
+  }
+  .kp-card__bar span {
+    font-family: var(--font-display);
+    font-size: var(--text-2xl);
+    color: var(--color-text);
+  }
+  .kp-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-5);
+    margin-top: var(--space-6);
+  }
+  .kp-board-intro {
+    max-width: 40rem;
+    color: var(--color-text-muted);
+  }
+  .kp-keeper-list {
+    display: grid;
+    gap: var(--space-3);
+    margin: var(--space-5) 0 0;
+    padding: 0;
+    list-style: none;
+  }
+  .kp-keeper-list li {
+    display: flex;
+    gap: var(--space-5);
+    align-items: baseline;
+    padding: var(--space-4) var(--space-5);
+  }
+  .kp-keeper-list__serial {
+    font-family: var(--font-mono);
+    color: var(--color-accent);
+  }
+  .kp-keeper-list p {
+    margin: var(--space-1) 0 0;
+    font-style: italic;
+  }
+  .kp-muted {
+    color: var(--color-text-muted);
+  }
+</style>

@@ -1,0 +1,190 @@
+---
+// One physical copy: its number, its keeper, how it changed hands, and its story.
+// Built only for copies in src/data/keepers/copies.json.
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import KeepersNotice from '@/components/keepers/KeepersNotice.astro';
+import { COPIES, cardById, cardUrl, formatSerial, keeperBy, keeperUrl, notable, setUrl, type Card, type Copy } from '@/lib/keepers';
+
+export function getStaticPaths() {
+  return COPIES.flatMap((copy) => {
+    const card = cardById(copy.card);
+    return card ? [{ params: { set: card.setSlug, card: card.slug, number: String(copy.serial) }, props: { card, copy } }] : [];
+  });
+}
+
+const { card, copy } = Astro.props as { card: Card; copy: Copy };
+const keeper = keeperBy(copy.keeper);
+const serial = formatSerial(copy.serial, card.run);
+const note = notable(copy.serial, card.run);
+const how: Record<string, string> = { pulled: 'Pulled from a pack', bought: 'Bought', traded: 'Traded for', gift: 'A gift', other: 'Changed hands' };
+const proof: Record<string, string> = {
+  graded: 'Verified by its grading certificate',
+  'claim-photo': 'Verified by a photo with a claim code',
+  live: 'Verified on a live video check',
+  reported: 'Reported, not yet verified',
+};
+const statusLine: Record<string, string> = {
+  verified: 'Verified keeper',
+  claimed: 'Claimed',
+  sighted: 'Sighted, no keeper on record',
+  lost: 'Reported lost',
+  disputed: 'More than one person has claimed this copy. We are sorting it out.',
+};
+const title = `${card.name} ${serial}${keeper ? `, kept by ${keeper.name}` : ''}`;
+---
+
+<BaseLayout
+  title={title}
+  description={`${card.name} number ${serial} from ${card.setName}. ${keeper ? `Kept by ${keeper.name}. ` : ''}How it was found, who holds it, and its story on The Keepers.`.slice(0, 160)}
+  image={card.image?.art}
+>
+  <section class="kp-copy">
+    <div class="container kp-copy__grid">
+      <div class="kp-copy__img">
+        {card.image && <img src={card.image.normal} alt={`${card.name} from ${card.setName}`} width="488" height="680" />}
+        <p class="kp-copy__stamp" aria-hidden="true">{serial}</p>
+      </div>
+      <div>
+        <p class="eyebrow">
+          <a href={setUrl(card.setSlug)}>{card.setName}</a> / <a href={cardUrl(card)}>{card.name}</a>
+        </p>
+        <h1>Number {serial}</h1>
+        {note && <p class="kp-note">{note}</p>}
+        {
+          keeper ? (
+            <p class="lede">
+              Kept by <a href={keeperUrl(keeper.handle)}>{keeper.name}</a>
+              {keeper.region && <>, {keeper.region}</>}.
+            </p>
+          ) : (
+            <p class="lede">{statusLine[copy.status]}</p>
+          )
+        }
+        {copy.quote && <blockquote class="kp-quote">{copy.quote}</blockquote>}
+        <dl class="kp-facts">
+          <div><dt>Status</dt><dd>{statusLine[copy.status]}</dd></div>
+          <div><dt>Proof</dt><dd>{proof[copy.proof]}{copy.verifiedOn && `, ${copy.verifiedOn}`}</dd></div>
+          {copy.grade && <div><dt>Grade</dt><dd>{copy.grade.company} {copy.grade.grade}</dd></div>}
+        </dl>
+        {
+          copy.history && copy.history.length > 0 && (
+            <>
+              <h2>How it got here</h2>
+              <ol class="kp-history">
+                {copy.history.map((e) => {
+                  const who = keeperBy(e.keeper);
+                  return (
+                    <li>
+                      <strong>{how[e.how]}</strong>
+                      {e.when && <span> · {e.when}</span>}
+                      {who && <span> · by <a href={keeperUrl(who.handle)}>{who.name}</a></span>}
+                      {e.where && <p>{e.where}</p>}
+                      {e.price && <p>{e.price.amount.toLocaleString('en-US', { style: 'currency', currency: e.price.currency, maximumFractionDigits: 0 })}</p>}
+                      {e.confidence !== 'confirmed' && <p class="kp-muted">{e.confidence === 'likely' ? 'Likely, from records' : 'As reported'}</p>}
+                    </li>
+                  );
+                })}
+              </ol>
+            </>
+          )
+        }
+        {copy.story && <a class="button" href={`/articles/${copy.story}/`}>Read the story</a>}
+        <p class="kp-muted kp-copy__fix">
+          Is this your card, or is something here wrong? <a href={`/keepers/claim/?card=${card.id}&serial=${copy.serial}`}>Tell us</a>.
+        </p>
+      </div>
+    </div>
+  </section>
+  <KeepersNotice />
+</BaseLayout>
+
+<style>
+  .kp-copy {
+    padding-block: var(--space-8);
+  }
+  .kp-copy__grid {
+    display: grid;
+    gap: var(--space-7);
+    align-items: start;
+  }
+  @media (min-width: 800px) {
+    .kp-copy__grid {
+      grid-template-columns: minmax(14rem, 20rem) 1fr;
+    }
+  }
+  .kp-copy__img {
+    position: relative;
+  }
+  .kp-copy__img img {
+    width: 100%;
+    height: auto;
+    border-radius: 4.75% / 3.5%;
+    box-shadow: var(--shadow-lg);
+  }
+  .kp-copy__stamp {
+    position: absolute;
+    right: -0.75rem;
+    bottom: 12%;
+    margin: 0;
+    padding: var(--space-1) var(--space-3);
+    border-radius: var(--radius-pill);
+    background: var(--color-cta);
+    color: var(--color-on-cta);
+    font-family: var(--font-mono);
+    font-weight: 700;
+    box-shadow: var(--shadow-md);
+  }
+  .kp-copy .eyebrow a {
+    color: inherit;
+  }
+  .kp-note {
+    display: inline-block;
+    margin: 0 0 var(--space-3);
+    padding: var(--space-1) var(--space-3);
+    border-radius: var(--radius-pill);
+    background: var(--color-accent-soft);
+    color: var(--color-accent);
+    font-size: var(--text-sm);
+  }
+  .kp-quote {
+    margin: var(--space-5) 0;
+    padding-left: var(--space-4);
+    border-left: 3px solid var(--color-cta);
+    font-family: var(--font-display);
+    font-size: var(--text-lg);
+    font-style: italic;
+  }
+  .kp-facts {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(12rem, 1fr));
+    gap: var(--space-4);
+    margin: var(--space-5) 0;
+  }
+  .kp-facts dt {
+    font-size: var(--text-xs);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--color-text-muted);
+  }
+  .kp-facts dd {
+    margin: 0;
+  }
+  .kp-history {
+    display: grid;
+    gap: var(--space-4);
+    margin: var(--space-4) 0 var(--space-6);
+    padding-left: var(--space-5);
+    border-left: 2px solid var(--color-border);
+    list-style: none;
+  }
+  .kp-history p {
+    margin: var(--space-1) 0 0;
+  }
+  .kp-muted {
+    color: var(--color-text-muted);
+  }
+  .kp-copy__fix {
+    margin-top: var(--space-6);
+    font-size: var(--text-sm);
+  }
+</style>
