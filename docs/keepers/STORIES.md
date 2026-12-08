@@ -17,11 +17,11 @@ YouTube channel; the page loads it from youtube-nocookie.com only when someone p
    - `recordedOn`, `publishedOn`, `minutes`, `summary` (80 to 220 characters), `pullQuote`
    - `chapters`: one per question group, with the time it starts
    - `transcript`: the Fathom transcript, lightly cleaned
-   - The body: the written version. `##` for each question group, `###` for each question, then the
+   - The body: the written version, in the interview's order: the card, then the Keeper as a collector, then as a player. `##` for each question group, `###` for each question, then the
      answer in the Keeper's own words, trimmed for reading, never rewritten.
 4. **Copy:** set `story` on the copy in `copies.json` to the file name (no `.md`). Its seat gets the
    Lamplight ring.
-5. **Keeper:** fill in `bio`, `table`, `formats`, and `photo` (only with their OK; put the file in
+5. **Keeper:** fill in `bio` (collector first, then player), `collects`, `table`, `formats`, and `photo` (only with their OK; put the file in
    `public/keepers/people/<handle>.jpg`, square, at least 320px).
 6. **Approval:** the Keeper sees the page on a preview link and approves it before it merges.
 7. **Announce:** a short article or Letter item linking to the copy page, plus social posts using the

@@ -203,6 +203,7 @@ const initials = keeper ? keeper.name.split(/\s+/).map((w) => w[0]).slice(0, 2).
               {keeper.region && <p class="kp-muted">{keeper.region}{keeper.since && ` · Keeper since ${keeper.since}`}</p>}
               {keeper.bio && <p>{keeper.bio}</p>}
               <dl class="kp-facts kp-facts--tight">
+                {keeper.collects && <div><dt>Collects</dt><dd>{keeper.collects}</dd></div>}
                 {keeper.table && <div><dt>Plays at</dt><dd>{keeper.table}</dd></div>}
                 {formats.length > 0 && <div><dt>Formats</dt><dd>{(keeper.formats ?? []).join(', ')}</dd></div>}
               </dl>
@@ -319,7 +320,7 @@ const initials = keeper ? keeper.name.split(/\s+/).map((w) => w[0]).slice(0, 2).
     (reading.length > 0 || playsCube) && (
       <section class="section kp-reading" aria-labelledby="kp-reading-title">
         <div class="container">
-          <h2 id="kp-reading-title">{keeper ? `If you play like ${keeper.name.split(' ')[0]}` : 'More Magic at The Ludarium'}</h2>
+          <h2 id="kp-reading-title">{keeper ? `For the player in ${keeper.name.split(' ')[0]}` : 'More Magic at The Ludarium'}</h2>
           <ul class="kp-reading__list">
             {playsCube && (
               <li class="card">
