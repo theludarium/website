@@ -110,7 +110,7 @@ Kit runs form rules only after the reader confirms, so email 1 lands right after
 **Subject:** One name, one text, one night
 **A/B alternate:** What the General letter looks like from here
 
-**Preview text:** The one rule that keeps a game night alive, plus the three other letters we write.
+**Preview text:** The one rule that keeps a game night alive, plus the other letters we write.
 
 **Body:**
 
@@ -126,10 +126,11 @@ Kit runs form rules only after the reader confirms, so email 1 lands right after
 >
 > **What arrives from now on**
 >
-> Every Friday, one General letter, the same shape each week: one idea about playing together, one game and who it is for, the best of what we published, and the week's highlights from the three smaller letters, in case you missed them. No sales emails in between. When the Indianapolis lounge gets close, you hear it here first.
+> Every Friday, one General letter, the same shape each week: one idea about playing together, one game and who it is for, the best of what we published, and the week's highlights from the other letters, in case you missed them. No sales emails in between. When the Indianapolis lounge gets close, you hear it here first.
 >
-> **The three smaller letters**
+> **The other letters**
 >
+> - **Design**, for people who make tabletop games: design ideas, prototyping, and playtesting.
 > - **Cube**, for Magic Cube drafters and builders.
 > - **Tabletop**, for board game picks, strategy, and shelf advice.
 > - **Industry**, for the business of tabletop: what the companies are doing and where the money goes.
@@ -225,7 +226,7 @@ Kit runs form rules only after the reader confirms, so email 1 lands right after
 >
 > **The other letters**
 >
-> The Ludarium also writes a **General** letter (the big picture and the best of everything we publish), a **Tabletop** letter (board games and card games that aren't TCGs), and an **Industry** letter (the business of tabletop). Each is its own weekly email. Pick any of them at [theludarium.com/newsletter](https://theludarium.com/newsletter/?utm_source=kit&utm_medium=email&utm_campaign=welcome-cube&utm_content=email-3), and you get only what you pick.
+> The Ludarium also writes a **General** letter (the big picture and the best of everything we publish), a **Design** letter (tabletop game design, for people who make games), a **Tabletop** letter (board games and card games that aren't TCGs), and an **Industry** letter (the business of tabletop). Each is its own weekly email. Pick any of them at [theludarium.com/newsletter](https://theludarium.com/newsletter/?utm_source=kit&utm_medium=email&utm_campaign=welcome-cube&utm_content=email-3), and you get only what you pick.
 >
 > One question: what is the one card you would never cut from your Cube? Reply with the card and the reason. The best answers end up in the letter, with your first name if you say yes.
 >
@@ -324,7 +325,7 @@ Kit runs form rules only after the reader confirms, so email 1 lands right after
 >
 > **The other letters**
 >
-> The Ludarium also writes a **General** letter (the big picture and the best of everything we publish), a **Cube** letter (Magic Cube drafting and building), and an **Industry** letter (the business of tabletop). Each is its own weekly email. Pick any of them at [theludarium.com/newsletter](https://theludarium.com/newsletter/?utm_source=kit&utm_medium=email&utm_campaign=welcome-tabletop&utm_content=email-3), and you get only what you pick.
+> The Ludarium also writes a **General** letter (the big picture and the best of everything we publish), a **Design** letter (tabletop game design, for people who make games), a **Cube** letter (Magic Cube drafting and building), and an **Industry** letter (the business of tabletop). Each is its own weekly email. Pick any of them at [theludarium.com/newsletter](https://theludarium.com/newsletter/?utm_source=kit&utm_medium=email&utm_campaign=welcome-tabletop&utm_content=email-3), and you get only what you pick.
 >
 > One question: what game got you into this? Not the best game you own. The first one that made you think, "I want to do that again with these people." Reply with one title. The best answers end up in the letter, with your first name if you say yes.
 >
@@ -520,7 +521,7 @@ Added 2026-12-07 (Levi: a fifth letter "solely focused on Tabletop Game Design",
 >
 > **The other letters**
 >
-> The Ludarium also writes a **General** letter (the big picture and the best of everything we publish), a **Cube** letter (Magic Cube drafting and building), and a **Tabletop** letter (board game picks, strategy, and shelf advice). Each is its own weekly email. Pick any of them at [theludarium.com/newsletter](https://theludarium.com/newsletter/?utm_source=kit&utm_medium=email&utm_campaign=welcome-industry&utm_content=email-3), and you get only what you pick.
+> The Ludarium also writes a **General** letter (the big picture and the best of everything we publish), a **Design** letter (tabletop game design, for people who make games), a **Cube** letter (Magic Cube drafting and building), and a **Tabletop** letter (board game picks, strategy, and shelf advice). Each is its own weekly email. Pick any of them at [theludarium.com/newsletter](https://theludarium.com/newsletter/?utm_source=kit&utm_medium=email&utm_campaign=welcome-industry&utm_content=email-3), and you get only what you pick.
 >
 > One question: what is the most underrated business in tabletop right now? A publisher, a store, a creator, a tool. Reply with the name and one line on why. The best answers end up in the letter, with your first name if you say yes.
 >
