@@ -2,11 +2,11 @@
 title: "Why #1 Matters: The Numbers Collectors Love on Serialized Magic Cards"
 seoTitle: "Why Some Serialized Magic Card Numbers Matter More"
 description: "Why do collectors care whether a serialized Magic card is #1, #500, or #444? A look at first and last copies, lucky numbers, and the stories numbers carry."
-pubDate: 2027-01-12
+pubDate: 2026-12-08
 category: Game Culture
 games: [magic-the-gathering]
 tags: ["serialized Magic cards", "serialized MTG cards", "serial number 1", "notable serial numbers", "jersey number match", "The One Ring 1 of 1", "The Keepers", "Magic: The Gathering collecting"]
-draft: true
+draft: false
 ---
 Picture two copies of the same serialized Magic card. Same art. Same foil. Same condition. One is stamped 238/500. The other is stamped 001/500.
 
@@ -84,7 +84,7 @@ New favorites are still being made. In 2025, kids everywhere started shouting "s
 
 The best number may be one that matters to nobody but you.
 
-Sports card collectors know this well. A card numbered 23/99 of a player who wears 23 is a "jersey match." [Beckett has written](https://www.beckett.com/news/the-ebay-1-of-1-needs-to-die/) that a jersey number adds to a card's appeal, and many collectors will pay extra for one. The same piece warns buyers not to overpay for a number just because a seller calls it special. Both things are true.
+Sports card collectors know this well. A card numbered 23/99 of a player who wears 23 is a "jersey match." Beckett has written that a jersey number adds to a card's appeal, and many collectors will pay extra for one. The same piece warns buyers not to overpay for a number just because a seller calls it special. Both things are true.
 
 Magic cards do not wear jerseys. But you have numbers of your own. Psychologists call one version of this the birthday-number effect. In a 1997 study, Shinobu Kitayama and Mayumi Karasawa found that people tend to like the numbers in their own birthday more than other numbers. Banknote collectors act on that feeling. They hunt for "birthday notes," where the serial number spells out a date.
 
