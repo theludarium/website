@@ -37,7 +37,7 @@ Usually 2 to 8 players. Each player builds their own train of dominoes from a ce
 
 ### 3. Qwirkle
 
-2 to 4 players. Chunky wooden blocks with colored shapes. Match lines by color or by shape, a bit like [Scrabble](https://www.amazon.com/dp/B00IFWSO94?tag=cubecommonw0a-20) with symbols instead of letters. Designed by Susan McKinley Ross, it won the Spiel des Jahres in 2011. No reading needed, and the blocks are easy to pick up.
+2 to 4 players. Chunky wooden blocks with colored shapes. Match lines by color or by shape, a bit like [Scrabble](https://www.amazon.com/dp/B09D44JH4S?tag=cubecommonw0a-20) with symbols instead of letters. Designed by Susan McKinley Ross, it won the Spiel des Jahres in 2011. No reading needed, and the blocks are easy to pick up.
 
 ### 4. Scrabble
 

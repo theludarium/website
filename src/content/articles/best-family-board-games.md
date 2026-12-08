@@ -98,7 +98,7 @@ Some hold up. Some do not.
 - **[Uno](https://www.amazon.com/dp/B07P6MZPK3?tag=cubecommonw0a-20):** Fine. Fast, portable, and kids love the Draw Four. Hands can drag, so consider the house rule that the game ends when the first player goes out.
 - **Sorry! and Trouble:** Roll-and-move with no decisions. Fine for a five-year-old, dull for anyone older. Dragomino is a better use of the same twenty minutes.
 - **Clue:** Still good. Deduction is a real skill and the game rewards note-taking, which kids find oddly satisfying.
-- **[Scrabble](https://www.amazon.com/dp/B00IFWSO94?tag=cubecommonw0a-20):** Great for word-loving households, rough for mixed ages because the vocabulary gap is the whole game. Try [Bananagrams](https://www.amazon.com/dp/1932188126?tag=cubecommonw0a-20) for a version that is less punishing.
+- **[Scrabble](https://www.amazon.com/dp/B09D44JH4S?tag=cubecommonw0a-20):** Great for word-loving households, rough for mixed ages because the vocabulary gap is the whole game. Try [Bananagrams](https://www.amazon.com/dp/1932188126?tag=cubecommonw0a-20) for a version that is less punishing.
 - **Chess and checkers:** Wonderful, and not family games. Two players, pure skill, and the gap between a parent and a child is brutal until it suddenly reverses.
 
 For more ways to fill the evening, see our [family game night ideas](/articles/family-game-night-ideas/), plus plain guides to [Sorry! rules](/articles/sorry-board-game-rules/) and [Trouble rules](/articles/trouble-board-game-rules/).

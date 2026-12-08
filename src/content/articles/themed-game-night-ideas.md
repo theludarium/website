@@ -78,7 +78,7 @@ Not a one-off. A standing night, same four or five people, working through [Pand
 
 ### 10. Vintage Night
 
-Only games published before 1990. Acquire, [Diplomacy](https://www.amazon.com/dp/B08TPDFW51?tag=cubecommonw0a-20), [Cosmic Encounter](https://www.amazon.com/dp/1589944968?tag=cubecommonw0a-20), [Scrabble](https://www.amazon.com/dp/B00IFWSO94?tag=cubecommonw0a-20), [Risk](https://www.amazon.com/dp/B01HEQHKNM?tag=cubecommonw0a-20), backgammon, chess, and whatever is in someone's parents' basement.
+Only games published before 1990. Acquire, [Diplomacy](https://www.amazon.com/dp/B08TPDFW51?tag=cubecommonw0a-20), [Cosmic Encounter](https://www.amazon.com/dp/1589944968?tag=cubecommonw0a-20), [Scrabble](https://www.amazon.com/dp/B09D44JH4S?tag=cubecommonw0a-20), [Risk](https://www.amazon.com/dp/B01HEQHKNM?tag=cubecommonw0a-20), backgammon, chess, and whatever is in someone's parents' basement.
 
 **The rule:** nobody is allowed to say "this would be better if." Play it as designed and talk about what modern design fixed on the drive home.
 

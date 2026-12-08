@@ -2,7 +2,9 @@
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import NewsletterForm from '@/components/NewsletterForm.astro';
 import { MARK_PATH, MARK_VIEWBOX } from '@/lib/brand';
-import { FOUNDER, SITE } from '@/lib/site';
+import { FOUNDER, SITE, SOCIAL } from '@/lib/site';
+
+const youtube = SOCIAL.find((s) => s.name === 'YouTube')!;
 
 const roadmap = [
   {
@@ -203,12 +205,19 @@ const roadmap = [
         <h2>Come play along.</h2>
         <p>Game picks, hosting ideas, and first word on the lounge, in your inbox.</p>
         <NewsletterForm id="about-signup" />
+        <p class="about-signup__more">
+          Or watch along on <a class="text-link" href={youtube.href} rel="me noopener" target="_blank">YouTube</a>.
+        </p>
       </div>
     </div>
   </section>
 </BaseLayout>
 
 <style>
+  .about-signup__more {
+    margin-top: var(--space-4);
+  }
+
   .about-hero {
     padding-block: var(--space-9) var(--space-7);
   }
