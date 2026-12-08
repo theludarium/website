@@ -2,7 +2,7 @@
 
 Pieces outside the code. Each step says who does it.
 
-1. **D1 tables** (Claude, once the branch is approved): `npx wrangler d1 migrations apply ludarium-site --remote`. This adds `keeper_codes` and `keeper_claims` and nothing else.
+1. **D1 tables: done 2026-12-08.** Ran `npx wrangler d1 execute ludarium-site --remote --file migrations/0011_keepers.sql`, which added `keeper_codes` and `keeper_claims`. Do not use `wrangler d1 migrations apply` on this database: its tracking table does not list 0004 to 0009, so it would rerun them, including seed data.
 2. **Calendly** (Levi): make a 30-minute event called "Keepers interview" with a Google Meet location. Put the link in `KEEPERS_CALENDLY_URL` in `src/lib/keepers-config.ts`. Until then the thanks page says we will email a link.
 3. **Recording** (Levi): sign up for Fathom's free plan with the same Google account and turn on auto-join for Calendly's Meet events. Ask each keeper before recording (the questions page already says so).
 4. **Kit** (Levi, or Claude with the API key): create tags `keeper` and `keeper-interview`, put their ids in `KEEPERS_KIT` in `src/lib/keepers-config.ts`, and make a Kit automation: when `keeper-interview` is added, send one email with the booking link and `https://theludarium.com/keepers/interview/`. Without the ids the claim still works and the thanks page shows both links.
