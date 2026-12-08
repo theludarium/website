@@ -1,0 +1,139 @@
+---
+// One set: its progress and a card for each serialized printing in it.
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import ProgressBar from '@/components/keepers/ProgressBar.astro';
+import KeepersNotice from '@/components/keepers/KeepersNotice.astro';
+import { cardUrl, copiesOf, percent, runLabel, sets, tally, type SetSummary } from '@/lib/keepers';
+
+export function getStaticPaths() {
+  return sets().map((set) => ({ params: { set: set.slug }, props: { set } }));
+}
+
+const { set } = Astro.props as { set: SetSummary };
+const treatments = [...new Set(set.cards.map((c) => c.treatment))];
+---
+
+<BaseLayout
+  title={`${set.name} Serialized Cards: Keepers and Print Runs`}
+  description={`Every serialized card in ${set.name}: ${set.cards.length} ${set.cards.length === 1 ? 'printing' : 'printings'}, ${set.slots.toLocaleString('en-US')} numbered copies, and the Keepers who hold them.`.slice(0, 160)}
+>
+  <section class="kp-set-hero">
+    <div class="container">
+      <p class="eyebrow"><a href="/keepers/">The Keepers</a> / {set.released.slice(0, 4)}</p>
+      <h1>{set.name}</h1>
+      <p class="lede">
+        {treatments.join(', ')}. {set.cards.length} {set.cards.length === 1 ? 'card' : 'cards'},
+        {set.slots.toLocaleString('en-US')} numbered copies, {set.kept.toLocaleString('en-US')} with a Keeper on record.
+      </p>
+      <div class="kp-set-hero__bar">
+        <p><span>{percent(set.kept, set.slots)}</span> kept</p>
+        <ProgressBar slots={set.slots} kept={set.kept} sighted={set.sighted} label={set.name} />
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <ol class="kp-cards">
+        {
+          set.cards.map((card) => {
+            const t = tally(copiesOf(card));
+            return (
+              <li class="card">
+                <a href={cardUrl(card)}>
+                  {card.image ? (
+                    <img src={card.image.normal} alt={card.name} width="488" height="680" loading="lazy" />
+                  ) : (
+                    <span class="kp-cards__noimg">{card.name}</span>
+                  )}
+                  <span class="kp-cards__body">
+                    <strong>{card.name}</strong>
+                    <span class="kp-cards__meta">
+                      #{card.collectorNumber} · {runLabel(card.run)}
+                    </span>
+                    <ProgressBar slots={card.run} kept={t.kept} sighted={t.sighted} size="sm" label={card.name} />
+                    <span class="kp-cards__meta">
+                      {t.kept} of {card.run} kept
+                    </span>
+                  </span>
+                </a>
+              </li>
+            );
+          })
+        }
+      </ol>
+    </div>
+  </section>
+
+  <KeepersNotice />
+</BaseLayout>
+
+<style>
+  .kp-set-hero {
+    padding-block: var(--space-8) var(--space-4);
+  }
+  .kp-set-hero .eyebrow a {
+    color: inherit;
+  }
+  .kp-set-hero__bar {
+    display: grid;
+    gap: var(--space-2);
+    max-width: 36rem;
+    margin-top: var(--space-5);
+  }
+  .kp-set-hero__bar p {
+    margin: 0;
+    color: var(--color-text-muted);
+  }
+  .kp-set-hero__bar span {
+    font-family: var(--font-display);
+    font-size: var(--text-3xl);
+    color: var(--color-text);
+  }
+  .kp-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr));
+    gap: var(--space-5);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .kp-cards li {
+    padding: var(--space-3);
+  }
+  .kp-cards a {
+    display: grid;
+    gap: var(--space-3);
+    color: inherit;
+    text-decoration: none;
+  }
+  .kp-cards img {
+    width: 100%;
+    height: auto;
+    border-radius: 4.75% / 3.5%;
+  }
+  .kp-cards__noimg {
+    display: grid;
+    place-items: center;
+    aspect-ratio: 488 / 680;
+    padding: var(--space-4);
+    border-radius: var(--radius-md);
+    background: var(--color-surface-alt);
+    text-align: center;
+  }
+  .kp-cards__body {
+    display: grid;
+    gap: var(--space-2);
+  }
+  .kp-cards strong {
+    font-size: var(--text-sm);
+    line-height: var(--leading-snug);
+  }
+  .kp-cards a:hover strong {
+    color: var(--color-primary);
+  }
+  .kp-cards__meta {
+    font-size: var(--text-xs);
+    color: var(--color-text-muted);
+  }
+</style>

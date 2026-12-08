@@ -1,0 +1,70 @@
+---
+// After a claim. A Keeper who said yes or maybe to an interview sees the booking
+// link and the questions here too, in case the Kit email is slow or not set up.
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { KEEPERS_CALENDLY_URL } from '@/lib/keepers-config';
+---
+
+<BaseLayout title="Your Claim Is In" description="Thanks for claiming your serialized card on The Keepers. We check every claim by hand and email you when your seat is up." noindex>
+  <section class="kp-thanks">
+    <div class="container kp-thanks__inner">
+      <p class="eyebrow">The Keepers</p>
+      <h1>Your claim is in.</h1>
+      <p class="lede">
+        Thank you. We check every claim by hand, usually within a few days, and email you when your seat on the board fills
+        in. If we need anything else, we will write to you.
+      </p>
+
+      <div class="kp-thanks__interview card" data-interview hidden>
+        <h2>Let's talk about your card.</h2>
+        <p>
+          Thanks for saying yes to an interview. It is a relaxed 30-minute video call about the card, how you found it,
+          and you. You do not need to prepare anything, but the questions are ready if you want a look.
+        </p>
+        <div class="kp-thanks__actions">
+          {
+            KEEPERS_CALENDLY_URL ? (
+              <a class="button" href={KEEPERS_CALENDLY_URL} rel="noopener">Pick a time for your interview</a>
+            ) : (
+              <p>We will email you a link to pick a time.</p>
+            )
+          }
+          <a class="button button--ghost" href="/keepers/interview/">See the questions</a>
+        </div>
+      </div>
+
+      <p><a class="text-link" href="/keepers/">Back to The Keepers</a></p>
+    </div>
+  </section>
+</BaseLayout>
+
+<script>
+  if (new URLSearchParams(location.search).get('interview') === 'yes') {
+    document.querySelector<HTMLElement>('[data-interview]')!.hidden = false;
+  }
+</script>
+
+<style>
+  .kp-thanks {
+    padding-block: var(--space-9);
+  }
+  .kp-thanks__inner {
+    max-width: var(--width-content);
+  }
+  .kp-thanks__interview {
+    margin-block: var(--space-6);
+    padding: var(--space-6);
+  }
+  .kp-thanks__interview[hidden] {
+    display: none;
+  }
+  .kp-thanks__interview h2 {
+    margin-top: 0;
+  }
+  .kp-thanks__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+    align-items: center;
+  }
+</style>

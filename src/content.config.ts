@@ -265,4 +265,40 @@ const guildLessons = defineCollection({
     }),
 });
 
-export const collections = { articles, lessons, courses, courseLessons, guildLessons };
+
+// Keeper Stories: one interview with a Keeper about one copy of a serialized
+// Magic card, shown on that copy's page (/keepers/<set>/<card>/<number>/).
+// The body is the written version of the conversation; the video lives on The
+// Ludarium's YouTube channel. Guide: docs/keepers/STORIES.md.
+const keeperStories = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/keeper-stories' }),
+  schema: z.object({
+    /** Scryfall id of the card, as in src/data/keepers/cards.json. */
+    card: z.string().min(1),
+    serial: z.number().int().positive(),
+    /** The YouTube video id (11 characters), or null until the video is up. */
+    youtubeId: z
+      .string()
+      .regex(/^[A-Za-z0-9_-]{11}$/, 'A YouTube id is the 11 characters after watch?v=')
+      .nullable()
+      .default(null),
+    recordedOn: z.coerce.date(),
+    publishedOn: z.coerce.date(),
+    /** Length of the video in whole minutes. */
+    minutes: z.number().int().positive().optional(),
+    /** One or two sentences about the conversation. Becomes the meta and video description. */
+    summary: z.string().min(80).max(220),
+    /** The line from the interview that opens the page. */
+    pullQuote: z.string().optional(),
+    /** Where each part of the video starts, as m:ss or h:mm:ss. */
+    chapters: z
+      .array(z.object({ at: z.string().regex(/^\d{1,2}:\d{2}(:\d{2})?$/), title: z.string().min(1) }))
+      .default([]),
+    /** The full transcript from Fathom, lightly cleaned. Shown folded at the bottom. */
+    transcript: z.string().optional(),
+    /** A made-up story that shows the layout. Built only on previews, never on the live site. */
+    sample: z.boolean().default(false),
+  }),
+});
+
+export const collections = { articles, lessons, courses, courseLessons, guildLessons, keeperStories };

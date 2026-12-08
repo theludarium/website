@@ -1,0 +1,32 @@
+{
+  "_about": "A made-up copy, Keeper, and story that show the copy page on previews. src/lib/keepers.ts adds them only when IS_PREVIEW is true, so the live site never builds them. Do not put real people here.",
+  "keepers": [
+    {
+      "handle": "sample-keeper",
+      "name": "Sample Keeper",
+      "region": "Fishers, Indiana",
+      "bio": "A made-up Keeper who shows how this page will look. Plays Commander on Thursdays, drafts Cube once a month, and teaches anyone who sits down.",
+      "photo": null,
+      "table": "A Thursday Commander pod at a local game store",
+      "formats": ["commander", "cube"],
+      "since": "2027",
+      "sample": true
+    }
+  ],
+  "copies": [
+    {
+      "card": "f35ff4b7-c55a-4ede-ae73-b6c648d25613",
+      "serial": 7,
+      "status": "verified",
+      "keeper": "sample-keeper",
+      "proof": "claim-photo",
+      "grade": null,
+      "history": [
+        { "keeper": "sample-keeper", "how": "pulled", "when": "2022-11", "where": "A collector booster at a prerelease weekend", "confidence": "confirmed" }
+      ],
+      "story": "sample-ashnods-altar-7",
+      "quote": "I almost traded the whole pack away before I opened it.",
+      "verifiedOn": "2027-01-05"
+    }
+  ]
+}

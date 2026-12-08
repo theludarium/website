@@ -1,0 +1,4 @@
+{
+  "_about": "Approved copies of serialized cards. One entry per physical copy. A copy appears here only after its claim was reviewed (see docs/keepers/REVIEW.md). card is the Scryfall id from cards.json; keeper is a handle from keepers.json, or null for a copy that was sighted but has no keeper on record.",
+  "copies": []
+}

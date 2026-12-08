@@ -1,0 +1,524 @@
+---
+// The Keepers claim form. Posts to functions/api/keepers/claim.ts.
+// Four short steps on one page: the card, the proof, how you got it, and you.
+// With JavaScript the page fetches a claim code, shrinks big phone photos before
+// sending, and fills in the card from ?card=<id>&serial=<n>.
+import { TURNSTILE_SITE_KEY } from '@/lib/config';
+import { sets, runLabel } from '@/lib/keepers';
+import { CURRENCIES, GRADERS, LIMITS } from '../../server/keepers/claims.ts';
+
+const groups = sets();
+const runs = Object.fromEntries(groups.flatMap((s) => s.cards.map((c) => [c.id, c.run])));
+---
+
+<form class="claim" id="claim" method="post" action="/api/keepers/claim" enctype="multipart/form-data" data-claim-form>
+  <p class="claim__status claim__status--error" data-claim-error hidden role="alert"></p>
+
+  <fieldset>
+    <legend><span>1</span> Your card</legend>
+    <label>
+      Which card?
+      <select name="card" required data-claim-card>
+        <option value="">Choose the card</option>
+        {
+          groups.map((set) => (
+            <optgroup label={set.name}>
+              {set.cards.map((card) => (
+                <option value={card.id}>
+                  {card.name} (#{card.collectorNumber}, {runLabel(card.run)})
+                </option>
+              ))}
+            </optgroup>
+          ))
+        }
+      </select>
+    </label>
+    <label>
+      Its serial number
+      <span class="claim__hint">The first number stamped on the card. On 123/500, that is 123.</span>
+      <input name="serial" type="number" inputmode="numeric" min="1" max="900" required data-claim-serial />
+    </label>
+  </fieldset>
+
+  <fieldset>
+    <legend><span>2</span> Show us it is yours</legend>
+    <div class="claim__choices">
+      <label class="claim__choice">
+        <input type="radio" name="proof" value="claim-photo" checked data-claim-proof />
+        <strong>A photo with a claim code</strong>
+        <span>Write a code we give you and today's date on paper, and photograph it beside the card.</span>
+      </label>
+      <label class="claim__choice">
+        <input type="radio" name="proof" value="graded" data-claim-proof />
+        <strong>It is graded</strong>
+        <span>Give us the grading company and the certificate number.</span>
+      </label>
+    </div>
+
+    <div class="claim__panel" data-proof-panel="claim-photo">
+      <div class="claim__code card">
+        <p>Your claim code</p>
+        <output data-claim-code-show>Getting a code...</output>
+        <p class="claim__hint" data-claim-code-note>Write this code and today's date on a piece of paper. Put it next to the card, serial number showing, and take one photo of both.</p>
+      </div>
+      <input type="hidden" name="code" data-claim-code />
+      <label>
+        Your photo
+        <span class="claim__hint">JPG, PNG, WebP, or HEIC. We shrink big phone photos before sending. Photos are only for checking and are never published.</span>
+        <input type="file" name="photo" accept="image/jpeg,image/png,image/webp,image/heic,image/heif" data-claim-photo />
+      </label>
+    </div>
+
+    <div class="claim__panel" data-proof-panel="graded" hidden>
+      <div class="claim__row">
+        <label>
+          Grading company
+          <select name="grader">
+            <option value="">Choose one</option>
+            {GRADERS.map((g) => <option value={g}>{g}</option>)}
+          </select>
+        </label>
+        <label>
+          Certificate number
+          <input name="cert" maxlength={LIMITS.cert} autocomplete="off" />
+        </label>
+      </div>
+      <label>
+        A photo <span class="claim__opt">Optional</span>
+        <input type="file" name="photo" accept="image/jpeg,image/png,image/webp,image/heic,image/heif" disabled data-claim-photo />
+      </label>
+    </div>
+  </fieldset>
+
+  <fieldset>
+    <legend><span>3</span> How you got it</legend>
+    <div class="claim__row">
+      <label>
+        How
+        <select name="how" required>
+          <option value="pulled">I pulled it from a pack</option>
+          <option value="bought">I bought it</option>
+          <option value="traded">I traded for it</option>
+          <option value="gift">It was a gift</option>
+          <option value="other">Something else</option>
+        </select>
+      </label>
+      <label>
+        When <span class="claim__opt">Optional</span>
+        <input name="when" type="month" />
+      </label>
+    </div>
+    <label>
+      Where <span class="claim__opt">Optional</span>
+      <input name="where" maxlength={LIMITS.where} placeholder="My local game store in Fishers, an eBay auction, a trade at MagicCon" />
+    </label>
+    <div class="claim__row claim__row--price">
+      <label>
+        What you paid <span class="claim__opt">Optional</span>
+        <input name="price" inputmode="decimal" placeholder="0 if you pulled it" />
+      </label>
+      <label>
+        Currency
+        <select name="currency">{CURRENCIES.map((c) => <option value={c}>{c}</option>)}</select>
+      </label>
+    </div>
+    <label class="claim__check">
+      <input type="checkbox" name="price_public" value="yes" />
+      You can show the price on the site
+    </label>
+    <label>
+      The story, in a few lines <span class="claim__opt">Optional</span>
+      <textarea name="story" rows="4" maxlength={LIMITS.story} placeholder="Where were you when you saw the number? Who was with you?"></textarea>
+    </label>
+  </fieldset>
+
+  <fieldset>
+    <legend><span>4</span> About you</legend>
+    <label>
+      The name to show
+      <span class="claim__hint">Your first name, full name, or a handle. This one is public.</span>
+      <input name="display_name" required maxlength={LIMITS.displayName} autocomplete="nickname" />
+    </label>
+    <div class="claim__row">
+      <label>
+        Where you are, if you want to say
+        <select name="place_mode" data-claim-place-mode>
+          <option value="region">Show a region (Indiana, Ontario, Japan)</option>
+          <option value="city">Show a city</option>
+          <option value="none">Show nothing</option>
+        </select>
+      </label>
+      <label data-claim-place>
+        Place
+        <input name="place" maxlength={LIMITS.place} autocomplete="address-level1" />
+      </label>
+    </div>
+    <label>
+      Email
+      <span class="claim__hint">Private. We use it to confirm your claim and, if you want, set up your interview.</span>
+      <input name="email" type="email" required maxlength={LIMITS.email} autocomplete="email" />
+    </label>
+  </fieldset>
+
+  <fieldset class="claim__invite">
+    <legend><span>5</span> Tell your story on camera?</legend>
+    <p>
+      We would love to meet you. Keepers who say yes sit down with us for a relaxed 30-minute video call about the card,
+      how you found it, and you as a player. We send the questions ahead of time, and you approve your story before it
+      goes on the site.
+    </p>
+    <div class="claim__choices claim__choices--inline">
+      <label class="claim__pill"><input type="radio" name="interview" value="yes" checked /> Yes, let's talk</label>
+      <label class="claim__pill"><input type="radio" name="interview" value="maybe" /> Maybe, send me the questions</label>
+      <label class="claim__pill"><input type="radio" name="interview" value="no" /> No thanks</label>
+    </div>
+  </fieldset>
+
+  <label class="claim__check">
+    <input type="checkbox" name="updates" value="yes" />
+    Email me when new Keepers and stories go up
+  </label>
+  <label class="claim__check">
+    <input type="checkbox" name="consent" value="yes" required />
+    I keep this card, and The Keepers may list it with the name and place I chose.
+  </label>
+
+  <div class="claim__trap" aria-hidden="true">
+    <label>Leave this empty <input name="website" tabindex="-1" autocomplete="off" /></label>
+  </div>
+
+  {TURNSTILE_SITE_KEY && <div class="cf-turnstile" data-sitekey={TURNSTILE_SITE_KEY} data-theme="auto"></div>}
+
+  <div class="claim__actions">
+    <button class="button" type="submit" data-claim-submit>Send my claim</button>
+    <p class="claim__fine">
+      We never publish your email, your street address, or where you keep the card. <a href="/privacy/">Privacy</a>
+    </p>
+  </div>
+</form>
+
+<script is:inline define:vars={{ runs }}>
+  window.__KEEPER_RUNS = runs;
+</script>
+{TURNSTILE_SITE_KEY && <script is:inline src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>}
+
+<script>
+  const ERRORS: Record<string, string> = {
+    card: 'Choose the card from the list.',
+    serial: 'That serial number is outside the print run for this card.',
+    proof: 'Choose how you will show the card is yours.',
+    cert: 'Choose the grading company and add the certificate number.',
+    code: 'That claim code is not valid any more. A new one is below; write it on your paper and take the photo again.',
+    photo: 'Add the photo of your card with the claim code.',
+    photo_type: 'The photo needs to be a JPG, PNG, WebP, or HEIC image.',
+    photo_size: 'The photo is too big. Try a smaller one (under 5 MB).',
+    how: 'Tell us how you got the card.',
+    when: 'The date should be a month and year.',
+    price: 'The price should be a number.',
+    place: 'Add the place you want to show, or choose "Show nothing".',
+    missing: 'Fill in your name and email.',
+    email: 'That email does not look right.',
+    consent: 'Check the box to confirm you keep this card.',
+    long: 'One of the answers is too long.',
+    verify: 'The spam check did not pass. Please try again.',
+    too_many: 'That is a lot of claims from one place today. Please try again tomorrow.',
+    unavailable: 'The form is not working right now. Please try again in a few minutes.',
+  };
+
+  const form = document.querySelector<HTMLFormElement>('[data-claim-form]');
+  if (form) {
+    const runs = (window as unknown as { __KEEPER_RUNS: Record<string, number> }).__KEEPER_RUNS;
+    const errorBox = form.querySelector<HTMLElement>('[data-claim-error]')!;
+    const card = form.querySelector<HTMLSelectElement>('[data-claim-card]')!;
+    const serial = form.querySelector<HTMLInputElement>('[data-claim-serial]')!;
+    const codeInput = form.querySelector<HTMLInputElement>('[data-claim-code]')!;
+    const codeShow = form.querySelector<HTMLOutputElement>('[data-claim-code-show]')!;
+    const codeNote = form.querySelector<HTMLElement>('[data-claim-code-note]')!;
+    const submit = form.querySelector<HTMLButtonElement>('[data-claim-submit]')!;
+
+    const showError = (code: string) => {
+      errorBox.textContent = ERRORS[code] ?? ERRORS.unavailable;
+      errorBox.hidden = false;
+      errorBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    };
+
+    const params = new URLSearchParams(location.search);
+    if (params.get('card') && runs[params.get('card')!]) card.value = params.get('card')!;
+    if (params.get('serial')) serial.value = params.get('serial')!;
+    if (params.get('error')) showError(params.get('error')!);
+
+    const setMax = () => {
+      serial.max = String(runs[card.value] ?? 900);
+    };
+    card.addEventListener('change', setMax);
+    setMax();
+
+    // Proof panels: only the chosen panel's fields are sent.
+    const panels = form.querySelectorAll<HTMLElement>('[data-proof-panel]');
+    const syncProof = () => {
+      const chosen = form.querySelector<HTMLInputElement>('[data-claim-proof]:checked')!.value;
+      panels.forEach((p) => {
+        const on = p.dataset.proofPanel === chosen;
+        p.hidden = !on;
+        p.querySelectorAll<HTMLInputElement | HTMLSelectElement>('input, select').forEach((el) => (el.disabled = !on));
+      });
+      codeInput.disabled = chosen !== 'claim-photo';
+      if (chosen === 'claim-photo' && !codeInput.value) getCode();
+    };
+    form.querySelectorAll('[data-claim-proof]').forEach((r) => r.addEventListener('change', syncProof));
+
+    async function getCode() {
+      try {
+        const res = await fetch('/api/keepers/code', { method: 'POST' });
+        const data = await res.json();
+        if (!res.ok || !data.code) throw new Error(data.error);
+        codeInput.value = data.code;
+        codeShow.textContent = data.code;
+        codeNote.textContent = `Write ${data.code} and today's date on a piece of paper. Put it next to the card, serial number showing, and take one photo of both. The code works until ${data.expires}.`;
+      } catch {
+        codeShow.textContent = 'No code yet';
+        codeNote.textContent = 'We could not make a claim code just now. Reload the page to try again, or choose graded if your card is graded.';
+      }
+    }
+    syncProof();
+
+    const placeMode = form.querySelector<HTMLSelectElement>('[data-claim-place-mode]')!;
+    const place = form.querySelector<HTMLElement>('[data-claim-place]')!;
+    const syncPlace = () => {
+      const none = placeMode.value === 'none';
+      place.hidden = none;
+      place.querySelector('input')!.required = !none;
+    };
+    placeMode.addEventListener('change', syncPlace);
+    syncPlace();
+
+    // Phone photos are often 5 to 15 MB. Redraw anything big at 2400 px on the long side.
+    async function shrink(file: File): Promise<Blob> {
+      if (file.size < 3.5 * 1024 * 1024 || !/^image\/(jpeg|png|webp)$/.test(file.type)) return file;
+      const bitmap = await createImageBitmap(file);
+      const scale = Math.min(1, 2400 / Math.max(bitmap.width, bitmap.height));
+      const canvas = document.createElement('canvas');
+      canvas.width = Math.round(bitmap.width * scale);
+      canvas.height = Math.round(bitmap.height * scale);
+      canvas.getContext('2d')!.drawImage(bitmap, 0, 0, canvas.width, canvas.height);
+      return await new Promise((resolve) => canvas.toBlob((b) => resolve(b ?? file), 'image/jpeg', 0.86));
+    }
+
+    form.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      errorBox.hidden = true;
+      const chosen = form.querySelector<HTMLInputElement>('[data-claim-proof]:checked')!.value;
+      const photoInput = form.querySelector<HTMLInputElement>(`[data-proof-panel="${chosen}"] [data-claim-photo]`);
+      const file = photoInput?.files?.[0];
+      if (chosen === 'claim-photo' && !codeInput.value) return showError('code');
+      if (chosen === 'claim-photo' && !file) return showError('photo');
+
+      const data = new FormData(form);
+      data.delete('photo');
+      if (file) {
+        const blob = await shrink(file);
+        if (blob.size > 5 * 1024 * 1024) return showError('photo_size');
+        data.append('photo', blob, blob === file ? file.name : 'claim.jpg');
+      }
+      submit.disabled = true;
+      submit.textContent = 'Sending...';
+      try {
+        const res = await fetch(form.action, { method: 'POST', body: data });
+        const url = new URL(res.url);
+        if (url.pathname.startsWith('/keepers/claim/thanks')) {
+          location.href = url.href;
+          return;
+        }
+        const code = url.searchParams.get('error') ?? 'unavailable';
+        if (code === 'code') {
+          codeInput.value = '';
+          getCode();
+        }
+        showError(code);
+      } catch {
+        showError('unavailable');
+      }
+      submit.disabled = false;
+      submit.textContent = 'Send my claim';
+      (window as unknown as { turnstile?: { reset(): void } }).turnstile?.reset();
+    });
+  }
+</script>
+
+<style>
+  .claim {
+    display: grid;
+    gap: var(--space-6);
+    max-width: 44rem;
+  }
+  .claim fieldset {
+    display: grid;
+    gap: var(--space-4);
+    margin: 0;
+    padding: var(--space-6);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-card);
+    background: var(--color-surface);
+  }
+  .claim legend {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    padding: 0 var(--space-2);
+    font-family: var(--font-display);
+    font-size: var(--text-lg);
+  }
+  .claim legend span {
+    display: grid;
+    place-items: center;
+    width: 1.75rem;
+    height: 1.75rem;
+    border-radius: 50%;
+    background: var(--color-primary);
+    color: var(--color-on-primary);
+    font-family: var(--font-body);
+    font-size: var(--text-sm);
+  }
+  .claim label {
+    display: grid;
+    gap: var(--space-1);
+    font-weight: 600;
+    font-size: var(--text-sm);
+  }
+  .claim label[hidden],
+  .claim__panel[hidden] {
+    display: none;
+  }
+  .claim input:not([type='checkbox'], [type='radio']),
+  .claim select,
+  .claim textarea {
+    width: 100%;
+    padding: 0.7em 0.9em;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    background: var(--color-bg);
+    color: var(--color-text);
+    font: inherit;
+    font-weight: 400;
+  }
+  .claim__hint,
+  .claim__opt {
+    font-weight: 400;
+    color: var(--color-text-muted);
+  }
+  .claim__opt {
+    font-size: var(--text-xs);
+  }
+  .claim__row {
+    display: grid;
+    gap: var(--space-4);
+  }
+  @media (min-width: 600px) {
+    .claim__row {
+      grid-template-columns: 1fr 1fr;
+    }
+    .claim__row--price {
+      grid-template-columns: 2fr 1fr;
+    }
+  }
+  .claim__panel {
+    display: grid;
+    gap: var(--space-4);
+  }
+  .claim__choices {
+    display: grid;
+    gap: var(--space-3);
+  }
+  @media (min-width: 600px) {
+    .claim__choices:not(.claim__choices--inline) {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+  .claim__choice {
+    grid-template-columns: auto 1fr;
+    align-items: start;
+    gap: var(--space-1) var(--space-3) !important;
+    padding: var(--space-4);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    cursor: pointer;
+  }
+  .claim__choice:has(input:checked) {
+    border-color: var(--color-primary);
+    box-shadow: inset 0 0 0 1px var(--color-primary);
+  }
+  .claim__choice span {
+    grid-column: 2;
+    font-weight: 400;
+    color: var(--color-text-muted);
+  }
+  .claim__choices--inline {
+    display: flex;
+    flex-wrap: wrap;
+  }
+  .claim__pill {
+    display: flex !important;
+    align-items: center;
+    gap: var(--space-2);
+    padding: var(--space-2) var(--space-4);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-pill);
+    cursor: pointer;
+  }
+  .claim__pill:has(input:checked) {
+    border-color: var(--color-primary);
+    background: var(--color-primary);
+    color: var(--color-on-primary);
+  }
+  .claim__code {
+    padding: var(--space-5);
+    text-align: center;
+  }
+  .claim__code p {
+    margin: 0;
+  }
+  .claim__code output {
+    display: block;
+    margin: var(--space-2) 0;
+    font-family: var(--font-mono);
+    font-size: var(--text-3xl);
+    letter-spacing: 0.08em;
+    color: var(--color-primary);
+  }
+  .claim__invite p {
+    margin: 0;
+  }
+  .claim__check {
+    display: flex !important;
+    align-items: start;
+    gap: var(--space-3) !important;
+    font-weight: 400 !important;
+    font-size: var(--text-base) !important;
+  }
+  .claim__check input {
+    margin-top: 0.3em;
+  }
+  .claim__trap {
+    position: absolute;
+    left: -9999px;
+  }
+  .claim__status--error {
+    margin: 0;
+    padding: var(--space-4);
+    border-radius: var(--radius-md);
+    background: #f6dede;
+    color: #7a1f1f;
+  }
+  .claim__actions {
+    display: grid;
+    gap: var(--space-3);
+  }
+  .claim__actions .button {
+    justify-self: start;
+  }
+  .claim__fine {
+    margin: 0;
+    font-size: var(--text-sm);
+    color: var(--color-text-muted);
+  }
+</style>
