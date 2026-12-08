@@ -26,6 +26,7 @@ const storied = copies.find((r) => r.copy.story);
       <h1>{keeper.name}</h1>
       {keeper.region && <p class="kp-muted">{keeper.region}{keeper.since && ` · Keeper since ${keeper.since}`}</p>}
       {keeper.bio && <p class="lede">{keeper.bio}</p>}
+      {keeper.collects && <p><strong>Collects:</strong> {keeper.collects}</p>}
       {storied && <a class="button" href={`${copyUrl(storied.card, storied.copy.serial)}#interview`}>Watch {keeper.name}'s interview</a>}
     </div>
   </section>

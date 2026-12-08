@@ -54,6 +54,8 @@ export interface Keeper {
   /** Photo in public/keepers/people/, shown only with the Keeper's OK. */
   photo?: string | null;
   photoAlt?: string;
+  /** What they collect, in their words: "Old-border artifacts and anything Greg Staples painted". Shown first. */
+  collects?: string;
   /** Their game store or playgroup, in their words: "Game On in Fishers". */
   table?: string;
   /** Magic formats they play, lowercase: "commander", "cube", "draft". */

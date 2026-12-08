@@ -26,9 +26,9 @@ const recent = COPIES.filter((c) => c.keeper && (c.status === 'verified' || c.st
         <p class="eyebrow">The Keepers</p>
         <h1>Every numbered card has a Keeper. We want to meet them.</h1>
         <p class="lede">
-          Other trackers count serial numbers. We talk to the people who hold them. If you keep one of Magic's
-          {' '}{t.slots.toLocaleString('en-US')} numbered cards, we want to hear how you found it, where it lives now,
-          and who you play with.
+          Other trackers count serial numbers. We talk to the collectors who hold them. If you keep one of Magic's
+          {' '}{t.slots.toLocaleString('en-US')} numbered cards, we want to hear how you found it, what you collect,
+          and then how you play.
         </p>
         <div class="kp-actions">
           <a class="button" href="/keepers/claim/">Claim your card and tell your story</a>
@@ -64,7 +64,8 @@ const recent = COPIES.filter((c) => c.keeper && (c.status === 'verified' || c.st
           <span class="kp-steps__n">2</span>
           <h3>Sit down with us</h3>
           <p>
-            A relaxed 30-minute video call with {INTERVIEWER}. A conversation, not a test, and only if you want to.
+            A relaxed 30-minute video call with {INTERVIEWER}. We get to know you as a collector first, then as a player.
+            Only if you want to.
           </p>
         </li>
         <li class="card">
@@ -77,8 +78,8 @@ const recent = COPIES.filter((c) => c.keeper && (c.status === 'verified' || c.st
         <figcaption>A few things we will ask</figcaption>
         <ul>
           <li>Walk me through the moment you got it. Where were you, and who was with you?</li>
+          <li>What do you collect now, and what ties your collection together?</li>
           <li>Would you ever let it go? What would it take?</li>
-          <li>What does Magic give you that no other game does?</li>
         </ul>
         <a href="/keepers/interview/">Read all the questions</a>
       </figure>
