@@ -15,6 +15,7 @@
 // optional KEEPER_PHOTOS (R2 bucket) and WWP_HASH_SALT. Setup: docs/keepers/SETUP.md.
 import { KEEPERS_KIT } from '../../../src/lib/keepers-config.ts';
 import { PHOTO_MAX_BYTES, alreadyListed, emailText, parseClaim, type Claim } from '../../../src/server/keepers/claims.ts';
+import { REGISTRY } from '../../../src/server/keepers/registry.ts';
 import { notify, sendNotice, type NotifyBinding } from '../../../src/server/notify.ts';
 import { clientIp, field, redirect, sha256Hex, verifyTurnstile } from '../../../src/server/where-we-play/http.ts';
 
@@ -95,7 +96,7 @@ export async function onRequestPost({ request, env }: { request: Request; env: E
   const human = token && (await verifyTurnstile(token, env.TURNSTILE_SECRET_KEY, clientIp(request) || null));
   if (!human) return back(request, 'verify');
 
-  const claim = await parseClaim(form);
+  const claim = await parseClaim(form, REGISTRY);
   if ('error' in claim) return back(request, claim.error);
 
   const now = new Date().toISOString();
@@ -118,7 +119,7 @@ export async function onRequestPost({ request, env }: { request: Request; env: E
     .bind(claim.card.id, claim.serial)
     .first<{ n: number }>();
   const earlierClaims = earlier?.n ?? 0;
-  const listed = alreadyListed(claim.card.id, claim.serial);
+  const listed = alreadyListed(REGISTRY, claim.card.id, claim.serial);
   const status = earlierClaims > 0 || listed ? 'disputed' : 'new';
 
   const result = await env.DB.prepare(

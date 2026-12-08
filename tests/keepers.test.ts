@@ -1,9 +1,13 @@
 // Tests for The Keepers claim form (src/server/keepers/claims.ts). Run: npm test
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { CARD_INDEX, CODE_PATTERN, cleanCode, emailText, newCode, parseClaim } from '../src/server/keepers/claims.ts';
+import { readFileSync } from 'node:fs';
+import { CODE_PATTERN, alreadyListed, cleanCode, emailText, makeRegistry, newCode, parseClaim as parse } from '../src/server/keepers/claims.ts';
 
-const [card] = [...CARD_INDEX.values()].filter((c) => c.run === 500);
+const readJson = (path: string) => JSON.parse(readFileSync(new URL(path, import.meta.url), 'utf8'));
+const registry = makeRegistry(readJson('../src/data/keepers/cards.json'), readJson('../src/data/keepers/copies.json'));
+const parseClaim = (f: FormData) => parse(f, registry);
+const [card] = [...registry.cards.values()].filter((c) => c.run === 500);
 const jpeg = new Uint8Array([0xff, 0xd8, 0xff, 0xe0, 0, 0, 0, 0, 0, 0, 0, 0]);
 
 function form(values: Record<string, string>, photo?: Uint8Array): FormData {
@@ -89,4 +93,11 @@ test('the notice flags a disputed number', async () => {
   assert.match(text, /earlier claim/);
   assert.match(text, /42\/500/);
   assert.match(text, /KP-7HQX2/);
+});
+
+test('a number is listed only when a copy there has a Keeper', () => {
+  const reg = makeRegistry({ cards: [card] }, { copies: [{ card: card.id, serial: 9, keeper: 'sam' }, { card: card.id, serial: 10, keeper: null }] });
+  assert.equal(alreadyListed(reg, card.id, 9), true);
+  assert.equal(alreadyListed(reg, card.id, 10), false);
+  assert.equal(alreadyListed(reg, card.id, 11), false);
 });

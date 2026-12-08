@@ -1,7 +1,8 @@
 // The Keepers claim form: parsing, claim codes, and the notice to Levi.
 // Used by functions/api/keepers/claim.ts and code.ts. Pure, so tests can reach it.
-import cardData from '../../data/keepers/cards.json' with { type: 'json' };
-import copyData from '../../data/keepers/copies.json' with { type: 'json' };
+// The card and copy lists come in as a Registry (see registry.ts) instead of JSON
+// imports here: Cloudflare's Functions bundler cannot read `with { type: 'json' }`,
+// and Node cannot import JSON without it.
 
 export const LIMITS = {
   cert: 40,
@@ -24,7 +25,15 @@ const CODE_ALPHABET = 'ABCDEFGHJKMNPQRSTUVWXYZ23456789';
 export const CODE_PATTERN = /^KP-[A-HJKMNP-Z2-9]{5}$/;
 
 export type CardRef = { id: string; name: string; setName: string; run: number; collectorNumber: string };
-export const CARD_INDEX = new Map<string, CardRef>(cardData.cards.map((c) => [c.id, c]));
+type CopyRef = { card: string; serial: number; keeper: string | null };
+
+/** The cards a claim can name and the copies already on the site. */
+export type Registry = { cards: Map<string, CardRef>; copies: CopyRef[] };
+
+export const makeRegistry = (cardData: { cards: CardRef[] }, copyData: { copies: unknown[] }): Registry => ({
+  cards: new Map(cardData.cards.map((c) => [c.id, c])),
+  copies: copyData.copies as CopyRef[],
+});
 
 export type Photo = { filename: string; contentType: string; bytes: Uint8Array };
 
@@ -94,8 +103,8 @@ export async function readPhoto(form: FormData): Promise<Photo | null | { error:
 }
 
 /** Returns the cleaned claim, or the name of the first problem. Does not check the code against the database. */
-export async function parseClaim(form: FormData): Promise<Claim | { error: string }> {
-  const card = CARD_INDEX.get(field(form, 'card'));
+export async function parseClaim(form: FormData, registry: Registry): Promise<Claim | { error: string }> {
+  const card = registry.cards.get(field(form, 'card'));
   if (!card) return { error: 'card' };
   const serial = Number(field(form, 'serial'));
   if (!Number.isInteger(serial) || serial < 1 || serial > card.run) return { error: 'serial' };
@@ -179,10 +188,8 @@ export async function parseClaim(form: FormData): Promise<Claim | { error: strin
 }
 
 /** True when this number already has a Keeper on the public site. */
-export const alreadyListed = (cardId: string, serial: number) =>
-  (copyData.copies as { card: string; serial: number; keeper: string | null }[]).some(
-    (c) => c.card === cardId && c.serial === serial && c.keeper,
-  );
+export const alreadyListed = (registry: Registry, cardId: string, serial: number) =>
+  registry.copies.some((c) => c.card === cardId && c.serial === serial && Boolean(c.keeper));
 
 const HOW_WORDS: Record<Claim['how'], string> = { pulled: 'Pulled it', bought: 'Bought it', traded: 'Traded for it', gift: 'A gift', other: 'Other' };
 
