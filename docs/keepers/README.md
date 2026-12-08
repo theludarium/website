@@ -1,6 +1,6 @@
 # The Keepers
 
-A registry of Magic's serialized cards built around the people who keep them. Lives at `/keepers/`. Launch: January 12, 2027 (the new-page pause runs to January 8).
+A registry of Magic's serialized cards built around the people who keep them. Lives at `/keepers/`. Launched December 8, 2026 (Levi moved it up from January 12, 2027).
 
 Full plan: the Claude Doc "Serialized Card Keepers: Project Plan" (https://claude.ai/artifact/JSNvVNLnQwyrpFgJzC7U3C). Interview questions: https://claude.ai/artifact/DrobNKF88YNwsnXc8ZH2WQ, mirrored in `src/lib/keepers-interview.ts`.
 

@@ -9,4 +9,4 @@ Pieces outside the code. Each step says who does it.
 5. **Photo storage** (optional, Levi): create an R2 bucket `keeper-photos` and bind it to the Pages project as `KEEPER_PHOTOS`. Without it photos still reach Levi's inbox as attachments; they are just not kept anywhere else.
 6. **Existing settings reused:** `DB`, `NOTIFY`, `TURNSTILE_SECRET_KEY`, `KIT_API_KEY`, `WWP_HASH_SALT`. Nothing new to add.
 7. **Print runs to confirm** before launch (marked `verify` in `print-runs.json`): the Secret Lair serials (/295 and Viscera Seer /100), the three Sol Rings (Elven 300, Dwarven 700, Human 900: which collector number is which), and Reality Fracture.
-8. **Seeding** (Claude drafts, Levi sends): reach out to known Keepers for 5 stories and 25 verified copies before January 12.
+8. **Seeding** (Claude drafts, Levi sends): reach out to known Keepers for the first 5 stories and 25 verified copies.
