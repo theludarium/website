@@ -133,7 +133,7 @@ White comes up a little short because the set only has 12 white cards. Colorless
 
 1. **The broken cards are singletons.** Sol Ring, Chrome Mox, Mox Tantalite, Sensei's Divining Top, Skullclamp, Doomsday and Laboratory Maniac get one copy each. Chaos is fun when one player opens the Mox. It is not fun when four players do.
 2. **The Commander cards sit out.** Command Tower and Arcane Signet are the two Zeta cards left out of the Cube. Both make mana based on your commander, and a 40-card draft deck doesn't have one.
-3. **Every card keeps its Zeta rarity.** The Cube uses only Zeta printings, so CubeCobra shows each card at its Zeta rarity. Sort by rarity and packs can be built the way the real ones are.
+3. **Every card keeps its Zeta rarity.** The Cube uses only Zeta printings, so CubeCobra shows each card at its Zeta rarity. The number of copies follows rarity too, so a shuffled pack still comes out mostly commons and uncommons, with a couple of rares or mythics.
 
 ### Decks to look for
 
@@ -148,30 +148,14 @@ White comes up a little short because the set only has 12 white cards. Colorless
 
 ## How to draft it
 
-Each player opens six seven-card Zeta packs, makes 42 picks, and builds a 40-card deck.
+Draft it like any other Cube: each player gets three packs of 15 cards, passes left, right, then left, and builds a 40-card deck.
 
-### Build the packs
+1. Shuffle all 360 cards and deal each player three face-down packs of 15.
+2. Draft one pack at a time. Take a card and pass the rest: the first pack goes left, the second right, and the third left again. That's 45 picks each.
+3. Build a 40-card deck from your picks plus as many basic lands as you want. Around 17 lands and 23 spells is a good start.
+4. Play best two out of three.
 
-1. Sort the Cube into four piles by Zeta rarity: commons, uncommons, rares, mythics. Shuffle each pile.
-2. Shuffle the rares and mythics together into one rare-slot pile.
-3. For each pack, deal 3 commons, 2 uncommons and 1 card from the rare-slot pile.
-4. Add a wildcard: roll a d10. On 1 to 6 it's a common, on 7 to 9 an uncommon, on 10 a card from the rare-slot pile. If the rare-slot pile ever runs out, deal an uncommon in its place.
-
-### Pod sizes
-
-| Players | Packs per player | Packs to build | Cards used |
-| --- | --- | --- | --- |
-| 8 | 6 | 48 | 336 of 360 |
-| 6 | 6 | 36 | 252 of 360 |
-| 4 | 6 | 24 | 168 of 360 |
-
-The leftover cards stay in the box, so no two drafts see the same mix.
-
-### Draft and build
-
-- Pass packs left in rounds one, three and five, and right in rounds two, four and six. Seven-card packs go fast: each round is seven picks.
-- Build a 40-card deck from your picks plus as many basic lands as you want. Around 17 lands and 23 spells is a good start.
-- Play best two out of three.
+Eight players use all 360 cards. With fewer players, the leftover cards stay in the box, so no two drafts see the same mix.
 
 New to hosting a draft? [How to run a Cube draft](/articles/how-to-run-a-cube-draft/) walks through the whole night.
 
