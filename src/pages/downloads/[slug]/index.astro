@@ -36,6 +36,7 @@ const IMAGES: Record<string, string> = {
   'deep-cut': 'board-games/deep-cut',
   'stacking-set-maker-pack': 'stacking-set/maker-pack',
   '12000-years-of-play': 'calendars/holocene-2027',
+  'cube-commonwealth-passport-2027': 'books/passport/spread',
 };
 const images = import.meta.glob<{ default: ImageMetadata }>('/src/assets/**/*.jpg', { eager: true });
 const image = images[`/src/assets/${IMAGES[d.slug]}.jpg`]?.default;
@@ -48,6 +49,7 @@ const EYEBROWS: Record<DownloadGroup, string> = {
   'board-games': 'Free print-and-play game',
   build: 'Free maker files',
   calendars: 'Free printable calendar',
+  books: 'Free book PDF',
 };
 const isZip = d.files.some((f) => f.href.endsWith('.zip'));
 const title = d.slug === 'teach-cards-all' ? 'All four Teach Card packs, free' : `${d.name}, free`;

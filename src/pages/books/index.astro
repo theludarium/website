@@ -1,91 +1,202 @@
 ---
-// Books from The Ludarium's people. Each card opens the book's own page.
+// Books from The Ludarium's people, newest first. Each card shows the cover, what kind of
+// book it is, the ways to get it (paperback, Kindle, free PDF), and one direct action next
+// to "See the book". Data: src/lib/books.ts.
 import { Image } from 'astro:assets';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import PageIntro from '@/components/PageIntro.astro';
-import { BOOKS } from '@/lib/books';
-import malaphorsCover from '@/assets/books/malaphors-cover.jpg';
-
-const covers: Record<string, ImageMetadata> = { 'well-burn-that-bridge': malaphorsCover };
+import { BOOKS, bookFormats } from '@/lib/books';
+import { BOOK_COVERS, BOOK_COVER_ALTS } from '@/lib/book-covers';
 ---
 
 <BaseLayout
   title="Books"
-  description="Books from The Ludarium, about the words, games and people around the table. Each one is sold in paperback and Kindle on Amazon."
+  description="Books from The Ludarium, about the words, games and people around the table. Paperbacks printed and shipped by Amazon, and some free to print at home."
 >
   <PageIntro
     eyebrow="Books"
     title="Books for the table."
-    lede="Written by the people behind The Ludarium. Sold and shipped by Amazon, in paperback and Kindle."
+    lede="Made by the people behind The Ludarium. Amazon prints and ships the paperbacks, and some you can print yourself for free."
   />
 
-  <section class="section books">
+  <section class="section shelf">
     <div class="container">
-      <ul class="books__list">
+      <ul class="shelf__list">
         {
           BOOKS.map((b) => (
-            <li>
-              <a class="card books__card" href={`/books/${b.slug}/`}>
-                <Image src={covers[b.slug]} alt={`Cover of ${b.title}`} widths={[200, 400]} sizes="200px" />
-                <div>
-                  <h2>{b.title}</h2>
-                  <p class="books__sub">{b.subtitle}</p>
-                  <p>{b.blurb}</p>
-                  <span class="card__more">About the book</span>
-                </div>
+            <li class="shelf__book">
+              <a class="shelf__stand" href={`/books/${b.slug}/`} tabindex="-1" aria-hidden="true">
+                <Image src={BOOK_COVERS[b.slug]} alt={BOOK_COVER_ALTS[b.slug]} widths={[220, 440]} sizes="220px" />
               </a>
+              <div class="shelf__body">
+                <p class="eyebrow">{b.kind}</p>
+                <h2>
+                  <a href={`/books/${b.slug}/`}>{b.title}</a>
+                </h2>
+                <p class="shelf__sub">{b.subtitle}</p>
+                <p class="shelf__blurb">{b.blurb}</p>
+                <ul class="shelf__formats" aria-label="Ways to get it">
+                  {bookFormats(b).map((f) => <li class:list={{ 'is-free': f === 'Free PDF' }}>{f}</li>)}
+                </ul>
+                <div class="shelf__actions">
+                  <a class="button" href={`/books/${b.slug}/`}>
+                    See the book<span class="visually-hidden">: {b.title}</span>
+                  </a>
+                  {
+                    b.freePdf ? (
+                      <a class="shelf__link" href={`/books/${b.slug}/#free-pdf`}>
+                        Get the PDF free
+                      </a>
+                    ) : (
+                      <a class="shelf__link" href={b.paperbackUrl} rel="noopener" target="_blank">
+                        Buy on Amazon<span class="visually-hidden"> (opens in a new tab)</span>
+                      </a>
+                    )
+                  }
+                </div>
+              </div>
             </li>
           ))
         }
       </ul>
+      <p class="shelf__fine">
+        Amazon prints, sells and ships every paperback. Free PDFs come by email: enter your address, confirm it, and the download opens.
+      </p>
     </div>
   </section>
 </BaseLayout>
 
 <style>
-  .books {
+  .shelf {
     padding-top: 0;
   }
 
-  .books__list {
+  .shelf__list {
     display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr));
     gap: var(--space-6);
     margin: 0;
     padding: 0;
     list-style: none;
   }
 
-  .books__card {
-    flex-direction: row;
-    align-items: center;
-    gap: var(--space-6);
-    max-width: 52rem;
+  .shelf__book {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-card);
+    background: var(--color-surface);
   }
 
-  .books__card img {
-    flex: none;
-    width: 9rem;
+  /* The cover stands on its own patch of table, leaning a little like the one on its page. */
+  .shelf__stand {
+    display: grid;
+    place-items: center;
+    padding: var(--space-7) var(--space-6);
+    background: var(--color-surface-alt);
+  }
+
+  .shelf__stand img {
+    display: block;
+    width: 11rem;
     height: auto;
     border-radius: var(--radius-sm);
-    box-shadow: var(--shadow-md);
+    box-shadow: var(--shadow-lg), 0 2px 6px rgb(31 27 22 / 0.2);
+    transform: rotate(-2deg);
+    transition: transform 240ms ease;
   }
 
-  .books__card h2 {
+  .shelf__book:hover .shelf__stand img,
+  .shelf__book:focus-within .shelf__stand img {
+    transform: rotate(0deg) translateY(-4px);
+  }
+
+  .shelf__body {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    padding: var(--space-6);
+  }
+
+  .shelf__body h2 {
     margin: 0;
     font-size: var(--text-2xl);
+    line-height: var(--leading-tight);
   }
 
-  .books__sub {
-    margin: var(--space-2) 0 var(--space-3);
+  .shelf__body h2 a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  .shelf__body h2 a:hover {
+    color: var(--color-primary);
+  }
+
+  .shelf__sub {
+    margin: var(--space-2) 0 var(--space-4);
     font-family: var(--font-display);
     font-style: italic;
-    color: var(--color-text);
   }
 
-  @media (max-width: 36rem) {
-    .books__card {
-      flex-direction: column;
-      align-items: flex-start;
+  .shelf__blurb {
+    margin: 0 0 var(--space-5);
+    color: var(--color-text-muted);
+  }
+
+  .shelf__formats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+    margin: auto 0 var(--space-5);
+    padding: 0;
+    list-style: none;
+  }
+
+  .shelf__formats li {
+    padding: 0.2em 0.8em;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-pill);
+    font-size: var(--text-xs);
+    font-weight: 650;
+    color: var(--color-text-muted);
+  }
+
+  .shelf__formats .is-free {
+    border-color: transparent;
+    background: var(--color-accent-soft);
+    color: var(--color-accent);
+  }
+
+  .shelf__actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-3) var(--space-5);
+  }
+
+  .shelf__link {
+    font-weight: 650;
+    text-underline-offset: 0.2em;
+  }
+
+  .shelf__fine {
+    max-width: var(--width-content);
+    margin: var(--space-7) 0 0;
+    font-size: var(--text-sm);
+    color: var(--color-text-muted);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .shelf__stand img {
+      transform: none;
+      transition: none;
+    }
+
+    .shelf__book:hover .shelf__stand img,
+    .shelf__book:focus-within .shelf__stand img {
+      transform: none;
     }
   }
 </style>

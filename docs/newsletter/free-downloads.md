@@ -10,7 +10,9 @@ The list of downloads, their files and their Kit form IDs is `src/lib/downloads.
 ## How one download works
 
 1. **Landing page** `/downloads/<slug>/` (or the course teach-card offer) shows `DownloadForm`:
-   first name and email, posted straight to that item's Kit form.
+   first name and email, posted straight to that item's Kit form. An item with `askLastName`
+   (the Passport) also asks for a last name, saved to Kit's `last_name` custom field. The Kit
+   form needs no change for that: Kit saves any posted field the account already has.
 2. **Kit form** (double opt-in) redirects to `/downloads/thanks/` and sends the confirmation email
    "Confirm to get <name>". Its button reads "Yes, open my download".
 3. **After confirming,** Kit sends them to `/downloads/ready/?item=<slug>`, which shows the file
@@ -50,6 +52,7 @@ The list of downloads, their files and their Kit form IDs is `src/lib/downloads.
 | deep-cut | 10298211 | 27002825 | 5751722 |
 | stacking-set-maker-pack | 10298212 | 27002826 | 5751723 |
 | 12000-years-of-play | 10298213 | 27002827 | 5751724 |
+| cube-commonwealth-passport-2027 | 10307780 | 27081363 | 5755455 |
 
 ## The confirmation email (each form)
 
@@ -81,3 +84,20 @@ links. It closes "Not for you? Nothing to do. This is the only email about it."
 The files are public in `public/downloads/` and in the public website repo, so anyone with a
 file's address can skip the form. That is the same trade as the Game Night Kit: the form is
 the easy path, and the list grows from the people who use it.
+
+## The Cube Commonwealth Passport (added 2026-12-09)
+
+The first whole book given away this way (Levi: "add an option where the visitor can download
+the PDF of the book for free, they just have to fill out a contact form: First name, Last name,
+email address. And then send it to them via Kit"). The form sits on the book's own page,
+`/books/cube-commonwealth-passport/#free-pdf`, and on `/downloads/cube-commonwealth-passport-2027/`.
+
+- Kit form 10307780 was duplicated from the calendar's form (10298213). Subject: "Confirm to
+  get the Cube Commonwealth Passport 2027".
+- The file, `public/downloads/cube-commonwealth-passport-2027.pdf`, is the KDP print interior
+  with each page cut to its 5.5 x 8.5 in trim size and the front and back cover added: 84 pages
+  (cover, blank, the 80 pages, blank, back cover), so the left and right pages stay on the right
+  sides when it is printed two-sided. Made with pypdf from the print files; rebuild it the same
+  way if the book changes.
+- Next year's edition: add a new download (`cube-commonwealth-passport-2028`) with its own form
+  and tag, and point the book's `freePdf` at it.

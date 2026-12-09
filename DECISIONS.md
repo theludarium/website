@@ -782,3 +782,12 @@ Levi asked for Mars to work like Earth's countries, with known areas of Mars and
 - **Quiet on the Earth page.** One text link by the country finder ("Or visit Mars") and one section under the country list. No per-region pages, no articles, no affiliate links, so the new-page pause holds.
 - **Country waves stay stopped.** This does not restart them; no new countries unless Levi asks.
 
+## 2026-12-09: The Cube Commonwealth Passport joins the Books page, with a free PDF
+
+- **A second book, on the first book's design.** Levi published the Cube Commonwealth Passport (2027 Edition) on Amazon and asked for it on the Books page, "following the website design" of the malaphor book. Its page is `/books/cube-commonwealth-passport/`. The shared layout moved out of the malaphor page into `src/styles/book-page.css` so both pages (and the next book) use one set of styles; each page keeps only its own blocks.
+- **The URL has no year.** Each year's edition replaces the last at the same address, so links from Discord and the Cube Commonwealth page keep working. The free PDF's slug does carry the year (`cube-commonwealth-passport-2027`), because the file, the Kit form and the tag belong to one edition.
+- **Plain Amazon link, like the malaphor book.** Levi's short link carries an Associates tag; the site uses the plain product address it lands on, so the book pages need no affiliate disclosure. Change this only if Levi asks for the tagged link.
+- **The whole book is a free PDF for an email address** (Levi's request), through the same Kit flow as every other free download: a form, a confirmation email whose button opens the download, and one email a day later offering the weekly letters. This form also asks for a last name, as Levi asked. The form sits on the book's page, so nobody has to click through to a second page first.
+- **No ISBN or publisher line yet.** They are not in the print files and the Amazon page is not something Claude reads, so the page leaves them out until Levi supplies them.
+- **Books index rebuilt as a shelf.** Each book shows its cover, what kind of book it is, the ways to get it (Paperback, Kindle, Free PDF), "See the book", and one direct action. The store's Books list and the Cube Commonwealth page's Passport card now point at the new page too.
+
