@@ -1,11 +1,12 @@
 ---
-title: "Root Player Count: 3 Players, 2 Players, and Faction Mixes"
-description: "Root plays 2 to 4 players, or up to 6 with Riverfolk. The best faction mixes for 3 and 2 players, the reach check, the two-game duel, and what changes."
+title: "Root Player Count: How It Plays at 2, 3, and 4 Players"
+description: "How many players does Root take? 2 to 4 in the base game, up to 6 with Riverfolk. See the best faction mix at 2 and 3 players and what changes at each count."
 course: root
 order: 11
 level: 2
 emailSubject: "Root with fewer chairs"
 pubDate: 2026-10-25
+updatedDate: 2026-12-09
 draft: false
 oneIdea: "Root changes shape with fewer players. Pick a mix where every faction has a natural opponent, check its reach total, and remember that some rules, like dominance and coalitions, change with the count."
 tryThis: "Next time you have two or three players, add up the reach of your planned mix before you set up. If it falls short of the Law's total, swap one faction."
@@ -15,7 +16,9 @@ The [Root](https://www.amazon.com/dp/B07F454YF3?tag=cubecommonw0a-20) base game 
 
 Many groups learn Root with four. But a lot of game nights have two or three people, and Root still works there if you choose the mix with care. The Learning to Play guide gives recommended mixes, and the Law gives a number to check them against.
 
-## How many players
+## How many players can play Root?
+
+Root plays 2 to 4 players with the base game and up to 6 with expansion factions. Four is the full base game: all four factions are on the map and coalitions are possible. Two and three players work well too, as long as you pick the faction mix with care.
 
 | Players | What changes |
 | --- | --- |
