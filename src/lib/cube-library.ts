@@ -250,10 +250,13 @@ export function cubeCard(c: PublicCube): string {
   const extra = c.description && c.note ? `<p class="cube__note">Owner's note: ${escapeHtml(c.note)}</p>` : '';
   const lending = c.lending ? LENDING[c.lending as keyof typeof LENDING] : null;
   const updated = formatMonth(c.updatedAt);
+  // The name links to the same list as the text link at the foot of the card.
+  const href = safeHref(c.listUrl);
+  const name = href === '#' ? escapeHtml(c.name) : `<a href="${href}" target="_blank" rel="noopener">${escapeHtml(c.name)}</a>`;
   return `<li class="card cube">
   ${cubeArt(c)}
   <p class="cube__place">${escapeHtml(c.location)}</p>
-  <h3 class="cube__name">${escapeHtml(c.name)}</h3>
+  <h3 class="cube__name">${name}</h3>
   <p class="cube__owner">Owned by ${escapeHtml(c.owner)}${c.discord ? ` <span>(@${escapeHtml(c.discord)} on Discord)</span>` : ''}</p>
   <ul class="cube__facts">${facts}</ul>
   ${text ? `<p class="cube__text">${escapeHtml(text)}</p>` : ''}
