@@ -27,6 +27,9 @@ import { FREE_DOWNLOADS } from '@/lib/downloads';
           ))}
         </ul>
         <p class="ready__note">Bookmark this page to download it again later.</p>
+        {d.next?.map((n) => (
+          <p class="ready__next">{n.lead} <a href={n.href}>{n.label}</a></p>
+        ))}
       </div>
     ))}
     <div class="ready__item" data-item="none">
@@ -91,6 +94,14 @@ import { FREE_DOWNLOADS } from '@/lib/downloads';
   .ready__note {
     font-size: var(--text-sm);
     color: var(--color-text-muted);
+  }
+
+  .ready__next {
+    margin: var(--space-3) 0 0;
+  }
+
+  .ready__note + .ready__next {
+    margin-top: var(--space-6);
   }
 
   .ready__more {

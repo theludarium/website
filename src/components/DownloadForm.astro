@@ -2,6 +2,7 @@
 // Email form for one free download (see src/lib/downloads.ts). Posts straight to that
 // item's Kit form, no JavaScript. Kit sends a confirmation email; the confirm button opens
 // /downloads/ready/?item=<slug>. A day later one email offers the weekly letters.
+// Items with askLastName also ask for a last name (Kit custom field last_name).
 import { freeDownload, kitAction } from '@/lib/downloads';
 
 interface Props {
@@ -21,12 +22,20 @@ const id = `dl-${d.slug}`;
 
 <form class="dl-form" action={kitAction(d)} method="post" data-download={d.slug}>
   {heading && <p class="dl-form__heading">{heading}</p>}
-  <div class="dl-form__row">
+  <div class:list={['dl-form__row', d.askLastName && 'dl-form__row--names']}>
     <label for={`${id}-first`}>
       First name
       <input id={`${id}-first`} name="fields[first_name]" autocomplete="given-name" maxlength="80" required />
     </label>
-    <label for={`${id}-email`}>
+    {
+      d.askLastName && (
+        <label for={`${id}-last`}>
+          Last name
+          <input id={`${id}-last`} name="fields[last_name]" autocomplete="family-name" maxlength="80" required />
+        </label>
+      )
+    }
+    <label class="dl-form__email" for={`${id}-email`}>
       Email
       <input id={`${id}-email`} name="email_address" type="email" autocomplete="email" maxlength="200" required placeholder="you@example.com" />
     </label>
@@ -56,6 +65,15 @@ const id = `dl-${d.slug}`;
     display: grid;
     grid-template-columns: 1fr 1.4fr;
     gap: var(--space-4);
+  }
+
+  /* With a last name: the two names share a row and the email gets its own. */
+  .dl-form__row--names {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .dl-form__row--names .dl-form__email {
+    grid-column: 1 / -1;
   }
 
   .dl-form label {

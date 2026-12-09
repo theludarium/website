@@ -1,21 +1,29 @@
 // Books by The Ludarium's people, sold on Amazon. Plain Amazon links, not
 // affiliate links. The Ludarium does not sell them itself; Amazon prints,
 // sells and ships. Prices are left off the site because KDP prices can change.
-import { MALAPHOR_BOOK_URL, MALAPHOR_KINDLE_URL } from '@/lib/config';
+// A book can also be a free PDF (freePdf): the same email flow as every other
+// free download, see src/lib/downloads.ts. Covers: src/lib/book-covers.ts.
+import { MALAPHOR_BOOK_URL, MALAPHOR_KINDLE_URL, PASSPORT_BOOK_URL } from '@/lib/config';
 
 export interface Book {
   slug: string;
   title: string;
   subtitle: string;
   author: string;
+  /** A few words on what kind of book it is, shown above the title on cards. */
+  kind: string;
   /** One or two sentences for cards and meta descriptions. */
   blurb: string;
   paperbackUrl: string;
-  kindleUrl: string;
-  isbn: string;
+  /** Leave out when there is no Kindle edition. */
+  kindleUrl?: string;
+  /** Slug in src/lib/downloads.ts when the whole book is also a free PDF. */
+  freePdf?: string;
+  /** Leave out until the ISBN is known. */
+  isbn?: string;
   pages: number;
   format: string;
-  publisher: string;
+  publisher?: string;
   /** ISO date the editions went live. */
   published: string;
   publishedLabel: string;
@@ -26,6 +34,7 @@ export const MALAPHOR_BOOK: Book = {
   title: "We'll Burn That Bridge When We Get to It",
   subtitle: 'A Field Guide to Malaphors, and the Beautiful Mess Inside Your Head',
   author: 'Levi JA Wilson',
+  kind: 'Humor and language',
   blurb:
     '148 malaphors, the accidental collisions of two idioms, each traced to its parents, scored, and acted out in a comic strip by four old friends at a game table.',
   paperbackUrl: MALAPHOR_BOOK_URL,
@@ -38,4 +47,33 @@ export const MALAPHOR_BOOK: Book = {
   publishedLabel: 'October 2026',
 };
 
-export const BOOKS: Book[] = [MALAPHOR_BOOK];
+/** The Cube Commonwealth's stamp book for the year. A new edition each year keeps this slug. */
+export const PASSPORT_BOOK: Book = {
+  slug: 'cube-commonwealth-passport',
+  title: 'Cube Commonwealth Passport',
+  subtitle: '2027 Edition',
+  author: 'The Ludarium',
+  kind: 'A stamp book for Cube drafters',
+  blurb:
+    'A year of Cube, stamped and sealed. Carry it to every Cube draft in 2027, earn a stamp for each session and a Seal at each of the four Cube Quarterly Celebrations, and climb the Rank Track from Resident to Archon.',
+  paperbackUrl: PASSPORT_BOOK_URL,
+  freePdf: 'cube-commonwealth-passport-2027',
+  pages: 80,
+  format: 'Full-color paperback, 5.5 x 8.5 in. Free PDF to print at home.',
+  published: '2026-12-09',
+  publishedLabel: 'December 2026',
+};
+
+/** Newest first. */
+export const BOOKS: Book[] = [PASSPORT_BOOK, MALAPHOR_BOOK];
+
+/** The ways to get a book, in the order the chips show them. */
+export const bookFormats = (b: Book): string[] => [
+  'Paperback',
+  ...(b.kindleUrl ? ['Kindle'] : []),
+  ...(b.freePdf ? ['Free PDF'] : []),
+];
+
+/** One line for cards, such as "Paperback and Kindle on Amazon". */
+export const bookFormatsLine = (b: Book): string =>
+  `${b.kindleUrl ? 'Paperback and Kindle' : 'Paperback'} on Amazon${b.freePdf ? ', or a free PDF to print' : ''}`;

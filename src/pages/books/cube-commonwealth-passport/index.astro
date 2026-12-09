@@ -1,0 +1,390 @@
+---
+// Product page for the Cube Commonwealth Passport, 2027 Edition. Amazon prints and ships
+// the paperback; every buy button is a plain Amazon link (no affiliate tag, so no
+// disclosure). The whole book is also a free PDF for an email address, through the same
+// Kit flow as the other free downloads (src/lib/downloads.ts). Layout: the shared book
+// page styles, first built for /books/well-burn-that-bridge/.
+import '@/styles/book-page.css';
+import { Image, getImage } from 'astro:assets';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import DownloadForm from '@/components/DownloadForm.astro';
+import { PASSPORT_BOOK as book } from '@/lib/books';
+import { BOOK_COVERS, BOOK_COVER_ALTS } from '@/lib/book-covers';
+import spread from '@/assets/books/passport/spread.jpg';
+import pageRankTrack from '@/assets/books/passport/page-rank-track.jpg';
+import pageHolder from '@/assets/books/passport/page-holder.jpg';
+import pageSeals from '@/assets/books/passport/page-seals.jpg';
+import pageAchievements from '@/assets/books/passport/page-achievements.jpg';
+import pageSeating from '@/assets/books/passport/page-seating-chart.jpg';
+import pageDraftNotes from '@/assets/books/passport/page-draft-notes.jpg';
+import pageBingo from '@/assets/books/passport/page-guild-bingo.jpg';
+
+const cover = BOOK_COVERS[book.slug];
+const shareImage = await getImage({ src: spread, width: 1200, format: 'jpg' });
+const coverImage = await getImage({ src: cover, width: 800, format: 'jpg' });
+const pageUrl = new URL(Astro.url.pathname, Astro.site).href;
+
+const structuredData = {
+  '@context': 'https://schema.org',
+  '@type': 'Book',
+  name: book.title,
+  bookEdition: book.subtitle,
+  author: { '@type': 'Organization', name: book.author, url: new URL('/', Astro.site).href },
+  description: book.blurb,
+  image: new URL(coverImage.src, Astro.site).href,
+  url: pageUrl,
+  inLanguage: 'en',
+  genre: ['Games', 'Journal'],
+  datePublished: book.published,
+  workExample: [
+    {
+      '@type': 'Book',
+      bookFormat: 'https://schema.org/Paperback',
+      numberOfPages: book.pages,
+      url: book.paperbackUrl,
+    },
+  ],
+};
+
+// What the book collects. Numbers come from the book itself.
+const parts = [
+  { name: 'Cube Session stamps', text: 'One for every Commonwealth Cube session you attend, on any day of the week. There is room for 60.' },
+  { name: 'CQC Seals', text: 'Each Cube Quarterly Celebration has its own Seal, used once and then retired.' },
+  { name: 'Cube Visas', text: 'For guest Cubes, pop-ups, and Cube events in other cities. Twelve spaces.' },
+  { name: 'Achievements', text: '24 stickers for the good stuff: lending a Cube, teaching a first-timer, going 3-0.' },
+  { name: 'Ranks', text: 'Every stamp moves you one space along the Rank Track.' },
+];
+
+const pages = [
+  {
+    name: 'Passport holder',
+    text: 'Your photo, your Discord, and your favorite card in any Cube.',
+    image: pageHolder,
+    alt: 'The Passport holder page: a photo box, lines for name, Discord and Cube Cobra, favorite colors, and an "if found, please return to" box.',
+  },
+  {
+    name: 'CQC Seals',
+    text: 'One Seal for each Celebration, retired after its day.',
+    image: pageSeals,
+    alt: 'The CQC Seals page: four dashed boxes for the Winter, Spring, Summer and Fall 2027 Seals, each with a date and Keeper line.',
+  },
+  {
+    name: 'Achievements',
+    text: 'Stickers any Stamp Keeper can award on the spot.',
+    image: pageAchievements,
+    alt: 'An Achievements page: twelve sticker circles, among them First Draft, Lend a Cube, Volunteer, Go 3-0 and Bring a First-Timer.',
+  },
+  {
+    name: 'Pod seating chart',
+    text: 'Who sat where, and which way each pack passed.',
+    image: pageSeating,
+    alt: 'The Pod seating chart page: eight seats around a round table marked with the pass direction for each pack, and lines for pod notes.',
+  },
+  {
+    name: 'Draft notes',
+    text: 'Your first pick, your best pick, and the one that got away.',
+    image: pageDraftNotes,
+    alt: 'The Draft notes page: lines for the first pick, the pick you are proudest of, the card you passed and regret, and notes for each pack.',
+  },
+  {
+    name: 'Guild Bingo',
+    text: 'Draft every color combination and date each one.',
+    image: pageBingo,
+    alt: 'The Guild Bingo page: a five by five grid of color combinations, each with a line for the date you first drafted it.',
+  },
+];
+
+const chapter = [
+  { name: 'The day and the Seal', text: 'Get your Seal at check-in and write down the details.' },
+  { name: 'Pod seating chart', text: 'Who sat where, and which way each pack passed.' },
+  { name: 'Draft notes', text: 'Your first pick, your best pick, and the one that got away.' },
+  { name: 'Decklist', text: 'All 40 cards, and a name worthy of the deck.' },
+  { name: 'Match results', text: 'Round by round, with the best moment of each.' },
+  { name: 'Pod signatures', text: 'Ask everyone in your pod to sign, yearbook style.' },
+  { name: 'Moments', text: 'The play, the laugh, the people. Write it down while it is fresh.' },
+];
+---
+
+<BaseLayout
+  title="Cube Commonwealth Passport, 2027 Edition"
+  description="An 80-page stamp book for Magic Cube drafters: a stamp for every draft in 2027, a Seal for each Celebration, and a Rank Track. Paperback, or a free PDF."
+  image={shareImage.src}
+  imageAlt="The Cube Commonwealth Passport cover with its Rank Track and CQC Seals pages"
+>
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(structuredData)} />
+
+  <section class="bk-hero">
+    <div class="container bk-hero__grid">
+      <div class="bk-hero__cover">
+        <Image
+          src={cover}
+          alt={BOOK_COVER_ALTS[book.slug]}
+          widths={[300, 600]}
+          sizes="(max-width: 48rem) 70vw, 300px"
+          loading="eager"
+        />
+      </div>
+
+      <div class="bk-hero__copy">
+        <p class="eyebrow">{book.kind}</p>
+        <h1>{book.title}</h1>
+        <p class="bk-hero__sub">A year of Cube, stamped and sealed.</p>
+        <p class="bk-hero__by">{book.subtitle}, from {book.author}</p>
+        <p class="bk-hero__hook">
+          This book goes everywhere you draft in 2027. It counts the times you showed up, the people you played, and
+          the moments worth remembering. Winning is welcome. Showing up is the point.
+        </p>
+        <div class="bk-actions">
+          <a class="button" href={book.paperbackUrl} rel="noopener" target="_blank">Buy the paperback on Amazon<span class="visually-hidden"> (opens in a new tab)</span></a>
+          <a class="button button--ghost" href="#free-pdf">Get the PDF free</a>
+        </div>
+        <p class="bk-hero__meta">Full color, {book.pages} pages, 5.5 x 8.5 in. Sold and shipped by Amazon.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section bk-inside" aria-labelledby="inside-title">
+    <div class="container bk-inside__grid">
+      <div>
+        <h2 id="inside-title">Every draft earns a stamp.</h2>
+        <p class="lede">Five things to collect, and one track that counts them.</p>
+        <ol class="bk-parts">
+          {
+            parts.map((p) => (
+              <li>
+                <strong>{p.name}.</strong> {p.text}
+              </li>
+            ))
+          }
+        </ol>
+      </div>
+
+      <figure class="bk-sample bk-sample--page">
+        <div class="bk-sample__stand">
+          <Image
+            src={pageRankTrack}
+            alt="The Rank Track page: a winding path of 60 numbered spaces, with Resident at 5, Citizen at 15, Senator at 30 and Archon at 60."
+            widths={[340, 680]}
+            sizes="340px"
+          />
+        </div>
+        <figcaption>
+          <p class="bk-sample__title">The Rank Track</p>
+          <p>Shade one space for every stamp you earn. Seals, Cube Session stamps and Visas all count.</p>
+          <p>
+            <em>The ranks:</em> Resident at 5 stamps, Citizen at 15, Senator at 30 and Archon at 60. Earn all four
+            2027 Seals and you are a Commonwealth Tetrarch.
+          </p>
+          <p class="bk-sample__tier">Resident to Archon</p>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section bk-band" aria-labelledby="pages-title">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2 id="pages-title">Look inside.</h2>
+          <p>Six of the {book.pages} pages. Every one is made to be written on.</p>
+        </div>
+      </div>
+      <ul class="bk-pages">
+        {
+          pages.map((p) => (
+            <li>
+              <figure>
+                <Image src={p.image} alt={p.alt} widths={[320, 640]} sizes="(max-width: 40rem) 45vw, (max-width: 56rem) 30vw, 320px" />
+                <figcaption>
+                  <strong>{p.name}.</strong> {p.text}
+                </figcaption>
+              </figure>
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+  </section>
+
+  <section class="section bk-science" aria-labelledby="cqc-title">
+    <div class="container bk-science__grid">
+      <div>
+        <h2 id="cqc-title">Made for the Cube Quarterly Celebrations.</h2>
+        <p>
+          The CQC began as a championship. It is now a celebration: a party built around drafting, with food, friends,
+          and pods for every level. Instead of season points and a champion, every attendee carries a Passport.
+        </p>
+        <p>
+          It earns its keep between Celebrations too. Any Commonwealth Cube session is worth a stamp, and a quick
+          reference up front covers draft basics, etiquette, turn structure, and common keywords for whoever is new
+          at the table.
+        </p>
+        <p><a href="/cube-commonwealth/">Meet the Cube Commonwealth</a></p>
+      </div>
+      <div>
+        <h3 class="bk-chapters__title">Each Celebration gets eight pages of its own</h3>
+        <ol class="bk-chapters">
+          {
+            chapter.map((c) => (
+              <li>
+                <strong>{c.name}.</strong> {c.text}
+              </li>
+            ))
+          }
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="section bk-free" id="free-pdf" aria-labelledby="free-title">
+    <div class="container bk-free__grid">
+      <div>
+        <p class="eyebrow">Free PDF</p>
+        <h2 id="free-title">Or print your own, free.</h2>
+        <p class="lede">The whole Passport, covers and all. Tell us where to send it, confirm your email, and the download opens.</p>
+        <ul class="bk-free__points">
+          <li><strong>Sized to print at home.</strong> Pages are 5.5 x 8.5 inches, half a letter sheet, so it prints two to a page or as a booklet.</li>
+          <li><strong>Yours to copy.</strong> Print one for everyone at your own table.</li>
+          <li><strong>One note, then quiet.</strong> A day later we send one email about our weekly letters. Join one, or don't.</li>
+        </ul>
+      </div>
+      <DownloadForm item={book.freePdf!} cta="Email me the free PDF" heading="Where should we send it?" />
+    </div>
+  </section>
+
+  <section class="section bk-buy" id="buy" aria-labelledby="buy-title">
+    <div class="container">
+      <div class="bk-buy__panel">
+        <div class="bk-buy__copy">
+          <h2 id="buy-title">Carry it to every draft in 2027.</h2>
+          <p>For Cube drafters who want the year on paper: the pods, the picks, and the people.</p>
+          <div class="bk-actions">
+            <a class="button" href={book.paperbackUrl} rel="noopener" target="_blank">Buy the paperback on Amazon<span class="visually-hidden"> (opens in a new tab)</span></a>
+            <a class="bk-buy__kindle" href="#free-pdf">Or print the free PDF</a>
+          </div>
+        </div>
+        <dl class="bk-details">
+          <div><dt>From</dt><dd>{book.author}</dd></div>
+          <div><dt>Edition</dt><dd>2027</dd></div>
+          <div><dt>Format</dt><dd>{book.format}</dd></div>
+          <div><dt>Pages</dt><dd>{book.pages}</dd></div>
+          {book.isbn && <div><dt>ISBN</dt><dd>{book.isbn} (paperback)</dd></div>}
+          <div><dt>Published</dt><dd>{book.publishedLabel}</dd></div>
+        </dl>
+      </div>
+      <p class="bk-send">
+        New to Cube? Start with <a href="/articles/what-is-a-magic-cube/">what a Magic Cube is</a>, then{' '}
+        <a href="/cube-commonwealth/">find a draft with the Cube Commonwealth</a>.
+      </p>
+      <p class="bk-notice">
+        An independent, unofficial publication. Magic: The Gathering is a trademark of Wizards of the Coast LLC. This
+        book is not produced by, endorsed by, supported by, or affiliated with Wizards of the Coast.
+      </p>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  /* The shared book layout is src/styles/book-page.css. Below: this book's own blocks. */
+
+  /* A page of the book standing on the sample card, in place of a wide picture */
+  .bk-sample__stand {
+    display: grid;
+    place-items: center;
+    padding: var(--space-6) var(--space-5);
+    background: var(--color-surface-alt);
+  }
+
+  .bk-sample--page img {
+    width: min(100%, 21rem);
+    border-radius: var(--radius-sm);
+    box-shadow: var(--shadow-md);
+  }
+
+  /* Look inside: six pages */
+  .bk-pages {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--space-6) var(--space-5);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .bk-pages figure {
+    margin: 0;
+  }
+
+  .bk-pages img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: var(--radius-sm);
+    box-shadow: var(--shadow-md);
+  }
+
+  .bk-pages figcaption {
+    margin-top: var(--space-3);
+    font-size: var(--text-sm);
+    color: var(--color-text-muted);
+  }
+
+  .bk-pages figcaption strong {
+    color: var(--color-text);
+  }
+
+  /* The free PDF */
+  .bk-free {
+    scroll-margin-top: var(--space-6);
+  }
+
+  .bk-free__grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: center;
+    gap: var(--space-8);
+  }
+
+  .bk-free h2 {
+    margin: 0 0 var(--space-3);
+    font-size: var(--text-3xl);
+  }
+
+  .bk-free__points {
+    display: grid;
+    gap: var(--space-3);
+    margin: var(--space-5) 0 0;
+    padding-left: 1.2em;
+    color: var(--color-text-muted);
+  }
+
+  .bk-free__points strong {
+    color: var(--color-text);
+  }
+
+  .bk-buy {
+    scroll-margin-top: var(--space-6);
+  }
+
+  .bk-notice {
+    max-width: 44rem;
+    margin: var(--space-4) auto 0;
+    font-size: var(--text-xs);
+    text-align: center;
+    color: var(--color-text-muted);
+  }
+
+  @media (max-width: 56rem) {
+    .bk-free__grid {
+      grid-template-columns: 1fr;
+      gap: var(--space-6);
+    }
+  }
+
+  @media (max-width: 40rem) {
+    .bk-pages {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: var(--space-5) var(--space-4);
+    }
+  }
+</style>

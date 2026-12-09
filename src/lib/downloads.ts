@@ -3,8 +3,9 @@
 // them to capture their email address"). This file is the one list the site and Kit share.
 //
 // How one download works:
-// 1. A DownloadForm on the product's page posts first name and email to that item's Kit
-//    form. Kit sends a confirmation email (double opt-in).
+// 1. A DownloadForm on the product's page posts first name and email (and last name, when
+//    the item sets askLastName) to that item's Kit form. Kit sends a confirmation email
+//    (double opt-in).
 // 2. The confirm button lands on /downloads/ready/?item=<slug>, which shows the file links.
 // 3. A Kit rule tags them `free-download` and `download-<slug>`, and starts the shared
 //    sequence "Free Downloads: Letters invite": one email a day later with one-click joins
@@ -13,7 +14,7 @@
 // Files live in public/downloads/ (served noindex, see public/_headers). Kit IDs and the
 // email wording: docs/newsletter/free-downloads.md. This file has no imports on purpose.
 
-export type DownloadGroup = 'adventures' | 'teach-cards' | 'one-pagers' | 'board-games' | 'build' | 'calendars';
+export type DownloadGroup = 'adventures' | 'teach-cards' | 'one-pagers' | 'board-games' | 'build' | 'calendars' | 'books';
 
 export interface DownloadFile {
   /** Shown on the download button. */
@@ -33,6 +34,10 @@ export interface FreeDownload {
   files: DownloadFile[];
   /** Kit form that sends the confirmation email for this item. */
   kitForm: number;
+  /** Also ask for a last name (Kit custom field last_name). Levi asked for it on the books. */
+  askLastName?: boolean;
+  /** Quiet lines under the download buttons on /downloads/ready/: where to go next. */
+  next?: { lead: string; label: string; href: string }[];
 }
 
 const pdf = (href: string, size: string, label = 'Download the PDF'): DownloadFile => ({ label, href, size: `PDF, ${size}` });
@@ -120,6 +125,21 @@ export const FREE_DOWNLOADS: FreeDownload[] = [
     blurb: 'A printable 2027 calendar that counts from the dawn of farming: twelve illustrated months and twelve games that shaped play.',
     files: [pdf('/downloads/12000-years-of-play-calendar-2027.pdf', '4 MB', 'Download the calendar')],
     kitForm: 10298213,
+  },
+  {
+    // The whole book, free (Levi, 2026-12-09). Paperback and page: /books/cube-commonwealth-passport/.
+    // The file is the print interior trimmed to 5.5 x 8.5 in with the covers added: 84 pages.
+    slug: 'cube-commonwealth-passport-2027',
+    name: 'Cube Commonwealth Passport 2027',
+    group: 'books',
+    blurb: 'The whole 80-page Passport as a PDF to print at home: 60 Cube Session stamps, four Celebration chapters, a Rank Track, and 24 Achievements.',
+    files: [pdf('/downloads/cube-commonwealth-passport-2027.pdf', '2 MB', 'Download the Passport')],
+    kitForm: 10307780,
+    askLastName: true,
+    next: [
+      { lead: 'Want one that is already bound?', label: 'See the paperback', href: '/books/cube-commonwealth-passport/#buy' },
+      { lead: 'Need a draft to carry it to?', label: 'Meet the Cube Commonwealth', href: '/cube-commonwealth/' },
+    ],
   },
 ];
 

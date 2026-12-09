@@ -192,6 +192,13 @@ export const MALAPHOR_BOOK_URL = 'https://www.amazon.com/dp/B0HNTSXVS6';
 export const MALAPHOR_KINDLE_URL = 'https://www.amazon.com/dp/B0HNTT7KKV';
 
 /**
+ * The Cube Commonwealth Passport, 2027 Edition, on Amazon (paperback only). A plain link,
+ * not an affiliate link, like the malaphor book. Levi's short link for it
+ * (link.amazon/B0gbCQ1ps) lands on this same page.
+ */
+export const PASSPORT_BOOK_URL = 'https://www.amazon.com/dp/B0HVBY8J1B';
+
+/**
  * Kit form for each Academy course, keyed by course slug (see src/lib/academy.ts).
  * Copy `action` from the Kit form's HTML embed. Setup steps, tags, and custom
  * fields (catan_experience, state) are in docs/academy/catan/KIT-SETUP.md.
