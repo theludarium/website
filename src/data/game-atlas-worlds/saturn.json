@@ -1,0 +1,408 @@
+{
+  "id": "saturn",
+  "name": "Saturn",
+  "place": "Saturn",
+  "updated": "2026-12-09",
+  "regionWord": "belts, storms and rings",
+  "intro": "Nobody lives here, and the rings are mostly ice. We guessed anyway. Tap any of its {n} belts, storms and rings to see the three games it would play most.",
+  "note": "Nobody lives here, so the ranking is our guess. The place and the games are real.",
+  "blurb": "A hexagon at one pole, a hurricane at the other, and the rings.",
+  "shelf": "Every game on the Saturn lists is real. Some are set on its moon Titan, some fly past, one is a model of the rings, and one called Titan has nothing to do with the moon.",
+  "regions": [
+    {
+      "slug": "north-polar-hexagon",
+      "name": "North Polar Hexagon",
+      "focus": [
+        0,
+        55.0
+      ],
+      "zoom": 1.7,
+      "band": [
+        61.3,
+        90
+      ],
+      "summary": "A six-sided jet stream sits at about 78 degrees north, each side longer than Earth is wide. Between 2012 and 2016 it turned from blue to gold. A storm with an eye about 2,000 km across spins at its center.",
+      "picks": [
+        {
+          "slug": "terraforming-mars",
+          "why": "A game played on hexagons, with a corporation called Saturn Systems. They did not need a third reason."
+        },
+        {
+          "slug": "dark-moon",
+          "why": "Six sides, the same as a die. Around here a dice game is a family portrait."
+        },
+        {
+          "slug": "titan-1980",
+          "why": "The pole was still in winter darkness when Cassini first mapped the whole hexagon in late 2006. A place that hid that long likes a game full of mythical creatures."
+        }
+      ]
+    },
+    {
+      "slug": "great-white-spot",
+      "name": "Great White Spot",
+      "focus": [
+        0,
+        33.4
+      ],
+      "zoom": 1.5,
+      "band": [
+        27.8,
+        61.3
+      ],
+      "summary": "In December 2010 a white storm broke out at about 35 degrees north. Within weeks its tail reached a third of the way around the planet, and in 2011 the head ran into its own tail. Storms like it come about once every Saturn year.",
+      "picks": [
+        {
+          "slug": "solarquest",
+          "why": "The storm went all the way around the planet and met itself coming back. So does everyone in a property game."
+        },
+        {
+          "slug": "leaving-earth-outer-planets",
+          "why": "Amateur astronomers tracked this storm from its first weeks. They believe anyone can run a space program."
+        },
+        {
+          "slug": "dark-moon",
+          "why": "The big storm comes back about every 28 years. They pass the time with a game about waiting for things to break."
+        }
+      ]
+    },
+    {
+      "slug": "north-equatorial-belt",
+      "name": "North Equatorial Belt",
+      "focus": [
+        0,
+        15.6
+      ],
+      "zoom": 1.6,
+      "band": [
+        13.9,
+        27.8
+      ],
+      "summary": "A dark belt that showed in the mid 1990s as two strands with a dusky lane between them. The edges of Saturn's belts shift between observing seasons, so their limits are approximate. Saturn's bands borrow their names from Jupiter's.",
+      "picks": [
+        {
+          "slug": "titan-1980",
+          "why": "The belt has shown up in two strands, so it keeps two games called Titan. This is the one with the monsters."
+        },
+        {
+          "slug": "titan-2021",
+          "why": "And this is the one with the mining rigs. Each strand insists it owns the real Titan."
+        },
+        {
+          "slug": "solarquest",
+          "why": "Even their name is a hand-me-down from Jupiter. They would like to buy something of their own."
+        }
+      ]
+    },
+    {
+      "slug": "equatorial-zone",
+      "name": "Equatorial Zone",
+      "focus": [
+        0,
+        0.9
+      ],
+      "zoom": 1.5,
+      "band": [
+        -11.4,
+        13.9
+      ],
+      "summary": "Winds here reach about 1,800 km/h. The rings circle directly overhead, and Cassini ended its 13 years at Saturn by diving into this zone in September 2017.",
+      "picks": [
+        {
+          "slug": "leaving-earth-outer-planets",
+          "why": "Cassini ended its mission by diving in here. They plan every probe mission with a proper goodbye."
+        },
+        {
+          "slug": "saturn-1997",
+          "why": "The rings hang right over their heads. They play the ring balancing game and try not to look up."
+        },
+        {
+          "slug": "the-expanse",
+          "why": "With winds of 1,800 km/h, their fleets always arrive early."
+        }
+      ]
+    },
+    {
+      "slug": "south-equatorial-belt",
+      "name": "South Equatorial Belt",
+      "focus": [
+        0,
+        -13.8
+      ],
+      "zoom": 1.6,
+      "band": [
+        -25.5,
+        -11.4
+      ],
+      "summary": "Often the most prominent belt on the planet. In 2004 and 2005 white spots kept breaking out along the lane down its middle, and one white oval lasted more than seven months.",
+      "picks": [
+        {
+          "slug": "transhuman-space",
+          "why": "In this one, people scoop helium-3 out of Saturn. The belt would like a word about that."
+        },
+        {
+          "slug": "the-expanse-rpg",
+          "why": "White spots have turned up here without warning. An alien find on Phoebe sounds plausible to them."
+        },
+        {
+          "slug": "tm-colonies",
+          "why": "Often the most prominent belt on Saturn, it wants a colony named after it. For now it settles for Titan and Enceladus."
+        }
+      ]
+    },
+    {
+      "slug": "storm-alley",
+      "name": "Storm Alley",
+      "focus": [
+        0,
+        -32.5
+      ],
+      "zoom": 1.5,
+      "band": [
+        -61.3,
+        -25.5
+      ],
+      "summary": "Cassini's imaging team nicknamed the lane near 35 degrees south Storm Alley, because so many lightning storms broke out there. The Dragon Storm of 2004 was the famous one, crackling with radio bursts like the static from lightning on Earth.",
+      "picks": [
+        {
+          "slug": "titan-1980",
+          "why": "Home of the Dragon Storm. They play the game with the dragons in it."
+        },
+        {
+          "slug": "dark-moon",
+          "why": "Lightning, static and no warning. A game where everything keeps breaking is their kind of evening."
+        },
+        {
+          "slug": "the-crew",
+          "why": "In the story, ring rocks tear holes in the hull. Around here that counts as a calm day."
+        }
+      ]
+    },
+    {
+      "slug": "south-polar-vortex",
+      "name": "South Polar Vortex",
+      "focus": [
+        0,
+        -55.0
+      ],
+      "zoom": 1.7,
+      "band": [
+        -90,
+        -61.3
+      ],
+      "summary": "A hurricane-like storm about 8,000 km across is locked to the south pole. It has a true eye wall, with clouds towering 30 to 75 km above the eye. Until Cassini saw it in 2006, eye walls were known only on Earth. There is no hexagon here.",
+      "picks": [
+        {
+          "slug": "titan-2021",
+          "why": "A storm shaped like a deep pit with towering walls. The mining game with the 3D crater feels like a model of home."
+        },
+        {
+          "slug": "dark-moon",
+          "why": "A storm with an eye that never closes. Nobody bluffs well down here, so the traitor game runs short."
+        },
+        {
+          "slug": "high-frontier-4-all",
+          "why": "The north pole got the hexagon. They got a hurricane, and they are planning to leave by rocket."
+        }
+      ]
+    },
+    {
+      "slug": "c-ring",
+      "name": "C Ring",
+      "focus": [
+        0,
+        22
+      ],
+      "zoom": 1,
+      "ring": [
+        1.239,
+        1.526
+      ],
+      "summary": "The faint innermost of the three main rings, found in 1850. It was nicknamed the Crepe Ring because it seemed to be made of darker stuff than its bright neighbors. It is thought to be only about 5 meters thick.",
+      "picks": [
+        {
+          "slug": "saturn-1997",
+          "why": "A game about balancing balls on Saturn's rings. At 5 meters thick, they advise a light touch."
+        },
+        {
+          "slug": "solarquest",
+          "why": "The cheap seats of the ring system. They are saving up for a moon."
+        },
+        {
+          "slug": "the-crew",
+          "why": "Thin, faint and easy to overlook. They are good at a game where you say almost nothing."
+        }
+      ]
+    },
+    {
+      "slug": "b-ring",
+      "name": "B Ring",
+      "focus": [
+        0,
+        22
+      ],
+      "zoom": 1,
+      "ring": [
+        1.526,
+        1.95
+      ],
+      "summary": "The largest, brightest and heaviest of the rings. Dark smudges called spokes drift across it. Past its outer edge is the Cassini Division, a gap about 4,700 km wide that Giovanni Cassini found in 1675.",
+      "picks": [
+        {
+          "slug": "the-expanse",
+          "why": "A base on this board is called The Rings. The B Ring assumes that means them."
+        },
+        {
+          "slug": "saturn-1997",
+          "why": "The heaviest ring in the system takes a ring balancing game as a personal challenge."
+        },
+        {
+          "slug": "terraforming-mars",
+          "why": "The brightest ring likes the game with a corporation named Saturn Systems. Call it brand loyalty."
+        }
+      ]
+    },
+    {
+      "slug": "a-ring",
+      "name": "A Ring",
+      "focus": [
+        0,
+        22
+      ],
+      "zoom": 1,
+      "ring": [
+        2.03,
+        2.27
+      ],
+      "summary": "The outermost of the big bright rings. The little moon Pan orbits inside the Encke Gap and keeps it clear, and a moon called Daphnis does the same for the narrower Keeler Gap.",
+      "picks": [
+        {
+          "slug": "tm-colonies",
+          "why": "They already house two tiny moons, so a game about colonies on moons is neighborhood news."
+        },
+        {
+          "slug": "spacecorp",
+          "why": "Two moons live inside their gaps. They know about building a base in a tight spot."
+        },
+        {
+          "slug": "leaving-earth-outer-planets",
+          "why": "Every probe that has visited took their picture. They play the probe game to see what the fuss is about."
+        }
+      ]
+    }
+  ],
+  "games": {
+    "dark-moon": {
+      "slug": "dark-moon",
+      "name": "Dark Moon",
+      "year": 2015,
+      "by": "Evan Derrick",
+      "type": "Board game",
+      "about": "The crew of a mining outpost on Titan roll dice to fix what breaks, while secretly infected players try to wreck the mission."
+    },
+    "high-frontier-4-all": {
+      "slug": "high-frontier-4-all",
+      "name": "High Frontier 4 All",
+      "by": "Phil Eklund",
+      "type": "Board game",
+      "about": "Build rockets and fly them to sites all over the solar system to set up factories and colonies."
+    },
+    "leaving-earth-outer-planets": {
+      "slug": "leaving-earth-outer-planets",
+      "name": "Leaving Earth: Outer Planets",
+      "year": 2016,
+      "by": "Joseph Fatula",
+      "type": "Board game expansion",
+      "about": "An expansion for Leaving Earth where you plan and fly the probes of the 1970s and 1980s to the giant planets. At Saturn you can look for life on Titan and sample the geysers of Enceladus."
+    },
+    "saturn-1997": {
+      "slug": "saturn-1997",
+      "name": "Saturn",
+      "year": 1997,
+      "by": "Werner Falkhof",
+      "type": "Dexterity game",
+      "about": "Take turns placing balls on a balanced model of Saturn and its rings. Tip a ring onto the table and you score nothing."
+    },
+    "solarquest": {
+      "slug": "solarquest",
+      "name": "Solarquest",
+      "year": 1985,
+      "by": "Valen Brost",
+      "type": "Board game",
+      "about": "A property trading game around the solar system: buy planets and moons, charge rent, and build fuel stations. Ten of Saturn's moons are on the board."
+    },
+    "spacecorp": {
+      "slug": "spacecorp",
+      "name": "SpaceCorp: 2025-2300 AD",
+      "year": 2018,
+      "by": "John Butterfield",
+      "type": "Board game",
+      "about": "Run a space company through three eras: out to Mars, across the outer solar system, then on to the nearest stars. One example in the rulebook uses Saturn's moon Iapetus."
+    },
+    "terraforming-mars": {
+      "slug": "terraforming-mars",
+      "name": "Terraforming Mars",
+      "year": 2016,
+      "by": "Jacob Fryxelius",
+      "type": "Board game",
+      "about": "Run a corporation and play project cards to make Mars fit to live on. One of the corporations you can play is Saturn Systems.",
+      "href": "/academy/terraforming-mars/",
+      "linkLabel": "Start the Terraforming Mars course"
+    },
+    "tm-colonies": {
+      "slug": "tm-colonies",
+      "name": "Terraforming Mars: Colonies",
+      "year": 2018,
+      "by": "Jacob Fryxelius and Jonathan Fryxelius",
+      "type": "Board game expansion",
+      "about": "An expansion for Terraforming Mars where you build colonies on moons and send trade fleets out to them. Saturn's moons Titan and Enceladus are two of them."
+    },
+    "the-crew": {
+      "slug": "the-crew",
+      "name": "The Crew: The Quest for Planet Nine",
+      "year": 2019,
+      "by": "Thomas Sing",
+      "type": "Cooperative card game",
+      "about": "A cooperative trick-taking game told as 50 missions on a trip across the solar system. In the story, rocks from Saturn's rings tear holes in the hull."
+    },
+    "the-expanse": {
+      "slug": "the-expanse",
+      "name": "The Expanse Board Game",
+      "year": 2017,
+      "by": "Geoff Engelstein",
+      "type": "Board game",
+      "about": "Four factions play cards to move fleets and spread influence over bases around the solar system. One of the bases at Saturn is called The Rings."
+    },
+    "the-expanse-rpg": {
+      "slug": "the-expanse-rpg",
+      "name": "The Expanse Roleplaying Game",
+      "year": 2019,
+      "by": "Steve Kenson",
+      "type": "Roleplaying game",
+      "about": "Roleplaying in the solar system of the Expanse novels, where something alien was found on Saturn's moon Phoebe."
+    },
+    "titan-1980": {
+      "slug": "titan-1980",
+      "name": "Titan (1980)",
+      "year": 1980,
+      "by": "Jason B. McAllister and David A. Trampier",
+      "type": "Board game",
+      "about": "Lead an army of mythical creatures, recruit more as you march, and kill every rival's titan. It has nothing to do with the moon."
+    },
+    "titan-2021": {
+      "slug": "titan-2021",
+      "name": "Titan (2021)",
+      "year": 2021,
+      "by": "Matthieu Podevin",
+      "type": "Board game",
+      "about": "Miners build rigs and pipes down the layers of a 3D crater on Titan, Saturn's largest moon, and fill the ship's hold."
+    },
+    "transhuman-space": {
+      "slug": "transhuman-space",
+      "name": "Transhuman Space",
+      "year": 2002,
+      "by": "David L. Pulver",
+      "type": "Roleplaying game",
+      "about": "A hard science fiction setting late in this century, when people have settled much of the solar system. Saturn's moons are the base for scooping helium-3 out of the planet."
+    }
+  }
+}

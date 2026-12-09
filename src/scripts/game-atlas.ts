@@ -6,8 +6,8 @@
 // rest in stone. The globe turns slowly on its own; drag to spin, scroll or
 // pinch to zoom, click a country to turn to it and open its card. Zooming out
 // past the smallest Earth keeps going into space (game-atlas-space.ts), and
-// the viewer can land on Mars: it becomes the globe, and its regions open
-// cards the way countries do (game-atlas-mars.ts).
+// the viewer can land on every world out there: it becomes the globe, and its
+// regions open cards the way countries do (game-atlas-world.ts).
 //
 // The page renders the same content as plain HTML (the country list and the
 // per-country pages), so nothing depends on this script to be read or found.
@@ -50,23 +50,35 @@ interface Payload {
 }
 
 import { STOPS, PLACES, SEG, SPACE_END, stopAt, nextStop, loadWorlds, drawSpaceWorlds, restPose, worldGrid, worldTones, viewOf, spinLon, holdSpin, type Layout } from './game-atlas-space';
-import { drawMars, drawMarsLabels, marsPoint, type MarsPayload, type MarsPose, type MarsRegion } from './game-atlas-mars';
-import { seedTable, regionAt, ownersFor } from '@/lib/game-atlas-mars-geo';
+import { drawWorld, drawWorldLabels, ringPoint, worldPoint, type WorldPayload, type WorldPose, type WorldRegion } from './game-atlas-world';
+import { shapeTable, regionAt, ownersFor, type ShapeTable } from '@/lib/game-atlas-world-geo';
 
 const DEG = Math.PI / 180;
 const ZMIN = 0.8; // the smallest Earth; below this the view is in space
 const root = document.querySelector<HTMLElement>('[data-atlas]');
 const payloadEl = document.getElementById('atlas-data');
-const marsEl = document.getElementById('atlas-mars-data');
+const worldsEl = document.getElementById('atlas-worlds-data');
 
-if (root && payloadEl) start(root, JSON.parse(payloadEl.textContent || '{}') as Payload, marsEl ? (JSON.parse(marsEl.textContent || 'null') as MarsPayload | null) : null);
+if (root && payloadEl) start(root, JSON.parse(payloadEl.textContent || '{}') as Payload, worldsEl ? (JSON.parse(worldsEl.textContent || '[]') as WorldPayload[]) : []);
 
-function start(root: HTMLElement, data: Payload, mars: MarsPayload | null) {
+// A world the viewer can land on.
+interface Landable {
+  data: WorldPayload;
+  k: number; // its stop on the journey
+  t: number; // how far out that stop is, in log-zoom units
+  zoom: number; // the Earth's zoom while the journey rests there
+  table: ShapeTable;
+  bySlug: Map<string, number>;
+  owner: Uint8Array | null; // the region of every dot, once the dots have loaded
+}
+
+function start(root: HTMLElement, data: Payload, worldList: WorldPayload[]) {
   const canvas = root.querySelector<HTMLCanvasElement>('canvas')!;
   const ctx = canvas.getContext('2d')!;
   const card = root.querySelector<HTMLElement>('[data-atlas-card]')!;
   const label = root.querySelector<HTMLElement>('[data-atlas-label]')!;
   const finder = document.querySelector<HTMLSelectElement>('[data-atlas-find]');
+  const worldFinder = document.querySelector<HTMLSelectElement>('[data-atlas-world-find]');
   const spaceCard = root.querySelector<HTMLElement>('[data-atlas-space]');
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -95,26 +107,27 @@ function start(root: HTMLElement, data: Payload, mars: MarsPayload | null) {
   let selected: Country | null = null;
   let tab: 'traditional' | 'modern' = 'traditional';
 
-  // Mars. The journey's second stop can be landed on: Mars becomes the globe
-  // (`body`), and its regions open cards the way countries do.
-  const MARS_K = STOPS.findIndex((s) => s.id === 'mars');
-  const MARS_T = SEG * (MARS_K + 1);
-  const MARS_ZOOM = ZMIN * Math.exp(-MARS_T); // the Earth's zoom while the journey rests at Mars
-  const marsView = viewOf('mars');
-  const marsSeeds = mars ? seedTable(mars.regions) : null;
-  const regionBySlug = new Map((mars?.regions ?? []).map((r, i) => [r.slug, i]));
+  // The worlds past Earth. Every stop on the journey that has regions can be
+  // landed on: it becomes the globe (`body`), and its regions open cards the way
+  // countries do.
+  const worlds = new Map<string, Landable>();
+  for (const w of worldList) {
+    const k = STOPS.findIndex((s) => s.id === w.id);
+    if (k < 0 || !w.regions.length) continue;
+    const t = SEG * (k + 1);
+    worlds.set(w.id, { data: w, k, t, zoom: ZMIN * Math.exp(-t), table: shapeTable(w.regions), bySlug: new Map(w.regions.map((r, i) => [r.slug, i])), owner: null });
+  }
   const fontFamily = getComputedStyle(root).fontFamily || 'system-ui, sans-serif';
-  let body: 'earth' | 'mars' = 'earth';
-  let arrive = 0; // 1: Mars is still where the journey left it. 0: Mars is the globe.
+  let body: Landable | null = null; // the world that is the globe; null means the Earth
+  let arrive = 0; // 1: the world is still where the journey left it. 0: it is the globe.
   let arriveTo = 0;
   let leaving: '' | 'space' | 'earth' = '';
-  let flying: { region?: string; from: string } | null = null; // on the way out from Earth
+  let flying: { world: string; region?: string; from: string } | null = null; // on the way out from Earth
   let earthView = { lon: 0, lat: 0 };
   let region = -1; // the region whose card is open
   let hotRegion = -1; // the region under the pointer
-  let marsOwner: Uint8Array | null = null; // region of every Mars dot
-  let marsPose: MarsPose = { x: 0, y: 0, R: 1, lon: 0, lat: 0, roll: 0 };
-  let overStop = false; // pointer over Mars while the journey rests there
+  let pose: WorldPose = { x: 0, y: 0, R: 1, lon: 0, lat: 0, roll: 0 };
+  let overStop = false; // pointer over a world while the journey rests there
   let zoomLock = 0;
 
   // Size.
@@ -133,15 +146,22 @@ function start(root: HTMLElement, data: Payload, mars: MarsPayload | null) {
   new ResizeObserver(resize).observe(canvas);
 
   function radius() {
-    return Math.min(width, height) * 0.44 * zoom;
+    const r = Math.min(width, height) * 0.44;
+    const view = body && viewOf(body.data.id);
+    if (!view || !view.reach) return r * zoom;
+    // A world with rings or a glow starts small enough to show them.
+    const [cx] = centre();
+    const across = (Math.min(cx, width - cx) - 8) / view.reach;
+    const down = view.rings ? r : (height / 2 - 8) / view.reach;
+    return Math.min(r, across, down) * zoom;
   }
   // How far past the smallest Earth the view has gone, in log-zoom units.
   function spaceT() {
     return zoom < ZMIN ? Math.log(ZMIN / zoom) : 0;
   }
   function centre(): [number, number] {
-    // On Mars the globe keeps left on wide screens: its cards sit on the right.
-    if (body === 'mars') return [width > 860 ? width * 0.36 : width / 2, height / 2];
+    // On another world the globe keeps left on wide screens: its cards sit on the right.
+    if (body) return [width > 860 ? width * 0.36 : width / 2, height / 2];
     // With a card open on wide screens, the globe slides left to make room.
     const t = spaceT();
     const wide = width > 860 && selected && t === 0;
@@ -211,8 +231,8 @@ function start(root: HTMLElement, data: Payload, mars: MarsPayload | null) {
   function draw() {
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     ctx.clearRect(0, 0, width, height);
-    if (body === 'mars') {
-      drawMarsScene();
+    if (body) {
+      drawWorldScene(body);
       return;
     }
     const R = radius();
@@ -239,37 +259,38 @@ function start(root: HTMLElement, data: Payload, mars: MarsPayload | null) {
     ctx.globalAlpha = 1;
   }
 
-  // Mars as the globe. While it settles in (`arrive` running 1 to 0) it glides
+  // A world as the globe. While it settles in (`arrive` running 1 to 0) it glides
   // from where the journey showed it, and what the journey left behind fades out.
-  function drawMarsScene() {
+  function drawWorldScene(w: Landable) {
+    const id = w.data.id;
     const now = performance.now();
     const a = arrive * arrive * (3 - 2 * arrive);
     const sink = width <= 700 ? height * 0.3 : 0;
     const L: Layout = { width, height, cx: width / 2, cy: height / 2 + sink, wide: width > 700 };
     if (a > 0.001) {
       const fade = a * a;
-      drawEarth(Math.min(width, height) * 0.44 * MARS_ZOOM, L.cx, L.cy, earthView.lon, earthView.lat, fade);
-      drawSpaceWorlds(ctx, MARS_T, L, colors, now, MARS_K, fade);
+      drawEarth(Math.min(width, height) * 0.44 * w.zoom, L.cx, L.cy, earthView.lon, earthView.lat, fade);
+      drawSpaceWorlds(ctx, w.t, L, colors, now, w.k, fade);
     }
-    const rest = restPose(MARS_K, L);
+    const rest = restPose(w.k, L);
     const [cx, cy] = centre();
     const R = radius();
-    marsPose = { x: cx + (rest.x - cx) * a, y: cy + (rest.y - cy) * a, R: R * Math.pow(rest.R / R, a), lon: lon0, lat: lat0, roll: marsView.roll * a };
+    pose = { x: cx + (rest.x - cx) * a, y: cy + (rest.y - cy) * a, R: R * Math.pow(rest.R / R, a), lon: lon0, lat: lat0, roll: viewOf(id).roll * a };
     const g = worldGrid();
-    const tone = worldTones('mars');
-    if (!g || !tone || !mars) {
+    const tone = worldTones(id);
+    if (!g || !tone) {
       // The dots are still on their way: a plain sphere holds the place.
       ctx.beginPath();
-      ctx.arc(marsPose.x, marsPose.y, marsPose.R, 0, Math.PI * 2);
+      ctx.arc(pose.x, pose.y, pose.R, 0, Math.PI * 2);
       ctx.fillStyle = colors.sphere;
       ctx.fill();
       ctx.strokeStyle = colors.rim;
       ctx.stroke();
       return;
     }
-    if (!marsOwner && marsSeeds) marsOwner = ownersFor(marsSeeds, g.lat, g.lon);
-    drawMars(ctx, g, tone, marsOwner, marsPose, { sphere: colors.sphere, rim: colors.rim, dark: colors.dark, highlight: colors.mapped, extra: 1 - a, hot: hotRegion, sel: region });
-    drawMarsLabels(ctx, mars.regions, marsPose, {
+    if (!w.owner) w.owner = ownersFor(w.table, g.lat, g.lon);
+    drawWorld(ctx, g, tone, w.owner, w.data.regions, pose, { id, sphere: colors.sphere, rim: colors.rim, dark: colors.dark, highlight: colors.mapped, extra: 1 - a, hot: hotRegion, sel: region });
+    drawWorldLabels(ctx, w.data.regions, pose, {
       ink: colors.ink,
       plate: colors.sphere,
       lit: colors.mapped,
@@ -324,7 +345,7 @@ function start(root: HTMLElement, data: Payload, mars: MarsPayload | null) {
 
   // Screen point -> the index entry of the nearest dot, or -1.
   function pickAt(px: number, py: number): number {
-    if (!ready || body === 'mars' || spaceT() > 0.05) return -1;
+    if (!ready || body || spaceT() > 0.05) return -1;
     const R = radius();
     const [cx, cy] = centre();
     const x = (px - cx) / R;
@@ -372,21 +393,25 @@ function start(root: HTMLElement, data: Payload, mars: MarsPayload | null) {
       let dl = ((target.lon - lon0 + 540) % 360) - 180;
       lon0 += dl * k;
       lat0 += (target.lat - lat0) * k;
-      zoom = Math.exp(Math.log(zoom) + (Math.log(target.zoom) - Math.log(zoom)) * k); // even pace through space
-      if (Math.abs(dl) < 0.05 && Math.abs(target.lat - lat0) < 0.05 && Math.abs(target.zoom - zoom) < 0.005) {
+      // Zoom moves at an even pace through space. A flight to a far world is held
+      // to a speed that lets the worlds on the way be seen going past.
+      const far = Math.log(target.zoom) - Math.log(zoom);
+      const pace = flying ? 3.4 * dt : Infinity;
+      zoom = Math.exp(Math.log(zoom) + clamp(far * k, -pace, pace));
+      if (Math.abs(dl) < 0.05 && Math.abs(target.lat - lat0) < 0.05 && Math.abs(Math.log(target.zoom) - Math.log(zoom)) < 0.004) {
         lon0 = target.lon;
         lat0 = target.lat;
         zoom = target.zoom;
         target = null;
-        if (flying) landOnMars(flying.region, flying.from);
+        if (flying) land(flying.world, flying.region, flying.from);
       }
       moving = true;
     } else if (!dragging && Math.abs(velocity) > 0.5) {
       lon0 += velocity * dt;
       velocity *= Math.pow(0.05, dt);
       moving = true;
-    } else if (!dragging && spin && visible && (body === 'mars' ? region < 0 && hotRegion < 0 && !leaving : !selected && hovered < 0)) {
-      lon0 += (body === 'mars' ? 4 : spin) * dt;
+    } else if (!dragging && spin && visible && (body ? region < 0 && hotRegion < 0 && !leaving : !selected && hovered < 0)) {
+      lon0 += (body ? 4 : spin) * dt;
       moving = true;
     }
     if (moving) draw();
@@ -470,9 +495,12 @@ function start(root: HTMLElement, data: Payload, mars: MarsPayload | null) {
     wake();
   }
   function tap(px: number, py: number) {
-    if (body === 'mars') {
+    if (body) {
       if (arrive < 0.05 && !leaving) chooseRegion(pickRegion(px, py));
-    } else if (overMarsStop(px, py)) landOnMars(undefined, 'planet');
+      return;
+    }
+    const w = stopWorldAt(px, py);
+    if (w) land(w.data.id, undefined, 'planet');
     else choose(pickAt(px, py));
   }
   canvas.addEventListener('pointerup', endPointer);
@@ -498,12 +526,12 @@ function start(root: HTMLElement, data: Payload, mars: MarsPayload | null) {
   function setZoom(z: number) {
     if (performance.now() < zoomLock) return;
     flying = null;
-    if (body === 'mars') {
+    if (body) {
       if (leaving || arrive > 0.3) return;
       zoom = clamp(z, 0.5, 5);
       target = null;
       // Pulling back far enough lifts off, back onto the journey.
-      if (zoom < 0.62) leaveMars('space');
+      if (zoom < 0.62) leave('space');
       else draw();
       return;
     }
@@ -531,7 +559,7 @@ function start(root: HTMLElement, data: Payload, mars: MarsPayload | null) {
     root.classList.toggle('in-space', t > 0.05);
     if (!spaceCard) return;
     if (flying) {
-      // Passing the Moon on the way to Mars: no cards until it lands.
+      // Passing other worlds on the way to the one picked: no cards until it lands.
       if (shownStop !== 'flying') {
         shownStop = 'flying';
         spaceCard.hidden = true;
@@ -564,13 +592,14 @@ function start(root: HTMLElement, data: Payload, mars: MarsPayload | null) {
     }
     const s = STOPS[k];
     const last = k === STOPS.length - 1;
+    const w = worlds.get(s.id);
     spaceCard.innerHTML = '';
     spaceCard.append(
       el('p', { class: 'atlas-space__eyebrow' }, s.eyebrow),
       el('h2', { class: 'atlas-space__title' }, s.title),
       el('p', { class: 'atlas-space__text' }, s.text),
       ...(s.cta ? [el('p', { class: 'atlas-space__cta' }, el('a', { class: 'button', href: s.cta.href }, s.cta.label))] : []),
-      ...(s.action && s.action.id === 'mars' && mars ? [el('p', { class: 'atlas-space__cta' }, el('button', { class: 'button atlas-space__land', type: 'button' }, s.action.label))] : []),
+      ...(w ? [el('p', { class: 'atlas-space__cta' }, el('button', { class: `button${s.cta ? ' button--ghost' : ''} atlas-space__land`, type: 'button' }, `Explore ${w.data.place}`))] : []),
       el(
         'p',
         { class: 'atlas-space__foot' },
@@ -579,7 +608,7 @@ function start(root: HTMLElement, data: Payload, mars: MarsPayload | null) {
       ),
     );
     spaceCard.querySelector('.atlas-space__home')!.addEventListener('click', backToEarth);
-    spaceCard.querySelector('.atlas-space__land')?.addEventListener('click', () => landOnMars(undefined, 'button'));
+    spaceCard.querySelector('.atlas-space__land')?.addEventListener('click', () => land(s.id, undefined, 'button'));
     spaceCard.classList.toggle('is-left', L.wide && k % 2 === 1);
     spaceCard.hidden = false;
     if (!seenStops.has(s.id)) {
@@ -593,11 +622,11 @@ function start(root: HTMLElement, data: Payload, mars: MarsPayload | null) {
   }
 
   function hover(px: number, py: number) {
-    if (body === 'mars') {
+    if (body) {
       hoverRegion(px, py);
       return;
     }
-    const onStop = px >= 0 && overMarsStop(px, py);
+    const onStop = px >= 0 && !!stopWorldAt(px, py);
     if (onStop !== overStop) {
       overStop = onStop;
       canvas.style.cursor = onStop ? 'pointer' : 'grab';
@@ -746,15 +775,24 @@ function start(root: HTMLElement, data: Payload, mars: MarsPayload | null) {
   finder?.addEventListener('change', () => {
     const c = bySlug.get(finder.value);
     if (c) {
-      if (body === 'mars') leaveMars('earth', true);
+      if (body) leave('earth', true);
       if (width > 860) root.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'center' });
       open(c);
     } else if (selected) close();
   });
 
+  // The world finder, beside it: the same plain select, for everything past Earth.
+  worldFinder?.addEventListener('change', () => {
+    const id = worldFinder.value;
+    if (worlds.has(id)) {
+      root.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: width > 860 ? 'center' : 'start' });
+      visit(id, undefined, 'finder');
+    } else if (body) leave('earth');
+  });
+
   document.addEventListener('keydown', (e) => {
     if (e.key !== 'Escape' || card.hidden) return;
-    if (body === 'mars') closeRegion();
+    if (body) closeRegion();
     else close();
   });
 
@@ -764,50 +802,64 @@ function start(root: HTMLElement, data: Payload, mars: MarsPayload | null) {
       const c = bySlug.get(a.dataset.atlasOpen || '');
       if (!c || e.metaKey || e.ctrlKey || e.shiftKey) return;
       e.preventDefault();
-      if (body === 'mars') leaveMars('earth', true);
+      if (body) leave('earth', true);
       if (width > 860) root.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'center' });
       open(c);
     }),
   );
 
-  // The Mars list links to /world/?w=mars&r=<slug>; on this page, fly there instead.
-  document.querySelectorAll<HTMLElement>('[data-atlas-mars-open]').forEach((a) =>
+  // The lists of worlds link to /world/?w=<world>&r=<region>; on this page, fly there instead.
+  document.querySelectorAll<HTMLElement>('[data-atlas-world-open]').forEach((a) =>
     a.addEventListener('click', (e) => {
-      if (!mars || e.metaKey || e.ctrlKey || e.shiftKey) return;
+      const id = a.dataset.atlasWorldOpen || '';
+      if (!worlds.has(id) || e.metaKey || e.ctrlKey || e.shiftKey) return;
       e.preventDefault();
       root.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: width > 860 ? 'center' : 'start' });
-      const i = regionBySlug.get(a.dataset.atlasMarsOpen || '');
-      if (body !== 'mars') flyToMars(i === undefined ? undefined : mars.regions[i].slug, 'list');
-      else if (i === undefined) closeRegion();
-      else openRegion(i);
+      visit(id, a.dataset.atlasRegion || undefined, 'list');
     }),
   );
 
-  // ---- Mars: getting there, looking around, leaving.
+  // ---- Other worlds: getting there, looking around, leaving.
 
-  // From anywhere on the journey: pull back to the Mars stop, then land.
-  function flyToMars(slug: string | undefined, from: string) {
-    if (!mars || body === 'mars') return;
+  // Go to a world from wherever the view is: another world, the journey, or Earth.
+  function visit(id: string, slug: string | undefined, from: string) {
+    const w = worlds.get(id);
+    if (!w) return;
+    if (body === w) {
+      const i = slug ? w.bySlug.get(slug) : undefined;
+      if (i === undefined) closeRegion();
+      else openRegion(i);
+      return;
+    }
+    if (body) leave('space', true); // step back onto the journey, which carries on from here
+    flyTo(id, slug, from);
+  }
+
+  // From anywhere on the journey: travel to the world's stop, then land.
+  function flyTo(id: string, slug: string | undefined, from: string) {
+    const w = worlds.get(id);
+    if (!w || body) return;
     loadWorlds(draw);
     if (selected) dropCountry();
     if (reduceMotion) {
-      landOnMars(slug, from);
+      land(id, slug, from);
       return;
     }
-    flying = { region: slug, from };
-    target = { lon: lon0, lat: clamp(lat0, -20, 30), zoom: MARS_ZOOM };
+    flying = { world: id, region: slug, from };
+    target = { lon: lon0, lat: clamp(lat0, -20, 30), zoom: w.zoom };
     wake();
   }
 
-  function landOnMars(slug: string | undefined, from: string) {
+  function land(id: string, slug: string | undefined, from: string) {
     flying = null;
-    if (!mars || body === 'mars') return;
+    const w = worlds.get(id);
+    if (!w || body) return;
     loadWorlds(draw);
     if (selected) dropCountry();
     earthView = { lon: lon0, lat: lat0 };
-    body = 'mars';
-    lon0 = spinLon('mars', performance.now());
-    lat0 = marsView.tilt;
+    body = w;
+    lon0 = spinLon(id, performance.now());
+    lat0 = viewOf(id).tilt;
     zoom = 1;
     target = null;
     velocity = 0;
@@ -820,19 +872,20 @@ function start(root: HTMLElement, data: Payload, mars: MarsPayload | null) {
     canvas.style.cursor = 'grab';
     arrive = reduceMotion ? 0 : 1;
     arriveTo = 0;
-    root.classList.add('in-space', 'on-mars');
-    history.replaceState(null, '', '/world/?w=mars');
-    track('atlas_mars', { action: 'land', from });
-    const i = slug ? regionBySlug.get(slug) : undefined;
-    if (i === undefined) showMarsIntro();
+    root.classList.add('in-space', 'on-world');
+    if (worldFinder) worldFinder.value = id;
+    history.replaceState(null, '', `/world/?w=${id}`);
+    track('atlas_world', { world: id, action: 'land', from });
+    const i = slug ? w.bySlug.get(slug) : undefined;
+    if (i === undefined) showWorldIntro();
     else openRegion(i, false);
     draw();
     wake();
   }
 
-  // Lift off: Mars glides back to its place on the journey, then the journey takes over.
-  function leaveMars(to: 'space' | 'earth', atOnce = false) {
-    if (body !== 'mars' || leaving) return;
+  // Lift off: the world glides back to its place on the journey, then the journey takes over.
+  function leave(to: 'space' | 'earth', atOnce = false) {
+    if (!body || leaving) return;
     dropRegion();
     if (spaceCard) spaceCard.hidden = true;
     hotRegion = -1;
@@ -842,39 +895,48 @@ function start(root: HTMLElement, data: Payload, mars: MarsPayload | null) {
       return;
     }
     arriveTo = 1;
-    target = { lon: lon0, lat: marsView.tilt, zoom };
+    target = { lon: lon0, lat: viewOf(body.data.id).tilt, zoom };
     wake();
   }
   function finishLeave() {
     const to = leaving;
-    holdSpin('mars', lon0, performance.now()); // Mars keeps the face it was showing
-    body = 'earth';
+    const w = body;
+    if (!w) return;
+    holdSpin(w.data.id, lon0, performance.now()); // the world keeps the face it was showing
+    body = null;
     lon0 = earthView.lon;
     lat0 = earthView.lat;
-    zoom = MARS_ZOOM;
+    zoom = w.zoom;
     arrive = arriveTo = 0;
     leaving = '';
     target = null;
     velocity = 0;
     shownStop = '';
     zoomLock = performance.now() + 450; // let a long scroll gesture settle before it zooms the journey
-    root.classList.remove('on-mars');
+    root.classList.remove('on-world');
+    if (worldFinder) worldFinder.value = '';
     canvas.style.cursor = 'grab';
     history.replaceState(null, '', '/world/');
     if (to === 'earth') backToEarth();
     draw();
   }
 
-  function overMarsStop(px: number, py: number) {
-    if (!mars || body !== 'earth' || stopAt(spaceT()) !== MARS_K) return false;
+  // The world under the pointer while the journey rests at one that can be landed on.
+  function stopWorldAt(px: number, py: number): Landable | null {
+    if (body) return null;
+    const k = stopAt(spaceT());
+    const w = k >= 0 ? worlds.get(STOPS[k].id) : undefined;
+    if (!w) return null;
     const [cx, cy] = centre();
-    const p = restPose(MARS_K, { width, height, cx, cy, wide: width > 700 });
-    return Math.hypot(px - p.x, py - p.y) <= p.R;
+    const p = restPose(k, { width, height, cx, cy, wide: width > 700 });
+    return Math.hypot(px - p.x, py - p.y) <= p.R ? w : null;
   }
 
+  // The region under the pointer: on the world's face, or out on its rings or glow.
   function pickRegion(px: number, py: number): number {
-    const at = marsSeeds && marsPoint(px, py, marsPose);
-    return at ? regionAt(marsSeeds!, at[0], at[1]) : -1;
+    if (!body) return -1;
+    const at = worldPoint(px, py, pose);
+    return at ? regionAt(body.table, at[0], at[1]) : ringPoint(px, py, body.data.regions, pose);
   }
   function hoverRegion(px: number, py: number) {
     const i = px < 0 || arrive > 0.05 || leaving ? -1 : pickRegion(px, py);
@@ -890,18 +952,22 @@ function start(root: HTMLElement, data: Payload, mars: MarsPayload | null) {
   }
 
   function openRegion(i: number, push = true) {
-    const r = mars!.regions[i];
+    const w = body;
+    if (!w) return;
+    const r = w.data.regions[i];
     region = i;
     hotRegion = -1;
-    target = { lon: r.focus[0], lat: clamp(r.focus[1], -75, 75), zoom: r.zoom };
-    renderRegion(r);
+    // A belt runs all the way round and a ring is off the globe, so neither turns the world to a longitude.
+    const around = !!(r.band || r.ring || r.halo);
+    target = { lon: around ? lon0 : r.focus[0], lat: clamp(r.focus[1], -75, 75), zoom: r.zoom };
+    renderRegion(w, r);
     if (spaceCard) spaceCard.hidden = true;
-    history.replaceState(null, '', `/world/?w=mars&r=${r.slug}`);
+    history.replaceState(null, '', `/world/?w=${w.data.id}&r=${r.slug}`);
     // On narrow screens the card sits under the globe. Keep the lit region in view above it.
     if (push && width <= 860) {
       setTimeout(() => root.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'start' }), 300);
     }
-    track('atlas_mars', { action: 'region', region: r.slug });
+    track('atlas_world', { world: w.data.id, action: 'region', region: r.slug });
     wake();
   }
   function dropRegion() {
@@ -913,18 +979,19 @@ function start(root: HTMLElement, data: Payload, mars: MarsPayload | null) {
   function closeRegion() {
     dropRegion();
     target = { lon: lon0, lat: clamp(lat0, -25, 25), zoom: 1 };
-    showMarsIntro();
-    history.replaceState(null, '', '/world/?w=mars');
+    showWorldIntro();
+    if (body) history.replaceState(null, '', `/world/?w=${body.data.id}`);
     wake();
   }
 
-  function renderRegion(r: MarsRegion) {
+  function renderRegion(w: Landable, r: WorldRegion) {
+    const id = w.data.id;
     root.classList.add('has-card');
     card.hidden = false;
     card.innerHTML = '';
-    const list = el('ol', { class: 'atlas-list atlas-list--mars' });
+    const list = el('ol', { class: 'atlas-list atlas-list--world' });
     r.picks.forEach((p, k) => {
-      const g = mars!.games[p.slug];
+      const g = w.data.games[p.slug];
       if (!g) return;
       const name = el('span', { class: 'atlas-pick__name' }, g.name);
       const item = el(
@@ -935,46 +1002,50 @@ function start(root: HTMLElement, data: Payload, mars: MarsPayload | null) {
           'div',
           {},
           g.href ? el('a', { class: 'atlas-pick__link', href: g.href }, name) : name,
-          el('span', { class: 'atlas-pick__local' }, `${g.type}, ${g.year}. ${g.by}`),
+          el('span', { class: 'atlas-pick__local' }, `${g.type}${g.year ? `, ${g.year}` : ''}. ${g.by}`),
           el('p', { class: 'atlas-pick__why' }, p.why),
           g.href ? el('a', { class: 'atlas-pick__learn', href: g.href }, g.linkLabel || 'Learn to play') : null,
         ),
       );
-      item.querySelectorAll('a').forEach((a) => a.addEventListener('click', () => track('atlas_mars', { action: 'game', region: r.slug, game: p.slug })));
+      item.querySelectorAll('a').forEach((a) => a.addEventListener('click', () => track('atlas_world', { world: id, action: 'game', region: r.slug, game: p.slug })));
       list.append(item);
     });
+    const all = el('a', { href: `#atlas-${id}` }, 'See every region');
+    // The full list sits in a folded section further down the page: unfold it on the way.
+    all.addEventListener('click', () => document.getElementById(`atlas-${id}`)?.setAttribute('open', ''));
     card.append(
       el('button', { class: 'atlas-card__close', type: 'button', 'aria-label': 'Close' }, '×'),
       el('p', { class: 'atlas-card__eyebrow' }, 'What they would play in'),
       el('h2', { class: 'atlas-card__title' }, r.name),
       el('p', { class: 'atlas-card__summary' }, r.summary),
       list,
-      el('p', { class: 'atlas-card__more' }, 'Nobody lives here yet, so the ranking is our guess. The place and the games are real. ', el('a', { href: '#atlas-mars' }, 'See every region')),
+      el('p', { class: 'atlas-card__more' }, `${w.data.note} `, all),
     );
     card.querySelector('.atlas-card__close')!.addEventListener('click', closeRegion);
     card.scrollTop = 0;
   }
 
-  // The card beside Mars when no region is open.
-  function showMarsIntro() {
-    if (!spaceCard || !mars) return;
+  // The card beside the world when no region is open.
+  function showWorldIntro() {
+    const w = body;
+    if (!spaceCard || !w) return;
     const pick = el(
       'select',
-      { class: 'atlas-space__find', 'aria-label': 'Jump to a region of Mars' },
+      { class: 'atlas-space__find', 'aria-label': `Jump to a place on ${w.data.place}` },
       el('option', { value: '' }, 'Jump to a region'),
-      ...[...mars.regions].sort((a, b) => a.name.localeCompare(b.name)).map((r) => el('option', { value: r.slug }, r.name)),
+      ...[...w.data.regions].sort((a, b) => a.name.localeCompare(b.name)).map((r) => el('option', { value: r.slug }, r.name)),
     ) as HTMLSelectElement;
     pick.addEventListener('change', () => {
-      const i = regionBySlug.get(pick.value);
+      const i = w.bySlug.get(pick.value);
       if (i !== undefined) openRegion(i);
     });
     const home = el('button', { class: 'atlas-space__home', type: 'button' }, 'Back to Earth');
-    home.addEventListener('click', () => leaveMars('earth'));
+    home.addEventListener('click', () => leave('earth'));
     spaceCard.innerHTML = '';
     spaceCard.append(
-      el('p', { class: 'atlas-space__eyebrow' }, 'Mars'),
-      el('h2', { class: 'atlas-space__title' }, 'What would Mars play?'),
-      el('p', { class: 'atlas-space__text' }, `Nobody lives here yet, so we guessed. Tap any of its ${mars.regions.length} regions to see the three Mars games it would play most.`),
+      el('p', { class: 'atlas-space__eyebrow' }, w.data.name),
+      el('h2', { class: 'atlas-space__title' }, `What would ${w.data.place} play?`),
+      el('p', { class: 'atlas-space__text' }, w.data.intro.replace('{n}', String(w.data.regions.length))),
       el('p', { class: 'atlas-space__cta' }, pick),
       el('p', { class: 'atlas-space__foot' }, 'Zoom out to lift off. ', home),
     );
@@ -984,8 +1055,9 @@ function start(root: HTMLElement, data: Payload, mars: MarsPayload | null) {
 
   function openFromUrl() {
     const q = new URLSearchParams(location.search);
-    if (q.get('w') === 'mars' && mars) {
-      flyToMars(q.get('r') || undefined, 'url');
+    const world = q.get('w') || '';
+    if (worlds.has(world)) {
+      flyTo(world, q.get('r') || undefined, 'url');
       return;
     }
     const slug = q.get('c');

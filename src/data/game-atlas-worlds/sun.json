@@ -1,0 +1,335 @@
+{
+  "id": "sun",
+  "name": "The Sun",
+  "place": "the Sun",
+  "updated": "2026-12-09",
+  "regionWord": "regions",
+  "intro": "Nobody lives here, for good reasons. We guessed anyway. Tap any of its {n} regions to see the three games it would play most.",
+  "note": "Nobody lives here, for good reasons, so the ranking is our guess. The place and the games are real.",
+  "blurb": "Sunspot belts, polar crowns, and an atmosphere hotter than the surface.",
+  "shelf": "Every game on the Sun lists is real. A few are set at a star. Others move a sun around the table or carry its name. In the rest it is on the map or in the story.",
+  "regions": [
+    {
+      "slug": "the-corona",
+      "name": "The Corona",
+      "focus": [
+        0,
+        6
+      ],
+      "zoom": 0.9,
+      "halo": [
+        1.0,
+        1.45
+      ],
+      "summary": "The Sun's outer atmosphere. It reaches up to 2 million degrees Celsius while the surface below sits near 5,500, and why is still an open puzzle. In 2021 Parker Solar Probe became the first spacecraft to fly through it.",
+      "picks": [
+        {
+          "slug": "eclipse-phase",
+          "why": "One sourcebook puts whale-like bodies called suryas in the corona. The locals say the whales are friendly."
+        },
+        {
+          "slug": "sol-last-days-of-a-star",
+          "why": "A game about diving ships into a star. Parker Solar Probe did it for real in 2021, and they keep score."
+        },
+        {
+          "slug": "solar-storm",
+          "why": "In this game, getting pulled toward the sun is the bad ending. The corona tries not to take it personally."
+        }
+      ]
+    },
+    {
+      "slug": "north-polar-region",
+      "name": "North Polar Region",
+      "focus": [
+        0,
+        55.0
+      ],
+      "zoom": 1.5,
+      "band": [
+        70,
+        90
+      ],
+      "summary": "The poles are where coronal holes are most common: dark patches where the magnetic field opens into space and the solar wind streams out at about 750 km a second. The poles also turn slowest, once in about 36 days.",
+      "picks": [
+        {
+          "slug": "terraforming-mars",
+          "why": "They supply the wind for the card called Solar Wind Power, and would like royalties."
+        },
+        {
+          "slug": "beyond-the-sun",
+          "why": "The wind leaves here at 750 km a second and never comes back. A game about heading for other stars makes sense to them."
+        },
+        {
+          "slug": "ra",
+          "why": "The slowest turn on the Sun, about 36 days. They take their time over every auction."
+        }
+      ]
+    },
+    {
+      "slug": "northern-polar-crown",
+      "name": "Northern Polar Crown",
+      "focus": [
+        0,
+        43.1
+      ],
+      "zoom": 1.3,
+      "band": [
+        45,
+        70
+      ],
+      "summary": "A crown of prominences, ribbons of cooler gas held up by magnetism, circles the pole between about 60 and 70 degrees. The quiet ones can hang there for weeks or months.",
+      "picks": [
+        {
+          "slug": "tarocchini",
+          "why": "In the tarot games of Bologna, the Sun is one of the four highest trumps. The crown approves of the ranking."
+        },
+        {
+          "slug": "photosynthesis",
+          "why": "Their ribbons of gas hang in place for months. They have the patience for a game about growing trees."
+        },
+        {
+          "slug": "ra",
+          "why": "A crown on the Sun plays the game named for the sun god. Nobody was surprised."
+        }
+      ]
+    },
+    {
+      "slug": "northern-sunspot-belt",
+      "name": "Northern Sunspot Belt",
+      "focus": [
+        0,
+        19.5
+      ],
+      "zoom": 1.2,
+      "band": [
+        7,
+        45
+      ],
+      "summary": "Sunspots gather in two belts, one each side of the equator. Each 11 year cycle starts with spots near 30 to 45 degrees and ends with them near 7. Charted over time the pattern looks like butterfly wings, a diagram Walter Maunder published in 1904 from work with his wife Annie.",
+      "picks": [
+        {
+          "slug": "photosynthesis",
+          "why": "Sunspots are the cool, dark patches. They are the only part of the Sun that understands a game about shade."
+        },
+        {
+          "slug": "triplanetary",
+          "why": "Their belt drifts toward the equator for 11 years at a time. A game about plotting a slow, steady course is their diary."
+        },
+        {
+          "slug": "hanafuda",
+          "why": "January's top card in this deck shows a crane and the Sun. They checked the picture for spots."
+        }
+      ]
+    },
+    {
+      "slug": "the-equator",
+      "name": "The Equator",
+      "focus": [
+        0,
+        0.0
+      ],
+      "zoom": 1.3,
+      "band": [
+        -7,
+        7
+      ],
+      "summary": "The Sun does not turn as one piece. The equator spins once in about 25 days and the poles in about 36. By the end of each cycle the sunspot belts have drifted down to its edges.",
+      "picks": [
+        {
+          "slug": "helios",
+          "why": "The fastest lap on the Sun. In a game where every lap of your sun scores, they like their odds."
+        },
+        {
+          "slug": "photosynthesis",
+          "why": "In this game the sun circles the board. They would like it known that they do the turning."
+        },
+        {
+          "slug": "sol-last-days-of-a-star",
+          "why": "They have a star to themselves and 25 days to a turn. A game about escaping it seems ungrateful."
+        }
+      ]
+    },
+    {
+      "slug": "southern-sunspot-belt",
+      "name": "Southern Sunspot Belt",
+      "focus": [
+        0,
+        -19.5
+      ],
+      "zoom": 1.2,
+      "band": [
+        -45,
+        -7
+      ],
+      "summary": "The mirror of the northern belt. Solar Cycle 25 began in December 2019 and peaked in late 2024, busier than forecast. In May 2024 the Sun set off the strongest geomagnetic storm at Earth in two decades.",
+      "picks": [
+        {
+          "slug": "moon-adventure",
+          "why": "In this game a storm from the Sun strands a crew on the Moon. They would like to apologize."
+        },
+        {
+          "slug": "solar-storm",
+          "why": "The cycle peaked in 2024, stronger than forecast. They call this game a documentary."
+        },
+        {
+          "slug": "ra",
+          "why": "The official sunspot count scores 10 for each group and 1 for each spot. They love a game with odd scoring."
+        }
+      ]
+    },
+    {
+      "slug": "southern-polar-crown",
+      "name": "Southern Polar Crown",
+      "focus": [
+        0,
+        -43.1
+      ],
+      "zoom": 1.3,
+      "band": [
+        -70,
+        -45
+      ],
+      "summary": "The southern crown of prominences. The same ribbon of gas is called a prominence when it stands out against space at the Sun's edge and a filament when it crosses the disk. The largest prominence on record, anywhere on the Sun, was more than 800,000 km long.",
+      "picks": [
+        {
+          "slug": "helios",
+          "why": "Helios is the Greek name for the Sun. The crown assumes the game was named for the family."
+        },
+        {
+          "slug": "beyond-the-sun",
+          "why": "A ribbon of gas like theirs once ran 800,000 km. That is their idea of reaching out. Other stars are next."
+        },
+        {
+          "slug": "sol-last-days-of-a-star",
+          "why": "They hold up a crown of gas with magnetism. Building bridges down into a star does not impress them."
+        }
+      ]
+    },
+    {
+      "slug": "south-polar-region",
+      "name": "South Polar Region",
+      "focus": [
+        0,
+        -55.0
+      ],
+      "zoom": 1.5,
+      "band": [
+        -90,
+        -70
+      ],
+      "summary": "In 2025 Solar Orbiter took the first pictures of the Sun's poles from outside the plane of the planets, and this pole came first. Ulysses had flown over it in 1994, 2000 and 2007, but it carried no camera.",
+      "picks": [
+        {
+          "slug": "photosynthesis",
+          "why": "Nobody got a proper photo of them until 2025. They are the tree at the back of the board, in everyone's shade."
+        },
+        {
+          "slug": "terraforming-mars",
+          "why": "Every card called Solar Power owes them something. Their first proper portrait came in 2025."
+        },
+        {
+          "slug": "beyond-the-sun",
+          "why": "Ulysses flew past three times without a camera. They are thinking of moving somewhere they are appreciated."
+        }
+      ]
+    }
+  ],
+  "games": {
+    "beyond-the-sun": {
+      "slug": "beyond-the-sun",
+      "name": "Beyond the Sun",
+      "year": 2020,
+      "by": "Dennis K. Chan",
+      "type": "Board game",
+      "about": "Research a shared technology tree and send ships out to colonize other star systems."
+    },
+    "eclipse-phase": {
+      "slug": "eclipse-phase",
+      "name": "Eclipse Phase",
+      "year": 2009,
+      "by": "Rob Boyle",
+      "type": "Roleplaying game",
+      "about": "Roleplaying in a future solar system where minds can be moved from body to body. One sourcebook, Sunward, starts at the Sun, where whale-like bodies called suryas are built to live in the corona."
+    },
+    "hanafuda": {
+      "slug": "hanafuda",
+      "name": "Hanafuda",
+      "by": "Traditional, from Japan",
+      "type": "Card game",
+      "about": "Japanese flower cards in twelve month suits, used for matching games such as Koi-Koi. The top card of January shows a crane and the Sun."
+    },
+    "helios": {
+      "slug": "helios",
+      "name": "Helios",
+      "year": 2014,
+      "by": "Matthias Prinz and Martin Kallenborn",
+      "type": "Board game",
+      "about": "Lay land tiles and build temples, then move your own sun around the edge of your land to make it produce."
+    },
+    "moon-adventure": {
+      "slug": "moon-adventure",
+      "name": "Moon Adventure",
+      "year": 2021,
+      "by": "Jun Sasaki",
+      "type": "Cooperative board game",
+      "about": "A team stranded on the Moon gathers scattered supplies before the oxygen runs out. In the story, a huge magnetic storm from the Sun is what strands them."
+    },
+    "photosynthesis": {
+      "slug": "photosynthesis",
+      "name": "Photosynthesis",
+      "year": 2017,
+      "by": "Hjalmar Hach",
+      "type": "Board game",
+      "about": "Grow trees around a sun that circles the board. Trees in the light earn what they need to grow, and tall trees shade the ones behind."
+    },
+    "ra": {
+      "slug": "ra",
+      "name": "Ra",
+      "year": 1999,
+      "by": "Reiner Knizia",
+      "type": "Board game",
+      "about": "Bid with sun tokens for sets of tiles in ancient Egypt. It is named for the sun god."
+    },
+    "sol-last-days-of-a-star": {
+      "slug": "sol-last-days-of-a-star",
+      "name": "Sol: Last Days of a Star",
+      "year": 2017,
+      "by": "Ryan Spangler and Sean Spangler",
+      "type": "Board game",
+      "about": "Fly ships around a dying star, build stations and bridges down into it, and harvest its energy to escape before it blows."
+    },
+    "solar-storm": {
+      "slug": "solar-storm",
+      "name": "Solar Storm",
+      "year": 2020,
+      "by": "Ayden Lowther",
+      "type": "Cooperative card game",
+      "about": "A solar flare has knocked out your ship and the sun is pulling it in. Repair the rooms and get power back to the core."
+    },
+    "tarocchini": {
+      "slug": "tarocchini",
+      "name": "Tarocchini",
+      "by": "Traditional, from Bologna",
+      "type": "Card game",
+      "about": "A family of trick-taking games played in Bologna with a 62 card tarot pack. The Sun is one of its four highest trumps."
+    },
+    "terraforming-mars": {
+      "slug": "terraforming-mars",
+      "name": "Terraforming Mars",
+      "year": 2016,
+      "by": "Jacob Fryxelius",
+      "type": "Board game",
+      "about": "Run a corporation and play project cards to make Mars fit to live on. Two of its cards are Solar Wind Power and Solar Power.",
+      "href": "/academy/terraforming-mars/",
+      "linkLabel": "Start the Terraforming Mars course"
+    },
+    "triplanetary": {
+      "slug": "triplanetary",
+      "name": "Triplanetary",
+      "year": 1973,
+      "by": "Marc W. Miller and John Harshman",
+      "type": "Board game",
+      "about": "Fly and fight spaceships across a map of the solar system, plotting each move by speed and direction and using gravity to turn. The Sun is printed on the map."
+    }
+  }
+}

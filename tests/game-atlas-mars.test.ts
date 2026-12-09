@@ -1,10 +1,11 @@
-// Tests for the Game Atlas on Mars: the region borders (src/lib/game-atlas-mars-geo.ts)
-// and the data behind them (src/data/game-atlas-mars.json).
+// Tests for the Game Atlas on Mars: the region borders (src/lib/game-atlas-world-geo.ts)
+// and the data behind them (src/data/game-atlas-worlds/mars.json). The checks every
+// world shares are in game-atlas-worlds.test.ts.
 // Run: npm test
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { test } from 'node:test';
-import { ownersFor, regionAt, seedTable, type Seed } from '../src/lib/game-atlas-mars-geo.ts';
+import { ownersFor, regionAt, shapeTable, type Seed } from '../src/lib/game-atlas-world-geo.ts';
 
 interface Region {
   slug: string;
@@ -25,8 +26,8 @@ interface Game {
   href?: string;
 }
 
-const data = JSON.parse(readFileSync(new URL('../src/data/game-atlas-mars.json', import.meta.url), 'utf8')) as { regions: Region[]; games: Record<string, Game> };
-const table = seedTable(data.regions);
+const data = JSON.parse(readFileSync(new URL('../src/data/game-atlas-worlds/mars.json', import.meta.url), 'utf8')) as { regions: Region[]; games: Record<string, Game> };
+const table = shapeTable(data.regions);
 const at = (lon: number, lat: number) => data.regions[regionAt(table, lon, lat)].slug;
 
 test('every region has a name, a summary, a view, and three different picks', () => {

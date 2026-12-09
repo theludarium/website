@@ -15,15 +15,13 @@ No affiliate links, no prices, no per-region pages. Terraforming Mars links to i
 
 ## How it works
 
-- Data: `src/data/game-atlas-mars.json` (regions, picks, games). Types: `src/lib/game-atlas-mars.ts`.
-- Borders: `src/lib/game-atlas-mars-geo.ts`. Mars has no countries, so each region lists seed points `[east longitude, latitude, weight]`, and every dot on the planet belongs to the nearest seed, with the distance divided by the weight. A small weight keeps a region small (Olympus Mons is 0.5). The borders are ours and only rough; they are not the official outlines.
-- Drawing and picking: `src/scripts/game-atlas-mars.ts`, wired into the globe in `src/scripts/game-atlas.ts` (search for `body === 'mars'`). The dots are the same ones the space journey already draws, from `/world/planets.bin`. No new files are fetched.
-- Ways in: the "Explore Mars" button on the Mars stop, tapping Mars at that stop, the "Or visit Mars" link by the country finder, the region list under the globe, and the address `/world/?w=mars` (add `&r=<region-slug>` to open a region).
-- Ways out: zoom out, "Back to Earth", or pick a country.
-- Analytics: the `atlas_mars` event, with `action` (`land`, `region`, `game`), plus `from`, `region` and `game`.
-- Tests: `tests/game-atlas-mars.test.ts`. They check that every pick is a real entry, that each region's view point sits inside it, and that about 30 real places (landers, craters, volcanoes) land in the region whose card mentions them.
+Mars was the first world that could be landed on (2026-12-08). The day after, every other stop on the journey got the same treatment, and the code became shared. How it all works now, and how to add or change a region or a game, is in [WORLDS.md](WORLDS.md). What is specific to Mars:
 
-To add or change a region: edit its seeds in the JSON, add a landmark to the test, run `npm test`. To add a game: add it under `games` with a source here, then pick it somewhere (the tests fail on a game nobody plays).
+- Data: `src/data/game-atlas-worlds/mars.json` (regions, picks, games).
+- Every Mars region is a set of seed points `[east longitude, latitude, weight]`. A small weight keeps a region small (Olympus Mons is 0.5). The borders are ours and only rough; they are not the official outlines.
+- Ways in: the "Explore Mars" button on the Mars stop, tapping Mars at that stop, the "Or leave Earth" picker by the country finder, the list under the globe, and the address `/world/?w=mars` (add `&r=<region-slug>` to open a region).
+- Analytics: the `atlas_world` event with `world: mars` (it was `atlas_mars` for its first day).
+- Tests: `tests/game-atlas-mars.test.ts` checks that about 30 real places (landers, craters, volcanoes) land in the region whose card mentions them. The checks every world shares are in `tests/game-atlas-worlds.test.ts`.
 
 ## Regions and their sources
 

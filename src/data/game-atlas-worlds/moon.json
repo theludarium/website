@@ -1,0 +1,1488 @@
+{
+  "id": "moon",
+  "name": "The Moon",
+  "place": "the Moon",
+  "updated": "2026-12-09",
+  "regionWord": "seas, craters and landing sites",
+  "intro": "Twelve people have walked here and nobody stayed. We guessed anyway. Tap any of its {n} seas, craters and landing sites to see the three games it would play most.",
+  "note": "Nobody lives here, so the ranking is our guess. The place and the games are real.",
+  "blurb": "Seas with Latin names, and the spots where people and robots have landed.",
+  "shelf": "Every game on the Moon lists is real. Some are set on the Moon, some race to reach it, and a few only carry its name.",
+  "regions": [
+    {
+      "slug": "oceanus-procellarum",
+      "name": "Oceanus Procellarum",
+      "focus": [
+        -56.68,
+        20.67
+      ],
+      "zoom": 1.2,
+      "seeds": [
+        [
+          -56.68,
+          20.67,
+          1.0
+        ],
+        [
+          -64.15,
+          7.18,
+          1.0
+        ],
+        [
+          -51.92,
+          43.06,
+          1.0
+        ],
+        [
+          -47.49,
+          23.73,
+          1.0
+        ],
+        [
+          -43.34,
+          -2.47,
+          0.85
+        ]
+      ],
+      "summary": "The Ocean of Storms, the only lunar plain called an ocean and the largest, about a tenth of the Moon's surface. Luna 9 made the first soft landing on the Moon here in 1966. China's Chang'e 5 brought samples home from its north in 2020.",
+      "picks": [
+        {
+          "slug": "leaving-earth",
+          "why": "In this game the Moon might turn out to be dust too deep to land on. Luna 9 settled that question here in 1966."
+        },
+        {
+          "slug": "solarquest",
+          "why": "A tenth of the Moon in one plain. In a property game they simply own the board."
+        },
+        {
+          "slug": "moon-2023",
+          "why": "The biggest stretch of flat ground on the Moon. A game about building a lunar base starts here."
+        }
+      ]
+    },
+    {
+      "slug": "mare-imbrium",
+      "name": "Mare Imbrium",
+      "focus": [
+        -14.91,
+        34.72
+      ],
+      "zoom": 1.3,
+      "seeds": [
+        [
+          -14.91,
+          34.72,
+          1.0
+        ],
+        [
+          -35.0,
+          38.24,
+          0.9
+        ],
+        [
+          -19.51,
+          44.12,
+          0.9
+        ],
+        [
+          -31.67,
+          45.01,
+          0.9
+        ],
+        [
+          -1.85,
+          32.36,
+          0.9
+        ],
+        [
+          3.63,
+          26.13,
+          0.8
+        ]
+      ],
+      "summary": "The Sea of Showers, about 1,145 km across. Luna 2 hit its eastern side in 1959, the first human-made object to touch another world. Lunokhod 1, the first rover on another world, drove here in 1970. Apollo 15 landed at its edge in 1971 with the first lunar car.",
+      "picks": [
+        {
+          "slug": "lunar-rails",
+          "why": "The publisher's blurb for this one names Sinus Iridum, the Bay of Rainbows on their northwest shore. They consider it their board."
+        },
+        {
+          "slug": "skymines",
+          "why": "First rover, first car, and the first spacecraft ever to reach the Moon. A game about staking claims is old news here."
+        },
+        {
+          "slug": "tarocchini",
+          "why": "They are the right eye of the Man in the Moon. Naturally they play the game where the Moon is a card."
+        }
+      ]
+    },
+    {
+      "slug": "mare-serenitatis",
+      "name": "Mare Serenitatis",
+      "focus": [
+        18.36,
+        27.29
+      ],
+      "zoom": 1.4,
+      "seeds": [
+        [
+          18.36,
+          27.29,
+          1.0
+        ],
+        [
+          30.6,
+          22.5,
+          0.8
+        ]
+      ],
+      "summary": "The Sea of Serenity. Apollo 17 landed in a valley on its southeastern edge in December 1972, the last time anyone walked on the Moon. A month later the Soviet rover Lunokhod 2 arrived on the eastern shore and drove 39 km, a record that stood for 41 years.",
+      "picks": [
+        {
+          "slug": "liftoff",
+          "why": "The last people to walk on the Moon left from here in 1972. A game about getting astronauts there and home again is local history."
+        },
+        {
+          "slug": "solarquest",
+          "why": "A rover parked on their shore was sold at auction in 1993, to a man who made computer games. Property in space is no joke here."
+        },
+        {
+          "slug": "hearts",
+          "why": "The Sea of Serenity shoots the moon calmly, and only when the cards are right."
+        }
+      ]
+    },
+    {
+      "slug": "mare-tranquillitatis",
+      "name": "Mare Tranquillitatis",
+      "focus": [
+        30.83,
+        8.35
+      ],
+      "zoom": 1.4,
+      "seeds": [
+        [
+          30.83,
+          8.35,
+          1.0
+        ],
+        [
+          23.47,
+          0.67,
+          0.9
+        ]
+      ],
+      "summary": "The Sea of Tranquility. Apollo 11 landed in its southwest corner on July 20, 1969, the first time people set foot on the Moon. Three small craters just north of the spot are named Aldrin, Collins and Armstrong.",
+      "picks": [
+        {
+          "slug": "tranquility-base",
+          "why": "The game is named for the Apollo 11 landing site. The landing site would like a royalty."
+        },
+        {
+          "slug": "apollo-game",
+          "why": "One player is Mission Control and the rest are astronauts. They have heard this one before."
+        },
+        {
+          "slug": "1969",
+          "why": "A game named for their year. The Moon mission is worth more points in it than any other, and they agree."
+        }
+      ]
+    },
+    {
+      "slug": "sinus-medii",
+      "name": "Sinus Medii",
+      "focus": [
+        1.03,
+        1.63
+      ],
+      "zoom": 1.5,
+      "seeds": [
+        [
+          1.03,
+          1.63,
+          0.85
+        ]
+      ],
+      "summary": "The Bay of the Center sits where the Moon's equator crosses its prime meridian, the middle of the face we see. Stand here and Earth stays almost straight overhead. It was the backup landing site for Apollo 11, and Surveyor 6 landed here in 1967.",
+      "picks": [
+        {
+          "slug": "triplanetary",
+          "why": "Zero latitude, zero longitude. In a game where every move is plotted on a map, they are the place you count from."
+        },
+        {
+          "slug": "tranquility-base",
+          "why": "The backup site for Apollo 11. Two days' delay and this game would have a different name."
+        },
+        {
+          "slug": "moon-base",
+          "why": "The middle of the board, as far as the Moon is concerned. They always take the center spot."
+        }
+      ]
+    },
+    {
+      "slug": "mare-crisium",
+      "name": "Mare Crisium",
+      "focus": [
+        59.1,
+        16.18
+      ],
+      "zoom": 1.4,
+      "seeds": [
+        [
+          59.1,
+          16.18,
+          1.0
+        ]
+      ],
+      "summary": "The Sea of Crises, a dark oval near the edge of the Moon's face that you can just pick out without a telescope. Luna 24 left here in 1976 with the last Soviet Moon samples. In March 2025 the private lander Blue Ghost touched down and worked for two weeks.",
+      "picks": [
+        {
+          "slug": "moon-colony-bloodbath",
+          "why": "The Sea of Crises. A game where disasters pile up on a Moon colony reads like the local news."
+        },
+        {
+          "slug": "moon-adventure",
+          "why": "Named for crises. A cooperative game about running out of oxygen is how they relax."
+        },
+        {
+          "slug": "tranquility-base",
+          "why": "A Soviet probe crashed here while the Apollo 11 crew were still on the Moon. This game's Soviet expansion brings back memories."
+        }
+      ]
+    },
+    {
+      "slug": "mare-fecunditatis",
+      "name": "Mare Fecunditatis",
+      "focus": [
+        53.67,
+        -7.83
+      ],
+      "zoom": 1.4,
+      "seeds": [
+        [
+          53.67,
+          -7.83,
+          1.0
+        ],
+        [
+          56.36,
+          -0.51,
+          0.8
+        ]
+      ],
+      "summary": "The Sea of Fertility. In 1970 Luna 16 landed here in the lunar night and flew home with 101 grams of soil, the first time a robot brought back a piece of the Moon. In its northwest are the twin craters Messier and Messier A, with two straight rays more than 100 km long.",
+      "picks": [
+        {
+          "slug": "luna-capital",
+          "why": "The Sea of Fertility expects any Moon settlement to grow. This is the game about building one."
+        },
+        {
+          "slug": "lunar-rails",
+          "why": "A robot hauled 101 grams of freight home from here in 1970. A game about hauling loads for money sees a business."
+        },
+        {
+          "slug": "moon-2023",
+          "why": "Fertile ground for a lunar base. They pass the cards around and keep the best one."
+        }
+      ]
+    },
+    {
+      "slug": "mare-nectaris",
+      "name": "Mare Nectaris",
+      "focus": [
+        34.6,
+        -15.19
+      ],
+      "zoom": 1.4,
+      "seeds": [
+        [
+          34.6,
+          -15.19,
+          1.0
+        ],
+        [
+          25.25,
+          -13.32,
+          0.8
+        ],
+        [
+          26.28,
+          -11.45,
+          0.8
+        ]
+      ],
+      "summary": "The Sea of Nectar sits in the middle of a much larger impact basin. Japan's SLIM lander, nicknamed Moon Sniper, came down on the basin's west side in January 2024. It landed within 100 meters of its target and came to rest on its nose.",
+      "picks": [
+        {
+          "slug": "lunar-rails",
+          "why": "The publisher's blurb names their sea and spells it Mare Nectarus. They have let it go."
+        },
+        {
+          "slug": "moon-base",
+          "why": "A lander here hit its target and tipped onto its nose. Stacking rings on craters without a wobble is a local sore point."
+        },
+        {
+          "slug": "luna-2010",
+          "why": "The Sea of Nectar likes the sound of a Moon Priestess. The game is set on islands, not the Moon, and they do not mind."
+        }
+      ]
+    },
+    {
+      "slug": "descartes-highlands",
+      "name": "Descartes Highlands",
+      "focus": [
+        15.5,
+        -8.97
+      ],
+      "zoom": 1.5,
+      "seeds": [
+        [
+          15.67,
+          -11.74,
+          0.9
+        ],
+        [
+          15.5,
+          -8.97,
+          0.9
+        ]
+      ],
+      "summary": "The hills where Apollo 16 landed in April 1972. Geologists expected volcanic rock, and the samples showed the hills were built by impacts instead. Charles Duke left a photograph of his family on the ground here.",
+      "picks": [
+        {
+          "slug": "leaving-earth",
+          "why": "The experts expected volcanoes and found something else. In this game, too, the Moon is a face-down card until somebody goes to look."
+        },
+        {
+          "slug": "apollo-game",
+          "why": "Young and Duke spent 71 hours here. A dice game against the clock is their idea of a short visit."
+        },
+        {
+          "slug": "hearts",
+          "why": "A family photograph has sat here since 1972. They are sentimental, and Hearts is the family game."
+        }
+      ]
+    },
+    {
+      "slug": "fra-mauro",
+      "name": "Fra Mauro",
+      "focus": [
+        -17.47,
+        -3.65
+      ],
+      "zoom": 1.6,
+      "seeds": [
+        [
+          -16.97,
+          -6.06,
+          1.0
+        ],
+        [
+          -17.47,
+          -3.65,
+          1.0
+        ]
+      ],
+      "summary": "The hills where Apollo 14 landed in February 1971. Apollo 13 was meant to land here and never made it. Alan Shepard hit two golf balls here with a makeshift club. The name honors a 15th century Italian monk and mapmaker.",
+      "picks": [
+        {
+          "slug": "apollo-game",
+          "why": "Apollo 13 was due here and had to turn for home. They play the Mission Control game and still get nervous."
+        },
+        {
+          "slug": "liftoff",
+          "why": "Budgets that go up and down, missions that slip. They waited an extra flight for their landing and know the feeling."
+        },
+        {
+          "slug": "triplanetary",
+          "why": "Named for a mapmaker. A game played on a map of the solar system would have pleased him."
+        }
+      ]
+    },
+    {
+      "slug": "mare-cognitum",
+      "name": "Mare Cognitum",
+      "focus": [
+        -22.31,
+        -10.53
+      ],
+      "zoom": 1.6,
+      "seeds": [
+        [
+          -22.31,
+          -10.53,
+          1.0
+        ],
+        [
+          -23.42,
+          -3.01,
+          0.95
+        ]
+      ],
+      "summary": "It had no name until 1964, when the Ranger 7 probe hit it while sending back the first American close-up pictures of the Moon. It became the Sea that has Become Known. Apollo 12 later landed near its northern shore, within walking distance of the old Surveyor 3 probe.",
+      "picks": [
+        {
+          "slug": "leaving-earth",
+          "why": "It had no name until a probe arrived and made it the Known Sea. This game's Moon works the same way."
+        },
+        {
+          "slug": "1969",
+          "why": "Ranger 7 sent 4,308 photographs in 17 minutes and then crashed. In a game where dice decide your missions, that counts as a success."
+        },
+        {
+          "slug": "skymines",
+          "why": "The Apollo 12 crew walked over to an old probe and took parts of it home. A game about mining the Moon respects the first salvage job."
+        }
+      ]
+    },
+    {
+      "slug": "mare-nubium",
+      "name": "Mare Nubium",
+      "focus": [
+        -17.29,
+        -20.59
+      ],
+      "zoom": 1.4,
+      "seeds": [
+        [
+          -17.29,
+          -20.59,
+          0.95
+        ],
+        [
+          -7.7,
+          -21.67,
+          0.9
+        ]
+      ],
+      "summary": "The Sea of Clouds holds the Straight Wall, a fault about 114 km long. Through a telescope it looks like a steep cliff, but the slope is only about 10 degrees. British astronomers nicknamed it the Railway.",
+      "picks": [
+        {
+          "slug": "lunar-rails",
+          "why": "British astronomers call their cliff the Railway. A game about building railways on the Moon is theirs by right."
+        },
+        {
+          "slug": "hanafuda",
+          "why": "One of the August cards shows a full moon over a field of grass. The Sea of Clouds finds it restful."
+        },
+        {
+          "slug": "space-1889",
+          "why": "Their famous cliff is really a gentle slope. A game where the Moon keeps its secrets under the surface suits them."
+        }
+      ]
+    },
+    {
+      "slug": "mare-humorum",
+      "name": "Mare Humorum",
+      "focus": [
+        -38.57,
+        -24.48
+      ],
+      "zoom": 1.4,
+      "seeds": [
+        [
+          -38.57,
+          -24.48,
+          1.0
+        ],
+        [
+          -39.96,
+          -17.55,
+          0.9
+        ]
+      ],
+      "summary": "The Sea of Moisture, a round sea about 420 km across. Gassendi, the big crater on its north edge, was a finalist for the last Apollo landing and lost out to a valley by the Sea of Serenity.",
+      "picks": [
+        {
+          "slug": "liftoff",
+          "why": "A finalist for the last Apollo landing, and not chosen. They run their own space program now."
+        },
+        {
+          "slug": "jovian-chronicles",
+          "why": "The Sea of Moisture, on a world with almost no water. In this setting people on the Moon live under the soil, which seems wise."
+        },
+        {
+          "slug": "moon-colony-bloodbath",
+          "why": "No crew ever came. Having read the title of this one, they are fine with that."
+        }
+      ]
+    },
+    {
+      "slug": "mare-frigoris",
+      "name": "Mare Frigoris",
+      "focus": [
+        -0.01,
+        57.59
+      ],
+      "zoom": 1.3,
+      "seeds": [
+        [
+          -0.01,
+          57.59,
+          0.9
+        ],
+        [
+          -30,
+          58,
+          0.9
+        ],
+        [
+          28,
+          56,
+          0.9
+        ],
+        [
+          -9.38,
+          51.62,
+          0.7
+        ]
+      ],
+      "summary": "The Sea of Cold, a long thin sea across the far north of the near side. On its southern side is Plato, a crater 101 km wide and flooded with dark lava. Plato is round, but from Earth it looks oval because we see it at a slant.",
+      "picks": [
+        {
+          "slug": "moon-adventure",
+          "why": "The Sea of Cold. A game about gathering supplies before the oxygen runs out is a fairly normal week."
+        },
+        {
+          "slug": "luna-2010",
+          "why": "Their big crater is named for Plato. A game about rival orders and a temple is about their speed."
+        },
+        {
+          "slug": "space-1889",
+          "why": "Cold, far north and airless. This game calls the Moon a dead world, and they do not argue."
+        }
+      ]
+    },
+    {
+      "slug": "copernicus",
+      "name": "Copernicus",
+      "focus": [
+        -20.08,
+        9.62
+      ],
+      "zoom": 1.5,
+      "seeds": [
+        [
+          -20.08,
+          9.62,
+          0.9
+        ]
+      ],
+      "summary": "A crater 96 km wide with rays that spread as far as 800 km, easy to find with binoculars. Riccioli named it in 1651 although he opposed the idea that the Earth goes around the Sun. He said he had thrown the Sun-centered astronomers into the Ocean of Storms.",
+      "picks": [
+        {
+          "slug": "triplanetary",
+          "why": "Named for the man who put the Sun in the middle. This game is played on a map of the solar system with the Sun where he said it was."
+        },
+        {
+          "slug": "tarocchini",
+          "why": "In this old card game the Sun outranks the Moon. Copernicus would have agreed."
+        },
+        {
+          "slug": "moon-base",
+          "why": "One mapmaker called it the Monarch of the Moon. In a game about stacking rings on craters, they expect the top ring."
+        }
+      ]
+    },
+    {
+      "slug": "tycho",
+      "name": "Tycho",
+      "focus": [
+        -11.22,
+        -43.3
+      ],
+      "zoom": 1.4,
+      "seeds": [
+        [
+          -11.22,
+          -43.3,
+          1.0
+        ],
+        [
+          -11.51,
+          -40.98,
+          1.0
+        ]
+      ],
+      "summary": "A young crater, about 108 million years old, whose bright rays reach as far as 1,500 km across the Moon. One early astronomer called it the navel of the Moon. Surveyor 7 landed just north of its rim in 1968.",
+      "picks": [
+        {
+          "slug": "onward-to-venus",
+          "why": "Rays 1,500 km long. They approve of a game where one power reaches all the way to Venus."
+        },
+        {
+          "slug": "moon-base",
+          "why": "The navel of the Moon would like a ring stacked on it, please."
+        },
+        {
+          "slug": "hearts",
+          "why": "At 108 million years old, a youngster among the big craters. Still tries to shoot the moon every hand."
+        }
+      ]
+    },
+    {
+      "slug": "clavius",
+      "name": "Clavius",
+      "focus": [
+        -14.73,
+        -58.62
+      ],
+      "zoom": 1.4,
+      "seeds": [
+        [
+          -14.73,
+          -58.62,
+          1.0
+        ]
+      ],
+      "summary": "One of the largest craters you can see from Earth, 231 km wide, with a curving chain of smaller craters across its floor. In 2020 NASA announced it had found water molecules in the sunlit soil here. In the film 2001: A Space Odyssey, the American Moon base is at Clavius.",
+      "picks": [
+        {
+          "slug": "2001-a-space-odyssey",
+          "why": "In the film, the Moon base is at Clavius. They bought the board game on principle."
+        },
+        {
+          "slug": "moon-2023",
+          "why": "A base at Clavius has been on film since 1968. A game about building a lunar base is just catching up."
+        },
+        {
+          "slug": "skymines",
+          "why": "NASA found water in their soil, about a hundredth of what the Sahara holds. Mining companies are welcome to try."
+        }
+      ]
+    },
+    {
+      "slug": "south-pole",
+      "name": "The South Pole",
+      "focus": [
+        0,
+        -86
+      ],
+      "zoom": 1.4,
+      "seeds": [
+        [
+          0,
+          -89,
+          1.0
+        ],
+        [
+          1.44,
+          -80.13,
+          1.0
+        ],
+        [
+          32.32,
+          -69.37,
+          0.9
+        ],
+        [
+          -48.7,
+          -84.68,
+          1.0
+        ]
+      ],
+      "summary": "The pole sits on the rim of Shackleton, a crater whose inside never sees the Sun. India's Chandrayaan-3 made the first soft landing near the south pole in 2023, about 600 km away, and the private lander Odysseus followed in 2024. NASA plans to land astronauts in this region.",
+      "picks": [
+        {
+          "slug": "lunar-rails",
+          "why": "The publisher's blurb promises ice mines at Scott, a crater near this pole. They have the shadows. They are waiting on the track."
+        },
+        {
+          "slug": "moon-adventure",
+          "why": "Permanent shadow, and a lander that came to rest at a tilt. A game about staying alive on the Moon reads like a manual here."
+        },
+        {
+          "slug": "luna-capital",
+          "why": "Everybody wants to build here. A game about building the best Moon settlement is the neighborhood newsletter."
+        }
+      ]
+    },
+    {
+      "slug": "north-pole",
+      "name": "The North Pole",
+      "focus": [
+        0,
+        86
+      ],
+      "zoom": 1.4,
+      "seeds": [
+        [
+          0,
+          89,
+          1.0
+        ],
+        [
+          -93.32,
+          86.17,
+          0.9
+        ]
+      ],
+      "summary": "The quiet pole. Several of its craters are named for polar explorers, among them Peary, Byrd and Nansen. In 2009 a NASA instrument measured minus 249 Celsius in Hermite crater, the coldest temperature measured anywhere in the solar system at the time.",
+      "picks": [
+        {
+          "slug": "space-1889",
+          "why": "No colonies and no bases, which is how this game describes the whole Moon. Up here it is simply accurate."
+        },
+        {
+          "slug": "moon-adventure",
+          "why": "Minus 249 degrees. The oxygen is the least of your problems."
+        },
+        {
+          "slug": "solarquest",
+          "why": "At the pole every direction is south. In a property game they point out that all the neighbors are downhill."
+        }
+      ]
+    },
+    {
+      "slug": "mare-orientale",
+      "name": "Mare Orientale",
+      "focus": [
+        -94.67,
+        -19.87
+      ],
+      "zoom": 1.3,
+      "seeds": [
+        [
+          -94.67,
+          -19.87,
+          1.0
+        ]
+      ],
+      "summary": "The Eastern Sea is on the Moon's western edge. It was named in 1906, when that edge was called east. In 1961 astronomers swapped east and west on the Moon and the name stayed. From orbit it looks like a bullseye of mountain rings about 930 km across.",
+      "picks": [
+        {
+          "slug": "moon-base",
+          "why": "A bullseye of rings 930 km across. A game about stacking rings on craters looks like showing off to them."
+        },
+        {
+          "slug": "triplanetary",
+          "why": "East became west in 1961 and nobody fixed their name. They double check the map before every move."
+        },
+        {
+          "slug": "luna-2010",
+          "why": "The Eastern Sea in the west likes a game named Luna that is not set on the Moon. Names are only names."
+        }
+      ]
+    },
+    {
+      "slug": "south-pole-aitken-basin",
+      "name": "South Pole-Aitken Basin",
+      "focus": [
+        -169,
+        -53
+      ],
+      "zoom": 1.2,
+      "seeds": [
+        [
+          -169,
+          -53,
+          1.0
+        ],
+        [
+          177.6,
+          -45.45,
+          1.0
+        ],
+        [
+          -140,
+          -65,
+          0.9
+        ]
+      ],
+      "summary": "The largest, oldest and deepest basin known on the Moon, about 2,500 km across, on the far side. China's Chang'e 4 made the first soft landing on the far side here in January 2019. Cotton seeds it carried sprouted inside the lander, the first plants to sprout on the Moon.",
+      "picks": [
+        {
+          "slug": "luna-capital",
+          "why": "Cotton sprouted here in 2019. Any game about building a Moon settlement should note who planted first."
+        },
+        {
+          "slug": "skymines",
+          "why": "The deepest hole on the Moon was dug long before the mining companies arrived. They are open to partners."
+        },
+        {
+          "slug": "jovian-chronicles",
+          "why": "In this setting people on the Moon live in complexes buried under the soil. The lowest ground on the Moon is a head start."
+        }
+      ]
+    },
+    {
+      "slug": "apollo-basin",
+      "name": "Apollo",
+      "focus": [
+        -151.48,
+        -35.69
+      ],
+      "zoom": 1.4,
+      "seeds": [
+        [
+          -151.48,
+          -35.69,
+          0.9
+        ],
+        [
+          -153.98,
+          -41.63,
+          0.9
+        ]
+      ],
+      "summary": "A far side basin named in 1970 for the Apollo missions. Craters in and beside it carry the names of the Apollo 8 crew and of the seven astronauts lost with the shuttle Columbia. In June 2024 China's Chang'e 6 landed here and took the first samples ever returned from the far side.",
+      "picks": [
+        {
+          "slug": "apollo-game",
+          "why": "A basin named Apollo, and a game named Apollo. Nobody had to think very hard."
+        },
+        {
+          "slug": "liftoff",
+          "why": "Named for the program that landed people on the Moon and brought them home. That is exactly how you win this one."
+        },
+        {
+          "slug": "1969",
+          "why": "Many of their craters are named for astronauts. A game about running a space program is played with respect here."
+        }
+      ]
+    },
+    {
+      "slug": "mare-ingenii",
+      "name": "Mare Ingenii",
+      "focus": [
+        164.83,
+        -33.25
+      ],
+      "zoom": 1.5,
+      "seeds": [
+        [
+          164.83,
+          -33.25,
+          0.85
+        ]
+      ],
+      "summary": "The Sea of Cleverness, one of the few seas on the far side. The first far side photographs, in 1959, labeled this area the Sea of Desire. Better pictures showed a smaller sea, and it got a new name. It has bright swirls that seem tied to magnetic fields.",
+      "picks": [
+        {
+          "slug": "lunar-rails",
+          "why": "The publisher's blurb puts a far side metropolis in Mare Ingenii. They have started on the station."
+        },
+        {
+          "slug": "luna-capital",
+          "why": "The Sea of Cleverness expects to win any game about planning a Moon settlement."
+        },
+        {
+          "slug": "mutant-chronicles",
+          "why": "This game builds one huge city on the Moon. The Sea of Cleverness has views about where it should have gone."
+        }
+      ]
+    },
+    {
+      "slug": "mare-moscoviense",
+      "name": "Mare Moscoviense",
+      "focus": [
+        148.12,
+        27.28
+      ],
+      "zoom": 1.4,
+      "seeds": [
+        [
+          148.12,
+          27.28,
+          1.0
+        ]
+      ],
+      "summary": "The Sea of Muscovy was found in 1959 in the first pictures of the far side, sent by the Soviet probe Luna 3. Lunar seas are supposed to have Latin names for weather and other abstract ideas. This one was accepted only after an astronomer argued that Moscow is a state of mind.",
+      "picks": [
+        {
+          "slug": "tranquility-base",
+          "why": "This game packs in a Soviet Moon expansion. The Sea of Muscovy plays that side."
+        },
+        {
+          "slug": "1969",
+          "why": "Found by the first probe to photograph the far side. In a game of rival space programs they keep count of firsts."
+        },
+        {
+          "slug": "hearts",
+          "why": "Moscow is a state of mind, and so is shooting the moon."
+        }
+      ]
+    },
+    {
+      "slug": "tsiolkovskiy",
+      "name": "Tsiolkovskiy",
+      "focus": [
+        128.97,
+        -20.38
+      ],
+      "zoom": 1.4,
+      "seeds": [
+        [
+          128.97,
+          -20.38,
+          1.0
+        ]
+      ],
+      "summary": "A far side crater with a floor of dark lava and a central peak more than 3,200 meters high, found in the Luna 3 photographs of 1959. Apollo 17 geologist Harrison Schmitt pushed to land here. NASA said no: too risky.",
+      "picks": [
+        {
+          "slug": "liftoff",
+          "why": "An astronaut asked to land here and was turned down as too risky. In this game they would have funded it."
+        },
+        {
+          "slug": "leaving-earth",
+          "why": "NASA called a landing here too risky. This is the game for doing the math and going anyway."
+        },
+        {
+          "slug": "spacecorp",
+          "why": "One of the far side's most prominent landmarks expects to be the first site explored."
+        }
+      ]
+    },
+    {
+      "slug": "korolev",
+      "name": "Korolev",
+      "focus": [
+        -157.41,
+        -4.19
+      ],
+      "zoom": 1.4,
+      "seeds": [
+        [
+          -157.41,
+          -4.19,
+          1.0
+        ]
+      ],
+      "summary": "A far side basin 423 km wide, named for Sergei Korolev, the Soviet rocket engineer. Until 1970 it was only Basin XV. It is a ring inside a ring, and Apollo 8 used a small crater inside it as a reference point for mapping the far side.",
+      "picks": [
+        {
+          "slug": "liftoff",
+          "why": "Named for a rocket engineer. They play the space program game and research nothing but rockets."
+        },
+        {
+          "slug": "1969",
+          "why": "In a game about hiring scientists for a space program, they want their namesake on staff."
+        },
+        {
+          "slug": "moon-base",
+          "why": "A ring inside a ring. They were stacking rings on craters before it was a game."
+        }
+      ]
+    },
+    {
+      "slug": "hertzsprung",
+      "name": "Hertzsprung",
+      "focus": [
+        -128.66,
+        1.37
+      ],
+      "zoom": 1.4,
+      "seeds": [
+        [
+          -128.66,
+          1.37,
+          1.0
+        ]
+      ],
+      "summary": "A far side basin 536 km across, bigger than several of the near side's seas, named for the Danish astronomer Ejnar Hertzsprung. The Moon's equator runs through it, and it has a patch of extra-strong gravity at its center.",
+      "picks": [
+        {
+          "slug": "triplanetary",
+          "why": "A patch of extra gravity in the middle. In a game where you steer by gravity, they are a hazard and proud of it."
+        },
+        {
+          "slug": "solarquest",
+          "why": "Bigger than several of the famous seas and on nobody's postcard. In a property game they are the bargain."
+        },
+        {
+          "slug": "spacecorp",
+          "why": "On the far side equator, with no neighbors. A company could build a base here in peace."
+        }
+      ]
+    },
+    {
+      "slug": "mendeleev",
+      "name": "Mendeleev",
+      "focus": [
+        141.17,
+        5.38
+      ],
+      "zoom": 1.4,
+      "seeds": [
+        [
+          141.17,
+          5.38,
+          1.0
+        ]
+      ],
+      "summary": "A far side crater 325 km wide, named for the Russian chemist Dmitri Mendeleev. Small craters on its floor are named for chemists too. A chain of tiny craters inside it points straight at Tsiolkovskiy, far to the southwest.",
+      "picks": [
+        {
+          "slug": "skymines",
+          "why": "Named for a chemist. In a game about mining companies they know exactly what is in the ground."
+        },
+        {
+          "slug": "luna-capital",
+          "why": "A novelist once put a Moon research station in this crater. A game about building a Moon settlement can borrow the plans."
+        },
+        {
+          "slug": "onward-to-venus",
+          "why": "A row of craters here points straight at their neighbor. They like a game with a clear direction in its title."
+        }
+      ]
+    },
+    {
+      "slug": "daedalus",
+      "name": "Daedalus",
+      "focus": [
+        179.4,
+        -5.83
+      ],
+      "zoom": 1.5,
+      "seeds": [
+        [
+          179.4,
+          -5.83,
+          0.9
+        ]
+      ],
+      "summary": "A crater near the middle of the far side, close to the point on the Moon farthest from Earth. The Moon blocks Earth's radio noise here, so it has been proposed as the site of a giant radio telescope. The crater next door is named for his son, Icarus.",
+      "picks": [
+        {
+          "slug": "moon-adventure",
+          "why": "About as far from Earth as the Moon gets. A game about being stranded up here is taken seriously."
+        },
+        {
+          "slug": "hearts",
+          "why": "The Moon blocks Earth's radio noise here. Nobody hears you shoot the moon."
+        },
+        {
+          "slug": "tarocchini",
+          "why": "Daedalus and Icarus are neighbors here. In this card game the Sun outranks the Moon, which the family learned the hard way."
+        }
+      ]
+    },
+    {
+      "slug": "schrodinger",
+      "name": "Schrödinger",
+      "focus": [
+        132.93,
+        -74.73
+      ],
+      "zoom": 1.4,
+      "seeds": [
+        [
+          132.93,
+          -74.73,
+          1.0
+        ]
+      ],
+      "summary": "A basin near the south pole on the far side, with a ring of mountains inside its rim. Two canyons fan out from it, each about 270 km long and deeper than the Grand Canyon. A 2025 study found they were carved in less than 10 minutes by rock thrown out of the impact.",
+      "picks": [
+        {
+          "slug": "leaving-earth",
+          "why": "Named for Schrödinger. In this game the Moon is a face-down card until someone looks, and they find that very funny."
+        },
+        {
+          "slug": "moon-colony-bloodbath",
+          "why": "Two canyons carved in under 10 minutes. They consider a game about sudden disasters on the Moon realistic."
+        },
+        {
+          "slug": "space-1889",
+          "why": "It can only be seen from orbit. A game that hides the Moon's mysteries out of sight has the right idea."
+        }
+      ]
+    },
+    {
+      "slug": "mare-australe",
+      "name": "Mare Australe",
+      "focus": [
+        91.99,
+        -47.77
+      ],
+      "zoom": 1.3,
+      "seeds": [
+        [
+          91.99,
+          -47.77,
+          1.0
+        ]
+      ],
+      "summary": "The Southern Sea, about 1,000 km across, straddling the edge between the near side and the far side. Unlike most lunar seas its surface is uneven, pocked with craters that lava flooded later.",
+      "picks": [
+        {
+          "slug": "moon-base",
+          "why": "A sea made of flooded craters. In a game where the craters decide where the rings go, they have plenty to offer."
+        },
+        {
+          "slug": "lunar-rails",
+          "why": "Half on the near side and half on the far. In this game the track runs off one edge and onto the other, so they are on the main line."
+        },
+        {
+          "slug": "solarquest",
+          "why": "Half of it faces Earth and half does not. In a property game they call that two lots."
+        }
+      ]
+    },
+    {
+      "slug": "mare-smythii",
+      "name": "Mare Smythii",
+      "focus": [
+        87.05,
+        -1.71
+      ],
+      "zoom": 1.4,
+      "seeds": [
+        [
+          87.05,
+          -1.71,
+          1.0
+        ],
+        [
+          86.52,
+          12.7,
+          0.8
+        ]
+      ],
+      "summary": "Smyth's Sea lies on the equator at the eastern edge of the near side. Only two lunar seas are named for people. This one honors the British astronomer William Henry Smyth. Just to its north is Mare Marginis, the Sea of the Edge.",
+      "picks": [
+        {
+          "slug": "solarquest",
+          "why": "One of only two seas named for a person. In a property game they point out their name is already on it."
+        },
+        {
+          "slug": "space-1889",
+          "why": "Named for a 19th century British astronomer. The game of Victorian adventurers in space counts as home ground."
+        },
+        {
+          "slug": "tm-colonies",
+          "why": "On the equator, at the very edge. A trade fleet could not ask for an easier dock."
+        }
+      ]
+    },
+    {
+      "slug": "anders-earthrise",
+      "name": "Anders' Earthrise",
+      "focus": [
+        100.47,
+        -11.73
+      ],
+      "zoom": 1.5,
+      "seeds": [
+        [
+          100.47,
+          -11.73,
+          0.9
+        ]
+      ],
+      "summary": "A crater 40 km wide in the foreground of Earthrise, the photograph William Anders took from Apollo 8 on December 24, 1968. Until 2018 it was only Pasteur T. A smaller crater in the same photograph was named 8 Homeward.",
+      "picks": [
+        {
+          "slug": "apollo-game",
+          "why": "In the foreground of a famous Apollo photograph. They play the Apollo game and ask everyone to hold still."
+        },
+        {
+          "slug": "hanafuda",
+          "why": "Hanafuda has a card of the full Moon over a field of grass. Their photograph is the view back."
+        },
+        {
+          "slug": "liftoff",
+          "why": "A crater next door is named 8 Homeward. In this game, too, getting the crew home is the part that counts."
+        }
+      ]
+    },
+    {
+      "slug": "mare-humboldtianum",
+      "name": "Mare Humboldtianum",
+      "focus": [
+        81.54,
+        56.92
+      ],
+      "zoom": 1.4,
+      "seeds": [
+        [
+          81.54,
+          56.92,
+          0.95
+        ]
+      ],
+      "summary": "A sea on the northeast edge of the Moon's face that runs over onto the far side. It was named for the explorer Alexander von Humboldt because it links the known side to the unknown. The Moon's slow wobble sometimes hides it from Earth altogether.",
+      "picks": [
+        {
+          "slug": "onward-to-venus",
+          "why": "Named for an explorer, at the edge of the known Moon. An expedition to Venus is their idea of a weekend."
+        },
+        {
+          "slug": "lunar-rails",
+          "why": "It links the near side to the far side. In a rail game that is a junction."
+        },
+        {
+          "slug": "spacecorp",
+          "why": "Named for an explorer. A game where companies send out teams to explore feels like the family business."
+        }
+      ]
+    },
+    {
+      "slug": "giordano-bruno",
+      "name": "Giordano Bruno",
+      "focus": [
+        102.89,
+        35.97
+      ],
+      "zoom": 1.5,
+      "seeds": [
+        [
+          102.89,
+          35.97,
+          0.95
+        ]
+      ],
+      "summary": "A small, very young crater on the far side, with bright rays that have hardly faded. In 1178 five men in Canterbury said they saw the horn of the Moon split and a flaming torch spring from it. In 1976 a geologist proposed they had watched this crater form. Most scientists doubt it.",
+      "picks": [
+        {
+          "slug": "moon-colony-bloodbath",
+          "why": "Five men may have watched their arrival in 1178. A game about disasters hitting the Moon is their origin story, possibly."
+        },
+        {
+          "slug": "tarocchini",
+          "why": "Named for an Italian. They play the old card game from Bologna where the Moon is a card."
+        },
+        {
+          "slug": "hearts",
+          "why": "A flaming torch springing from the Moon is the only way they know how to shoot it."
+        }
+      ]
+    },
+    {
+      "slug": "birkhoff",
+      "name": "Birkhoff",
+      "focus": [
+        -145.65,
+        58.45
+      ],
+      "zoom": 1.3,
+      "seeds": [
+        [
+          -145.65,
+          58.45,
+          1.0
+        ],
+        [
+          -100,
+          40,
+          0.9
+        ]
+      ],
+      "summary": "One of the oldest basins on the Moon, 330 km across, in the far north of the far side. It is so worn down that its rim is level with the rough ground outside it. It is named for the American mathematician George David Birkhoff.",
+      "picks": [
+        {
+          "slug": "leaving-earth",
+          "why": "Named for a mathematician. They play the one where you do the math before the rocket leaves."
+        },
+        {
+          "slug": "triplanetary",
+          "why": "Named for a mathematician. Plotting every move by speed and direction is their idea of fun."
+        },
+        {
+          "slug": "jovian-chronicles",
+          "why": "So worn down you can hardly see the rim. In this setting people on the Moon live underground, and here nobody would find them."
+        }
+      ]
+    }
+  ],
+  "games": {
+    "1969": {
+      "slug": "1969",
+      "name": "1969",
+      "year": 2012,
+      "by": "Aureliano Buonfino, Andrea Crespi, Lorenzo Silva and Lorenzo Tucci Sorrentino",
+      "type": "Board game",
+      "about": "Run a national space program from 1963 on, hiring scientists and rolling dice to complete missions. The Moon mission is the biggest prize."
+    },
+    "2001-a-space-odyssey": {
+      "slug": "2001-a-space-odyssey",
+      "name": "2001: A Space Odyssey: The Board Game",
+      "year": 2025,
+      "by": "Phil Walker-Harding",
+      "type": "Board game",
+      "about": "One player is the ship's computer HAL. The others are the crew of Discovery One, on its way to Jupiter, trying to shut HAL down. In the film, a monolith dug up on the Moon is what sends the ship there."
+    },
+    "apollo-game": {
+      "slug": "apollo-game",
+      "name": "Apollo: A Game Inspired by NASA Moon Missions",
+      "year": 2020,
+      "by": "Sarah Addison and Jonathan Gilmour",
+      "type": "Cooperative dice game",
+      "about": "One player runs Mission Control. The others are astronauts who roll dice and assign them to the ship's systems against a time limit."
+    },
+    "hanafuda": {
+      "slug": "hanafuda",
+      "name": "Hanafuda",
+      "by": "Traditional, from Japan",
+      "type": "Card game",
+      "about": "Japanese flower cards in twelve month suits, used for matching games such as Koi-Koi. The top card of the August suit shows a full moon."
+    },
+    "hearts": {
+      "slug": "hearts",
+      "name": "Hearts",
+      "by": "Traditional",
+      "type": "Card game",
+      "about": "A trick-taking game where you try not to win hearts. Taking every penalty card in a hand is called shooting the moon, and it turns the penalty onto everyone else."
+    },
+    "jovian-chronicles": {
+      "slug": "jovian-chronicles",
+      "name": "Jovian Chronicles",
+      "year": 1997,
+      "by": "Marc A. Vezina",
+      "type": "Roleplaying game",
+      "about": "Giant robot suits and space fleets in a settled solar system where Earth and the colonies around Jupiter are at odds. The Moon is Earth's industrial center, and its people live in complexes buried under the soil."
+    },
+    "leaving-earth": {
+      "slug": "leaving-earth",
+      "name": "Leaving Earth",
+      "year": 2015,
+      "by": "Joseph Fatula",
+      "type": "Board game",
+      "about": "Run a space agency in the space race. Plan the mission, do the math, and hope the rocket holds. What you find on the Moon changes from game to game, and it might be dust too deep to land on."
+    },
+    "liftoff": {
+      "slug": "liftoff",
+      "name": "Liftoff!",
+      "year": 1989,
+      "by": "Fritz Bronner",
+      "type": "Board game",
+      "about": "Run a space program on a budget that goes up and down, researching rockets and flying test missions. The first to land astronauts on the Moon and bring them home wins."
+    },
+    "luna-2010": {
+      "slug": "luna-2010",
+      "name": "Luna",
+      "year": 2010,
+      "by": "Stefan Feld",
+      "type": "Board game",
+      "about": "Lead a rival order, sending novices around a ring of islands and into a temple to win the favor of the Moon Priestess. It is named for a moon goddess and set on islands, not on the Moon."
+    },
+    "luna-capital": {
+      "slug": "luna-capital",
+      "name": "LUNA Capital",
+      "year": 2021,
+      "by": "José Ramón Palacios",
+      "type": "Board game",
+      "about": "Draft construction cards and project tiles to build the most valuable settlement on the Moon."
+    },
+    "lunar-rails": {
+      "slug": "lunar-rails",
+      "name": "Lunar Rails",
+      "year": 2003,
+      "by": "Mayfair Games",
+      "type": "Board game",
+      "about": "Draw rail lines between lunar cities with wipe-off crayons and haul loads along them for money. The board is the whole Moon, near side and far side."
+    },
+    "moon-2023": {
+      "slug": "moon-2023",
+      "name": "Moon",
+      "year": 2023,
+      "by": "Haakon Hoel Gaarder",
+      "type": "Card game",
+      "about": "Pass hands of cards around the table, keep one at a time, and build up a lunar base."
+    },
+    "moon-adventure": {
+      "slug": "moon-adventure",
+      "name": "Moon Adventure",
+      "year": 2021,
+      "by": "Jun Sasaki",
+      "type": "Cooperative board game",
+      "about": "A team stranded on the Moon gathers scattered supplies before the oxygen runs out."
+    },
+    "moon-base": {
+      "slug": "moon-base",
+      "name": "Moon Base",
+      "year": 2019,
+      "by": "Naotaka Shimamoto",
+      "type": "Board game",
+      "about": "Two players take turns stacking wooden rings on a board of overlapping craters to build the better lunar settlement."
+    },
+    "moon-colony-bloodbath": {
+      "slug": "moon-colony-bloodbath",
+      "name": "Moon Colony Bloodbath",
+      "year": 2025,
+      "by": "Donald X. Vaccarino",
+      "type": "Card game",
+      "about": "Build up a Moon colony, then try to keep more colonists alive than anyone else as the disasters pile up."
+    },
+    "mutant-chronicles": {
+      "slug": "mutant-chronicles",
+      "name": "Mutant Chronicles",
+      "year": 1993,
+      "by": "Target Games",
+      "type": "Roleplaying game",
+      "about": "Soldiers and agents of five rival megacorporations fight each other and the Dark Legion across a settled solar system. Its neutral ground is Luna City, a huge city on the Moon."
+    },
+    "onward-to-venus": {
+      "slug": "onward-to-venus",
+      "name": "Onward to Venus",
+      "year": 2014,
+      "by": "Martin Wallace",
+      "type": "Board game",
+      "about": "Colonial powers claim tiles, take mines and factories, and fight over the planets and moons of a pulp solar system. The Moon has a board of its own, with Moonmen on it."
+    },
+    "skymines": {
+      "slug": "skymines",
+      "name": "Skymines",
+      "year": 2022,
+      "by": "Alexander Pfister and Viktor Kobilke",
+      "type": "Board game",
+      "about": "Invest in four mining companies and spread their outposts across a map of the Moon."
+    },
+    "solarquest": {
+      "slug": "solarquest",
+      "name": "Solarquest",
+      "year": 1985,
+      "by": "Valen Brost",
+      "type": "Board game",
+      "about": "A property trading game around the solar system: buy planets and moons, charge rent, and build fuel stations. Earth's Moon is one of the properties."
+    },
+    "space-1889": {
+      "slug": "space-1889",
+      "name": "Space: 1889",
+      "year": 1988,
+      "by": "Frank Chadwick",
+      "type": "Roleplaying game",
+      "about": "Victorian adventurers travel between the planets in a solar system where every planet has life. The Moon's surface is airless and dead, with mysteries hidden deep underneath."
+    },
+    "spacecorp": {
+      "slug": "spacecorp",
+      "name": "SpaceCorp: 2025-2300 AD",
+      "year": 2018,
+      "by": "John Butterfield",
+      "type": "Board game",
+      "about": "Run a space company through three eras: out to Mars, across the outer solar system, then on to the nearest stars. Luna is one of the first sites to explore and build a base on."
+    },
+    "tarocchini": {
+      "slug": "tarocchini",
+      "name": "Tarocchini",
+      "by": "Traditional, from Bologna",
+      "type": "Card game",
+      "about": "A family of trick-taking games played in Bologna with a 62 card tarot pack. The Moon is one of its four highest trumps, ranked just below the Sun."
+    },
+    "tm-colonies": {
+      "slug": "tm-colonies",
+      "name": "Terraforming Mars: Colonies",
+      "year": 2018,
+      "by": "Jacob Fryxelius and Jonathan Fryxelius",
+      "type": "Board game expansion",
+      "about": "An expansion for Terraforming Mars where you build colonies on moons and send trade fleets out to them. Luna is one of the colony tiles, and it pays out money."
+    },
+    "tranquility-base": {
+      "slug": "tranquility-base",
+      "name": "Tranquility Base",
+      "year": 2018,
+      "by": "History in Action Games",
+      "type": "Board game",
+      "about": "Spend fuel to assemble and launch missions in a race to be first to land on the Moon. A Soviet Moon expansion adds a rival."
+    },
+    "triplanetary": {
+      "slug": "triplanetary",
+      "name": "Triplanetary",
+      "year": 1973,
+      "by": "Marc W. Miller and John Harshman",
+      "type": "Board game",
+      "about": "Fly and fight spaceships across a map of the solar system, plotting each move by speed and direction and using gravity to turn. The Moon is on the map beside Earth."
+    }
+  }
+}

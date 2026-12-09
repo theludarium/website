@@ -17,12 +17,11 @@ export interface Stop {
   text: string;
   size: number; // share of the short side at rest
   cta?: { href: string; label: string };
-  action?: { id: string; label: string }; // a button the page handles itself
 }
 
 export const STOPS: Stop[] = [
   { id: 'moon', eyebrow: 'The Moon', title: 'Future Lunar Ludarium Lounge', text: "Gravity here is about a sixth of Earth's, so every dice roll takes its time landing.", size: 0.17 },
-  { id: 'mars', eyebrow: 'Mars', title: 'Future Mars Ludarium Lounge', text: 'A day on Mars runs about 40 minutes longer than ours. That is time for one more round.', size: 0.19, action: { id: 'mars', label: 'Explore Mars' } },
+  { id: 'mars', eyebrow: 'Mars', title: 'Future Mars Ludarium Lounge', text: 'A day on Mars runs about 40 minutes longer than ours. That is time for one more round.', size: 0.19 },
   { id: 'jupiter', eyebrow: 'Jupiter', title: 'Future Jupiter Ludarium Lounge', text: 'A day on Jupiter lasts under 10 hours, so game night starts early.', size: 0.27 },
   { id: 'saturn', eyebrow: 'Saturn', title: 'Future Saturn Ludarium Lounge', text: 'Saturn is less dense than water, so the whole lounge practically floats.', size: 0.2 },
   { id: 'uranus', eyebrow: 'Uranus', title: 'Future Uranus Ludarium Lounge', text: 'Uranus spins tipped on its side, so every table here leans a little. And yes, we have heard every joke about the seating.', size: 0.2 },
@@ -150,7 +149,7 @@ export function loadWorlds(done: () => void) {
 }
 
 // The grid and one world's tones, for a page that wants to draw a world itself
-// (Mars, once the viewer lands on it). Null until the tones have loaded.
+// (once the viewer lands on it). Null until the tones have loaded.
 export interface WorldGrid {
   n: number;
   lat: Float32Array; // degrees
@@ -171,7 +170,7 @@ export function worldTones(id: string): Uint8Array | null {
 // ---- How each world is seen: three dot shades (light to dark), the tilt of its
 // axis toward the viewer, the roll of that axis on screen, and any rings.
 
-interface RingBand {
+export interface RingBand {
   from: number; // in planet radii
   to: number;
   shade: number;
@@ -180,18 +179,24 @@ interface RingBand {
 }
 interface View {
   shades: [string, string, string];
+  // Up close every dot is drawn, so the ground the journey leaves bare needs a
+  // shade of its own: a lighter one on a light page, a darker one on a dark page.
+  near: [light: string, dark: string];
   tilt: number; // degrees
   roll: number; // radians
   lon: number; // starting longitude, degrees
   rings?: RingBand[];
+  reach?: number; // how far the world spreads past its own edge, in radii (rings, the Sun's glow)
 }
 
 const VIEW: Record<string, View> = {
-  moon: { shades: ['#b3aca0', '#8a8378', '#5e584f'], tilt: 4, roll: 0, lon: 10 },
-  mars: { shades: ['#d59a72', '#b5653d', '#853d22'], tilt: 12, roll: 0.25, lon: -60 },
-  jupiter: { shades: ['#d3b58c', '#b0835a', '#845636'], tilt: 3, roll: 0.05, lon: -90 },
+  moon: { shades: ['#b3aca0', '#8a8378', '#5e584f'], near: ['#d3cec4', '#3f3a34'], tilt: 4, roll: 0, lon: 10 },
+  mars: { shades: ['#d59a72', '#b5653d', '#853d22'], near: ['#e4bf9f', '#5f2c18'], tilt: 12, roll: 0.25, lon: -60 },
+  jupiter: { shades: ['#d3b58c', '#b0835a', '#845636'], near: ['#e6d3b5', '#5c3a22'], tilt: 3, roll: 0.05, lon: -90 },
   saturn: {
     shades: ['#d6c08f', '#b89b63', '#8f7243'],
+    near: ['#e8dbb8', '#664f2c'],
+    reach: 2.3,
     tilt: 17,
     roll: -0.22,
     lon: 0,
@@ -206,6 +211,8 @@ const VIEW: Record<string, View> = {
   },
   uranus: {
     shades: ['#9fcfd3', '#72b3bb', '#4f949e'],
+    near: ['#c4e3e5', '#356e77'],
+    reach: 2.05,
     tilt: 24,
     roll: 1.28, // it rolls around the Sun on its side
     lon: 0,
@@ -214,18 +221,23 @@ const VIEW: Record<string, View> = {
       { from: 1.97, to: 2.0, shade: 1 },
     ],
   },
-  neptune: { shades: ['#8aa5db', '#5878c2', '#334d96'], tilt: -18, roll: 0.3, lon: 30 },
-  venus: { shades: ['#dcbd84', '#c0954f', '#946c30'], tilt: 2, roll: 0, lon: 40 },
-  mercury: { shades: ['#b5a99b', '#897d70', '#5d5248'], tilt: 0, roll: 0, lon: 0 },
-  sun: { shades: ['#f0c672', '#e0a23b', '#c07f1c'], tilt: 6, roll: 0.12, lon: 0 },
+  neptune: { shades: ['#8aa5db', '#5878c2', '#334d96'], near: ['#b7c8ea', '#22356c'], tilt: -18, roll: 0.3, lon: 30 },
+  venus: { shades: ['#dcbd84', '#c0954f', '#946c30'], near: ['#ecd9b2', '#6b4c1f'], tilt: 2, roll: 0, lon: 100 },
+  mercury: { shades: ['#b5a99b', '#897d70', '#5d5248'], near: ['#d4cbc0', '#3f3730'], tilt: 0, roll: 0, lon: 0 },
+  sun: { shades: ['#f0c672', '#e0a23b', '#c07f1c'], near: ['#f7dfa6', '#8f5c10'], reach: 1.45, tilt: 6, roll: 0.12, lon: 0 },
 };
 
 // Ring dots in the ring plane: x across, s toward the viewer, in planet radii.
 // Rings are neat concentric rows, each row offset half a step from the last,
 // so they read as solid bands with clean edges and gaps.
 const RING_STEP = 0.022; // row spacing, in planet radii
-const ringCache = new Map<string, { x: Float32Array; s: Float32Array; shade: Uint8Array }>();
-function ringDots(id: string, bands: RingBand[]) {
+export interface RingDots {
+  x: Float32Array;
+  s: Float32Array;
+  shade: Uint8Array;
+}
+const ringCache = new Map<string, RingDots>();
+export function ringDots(id: string, bands: RingBand[]): RingDots {
   let hit = ringCache.get(id);
   if (hit) return hit;
   const xs: number[] = [];
@@ -254,13 +266,13 @@ export const BANDS = [0.12, 0.45, 1.01];
 export const ALPHAS = [0.35, 0.65, 1];
 const SPIN = 4; // degrees per second
 
-// How a world is seen from the journey: its dot shades, tilt and roll.
-export function viewOf(id: string): { shades: [string, string, string]; tilt: number; roll: number } {
+// How a world is seen from the journey: its dot shades, tilt, roll and rings.
+export function viewOf(id: string): View {
   return VIEW[id];
 }
 
 // The longitude facing the viewer right now. A world keeps turning from wherever
-// it was last left (holdSpin), so stepping off Mars does not snap it around.
+// it was last left (holdSpin), so stepping off a world does not snap it around.
 const spinOffset: Record<string, number> = {};
 export function spinLon(id: string, now: number): number {
   return VIEW[id].lon + (now / 1000) * SPIN + (spinOffset[id] ?? 0);
