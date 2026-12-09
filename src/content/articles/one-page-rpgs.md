@@ -13,6 +13,8 @@ A one page RPG is a complete tabletop roleplaying game whose rules fit on a sing
 
 **The quick answer:** start with Lasers & Feelings by John Harper or Honey Heist by Grant Howitt. Both are one page, both use only six-sided dice, and both fit a full session into an evening. For something stranger, try Everyone Is John. When your group wants a little more, step up to a two-page 24XX game or a short rules-light book like [Knave](https://www.amazon.com/dp/B0CTGLVQHK?tag=cubecommonw0a-20).
 
+**Want one of ours?** [Game Night One-Pagers](/downloads/game-night-one-pagers/) is our own set of ten one-page RPGs, free as a PDF for an email address. One of them, Under the Couch, [plays solo in your browser](/rpg-demo-library/games/under-the-couch/) right now.
+
 ## What is a one page RPG?
 
 A one page RPG is a whole game, not a summary of a bigger one. The single sheet holds everything the table needs. Some designers use both sides, and a few spill onto a second page, but the spirit is the same: a game you can read in five minutes and teach in ten.
@@ -196,7 +198,7 @@ There are thousands. A few places do most of the curating for you.
 
 We write them too. **Under the Couch** is our free one-page RPG for ages 8 and up: the players are tiny wooden pawns who bounced off the game table, and they have to get back into the box before somebody puts the lid on. You can [play it solo in your browser](/rpg-demo-library/games/under-the-couch/), or get the printable page free by signing up at the end of this guide.
 
-It is one of ten games in [Game Night One-Pagers](/store/#one-pagers), our collection of tiny RPGs about the night you play: a board game café's last night, the goblins who live in the dice bag, a game night stuck in a time loop, and a solo journaling game about an old box from a thrift store.
+It is one of ten games in [Game Night One-Pagers](/downloads/game-night-one-pagers/), our free collection of tiny RPGs about the night you play: a board game café's last night, the goblins who live in the dice bag, a game night stuck in a time loop, and a solo journaling game about an old box from a thrift store.
 
 ## What comes after a one-page RPG?
 
@@ -241,7 +243,7 @@ Hand the page to friends and watch them play without your help. Every question t
 Upload a PDF to itch.io as pay what you want, or enter it in the next One-Page RPG Jam. A jam gives you a deadline and an audience on day one.
 
 
-Want the long version? Our [Make Your Own One-Page RPG](/store/#design-kit) kit turns these six steps into a weekend workbook, with a premise spark table, a dice menu with the odds worked out, a word budget, and a playtest script.
+Want the long version? Our free [Make Your Own One-Page RPG](/downloads/make-your-own-one-page-rpg/) kit turns these six steps into a weekend workbook, with a premise spark table, a dice menu with the odds worked out, a word budget, and a playtest script.
 ## FAQ
 
 ### What is the best one page RPG for beginners?
