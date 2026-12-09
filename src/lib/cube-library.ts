@@ -224,12 +224,21 @@ export function matches(c: PublicCube, location: string, style: string, query: s
 export const cleanImageUrl = (url: unknown): string | null =>
   typeof url === 'string' && url.startsWith('https://assets.cubecobra.com/') ? url : null;
 
-/** The Cube's image and artist credit, or a plain tile. */
+/** The Cube's image and artist credit, or a plain tile. When the list is on
+ * Cube Cobra, the image links there too. The text link at the foot of the card
+ * goes to the same page and is the one keyboards and screen readers get, so
+ * this one stays out of the tab order. */
 function cubeArt(c: PublicCube): string {
   const src = cleanImageUrl(c.imageUrl);
   if (!src) return '<div class="cube__art cube__art--blank" aria-hidden="true"></div>';
   const credit = c.imageArtist ? `<figcaption>Art by ${escapeHtml(c.imageArtist)}</figcaption>` : '';
-  return `<figure class="cube__figure"><div class="cube__art"><img src="${escapeHtml(src)}" alt="" width="626" height="457" loading="lazy" decoding="async" referrerpolicy="no-referrer" /></div>${credit}</figure>`;
+  const img = `<img src="${escapeHtml(src)}" alt="" width="626" height="457" loading="lazy" decoding="async" referrerpolicy="no-referrer" />`;
+  const href = cobraId(c.listUrl) ? safeHref(c.listUrl) : '#';
+  const art =
+    href === '#'
+      ? `<div class="cube__art">${img}</div>`
+      : `<a class="cube__art" href="${href}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">${img}</a>`;
+  return `<figure class="cube__figure">${art}${credit}</figure>`;
 }
 
 export function cubeCard(c: PublicCube): string {

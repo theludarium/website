@@ -53,6 +53,20 @@ test('cards escape everything people type', () => {
   assert.ok(!html.includes('<img') && !html.includes('javascript:') && !html.includes('<b>'));
 });
 
+test('card art links to the Cube Cobra page, outside the tab order', () => {
+  const c = (seed as PublicCube[])[0];
+  const imageUrl = 'https://assets.cubecobra.com/cardimages/x/art_crop.webp';
+  const cobra = cubeCard({ ...c, listUrl: 'https://cubecobra.com/cube/overview/abc', imageUrl, imageArtist: null });
+  assert.ok(cobra.includes('<a class="cube__art" href="https://cubecobra.com/cube/overview/abc" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img '));
+  assert.ok(cobra.includes('class="text-link" href="https://cubecobra.com/cube/overview/abc"'));
+  const elsewhere = cubeCard({ ...c, listUrl: 'https://moxfield.com/decks/abc', imageUrl, imageArtist: null });
+  assert.ok(elsewhere.includes('<div class="cube__art"><img ') && !elsewhere.includes('<a class="cube__art"'));
+  const lookalike = cubeCard({ ...c, listUrl: 'https://cubecobra.com.evil.example/cube/overview/abc', imageUrl, imageArtist: null });
+  assert.ok(!lookalike.includes('<a class="cube__art"'));
+  const blank = cubeCard({ ...c, listUrl: 'https://cubecobra.com/cube/overview/abc', imageUrl: null, imageArtist: null });
+  assert.ok(blank.includes('cube__art--blank') && !blank.includes('<a class="cube__art"'));
+});
+
 test('tabs and filters', () => {
   const cubes = [{ location: 'Indianapolis' }, { location: 'Kansas City' }, { location: 'Indianapolis' }];
   assert.deepEqual(locationsOf(cubes)[0], { name: 'Indianapolis', count: 2 });
