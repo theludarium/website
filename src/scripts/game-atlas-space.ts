@@ -17,11 +17,12 @@ export interface Stop {
   text: string;
   size: number; // share of the short side at rest
   cta?: { href: string; label: string };
+  action?: { id: string; label: string }; // a button the page handles itself
 }
 
 export const STOPS: Stop[] = [
   { id: 'moon', eyebrow: 'The Moon', title: 'Future Lunar Ludarium Lounge', text: "Gravity here is about a sixth of Earth's, so every dice roll takes its time landing.", size: 0.17 },
-  { id: 'mars', eyebrow: 'Mars', title: 'Future Mars Ludarium Lounge', text: 'A day on Mars runs about 40 minutes longer than ours. That is time for one more round.', size: 0.19 },
+  { id: 'mars', eyebrow: 'Mars', title: 'Future Mars Ludarium Lounge', text: 'A day on Mars runs about 40 minutes longer than ours. That is time for one more round.', size: 0.19, action: { id: 'mars', label: 'Explore Mars' } },
   { id: 'jupiter', eyebrow: 'Jupiter', title: 'Future Jupiter Ludarium Lounge', text: 'A day on Jupiter lasts under 10 hours, so game night starts early.', size: 0.27 },
   { id: 'saturn', eyebrow: 'Saturn', title: 'Future Saturn Ludarium Lounge', text: 'Saturn is less dense than water, so the whole lounge practically floats.', size: 0.2 },
   { id: 'uranus', eyebrow: 'Uranus', title: 'Future Uranus Ludarium Lounge', text: 'Uranus spins tipped on its side, so every table here leans a little. And yes, we have heard every joke about the seating.', size: 0.2 },
@@ -83,11 +84,18 @@ export function restFor(k: number, L: Layout): { x: number; y: number } {
   return { x: L.width * (left ? 0.3 : 0.7), y: L.height * 0.48 };
 }
 
+// Where stop k rests, and how big it is there.
+export function restPose(k: number, L: Layout): { x: number; y: number; R: number } {
+  return { ...restFor(k, L), R: Math.min(L.width, L.height) * STOPS[k].size };
+}
+
 // ---- The dot grid, shared by every world. Keep ROWS and NLON in step with the build script.
 
 const ROWS = 144;
 const NLON = 288;
 let dots = 0;
+let latDeg = new Float32Array(0);
+let lonDeg = new Float32Array(0);
 let sinLat = new Float32Array(0);
 let cosLat = new Float32Array(0);
 let sinLon = new Float32Array(0);
@@ -107,6 +115,8 @@ function buildGrid() {
     }
   }
   dots = lat.length;
+  latDeg = Float32Array.from(lat, (a) => a / DEG);
+  lonDeg = Float32Array.from(lon, (a) => a / DEG);
   sinLat = Float32Array.from(lat, Math.sin);
   cosLat = Float32Array.from(lat, Math.cos);
   sinLon = Float32Array.from(lon, Math.sin);
@@ -137,6 +147,25 @@ export function loadWorlds(done: () => void) {
     .catch(() => {
       loading = false; // the worlds stay plain spheres; a later zoom tries again
     });
+}
+
+// The grid and one world's tones, for a page that wants to draw a world itself
+// (Mars, once the viewer lands on it). Null until the tones have loaded.
+export interface WorldGrid {
+  n: number;
+  lat: Float32Array; // degrees
+  lon: Float32Array;
+  sinLat: Float32Array;
+  cosLat: Float32Array;
+  sinLon: Float32Array;
+  cosLon: Float32Array;
+}
+export function worldGrid(): WorldGrid | null {
+  return tones ? { n: dots, lat: latDeg, lon: lonDeg, sinLat, cosLat, sinLon, cosLon } : null;
+}
+export function worldTones(id: string): Uint8Array | null {
+  const k = STOPS.findIndex((s) => s.id === id);
+  return tones && k >= 0 ? tones[k] : null;
 }
 
 // ---- How each world is seen: three dot shades (light to dark), the tilt of its
@@ -221,14 +250,31 @@ function ringDots(id: string, bands: RingBand[]) {
   return hit;
 }
 
-const BANDS = [0.12, 0.45, 1.01];
-const ALPHAS = [0.35, 0.65, 1];
+export const BANDS = [0.12, 0.45, 1.01];
+export const ALPHAS = [0.35, 0.65, 1];
 const SPIN = 4; // degrees per second
 
-export function drawSpaceWorlds(ctx: CanvasRenderingContext2D, t: number, L: Layout, theme: Theme, now: number) {
+// How a world is seen from the journey: its dot shades, tilt and roll.
+export function viewOf(id: string): { shades: [string, string, string]; tilt: number; roll: number } {
+  return VIEW[id];
+}
+
+// The longitude facing the viewer right now. A world keeps turning from wherever
+// it was last left (holdSpin), so stepping off Mars does not snap it around.
+const spinOffset: Record<string, number> = {};
+export function spinLon(id: string, now: number): number {
+  return VIEW[id].lon + (now / 1000) * SPIN + (spinOffset[id] ?? 0);
+}
+export function holdSpin(id: string, lon: number, now: number) {
+  spinOffset[id] = lon - VIEW[id].lon - (now / 1000) * SPIN;
+}
+
+// `skip` leaves one world out (the page is drawing it), `fade` dims the rest.
+export function drawSpaceWorlds(ctx: CanvasRenderingContext2D, t: number, L: Layout, theme: Theme, now: number, skip = -1, fade = 1) {
   if (t <= 0) return;
   const short = Math.min(L.width, L.height);
   for (let k = 0; k < STOPS.length; k++) {
+    if (k === skip) continue;
     const d = (t - SEG * (k + 1)) / SEG; // -1 arriving, 0 at rest, 1 gone
     if (d <= -1 || d >= 1) continue;
     const rest = restFor(k, L);
@@ -262,7 +308,7 @@ export function drawSpaceWorlds(ctx: CanvasRenderingContext2D, t: number, L: Lay
     }
     const reach = R * (VIEW[STOPS[k].id].rings ? 2.4 : 1.1);
     if (x + reach < 0 || x - reach > L.width || y + reach < 0 || y - reach > L.height) continue;
-    drawWorld(ctx, k, x, y, R, alpha, theme, now);
+    drawWorld(ctx, k, x, y, R, alpha * fade, theme, now);
   }
 }
 
@@ -304,7 +350,7 @@ function drawWorld(ctx: CanvasRenderingContext2D, k: number, x: number, y: numbe
 
   if (tones && R > 6) {
     const tone = tones[k];
-    const lon0 = (v.lon + (now / 1000) * SPIN) * DEG;
+    const lon0 = spinLon(id, now) * DEG;
     const sl0 = sinB;
     const cl0 = Math.cos(v.tilt * DEG);
     const sL = Math.sin(lon0);

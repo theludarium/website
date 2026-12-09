@@ -770,3 +770,15 @@ Levi approved three new morning jobs. ChatGPT search leans on Bing's index and A
 - **The chosen hand lives in the address** (`#deal-topic-game-night`), so Back and shared links return to it. Newsletters can link straight to a hand.
 - **GA4 events:** `articles_explore` (a pill, tile, or chip), `articles_deal_more`, `articles_explore_open` (a dealt card clicked), `articles_index_more`.
 - **Not built yet:** a saved reading list ("keep this card") and a reading-time filter. Both fit the same table if the explorer earns its keep.
+
+## 2026-12-08: Mars on the Game Atlas
+
+Levi asked for Mars to work like Earth's countries, with known areas of Mars and Mars-themed tabletop games, as a fun way to make it interactive.
+
+- **Mars can be landed on.** The Mars stop on the trip out from Earth gets an "Explore Mars" button. Mars glides in and becomes the globe: drag, zoom, tap a region, read a card. Zoom out to lift off. `/world/?w=mars` and `&r=<region>` link straight in.
+- **22 regions, three games each.** Mars has no countries, so the borders are ours: seed points with weights in `src/data/game-atlas-mars.json`, worked out in the browser. No new files to download.
+- **Real places, real games, made-up rankings, and the page says so.** Summaries and game facts are sourced in `docs/game-atlas/MARS.md`; the reason under each pick is a joke that ties the place to the game. This keeps the Atlas's promise ("every list is researched") honest: the Mars cards never claim to be data.
+- **Official map names lead where they exist.** Terraforming Mars is Tharsis's top pick because its board is Tharsis; the Hellas, Elysium, Utopia, Cimmeria, Amazonis and Vastitas maps top their own regions.
+- **Quiet on the Earth page.** One text link by the country finder ("Or visit Mars") and one section under the country list. No per-region pages, no articles, no affiliate links, so the new-page pause holds.
+- **Country waves stay stopped.** This does not restart them; no new countries unless Levi asks.
+
