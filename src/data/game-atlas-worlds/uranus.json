@@ -1,0 +1,316 @@
+{
+  "id": "uranus",
+  "name": "Uranus",
+  "place": "Uranus",
+  "updated": "2026-12-09",
+  "regionWord": "regions",
+  "intro": "Nobody lives here, and the planet is lying on its side. We guessed anyway. Tap any of its {n} regions to see the three games it would play most.",
+  "note": "Nobody lives here, so the ranking is our guess. The place and the games are real.",
+  "blurb": "Tipped on its side, with moons named out of Shakespeare.",
+  "shelf": "Every game on the Uranus lists is real. Few games come this far out, so the shelf leans on the moons, which are named for characters from Shakespeare and Alexander Pope.",
+  "regions": [
+    {
+      "slug": "north-polar-cap",
+      "name": "North Polar Cap",
+      "focus": [
+        0,
+        50.6
+      ],
+      "zoom": 1.5,
+      "band": [
+        45,
+        90
+      ],
+      "summary": "Hubble has watched this cap grow brighter year after year as northern summer nears at the end of this decade. Radio telescopes found the first strong signs of a polar cyclone here. Each pole gets about 42 years of sunlight, then 42 years of darkness.",
+      "picks": [
+        {
+          "slug": "terraforming-mars",
+          "why": "One of the cards is Miranda Resort. With 42 years of daylight in a row, they think the resort belongs here."
+        },
+        {
+          "slug": "uranus",
+          "why": "Summer arrives by 2030 and stays for decades. A game about moving everyone to Uranus finally has good timing."
+        },
+        {
+          "slug": "seti",
+          "why": "For decades this pole pointed away from Earth and nobody could see it. A game about searching for hidden life feels personal."
+        }
+      ]
+    },
+    {
+      "slug": "northern-mid-latitudes",
+      "name": "Northern Mid-Latitudes",
+      "focus": [
+        0,
+        24.4
+      ],
+      "zoom": 1.5,
+      "band": [
+        20,
+        45
+      ],
+      "summary": "The first dark spot ever seen on Uranus turned up here in 2006, at 27 degrees north. In 2014 a storm at these latitudes grew bright enough for amateur astronomers to pick up.",
+      "picks": [
+        {
+          "slug": "the-resistance-avalon",
+          "why": "One of the hidden evil roles is Oberon, who shares his name with a moon of Uranus. When a dark spot appeared in 2006, they knew who to blame."
+        },
+        {
+          "slug": "council-of-verona",
+          "why": "Juliet is a card in this game and a moon in their sky. They consider it a local story."
+        },
+        {
+          "slug": "the-crew",
+          "why": "In the story the crew passes close enough to see three moons. The mid-latitudes waved."
+        }
+      ]
+    },
+    {
+      "slug": "equatorial-region",
+      "name": "Equatorial Region",
+      "focus": [
+        0,
+        0.0
+      ],
+      "zoom": 1.5,
+      "band": [
+        -20,
+        20
+      ],
+      "summary": "The winds here blow backward, against the planet's spin. In 2014 a storm at 15 degrees north became the brightest yet seen on Uranus in infrared light. Uranus is tipped about 98 degrees, so its equator stands almost upright.",
+      "picks": [
+        {
+          "slug": "leaving-earth-outer-planets",
+          "why": "The slingshot to Uranus only works in certain years. A planet lying on its side understands awkward timing."
+        },
+        {
+          "slug": "shakespeare",
+          "why": "Everything here runs backward, so they would stage the play first and hire the actors after."
+        },
+        {
+          "slug": "solarquest",
+          "why": "At least one printing of this board labels one of their moons 1985 U1. They have not corrected it. It is tradition."
+        }
+      ]
+    },
+    {
+      "slug": "southern-mid-latitudes",
+      "name": "Southern Mid-Latitudes",
+      "focus": [
+        0,
+        -24.4
+      ],
+      "zoom": 1.5,
+      "band": [
+        -45,
+        -20
+      ],
+      "summary": "The winds are still near 20 degrees south and pick up speed toward the pole. When Voyager 2 flew past in 1986, this was part of the dark band between the equator and the bright southern cap.",
+      "picks": [
+        {
+          "slug": "titania",
+          "why": "A quiet game of sailing ships, for the latitude where the wind drops to nothing."
+        },
+        {
+          "slug": "high-frontier-4-all",
+          "why": "Voyager 2 saw very little going on here in 1986. They have had forty years to plan a rocket program."
+        },
+        {
+          "slug": "tm-colonies",
+          "why": "A colony on Miranda is the closest thing they have to a night out."
+        }
+      ]
+    },
+    {
+      "slug": "south-polar-collar",
+      "name": "South Polar Collar",
+      "focus": [
+        0,
+        -35.6
+      ],
+      "zoom": 1.7,
+      "band": [
+        -50,
+        -45
+      ],
+      "summary": "A narrow band from 45 to 50 degrees south, for years the brightest large feature on the planet. Around the 2007 equinox it almost disappeared, and a faint collar appeared in the north instead.",
+      "picks": [
+        {
+          "slug": "shakespeare",
+          "why": "The brightest thing on the planet until 2007, then upstaged by the north. They understand theater."
+        },
+        {
+          "slug": "council-of-verona",
+          "why": "A collar that fell out of favor. In this game they always side with the exiles."
+        },
+        {
+          "slug": "uranus",
+          "why": "When the collar faded they started planning a move. The game about relocating to Uranus is the retirement plan."
+        }
+      ]
+    },
+    {
+      "slug": "south-polar-cap",
+      "name": "South Polar Cap",
+      "focus": [
+        0,
+        -52.5
+      ],
+      "zoom": 1.5,
+      "band": [
+        -90,
+        -50
+      ],
+      "summary": "This pole faced the Sun when Voyager 2 flew past in January 1986, still the only spacecraft to visit Uranus. It saw a bright polar cap here, and found 10 new moons and two more rings on the same trip.",
+      "picks": [
+        {
+          "slug": "leaving-earth-outer-planets",
+          "why": "The only probe ever to visit photographed this pole. They play the game about the 1980s probes and point at themselves."
+        },
+        {
+          "slug": "solarquest",
+          "why": "Voyager found 10 moons here in one visit. More moons means more rent."
+        },
+        {
+          "slug": "seti",
+          "why": "They were visited once, in 1986, and have been waiting for a second visitor since. A game about looking for someone out there hits close to home."
+        }
+      ]
+    },
+    {
+      "slug": "the-rings",
+      "name": "The Rings",
+      "focus": [
+        0,
+        20
+      ],
+      "zoom": 1,
+      "ring": [
+        1.6,
+        2.05
+      ],
+      "summary": "Uranus has 13 known rings, most of them dark and narrow. The first nine were found by accident in 1977, when astronomers watched Uranus pass in front of a star. The brightest, Epsilon, is herded by two small moons named Cordelia and Ophelia.",
+      "picks": [
+        {
+          "slug": "shakespeare",
+          "why": "Their two shepherd moons are Cordelia and Ophelia. The whole ring system is a cast list."
+        },
+        {
+          "slug": "the-resistance-avalon",
+          "why": "Found by accident, and dark enough to reflect no more than 2 percent of the light that hits them. Hidden roles come naturally."
+        },
+        {
+          "slug": "spacecorp",
+          "why": "The rulebook sends a team to the moon Umbriel. The rings were not consulted."
+        }
+      ]
+    }
+  ],
+  "games": {
+    "council-of-verona": {
+      "slug": "council-of-verona",
+      "name": "Council of Verona",
+      "year": 2013,
+      "by": "Michael Eskue",
+      "type": "Card game",
+      "about": "Send the characters of Romeo and Juliet to the council or into exile, and bet on whose plans come true. Juliet is also a moon of Uranus."
+    },
+    "high-frontier-4-all": {
+      "slug": "high-frontier-4-all",
+      "name": "High Frontier 4 All",
+      "by": "Phil Eklund",
+      "type": "Board game",
+      "about": "Build rockets and fly them to sites all over the solar system to set up factories and colonies."
+    },
+    "leaving-earth-outer-planets": {
+      "slug": "leaving-earth-outer-planets",
+      "name": "Leaving Earth: Outer Planets",
+      "year": 2016,
+      "by": "Joseph Fatula",
+      "type": "Board game expansion",
+      "about": "An expansion for Leaving Earth where you plan and fly the probes of the 1970s and 1980s to the giant planets. Uranus is a fly-by target, reached by slingshot moves that only work in certain years."
+    },
+    "seti": {
+      "slug": "seti",
+      "name": "SETI: Search for Extraterrestrial Intelligence",
+      "year": 2024,
+      "by": "Tomáš Holek",
+      "type": "Board game",
+      "about": "Launch probes across a turning solar system, land on planets and moons, and scan the stars for signs of life. Landing on a moon of Uranus is one of the big prizes."
+    },
+    "shakespeare": {
+      "slug": "shakespeare",
+      "name": "Shakespeare",
+      "year": 2015,
+      "by": "Hervé Rigal",
+      "type": "Board game",
+      "about": "You have six days to hire actors and craftspeople and stage the grandest play you can. Most moons of Uranus are named for Shakespeare's characters."
+    },
+    "solarquest": {
+      "slug": "solarquest",
+      "name": "Solarquest",
+      "year": 1985,
+      "by": "Valen Brost",
+      "type": "Board game",
+      "about": "A property trading game around the solar system: buy planets and moons, charge rent, and build fuel stations. Moons of Uranus are on the board, and at least one printing labels one of them 1985 U1, the moon later named Puck."
+    },
+    "spacecorp": {
+      "slug": "spacecorp",
+      "name": "SpaceCorp: 2025-2300 AD",
+      "year": 2018,
+      "by": "John Butterfield",
+      "type": "Board game",
+      "about": "Run a space company through three eras: out to Mars, across the outer solar system, then on to the nearest stars. One example in the rulebook uses Umbriel, a moon of Uranus."
+    },
+    "terraforming-mars": {
+      "slug": "terraforming-mars",
+      "name": "Terraforming Mars",
+      "year": 2016,
+      "by": "Jacob Fryxelius",
+      "type": "Board game",
+      "about": "Run a corporation and play project cards to make Mars fit to live on. One of the cards is Miranda Resort, named for a moon of Uranus.",
+      "href": "/academy/terraforming-mars/",
+      "linkLabel": "Start the Terraforming Mars course"
+    },
+    "tm-colonies": {
+      "slug": "tm-colonies",
+      "name": "Terraforming Mars: Colonies",
+      "year": 2018,
+      "by": "Jacob Fryxelius and Jonathan Fryxelius",
+      "type": "Board game expansion",
+      "about": "An expansion for Terraforming Mars where you build colonies on moons and send trade fleets out to them. Miranda, a moon of Uranus, is one of them."
+    },
+    "the-crew": {
+      "slug": "the-crew",
+      "name": "The Crew: The Quest for Planet Nine",
+      "year": 2019,
+      "by": "Thomas Sing",
+      "type": "Cooperative card game",
+      "about": "A cooperative trick-taking game told as 50 missions on a trip across the solar system. In the story the crew passes Uranus close enough to see three of its moons."
+    },
+    "the-resistance-avalon": {
+      "slug": "the-resistance-avalon",
+      "name": "The Resistance: Avalon",
+      "year": 2012,
+      "by": "Don Eskridge",
+      "type": "Card game",
+      "about": "A hidden role game at King Arthur's court. One of the secret evil roles is named Oberon, which is also a moon of Uranus."
+    },
+    "titania": {
+      "slug": "titania",
+      "name": "Titania",
+      "year": 2010,
+      "by": "Rüdiger Dorn",
+      "type": "Board game",
+      "about": "Place ships in connected chains across the sea to collect shells and rebuild sea towers. Titania is also a moon of Uranus."
+    },
+    "uranus": {
+      "slug": "uranus",
+      "name": "Uranus!",
+      "year": 2021,
+      "by": "Ellie Dix",
+      "type": "Cooperative board game",
+      "about": "Each player rules an alien race on a moon of Uranus. Work together to mine, build and move everyone to the planet before asteroids destroy the moons."
+    }
+  }
+}

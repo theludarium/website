@@ -1,0 +1,1008 @@
+{
+  "id": "venus",
+  "name": "Venus",
+  "place": "Venus",
+  "updated": "2026-12-09",
+  "regionWord": "regions",
+  "intro": "Nobody lives here. The surface is about 467 degrees Celsius, day and night. We guessed anyway. Tap any of its {n} regions to see the three games it would play most.",
+  "note": "Nobody lives here, so the ranking is our guess. The place and the games are real.",
+  "blurb": "Volcanoes, lava plains, and a map named almost entirely for women.",
+  "shelf": "Every game on the Venus lists is real. Some are set on Venus, some stop there on the way, and one is only a pun on the name.",
+  "regions": [
+    {
+      "slug": "maxwell-montes",
+      "name": "Maxwell Montes",
+      "focus": [
+        3.3,
+        65.2
+      ],
+      "zoom": 1.5,
+      "seeds": [
+        [
+          3.3,
+          65.2,
+          0.62
+        ]
+      ],
+      "summary": "The highest mountains on Venus, almost 11 km up, on the highland Ishtar Terra. The summit is the coolest spot on the surface, at about 380 Celsius. Nearly everything on Venus is named for a woman or a goddess. This is the one feature named for a man, the physicist James Clerk Maxwell.",
+      "picks": [
+        {
+          "slug": "venus-needs-men",
+          "why": "The only feature on Venus named for a man. The title of this game is a sore subject."
+        },
+        {
+          "slug": "tm-venus-next",
+          "why": "One of the cards is Maxwell Base. They have already picked out the site."
+        },
+        {
+          "slug": "leaving-earth",
+          "why": "The coolest spot on the surface is still 380 degrees. They suggest landing here anyway."
+        }
+      ]
+    },
+    {
+      "slug": "lakshmi-planum",
+      "name": "Lakshmi Planum",
+      "focus": [
+        -20.7,
+        68.6
+      ],
+      "zoom": 1.4,
+      "seeds": [
+        [
+          -20.7,
+          68.6,
+          0.75
+        ],
+        [
+          -32,
+          64,
+          0.7
+        ]
+      ],
+      "summary": "A lava plateau on Ishtar Terra, 3.5 to 5 km above the average surface and ringed by four mountain ranges. Its two big calderas are named for Sacajawea and for the French novelist Colette. High plains on Venus are named for goddesses of prosperity.",
+      "picks": [
+        {
+          "slug": "merchant-of-venus",
+          "why": "Named for a goddess of prosperity. They assume the trading game is about them. It is not even about Venus."
+        },
+        {
+          "slug": "solarquest",
+          "why": "High ground, mountain views and a goddess of prosperity. They charge the highest rent on the board."
+        },
+        {
+          "slug": "jovian-chronicles",
+          "why": "In this setting the well-off of Venus live near the poles. A plateau at 68 degrees north takes the hint."
+        }
+      ]
+    },
+    {
+      "slug": "fortuna-tessera",
+      "name": "Fortuna Tessera",
+      "focus": [
+        45.1,
+        69.9
+      ],
+      "zoom": 1.3,
+      "seeds": [
+        [
+          45.1,
+          69.9,
+          0.85
+        ],
+        [
+          25,
+          68,
+          0.6
+        ],
+        [
+          65,
+          64,
+          0.8
+        ]
+      ],
+      "summary": "Ridged, broken ground east of Maxwell Montes, on Ishtar Terra. Tessera is Latin for a mosaic tile, and this one is named for Fortuna, the Roman goddess of chance. All such terrain on Venus is named for goddesses of fate and fortune.",
+      "picks": [
+        {
+          "slug": "leaving-earth",
+          "why": "In this game Venus is a face-down card until somebody sends a probe to look. The goddess of chance approves."
+        },
+        {
+          "slug": "onward-to-venus",
+          "why": "Tiled ground, and a game about claiming tiles. They filed their claim first."
+        },
+        {
+          "slug": "rocket-age",
+          "why": "Named for the goddess of chance. Pulp heroes who trust their luck are their kind of people."
+        }
+      ]
+    },
+    {
+      "slug": "snegurochka-planitia",
+      "name": "Snegurochka Planitia",
+      "focus": [
+        0,
+        84
+      ],
+      "zoom": 1.3,
+      "seeds": [
+        [
+          -32,
+          86.6,
+          0.85
+        ],
+        [
+          180,
+          80,
+          0.8
+        ],
+        [
+          100,
+          80,
+          0.8
+        ],
+        [
+          -100,
+          80,
+          0.8
+        ]
+      ],
+      "summary": "The low plains around the north pole, named for the snow maiden of Russian folktales, who melted in spring. The surface of Venus is about 467 degrees Celsius.",
+      "picks": [
+        {
+          "slug": "jovian-chronicles",
+          "why": "In this setting the best addresses on Venus are polar. The snow maiden is cautiously pleased."
+        },
+        {
+          "slug": "tm-venus-next",
+          "why": "One of the cards is Giant Solar Shade. The snow maiden has asked for two."
+        },
+        {
+          "slug": "eclipse-phase",
+          "why": "In this one nearly everybody on Venus lives in floating cities far above the ground. At 467 degrees, the snow maiden understands."
+        }
+      ]
+    },
+    {
+      "slug": "sedna-planitia",
+      "name": "Sedna Planitia",
+      "focus": [
+        -19.3,
+        42.7
+      ],
+      "zoom": 1.3,
+      "seeds": [
+        [
+          -19.3,
+          42.7,
+          1.0
+        ],
+        [
+          0,
+          44,
+          0.9
+        ]
+      ],
+      "summary": "A lowland south of Ishtar Terra, named for the Inuit sea goddess. Longitude on Venus is counted from here: the prime meridian runs through the central peak of the crater Ariadne.",
+      "picks": [
+        {
+          "slug": "triplanetary",
+          "why": "Zero longitude runs through their plain. They take any game with a map as a compliment."
+        },
+        {
+          "slug": "space-1889",
+          "why": "Named for a sea goddess, on a planet this game turns into one great swamp. They like that version."
+        },
+        {
+          "slug": "xtronaut",
+          "why": "Every map of Venus today is measured from their meridian. They play the mission game and check the paperwork."
+        }
+      ]
+    },
+    {
+      "slug": "guinevere-planitia",
+      "name": "Guinevere Planitia",
+      "focus": [
+        -35,
+        21.9
+      ],
+      "zoom": 1.1,
+      "seeds": [
+        [
+          -35,
+          21.9,
+          1.0
+        ],
+        [
+          -46,
+          6,
+          0.95
+        ],
+        [
+          -48,
+          42,
+          1.0
+        ]
+      ],
+      "summary": "The largest named plain on Venus, about 7,500 km across, named for the wife of King Arthur. It is the one gap in the belt of highlands around the equator. Plains on Venus are named for heroines of myth.",
+      "picks": [
+        {
+          "slug": "merchant-of-venus",
+          "why": "The only gap in the highlands, so all the traffic comes through. Naturally they play the trading game."
+        },
+        {
+          "slug": "solarquest",
+          "why": "The biggest plain on the planet. They buy Venus early and never sell."
+        },
+        {
+          "slug": "venus-needs-men",
+          "why": "Named for Guinevere. To them the title of this one sounds like court gossip."
+        }
+      ]
+    },
+    {
+      "slug": "eistla-regio",
+      "name": "Eistla Regio",
+      "focus": [
+        21.5,
+        10.5
+      ],
+      "zoom": 1.2,
+      "seeds": [
+        [
+          21.5,
+          10.5,
+          1.0
+        ],
+        [
+          -4,
+          22,
+          0.8
+        ],
+        [
+          42,
+          14,
+          1.0
+        ],
+        [
+          8,
+          12.4,
+          0.9
+        ]
+      ],
+      "summary": "A volcanic rise named for a Norse giantess. In 2024 scientists comparing old radar images found fresh lava at one of its volcanoes, Sif Mons. It also has pancake domes: flat, round lava hills about 65 km across.",
+      "picks": [
+        {
+          "slug": "onward-to-venus",
+          "why": "Flat round hills 65 km wide. They look like game tokens, so somebody will claim them."
+        },
+        {
+          "slug": "mutant-chronicles",
+          "why": "This game gives Venus steaming jungles. With fresh lava underfoot, they would settle for the steam."
+        },
+        {
+          "slug": "high-frontier-4-all",
+          "why": "New lava as recently as the 1990s. Rocket crews are advised to keep the engine running."
+        }
+      ]
+    },
+    {
+      "slug": "kanykey-planitia",
+      "name": "Kanykey Planitia",
+      "focus": [
+        -10,
+        -10
+      ],
+      "zoom": 1.4,
+      "seeds": [
+        [
+          -10,
+          -10,
+          0.9
+        ],
+        [
+          -9,
+          -5,
+          0.8
+        ]
+      ],
+      "summary": "A plain named for the heroine of the Kyrgyz epic Manas. By its listed coordinates, about 5 south and 351 east, Venera 7 came down inside it. In December 1970 that probe made the first soft landing on another planet and sent data back from the surface.",
+      "picks": [
+        {
+          "slug": "leaving-earth",
+          "why": "The first soft landing on another planet happened around here. In this game they insist on going first."
+        },
+        {
+          "slug": "xtronaut",
+          "why": "A game with a Venus gravity assist card. They remember when Venus was the destination and not the shortcut."
+        },
+        {
+          "slug": "triplanetary",
+          "why": "Venera 7 took four months to arrive. They respect a game where every move is plotted ahead."
+        }
+      ]
+    },
+    {
+      "slug": "beta-regio",
+      "name": "Beta Regio",
+      "focus": [
+        -77.2,
+        25.3
+      ],
+      "zoom": 1.2,
+      "seeds": [
+        [
+          -77.2,
+          25.3,
+          1.0
+        ],
+        [
+          -68.4,
+          31,
+          0.8
+        ],
+        [
+          -68.5,
+          15.4,
+          0.8
+        ],
+        [
+          -110,
+          30,
+          1.0
+        ]
+      ],
+      "summary": "A volcanic rise about 3,000 km across, split by a rift valley. Venera 9 landed beside it in 1975 and sent back the first picture from the surface of another planet. One lens cover stuck, so the panorama came out half as wide as planned.",
+      "picks": [
+        {
+          "slug": "space-1889",
+          "why": "Venera 9 photographed boulders. This game promised swamps and lizard men. They prefer the game."
+        },
+        {
+          "slug": "buck-rogers-battle",
+          "why": "Named by radar in 1964, long before this game was printed. In a game about holding territory, they claim seniority."
+        },
+        {
+          "slug": "tm-venus-next",
+          "why": "The first photo from another planet shows their rocks. Terraformers are asked to keep the view."
+        }
+      ]
+    },
+    {
+      "slug": "phoebe-regio",
+      "name": "Phoebe Regio",
+      "focus": [
+        -77.2,
+        -6
+      ],
+      "zoom": 1.2,
+      "seeds": [
+        [
+          -77.2,
+          -6,
+          1.0
+        ],
+        [
+          -60,
+          -10,
+          1.0
+        ],
+        [
+          -53,
+          -12,
+          0.9
+        ],
+        [
+          -105,
+          -8,
+          1.0
+        ]
+      ],
+      "summary": "Four Soviet landers came down on this highland's eastern side and the plains beside it. Venera 13 lasted 127 minutes in 1982 and recorded the first sound on another planet. Venera 14's lens cap fell exactly where its soil probe was aimed, so the probe tested the cap.",
+      "picks": [
+        {
+          "slug": "leaving-earth",
+          "why": "Four landers in one neighborhood. Mission planning is the local trade."
+        },
+        {
+          "slug": "rocket-age",
+          "why": "One probe here measured its own lens cap. Pulp heroes with better luck are welcome any time."
+        },
+        {
+          "slug": "high-frontier-4-all",
+          "why": "Venera 13 was built for 32 minutes and lasted 127. They respect anyone who overbuilds a rocket."
+        }
+      ]
+    },
+    {
+      "slug": "atla-regio",
+      "name": "Atla Regio",
+      "focus": [
+        -159.9,
+        9.2
+      ],
+      "zoom": 1.2,
+      "seeds": [
+        [
+          -159.9,
+          9.2,
+          1.0
+        ],
+        [
+          -165.4,
+          0.5,
+          1.0
+        ],
+        [
+          -135,
+          12,
+          1.0
+        ],
+        [
+          -150,
+          40,
+          1.0
+        ]
+      ],
+      "summary": "A highland near the equator with Maat Mons, the tallest volcano on Venus. In 2023 scientists reported that a vent there changed shape and grew between two radar images taken in 1991, the first direct sign of a recent eruption on Venus.",
+      "picks": [
+        {
+          "slug": "tm-venus-next",
+          "why": "A volcano that seems to have erupted in 1991 is next door. They vote against raising the temperature any further."
+        },
+        {
+          "slug": "mutant-chronicles",
+          "why": "In this game a megacorporation rules from the steaming jungles of Venus. The locals suggest not building near the vent."
+        },
+        {
+          "slug": "onward-to-venus",
+          "why": "The tallest volcano on the planet makes a fine flagpole for an empire."
+        }
+      ]
+    },
+    {
+      "slug": "rusalka-planitia",
+      "name": "Rusalka Planitia",
+      "focus": [
+        170,
+        3
+      ],
+      "zoom": 1.3,
+      "seeds": [
+        [
+          170,
+          3,
+          1.0
+        ],
+        [
+          176.9,
+          8,
+          0.9
+        ],
+        [
+          177.7,
+          -7.1,
+          0.9
+        ]
+      ],
+      "summary": "A plain named for a Russian mermaid. The two Vega landers came down here in 1985, and each dropped a balloon that floated 54 km up for about two days. Vega 1's balloon was the first aircraft to fly on another world.",
+      "picks": [
+        {
+          "slug": "eclipse-phase",
+          "why": "In this setting people live in floating cities. The first thing ever to float over Venus set off from here."
+        },
+        {
+          "slug": "tm-venus-next",
+          "why": "The cards include Dirigibles and Floating Habs. The balloons of 1985 would like some credit."
+        },
+        {
+          "slug": "xtronaut",
+          "why": "After Venus, both Vega craft flew on to Halley's Comet. They like a game about using one world to reach the next."
+        }
+      ]
+    },
+    {
+      "slug": "baltis-vallis",
+      "name": "Baltis Vallis",
+      "focus": [
+        161.4,
+        37.3
+      ],
+      "zoom": 1.3,
+      "seeds": [
+        [
+          161.4,
+          37.3,
+          1.0
+        ],
+        [
+          165.8,
+          45.6,
+          1.0
+        ],
+        [
+          135,
+          50,
+          1.0
+        ]
+      ],
+      "summary": "The longest known channel in the solar system, about 6,800 km, roughly as long as the Nile. It is only a few kilometers wide and was probably cut by very runny lava. Baltis is a Syrian word for the planet Venus.",
+      "picks": [
+        {
+          "slug": "merchant-of-venus",
+          "why": "The longest trade route on the planet, if anyone traded here. The game with the pun in its title never visits."
+        },
+        {
+          "slug": "solarquest",
+          "why": "A channel about as long as the Nile with no boats on it. They are open to offers."
+        },
+        {
+          "slug": "space-1889",
+          "why": "A channel 6,800 km long, cut by a river of lava. This game's Venus is all swamp, which is close enough for them."
+        }
+      ]
+    },
+    {
+      "slug": "niobe-planitia",
+      "name": "Niobe Planitia",
+      "focus": [
+        112.3,
+        21
+      ],
+      "zoom": 1.3,
+      "seeds": [
+        [
+          112.3,
+          21,
+          1.0
+        ],
+        [
+          121,
+          17,
+          0.9
+        ],
+        [
+          92,
+          32,
+          1.0
+        ]
+      ],
+      "summary": "A plain along the northern edge of Aphrodite Terra. In 2024 scientists reported a fresh lava flow in its west, laid down between radar passes in 1990 and 1992 and big enough to fill 54,000 Olympic swimming pools.",
+      "picks": [
+        {
+          "slug": "venus-needs-men",
+          "why": "Enough new lava to fill 54,000 swimming pools. Forget men. Venus needs lifeguards."
+        },
+        {
+          "slug": "transhuman-space",
+          "why": "In this setting a few hardy scientists live under the clouds. The fresh lava is their only neighbor."
+        },
+        {
+          "slug": "buck-rogers-battle",
+          "why": "New ground appeared here in the 1990s. In a game about holding territory, that counts as reinforcements."
+        }
+      ]
+    },
+    {
+      "slug": "aphrodite-terra",
+      "name": "Aphrodite Terra",
+      "focus": [
+        104.8,
+        -5.8
+      ],
+      "zoom": 1.1,
+      "seeds": [
+        [
+          85.6,
+          -2.8,
+          1.0
+        ],
+        [
+          104.8,
+          -5.8,
+          1.0
+        ],
+        [
+          129.9,
+          -11.4,
+          1.0
+        ],
+        [
+          62,
+          -4,
+          1.0
+        ]
+      ],
+      "summary": "The largest of the three terrae, the great highlands of Venus, stretched along the equator and about the size of South America. Aphrodite is the Greek name for the goddess the Romans called Venus. Its western plateau, Ovda Regio, is mostly ridged tessera.",
+      "picks": [
+        {
+          "slug": "onward-to-venus",
+          "why": "The biggest continent on the planet in the title. They read the game as an invitation."
+        },
+        {
+          "slug": "mutant-chronicles",
+          "why": "A continent the size of South America has room for a megacorporation or two and all the steaming jungle they want."
+        },
+        {
+          "slug": "merchant-of-venus",
+          "why": "Aphrodite is Venus in Greek. They expected a mention in the game with Venus in its name, and got a pun."
+        }
+      ]
+    },
+    {
+      "slug": "artemis-corona",
+      "name": "Artemis Corona",
+      "focus": [
+        135,
+        -35
+      ],
+      "zoom": 1.4,
+      "seeds": [
+        [
+          135,
+          -35,
+          0.9
+        ],
+        [
+          138.5,
+          -41.2,
+          0.85
+        ]
+      ],
+      "summary": "The largest corona on Venus, a ring 2,600 km across and more than twice the size of the next one. A nearly circular belt of troughs runs most of the way around it. Unlike most coronae it is not raised, and parts of it lie about 4 km below the plains.",
+      "picks": [
+        {
+          "slug": "solarquest",
+          "why": "A ring 2,600 km across is the biggest game board on Venus. They play the one where you go around and around."
+        },
+        {
+          "slug": "rocket-age",
+          "why": "Named for the goddess of the hunt. On a jungle Venus full of beasts, they bring the bow."
+        },
+        {
+          "slug": "eclipse-phase",
+          "why": "Parts of it lie 4 km below the plains outside. Floating cities overhead sound like a fine view."
+        }
+      ]
+    },
+    {
+      "slug": "alpha-regio",
+      "name": "Alpha Regio",
+      "focus": [
+        0.3,
+        -25.5
+      ],
+      "zoom": 1.4,
+      "seeds": [
+        [
+          0.3,
+          -25.5,
+          0.7
+        ],
+        [
+          8,
+          -30,
+          0.6
+        ]
+      ],
+      "summary": "A plateau of old, folded tessera, found by radar from Earth in 1964 and named with the first letter of the Greek alphabet. NASA's DAVINCI probe is planned to drop through the clouds and photograph it on the way down.",
+      "picks": [
+        {
+          "slug": "leaving-earth",
+          "why": "A probe is planned to come and photograph them. They play the mission game to check NASA's math."
+        },
+        {
+          "slug": "xtronaut",
+          "why": "Among the first on the radar map and first in the alphabet. They expect to be the first mission card too."
+        },
+        {
+          "slug": "merchant-of-venus",
+          "why": "Named Alpha by a radar astronomer who labeled his finds with Greek letters. A game named with a pun is in no position to judge."
+        }
+      ]
+    },
+    {
+      "slug": "lavinia-planitia",
+      "name": "Lavinia Planitia",
+      "focus": [
+        -12.5,
+        -47.3
+      ],
+      "zoom": 1.3,
+      "seeds": [
+        [
+          -12.5,
+          -47.3,
+          1.0
+        ],
+        [
+          -22,
+          -28,
+          0.7
+        ],
+        [
+          -40,
+          -42,
+          1.0
+        ]
+      ],
+      "summary": "A southern lowland flooded with lava. Its northwest corner holds the Crater Farm, a nickname for three big craters close together: Danilova, Aglaonice and Saskia, named for two ballet dancers, an ancient Greek astronomer and Rembrandt's wife.",
+      "picks": [
+        {
+          "slug": "venus-needs-men",
+          "why": "Three craters named for dancers, an astronomer and an artist's model. Venus seems to be doing fine."
+        },
+        {
+          "slug": "solarquest",
+          "why": "A farm with three craters on it. In a property game that is three lots."
+        },
+        {
+          "slug": "space-1889",
+          "why": "A lowland with a farm on it. The colonial powers in this game would have fenced it by now."
+        }
+      ]
+    },
+    {
+      "slug": "lada-terra",
+      "name": "Lada Terra",
+      "focus": [
+        20,
+        -62.5
+      ],
+      "zoom": 1.1,
+      "seeds": [
+        [
+          20,
+          -62.5,
+          1.0
+        ],
+        [
+          -3,
+          -68,
+          1.0
+        ],
+        [
+          0,
+          -86,
+          0.9
+        ],
+        [
+          110,
+          -68,
+          1.0
+        ],
+        [
+          -170,
+          -72,
+          1.0
+        ],
+        [
+          -90,
+          -66,
+          1.0
+        ]
+      ],
+      "summary": "The highland near the south pole, one of only three terrae, or great highlands, on Venus, named for a Slavic goddess of love. One of its ring-shaped volcanic features has the widest spread of lava flows yet seen on the planet, and spacecraft data hint at a hotspot like Hawaii.",
+      "picks": [
+        {
+          "slug": "jovian-chronicles",
+          "why": "The polar districts are the good ones in this setting. The south pole is ready for its turn."
+        },
+        {
+          "slug": "rocket-age",
+          "why": "A hotspot like Hawaii. On a pulp Venus full of jungle, they expect the resort."
+        },
+        {
+          "slug": "onward-to-venus",
+          "why": "The third continent, and the one nobody mentions. They joined the empire game to get noticed."
+        }
+      ]
+    },
+    {
+      "slug": "themis-regio",
+      "name": "Themis Regio",
+      "focus": [
+        -75.8,
+        -37.4
+      ],
+      "zoom": 1.3,
+      "seeds": [
+        [
+          -75.8,
+          -37.4,
+          1.0
+        ],
+        [
+          -100,
+          -40,
+          1.0
+        ]
+      ],
+      "summary": "A broad volcanic rise about 2,000 km across, thought to sit over a plume of hot rock. It lies at the end of Parga Chasmata, a chain of canyons the official gazetteer lists at 11,000 km.",
+      "picks": [
+        {
+          "slug": "high-frontier-4-all",
+          "why": "At the end of an 11,000 km chain of canyons. Nobody lands here by accident, which suits a careful rocket program."
+        },
+        {
+          "slug": "transhuman-space",
+          "why": "A hot plume below and thick clouds above. The people hiding on Venus in this setting chose well."
+        },
+        {
+          "slug": "triplanetary",
+          "why": "The end of the longest road on the planet. They plot every move in advance."
+        }
+      ]
+    },
+    {
+      "slug": "imdr-regio",
+      "name": "Imdr Regio",
+      "focus": [
+        -148,
+        -43
+      ],
+      "zoom": 1.3,
+      "seeds": [
+        [
+          -148,
+          -43,
+          1.0
+        ],
+        [
+          -145.5,
+          -46.5,
+          1.0
+        ],
+        [
+          -160,
+          -25,
+          1.0
+        ]
+      ],
+      "summary": "A volcanic rise named for a Norse giantess. In 2010 its volcano, Idunn Mons, gave some of the first clear signs of geologically recent lava on Venus, and a later study suggests it may have erupted within the last 10,000 years.",
+      "picks": [
+        {
+          "slug": "tm-venus-next",
+          "why": "Lava, perhaps within the last 10,000 years. They ask terraformers to please knock first."
+        },
+        {
+          "slug": "mutant-chronicles",
+          "why": "A volcano that may still be awake fits a setting with a Dark Legion in it."
+        },
+        {
+          "slug": "eclipse-phase",
+          "why": "With a volcano that young, they agree the cities should float."
+        }
+      ]
+    }
+  ],
+  "games": {
+    "buck-rogers-battle": {
+      "slug": "buck-rogers-battle",
+      "name": "Buck Rogers: Battle for the 25th Century",
+      "year": 1988,
+      "by": "Jeff Grubb",
+      "type": "Board game",
+      "about": "Move troops, ships and leaders to control the inner solar system while the planets travel along their orbits."
+    },
+    "eclipse-phase": {
+      "slug": "eclipse-phase",
+      "name": "Eclipse Phase",
+      "year": 2009,
+      "by": "Rob Boyle",
+      "type": "Roleplaying game",
+      "about": "Roleplaying in a future solar system where minds can be moved from body to body. On Venus, nearly everyone lives in cities that float 50 to 60 km up, with a few outposts high in the mountains."
+    },
+    "high-frontier-4-all": {
+      "slug": "high-frontier-4-all",
+      "name": "High Frontier 4 All",
+      "by": "Phil Eklund",
+      "type": "Board game",
+      "about": "Build rockets and fly them to sites all over the solar system to set up factories and colonies."
+    },
+    "jovian-chronicles": {
+      "slug": "jovian-chronicles",
+      "name": "Jovian Chronicles",
+      "year": 1997,
+      "by": "Marc A. Vezina",
+      "type": "Roleplaying game",
+      "about": "Giant robot suits and space fleets in a settled solar system where Earth and the colonies around Jupiter are at odds. Corporations have made Venus only just livable, and the upper class lives near the poles."
+    },
+    "leaving-earth": {
+      "slug": "leaving-earth",
+      "name": "Leaving Earth",
+      "year": 2015,
+      "by": "Joseph Fatula",
+      "type": "Board game",
+      "about": "Run a space agency in the space race. Plan the mission, do the math, and hope the rocket holds. What is on Venus stays a face-down card until somebody sends a probe to look."
+    },
+    "merchant-of-venus": {
+      "slug": "merchant-of-venus",
+      "name": "Merchant of Venus",
+      "year": 1988,
+      "by": "Richard Hamblen",
+      "type": "Board game",
+      "about": "Space traders find lost civilizations and haul goods between them. The title is a pun on The Merchant of Venice, and the planet Venus never appears."
+    },
+    "mutant-chronicles": {
+      "slug": "mutant-chronicles",
+      "name": "Mutant Chronicles",
+      "year": 1993,
+      "by": "Target Games",
+      "type": "Roleplaying game",
+      "about": "Soldiers and agents of five rival megacorporations fight each other and the Dark Legion across a settled solar system. Venus is a world of steaming jungles, one of several worlds the corporations rule from."
+    },
+    "onward-to-venus": {
+      "slug": "onward-to-venus",
+      "name": "Onward to Venus",
+      "year": 2014,
+      "by": "Martin Wallace",
+      "type": "Board game",
+      "about": "Colonial powers claim tiles, take mines and factories, and fight over the planets and moons of a pulp solar system. Venus is in the title and on the table."
+    },
+    "rocket-age": {
+      "slug": "rocket-age",
+      "name": "Rocket Age",
+      "year": 2013,
+      "by": "Ken Spencer",
+      "type": "Roleplaying game",
+      "about": "Pulp heroes fly rockets around a 1930s solar system full of alien peoples and rival Earth powers. Venus is a jungle world with a sourcebook of its own, The Lure of Venus."
+    },
+    "solarquest": {
+      "slug": "solarquest",
+      "name": "Solarquest",
+      "year": 1985,
+      "by": "Valen Brost",
+      "type": "Board game",
+      "about": "A property trading game around the solar system: buy planets and moons, charge rent, and build fuel stations. Venus is one of the properties, and it has a research lab."
+    },
+    "space-1889": {
+      "slug": "space-1889",
+      "name": "Space: 1889",
+      "year": 1988,
+      "by": "Frank Chadwick",
+      "type": "Roleplaying game",
+      "about": "Victorian adventurers travel between the planets in a solar system where every world has life. Venus is one great swamp of giant reptiles and lizard men, with colonies from five powers."
+    },
+    "tm-venus-next": {
+      "slug": "tm-venus-next",
+      "name": "Terraforming Mars: Venus Next",
+      "year": 2017,
+      "by": "Jacob Fryxelius",
+      "type": "Board game expansion",
+      "about": "An expansion for Terraforming Mars that adds a Venus board, so you can work on Venus alongside Mars. Its cards include Maxwell Base, Dirigibles, Floating Habs and Giant Solar Shade."
+    },
+    "transhuman-space": {
+      "slug": "transhuman-space",
+      "name": "Transhuman Space",
+      "year": 2002,
+      "by": "David L. Pulver",
+      "type": "Roleplaying game",
+      "about": "A hard science fiction setting late in this century, when people have settled much of the solar system. On Venus, a few hardy scientists and some people in hiding live beneath the thick clouds."
+    },
+    "triplanetary": {
+      "slug": "triplanetary",
+      "name": "Triplanetary",
+      "year": 1973,
+      "by": "Marc W. Miller and John Harshman",
+      "type": "Board game",
+      "about": "Fly and fight spaceships across a map of the solar system, plotting each move by speed and direction and using gravity to turn. Venus is on the map."
+    },
+    "venus-needs-men": {
+      "slug": "venus-needs-men",
+      "name": "Venus Needs Men!",
+      "year": 2006,
+      "by": "John Velonis",
+      "type": "Board game",
+      "about": "Alien races build spaceships to raid Earth and carry off its people. The Venusians have come for the men."
+    },
+    "xtronaut": {
+      "slug": "xtronaut",
+      "name": "Xtronaut: The Game of Solar System Exploration",
+      "year": 2016,
+      "by": "Dante Lauretta",
+      "type": "Board game",
+      "about": "Collect rocket parts, build spacecraft and fly missions. A Venus gravity assist card helps on the missions that pass Venus."
+    }
+  }
+}

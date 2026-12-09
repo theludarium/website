@@ -1,0 +1,727 @@
+{
+  "id": "mercury",
+  "name": "Mercury",
+  "place": "Mercury",
+  "updated": "2026-12-09",
+  "regionWord": "regions",
+  "intro": "Nobody lives here. The days reach 430 degrees Celsius and the nights fall to 180 below. We guessed anyway. Tap any of its {n} regions to see the three games it would play most.",
+  "note": "Nobody lives here, so the ranking is our guess. The place and the games are real.",
+  "blurb": "Craters named for artists, and plains named Mercury in many languages.",
+  "shelf": "Every game on the Mercury lists is real. We found no game set only on Mercury, so the shelf is the games that stop there on the way to somewhere else, plus one named for the god.",
+  "regions": [
+    {
+      "slug": "caloris-planitia",
+      "name": "Caloris Planitia",
+      "focus": [
+        161.98,
+        31.65
+      ],
+      "zoom": 1.3,
+      "seeds": [
+        [
+          161.98,
+          31.65,
+          1.0
+        ]
+      ],
+      "summary": "The Hot Plain: a basin about 1,500 km across, ringed by mountains up to 2 km high. The Sun stands almost straight overhead here at every second closest pass. At its middle is a fan of troughs once nicknamed the Spider.",
+      "picks": [
+        {
+          "slug": "mutant-chronicles",
+          "why": "In this one, people on Mercury live in caverns under the surface. On the Hot Plain that is plain good sense."
+        },
+        {
+          "slug": "transhuman-space",
+          "why": "Plentiful energy is what the rivals want in this setting. The Hot Plain has some to spare."
+        },
+        {
+          "slug": "onward-to-venus",
+          "why": "The biggest basin on the first board in the line. They expect to go first."
+        }
+      ]
+    },
+    {
+      "slug": "borealis-planitia",
+      "name": "Borealis Planitia",
+      "focus": [
+        32.6,
+        67.3
+      ],
+      "zoom": 1.1,
+      "seeds": [
+        [
+          32.6,
+          67.3,
+          0.88
+        ],
+        [
+          100,
+          66,
+          0.8
+        ],
+        [
+          -60,
+          66,
+          0.85
+        ],
+        [
+          -105,
+          60,
+          0.7
+        ]
+      ],
+      "summary": "The Northern Plain, about 3,450 km across and by far the largest named plain on Mercury. Lava flooded it about 3.7 billion years ago and left a smooth floor, much like one of the Moon's seas.",
+      "picks": [
+        {
+          "slug": "solarquest",
+          "why": "The biggest plain on the planet. In a property game, they are the ones holding all the land."
+        },
+        {
+          "slug": "buck-rogers-battle",
+          "why": "A wide, smooth plain is a fine place to line up troops."
+        },
+        {
+          "slug": "leaving-earth",
+          "why": "Smooth lava as far as you can see. Mission planners call that a landing site."
+        }
+      ]
+    },
+    {
+      "slug": "north-polar-craters",
+      "name": "North Polar Craters",
+      "focus": [
+        0,
+        87
+      ],
+      "zoom": 1.5,
+      "seeds": [
+        [
+          0,
+          88.5,
+          0.42
+        ]
+      ],
+      "summary": "Mercury barely tilts, so the floors of craters at the pole never see the Sun. In 2012 the MESSENGER spacecraft confirmed water ice in them. The craters are named for artists: Prokofiev, Kandinsky, Chesterton and, about a degree from the pole, Tolkien.",
+      "picks": [
+        {
+          "slug": "high-frontier-4-all",
+          "why": "Ice in permanent shadow on the planet nearest the Sun. Anyone planning a factory out here does not need to hear more."
+        },
+        {
+          "slug": "space-1889",
+          "why": "A British scientific base on Mercury will want ice. They have the best known supply."
+        },
+        {
+          "slug": "triplanetary",
+          "why": "One crater here is named for Tolkien. They like any game that comes with a map."
+        }
+      ]
+    },
+    {
+      "slug": "hokusai",
+      "name": "Hokusai",
+      "focus": [
+        16.65,
+        57.84
+      ],
+      "zoom": 1.5,
+      "seeds": [
+        [
+          16.65,
+          57.84,
+          0.55
+        ]
+      ],
+      "summary": "A crater about 114 km wide with the largest system of rays yet found on Mercury. Some reach thousands of kilometers, across much of the planet. Radar from Earth found it in 1991, long before any camera saw it, and it went by the name feature B.",
+      "picks": [
+        {
+          "slug": "triplanetary",
+          "why": "Some of its rays run thousands of kilometers in straight lines. In a game about plotting long courses, the homework is done."
+        },
+        {
+          "slug": "onward-to-venus",
+          "why": "Rays in every direction. They like a game where one power spreads over every planet."
+        },
+        {
+          "slug": "mercurius",
+          "why": "Known for years only as feature B. A game whose title needs explaining feels like company."
+        }
+      ]
+    },
+    {
+      "slug": "rachmaninoff",
+      "name": "Rachmaninoff",
+      "focus": [
+        57.37,
+        27.66
+      ],
+      "zoom": 1.4,
+      "seeds": [
+        [
+          57.37,
+          27.66,
+          0.8
+        ]
+      ],
+      "summary": "A basin about 300 km wide with a ring of peaks inside it. Its floor holds the lowest point on Mercury, 5.38 km below the average surface. The bright patches around it are named with words for snake.",
+      "picks": [
+        {
+          "slug": "mercurius",
+          "why": "The lowest point on Mercury. In a game about trading shares, they tell everyone to buy low."
+        },
+        {
+          "slug": "mutant-chronicles",
+          "why": "The lowest point on the planet is a head start for people who live in caverns."
+        },
+        {
+          "slug": "space-1889",
+          "why": "The bright patches nearby are all named for snakes. A Victorian expedition would have opinions."
+        }
+      ]
+    },
+    {
+      "slug": "aparangi-planitia",
+      "name": "Apārangi Planitia",
+      "focus": [
+        70.62,
+        6.7
+      ],
+      "zoom": 1.3,
+      "seeds": [
+        [
+          70.62,
+          6.7,
+          1.0
+        ],
+        [
+          40,
+          8,
+          0.9
+        ]
+      ],
+      "summary": "A plain about 1,077 km across, named in 2017 with the Māori word for the planet Mercury. Plains on Mercury take their names from words for Mercury, or for its messenger god, in many languages.",
+      "picks": [
+        {
+          "slug": "mercurius",
+          "why": "Most plains here are named Mercury in some language. They collect the Latin one too."
+        },
+        {
+          "slug": "solarquest",
+          "why": "On this board Mercury is a single property. They would like the plains sold one at a time."
+        },
+        {
+          "slug": "buck-rogers-battle",
+          "why": "Named in 2017, long after this 1988 game was printed. They are asking about a new edition."
+        }
+      ]
+    },
+    {
+      "slug": "raditladi",
+      "name": "Raditladi",
+      "focus": [
+        119.06,
+        27.15
+      ],
+      "zoom": 1.4,
+      "seeds": [
+        [
+          119.06,
+          27.15,
+          0.7
+        ]
+      ],
+      "summary": "A young basin, probably under a billion years old, found on MESSENGER's first flyby in 2008 on ground no spacecraft had seen. It is named for Leetile Disang Raditladi, a playwright and poet from Botswana.",
+      "picks": [
+        {
+          "slug": "high-frontier-4-all",
+          "why": "No spacecraft had seen this ground before 2008. A game about flying rockets to new sites takes note."
+        },
+        {
+          "slug": "rocket-age",
+          "why": "Named for a playwright. They prefer a game with heroes, villains and a good third act."
+        },
+        {
+          "slug": "solarquest",
+          "why": "Young, by basin standards. Still saving up for a first property."
+        }
+      ]
+    },
+    {
+      "slug": "suisei-planitia",
+      "name": "Suisei Planitia",
+      "focus": [
+        -147.81,
+        60.88
+      ],
+      "zoom": 1.4,
+      "seeds": [
+        [
+          -147.81,
+          60.88,
+          0.8
+        ],
+        [
+          -150,
+          53,
+          0.7
+        ]
+      ],
+      "summary": "A plain named with the Japanese word for Mercury. MESSENGER, the first spacecraft to orbit Mercury, ended its mission by crashing here on April 30, 2015. It probably left a new crater about 16 meters wide.",
+      "picks": [
+        {
+          "slug": "leaving-earth",
+          "why": "A game where missions can end badly, played where one ran out of fuel and crashed, as expected."
+        },
+        {
+          "slug": "jovian-chronicles",
+          "why": "Mercury's settlers export metals in this setting. In 2015 a spacecraft's worth arrived free."
+        },
+        {
+          "slug": "triplanetary",
+          "why": "MESSENGER came in at 14,000 km/h. They have notes on plotting a gentler approach."
+        }
+      ]
+    },
+    {
+      "slug": "tir-planitia",
+      "name": "Tir Planitia",
+      "focus": [
+        -176.69,
+        -1.04
+      ],
+      "zoom": 1.4,
+      "seeds": [
+        [
+          -176.69,
+          -1.04,
+          0.75
+        ],
+        [
+          -150,
+          18,
+          0.8
+        ]
+      ],
+      "summary": "A plain between the old Tolstoj basin and the crater Mozart, named with the Persian word for Mercury. Until 2017 the official gazetteer called the word Norse, then corrected the error.",
+      "picks": [
+        {
+          "slug": "triplanetary",
+          "why": "Their name carried the wrong label until 2017. They are careful with maps now, and this game is all map."
+        },
+        {
+          "slug": "onward-to-venus",
+          "why": "Between a Tolstoy and a Mozart. With neighbors like that, they chose the game with the grandest title."
+        },
+        {
+          "slug": "mercurius",
+          "why": "Even the official list had the origin of their name wrong until 2017. A game named in Latin has their sympathy."
+        }
+      ]
+    },
+    {
+      "slug": "tolstoj",
+      "name": "Tolstoj",
+      "focus": [
+        -164.64,
+        -16.23
+      ],
+      "zoom": 1.4,
+      "seeds": [
+        [
+          -164.64,
+          -16.23,
+          0.8
+        ],
+        [
+          -175,
+          -40,
+          0.9
+        ]
+      ],
+      "summary": "An old basin with two ragged rings, named for Leo Tolstoy in the official spelling. A whole period of Mercury's history, the Tolstojan, about 4 billion years ago, is named for it.",
+      "picks": [
+        {
+          "slug": "buck-rogers-battle",
+          "why": "Named for the author of War and Peace. In this game it is mostly war."
+        },
+        {
+          "slug": "jovian-chronicles",
+          "why": "A long story with many factions at odds. They know the genre."
+        },
+        {
+          "slug": "space-1889",
+          "why": "A whole age of the planet is named for them. Old ground likes a game set in 1889."
+        }
+      ]
+    },
+    {
+      "slug": "beethoven",
+      "name": "Beethoven",
+      "focus": [
+        -124.21,
+        -20.86
+      ],
+      "zoom": 1.3,
+      "seeds": [
+        [
+          -124.21,
+          -20.86,
+          1.0
+        ],
+        [
+          -95,
+          -5,
+          0.9
+        ],
+        [
+          -115,
+          -48,
+          0.9
+        ]
+      ],
+      "summary": "At about 630 km, the third largest named basin on Mercury, after Caloris and Rembrandt. Its rim is buried under its own debris and later plains, and is barely visible.",
+      "picks": [
+        {
+          "slug": "high-frontier-4-all",
+          "why": "The third biggest named basin on the planet, with a rim you can hardly see. A good site hides in plain sight."
+        },
+        {
+          "slug": "mutant-chronicles",
+          "why": "Big, shallow and half buried. They root for the people living underground."
+        },
+        {
+          "slug": "rocket-age",
+          "why": "Third largest and tired of hearing about Caloris. They want a game where the underdog wins."
+        }
+      ]
+    },
+    {
+      "slug": "kuiper",
+      "name": "Kuiper",
+      "focus": [
+        -31.32,
+        -11.34
+      ],
+      "zoom": 1.4,
+      "seeds": [
+        [
+          -31.32,
+          -11.34,
+          0.85
+        ],
+        [
+          -20,
+          -0.5,
+          0.7
+        ],
+        [
+          -55,
+          -3,
+          0.85
+        ]
+      ],
+      "summary": "One of the brightest spots on Mercury, a crater 62 km wide named for Gerard Kuiper of the Mariner 10 team. About 670 km to the northeast is tiny Hun Kal, whose name means 20 in Mayan. Its center marks the 20th meridian, the line that fixes every longitude on Mercury.",
+      "picks": [
+        {
+          "slug": "triplanetary",
+          "why": "Every map of Mercury is measured from a little crater on their map sheet. They take a game with a good map seriously."
+        },
+        {
+          "slug": "solarquest",
+          "why": "One of the brightest spots on the planet. In a property game that is a premium lot."
+        },
+        {
+          "slug": "leaving-earth",
+          "why": "Named for a man on the first Mercury mission team. They play the mission planning game in his honor."
+        }
+      ]
+    },
+    {
+      "slug": "the-weird-terrain",
+      "name": "The Weird Terrain",
+      "focus": [
+        -18.02,
+        -31.65
+      ],
+      "zoom": 1.5,
+      "seeds": [
+        [
+          -18.02,
+          -31.65,
+          0.55
+        ],
+        [
+          -26.3,
+          -30.5,
+          0.5
+        ]
+      ],
+      "summary": "Hilly, grooved ground on the exact opposite side of the planet from the Caloris basin. The Mariner 10 team called it the weird terrain. The leading idea is that shock waves from the Caloris impact ran around the planet and met here.",
+      "picks": [
+        {
+          "slug": "rocket-age",
+          "why": "Official maps call it hilly and lineated terrain. They prefer weird, and they prefer pulp."
+        },
+        {
+          "slug": "mutant-chronicles",
+          "why": "Something hit the far side of the planet and the ground here went strange. They read that as a campaign hook."
+        },
+        {
+          "slug": "onward-to-venus",
+          "why": "The strangest ground on the planet wants the strangest empire game in the solar system."
+        }
+      ]
+    },
+    {
+      "slug": "debussy",
+      "name": "Debussy",
+      "focus": [
+        12.54,
+        -33.95
+      ],
+      "zoom": 1.4,
+      "seeds": [
+        [
+          12.54,
+          -33.95,
+          0.8
+        ],
+        [
+          30,
+          -15,
+          0.85
+        ]
+      ],
+      "summary": "A crater with bright rays that reach hundreds of kilometers across the southern hemisphere. Radar from Earth found it in 1969 as feature A, and it stars in the first photograph ever taken from Mercury orbit, in 2011.",
+      "picks": [
+        {
+          "slug": "solarquest",
+          "why": "In the very first photo taken from Mercury orbit. They have been hard to deal with in property talks ever since."
+        },
+        {
+          "slug": "mercurius",
+          "why": "The only named feature on a plain named for an Etruscan messenger god. A game named for the Roman one felt right."
+        },
+        {
+          "slug": "rocket-age",
+          "why": "Feature A, before feature B was even found. They like to be the hero of the story."
+        }
+      ]
+    },
+    {
+      "slug": "rembrandt",
+      "name": "Rembrandt",
+      "focus": [
+        87.87,
+        -32.89
+      ],
+      "zoom": 1.3,
+      "seeds": [
+        [
+          87.87,
+          -32.89,
+          1.0
+        ],
+        [
+          120,
+          -10,
+          0.9
+        ],
+        [
+          140,
+          -40,
+          0.95
+        ]
+      ],
+      "summary": "The second largest named basin on Mercury, about 716 km wide, found on a MESSENGER flyby in 2008. A giant cliff named Enterprise Rupes cuts across it, named for a survey ship. Cliffs on Mercury are named for ships of discovery.",
+      "picks": [
+        {
+          "slug": "buck-rogers-battle",
+          "why": "A cliff called Enterprise runs through the basin. They wanted a game with plenty of spaceships."
+        },
+        {
+          "slug": "jovian-chronicles",
+          "why": "The second largest named basin on the planet stayed hidden until 2008. A setting that runs on intrigue appeals."
+        },
+        {
+          "slug": "transhuman-space",
+          "why": "Named for a painter of light and shadow, on a planet with plenty of both. They like a setting that takes its science seriously."
+        }
+      ]
+    },
+    {
+      "slug": "discovery-rupes",
+      "name": "Discovery Rupes",
+      "focus": [
+        -37.24,
+        -54.7
+      ],
+      "zoom": 1.4,
+      "seeds": [
+        [
+          -37.24,
+          -54.7,
+          0.9
+        ],
+        [
+          -70,
+          -55,
+          0.9
+        ]
+      ],
+      "summary": "A cliff hundreds of kilometers long and about 2 km high, named for one of Captain Cook's ships. It formed as Mercury cooled and shrank, wrinkling the surface.",
+      "picks": [
+        {
+          "slug": "space-1889",
+          "why": "A cliff named for Captain Cook's ship is the natural home of the Victorian explorers' game."
+        },
+        {
+          "slug": "onward-to-venus",
+          "why": "Named for a ship of exploration. They sign up for any expedition, even one aimed at Venus."
+        },
+        {
+          "slug": "solarquest",
+          "why": "The planet is shrinking. In a property game they ask whether the rent shrinks with it."
+        }
+      ]
+    },
+    {
+      "slug": "chao-meng-fu",
+      "name": "Chao Meng-Fu",
+      "focus": [
+        0,
+        -86
+      ],
+      "zoom": 1.4,
+      "seeds": [
+        [
+          0,
+          -88.4,
+          0.6
+        ],
+        [
+          90,
+          -70,
+          0.8
+        ],
+        [
+          -150,
+          -72,
+          0.8
+        ]
+      ],
+      "summary": "A crater almost on the south pole, named for the painter and calligrapher Zhao Mengfu. About 40 percent of it lies in permanent shadow at minus 171 Celsius, and radar suggests ice. Science fiction writers keep setting stories under it.",
+      "picks": [
+        {
+          "slug": "mutant-chronicles",
+          "why": "Writers keep putting oceans and mines under this crater. A game with people living under Mercury belongs on the shelf."
+        },
+        {
+          "slug": "transhuman-space",
+          "why": "A cold crater on a hot planet is where the careful people in this setting would settle."
+        },
+        {
+          "slug": "leaving-earth",
+          "why": "Permanent shadow at minus 171. They want a lander with a good heater."
+        }
+      ]
+    }
+  ],
+  "games": {
+    "buck-rogers-battle": {
+      "slug": "buck-rogers-battle",
+      "name": "Buck Rogers: Battle for the 25th Century",
+      "year": 1988,
+      "by": "Jeff Grubb",
+      "type": "Board game",
+      "about": "Move troops, ships and leaders to control the inner solar system while the planets travel along their orbits."
+    },
+    "high-frontier-4-all": {
+      "slug": "high-frontier-4-all",
+      "name": "High Frontier 4 All",
+      "by": "Phil Eklund",
+      "type": "Board game",
+      "about": "Build rockets and fly them to sites all over the solar system to set up factories and colonies."
+    },
+    "jovian-chronicles": {
+      "slug": "jovian-chronicles",
+      "name": "Jovian Chronicles",
+      "year": 1997,
+      "by": "Marc A. Vezina",
+      "type": "Roleplaying game",
+      "about": "Giant robot suits and space fleets in a settled solar system where Earth and the colonies around Jupiter are at odds. Mercury is a small settlement that exports metals and houses the powerful Merchant Guild."
+    },
+    "leaving-earth": {
+      "slug": "leaving-earth",
+      "name": "Leaving Earth",
+      "year": 2015,
+      "by": "Joseph Fatula",
+      "type": "Board game",
+      "about": "Run a space agency in the space race. Plan the mission, do the math, and hope the rocket holds. Mercury is one of the places you can reach."
+    },
+    "mercurius": {
+      "slug": "mercurius",
+      "name": "Mercurius",
+      "year": 2012,
+      "by": "Łukasz Woźniak",
+      "type": "Board game",
+      "about": "Rich citizens of 17th century Amsterdam trade East India Company shares and exotic goods. The title is the Latin name of Mercury, the god of trade."
+    },
+    "mutant-chronicles": {
+      "slug": "mutant-chronicles",
+      "name": "Mutant Chronicles",
+      "year": 1993,
+      "by": "Target Games",
+      "type": "Roleplaying game",
+      "about": "Soldiers and agents of five rival megacorporations fight each other and the Dark Legion across a settled solar system. On Mercury, people live in caverns under the surface."
+    },
+    "onward-to-venus": {
+      "slug": "onward-to-venus",
+      "name": "Onward to Venus",
+      "year": 2014,
+      "by": "Martin Wallace",
+      "type": "Board game",
+      "about": "Colonial powers claim tiles, take mines and factories, and fight over the planets and moons of a pulp solar system. Mercury is the first board in the line."
+    },
+    "rocket-age": {
+      "slug": "rocket-age",
+      "name": "Rocket Age",
+      "year": 2013,
+      "by": "Ken Spencer",
+      "type": "Roleplaying game",
+      "about": "Pulp heroes fly rockets around a 1930s solar system full of alien peoples and rival Earth powers."
+    },
+    "solarquest": {
+      "slug": "solarquest",
+      "name": "Solarquest",
+      "year": 1985,
+      "by": "Valen Brost",
+      "type": "Board game",
+      "about": "A property trading game around the solar system: buy planets and moons, charge rent, and build fuel stations. Mercury is one of the properties."
+    },
+    "space-1889": {
+      "slug": "space-1889",
+      "name": "Space: 1889",
+      "year": 1988,
+      "by": "Frank Chadwick",
+      "type": "Roleplaying game",
+      "about": "Victorian adventurers travel between the planets in a solar system where every world has life. Mercury has only simple life, and a British scientific base."
+    },
+    "transhuman-space": {
+      "slug": "transhuman-space",
+      "name": "Transhuman Space",
+      "year": 2002,
+      "by": "David L. Pulver",
+      "type": "Roleplaying game",
+      "about": "A hard science fiction setting late in this century, when people have settled much of the solar system. On Mercury, rivals keep an uneasy truce over its metals and plentiful energy."
+    },
+    "triplanetary": {
+      "slug": "triplanetary",
+      "name": "Triplanetary",
+      "year": 1973,
+      "by": "Marc W. Miller and John Harshman",
+      "type": "Board game",
+      "about": "Fly and fight spaceships across a map of the solar system, plotting each move by speed and direction and using gravity to turn. Mercury is on the map."
+    }
+  }
+}

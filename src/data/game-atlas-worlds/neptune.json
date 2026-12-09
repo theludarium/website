@@ -1,0 +1,340 @@
+{
+  "id": "neptune",
+  "name": "Neptune",
+  "place": "Neptune",
+  "updated": "2026-12-09",
+  "regionWord": "regions and storms",
+  "intro": "Nobody lives here. It is very far and very windy. We guessed anyway. Tap any of its {n} regions and storms to see the three games it would play most.",
+  "note": "Nobody lives here, so the ranking is our guess. The place and the games are real.",
+  "blurb": "Backward winds, and dark storms that come and go.",
+  "shelf": "Every game on the Neptune lists is real. A few fly this far out. Most of the rest are here for the sea god: Neptune to the Romans, Poseidon to the Greeks. One shares a moon's name.",
+  "regions": [
+    {
+      "slug": "north-polar-region",
+      "name": "North Polar Region",
+      "focus": [
+        0,
+        52.5
+      ],
+      "zoom": 1.2,
+      "band": [
+        50,
+        90
+      ],
+      "summary": "Each season on Neptune lasts about 40 years, and this pole has been tipped away from the Sun since the 1960s. Only at high latitudes like these do the winds blow the same way the planet spins.",
+      "picks": [
+        {
+          "slug": "proteus",
+          "why": "A winter that lasts forty years leaves time for chess. They made it harder by using dice."
+        },
+        {
+          "slug": "the-crew",
+          "why": "In the story a spacecraft in orbit around Neptune has damaged sensors. After 60 years in the dark, they sympathize."
+        },
+        {
+          "slug": "destination-neptune",
+          "why": "The game runs four generations. One trip around the Sun takes Neptune 165 years, so they call that a brisk pace."
+        }
+      ]
+    },
+    {
+      "slug": "northern-mid-latitudes",
+      "name": "Northern Mid-Latitudes",
+      "focus": [
+        0,
+        24.4
+      ],
+      "zoom": 1.1,
+      "band": [
+        15,
+        50
+      ],
+      "summary": "In 2018 the Hubble telescope watched a new dark spot form at 23 degrees north, about the size of the old Great Dark Spot. It was the first one followed from birth. Storms like it turn up every four to six years.",
+      "picks": [
+        {
+          "slug": "seti",
+          "why": "Hubble watched their dark spot from the day it was born. They are used to being scanned."
+        },
+        {
+          "slug": "solarquest",
+          "why": "A new dark storm every four to six years makes land values hard to predict. They stick to buying moons."
+        },
+        {
+          "slug": "neptun",
+          "why": "A trading game named for the sea god, spelled the German way. They forgive the missing letter."
+        }
+      ]
+    },
+    {
+      "slug": "equatorial-region",
+      "name": "Equatorial Region",
+      "focus": [
+        0,
+        0.0
+      ],
+      "zoom": 1.1,
+      "band": [
+        -15,
+        15
+      ],
+      "summary": "The winds along the equator blow backward, against the planet's spin, at about 400 meters a second. Dark storms that drift too close to the equator may break apart.",
+      "picks": [
+        {
+          "slug": "poseidon",
+          "why": "A game about sending out trading fleets. With a 400 meter a second wind behind them, nothing is ever late."
+        },
+        {
+          "slug": "high-frontier-4-all",
+          "why": "Rocket builders like a place where the air is already doing 400 meters a second."
+        },
+        {
+          "slug": "leaving-earth-outer-planets",
+          "why": "Storms that wander in here fall apart. They prefer a game where you plan the route first."
+        }
+      ]
+    },
+    {
+      "slug": "great-dark-spot",
+      "name": "Great Dark Spot",
+      "focus": [
+        0,
+        -21
+      ],
+      "zoom": 1.6,
+      "spot": [
+        0,
+        -21,
+        15,
+        7.6
+      ],
+      "summary": "A dark storm about as long as Earth is wide, found by Voyager 2 in 1989 at about 20 degrees south. Winds near it reached 2,100 km/h. When Hubble looked for it in November 1994, it was gone.",
+      "picks": [
+        {
+          "slug": "proteus",
+          "why": "A game about pieces that turn into something else. By 1994 the spot had turned into nothing, which it calls the winning move."
+        },
+        {
+          "slug": "the-crew",
+          "why": "A crew flies out to find a planet nobody has ever seen. Hubble came to find the spot in 1994 and saw nothing. They root for the crew."
+        },
+        {
+          "slug": "poseidons-kingdom",
+          "why": "The villain of this game is a kraken. Locals say that explains where the spot went."
+        }
+      ]
+    },
+    {
+      "slug": "southern-mid-latitudes",
+      "name": "Southern Mid-Latitudes",
+      "focus": [
+        0,
+        -24.4
+      ],
+      "zoom": 1.1,
+      "band": [
+        -50,
+        -15
+      ],
+      "summary": "The stretch where Voyager 2 found Neptune's weather in 1989. The Great Dark Spot and the Scooter both rode through it, moving east at different speeds, so they only sometimes lined up. In 2016 Hubble confirmed a new dark storm in this hemisphere.",
+      "picks": [
+        {
+          "slug": "tm-colonies",
+          "why": "A colony on Triton, with three storms to watch on the way home."
+        },
+        {
+          "slug": "spacecorp",
+          "why": "Their storms kept lapping each other. They respect a company that plans in eras."
+        },
+        {
+          "slug": "destination-neptune",
+          "why": "Voyager came by once in 1989 and kept going. They want a game where somebody finally stays."
+        }
+      ]
+    },
+    {
+      "slug": "the-scooter",
+      "name": "The Scooter",
+      "focus": [
+        70,
+        -42
+      ],
+      "zoom": 1.8,
+      "spot": [
+        70,
+        -42,
+        12.5,
+        6
+      ],
+      "summary": "A bright patch of cloud at 42 degrees south, seen by Voyager 2 in 1989. It picked up its nickname because it moved faster than the Great Dark Spot.",
+      "picks": [
+        {
+          "slug": "leaving-earth-outer-planets",
+          "why": "It was named for outrunning a storm as long as Earth is wide. It likes the game with the slingshots."
+        },
+        {
+          "slug": "poseidon",
+          "why": "The cloud that outran the Great Dark Spot wants to command the fleets."
+        },
+        {
+          "slug": "seti",
+          "why": "A bright cloud, nicknamed by the team behind a passing probe. It has been hoping for another probe ever since."
+        }
+      ]
+    },
+    {
+      "slug": "dark-spot-2",
+      "name": "Dark Spot 2",
+      "focus": [
+        110,
+        -54
+      ],
+      "zoom": 1.8,
+      "spot": [
+        110,
+        -54,
+        14,
+        6.5
+      ],
+      "summary": "The smaller of the two dark storms Voyager 2 found, at 54 degrees south. Its bright core earned it the nickname Wizard's Eye, and it lapped the Great Dark Spot about every five days.",
+      "picks": [
+        {
+          "slug": "proteus",
+          "why": "The Wizard's Eye likes a game where a pawn can turn into a queen. Magic is magic."
+        },
+        {
+          "slug": "solarquest",
+          "why": "It lapped the bigger storm every five days. It treats a lap of the board the same way."
+        },
+        {
+          "slug": "poseidons-kingdom",
+          "why": "An eye in the deep is exactly what a game about a kraken was missing."
+        }
+      ]
+    },
+    {
+      "slug": "south-polar-region",
+      "name": "South Polar Region",
+      "focus": [
+        0,
+        -52.5
+      ],
+      "zoom": 1.2,
+      "band": [
+        -90,
+        -50
+      ],
+      "summary": "In 2007 the air over the south pole was found to be about 10 degrees warmer than the rest of the planet, because this pole has been in sunlight since the 1960s. That is warm enough to let methane escape upward.",
+      "picks": [
+        {
+          "slug": "neptun",
+          "why": "The warm end of the planet plays the game set in the Mediterranean."
+        },
+        {
+          "slug": "destination-neptune",
+          "why": "The warm spot in Neptune's skies. If anyone ever builds the base, they expect it here."
+        },
+        {
+          "slug": "tm-colonies",
+          "why": "They have had 60 years of sunshine without any help. Terraformers are welcome to take notes."
+        }
+      ]
+    }
+  ],
+  "games": {
+    "destination-neptune": {
+      "slug": "destination-neptune",
+      "name": "Destination: Neptune",
+      "year": 2014,
+      "by": "Ian Brody",
+      "type": "Board game",
+      "about": "Play cards to fund missions and build bases, factories and colonies around the solar system over four generations. Neptune is the far goal in the title."
+    },
+    "high-frontier-4-all": {
+      "slug": "high-frontier-4-all",
+      "name": "High Frontier 4 All",
+      "by": "Phil Eklund",
+      "type": "Board game",
+      "about": "Build rockets and fly them to sites all over the solar system to set up factories and colonies."
+    },
+    "leaving-earth-outer-planets": {
+      "slug": "leaving-earth-outer-planets",
+      "name": "Leaving Earth: Outer Planets",
+      "year": 2016,
+      "by": "Joseph Fatula",
+      "type": "Board game expansion",
+      "about": "An expansion for Leaving Earth where you plan and fly the probes of the 1970s and 1980s to the giant planets. Neptune is the farthest fly-by, at the end of a slingshot chain past every outer planet."
+    },
+    "neptun": {
+      "slug": "neptun",
+      "name": "Neptun",
+      "year": 2014,
+      "by": "Dirk Henn",
+      "type": "Board game",
+      "about": "Roman traders sail the Mediterranean delivering goods to cities and temples. It is named for the sea god, in the German spelling."
+    },
+    "poseidon": {
+      "slug": "poseidon",
+      "name": "Poseidon",
+      "year": 2010,
+      "by": "Helmut Ohley and Lonny Orgler",
+      "type": "Board game",
+      "about": "A game in the 18XX family with no track and no trains. You lead a people, send out fleets and build trading posts. Poseidon is the Greek name for the god the Romans called Neptune."
+    },
+    "poseidons-kingdom": {
+      "slug": "poseidons-kingdom",
+      "name": "Poseidon's Kingdom",
+      "year": 2011,
+      "by": "Fraser Lamont and Gordon Lamont",
+      "type": "Board game",
+      "about": "Send sea creatures to collect the dice a wave drops, and spend them to free your friends from a kraken."
+    },
+    "proteus": {
+      "slug": "proteus",
+      "name": "Proteus",
+      "year": 2001,
+      "by": "Francis K. Lalumiere",
+      "type": "Dice game",
+      "about": "A two-player game on a chessboard where your pieces are dice, and each turn you may turn one to show a stronger chess piece. Proteus is also a moon of Neptune."
+    },
+    "seti": {
+      "slug": "seti",
+      "name": "SETI: Search for Extraterrestrial Intelligence",
+      "year": 2024,
+      "by": "Tomáš Holek",
+      "type": "Board game",
+      "about": "Launch probes across a turning solar system, land on planets and moons, and scan the stars for signs of life. Landing on a moon of Neptune is one of the big prizes."
+    },
+    "solarquest": {
+      "slug": "solarquest",
+      "name": "Solarquest",
+      "year": 1985,
+      "by": "Valen Brost",
+      "type": "Board game",
+      "about": "A property trading game around the solar system: buy planets and moons, charge rent, and build fuel stations. Neptune's moons Triton and Nereid are on the board."
+    },
+    "spacecorp": {
+      "slug": "spacecorp",
+      "name": "SpaceCorp: 2025-2300 AD",
+      "year": 2018,
+      "by": "John Butterfield",
+      "type": "Board game",
+      "about": "Run a space company through three eras: out to Mars, across the outer solar system, then on to the nearest stars. The second era's board has a region for Neptune."
+    },
+    "tm-colonies": {
+      "slug": "tm-colonies",
+      "name": "Terraforming Mars: Colonies",
+      "year": 2018,
+      "by": "Jacob Fryxelius and Jonathan Fryxelius",
+      "type": "Board game expansion",
+      "about": "An expansion for Terraforming Mars where you build colonies on moons and send trade fleets out to them. Triton, Neptune's big moon, is one of them."
+    },
+    "the-crew": {
+      "slug": "the-crew",
+      "name": "The Crew: The Quest for Planet Nine",
+      "year": 2019,
+      "by": "Thomas Sing",
+      "type": "Cooperative card game",
+      "about": "A cooperative trick-taking game told as 50 missions on a trip across the solar system. In the story the crew reaches Neptune, where a spacecraft in orbit has damaged sensors."
+    }
+  }
+}

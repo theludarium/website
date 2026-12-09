@@ -99,6 +99,10 @@ Live since 2026-11-30. Three research passes done (the third on 2026-12-01, for 
 | United States | 5 | 5 | 6 | 4 | 0 |
 | Japan | 5 | 5 | 7 | 3 | 0 |
 
+## Past Earth
+
+The trip out from Earth has nine worlds that can be landed on (the Moon, Mars, Jupiter, Saturn, Uranus, Neptune, Venus, Mercury and the Sun), 141 regions in all, each with three games it "would play". These are not research lists and are not part of the table above: the places and games are real and sourced, and the rankings are a joke the page owns up to. Rules, sources and how to change them: [WORLDS.md](WORLDS.md) and [MARS.md](MARS.md). They are not country waves, so the stop on new waves below still stands.
+
 ## Short lists
 
 - Kenya modern: 4. Ethiopia modern: none. DR Congo: 3 traditional, 1 modern. Tanzania: 4 and 2. Myanmar modern: 4. Sudan modern: 1. Peru modern: 4. Wave 4: Algeria modern 1; Morocco modern 2; Iraq modern 2; Uzbekistan 4 and 4; Ghana modern 2; Venezuela 4 and 2. Wave 5: Nepal modern 3; Sri Lanka modern 3; Ivory Coast 3 and 1; Cameroon 4 and 1; Kazakhstan traditional 4. Wave 6: Romania modern 3; Greece modern 4; Ecuador 4 and 3; Guatemala 2 and 4; Portugal modern 3. Wave 7: Hungary modern 2; Cuba 4 and 1; Dominican Republic modern 2; Bolivia modern 3. Wave 8: Austria modern 2; Switzerland modern 2; Serbia modern 3; Bulgaria modern 1; Honduras 1 and 1; Paraguay modern 4. Wave 9: Denmark 4 and 4; Norway modern 3; Slovakia 4 and 2; Nicaragua 2 and none; El Salvador 3 and 1. Wave 10: New Zealand modern 4; Costa Rica 2 and 2; Panama 2 and 1; Singapore 4 and 2; Croatia modern 2. Wave 11: Jordan modern none; Lebanon modern 1; Uruguay 4 and 3; Puerto Rico 4 and 3; Lithuania modern 4; Jamaica modern 1. Wave 12: Tunisia modern 1; Georgia 3 and none; Armenia 4 and none; Estonia 2 and 2; Latvia modern 3; Trinidad and Tobago 3 and 1. No source showed wider play; the pages say so.

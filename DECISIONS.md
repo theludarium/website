@@ -782,6 +782,20 @@ Levi asked for Mars to work like Earth's countries, with known areas of Mars and
 - **Quiet on the Earth page.** One text link by the country finder ("Or visit Mars") and one section under the country list. No per-region pages, no articles, no affiliate links, so the new-page pause holds.
 - **Country waves stay stopped.** This does not restart them; no new countries unless Levi asks.
 
+## 2026-12-09: Every world on the Game Atlas can be landed on
+
+Levi liked Mars and asked for the same idea on the Moon, the rest of the planets, and the Sun: find games related to each world, use real regions, and assign the games to them.
+
+- **Nine worlds, one set of code.** The Mars code became shared (`src/lib/game-atlas-worlds.ts`, `src/lib/game-atlas-world-geo.ts`, `src/scripts/game-atlas-world.ts`), and each world is one data file in `src/data/game-atlas-worlds/`. The Moon has 36 regions, Mercury 17, Venus 21, Jupiter 12, Saturn 10, Uranus 7, Neptune 8, the Sun 8. With Mars that is 141 regions.
+- **The Mars rule holds everywhere.** Real places, real games, made-up rankings, and the page says so. Summaries and game facts are sourced in `docs/game-atlas/WORLDS.md`; every fact a joke leans on has to be true. A second, independent fact-check pass ran before anything shipped and raised 134 points (19 of them plain errors); all were fixed in the data.
+- **Real regions means different things on different worlds.** Rocky worlds use named seas, basins, craters and landing sites. The giant planets have no ground, so their regions are the named belts, zones and storms, plus Saturn's and Uranus's rings, which can be tapped. The Sun's are its sunspot belts, polar crowns, poles and corona.
+- **Not enough games are set on some worlds, and the shelves say so.** Mercury has no game of its own, so its shelf is the games that stop there, plus one named for the god. Uranus leans on Shakespeare, because its moons are named from his plays. The Sun's shelf includes games that only move a sun around the table. Each shelf's note says which kind of link it is.
+- **No BoardGameGeek data, still.** Two sources traced back to it or to a fan's code (the High Frontier site list and the Buck Rogers board), so those games are described in general terms only.
+- **Venus was a third of a turn off.** Its dot map started at 240 E. The planet script now takes a left-edge longitude and `planets.bin` was rebuilt, so real coordinates land on the right dots.
+- **The analytics event was renamed** from `atlas_mars` to `atlas_world`, with a `world` parameter. `atlas_mars` ran for one day.
+- **Quiet on the Earth page, as before.** One picker by the country finder ("Or leave Earth") and one section under the country list ("And past Earth"), folded up by world. No per-region pages, no articles, no affiliate links, no prices, so the new-page pause holds.
+- **Country waves stay stopped.** These worlds are not country waves; no new countries unless Levi asks.
+
 ## 2026-12-09: The Cube Commonwealth Passport joins the Books page, with a free PDF
 
 - **A second book, on the first book's design.** Levi published the Cube Commonwealth Passport (2027 Edition) on Amazon and asked for it on the Books page, "following the website design" of the malaphor book. Its page is `/books/cube-commonwealth-passport/`. The shared layout moved out of the malaphor page into `src/styles/book-page.css` so both pages (and the next book) use one set of styles; each page keeps only its own blocks.

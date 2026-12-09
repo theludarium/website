@@ -16,7 +16,8 @@
 //                File:Mars Viking MDIM21 ClrMosaic 1km.jpg
 //   jupiter.jpg  NASA/JPL/Space Science Institute, Cassini cylindrical map PIA07782
 //                File:Jupiter Cylindrical Map - Dec 2000 PIA07782.jpg
-//   venus.jpg    NASA/JPL, Magellan radar map
+//   venus.jpg    NASA/JPL, Magellan radar map. Its left edge is 240 E, not 180 W
+//                (Maxwell Montes, at 3 E, sits a third of the way across).
 //                File:Cylindrical Map of Venus.jpg
 //   mercury.png  NASA/JHUAPL/Carnegie, MESSENGER global mosaic
 //                File:Mercury global map 2013-05-14 bright.png
@@ -25,6 +26,10 @@
 //   uint32 dots per world, then for each world in ORDER, ceil(dots / 4) bytes.
 // The grid itself is not stored: src/scripts/game-atlas-space.ts rebuilds it
 // from the same two numbers (ROWS and NLON below), so keep them in step.
+//
+// Longitudes matter: each world's regions (src/data/game-atlas-worlds/) are
+// placed by real east longitude, so a dot at 30 E in the grid must show what is
+// at 30 E on the world. Set `left` for any map that does not start at 180 W.
 
 import { writeFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
@@ -85,13 +90,14 @@ function tone(darkness, p, dither) {
 }
 
 // A world sampled from a map. `invert` puts dots on the bright ground instead.
-async function fromMap(file, { invert = false, lo = 0.03, hi = 0.97, gamma = 1, dither = 1.1, polar = 90, blur = 1 } = {}) {
+// `left` is the east longitude at the map's left edge.
+async function fromMap(file, { invert = false, lo = 0.03, hi = 0.97, gamma = 1, dither = 1.1, polar = 90, blur = 1, left = -180 } = {}) {
   const W = 720;
   const H = 360;
   const px = await sharp(join(dir, file)).greyscale().resize(W, H, { fit: 'fill' }).blur(blur).raw().toBuffer();
   const raw = grid.map((p) => {
     if (Math.abs(p.lat) > polar) return -1; // no data this close to the pole
-    const x = Math.min(W - 1, Math.floor(((p.lon + 180) / 360) * W));
+    const x = Math.min(W - 1, Math.floor(((((p.lon - left) % 360) + 360) % 360) / 360 * W));
     const y = Math.min(H - 1, Math.floor(((90 - p.lat) / 180) * H));
     return px[y * W + x] / 255;
   });
@@ -162,7 +168,7 @@ const sources = {
   moon: ['moon.jpg', { lo: 0.02, hi: 0.9, gamma: 0.9 }],
   mars: ['mars.jpg', { lo: 0.03, hi: 0.93, gamma: 0.95 }],
   jupiter: ['jupiter.jpg', { lo: 0.04, hi: 0.96, gamma: 1, blur: 0.8 }],
-  venus: ['venus.jpg', { invert: true, lo: 0.05, hi: 0.985, gamma: 1.35, polar: 84 }],
+  venus: ['venus.jpg', { invert: true, lo: 0.05, hi: 0.985, gamma: 1.35, polar: 84, left: 240 }],
   mercury: ['mercury.png', { lo: 0.04, hi: 0.96, gamma: 1, polar: 83 }],
 };
 

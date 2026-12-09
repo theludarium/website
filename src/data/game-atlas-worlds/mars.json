@@ -1,5 +1,13 @@
 {
+  "id": "mars",
+  "name": "Mars",
+  "place": "Mars",
   "updated": "2026-12-08",
+  "regionWord": "regions",
+  "intro": "Nobody lives here yet, so we guessed. Tap any of its {n} regions to see the three Mars games it would play most.",
+  "note": "Nobody lives here yet, so the ranking is our guess. The place and the games are real.",
+  "blurb": "Volcanoes, canyons, and every rover's parking spot.",
+  "shelf": "Every game on the Mars lists is a real game about Mars.",
   "regions": [
     {
       "slug": "olympus-mons",
