@@ -2,6 +2,7 @@
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import NewsletterForm from '@/components/NewsletterForm.astro';
 import { ATLAS, countriesByName } from '@/lib/game-atlas';
+import { MARS, marsRegionsByName } from '@/lib/game-atlas-mars';
 import worldIndex from '@/data/game-atlas-countries.json';
 import { FOUNDER, SITE } from '@/lib/site';
 
@@ -25,6 +26,11 @@ const payload = {
 };
 const json = JSON.stringify(payload).replace(/</g, '\\u003c');
 
+// Mars: the regions the globe script draws, and the same lists as plain HTML below.
+const marsRegions = marsRegionsByName();
+const marsGames = Object.values(MARS.games).sort((a, b) => a.name.localeCompare(b.name));
+const marsJson = JSON.stringify({ regions: MARS.regions, games: MARS.games }).replace(/</g, '\\u003c');
+
 const description = `The Game Atlas: spin the globe and see the most popular traditional and modern tabletop games in ${countries.length} countries, researched with sources.`;
 
 const structuredData = {
@@ -47,13 +53,16 @@ const structuredData = {
     <p class="eyebrow">The Game Atlas</p>
     <h1>What does the world play?</h1>
     <p class="lede">Spin the globe and pick a country to see its five most popular traditional games and five most popular modern ones. Every list is researched, with sources.</p>
-    <label class="atlas-find">
-      <span>Jump to a country</span>
-      <select data-atlas-find>
-        <option value="">Choose a country</option>
-        {countries.map((c) => <option value={c.slug}>{c.name}</option>)}
-      </select>
-    </label>
+    <div class="atlas-jump">
+      <label class="atlas-find">
+        <span>Jump to a country</span>
+        <select data-atlas-find>
+          <option value="">Choose a country</option>
+          {countries.map((c) => <option value={c.slug}>{c.name}</option>)}
+        </select>
+      </label>
+      <a class="atlas-jump__mars" href="/world/?w=mars" data-atlas-mars-open="">Or visit Mars</a>
+    </div>
   </section>
 
   <section class="atlas" data-atlas aria-label="Interactive globe">
@@ -66,6 +75,7 @@ const structuredData = {
   </section>
 
   <script id="atlas-data" type="application/json" set:html={json} />
+  <script id="atlas-mars-data" type="application/json" set:html={marsJson} />
   <script>
     import '@/scripts/game-atlas';
   </script>
@@ -88,6 +98,42 @@ const structuredData = {
             <p>
               <span class="atlas-country__label">Modern:</span> {c.modern.length ? c.modern.slice(0, 3).map((p) => p.name).join(', ') : 'not enough evidence yet'}
             </p>
+          </li>
+        ))
+      }
+    </ul>
+  </section>
+
+  <section class="container atlas-countries atlas-mars" id="atlas-mars">
+    <h2>And on Mars</h2>
+    <p class="atlas-countries__lede">
+      Zoom out past Earth and keep going, or <a href="/world/?w=mars" data-atlas-mars-open="">fly straight there</a>. Mars has no countries, so we drew {marsRegions.length} regions around its best-known places and guessed what each one would play. The places and the games are real. The
+      rankings are our best guess.
+    </p>
+    <ul class="atlas-countries__grid">
+      {
+        marsRegions.map((r) => (
+          <li class="card atlas-country">
+            <h3>
+              <a href={`/world/?w=mars&r=${r.slug}`} data-atlas-mars-open={r.slug}>
+                {r.name}
+              </a>
+            </h3>
+            <p>
+              <span class="atlas-country__label">Plays:</span> {r.picks.map((p) => MARS.games[p.slug].name).join(', ')}
+            </p>
+          </li>
+        ))
+      }
+    </ul>
+    <h3 class="atlas-mars__shelf">The Mars shelf</h3>
+    <p class="atlas-countries__lede">Every game on the Mars lists is a real game about Mars.</p>
+    <ul class="atlas-mars__games">
+      {
+        marsGames.map((g) => (
+          <li>
+            <strong>{g.name}</strong> ({g.type.toLowerCase()}, {g.year}, {g.by}). {g.about}{' '}
+            {g.href && <a href={g.href}>{g.linkLabel || 'Learn to play'}</a>}
           </li>
         ))
       }
@@ -121,12 +167,26 @@ const structuredData = {
     max-width: 18ch;
   }
 
+  .atlas-jump {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-1) var(--space-5);
+    margin-top: var(--space-4);
+  }
+
+  .atlas-jump__mars {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    font-size: var(--text-sm);
+  }
+
   .atlas-find {
     display: inline-flex;
     flex-wrap: wrap;
     align-items: center;
     gap: var(--space-3);
-    margin-top: var(--space-4);
     font-size: var(--text-sm);
     color: var(--color-text-muted);
   }
@@ -147,6 +207,7 @@ const structuredData = {
     --atlas-hover: var(--color-cta);
     --atlas-sphere: var(--color-surface-alt);
     --atlas-rim: var(--color-border);
+    --atlas-ink: var(--color-text);
     position: relative;
     height: min(78vh, 760px);
     min-height: 420px;
@@ -317,6 +378,40 @@ const structuredData = {
     .atlas-space {
       animation: none;
     }
+  }
+
+  /* On Mars the same card introduces the planet and holds its region finder. */
+  .atlas-space :global(.atlas-space__find) {
+    width: 100%;
+    font: inherit;
+    color: var(--color-text);
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-pill);
+    padding: var(--space-2) var(--space-4);
+    min-height: 44px;
+  }
+
+  @media (max-width: 860px) {
+    /* Room for the sticky header when a Mars region scrolls the globe to the top. */
+    .atlas {
+      scroll-margin-top: 4.5rem;
+    }
+
+    /* Mars follows the country card's breakpoint: its cards go under the globe. */
+    .atlas.on-mars .atlas-space {
+      position: relative;
+      inset: auto;
+      width: auto;
+      transform: none;
+      margin: var(--space-3) var(--gutter) var(--space-5);
+      padding: var(--space-4);
+      animation: none;
+    }
+  }
+
+  .atlas-card :global(.atlas-list--mars) {
+    margin-top: var(--space-4);
   }
 
   .atlas-card {
@@ -504,6 +599,26 @@ const structuredData = {
 
   .atlas-country__label {
     color: var(--color-text-muted);
+  }
+
+  .atlas-mars {
+    padding-top: var(--space-4);
+    scroll-margin-top: 5rem;
+  }
+
+  .atlas-mars__shelf {
+    margin: var(--space-7) 0 var(--space-2);
+    font-size: var(--text-xl);
+  }
+
+  .atlas-mars__games {
+    max-width: var(--width-content);
+    padding-left: 1.2em;
+    font-size: var(--text-sm);
+  }
+
+  .atlas-mars__games li {
+    margin-bottom: var(--space-2);
   }
 
   .atlas-method,

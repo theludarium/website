@@ -1,0 +1,993 @@
+{
+  "updated": "2026-12-08",
+  "regions": [
+    {
+      "slug": "olympus-mons",
+      "name": "Olympus Mons",
+      "focus": [
+        -133.8,
+        18.7
+      ],
+      "zoom": 1.5,
+      "seeds": [
+        [
+          -133.8,
+          18.7,
+          0.5
+        ]
+      ],
+      "summary": "The tallest volcano known on any planet. It stands more than 21 km high, about two and a half times the height of Everest, and spans about 600 km.",
+      "picks": [
+        {
+          "slug": "mars-open",
+          "why": "The first tee is more than 21 km up. Every drive is a long one."
+        },
+        {
+          "slug": "hellas-and-elysium",
+          "why": "Their mountain is missing from the first map. The Elysium map puts it back."
+        },
+        {
+          "slug": "leaving-earth",
+          "why": "The rocket club likes a launch pad with a head start."
+        }
+      ]
+    },
+    {
+      "slug": "tharsis",
+      "name": "Tharsis",
+      "focus": [
+        -108,
+        4
+      ],
+      "zoom": 1.1,
+      "seeds": [
+        [
+          -112.5,
+          1.5,
+          1
+        ],
+        [
+          -104.5,
+          11.5,
+          1
+        ],
+        [
+          -120.5,
+          -9,
+          1
+        ],
+        [
+          -110,
+          40,
+          0.75
+        ],
+        [
+          -94,
+          -24,
+          0.6
+        ]
+      ],
+      "summary": "A volcanic plateau about 5,000 km across, with three giant volcanoes standing in a row: Arsia, Pavonis and Ascraeus Mons.",
+      "picks": [
+        {
+          "slug": "terraforming-mars",
+          "why": "The map in the box is Tharsis. This is the home game."
+        },
+        {
+          "slug": "ares-expedition",
+          "why": "The same job as a card game, for weeknights."
+        },
+        {
+          "slug": "martian-rails",
+          "why": "Somebody has to lay track between three volcanoes."
+        }
+      ]
+    },
+    {
+      "slug": "valles-marineris",
+      "name": "Valles Marineris",
+      "focus": [
+        -66,
+        -11
+      ],
+      "zoom": 1.26,
+      "seeds": [
+        [
+          -88,
+          -8,
+          0.45
+        ],
+        [
+          -77,
+          -9,
+          0.5
+        ],
+        [
+          -66,
+          -11,
+          0.55
+        ],
+        [
+          -55,
+          -13,
+          0.55
+        ],
+        [
+          -44,
+          -11,
+          0.5
+        ]
+      ],
+      "summary": "A canyon system about 4,000 km long and up to 7 km deep, named for Mariner 9, the orbiter that found it.",
+      "picks": [
+        {
+          "slug": "martian-rails",
+          "why": "A 4,000 km canyon is a problem only a bridge budget can solve."
+        },
+        {
+          "slug": "mission-red-planet",
+          "why": "The canyon is one of the zones on the board, and they mean to hold it."
+        },
+        {
+          "slug": "mars-open",
+          "why": "The biggest hazard on any course. Bring spare balls."
+        }
+      ]
+    },
+    {
+      "slug": "chryse-planitia",
+      "name": "Chryse Planitia",
+      "focus": [
+        -40,
+        27
+      ],
+      "zoom": 1.32,
+      "seeds": [
+        [
+          -40,
+          27,
+          0.85
+        ],
+        [
+          -47,
+          12,
+          0.6
+        ]
+      ],
+      "summary": "Viking 1 landed on this plain in 1976. Pathfinder and its little rover Sojourner followed in 1997, at the mouth of Ares Vallis.",
+      "picks": [
+        {
+          "slug": "leaving-earth",
+          "why": "People have been landing things here since 1976. Mission planning is the local sport."
+        },
+        {
+          "slug": "pocket-mars",
+          "why": "A small game for the home of a very small rover."
+        },
+        {
+          "slug": "first-martians",
+          "why": "Two landers down and still nobody to keep them company."
+        }
+      ]
+    },
+    {
+      "slug": "acidalia-planitia",
+      "name": "Acidalia Planitia",
+      "focus": [
+        -22,
+        48
+      ],
+      "zoom": 1.2,
+      "seeds": [
+        [
+          -22,
+          49,
+          1
+        ],
+        [
+          -10,
+          40,
+          0.8
+        ],
+        [
+          -27,
+          36,
+          0.8
+        ]
+      ],
+      "summary": "The dark northern plain where The Martian strands its astronaut. Next door in Cydonia sits the hill that looked like a face in a 1976 Viking photo.",
+      "picks": [
+        {
+          "slug": "first-martians",
+          "why": "Surviving on Mars with too little of everything. Around here that story is a local legend."
+        },
+        {
+          "slug": "martian-chess",
+          "why": "Played with pyramids. People have been seeing shapes in these hills since 1976."
+        },
+        {
+          "slug": "martian-fluxx",
+          "why": "The rules keep changing, like the story about the Face."
+        }
+      ]
+    },
+    {
+      "slug": "arabia-terra",
+      "name": "Arabia Terra",
+      "focus": [
+        20,
+        22
+      ],
+      "zoom": 1.1,
+      "seeds": [
+        [
+          5,
+          22,
+          1
+        ],
+        [
+          32,
+          22,
+          1
+        ],
+        [
+          42,
+          2,
+          0.8
+        ]
+      ],
+      "summary": "A wide, worn highland crowded with craters, thought to be some of the oldest ground on Mars.",
+      "picks": [
+        {
+          "slug": "mission-red-planet",
+          "why": "With this many craters, everyone gets a claim to fight over."
+        },
+        {
+          "slug": "martian-dice",
+          "why": "Ages of things falling out of the sky. They root for the Martians."
+        },
+        {
+          "slug": "john-carter-of-mars",
+          "why": "Old ground likes old stories. The Barsoom books are more than a hundred years old."
+        }
+      ]
+    },
+    {
+      "slug": "meridiani-planum",
+      "name": "Meridiani Planum",
+      "focus": [
+        -3,
+        -1
+      ],
+      "zoom": 1.5,
+      "seeds": [
+        [
+          -3,
+          -1,
+          0.55
+        ]
+      ],
+      "summary": "Opportunity landed here in 2004 for a 90-day mission and kept going for more than 14 years, driving farther than a marathon. Zero longitude on Mars crosses this plain.",
+      "picks": [
+        {
+          "slug": "martian-dice",
+          "why": "One more roll. Opportunity pushed its luck for 14 years."
+        },
+        {
+          "slug": "pocket-mars",
+          "why": "Fits in a pocket, which suits a town whose only resident was a rover."
+        },
+        {
+          "slug": "on-mars",
+          "why": "Longitude zero. Every map of the colony starts here."
+        }
+      ]
+    },
+    {
+      "slug": "syrtis-major",
+      "name": "Syrtis Major",
+      "focus": [
+        68,
+        9
+      ],
+      "zoom": 1.44,
+      "seeds": [
+        [
+          68,
+          9,
+          0.7
+        ]
+      ],
+      "summary": "A dark patch you can see from Earth through a telescope, and a low, wide shield volcano up close. Christiaan Huygens sketched it in 1659, the first surface feature anyone recorded on another planet.",
+      "picks": [
+        {
+          "slug": "space-1889",
+          "why": "This is the Mars people saw through telescopes, canals and all. They never got over it."
+        },
+        {
+          "slug": "mission-red-planet",
+          "why": "Syrtis Major is a zone on the board, so they always fight for home first."
+        },
+        {
+          "slug": "john-carter-of-mars",
+          "why": "Stare at a dark patch on Mars long enough and you start seeing canals and princesses."
+        }
+      ]
+    },
+    {
+      "slug": "isidis-planitia",
+      "name": "Isidis Planitia",
+      "focus": [
+        87,
+        13
+      ],
+      "zoom": 1.5,
+      "seeds": [
+        [
+          88,
+          13,
+          0.6
+        ]
+      ],
+      "summary": "A plain inside a giant impact basin. Perseverance landed in Jezero Crater on its western edge in 2021, and its helicopter made the first powered, controlled flight on another world.",
+      "picks": [
+        {
+          "slug": "on-mars",
+          "why": "The rover fills sample tubes for a ride that has not come yet. They know about waiting on a shuttle."
+        },
+        {
+          "slug": "mars-open",
+          "why": "The first flight on another world took off here. A flicked golf ball counts as the second."
+        },
+        {
+          "slug": "ares-expedition",
+          "why": "The rover here made oxygen out of Martian air. They call that a head start."
+        }
+      ]
+    },
+    {
+      "slug": "utopia-planitia",
+      "name": "Utopia Planitia",
+      "focus": [
+        117,
+        47
+      ],
+      "zoom": 1.1,
+      "seeds": [
+        [
+          117,
+          46,
+          1.15
+        ]
+      ],
+      "summary": "The largest impact basin recognized on Mars, about 3,300 km across. Viking 2 landed here in 1976 and China's Zhurong rover in 2021. Buried ice here holds about as much water as Lake Superior.",
+      "picks": [
+        {
+          "slug": "utopia-and-cimmeria",
+          "why": "Half of this box is a map of home."
+        },
+        {
+          "slug": "on-mars",
+          "why": "A colony needs water first, and Utopia has a Great Lake of it underground."
+        },
+        {
+          "slug": "leaving-earth",
+          "why": "Two space agencies have landed here. They compare notes on game night."
+        }
+      ]
+    },
+    {
+      "slug": "elysium",
+      "name": "Elysium",
+      "focus": [
+        148,
+        18
+      ],
+      "zoom": 1.2,
+      "seeds": [
+        [
+          147,
+          25,
+          0.95
+        ],
+        [
+          154,
+          3,
+          0.9
+        ],
+        [
+          136,
+          4,
+          0.8
+        ]
+      ],
+      "summary": "The second-largest volcanic region on Mars. InSight listened for marsquakes on its plains, and Curiosity has been exploring Gale Crater, on its southern edge, since 2012.",
+      "picks": [
+        {
+          "slug": "hellas-and-elysium",
+          "why": "One of the two maps is theirs. They keep the box on display."
+        },
+        {
+          "slug": "nemesis-lockdown",
+          "why": "InSight spent four years here listening for things moving underground. They play this one with the lights on."
+        },
+        {
+          "slug": "martian-dice",
+          "why": "A quick roll between marsquakes."
+        }
+      ]
+    },
+    {
+      "slug": "amazonis-planitia",
+      "name": "Amazonis Planitia",
+      "focus": [
+        -164,
+        24
+      ],
+      "zoom": 1.32,
+      "seeds": [
+        [
+          -164,
+          24,
+          0.9
+        ],
+        [
+          -160,
+          5,
+          0.7
+        ]
+      ],
+      "summary": "One of the smoothest plains on Mars. The current age of the planet, the Amazonian, is named for it.",
+      "picks": [
+        {
+          "slug": "amazonis-and-vastitas",
+          "why": "Their map is the big one, built for a full table."
+        },
+        {
+          "slug": "mars-open",
+          "why": "One of the smoothest plains on Mars makes a very fair fairway."
+        },
+        {
+          "slug": "martian-rails",
+          "why": "Flat ground, straight track, cheap builds."
+        }
+      ]
+    },
+    {
+      "slug": "arcadia-planitia",
+      "name": "Arcadia Planitia",
+      "focus": [
+        -170,
+        47
+      ],
+      "zoom": 1.32,
+      "seeds": [
+        [
+          -172,
+          47,
+          0.9
+        ]
+      ],
+      "summary": "A northern plain with water ice just under the surface, which is why mission planners keep studying it for crewed landings.",
+      "picks": [
+        {
+          "slug": "on-mars",
+          "why": "A game about building the first colony, for a place planners keep circling on the map."
+        },
+        {
+          "slug": "first-martians",
+          "why": "Practice for the day the neighbors finally arrive."
+        },
+        {
+          "slug": "terraforming-mars",
+          "why": "Ice under your boots is a good start on an ocean."
+        }
+      ]
+    },
+    {
+      "slug": "vastitas-borealis",
+      "name": "Vastitas Borealis",
+      "focus": [
+        -125,
+        68
+      ],
+      "zoom": 1.1,
+      "seeds": [
+        [
+          0,
+          68,
+          0.8
+        ],
+        [
+          45,
+          68,
+          0.8
+        ],
+        [
+          90,
+          70,
+          0.8
+        ],
+        [
+          135,
+          70,
+          0.8
+        ],
+        [
+          180,
+          68,
+          0.8
+        ],
+        [
+          -135,
+          68,
+          0.8
+        ],
+        [
+          -90,
+          68,
+          0.8
+        ],
+        [
+          -45,
+          70,
+          0.8
+        ]
+      ],
+      "summary": "The vast lowland that rings the north pole. Phoenix landed here in 2008 and dug up water ice, and an ocean may once have filled it.",
+      "picks": [
+        {
+          "slug": "amazonis-and-vastitas",
+          "why": "The other map in the box is theirs, with the north pole in the middle."
+        },
+        {
+          "slug": "super-motherload",
+          "why": "Phoenix scraped the surface and struck ice. Imagine a real drill."
+        },
+        {
+          "slug": "martian-fluxx",
+          "why": "Long polar nights call for a game that never plays the same way twice."
+        }
+      ]
+    },
+    {
+      "slug": "planum-boreum",
+      "name": "Planum Boreum",
+      "focus": [
+        0,
+        86
+      ],
+      "zoom": 1.14,
+      "seeds": [
+        [
+          0,
+          90,
+          0.75
+        ]
+      ],
+      "summary": "The north polar cap: a dome of mostly water ice about 1,000 km wide, cut by spiral troughs.",
+      "picks": [
+        {
+          "slug": "terraforming-mars",
+          "why": "They play it, but they vote against raising the temperature."
+        },
+        {
+          "slug": "martian-dice",
+          "why": "Short games for a place where the winter night lasts for months."
+        },
+        {
+          "slug": "pocket-mars",
+          "why": "Small enough to play with mittens on."
+        }
+      ]
+    },
+    {
+      "slug": "terra-sirenum",
+      "name": "Terra Sirenum",
+      "focus": [
+        -150,
+        -40
+      ],
+      "zoom": 1.1,
+      "seeds": [
+        [
+          -150,
+          -40,
+          1
+        ],
+        [
+          -125,
+          -50,
+          0.9
+        ],
+        [
+          -155,
+          -18,
+          0.8
+        ]
+      ],
+      "summary": "Southern highlands named for the Sirens, streaked with gullies and dotted with salt deposits, over crust that is still strongly magnetized.",
+      "picks": [
+        {
+          "slug": "mission-red-planet",
+          "why": "Named for the Sirens, and prospectors keep answering the call."
+        },
+        {
+          "slug": "super-motherload",
+          "why": "Salt on top, and who knows what underneath."
+        },
+        {
+          "slug": "martian-chess",
+          "why": "A quiet game for a quiet highland."
+        }
+      ]
+    },
+    {
+      "slug": "argyre-planitia",
+      "name": "Argyre Planitia",
+      "focus": [
+        -44,
+        -50
+      ],
+      "zoom": 1.38,
+      "seeds": [
+        [
+          -44,
+          -50,
+          0.8
+        ]
+      ],
+      "summary": "An impact basin about 1,800 km wide. Its name comes from the Greek word for silver, and a crater on its rim looks like a smiling face.",
+      "picks": [
+        {
+          "slug": "super-motherload",
+          "why": "Named for silver. Of course they play the mining game."
+        },
+        {
+          "slug": "hellas-and-elysium",
+          "why": "Argyre made it onto the Hellas map, and they will not let anyone forget it."
+        },
+        {
+          "slug": "martian-fluxx",
+          "why": "Home of the happy face crater. Silly suits them."
+        }
+      ]
+    },
+    {
+      "slug": "noachis-terra",
+      "name": "Noachis Terra",
+      "focus": [
+        5,
+        -42
+      ],
+      "zoom": 1.1,
+      "seeds": [
+        [
+          -10,
+          -45,
+          1
+        ],
+        [
+          22,
+          -38,
+          1
+        ],
+        [
+          -20,
+          -25,
+          0.7
+        ]
+      ],
+      "summary": "Ancient highlands crowded with craters. The oldest age of Mars, the Noachian, takes its name from here.",
+      "picks": [
+        {
+          "slug": "john-carter-of-mars",
+          "why": "A dying world on ancient ground. They feel seen."
+        },
+        {
+          "slug": "martian-chess",
+          "why": "The oldest age of Mars is named for this place. They like a game with no luck in it."
+        },
+        {
+          "slug": "space-1889",
+          "why": "Old Mars, the way people pictured it more than a century ago."
+        }
+      ]
+    },
+    {
+      "slug": "hellas-planitia",
+      "name": "Hellas Planitia",
+      "focus": [
+        70,
+        -42
+      ],
+      "zoom": 1.2,
+      "seeds": [
+        [
+          70,
+          -42,
+          1.05
+        ]
+      ],
+      "summary": "A giant impact basin about 2,300 km across and more than 7 km deep. Its floor holds the lowest point on Mars.",
+      "picks": [
+        {
+          "slug": "hellas-and-elysium",
+          "why": "The other map in the box is theirs, with a sea where the basin is."
+        },
+        {
+          "slug": "super-motherload",
+          "why": "Already 7 km down. Half the digging is done."
+        },
+        {
+          "slug": "nemesis-lockdown",
+          "why": "A base at the bottom of a very deep hole. What could go wrong?"
+        }
+      ]
+    },
+    {
+      "slug": "hesperia-planum",
+      "name": "Hesperia Planum",
+      "focus": [
+        110,
+        -22
+      ],
+      "zoom": 1.32,
+      "seeds": [
+        [
+          110,
+          -22,
+          0.85
+        ],
+        [
+          92,
+          -14,
+          0.6
+        ]
+      ],
+      "summary": "A broad lava plain in the southern highlands. The middle age of Mars, the Hesperian, is named for it.",
+      "picks": [
+        {
+          "slug": "ares-expedition",
+          "why": "Named for the middle age of Mars. Middle children like the quicker version."
+        },
+        {
+          "slug": "martian-rails",
+          "why": "Old lava makes a solid roadbed."
+        },
+        {
+          "slug": "space-1889",
+          "why": "Caught between the ancient and the modern, so they play the Victorians."
+        }
+      ]
+    },
+    {
+      "slug": "terra-cimmeria",
+      "name": "Terra Cimmeria",
+      "focus": [
+        145,
+        -35
+      ],
+      "zoom": 1.1,
+      "seeds": [
+        [
+          145,
+          -33,
+          1
+        ],
+        [
+          150,
+          -55,
+          0.9
+        ],
+        [
+          170,
+          -30,
+          0.8
+        ]
+      ],
+      "summary": "Rugged southern highlands whose rocks still hold some of the strongest magnetism on Mars. The first aurora seen on the planet glowed above them.",
+      "picks": [
+        {
+          "slug": "utopia-and-cimmeria",
+          "why": "The Cimmeria side of the board is theirs."
+        },
+        {
+          "slug": "martian-dice",
+          "why": "Strange lights in the sky are a local specialty."
+        },
+        {
+          "slug": "john-carter-of-mars",
+          "why": "Under an aurora, a sword and a flying ship seem reasonable."
+        }
+      ]
+    },
+    {
+      "slug": "planum-australe",
+      "name": "Planum Australe",
+      "focus": [
+        0,
+        -85
+      ],
+      "zoom": 1.14,
+      "seeds": [
+        [
+          0,
+          -90,
+          0.7
+        ]
+      ],
+      "summary": "The south polar cap, where a year-round layer of dry ice sits on deep water ice. Mars Polar Lander was lost on its way down here in 1999.",
+      "picks": [
+        {
+          "slug": "leaving-earth",
+          "why": "A game where missions can fail, played where one famously did. They play it kindly."
+        },
+        {
+          "slug": "hellas-and-elysium",
+          "why": "The Hellas map reaches all the way down to their pole."
+        },
+        {
+          "slug": "first-martians",
+          "why": "Cold, dark and short on supplies. It reads like a local guide."
+        }
+      ]
+    }
+  ],
+  "games": {
+    "terraforming-mars": {
+      "slug": "terraforming-mars",
+      "name": "Terraforming Mars",
+      "year": 2016,
+      "by": "Jacob Fryxelius",
+      "type": "Board game",
+      "about": "Run a corporation and play project cards to raise the heat, the oxygen and the oceans until Mars can hold life. The map in the box is the Tharsis region.",
+      "href": "/academy/terraforming-mars/",
+      "linkLabel": "Start the Terraforming Mars course"
+    },
+    "hellas-and-elysium": {
+      "slug": "hellas-and-elysium",
+      "name": "Terraforming Mars: Hellas & Elysium",
+      "year": 2017,
+      "by": "Jacob Fryxelius",
+      "type": "Board game expansion",
+      "about": "Two more maps for Terraforming Mars. Hellas runs down to the south pole, and Elysium takes in Olympus Mons."
+    },
+    "utopia-and-cimmeria": {
+      "slug": "utopia-and-cimmeria",
+      "name": "Terraforming Mars: Utopia & Cimmeria",
+      "year": 2024,
+      "by": "FryxGames",
+      "type": "Board game expansion",
+      "about": "Two more maps for Terraforming Mars: Utopia Planitia and Terra Cimmeria."
+    },
+    "amazonis-and-vastitas": {
+      "slug": "amazonis-and-vastitas",
+      "name": "Terraforming Mars: Amazonis & Vastitas",
+      "year": 2024,
+      "by": "FryxGames",
+      "type": "Board game expansion",
+      "about": "Two more maps for Terraforming Mars: Amazonis Planitia, a bigger board for a full table, and Vastitas Borealis, centered on the north pole."
+    },
+    "ares-expedition": {
+      "slug": "ares-expedition",
+      "name": "Terraforming Mars: Ares Expedition",
+      "year": 2021,
+      "by": "Sydney Engelstein, Jacob Fryxelius and Nick Little",
+      "type": "Card game",
+      "about": "Terraforming Mars as a card game, where everyone plays the phases the table picks each round."
+    },
+    "on-mars": {
+      "slug": "on-mars",
+      "name": "On Mars",
+      "year": 2020,
+      "by": "Vital Lacerda",
+      "type": "Board game",
+      "about": "Build the first colony on Mars, riding a shuttle between the station in orbit and the surface."
+    },
+    "first-martians": {
+      "slug": "first-martians",
+      "name": "First Martians",
+      "year": 2017,
+      "by": "Ignacy Trzewiczek",
+      "type": "Cooperative board game",
+      "about": "Keep a small Mars base and its crew alive, with an app dealing out the trouble."
+    },
+    "mission-red-planet": {
+      "slug": "mission-red-planet",
+      "name": "Mission: Red Planet",
+      "year": 2005,
+      "by": "Bruno Cathala and Bruno Faidutti",
+      "type": "Board game",
+      "about": "Victorian mining companies load astronauts onto rockets and fight for control of the zones of Mars."
+    },
+    "pocket-mars": {
+      "slug": "pocket-mars",
+      "name": "Pocket Mars",
+      "year": 2017,
+      "by": "Michał Jagodziński",
+      "type": "Card game",
+      "about": "A quick, small card game about moving your colonists from Earth into the buildings of a Mars base."
+    },
+    "martian-dice": {
+      "slug": "martian-dice",
+      "name": "Martian Dice",
+      "year": 2011,
+      "by": "Scott Almes",
+      "type": "Dice game",
+      "about": "Push your luck as Martians, grabbing humans, cows and chickens before the tanks stop you."
+    },
+    "martian-chess": {
+      "slug": "martian-chess",
+      "name": "Martian Chess",
+      "year": 1996,
+      "by": "Andrew Looney",
+      "type": "Abstract game",
+      "about": "A chess-like game played with pyramids, where the pieces on your side of the board are yours, whoever moved them there."
+    },
+    "martian-fluxx": {
+      "slug": "martian-fluxx",
+      "name": "Martian Fluxx",
+      "year": 2009,
+      "by": "Andrew Looney",
+      "type": "Card game",
+      "about": "The card game where the rules and the goal keep changing, played as Martians invading Earth."
+    },
+    "martian-rails": {
+      "slug": "martian-rails",
+      "name": "Martian Rails",
+      "year": 2009,
+      "by": "M. Robert Stribula",
+      "type": "Board game",
+      "about": "Draw your railroad across a storybook Mars in crayon and haul freight between its cities."
+    },
+    "mars-open": {
+      "slug": "mars-open",
+      "name": "Mars Open: Tabletop Golf",
+      "year": 2018,
+      "by": "Dennis Hoyle",
+      "type": "Dexterity game",
+      "about": "Golf on Mars: flick a folded paper ball over the obstacles and into the hole."
+    },
+    "nemesis-lockdown": {
+      "slug": "nemesis-lockdown",
+      "name": "Nemesis: Lockdown",
+      "year": 2022,
+      "by": "Adam Kwapiński",
+      "type": "Board game",
+      "about": "Science-fiction horror in a secret base on Mars."
+    },
+    "super-motherload": {
+      "slug": "super-motherload",
+      "name": "Super Motherload",
+      "year": 2015,
+      "by": "Gavan Brown and Matt Tolman",
+      "type": "Deck-building game",
+      "about": "Drill and bomb your way down under Mars for minerals, then spend them on a better crew."
+    },
+    "leaving-earth": {
+      "slug": "leaving-earth",
+      "name": "Leaving Earth",
+      "year": 2015,
+      "by": "Joseph Fatula",
+      "type": "Board game",
+      "about": "Run a space agency in the space race. Plan the mission, do the math, and hope the rocket holds. Mars is one of the places you can reach."
+    },
+    "space-1889": {
+      "slug": "space-1889",
+      "name": "Space: 1889",
+      "year": 1988,
+      "by": "Frank Chadwick",
+      "type": "Roleplaying game",
+      "about": "Victorian adventurers travel to a dying Mars of canals, colonies and warring city-states."
+    },
+    "john-carter-of-mars": {
+      "slug": "john-carter-of-mars",
+      "name": "John Carter of Mars",
+      "year": 2019,
+      "by": "Modiphius Entertainment",
+      "type": "Roleplaying game",
+      "about": "Pulp adventure on Barsoom, the Mars of the Edgar Rice Burroughs novels."
+    }
+  }
+}
