@@ -14,8 +14,6 @@ import { BOARD_GAME_PRODUCTS } from '@/lib/board-games';
 import { CALENDAR_PRODUCTS } from '@/lib/calendars';
 import holoceneImage from '@/assets/calendars/holocene-2027.jpg';
 import deepCut from '@/assets/board-games/deep-cut.jpg';
-import { SHOP_URL } from '@/lib/merch';
-import teesImage from '@/assets/merch/tees.jpg';
 import { MAKER_PACK } from '@/lib/stacking-set';
 import makerPackImage from '@/assets/stacking-set/maker-pack.jpg';
 const boardGameImages: Record<string, ImageMetadata> = { 'deep-cut': deepCut };
@@ -44,11 +42,10 @@ const designKit = ONE_PAGER_PRODUCTS.find((p) => p.slug === 'kit')!;
 // Adventure PDFs: show a few, fold the rest behind "Show all".
 const PDFS_SHOWN = 4;
 
-// The four groups, in page order. The Store menu in src/lib/site.ts links to these anchors.
+// The three groups, in page order. The Store menu in src/lib/site.ts links to these anchors.
 const GROUPS = [
   { id: 'games', label: 'Games to play' },
   { id: 'teach', label: 'Teach and host' },
-  { id: 'wear', label: 'Tees and hoodies' },
   { id: 'read', label: 'Books and calendars' },
 ];
 
@@ -62,16 +59,16 @@ const NEW_PICKS = [
 
 <BaseLayout
   title="Store"
-  description="Things for your table from The Ludarium: print-and-play games, one-page RPGs, teach cards, a game history calendar, books, and tees and hoodies."
+  description="Things for your table from The Ludarium: print-and-play games, one-page RPGs, teach cards, a game history calendar, and books."
 >
   <section class="store">
     <div class="container">
       <p class="eyebrow">The Ludarium store</p>
       <h1>Made for your table.</h1>
       <p class="lede">
-        Games to print and play tonight, cards that make teaching easy, and shirts other players will recognize.
+        Games to print and play tonight, cards that make teaching easy, and something to read between games.
       </p>
-      <p class="store__promise">Every printable here is free. Tees and books help build the Indianapolis lounge.</p>
+      <p class="store__promise">Every printable here is free. Books help build the Indianapolis lounge.</p>
       <nav class="store__jump" aria-label="Store sections">
         {GROUPS.map((g) => <a class="store__chip" href={`#${g.id}`}>{g.label}</a>)}
       </nav>
@@ -268,30 +265,6 @@ const NEW_PICKS = [
     </div>
   </section>
 
-  <section class="section store-group" id="wear" aria-labelledby="store-wear-title">
-    <div class="container">
-      <h2 class="store-group__title" id="store-wear-title">Tees and hoodies</h2>
-      <p class="store-group__lede">Each design is a nod to a moment every player of that game knows. If you know, you know. Printed to order and shipped to your door.</p>
-      <ul class="store-pdfs__grid" id="tees">
-        <li class="card store-pdf store-card">
-          <Image src={teesImage} alt="A brown tee printed with a small bird, a lightning bolt and the words Always bolt the bird" widths={[200, 400]} sizes="200px" />
-          <div class="store-pdf__body">
-            <p class="eyebrow">The Ludarium shop</p>
-            <h4>25 designs, tees and hoodies</h4>
-            <p class="store-pdf__meta">Tees $25, hoodies $45. Inspired by the games we teach in the Academy.</p>
-            <div class="store-pdf__actions">
-              <a class="button" href={SHOP_URL} rel="noopener">Shop tees and hoodies</a>
-            </div>
-          </div>
-        </li>
-      </ul>
-
-      <p class="store-suggest" id="suggest-a-shirt">
-        Know a line every player of your game would recognize? <a href="/store/suggest-a-shirt/">Suggest a shirt</a>, and the best ideas become new designs.
-      </p>
-    </div>
-  </section>
-
   <section class="section store-group" id="read" aria-labelledby="store-read-title">
     <div class="container">
       <h2 class="store-group__title" id="store-read-title">Books and calendars</h2>
@@ -338,7 +311,7 @@ const NEW_PICKS = [
   <section class="section store-fine">
     <div class="container">
       <p>
-        Printables are free: enter your email, confirm it, and the download opens. Tees and hoodies are printed to order and shipped by Fourthwall. Books are sold on Amazon, and the Cube Commonwealth Passport is also a free PDF.
+        Printables are free: enter your email, confirm it, and the download opens. Books are sold on Amazon, and the Cube Commonwealth Passport is also a free PDF.
       </p>
     </div>
   </section>
@@ -479,10 +452,6 @@ const NEW_PICKS = [
     display: none;
   }
 
-  .store-suggest {
-    margin: var(--space-5) 0 0;
-    color: var(--color-text-muted);
-  }
 
   .store-fine p {
     max-width: 40rem;

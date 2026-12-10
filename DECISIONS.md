@@ -805,3 +805,10 @@ Levi liked Mars and asked for the same idea on the Moon, the rest of the planets
 - **No ISBN or publisher line yet.** They are not in the print files and the Amazon page is not something Claude reads, so the page leaves them out until Levi supplies them.
 - **Books index rebuilt as a shelf.** Each book shows its cover, what kind of book it is, the ways to get it (Paperback, Kindle, Free PDF), "See the book", and one direct action. The store's Books list and the Cube Commonwealth page's Passport card now point at the new page too.
 
+## 2026-12-10: No more tees, hoodies, or clothing
+
+- **Levi retired the merch.** Selling clothing is selling fashion and taste, and The Ludarium is not in that game. This reverses the 2026-11-18 print-on-demand decision; clothing joins the ruled-out list in CLAUDE.md.
+- **Off the site:** the Store's Tees and hoodies section and menu item, the Suggest a shirt page, its form and `/api/shirt-idea`, `src/lib/merch.ts`, and the tee links in four gift articles. `/store/suggest-a-shirt/` now redirects to `/store/`.
+- **Kept:** the D1 `shirt_ideas` table and `scripts/shirt-ideas.mjs`, so past suggestions can still be read or deleted on request; the privacy page says the form is closed.
+- **Outside this repo, Levi's call:** the Fourthwall shop at shop.theludarium.com and the tee pins on Pinterest.
+
