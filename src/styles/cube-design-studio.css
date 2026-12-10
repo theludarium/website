@@ -1,0 +1,74 @@
+/*
+  Shared pieces of /cube-design-studio/: the felt table that the hero cards and the
+  session toys sit on, and the colors of the marks drawn on it.
+
+  The felt is the same table as the explorer on /articles/: Felt Green with lamplight
+  falling on it, in light and dark mode alike. The five Magic colors (plus gold,
+  colorless and land) are marks only, each always shown with its letter, never a text
+  color. No Wizards of the Coast art or symbols: plain dots and letters.
+*/
+.cds-felt {
+  --on-felt: var(--brand-parchment);
+  --paper: #fbf7ef;
+  --ink: #2b1e16;
+  --ink-muted: #6b5d4f;
+
+  --mtg-w: #f5eed9;
+  --mtg-u: #3b78b0;
+  --mtg-b: #3a302b;
+  --mtg-r: #b94a30;
+  --mtg-g: #4fa372;
+  --mtg-m: #e0a23b;
+  --mtg-c: #b9ad9c;
+  --mtg-l: #8a6a4a;
+
+  position: relative;
+  padding: clamp(1.25rem, 3.5vw, 2.25rem);
+  border-radius: var(--radius-card);
+  background:
+    radial-gradient(60% 80% at 80% 0%, rgb(224 162 59 / 0.18), transparent 70%),
+    var(--brand-felt);
+  box-shadow: inset 0 0 0 1px rgb(0 0 0 / 0.14), inset 0 0 70px rgb(0 0 0 / 0.16);
+  color: var(--on-felt);
+}
+
+.cds-felt__label {
+  margin: 0 0 var(--space-4);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--on-felt);
+}
+
+.cds-felt :focus-visible {
+  outline: 3px solid var(--brand-lamplight);
+  outline-offset: 3px;
+}
+
+/* A mark in one of the eight pack colors. The letter color keeps each one readable. */
+[data-slot='W'] { --slot: var(--mtg-w); --on-slot: #2b1e16; }
+[data-slot='U'] { --slot: var(--mtg-u); --on-slot: #ffffff; }
+[data-slot='B'] { --slot: var(--mtg-b); --on-slot: #f6efe3; }
+[data-slot='R'] { --slot: var(--mtg-r); --on-slot: #ffffff; }
+[data-slot='G'] { --slot: var(--mtg-g); --on-slot: #2b1e16; }
+[data-slot='M'] { --slot: var(--mtg-m); --on-slot: #2b1e16; }
+[data-slot='C'] { --slot: var(--mtg-c); --on-slot: #2b1e16; }
+[data-slot='L'] { --slot: var(--mtg-l); --on-slot: #ffffff; }
+
+/* Section headings on this page: a small label, a large title, one line under it. */
+.cds-head {
+  max-width: 46rem;
+  margin-bottom: var(--space-6);
+}
+
+.cds-head h2 {
+  margin: 0;
+  font-size: var(--text-3xl);
+}
+
+.cds-head p:not(.eyebrow) {
+  margin: var(--space-3) 0 0;
+  font-size: var(--text-lg);
+  color: var(--color-text-muted);
+}

@@ -87,7 +87,6 @@ export const CDS_PACKAGES: CdsPackage[] = [
     includes: ['A live draft of your Cube at a Cube Commonwealth session', 'A debrief session with your designer'],
     checkoutUrl: '',
     cta: 'Book a Playtest Night',
-    note: 'Drafted live in Indianapolis.',
   },
 ];
 

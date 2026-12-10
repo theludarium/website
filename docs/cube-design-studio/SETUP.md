@@ -76,6 +76,13 @@ New events: `cds_cta_click`, `cds_checkout_click` (with `link_position`),
 `cds_booking_embed_load`, `cds_intake_submit`. Mark `cds_checkout_click` and
 `cds_intake_submit` as key events in GA4 if you want them in conversion reports.
 
+The service page also sends `cds_interact` the first time a visitor uses each interactive
+piece, with `widget` (`fit`, `tab-session-1` to `tab-session-3`, `seats`, `cube-size`,
+`archetype`, `pack`) and `value` (what they picked). It shows how many visitors play with
+the page before they ask for a spot. To break it down by piece in GA4 reports, register
+`widget` as an event-scoped custom dimension. "See how it works" now reports the position
+`hero-how`, so it no longer mixes with the hero's booking button.
+
 ## 6. Contractor agreement
 
 The policies promise recordings are deleted after 180 days and clients own their
