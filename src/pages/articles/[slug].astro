@@ -113,6 +113,25 @@ const structuredData: Record<string, unknown>[] = [
     ],
   },
 ];
+// A buying guide's top picks box also becomes ItemList structured data, so
+// search engines and AI assistants can read the short list directly.
+const topPicks = article.data.topPicks;
+if (topPicks?.length) {
+  structuredData.push({
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    name: article.data.topPicksHeading ?? 'Our top picks',
+    url: `${canonical}#top-picks-title`,
+    itemListOrder: 'https://schema.org/ItemListOrderAscending',
+    numberOfItems: topPicks.length,
+    itemListElement: topPicks.map((p, i) => ({
+      '@type': 'ListItem',
+      position: i + 1,
+      name: p.name,
+      description: p.who,
+    })),
+  });
+}
 if (faq.length >= 2) {
   structuredData.push({
     '@context': 'https://schema.org',
