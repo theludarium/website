@@ -31,4 +31,13 @@ export const SERVICES: Service[] = [
       'Your people play short, sharp games, then map the real decisions in front of them the same way: who the players are, what each wants, and the move that wins for everyone. Run at your office.',
     cta: 'Plan your strategy workshop',
   },
+  {
+    href: '/cube-design-studio/',
+    name: 'Cube Design Studio',
+    menuLine: 'One-on-one coaching to design or redesign your Cube.',
+    audience: 'For Cube owners and curators',
+    blurb:
+      'Three video sessions with an experienced Cube Designer: your Cube’s identity, an archetype for every color pair, and a card-by-card review, with written deliverables after each one.',
+    cta: 'See Cube Design Studio',
+  },
 ];

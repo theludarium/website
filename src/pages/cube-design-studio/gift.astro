@@ -1,0 +1,119 @@
+---
+// Gift certificates for Cube Design Studio. Each gift is its own Stripe Payment
+// Link (giftCheckoutUrl in src/lib/cube-design-studio.ts) with three custom fields
+// set up in Stripe: recipient name, recipient email, and a message. Levi sends the
+// recipient their redemption email by hand.
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PreviewNote from '@/components/PreviewNote.astro';
+import { CDS_EMAIL, CDS_PACKAGES } from '@/lib/cube-design-studio';
+
+const gifts = CDS_PACKAGES.filter((p) => p.giftCheckoutUrl !== undefined);
+const href = (url: string | undefined, name: string) =>
+  url || `mailto:${CDS_EMAIL}?subject=${encodeURIComponent(`Gift: ${name}`)}`;
+const missing = gifts.filter((p) => !p.giftCheckoutUrl).map((p) => p.name);
+---
+
+<BaseLayout
+  title="Give Cube Design Studio as a Gift"
+  description="Give a cuber one-on-one Cube design coaching. Gift certificates for Cube Design Foundations or the Full Build, valid for 12 months."
+>
+  <section class="cdg">
+    <div class="container cdg__inner">
+      <p class="eyebrow">Cube Design Studio gift certificates</p>
+      <h1>Give the cuber in your life the Cube they keep talking about.</h1>
+      <p class="cdg__lede">
+        One-on-one sessions with an experienced Cube Designer. They bring the idea, or the Cube that isn't drafting
+        right. They leave with a plan and a Cube that's still theirs.
+      </p>
+      <PreviewNote>
+        Levi: gift checkout links still blank for {missing.length ? missing.join(', ') : 'none'}. In each gift Payment
+        Link, add three custom text fields: recipient name, recipient email, and gift message (optional).
+      </PreviewNote>
+
+      <ul class="cdg__options">
+        {gifts.map((p) => (
+          <li class="card cdg__option">
+            <h2>{p.name}</h2>
+            <p class="cdg__price">${p.price}</p>
+            <p>{p.summary}</p>
+            <a class="button" href={href(p.giftCheckoutUrl, p.name)} data-ott-event="cds_checkout_click" data-ott-pos={`gift-${p.key}`}>
+              Give {p.name}
+            </a>
+          </li>
+        ))}
+      </ul>
+
+      <h2 class="cdg__how-title">How it works</h2>
+      <ol class="cdg__how">
+        <li>Choose a package and check out. At checkout, add the recipient's name, their email, and a message if you like.</li>
+        <li>The recipient gets an email from us with your message and the steps to redeem it.</li>
+        <li>They fill out the intake form and book their first session when they're ready.</li>
+      </ol>
+      <p class="cdg__fine">
+        Gift certificates are valid for 12 months from purchase. The 90-day clock for using the sessions starts at the
+        recipient's first booking. Want the email to arrive on a certain day, like a birthday or the holidays? Write the
+        date in your message. See the <a href="/cube-design-studio/policies/">client policies</a>, or go back to
+        <a href="/cube-design-studio/">Cube Design Studio</a>.
+      </p>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .cdg {
+    padding-block: var(--space-8);
+  }
+
+  .cdg__inner {
+    max-width: calc(52rem + 2 * var(--gutter));
+  }
+
+  .cdg__lede {
+    font-size: var(--text-lg);
+    color: var(--color-text-muted);
+  }
+
+  .cdg__options {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+    gap: var(--space-5);
+    margin: var(--space-6) 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .cdg__option {
+    display: flex;
+    flex-direction: column;
+    padding: var(--space-5);
+  }
+
+  .cdg__option h2 {
+    margin: 0;
+    font-size: var(--text-xl);
+  }
+
+  .cdg__price {
+    margin: var(--space-1) 0 0;
+    font-family: var(--font-display);
+    font-size: var(--text-3xl);
+  }
+
+  .cdg__option .button {
+    margin-top: auto;
+    text-align: center;
+  }
+
+  .cdg__how {
+    padding-left: 1.4rem;
+  }
+
+  .cdg__how li + li {
+    margin-top: var(--space-2);
+  }
+
+  .cdg__fine {
+    font-size: var(--text-sm);
+    color: var(--color-text-muted);
+  }
+</style>
