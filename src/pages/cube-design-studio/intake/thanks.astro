@@ -1,0 +1,36 @@
+---
+// Where the intake form lands after it is sent. GA4 gets cds_intake_submit on load.
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { CDS_BOOKING, CDS_EMAIL } from '@/lib/cube-design-studio';
+---
+
+<BaseLayout title="Intake received" description="Your Cube Design Studio intake is in. Your Cube Designer will read your answers before Session 1, and you can book your first session next." noindex>
+  <section class="cdt">
+    <div class="container cdt__inner">
+      <p class="eyebrow">Cube Design Studio</p>
+      <h1>Got it. Your designer has what they need.</h1>
+      <p>
+        Your designer will read your answers before Session 1. If you haven't booked it yet,
+        {CDS_BOOKING.session ? <a href="/cube-design-studio/welcome/">book Session 1 now</a> : <a href={`mailto:${CDS_EMAIL}?subject=Book%20Session%201`}>email us a few times that work</a>}.
+      </p>
+      <p>
+        Questions in the meantime? Email <a href={`mailto:${CDS_EMAIL}`}>{CDS_EMAIL}</a>. See you at the table.
+      </p>
+    </div>
+  </section>
+</BaseLayout>
+
+<script>
+  const gtag = (window as unknown as { gtag?: (...args: unknown[]) => void }).gtag;
+  gtag?.('event', 'cds_intake_submit');
+</script>
+
+<style>
+  .cdt {
+    padding-block: var(--space-8);
+  }
+
+  .cdt__inner {
+    max-width: calc(40rem + 2 * var(--gutter));
+  }
+</style>

@@ -1,0 +1,75 @@
+---
+// Cube Design Studio client policies. Checkout (Stripe's terms of service
+// consent) and the intake form both link here. Update CDS_POLICIES_UPDATED in
+// src/lib/cube-design-studio.ts whenever a rule changes.
+import LegalPage from '@/components/LegalPage.astro';
+import { CDS_EMAIL, CDS_POLICIES_UPDATED } from '@/lib/cube-design-studio';
+---
+
+<LegalPage
+  title="Cube Design Studio Client Policies"
+  description="The rules for Cube Design Studio coaching: session expiry, rescheduling, refunds, recordings, ownership, scope, conduct, and gift certificates."
+  lede="The plain rules for working with a Cube Design Studio designer. Booking a package means you agree to them."
+  updated={CDS_POLICIES_UPDATED}
+>
+  <h2>Package expiry</h2>
+  <p>All sessions must be used within 90 days of purchase. Extensions are at The Ludarium's discretion.</p>
+
+  <h2>Rescheduling</h2>
+  <p>
+    Rescheduling is free with 24 hours notice. Rescheduling with less than 24 hours notice, or not showing up (15 minutes
+    late counts as a no-show), uses that session. Each package gets one courtesy exception.
+  </p>
+
+  <h2>Designer cancellation</h2>
+  <p>
+    If your designer cancels, we reschedule at no cost to you. If your designer cancels a second time, you get a free
+    add-on session.
+  </p>
+
+  <h2>Refunds</h2>
+  <p>
+    You get a full refund if you cancel before Session 1. After Session 1, unused sessions are refunded at $90 each, less
+    any deliverables already sent. There are no refunds after the final session.
+  </p>
+
+  <h2>Recordings</h2>
+  <p>
+    We record a session only if you agree at the start of that session. Recordings are shared with you and deleted from
+    The Ludarium's storage after 180 days.
+  </p>
+
+  <h2>Ownership</h2>
+  <p>
+    You own your Cube and every deliverable. The Ludarium features a Cube or quotes a client only with written
+    permission.
+  </p>
+
+  <h2>Scope</h2>
+  <p>
+    Included: design guidance, feedback, and written deliverables. Not included: buying or sourcing cards, proxies,
+    building your CubeCobra list for you, rules judging, or guaranteed results.
+  </p>
+
+  <h2>Conduct</h2>
+  <p>
+    Either party may end a session for harassment or abusive behavior. A client removed for conduct is not refunded.
+  </p>
+
+  <h2>Communication</h2>
+  <p>
+    Between sessions, you can send up to 2 written questions a week to <a href={`mailto:${CDS_EMAIL}`}>{CDS_EMAIL}</a>.
+    We answer within 3 business days.
+  </p>
+
+  <h2>Gift certificates</h2>
+  <p>
+    Gift certificates are valid for 12 months from purchase. The 90-day clock for using the sessions starts at the first
+    booking.
+  </p>
+
+  <p>
+    Questions about these policies? Email <a href={`mailto:${CDS_EMAIL}`}>{CDS_EMAIL}</a>. Back to
+    <a href="/cube-design-studio/">Cube Design Studio</a>.
+  </p>
+</LegalPage>

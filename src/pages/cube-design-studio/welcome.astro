@@ -1,0 +1,150 @@
+---
+// Where Stripe sends a client after checkout (set each Payment Link's "After
+// payment" to redirect here). Two steps: the intake form, then booking Session 1 in
+// the embedded Cal.com calendar. The embed's load sends cds_booking_embed_load to GA4.
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PreviewNote from '@/components/PreviewNote.astro';
+import { CDS_BOOKING, CDS_EMAIL, calEmbedUrl } from '@/lib/cube-design-studio';
+
+const sessionEmbed = calEmbedUrl(CDS_BOOKING.session);
+const missing = Object.entries(CDS_BOOKING).filter(([, v]) => !v).map(([k]) => k);
+---
+
+<BaseLayout
+  title="Welcome to Cube Design Studio"
+  description="Thanks for booking Cube Design Studio. Fill out the intake form, then book your first session with your Cube Designer."
+  noindex
+>
+  <section class="cdw">
+    <div class="container cdw__inner">
+      <p class="eyebrow">Cube Design Studio</p>
+      <h1>Thank you. Let's build your Cube.</h1>
+      <p class="cdw__lede">
+        Your receipt is on its way to your inbox. Two quick steps and you're ready for Session 1.
+      </p>
+      <PreviewNote>
+        Levi: Cal.com links still blank in src/lib/cube-design-studio.ts: {missing.length ? missing.join(', ') : 'none'}.
+      </PreviewNote>
+
+      <ol class="cdw__steps">
+        <li class="card cdw__step">
+          <h2><span class="cdw__num">Step 1</span> Tell us about your Cube</h2>
+          <p>
+            About ten minutes. Your designer reads it before Session 1, so the first hour goes to your Cube, not to
+            background questions.
+          </p>
+          <a class="button" href="/cube-design-studio/intake/">Fill out the intake form</a>
+        </li>
+
+        <li class="card cdw__step">
+          <h2><span class="cdw__num">Step 2</span> Book Session 1</h2>
+          {sessionEmbed ? (
+            <>
+              <p>Pick a time that works for you. Sessions run 60 to 75 minutes over video.</p>
+              <iframe
+                class="cdw__cal"
+                src={sessionEmbed}
+                title="Book Session 1 with your Cube Designer"
+                loading="lazy"
+                data-cds-booking
+              ></iframe>
+              <p class="cdw__fine">Calendar not loading? <a href={CDS_BOOKING.session}>Open the booking page</a>.</p>
+            </>
+          ) : (
+            <p>
+              Email <a href={`mailto:${CDS_EMAIL}?subject=Book%20Session%201`}>{CDS_EMAIL}</a> with a few times that
+              work for you, and we will confirm your first session.
+            </p>
+          )}
+        </li>
+      </ol>
+
+      <div class="cdw__more">
+        <h2>Booking something else?</h2>
+        <ul>
+          <li>
+            Add-on session:{' '}
+            {CDS_BOOKING.addOn ? <a href={CDS_BOOKING.addOn}>book your add-on</a> : <a href={`mailto:${CDS_EMAIL}`}>email us to book</a>}
+          </li>
+          <li>
+            Playtest Night debrief:{' '}
+            {CDS_BOOKING.playtestDebrief ? <a href={CDS_BOOKING.playtestDebrief}>book your debrief</a> : <a href={`mailto:${CDS_EMAIL}`}>email us to book</a>}
+          </li>
+          <li>Redeeming a gift? Start with Step 1 above.</li>
+        </ul>
+        <p class="cdw__fine">
+          Need to reschedule? It's free with 24 hours notice. Read the <a href="/cube-design-studio/policies/">client policies</a>,
+          or email <a href={`mailto:${CDS_EMAIL}`}>{CDS_EMAIL}</a>.
+        </p>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<script>
+  // GA4: count the booking calendar loading (gtag exists only on the live site).
+  const frame = document.querySelector<HTMLIFrameElement>('[data-cds-booking]');
+  frame?.addEventListener('load', () => {
+    const gtag = (window as unknown as { gtag?: (...args: unknown[]) => void }).gtag;
+    gtag?.('event', 'cds_booking_embed_load');
+  }, { once: true });
+</script>
+
+<style>
+  .cdw {
+    padding-block: var(--space-8);
+  }
+
+  .cdw__inner {
+    max-width: calc(48rem + 2 * var(--gutter));
+  }
+
+  .cdw__lede {
+    font-size: var(--text-lg);
+    color: var(--color-text-muted);
+  }
+
+  .cdw__steps {
+    display: grid;
+    gap: var(--space-5);
+    margin: var(--space-6) 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .cdw__step {
+    padding: var(--space-5);
+  }
+
+  .cdw__step h2 {
+    margin-top: 0;
+    font-size: var(--text-xl);
+  }
+
+  .cdw__num {
+    display: block;
+    font-family: var(--font-body);
+    font-size: var(--text-xs);
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--color-accent);
+  }
+
+  .cdw__cal {
+    width: 100%;
+    min-height: 40rem;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    background: #fff;
+  }
+
+  .cdw__more h2 {
+    font-size: var(--text-lg);
+  }
+
+  .cdw__fine {
+    font-size: var(--text-sm);
+    color: var(--color-text-muted);
+  }
+</style>
