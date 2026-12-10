@@ -812,3 +812,11 @@ Levi liked Mars and asked for the same idea on the Moon, the rest of the planets
 - **Kept:** the D1 `shirt_ideas` table and `scripts/shirt-ideas.mjs`, so past suggestions can still be read or deleted on request; the privacy page says the form is closed.
 - **Outside this repo, Levi's call:** the Fourthwall shop at shop.theludarium.com and the tee pins on Pinterest.
 
+## 2026-12-10: Cube Design Studio, paid 1:1 Cube design coaching
+
+- **Levi asked for it** with a full brief: service page, checkout, welcome, intake, policies, and gift pages under `/cube-design-studio/`. Prices are Levi's ($297 Foundations, $247 founding price for the first 10, $475 Full Build, $99 add-on, $125 Playtest Night).
+- **Stripe Payment Links, not Lemon Squeezy.** Lemon Squeezy's prohibited products list bans services of any kind, consulting included. Payment Links handle terms consent, gift custom fields, and the redirect to `/welcome/` with no code on our side.
+- **Booking on Cal.com,** embedded as an iframe on the welcome page.
+- **Intake is a Pages Function** (`/api/cube-design-intake`) using the same NOTIFY Worker and Turnstile secret as the corporate inquiry form, so it needs no new secrets. It emails hello@ only (Email Routing can send only to verified addresses); Levi forwards to the designer. Nothing stored, no Kit.
+- **All settings in `src/lib/cube-design-studio.ts`;** designers in `src/data/cube-designers.json`. Blank links fall back to email on the live site and show preview notes. Setup steps: `docs/cube-design-studio/SETUP.md`.
+

@@ -1,0 +1,394 @@
+---
+// Cube Design Studio intake form. Posts to functions/api/cube-design-intake.ts,
+// which emails it to hello@. Four steps when JavaScript runs (the landing page rules
+// split forms over five fields); one long form without it. The redesign-only
+// questions show, and become required, only when "Redesign" is picked.
+import { TURNSTILE_SITE_KEY } from '@/lib/config';
+import { IS_PREVIEW } from '@/lib/env';
+import { CDS_INTAKE } from '@/lib/cube-design-studio';
+
+const TEST_SITE_KEY = '1x00000000000000000000AA'; // Cloudflare's always-pass test key
+const siteKey = IS_PREVIEW ? TEST_SITE_KEY : TURNSTILE_SITE_KEY;
+const timeZones = Intl.supportedValuesOf('timeZone');
+const STEPS = 4;
+---
+
+<form class="cdi" action="/api/cube-design-intake" method="post" data-cdi novalidate>
+  <p class="cdi__error" role="alert" data-cdi-error hidden></p>
+
+  <fieldset class="cdi__step" data-step="1">
+    <legend><span class="cdi__count">Step 1 of {STEPS}</span> About you</legend>
+    <div class="cdi__row">
+      <label>Your name <input name="name" autocomplete="name" maxlength="300" required /></label>
+      <label>Email <input name="email" type="email" autocomplete="email" maxlength="300" required /></label>
+    </div>
+    <div class="cdi__row">
+      <label>
+        Time zone
+        <select name="time_zone" required data-tz>
+          <option value="">Choose one</option>
+          {timeZones.map((tz) => <option>{tz}</option>)}
+        </select>
+      </label>
+      <label>Discord handle <span class="cdi__opt">(optional)</span> <input name="discord" maxlength="300" /></label>
+    </div>
+    <fieldset class="cdi__choices">
+      <legend>Is this a new Cube or a redesign?</legend>
+      {CDS_INTAKE.projects.map((p, i) => (
+        <label class="cdi__choice"><input type="radio" name="project" value={p} required={i === 0} data-project /> {p}</label>
+      ))}
+    </fieldset>
+    <label data-redesign>
+      CubeCobra link <span class="cdi__opt" data-redesign-note>(required for a redesign)</span>
+      <input name="cubecobra" type="url" maxlength="300" placeholder="https://cubecobra.com/cube/overview/..." />
+    </label>
+  </fieldset>
+
+  <fieldset class="cdi__step" data-step="2">
+    <legend><span class="cdi__count">Step 2 of {STEPS}</span> Your Cube</legend>
+    <label>Describe your Cube in one sentence <input name="one_sentence" maxlength="300" required /></label>
+    <div class="cdi__row">
+      <label>
+        Cube size
+        <select name="size" required>
+          <option value="">Choose one</option>
+          {CDS_INTAKE.sizes.map((v) => <option>{v}</option>)}
+        </select>
+      </label>
+      <label>
+        Power level
+        <select name="power" required>
+          <option value="">Choose one</option>
+          {CDS_INTAKE.powers.map((v) => <option>{v}</option>)}
+        </select>
+      </label>
+    </div>
+    <label>Theme or constraint <span class="cdi__opt">(optional)</span> <input name="theme" maxlength="300" placeholder="Set Cube, all commons, a single plane..." /></label>
+    <div class="cdi__row">
+      <label>
+        Paper, digital, or both
+        <select name="format" required>
+          <option value="">Choose one</option>
+          {CDS_INTAKE.formats.map((v) => <option>{v}</option>)}
+        </select>
+      </label>
+      <label>
+        Budget for cards you still need
+        <select name="budget" required>
+          <option value="">Choose one</option>
+          {CDS_INTAKE.budgets.map((v) => <option>{v}</option>)}
+        </select>
+      </label>
+    </div>
+    <div class="cdi__row">
+      <label>How many players draft it, and how often? <input name="players" maxlength="300" required placeholder="8 friends, once a month" /></label>
+      <label>
+        Drafter experience
+        <select name="experience" required>
+          <option value="">Choose one</option>
+          {CDS_INTAKE.experience.map((v) => <option>{v}</option>)}
+        </select>
+      </label>
+    </div>
+  </fieldset>
+
+  <fieldset class="cdi__step" data-step="3">
+    <legend><span class="cdi__count">Step 3 of {STEPS}</span> How it should play</legend>
+    <label>What should a draft of your Cube feel like? <textarea name="feel" rows="4" maxlength="3000" required></textarea></label>
+    <label data-redesign>
+      What do you love about your current drafts? <span class="cdi__opt" data-redesign-note>(required for a redesign)</span>
+      <textarea name="love" rows="3" maxlength="3000"></textarea>
+    </label>
+    <label data-redesign>
+      What frustrates you or your players? <span class="cdi__opt" data-redesign-note>(required for a redesign)</span>
+      <textarea name="frustrations" rows="3" maxlength="3000"></textarea>
+    </label>
+    <label>Cubes you admire, and why <span class="cdi__opt">(optional)</span> <textarea name="admire" rows="3" maxlength="3000"></textarea></label>
+    <label>What would make this package a success for you? <textarea name="success" rows="3" maxlength="3000" required></textarea></label>
+  </fieldset>
+
+  <fieldset class="cdi__step" data-step="4">
+    <legend><span class="cdi__count">Step 4 of {STEPS}</span> A few permissions</legend>
+    <div class="cdi__row">
+      <label>
+        OK to record sessions?
+        <select name="recording" required>
+          <option value="">Choose one</option>
+          {CDS_INTAKE.recording.map((v) => <option>{v}</option>)}
+        </select>
+      </label>
+      <label>
+        OK to feature your Cube? We always ask first.
+        <select name="feature" required>
+          <option value="">Choose one</option>
+          {CDS_INTAKE.feature.map((v) => <option>{v}</option>)}
+        </select>
+      </label>
+    </div>
+    <label>
+      How did you hear about us?
+      <select name="heard_from" required>
+        <option value="">Choose one</option>
+        {CDS_INTAKE.heardFrom.map((v) => <option>{v}</option>)}
+      </select>
+    </label>
+    <label class="cdi__check">
+      <input type="checkbox" name="policies" value="yes" required />
+      <span>I agree to the <a href="/cube-design-studio/policies/" target="_blank">client policies</a>.</span>
+    </label>
+
+    <div class="cdi__trap" aria-hidden="true">
+      <label>Leave this empty <input name="website" tabindex="-1" autocomplete="off" /></label>
+    </div>
+
+    {siteKey && <div class="cf-turnstile" data-sitekey={siteKey} data-theme="auto"></div>}
+  </fieldset>
+
+  <div class="cdi__actions">
+    <button class="button button--ghost" type="button" data-back hidden>Back</button>
+    <button class="button" type="button" data-next hidden>Next</button>
+    <button class="button" type="submit" data-submit>Send my intake</button>
+  </div>
+  <p class="cdi__fine">
+    Your answers go to The Ludarium and your designer only. We never add you to a mailing list. <a href="/privacy/">Privacy</a>
+  </p>
+</form>
+
+{siteKey && <script is:inline src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>}
+
+<style>
+  .cdi {
+    display: grid;
+    gap: var(--space-5);
+    padding: var(--space-6);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-card);
+    background: var(--color-surface);
+    box-shadow: var(--shadow-md);
+  }
+
+  .cdi__step {
+    display: grid;
+    gap: var(--space-4);
+    margin: 0;
+    padding: 0;
+    border: 0;
+    min-width: 0;
+  }
+
+  .cdi__step > legend {
+    padding: 0;
+    margin-bottom: var(--space-4);
+    font-family: var(--font-display);
+    font-size: var(--text-xl);
+  }
+
+  .cdi__count {
+    display: block;
+    font-family: var(--font-body);
+    font-size: var(--text-xs);
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--color-accent);
+  }
+
+  .cdi__row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+    gap: var(--space-4);
+  }
+
+  .cdi label {
+    display: grid;
+    gap: var(--space-2);
+    font-size: var(--text-sm);
+    font-weight: 600;
+  }
+
+  .cdi__opt {
+    font-weight: 400;
+    color: var(--color-text-muted);
+  }
+
+  .cdi input:not([type='radio']):not([type='checkbox']),
+  .cdi select,
+  .cdi textarea {
+    width: 100%;
+    padding: 0.7em 0.9em;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    background: var(--color-bg);
+    color: var(--color-text);
+    font: inherit;
+    font-weight: 400;
+  }
+
+  .cdi textarea {
+    resize: vertical;
+  }
+
+  .cdi input:focus-visible,
+  .cdi select:focus-visible,
+  .cdi textarea:focus-visible {
+    outline: 3px solid var(--color-focus);
+    outline-offset: 1px;
+  }
+
+  .cdi__choices {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2) var(--space-5);
+    margin: 0;
+    padding: 0;
+    border: 0;
+  }
+
+  .cdi__choices legend {
+    width: 100%;
+    margin-bottom: var(--space-2);
+    padding: 0;
+    font-size: var(--text-sm);
+    font-weight: 600;
+  }
+
+  .cdi .cdi__choice,
+  .cdi .cdi__check {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    font-weight: 400;
+  }
+
+  .cdi .cdi__check {
+    align-items: flex-start;
+    font-size: var(--text-base);
+  }
+
+  .cdi__check input {
+    margin-top: 0.3em;
+  }
+
+  .cdi__trap {
+    position: absolute;
+    left: -10000px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+  }
+
+  .cdi__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+  }
+
+  .cdi__fine {
+    margin: 0;
+    font-size: var(--text-sm);
+    color: var(--color-text-muted);
+  }
+
+  .cdi__error {
+    margin: 0;
+    padding: var(--space-3) var(--space-4);
+    border-radius: var(--radius-md);
+    background: var(--color-accent-soft);
+    font-weight: 600;
+  }
+
+  /* With JavaScript: one step at a time, and redesign questions only for a redesign */
+  .cdi.is-stepped .cdi__step:not(.is-current),
+  .cdi.is-stepped [data-redesign]:not(.is-shown) {
+    display: none;
+  }
+
+  .cdi.is-stepped [data-redesign-note] {
+    display: none;
+  }
+</style>
+
+<script>
+  const MESSAGES: Record<string, string> = {
+    missing: 'Please answer every required question.',
+    email: 'That email address does not look right. Please check it.',
+    redesign: 'For a redesign, please add your CubeCobra link and tell us what you love and what frustrates you.',
+    url: 'The CubeCobra link should be a full web address, starting with https://.',
+    policies: 'Please agree to the client policies.',
+    long: 'One of your answers is a little long. Please shorten it.',
+    verify: 'We could not confirm you are human. Please try again.',
+    unavailable: 'Sorry, the form is not working right now. Please try again, or email hello@theludarium.com.',
+  };
+
+  const form = document.querySelector<HTMLFormElement>('[data-cdi]');
+  if (form) {
+    const errorBox = form.querySelector<HTMLElement>('[data-cdi-error]')!;
+    const steps = Array.from(form.querySelectorAll<HTMLElement>('.cdi__step'));
+    const next = form.querySelector<HTMLButtonElement>('[data-next]')!;
+    const back = form.querySelector<HTMLButtonElement>('[data-back]')!;
+    const submit = form.querySelector<HTMLButtonElement>('[data-submit]')!;
+    const redesignFields = Array.from(form.querySelectorAll<HTMLElement>('[data-redesign]'));
+    let current = 0;
+
+    const showError = (code: string | null) => {
+      const message = code ? MESSAGES[code] : '';
+      errorBox.textContent = message ?? '';
+      errorBox.hidden = !message;
+    };
+
+    const isRedesign = () => form.querySelector<HTMLInputElement>('[data-project]:checked')?.value === 'Redesign';
+    const syncRedesign = () => {
+      const on = isRedesign();
+      for (const wrap of redesignFields) {
+        wrap.classList.toggle('is-shown', on);
+        const input = wrap.querySelector<HTMLInputElement | HTMLTextAreaElement>('input, textarea')!;
+        input.required = on;
+      }
+    };
+
+    const goTo = (index: number) => {
+      current = index;
+      steps.forEach((s, i) => s.classList.toggle('is-current', i === index));
+      back.hidden = index === 0;
+      next.hidden = index === steps.length - 1;
+      submit.hidden = index !== steps.length - 1;
+      steps[index].querySelector<HTMLElement>('legend')?.scrollIntoView({ block: 'nearest' });
+    };
+
+    const valid = (scope: HTMLElement) =>
+      Array.from(scope.querySelectorAll<HTMLInputElement>('input[required], select[required], textarea[required]')).every(
+        (el) => el.closest('[data-redesign]:not(.is-shown)') !== null || el.reportValidity(),
+      );
+
+    // Preselect the visitor's time zone.
+    const tz = Intl.DateTimeFormat().resolvedOptions().timeZone;
+    const tzSelect = form.querySelector<HTMLSelectElement>('[data-tz]');
+    if (tzSelect && tz && Array.from(tzSelect.options).some((o) => o.value === tz)) tzSelect.value = tz;
+
+    form.classList.add('is-stepped');
+    form.querySelectorAll('[data-project]').forEach((el) => el.addEventListener('change', syncRedesign));
+    syncRedesign();
+    goTo(0);
+
+    next.addEventListener('click', () => {
+      if (valid(steps[current])) {
+        showError(null);
+        goTo(current + 1);
+      }
+    });
+    back.addEventListener('click', () => goTo(current - 1));
+
+    form.addEventListener('submit', (event) => {
+      for (let i = 0; i < steps.length; i++) {
+        if (!valid(steps[i])) {
+          event.preventDefault();
+          if (i !== current) goTo(i);
+          valid(steps[i]);
+          return;
+        }
+      }
+    });
+
+    showError(new URLSearchParams(location.search).get('error'));
+  }
+</script>

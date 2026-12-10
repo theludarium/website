@@ -1,0 +1,551 @@
+---
+// Cube Design Studio: 1:1 Cube design coaching. Settings (prices, founding price,
+// Stripe links, Cal.com links) are in src/lib/cube-design-studio.ts; designers in
+// src/data/cube-designers.json. Checkout links carry data-ott-event so /ott.js sends
+// cds_checkout_click to GA4; the "See how it works" link sends cds_cta_click.
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PreviewNote from '@/components/PreviewNote.astro';
+import designers from '@/data/cube-designers.json';
+import { SITE } from '@/lib/site';
+import { IS_PREVIEW } from '@/lib/env';
+import {
+  CDS_EMAIL,
+  CDS_FOUNDING,
+  CDS_PACKAGES,
+  CDS_PATH,
+  cdsCheckoutUrl,
+  cdsPackage,
+  cdsPrice,
+} from '@/lib/cube-design-studio';
+
+const foundations = cdsPackage('foundations');
+const fallback = (name: string) => `mailto:${CDS_EMAIL}?subject=${encodeURIComponent(`Cube Design Studio: ${name}`)}`;
+const buyHref = (key: Parameters<typeof cdsPackage>[0]) => {
+  const pkg = cdsPackage(key);
+  return cdsCheckoutUrl(pkg) || fallback(pkg.name);
+};
+const missingLinks = CDS_PACKAGES.filter((p) => !cdsCheckoutUrl(p)).map((p) => p.name);
+// Placeholder profiles show on previews only; the live page shows real designers.
+const shownDesigners = designers.filter((d) => !d.placeholder || IS_PREVIEW);
+const showSpots = CDS_FOUNDING.enabled && typeof CDS_FOUNDING.spotsLeft === 'number';
+
+const audiences = [
+  {
+    title: 'First-time curators',
+    text: 'You love Cube and want your own, but a blank list of 360 cards is a lot. We help you decide what to build and where to start.',
+  },
+  {
+    title: 'Owners whose drafts went flat',
+    text: 'Same decks every week, a color nobody drafts, or a Cube your group has solved. We find out why and fix it.',
+  },
+  {
+    title: 'Themed, set, and vintage builders',
+    text: 'You know the Cube you want. You want an experienced eye on the archetypes, the curve, and the cards that quietly break it.',
+  },
+];
+
+const steps = [
+  { title: 'Intake', text: 'Fill out a short questionnaire and share your CubeCobra link, if you have one.' },
+  { title: 'Session 1: Vision and Identity', text: 'Define who drafts your Cube and what a draft should feel like.', gets: 'Cube Design Brief' },
+  { title: 'Session 2: Architecture', text: 'Map an archetype for every color pair and set your slot framework.', gets: 'Archetype Map' },
+  { title: 'Session 3: Card-Level Review', text: 'Cuts, adds, traps, and live sample packs.', gets: 'Revision List and Playtest Plan' },
+  { title: 'Between sessions', text: 'Your designer reviews your list and sends written notes, so each session starts where the last one ended.' },
+];
+
+const deliverables = [
+  '3 video sessions, 60 to 75 minutes each',
+  'Written notes between sessions',
+  'A Cube Design Brief',
+  'An Archetype Map',
+  'A Revision List',
+  'A Playtest Plan',
+  'Session recordings, with your consent',
+];
+
+const faqs = [
+  { q: 'Do I need a finished Cube?', a: 'No. You can start from an idea, a partial list, or a full Cube.' },
+  { q: 'Paper or digital?', a: 'Either works.' },
+  { q: 'What if I need to reschedule?', a: 'It is free with 24 hours notice. See the client policies for the details.' },
+  { q: 'How long do I have to use my sessions?', a: '90 days from purchase.' },
+  { q: 'Will you build my CubeCobra list for me?', a: 'No. Your designer guides the decisions and you make the changes, so the Cube stays yours.' },
+  { q: 'Can I give this as a gift?', a: 'Yes. Gift certificates are available for Cube Design Foundations and the Full Build.' },
+  { q: 'Who owns my Cube and the deliverables?', a: 'You do.' },
+];
+
+const pageUrl = new URL(CDS_PATH, SITE.url).href;
+const serviceLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Service',
+  name: 'Cube Design Studio',
+  serviceType: 'Magic: The Gathering Cube design coaching',
+  description: 'One-on-one video coaching with an experienced Cube Designer to design or redesign a Magic: The Gathering Cube.',
+  url: pageUrl,
+  areaServed: 'Worldwide',
+  provider: { '@type': 'Organization', name: SITE.name, url: SITE.url },
+  offers: CDS_PACKAGES.map((p) => ({
+    '@type': 'Offer',
+    name: p.name,
+    price: cdsPrice(p).price.toFixed(2),
+    priceCurrency: 'USD',
+    url: pageUrl,
+    description: p.summary,
+  })),
+};
+const faqLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+};
+---
+
+<BaseLayout
+  title="Cube Design Studio: 1:1 MTG Cube Design Coaching"
+  description="One-on-one Cube design coaching with an experienced Cube Designer. Build the Magic: The Gathering Cube you imagine, or fix one that isn't drafting right."
+>
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(serviceLd)} />
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(faqLd)} />
+
+  <section class="cds-hero">
+    <div class="container">
+      <p class="eyebrow">Cube Commonwealth service</p>
+      <h1>Cube Design Studio</h1>
+      <p class="cds-hero__sub">
+        Work one-on-one with an experienced Cube Designer to build the Cube you've been imagining, or fix the one that
+        isn't drafting the way you want.
+      </p>
+      <div class="cds-hero__actions">
+        <a class="button" href={buyHref('foundations')} data-ott-event="cds_checkout_click" data-ott-pos="hero">Book Cube Design Foundations</a>
+        <a class="button button--ghost" href="#how" data-ott-event="cds_cta_click" data-ott-pos="hero">See how it works</a>
+      </div>
+      <p class="cds-hero__fine">
+        {CDS_FOUNDING.enabled ? `$${CDS_FOUNDING.price} founding price, then $${foundations.price}.` : `$${foundations.price}.`}
+        {' '}Three video sessions. By booking you agree to the <a href="/cube-design-studio/policies/">client policies</a>.
+      </p>
+      <PreviewNote>
+        Levi: checkout links are still blank for {missingLinks.join(', ')}, so those buttons open an email to {CDS_EMAIL}
+        until you paste the Stripe Payment Links into src/lib/cube-design-studio.ts.
+      </PreviewNote>
+    </div>
+  </section>
+
+  <section class="section cds-who" aria-labelledby="cds-who-title">
+    <div class="container">
+      <h2 id="cds-who-title">Who it's for</h2>
+      <ul class="cds-cards">
+        {audiences.map((a) => (
+          <li class="card cds-card">
+            <h3>{a.title}</h3>
+            <p>{a.text}</p>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <section class="section cds-how" id="how" aria-labelledby="cds-how-title">
+    <div class="container cds-narrow">
+      <h2 id="cds-how-title">How it works</h2>
+      <ol class="cds-steps">
+        {steps.map((s) => (
+          <li>
+            <h3>{s.title}</h3>
+            <p>{s.text}</p>
+            {s.gets && <p class="cds-steps__gets">You get: {s.gets}</p>}
+          </li>
+        ))}
+      </ol>
+    </div>
+  </section>
+
+  <section class="section cds-get" aria-labelledby="cds-get-title">
+    <div class="container cds-narrow">
+      <h2 id="cds-get-title">What you get</h2>
+      <ul class="cds-checklist">
+        {deliverables.map((d) => <li>{d}</li>)}
+      </ul>
+    </div>
+  </section>
+
+  <section class="section cds-pricing" id="packages" aria-labelledby="cds-pricing-title">
+    <div class="container">
+      <h2 id="cds-pricing-title">Packages and pricing</h2>
+      {showSpots && (
+        <p class="cds-spots">Founding price: {CDS_FOUNDING.spotsLeft} of {CDS_FOUNDING.spots} spots left</p>
+      )}
+      <ul class="cds-prices">
+        {CDS_PACKAGES.map((p) => {
+          const { price, was } = cdsPrice(p);
+          return (
+            <li class:list={['card', 'cds-price', { 'cds-price--featured': p.featured }]}>
+              <h3>{p.name}</h3>
+              <p class="cds-price__amount">
+                {was && <s aria-label={`Regular price $${was}`}>${was}</s>} ${price}
+              </p>
+              {was && <p class="cds-price__tag">Founding price for the first {CDS_FOUNDING.spots} clients</p>}
+              <p class="cds-price__summary">{p.summary}</p>
+              <ul class="cds-checklist cds-checklist--small">
+                {p.includes.map((i) => <li>{i}</li>)}
+              </ul>
+              {p.note && <p class="cds-price__note">{p.note}</p>}
+              <a
+                class:list={['button', { 'button--ghost': !p.featured }]}
+                href={buyHref(p.key)}
+                data-ott-event="cds_checkout_click"
+                data-ott-pos={`pricing-${p.key}`}
+              >
+                {p.cta}
+              </a>
+            </li>
+          );
+        })}
+      </ul>
+      <p class="cds-fine">Prices in US dollars. By booking you agree to the <a href="/cube-design-studio/policies/">client policies</a>.</p>
+    </div>
+  </section>
+
+  <section class="section cds-designers" aria-labelledby="cds-designers-title">
+    <div class="container cds-narrow">
+      <h2 id="cds-designers-title">Meet your designer</h2>
+      <PreviewNote>
+        Levi: the designer below is placeholder copy from src/data/cube-designers.json. Add the real name, photo
+        (put it in public/cube-design-studio/), bio, credentials, and CubeCobra links, and remove "placeholder": true.
+      </PreviewNote>
+      {shownDesigners.length === 0 && (
+        <p>Designer profiles are coming soon. Questions about who you will work with? Email <a href={`mailto:${CDS_EMAIL}`}>{CDS_EMAIL}</a>.</p>
+      )}
+      {shownDesigners.map((d) => (
+        <article class="card cds-designer">
+          {d.photo ? (
+            <img class="cds-designer__photo" src={d.photo} alt={d.photoAlt} width="160" height="160" loading="lazy" />
+          ) : (
+            <span class="cds-designer__photo cds-designer__photo--empty" aria-hidden="true">{d.name.charAt(0)}</span>
+          )}
+          <div>
+            <h3>{d.name}</h3>
+            <p class="cds-designer__title">{d.title}</p>
+            <p>{d.bio}</p>
+            <ul class="cds-checklist cds-checklist--small">
+              {d.credentials.map((c) => <li>{c}</li>)}
+            </ul>
+            {d.cubes.length > 0 && (
+              <p class="cds-designer__cubes">
+                Cubes on CubeCobra:{' '}
+                {d.cubes.map((c, i) => (
+                  <>{i > 0 && ', '}<a href={c.url} rel="noopener">{c.name}</a></>
+                ))}
+              </p>
+            )}
+          </div>
+        </article>
+      ))}
+    </div>
+  </section>
+
+  <section class="section cds-playtest" aria-labelledby="cds-playtest-title">
+    <div class="container cds-narrow">
+      <div class="cds-callout">
+        <p class="eyebrow">Commonwealth Playtest Night</p>
+        <h2 id="cds-playtest-title">See your Cube drafted by a real table.</h2>
+        <p>
+          <a href="/cube-commonwealth/">Cube Commonwealth</a>, our Indianapolis Cube community, can draft your Cube live at
+          one of our sessions. Then you sit down with your designer and go through what the table found: the archetypes
+          that came together, the ones that didn't, and the cards nobody wanted.
+        </p>
+        <a class="button button--ghost" href={buyHref('playtest-night')} data-ott-event="cds_checkout_click" data-ott-pos="playtest">
+          Book a Playtest Night
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section cds-faq" aria-labelledby="cds-faq-title">
+    <div class="container cds-narrow">
+      <h2 id="cds-faq-title">Questions</h2>
+      {faqs.map((f) => (
+        <details class="cds-faq__item">
+          <summary>{f.q}</summary>
+          <p>
+            {f.a}
+            {f.q.startsWith('What if') && <> <a href="/cube-design-studio/policies/">Read the policies</a>.</>}
+            {f.q.startsWith('Can I give') && <> <a href="/cube-design-studio/gift/">See gift certificates</a>.</>}
+          </p>
+        </details>
+      ))}
+    </div>
+  </section>
+
+  <section class="section cds-final" aria-labelledby="cds-final-title">
+    <div class="container cds-narrow cds-final__box">
+      <h2 id="cds-final-title">Build the Cube you've been imagining.</h2>
+      <p>Three sessions, a plan you can playtest, and a Cube that stays yours.</p>
+      <a class="button" href={buyHref('foundations')} data-ott-event="cds_checkout_click" data-ott-pos="final">Book Cube Design Foundations</a>
+      <p class="cds-final__gift">Shopping for a cuber? <a href="/cube-design-studio/gift/" data-ott-event="cds_cta_click" data-ott-pos="gift">Give Cube Design Studio as a gift</a>.</p>
+      <p class="cds-fine">
+        <a href="/cube-design-studio/policies/">Client policies</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a>
+      </p>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .cds-hero {
+    padding-block: var(--space-8) var(--space-6);
+  }
+
+  .cds-hero h1 {
+    font-size: var(--text-4xl);
+    margin-bottom: var(--space-4);
+  }
+
+  .cds-hero__sub {
+    max-width: 38rem;
+    font-size: var(--text-lg);
+    color: var(--color-text-muted);
+  }
+
+  .cds-hero__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+    margin-block: var(--space-6) var(--space-3);
+  }
+
+  .cds-hero__fine,
+  .cds-fine {
+    font-size: var(--text-sm);
+    color: var(--color-text-muted);
+  }
+
+  .cds-narrow {
+    max-width: calc(48rem + 2 * var(--gutter));
+  }
+
+  .cds-cards,
+  .cds-prices {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+    gap: var(--space-5);
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .cds-card {
+    padding: var(--space-5);
+  }
+
+  .cds-card h3,
+  .cds-price h3,
+  .cds-steps h3 {
+    margin: 0 0 var(--space-2);
+    font-size: var(--text-lg);
+  }
+
+  .cds-card p {
+    margin: 0;
+    color: var(--color-text-muted);
+  }
+
+  .cds-steps {
+    display: grid;
+    gap: var(--space-5);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    counter-reset: cds-step;
+  }
+
+  .cds-steps li {
+    position: relative;
+    padding-left: 3.25rem;
+    counter-increment: cds-step;
+  }
+
+  .cds-steps li::before {
+    content: counter(cds-step);
+    position: absolute;
+    left: 0;
+    top: 0;
+    display: grid;
+    place-items: center;
+    width: 2.25rem;
+    height: 2.25rem;
+    border-radius: 50%;
+    background: var(--color-primary);
+    color: var(--color-bg);
+    font-weight: 700;
+  }
+
+  .cds-steps p {
+    margin: 0;
+    color: var(--color-text-muted);
+  }
+
+  .cds-steps .cds-steps__gets {
+    margin-top: var(--space-2);
+    color: var(--color-text);
+    font-weight: 600;
+  }
+
+  .cds-checklist {
+    display: grid;
+    gap: var(--space-2);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .cds-checklist li {
+    position: relative;
+    padding-left: 1.6rem;
+  }
+
+  .cds-checklist li::before {
+    content: '';
+    position: absolute;
+    left: 0.2rem;
+    top: 0.55em;
+    width: 0.7rem;
+    height: 0.4rem;
+    border-left: 2px solid var(--color-primary);
+    border-bottom: 2px solid var(--color-primary);
+    transform: rotate(-45deg);
+  }
+
+  .cds-checklist--small {
+    font-size: var(--text-sm);
+    margin-bottom: var(--space-4);
+  }
+
+  .cds-spots {
+    font-weight: 700;
+    color: var(--color-primary);
+  }
+
+  .cds-price {
+    display: flex;
+    flex-direction: column;
+    padding: var(--space-5);
+  }
+
+  .cds-price--featured {
+    border: 2px solid var(--color-cta);
+  }
+
+  .cds-price__amount {
+    margin: 0;
+    font-family: var(--font-display);
+    font-size: var(--text-3xl);
+  }
+
+  .cds-price__amount s {
+    font-size: var(--text-lg);
+    color: var(--color-text-muted);
+  }
+
+  .cds-price__tag {
+    margin: var(--space-1) 0 0;
+    font-size: var(--text-sm);
+    font-weight: 600;
+    color: var(--color-primary);
+  }
+
+  .cds-price__summary {
+    color: var(--color-text-muted);
+  }
+
+  .cds-price__note {
+    font-size: var(--text-sm);
+    color: var(--color-text-muted);
+  }
+
+  .cds-price .button {
+    margin-top: auto;
+    text-align: center;
+  }
+
+  .cds-designer {
+    display: grid;
+    grid-template-columns: 8rem minmax(0, 1fr);
+    gap: var(--space-5);
+    padding: var(--space-5);
+    align-items: start;
+  }
+
+  .cds-designer h3 {
+    margin: 0;
+  }
+
+  .cds-designer__title {
+    margin: 0 0 var(--space-3);
+    color: var(--color-text-muted);
+  }
+
+  .cds-designer__photo {
+    width: 8rem;
+    height: 8rem;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+
+  .cds-designer__photo--empty {
+    display: grid;
+    place-items: center;
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    font-family: var(--font-display);
+    font-size: var(--text-3xl);
+    color: var(--color-primary);
+  }
+
+  .cds-designer__cubes {
+    margin: 0;
+    font-size: var(--text-sm);
+  }
+
+  .cds-callout,
+  .cds-final__box {
+    padding: var(--space-6);
+    border-radius: var(--radius-card);
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+  }
+
+  .cds-callout h2,
+  .cds-final h2 {
+    margin-top: 0;
+  }
+
+  .cds-faq__item {
+    border-bottom: 1px solid var(--color-border);
+    padding-block: var(--space-3);
+  }
+
+  .cds-faq__item summary {
+    cursor: pointer;
+    font-weight: 600;
+  }
+
+  .cds-faq__item p {
+    margin: var(--space-2) 0 0;
+    color: var(--color-text-muted);
+  }
+
+  .cds-final__box {
+    text-align: center;
+  }
+
+  .cds-final__gift {
+    margin-top: var(--space-4);
+  }
+
+  #how {
+    scroll-margin-top: 5rem;
+  }
+
+  @media (max-width: 36rem) {
+    .cds-designer {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

@@ -1,0 +1,19 @@
+[
+  {
+    "slug": "designer-one",
+    "placeholder": true,
+    "name": "Your designer's name",
+    "photo": "",
+    "photoAlt": "",
+    "title": "Cube Designer",
+    "bio": "A short bio goes here: how long they have designed Cubes, what kinds they love, and how they like to teach. Two or three sentences.",
+    "credentials": [
+      "Years designing Cubes",
+      "Cubes drafted at Cube Commonwealth",
+      "Events or communities they have run"
+    ],
+    "cubes": [
+      { "name": "Example Cube", "url": "https://cubecobra.com/" }
+    ]
+  }
+]
