@@ -1,10 +1,11 @@
 ---
 // Cube Design Studio: 1:1 Cube design coaching. Settings (prices, founding price,
-// Stripe links, Cal.com links) are in src/lib/cube-design-studio.ts; designers in
-// src/data/cube-designers.json. Checkout links carry data-ott-event so /ott.js sends
-// cds_checkout_click to GA4; the "See how it works" link sends cds_cta_click.
+// Settings (prices, founding price, Cal.com links, lead form) are in src/lib/cube-design-studio.ts; designers in
+// src/data/cube-designers.json.
+// Package buttons link to the request form (#book) and send cds_cta_click to GA4 through /ott.js.
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import PreviewNote from '@/components/PreviewNote.astro';
+import CdsLeadForm from '@/components/CdsLeadForm.astro';
 import designers from '@/data/cube-designers.json';
 import { SITE } from '@/lib/site';
 import { IS_PREVIEW } from '@/lib/env';
@@ -13,18 +14,14 @@ import {
   CDS_FOUNDING,
   CDS_PACKAGES,
   CDS_PATH,
-  cdsCheckoutUrl,
+  cdsRequestHref,
   cdsPackage,
   cdsPrice,
 } from '@/lib/cube-design-studio';
 
 const foundations = cdsPackage('foundations');
-const fallback = (name: string) => `mailto:${CDS_EMAIL}?subject=${encodeURIComponent(`Cube Design Studio: ${name}`)}`;
-const buyHref = (key: Parameters<typeof cdsPackage>[0]) => {
-  const pkg = cdsPackage(key);
-  return cdsCheckoutUrl(pkg) || fallback(pkg.name);
-};
-const missingLinks = CDS_PACKAGES.filter((p) => !cdsCheckoutUrl(p)).map((p) => p.name);
+// Every package button opens the request form below (Levi, 2026-12-10), not checkout.
+const buyHref = cdsRequestHref;
 // Placeholder profiles show on previews only; the live page shows real designers.
 const shownDesigners = designers.filter((d) => !d.placeholder || IS_PREVIEW);
 const showSpots = CDS_FOUNDING.enabled && typeof CDS_FOUNDING.spotsLeft === 'number';
@@ -114,17 +111,13 @@ const faqLd = {
         isn't drafting the way you want.
       </p>
       <div class="cds-hero__actions">
-        <a class="button" href={buyHref('foundations')} data-ott-event="cds_checkout_click" data-ott-pos="hero">Book Cube Design Foundations</a>
+        <a class="button" href={buyHref('foundations')} data-ott-event="cds_cta_click" data-ott-pos="hero">Book Cube Design Foundations</a>
         <a class="button button--ghost" href="#how" data-ott-event="cds_cta_click" data-ott-pos="hero">See how it works</a>
       </div>
       <p class="cds-hero__fine">
         {CDS_FOUNDING.enabled ? `$${CDS_FOUNDING.price} founding price, then $${foundations.price}.` : `$${foundations.price}.`}
-        {' '}Three video sessions. By booking you agree to the <a href="/cube-design-studio/policies/">client policies</a>.
+        {' '}Three video sessions. Booking follows the <a href="/cube-design-studio/policies/">client policies</a>.
       </p>
-      <PreviewNote>
-        Levi: checkout links are still blank for {missingLinks.join(', ')}, so those buttons open an email to {CDS_EMAIL}
-        until you paste the Stripe Payment Links into src/lib/cube-design-studio.ts.
-      </PreviewNote>
     </div>
   </section>
 
@@ -190,7 +183,7 @@ const faqLd = {
               <a
                 class:list={['button', { 'button--ghost': !p.featured }]}
                 href={buyHref(p.key)}
-                data-ott-event="cds_checkout_click"
+                data-ott-event="cds_cta_click"
                 data-ott-pos={`pricing-${p.key}`}
               >
                 {p.cta}
@@ -199,7 +192,15 @@ const faqLd = {
           );
         })}
       </ul>
-      <p class="cds-fine">Prices in US dollars. By booking you agree to the <a href="/cube-design-studio/policies/">client policies</a>.</p>
+      <p class="cds-fine">Prices in US dollars. Booking follows the <a href="/cube-design-studio/policies/">client policies</a>.</p>
+    </div>
+  </section>
+
+  <section class="section cds-book" id="book" aria-labelledby="cds-book-title">
+    <div class="container cds-narrow">
+      <h2 id="cds-book-title">Request your spot</h2>
+      <p class="cds-book__lede">Tell us who you are and which package you want. We'll reach out to answer questions and set up your first session.</p>
+      <CdsLeadForm />
     </div>
   </section>
 
@@ -251,7 +252,7 @@ const faqLd = {
           one of our sessions. Then you sit down with your designer and go through what the table found: the archetypes
           that came together, the ones that didn't, and the cards nobody wanted.
         </p>
-        <a class="button button--ghost" href={buyHref('playtest-night')} data-ott-event="cds_checkout_click" data-ott-pos="playtest">
+        <a class="button button--ghost" href={buyHref('playtest-night')} data-ott-event="cds_cta_click" data-ott-pos="playtest">
           Book a Playtest Night
         </a>
       </div>
@@ -278,7 +279,7 @@ const faqLd = {
     <div class="container cds-narrow cds-final__box">
       <h2 id="cds-final-title">Build the Cube you've been imagining.</h2>
       <p>Three sessions, a plan you can playtest, and a Cube that stays yours.</p>
-      <a class="button" href={buyHref('foundations')} data-ott-event="cds_checkout_click" data-ott-pos="final">Book Cube Design Foundations</a>
+      <a class="button" href={buyHref('foundations')} data-ott-event="cds_cta_click" data-ott-pos="final">Book Cube Design Foundations</a>
       <p class="cds-final__gift">Shopping for a cuber? <a href="/cube-design-studio/gift/" data-ott-event="cds_cta_click" data-ott-pos="gift">Give Cube Design Studio as a gift</a>.</p>
       <p class="cds-fine">
         <a href="/cube-design-studio/policies/">Client policies</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a>
@@ -539,8 +540,13 @@ const faqLd = {
     margin-top: var(--space-4);
   }
 
-  #how {
+  #how,
+  #book {
     scroll-margin-top: 5rem;
+  }
+
+  .cds-book__lede {
+    color: var(--color-text-muted);
   }
 
   @media (max-width: 36rem) {

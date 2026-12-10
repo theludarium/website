@@ -138,3 +138,20 @@ export const CDS_INTAKE = {
   feature: ['Yes', 'No', 'Maybe later'],
   heardFrom: ['Ludarium Letters', 'Social', 'Cube Commonwealth', 'Friend', 'Search', 'Other'],
 } as const;
+
+/**
+ * Lead form (Levi, 2026-12-10): every package button opens the request form at
+ * /cube-design-studio/#book instead of checkout. Each request is emailed to `to`
+ * and the person is added to Kit with `tagId` and started on the follow-up
+ * sequence `sequenceId` (3 emails: at once, day 2, day 5). Never a letter.
+ */
+export const CDS_LEADS = {
+  to: 'lwilson@theludarium.com',
+  /** Kit tag `cube-design-studio-lead`. */
+  tagId: 27198909,
+  /** Kit sequence "Cube Design Studio: Lead follow-up". */
+  sequenceId: 3009143,
+};
+
+/** Where a package button points: the request form, with the package picked. */
+export const cdsRequestHref = (key: CdsPackageKey) => `/cube-design-studio/?package=${key}#book`;

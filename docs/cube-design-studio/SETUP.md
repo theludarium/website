@@ -3,6 +3,16 @@
 Every value goes in `src/lib/cube-design-studio.ts` unless noted. Until a value is filled
 in, the live site falls back to an email link and preview builds show a dashed note.
 
+## 0. Request form (live 2026-12-10)
+
+Every package button on `/cube-design-studio/` opens the request form at `#book` (first name, last name, email, phone, package). `functions/api/cube-design-lead.ts` then:
+
+- emails the lead to `lwilson@theludarium.com`. With the Pages secret `RESEND_API_KEY` set it goes through Resend straight to that address; without it, it goes through the ludarium-notify Worker to the owner's verified inbox (the same inbox lwilson@ forwards to).
+- adds the person to Kit (`KIT_API_KEY`, already set for /careers/) with tag `cube-design-studio-lead` (27198909) and starts the sequence **Cube Design Studio: Lead follow-up** (3009143): email 1 at once, email 2 two days later, email 3 three days after that, 8am Eastern, The Ludarium template. If Kit fails, the lead email says so.
+- lands them on `/cube-design-studio/thanks/`, which sends `cds_lead_submit` to GA4.
+
+The Stripe links below are no longer used by the package buttons. Keep them for when you send a client their payment link.
+
 ## 1. Stripe (checkout)
 
 Lemon Squeezy bans services of any kind, so checkout runs on Stripe Payment Links.
