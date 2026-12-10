@@ -820,3 +820,12 @@ Levi liked Mars and asked for the same idea on the Moon, the rest of the planets
 - **Intake is a Pages Function** (`/api/cube-design-intake`) using the same NOTIFY Worker and Turnstile secret as the corporate inquiry form, so it needs no new secrets. It emails hello@ only (Email Routing can send only to verified addresses); Levi forwards to the designer. Nothing stored, no Kit.
 - **All settings in `src/lib/cube-design-studio.ts`;** designers in `src/data/cube-designers.json`. Blank links fall back to email on the live site and show preview notes. Setup steps: `docs/cube-design-studio/SETUP.md`.
 
+## 2026-12-10: Cube Design Studio page redesigned, with things to try
+
+- **Levi asked for it:** the first page was all text. The ask was a better design and ways for a visitor to interact.
+- **The felt table from `/articles/` is the look.** The hero deals the four deliverables onto the felt as paper cards; each card opens its session below. Shared styles: `src/styles/cube-design-studio.css`.
+- **Three small tries, one per session,** in tabs (`src/components/cds/SessionTour.astro`): seat a table and see how much of a Cube it drafts, pick two colors on a sample Archetype Map, open sample packs. The math and data are in `src/lib/cube-design-tour.ts` with tests. Each one is labeled a sample; none stands in for a designer's advice.
+- **"Where is your Cube right now?"** replaced the three audience cards (`FitPicker.astro`): pick one and see where a designer would start. Radio buttons and CSS, so it works without scripts.
+- **No Wizards of the Coast art or symbols.** Colors are plain dots with their letters (W, U, B, R, G).
+- **Pricing:** the two packages get large cards; the add-on and Playtest Night sit in a row under them. Prices and package copy did not change.
+- **Kept:** the request form, the JSON-LD, the page title and description, and every `cds_cta_click` position. New GA4 event `cds_interact` (see `docs/cube-design-studio/SETUP.md`).
