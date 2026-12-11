@@ -24,7 +24,7 @@ database_id = "085f2cab-09e9-40f8-9f4d-6ea08e830cfa"
 [[d1_databases]]
 binding = "DRAFTS_DB"
 database_name = "ludarium-drafts"
-# A placeholder until the owner runs `npx wrangler d1 create ludarium-drafts` and pastes
-# the printed id here (docs/drafts/SETUP.md, step 1). The id is not a secret.
-database_id = "<paste the printed id>"
+# From `npx wrangler d1 create ludarium-drafts` (2026-12-11, docs/drafts/SETUP.md step 1).
+# The id is not a secret.
+database_id = "488cda9f-1091-4bac-9853-465e8c1df2e5"
 migrations_dir = "migrations-drafts"
