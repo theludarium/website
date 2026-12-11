@@ -835,3 +835,10 @@ Levi liked Mars and asked for the same idea on the Moon, the rest of the planets
 - **Levi asked for it** to sit higher in the Play dropdown, and picked second from the top, right under Everything in Play.
 - **A menu link can be pinned** (`pin: true` in `src/lib/site.ts`). Pinned links lead the menu, above the group headings; `src/lib/nav-menu.ts` works out the order and the headings. Everything in Play is pinned too, so it no longer sits under the Play online heading.
 - **The `/play/` page did not change.** A pinned link keeps its group there, so Cube Commonwealth stays in the Play in person section.
+
+## 2026-12-11: A tall menu scrolls inside itself on short windows
+
+- **Why:** the Play and Articles menus are about 860px tall. On a laptop-height window their last links (Indianapolis, Magic & Cube) sat below the bottom edge, and because the header is sticky, scrolling the page never brought them up. Levi approved the fix.
+- **What:** on desktop a menu's list is capped at the window's height, less the header and a 1rem gap, and scrolls. A soft band at the top or bottom edge shows while more links lie that way. A menu starts from its top each time it opens.
+- **The list scrolls, not the panel,** so the invisible hover bridge above the panel is not clipped. The panel's padding moved onto the list, with matching scroll padding, so focus rings are not clipped.
+- **No change where a menu already fits,** or on phones and tablets, where the whole menu sheet already scrolls.

@@ -300,7 +300,6 @@ const matches = (href: string) => path === href || (href !== '/' && path.startsW
       top: calc(100% + 0.75rem);
       left: calc(-1 * var(--space-3));
       width: 21rem;
-      padding: var(--space-2);
       background: var(--color-surface);
       border: 1px solid var(--color-border);
       border-radius: var(--radius-lg);
@@ -319,6 +318,28 @@ const matches = (href: string) => path === href || (href !== '/' && path.startsW
       right: 0;
       top: -0.85rem;
       height: 0.85rem;
+    }
+
+    /* A menu taller than the window scrolls inside itself, so its last links can still be
+       reached: the header is sticky, so scrolling the page never moves the menu. 5.5rem is
+       the header (4.5rem) plus a 1rem gap under the menu. The list scrolls, not the panel,
+       so the bridge above is not clipped. It carries the panel's padding, and keeps that much
+       room around a link it scrolls to, so focus rings are not clipped either. */
+    .nav-panel__list {
+      max-height: max(12rem, calc(100dvh - 5.5rem));
+      overflow-y: auto;
+      padding: var(--space-2);
+      scroll-padding-block: var(--space-2);
+      border-radius: calc(var(--radius-lg) - 1px);
+      scrollbar-width: thin;
+      /* A soft band at the top or bottom edge while more links lie that way. The first two
+         layers move with the links and cover a band once that end of the list is in view. */
+      --menu-edge: color-mix(in srgb, var(--color-text) 16%, transparent);
+      background:
+        linear-gradient(var(--color-surface) 50%, transparent) top / 100% 2.5rem no-repeat local,
+        linear-gradient(transparent, var(--color-surface) 50%) bottom / 100% 2.5rem no-repeat local,
+        linear-gradient(var(--menu-edge), transparent) top / 100% 0.875rem no-repeat scroll,
+        linear-gradient(transparent, var(--menu-edge)) bottom / 100% 0.875rem no-repeat scroll;
     }
 
     .has-menu[data-open] > .nav-panel {
@@ -439,6 +460,8 @@ const matches = (href: string) => path === href || (href !== '/' && path.startsW
 
   const setOpen = (item: HTMLElement, open: boolean) => {
     window.clearTimeout(closeTimers.get(item));
+    // On a short window the menu's list scrolls. Start it from the top each time it opens.
+    if (open && !item.hasAttribute('data-open')) item.querySelector('.nav-panel__list')?.scrollTo(0, 0);
     item.toggleAttribute('data-open', open);
     trigger(item).setAttribute('aria-expanded', String(open));
   };
