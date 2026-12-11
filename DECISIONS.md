@@ -805,6 +805,31 @@ Levi liked Mars and asked for the same idea on the Moon, the rest of the planets
 - **No ISBN or publisher line yet.** They are not in the print files and the Amazon page is not something Claude reads, so the page leaves them out until Levi supplies them.
 - **Books index rebuilt as a shelf.** Each book shows its cover, what kind of book it is, the ways to get it (Paperback, Kindle, Free PDF), "See the book", and one direct action. The store's Books list and the Cube Commonwealth page's Passport card now point at the new page too.
 
+## 2026-12-10: No more tees, hoodies, or clothing
+
+- **Levi retired the merch.** Selling clothing is selling fashion and taste, and The Ludarium is not in that game. This reverses the 2026-11-18 print-on-demand decision; clothing joins the ruled-out list in CLAUDE.md.
+- **Off the site:** the Store's Tees and hoodies section and menu item, the Suggest a shirt page, its form and `/api/shirt-idea`, `src/lib/merch.ts`, and the tee links in four gift articles. `/store/suggest-a-shirt/` now redirects to `/store/`.
+- **Kept:** the D1 `shirt_ideas` table and `scripts/shirt-ideas.mjs`, so past suggestions can still be read or deleted on request; the privacy page says the form is closed.
+- **Outside this repo, Levi's call:** the Fourthwall shop at shop.theludarium.com and the tee pins on Pinterest.
+
+## 2026-12-10: Cube Design Studio, paid 1:1 Cube design coaching
+
+- **Levi asked for it** with a full brief: service page, checkout, welcome, intake, policies, and gift pages under `/cube-design-studio/`. Prices are Levi's ($297 Foundations, $247 founding price for the first 10, $475 Full Build, $99 add-on, $125 Playtest Night).
+- **Stripe Payment Links, not Lemon Squeezy.** Lemon Squeezy's prohibited products list bans services of any kind, consulting included. Payment Links handle terms consent, gift custom fields, and the redirect to `/welcome/` with no code on our side.
+- **Booking on Cal.com,** embedded as an iframe on the welcome page.
+- **Intake is a Pages Function** (`/api/cube-design-intake`) using the same NOTIFY Worker and Turnstile secret as the corporate inquiry form, so it needs no new secrets. It emails hello@ only (Email Routing can send only to verified addresses); Levi forwards to the designer. Nothing stored, no Kit.
+- **All settings in `src/lib/cube-design-studio.ts`;** designers in `src/data/cube-designers.json`. Blank links fall back to email on the live site and show preview notes. Setup steps: `docs/cube-design-studio/SETUP.md`.
+
+## 2026-12-10: Cube Design Studio page redesigned, with things to try
+
+- **Levi asked for it:** the first page was all text. The ask was a better design and ways for a visitor to interact.
+- **The felt table from `/articles/` is the look.** The hero deals the four deliverables onto the felt as paper cards; each card opens its session below. Shared styles: `src/styles/cube-design-studio.css`.
+- **Three small tries, one per session,** in tabs (`src/components/cds/SessionTour.astro`): seat a table and see how much of a Cube it drafts, pick two colors on a sample Archetype Map, open sample packs. The math and data are in `src/lib/cube-design-tour.ts` with tests. Each one is labeled a sample; none stands in for a designer's advice.
+- **"Where is your Cube right now?"** replaced the three audience cards (`FitPicker.astro`): pick one and see where a designer would start. Radio buttons and CSS, so it works without scripts.
+- **No Wizards of the Coast art or symbols.** Colors are plain dots with their letters (W, U, B, R, G).
+- **Pricing:** the two packages get large cards; the add-on and Playtest Night sit in a row under them. Prices and package copy did not change.
+- **Kept:** the request form, the JSON-LD, the page title and description, and every `cds_cta_click` position. New GA4 event `cds_interact` (see `docs/cube-design-studio/SETUP.md`).
+
 ## 2026-12-10: Cube Commonwealth drafts, Stage 1 (engine and database)
 
 Levi asked on 2026-12-09 for a Cube draft tool for Cube Commonwealth. Players join a draft night, rank the Cubes on offer and may mark Cubes to avoid. The tool picks which Cubes run, seats every table, pairs Swiss rounds, and keeps standings and a round timer; a host can fix anything. Stage 1 is the engine, its own database, the server routes under `/api/drafts/` and two owner routes, all with tests, and no page. Spec: `docs/drafts/SPEC.md`, with `ENGINE.md` and `DATA-AND-API.md` beside it. Setup: `docs/drafts/SETUP.md`. Levi's open calls are one list of 13 questions in SPEC.md section 5, each with a default the build follows until he answers; none blocks Stage 1.
@@ -821,4 +846,3 @@ Levi asked on 2026-12-09 for a Cube draft tool for Cube Commonwealth. Players jo
 - **No new dependencies.** `package.json` is unchanged. The engine imports only its own files. The tests use Node's built-ins, with `node:sqlite` standing in for D1, so CI still needs no install step.
 - **Not built, on purpose:** pages and any other UI, a web app manifest, an app in Apple's or Google's stores (the pages are planned as a web app that opens from a link or the QR code), payments, push, Discord posts, photos, team drafts, playoffs, Cube Cobra export, Cube Library stats pages, recap images, public vote totals, a second flight in one draft, any link to the events calendar, a snapshot cache, and the owner's new-host-link route. The schema and the engine leave room for the later stages; DATA-AND-API.md decision 71 lists what several flights in one draft still need.
 - **Stage 1 adds no page, so the new-page pause to 2027-01-08 holds.** The pages are a later stage and wait for Levi's word.
-

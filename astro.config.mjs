@@ -14,7 +14,7 @@ const isBuild = process.argv.includes('build');
 const showDrafts = branch ? branch !== 'main' : !isBuild;
 
 // Pages that should never be in search results (also marked noindex on the page).
-const NOT_IN_SITEMAP = ['/search/', '/newsletter/thanks/', '/newsletter/confirmed/', '/corporate-events/thanks/', '/lounges/thanks/', '/malaphors/thanks/', '/malaphors/confirmed/', '/academy/thanks/', '/academy/confirmed/', '/careers/thanks/',
+const NOT_IN_SITEMAP = ['/search/', '/cube-design-studio/welcome/', '/cube-design-studio/intake/', '/cube-design-studio/intake/thanks/', '/cube-design-studio/thanks/', '/newsletter/thanks/', '/newsletter/confirmed/', '/corporate-events/thanks/', '/lounges/thanks/', '/malaphors/thanks/', '/malaphors/confirmed/', '/academy/thanks/', '/academy/confirmed/', '/careers/thanks/',
   // Guild of Game Guides pages kept out of search: the email kit, the email-only toolkit printables, the capstone thanks page and Levi's certificate maker (see src/lib/guild-tools.ts).
   '/academy/guild/kit/', '/academy/guild/certificate/', '/academy/guild/capstone/thanks/',
   '/academy/guild/toolkit/teach-script/', '/academy/guild/toolkit/game-ladder/', '/academy/guild/toolkit/pre-flight-checklist/',

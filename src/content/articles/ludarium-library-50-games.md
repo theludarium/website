@@ -56,7 +56,7 @@ For eight or more, or for a group that came to be loud.
 | [One Night Ultimate Werewolf](https://www.amazon.com/dp/B00HS7GG5G?tag=cubecommonw0a-20) | 3 to 10 | 10 min | Hidden roles, no moderator, no elimination |
 | [The Resistance: Avalon](https://www.amazon.com/dp/B009SAAV0C?tag=cubecommonw0a-20) | 5 to 10 | 30 min | Structured traitor hunting |
 | [Spyfall](https://www.amazon.com/dp/B00Y4TYRT8?tag=cubecommonw0a-20) | 3 to 8 | 10 min | Find the one who does not know where they are |
-| [Wits & Wagers](https://www.amazon.com/dp/B083LH3779?tag=cubecommonw0a-20) | 3 to 7 | 25 min | Trivia for people who do not know trivia |
+| [Wits & Wagers](https://www.amazon.com/dp/B00Y0L8FPW?tag=cubecommonw0a-20) | 3 to 7 | 25 min | Trivia for people who do not know trivia |
 | Two Rooms and a Boom | 6 to 30 | 15 min | Gets a whole room moving |
 | [Cockroach Poker](https://www.amazon.com/dp/B07JYLC3DK?tag=cubecommonw0a-20) | 2 to 6 | 20 min | Pure lying, no strategy required |
 

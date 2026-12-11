@@ -1,0 +1,985 @@
+---
+// Cube Design Studio: 1:1 Cube design coaching. Settings (prices, founding price,
+// Cal.com links, lead form) are in src/lib/cube-design-studio.ts; designers in
+// src/data/cube-designers.json; the interactive tour's data in src/lib/cube-design-tour.ts.
+//
+// The page, top to bottom: a hero with the four things a client keeps dealt onto the
+// felt (HeroHand), "Where is your Cube right now?" (FitPicker), the three sessions with
+// something to try in each (SessionTour), Playtest Night, designers (once there are real
+// ones), packages, the request form (#book), questions, and a closing call to action.
+// Package buttons link to the request form and send cds_cta_click to GA4 through /ott.js.
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PreviewNote from '@/components/PreviewNote.astro';
+import CdsLeadForm from '@/components/CdsLeadForm.astro';
+import HeroHand from '@/components/cds/HeroHand.astro';
+import FitPicker from '@/components/cds/FitPicker.astro';
+import SessionTour from '@/components/cds/SessionTour.astro';
+import designers from '@/data/cube-designers.json';
+import { SITE } from '@/lib/site';
+import { IS_PREVIEW } from '@/lib/env';
+import {
+  CDS_EMAIL,
+  CDS_FOUNDING,
+  CDS_PACKAGES,
+  CDS_PATH,
+  cdsRequestHref,
+  cdsPackage,
+  cdsPrice,
+} from '@/lib/cube-design-studio';
+import '@/styles/cube-design-studio.css';
+
+const foundations = cdsPackage('foundations');
+const playtest = cdsPackage('playtest-night');
+// Every package button opens the request form below (Levi, 2026-12-10), not checkout.
+const buyHref = cdsRequestHref;
+// Placeholder profiles show on previews only; the live page shows real designers.
+const shownDesigners = designers.filter((d) => !d.placeholder || IS_PREVIEW);
+const showSpots = CDS_FOUNDING.enabled && typeof CDS_FOUNDING.spotsLeft === 'number';
+
+// The two packages get large cards; the two extras sit in a row under them.
+const packages = CDS_PACKAGES.filter((p) => p.key === 'foundations' || p.key === 'full-build');
+const extras = CDS_PACKAGES.filter((p) => p.key === 'add-on' || p.key === 'playtest-night');
+const SESSION_COUNT: Record<string, number> = { foundations: 3, 'full-build': 5 };
+
+const specs = [
+  { value: '3', label: 'video sessions' },
+  { value: '60 to 75', label: 'minutes each' },
+  { value: '4', label: 'things you keep' },
+  { value: '90', label: 'days to use your sessions' },
+];
+
+const nextSteps = [
+  'Send your request. It takes a minute, and you pay nothing here.',
+  'We reach out to answer your questions and set up your first session.',
+  'You fill out a short intake, and your designer reads it before you meet.',
+];
+
+const faqs = [
+  { q: 'Do I need a finished Cube?', a: 'No. You can start from an idea, a partial list, or a full Cube.' },
+  { q: 'Paper or digital?', a: 'Either works.' },
+  ...(shownDesigners.length === 0
+    ? [
+        {
+          q: 'Who will I work with?',
+          a: `An experienced Cube Designer. Designer profiles are coming soon. If you want to know who you would work with before you book, email ${CDS_EMAIL}.`,
+        },
+      ]
+    : []),
+  { q: 'What if I need to reschedule?', a: 'It is free with 24 hours notice. See the client policies for the details.' },
+  { q: 'How long do I have to use my sessions?', a: '90 days from purchase.' },
+  { q: 'Will you build my CubeCobra list for me?', a: 'No. Your designer guides the decisions and you make the changes, so the Cube stays yours.' },
+  { q: 'Can I give this as a gift?', a: 'Yes. Gift certificates are available for Cube Design Foundations and the Full Build.' },
+  { q: 'Who owns my Cube and the deliverables?', a: 'You do.' },
+];
+
+// The Playtest Night picture: eight seats around a felt table, a pack in front of each.
+const round = (n: number) => Math.round(n * 10) / 10;
+const around = (r: number) =>
+  Array.from({ length: 8 }, (_, i) => {
+    const deg = -90 + 45 * i + 22.5;
+    const a = (deg * Math.PI) / 180;
+    return { x: round(160 + r * Math.cos(a)), y: round(160 + r * Math.sin(a)), turn: round(deg + 90) };
+  });
+const nightSeats = around(134);
+const nightPacks = around(72);
+
+const pageUrl = new URL(CDS_PATH, SITE.url).href;
+const serviceLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Service',
+  name: 'Cube Design Studio',
+  serviceType: 'Magic: The Gathering Cube design coaching',
+  description: 'One-on-one video coaching with an experienced Cube Designer to design or redesign a Magic: The Gathering Cube.',
+  url: pageUrl,
+  areaServed: 'Worldwide',
+  provider: { '@type': 'Organization', name: SITE.name, url: SITE.url },
+  offers: CDS_PACKAGES.map((p) => ({
+    '@type': 'Offer',
+    name: p.name,
+    price: cdsPrice(p).price.toFixed(2),
+    priceCurrency: 'USD',
+    url: pageUrl,
+    description: p.summary,
+  })),
+};
+const faqLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+};
+---
+
+<BaseLayout
+  title="Cube Design Studio: 1:1 MTG Cube Design Coaching"
+  description="One-on-one Cube design coaching with an experienced Cube Designer. Build the Magic: The Gathering Cube you imagine, or fix one that isn't drafting right."
+>
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(serviceLd)} />
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(faqLd)} />
+
+  <section class="cds-hero">
+    <div class="container">
+      <div class="cds-hero__grid">
+        <div class="cds-hero__copy">
+          <h1>
+            <span class="cds-hero__name">Cube Design Studio<span class="visually-hidden">:</span></span>
+            Build the Cube you've been imagining.
+          </h1>
+          <p class="cds-hero__sub">
+            Work one-on-one with an experienced Cube Designer. Three video sessions take your Cube from an idea to a list
+            you can playtest, or fix the one that isn't drafting the way you want.
+          </p>
+          <div class="cds-hero__actions">
+            <a class="button" href={buyHref('foundations')} data-ott-event="cds_cta_click" data-ott-pos="hero">{foundations.cta}</a>
+            <a class="button button--ghost" href="#how" data-ott-event="cds_cta_click" data-ott-pos="hero-how">See how it works</a>
+          </div>
+          <p class="cds-fine">
+            {CDS_FOUNDING.enabled ? `$${CDS_FOUNDING.price} founding price, then $${foundations.price}.` : `$${foundations.price}.`}
+            {' '}A <a href="/cube-commonwealth/">Cube Commonwealth</a> service.
+          </p>
+        </div>
+        <HeroHand />
+      </div>
+
+      <ul class="cds-specs" aria-label="Cube Design Foundations at a glance">
+        {specs.map((s) => (
+          <li>
+            <strong>{s.value}</strong>
+            <span>{s.label}</span>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <section class="section cds-who" aria-labelledby="cds-fit-title">
+    <div class="container">
+      <div class="cds-head">
+        <p class="eyebrow">Who it's for</p>
+        <h2 id="cds-fit-title">Where is your Cube right now?</h2>
+        <p>Pick the one that sounds like you.</p>
+      </div>
+      <FitPicker />
+    </div>
+  </section>
+
+  <section class="section cds-how" id="how" aria-labelledby="cds-how-title">
+    <div class="container">
+      <div class="cds-head">
+        <p class="eyebrow">How it works</p>
+        <h2 id="cds-how-title">Three sessions, and something to keep from each.</h2>
+        <p>Step through them. Each one has a small taste of the work to try.</p>
+      </div>
+      <SessionTour />
+    </div>
+  </section>
+
+  <section class="section cds-playtest" aria-labelledby="cds-playtest-title">
+    <div class="container">
+      <div class="cds-night">
+        <div class="cds-night__copy">
+          <p class="eyebrow">Commonwealth Playtest Night</p>
+          <h2 id="cds-playtest-title">See your Cube drafted by a real table.</h2>
+          <p>
+            <a href="/cube-commonwealth/">Cube Commonwealth</a>, our Indianapolis Cube community, can draft your Cube live at
+            one of our sessions. Then you sit down with your designer and go through what the table found: the archetypes
+            that came together, the ones that didn't, and the cards nobody wanted.
+          </p>
+          <div class="cds-night__buy">
+            <a class="button" href={buyHref('playtest-night')} data-ott-event="cds_cta_click" data-ott-pos="playtest">{playtest.cta}</a>
+            <span class="cds-night__price">${cdsPrice(playtest).price}</span>
+          </div>
+        </div>
+        <svg class="cds-night__art" viewBox="0 0 320 320" aria-hidden="true" focusable="false">
+          {nightSeats.map((s) => (
+            <circle cx={s.x} cy={s.y} r="15" class="night-seat" />
+          ))}
+          <circle cx="160" cy="160" r="104" class="night-table" />
+          <circle cx="160" cy="160" r="96" class="night-ring" />
+          {nightPacks.map((p) => (
+            <rect x={round(p.x - 9)} y={round(p.y - 12.5)} width="18" height="25" rx="3" class="night-pack" transform={`rotate(${p.turn} ${p.x} ${p.y})`} />
+          ))}
+          <g class="night-cube">
+            <rect x="141" y="139" width="38" height="46" rx="6" transform="rotate(-8 160 162)" />
+            <rect x="141" y="137" width="38" height="46" rx="6" transform="rotate(5 160 160)" />
+            <rect x="141" y="135" width="38" height="46" rx="6" />
+          </g>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  {
+    shownDesigners.length > 0 && (
+      <section class="section cds-designers" aria-labelledby="cds-designers-title">
+        <div class="container cds-narrow">
+          <div class="cds-head">
+            <p class="eyebrow">Who you work with</p>
+            <h2 id="cds-designers-title">Meet your designer</h2>
+          </div>
+          <PreviewNote>
+            Levi: the designer below is placeholder copy from src/data/cube-designers.json. Add the real name, photo (put it
+            in public/cube-design-studio/), bio, credentials, and CubeCobra links, and remove "placeholder": true. Until
+            then the live page leaves this section out and answers "Who will I work with?" under Questions.
+          </PreviewNote>
+          {shownDesigners.map((d) => (
+            <article class="card cds-designer">
+              {d.photo ? (
+                <img class="cds-designer__photo" src={d.photo} alt={d.photoAlt} width="160" height="160" loading="lazy" />
+              ) : (
+                <span class="cds-designer__photo cds-designer__photo--empty" aria-hidden="true">
+                  {d.name.charAt(0)}
+                </span>
+              )}
+              <div>
+                <h3>{d.name}</h3>
+                <p class="cds-designer__title">{d.title}</p>
+                <p>{d.bio}</p>
+                <ul class="cds-checklist cds-checklist--small">
+                  {d.credentials.map((c) => (
+                    <li>{c}</li>
+                  ))}
+                </ul>
+                {d.cubes.length > 0 && (
+                  <p class="cds-designer__cubes">
+                    Cubes on CubeCobra:{' '}
+                    {d.cubes.map((c, i) => (
+                      <>
+                        {i > 0 && ', '}
+                        <a href={c.url} rel="noopener">
+                          {c.name}
+                        </a>
+                      </>
+                    ))}
+                  </p>
+                )}
+              </div>
+            </article>
+          ))}
+        </div>
+      </section>
+    )
+  }
+
+  <section class="section cds-pricing" id="packages" aria-labelledby="cds-pricing-title">
+    <div class="container">
+      <div class="cds-head">
+        <p class="eyebrow">Packages</p>
+        <h2 id="cds-pricing-title">Packages and pricing</h2>
+        <p>Start with Foundations. Add more when you want it.</p>
+      </div>
+      {showSpots && (
+        <p class="cds-spots">
+          Founding price: {CDS_FOUNDING.spotsLeft} of {CDS_FOUNDING.spots} spots left
+        </p>
+      )}
+      <ul class="cds-pkgs">
+        {packages.map((p) => {
+          const { price, was } = cdsPrice(p);
+          return (
+            <li class:list={['cds-pkg', { 'cds-pkg--featured': p.featured }]}>
+              {was && <p class="cds-pkg__flag">Founding price</p>}
+              <h3>{p.name}</h3>
+              <p class="cds-pkg__sessions">
+                <span class="cds-pkg__pips" aria-hidden="true">
+                  {Array.from({ length: SESSION_COUNT[p.key] ?? 0 }, () => (
+                    <span />
+                  ))}
+                </span>
+                {SESSION_COUNT[p.key]} sessions
+              </p>
+              <p class="cds-pkg__amount">
+                <span>${price}</span>
+                {was && <s aria-label={`Regular price $${was}`}>${was}</s>}
+              </p>
+              {was && (
+                <p class="cds-pkg__tag">
+                  For the first {CDS_FOUNDING.spots} clients, then ${was}.
+                </p>
+              )}
+              <p class="cds-pkg__summary">{p.summary}</p>
+              <ul class="cds-checklist">
+                {p.includes.map((i) => (
+                  <li>{i}</li>
+                ))}
+              </ul>
+              <a
+                class:list={['button', { 'button--ghost': !p.featured }]}
+                href={buyHref(p.key)}
+                data-ott-event="cds_cta_click"
+                data-ott-pos={`pricing-${p.key}`}
+              >
+                {p.cta}
+              </a>
+            </li>
+          );
+        })}
+      </ul>
+      <ul class="cds-extras">
+        {extras.map((p) => (
+          <li class="cds-extra">
+            <div class="cds-extra__copy">
+              <h3>{p.name}</h3>
+              <p>{p.summary}</p>
+              {p.note && <p class="cds-extra__note">{p.note}</p>}
+            </div>
+            <div class="cds-extra__buy">
+              <span class="cds-extra__amount">${cdsPrice(p).price}</span>
+              <a class="button button--ghost" href={buyHref(p.key)} data-ott-event="cds_cta_click" data-ott-pos={`pricing-${p.key}`}>
+                {p.cta}
+              </a>
+            </div>
+          </li>
+        ))}
+      </ul>
+      <p class="cds-fine cds-pricing__fine">
+        Prices in US dollars. Booking follows the <a href="/cube-design-studio/policies/">client policies</a>. Shopping for a
+        cuber? <a href="/cube-design-studio/gift/" data-ott-event="cds_cta_click" data-ott-pos="gift">Give it as a gift</a>.
+      </p>
+    </div>
+  </section>
+
+  <section class="section cds-book" id="book" aria-labelledby="cds-book-title">
+    <div class="container cds-book__grid">
+      <div class="cds-book__copy">
+        <div class="cds-head">
+          <p class="eyebrow">Ready when you are</p>
+          <h2 id="cds-book-title">Request your spot</h2>
+          <p>Tell us who you are and which package you want. We'll take it from there.</p>
+        </div>
+        <ol class="cds-next">
+          {nextSteps.map((step) => (
+            <li>{step}</li>
+          ))}
+        </ol>
+      </div>
+      <CdsLeadForm />
+    </div>
+  </section>
+
+  <section class="section cds-faq" aria-labelledby="cds-faq-title">
+    <div class="container cds-faq__grid">
+      <div class="cds-head">
+        <h2 id="cds-faq-title">Questions</h2>
+        <p>
+          Something else on your mind? Email <a href={`mailto:${CDS_EMAIL}`}>{CDS_EMAIL}</a>.
+        </p>
+      </div>
+      <div class="cds-faq__list">
+        {faqs.map((f) => (
+          <details class="cds-faq__item">
+            <summary>{f.q}</summary>
+            <p>
+              {f.a}
+              {f.q.startsWith('What if') && (
+                <>
+                  {' '}
+                  <a href="/cube-design-studio/policies/">Read the policies</a>.
+                </>
+              )}
+              {f.q.startsWith('Can I give') && (
+                <>
+                  {' '}
+                  <a href="/cube-design-studio/gift/">See gift certificates</a>.
+                </>
+              )}
+            </p>
+          </details>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section cds-final" aria-labelledby="cds-final-title">
+    <div class="container cds-narrow">
+      <h2 id="cds-final-title">Let's get your Cube to the table.</h2>
+      <p class="cds-final__sub">Three sessions, a plan you can playtest, and a Cube that stays yours.</p>
+      <a class="button" href={buyHref('foundations')} data-ott-event="cds_cta_click" data-ott-pos="final">{foundations.cta}</a>
+      <p class="cds-fine">
+        <a href="/cube-design-studio/policies/">Client policies</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a>
+      </p>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  /* ── Hero ── */
+  /* The hero cards fly in from the right; clip that so the page never scrolls sideways. */
+  .cds-hero {
+    padding-block: clamp(1.5rem, 1rem + 2vw, 3rem) var(--space-6);
+    overflow-x: hidden;
+    overflow-x: clip;
+  }
+
+  .cds-hero__grid {
+    display: grid;
+    gap: var(--space-7);
+    align-items: center;
+  }
+
+  .cds-hero h1 {
+    font-size: clamp(2.4rem, 1.6rem + 3.4vw, 4rem);
+    margin-bottom: var(--space-4);
+  }
+
+  .cds-hero__name {
+    display: block;
+    margin-bottom: var(--space-3);
+    font-family: var(--font-body);
+    font-size: var(--text-xs);
+    font-weight: 700;
+    line-height: var(--leading-body);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--color-accent);
+  }
+
+  .cds-hero__sub {
+    max-width: 36rem;
+    font-size: var(--text-lg);
+    color: var(--color-text-muted);
+  }
+
+  .cds-hero__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+    margin-block: var(--space-6) var(--space-3);
+  }
+
+  .cds-fine {
+    font-size: var(--text-sm);
+    color: var(--color-text-muted);
+  }
+
+  @media (min-width: 60rem) {
+    .cds-hero__grid {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 0.95fr);
+    }
+  }
+
+  /* Foundations at a glance: four numbers under the hero. */
+  .cds-specs {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-5);
+    margin: var(--space-8) 0 0;
+    padding: var(--space-5) 0;
+    border-block: 1px solid var(--color-border);
+    list-style: none;
+  }
+
+  .cds-specs li {
+    display: grid;
+    gap: var(--space-1);
+  }
+
+  .cds-specs strong {
+    font-family: var(--font-display);
+    font-size: var(--text-3xl);
+    font-weight: 600;
+    line-height: 1;
+  }
+
+  .cds-specs span {
+    font-size: var(--text-sm);
+    color: var(--color-text-muted);
+  }
+
+  @media (min-width: 44rem) {
+    .cds-specs {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+  }
+
+  .cds-narrow {
+    max-width: calc(48rem + 2 * var(--gutter));
+  }
+
+  .cds-who {
+    padding-bottom: 0;
+  }
+
+  #how,
+  #book,
+  #packages {
+    scroll-margin-top: 4.5rem;
+  }
+
+  /* ── Playtest Night ── */
+  .cds-playtest {
+    padding-top: 0;
+  }
+
+  .cds-night {
+    display: grid;
+    gap: var(--space-6);
+    align-items: center;
+    padding: clamp(1.5rem, 4.5vw, 3.5rem);
+    border-radius: var(--radius-card);
+    background:
+      radial-gradient(70% 90% at 88% 8%, rgb(224 162 59 / 0.16), transparent 70%),
+      var(--brand-walnut);
+    box-shadow: inset 0 0 0 1px rgb(246 239 227 / 0.08);
+    color: var(--brand-parchment);
+  }
+
+  .cds-night .eyebrow {
+    color: var(--brand-lamplight);
+  }
+
+  .cds-night h2 {
+    margin: 0 0 var(--space-4);
+    font-size: var(--text-3xl);
+    color: inherit;
+  }
+
+  .cds-night p {
+    max-width: 36rem;
+  }
+
+  .cds-night p a {
+    color: inherit;
+  }
+
+  .cds-night__buy {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-4);
+    margin-top: var(--space-5);
+  }
+
+  .cds-night__price {
+    font-family: var(--font-display);
+    font-size: var(--text-2xl);
+    font-weight: 600;
+  }
+
+  .cds-night :focus-visible {
+    outline-color: var(--brand-lamplight);
+  }
+
+  .cds-night__art {
+    width: min(100%, 19rem);
+    margin-inline: auto;
+  }
+
+  .night-seat {
+    fill: var(--brand-parchment);
+    opacity: 0.9;
+  }
+
+  .night-table {
+    fill: var(--brand-felt);
+  }
+
+  .night-ring {
+    fill: none;
+    stroke: var(--brand-lamplight);
+    stroke-width: 1.5;
+    opacity: 0.7;
+  }
+
+  .night-pack {
+    fill: var(--brand-parchment);
+  }
+
+  .night-cube rect {
+    fill: var(--brand-walnut);
+    stroke: var(--brand-lamplight);
+    stroke-width: 1.5;
+  }
+
+  @media (min-width: 56rem) {
+    .cds-night {
+      grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr);
+      gap: var(--space-8);
+    }
+  }
+
+  /* ── Designers ── */
+  .cds-designers {
+    padding-top: 0;
+  }
+
+  .cds-designer {
+    display: grid;
+    grid-template-columns: 8rem minmax(0, 1fr);
+    gap: var(--space-5);
+    align-items: start;
+  }
+
+  .cds-designer h3 {
+    margin: 0;
+  }
+
+  .cds-designer__title {
+    margin: 0 0 var(--space-3);
+  }
+
+  .cds-designer__photo {
+    width: 8rem;
+    height: 8rem;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+
+  .cds-designer__photo--empty {
+    display: grid;
+    place-items: center;
+    background: var(--color-surface-alt);
+    border: 1px solid var(--color-border);
+    font-family: var(--font-display);
+    font-size: var(--text-3xl);
+    color: var(--color-primary);
+  }
+
+  .cds-designer__cubes {
+    margin: 0;
+    font-size: var(--text-sm);
+  }
+
+  @media (max-width: 36rem) {
+    .cds-designer {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  /* ── Checklists ── */
+  .cds-checklist {
+    display: grid;
+    gap: var(--space-2);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .cds-checklist li {
+    position: relative;
+    padding-left: 1.75rem;
+  }
+
+  .cds-checklist li::before {
+    content: '';
+    position: absolute;
+    left: 0.2rem;
+    top: 0.5em;
+    width: 0.75rem;
+    height: 0.42rem;
+    border-left: 2px solid var(--color-primary);
+    border-bottom: 2px solid var(--color-primary);
+    transform: rotate(-45deg);
+  }
+
+  .cds-checklist--small {
+    margin-block: var(--space-3) var(--space-4);
+    font-size: var(--text-sm);
+  }
+
+  /* ── Packages ── */
+  .cds-pricing {
+    padding-top: 0;
+  }
+
+  .cds-spots {
+    font-weight: 700;
+    color: var(--color-primary);
+  }
+
+  .cds-pkgs,
+  .cds-extras {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+    gap: var(--space-5);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .cds-pkg {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    padding: clamp(1.5rem, 3vw, 2.25rem);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-card);
+    background: var(--color-surface);
+  }
+
+  .cds-pkg--featured {
+    border: 2px solid var(--color-cta);
+    box-shadow: var(--shadow-lg);
+  }
+
+  .cds-pkg__flag {
+    position: absolute;
+    top: 0;
+    right: var(--space-5);
+    margin: 0;
+    padding: 0.3em 0.9em;
+    border-radius: var(--radius-pill);
+    background: var(--color-cta);
+    color: var(--color-on-cta);
+    font-size: var(--text-xs);
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    translate: 0 -50%;
+  }
+
+  .cds-pkg h3 {
+    margin: 0;
+    font-size: var(--text-xl);
+  }
+
+  .cds-pkg__sessions {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    margin: var(--space-2) 0 var(--space-5);
+    font-size: var(--text-sm);
+    font-weight: 650;
+    color: var(--color-text-muted);
+  }
+
+  .cds-pkg__pips {
+    display: inline-flex;
+    gap: 4px;
+  }
+
+  .cds-pkg__pips span {
+    width: 0.6rem;
+    height: 0.6rem;
+    border-radius: 50%;
+    background: var(--color-primary);
+  }
+
+  .cds-pkg__amount {
+    display: flex;
+    align-items: baseline;
+    gap: var(--space-3);
+    margin: 0;
+    font-family: var(--font-display);
+    font-size: var(--text-4xl);
+    font-weight: 600;
+    line-height: 1;
+  }
+
+  .cds-pkg__amount s {
+    font-size: var(--text-xl);
+    font-weight: 400;
+    color: var(--color-text-muted);
+  }
+
+  .cds-pkg__tag {
+    margin: var(--space-3) 0 0;
+    font-size: var(--text-sm);
+    font-weight: 650;
+    color: var(--color-primary);
+  }
+
+  .cds-pkg__summary {
+    margin: var(--space-5) 0 var(--space-4);
+    color: var(--color-text-muted);
+  }
+
+  .cds-pkg .cds-checklist {
+    margin-bottom: var(--space-6);
+  }
+
+  .cds-pkg .button {
+    margin-top: auto;
+    text-align: center;
+    white-space: normal;
+  }
+
+  .cds-extras {
+    gap: var(--space-4) var(--space-5);
+    margin-top: var(--space-5);
+  }
+
+  .cds-extra {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-4) var(--space-5);
+    padding: var(--space-5) clamp(1.25rem, 3vw, 2rem);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-card);
+  }
+
+  .cds-extra__copy {
+    flex: 1 1 14rem;
+  }
+
+  .cds-extra h3 {
+    margin: 0 0 var(--space-1);
+    font-size: var(--text-lg);
+  }
+
+  .cds-extra p {
+    margin: 0;
+    font-size: var(--text-sm);
+    color: var(--color-text-muted);
+  }
+
+  .cds-extra__buy {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-3) var(--space-4);
+  }
+
+  .cds-extra__amount {
+    font-family: var(--font-display);
+    font-size: var(--text-2xl);
+    font-weight: 600;
+    line-height: 1;
+  }
+
+  .cds-pricing__fine {
+    margin: var(--space-5) 0 0;
+  }
+
+  /* ── Request your spot ── */
+  .cds-book {
+    background: var(--color-surface-alt);
+  }
+
+  .cds-book__grid {
+    display: grid;
+    gap: var(--space-6);
+    align-items: start;
+  }
+
+  .cds-next {
+    display: grid;
+    gap: var(--space-4);
+    max-width: 30rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    counter-reset: cds-next;
+  }
+
+  .cds-next li {
+    position: relative;
+    min-height: 2rem;
+    padding-left: 3rem;
+    counter-increment: cds-next;
+  }
+
+  .cds-next li::before {
+    content: counter(cds-next);
+    position: absolute;
+    left: 0;
+    top: -0.1rem;
+    display: grid;
+    place-items: center;
+    width: 2rem;
+    height: 2rem;
+    border-radius: 50%;
+    background: var(--color-primary);
+    color: var(--color-on-primary);
+    font-family: var(--font-display);
+    font-weight: 600;
+    line-height: 1;
+  }
+
+  @media (min-width: 60rem) {
+    .cds-book__grid {
+      grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+      gap: var(--space-8);
+    }
+  }
+
+  /* ── Questions ── */
+  .cds-faq__grid {
+    display: grid;
+    gap: var(--space-4) var(--space-8);
+    align-items: start;
+  }
+
+  .cds-faq__list {
+    border-top: 1px solid var(--color-border);
+  }
+
+  .cds-faq__item {
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .cds-faq__item summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-4);
+    padding-block: var(--space-4);
+    font-size: var(--text-lg);
+    font-weight: 650;
+    line-height: var(--leading-snug);
+    list-style: none;
+    cursor: pointer;
+  }
+
+  .cds-faq__item summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .cds-faq__item summary::after {
+    content: '';
+    flex: none;
+    width: 0.65rem;
+    height: 0.65rem;
+    margin-right: 0.3rem;
+    border-right: 2px solid var(--color-primary);
+    border-bottom: 2px solid var(--color-primary);
+    rotate: 45deg;
+    translate: 0 -0.15rem;
+    transition: rotate 200ms ease, translate 200ms ease;
+  }
+
+  .cds-faq__item[open] summary::after {
+    rotate: -135deg;
+    translate: 0 0.15rem;
+  }
+
+  .cds-faq__item p {
+    max-width: 40rem;
+    margin: 0 0 var(--space-4);
+    color: var(--color-text-muted);
+  }
+
+  @media (min-width: 56rem) {
+    .cds-faq__grid {
+      grid-template-columns: minmax(0, 0.62fr) minmax(0, 1.38fr);
+    }
+  }
+
+  /* ── Closing call to action ── */
+  .cds-final {
+    padding-top: 0;
+    text-align: center;
+  }
+
+  .cds-final h2 {
+    margin: 0 0 var(--space-3);
+    font-size: var(--text-3xl);
+  }
+
+  .cds-final__sub {
+    margin-bottom: var(--space-5);
+    font-size: var(--text-lg);
+    color: var(--color-text-muted);
+  }
+
+  .cds-final .cds-fine {
+    margin: var(--space-5) 0 0;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .cds-faq__item summary::after {
+      transition: none;
+    }
+  }
+</style>

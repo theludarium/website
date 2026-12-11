@@ -39,7 +39,7 @@ The most common mistake is trying to stretch a four-player game to eight. It is 
 | [The Resistance](https://www.amazon.com/dp/B01J16HNKS?tag=cubecommonw0a-20) / Avalon | 5 to 10 | 30 min | Secret traitors and team votes |
 | Decrypto | 3 to 8 | 30 min | Coded messages between two teams |
 | Two Rooms and a Boom | 6 to 30 | 15 min | Hidden roles across two physical rooms |
-| [Wits & Wagers](https://www.amazon.com/dp/B083LH3779?tag=cubecommonw0a-20) | 3 to 7 (teams scale higher) | 25 min | Bet on everyone's trivia guesses |
+| [Wits & Wagers](https://www.amazon.com/dp/B00Y0L8FPW?tag=cubecommonw0a-20) | 3 to 7 (teams scale higher) | 25 min | Bet on everyone's trivia guesses |
 | [Spyfall](https://www.amazon.com/dp/B00Y4TYRT8?tag=cubecommonw0a-20) | 3 to 8 | 10 min | Find the spy who doesn't know the location |
 | Cards Against Humanity alternatives | 4 to 20 | varies | See our card game list for better options |
 

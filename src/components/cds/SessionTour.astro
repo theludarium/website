@@ -1,0 +1,1236 @@
+---
+// The three sessions on /cube-design-studio/, as tabs. Each one says what happens and
+// what the client keeps, and has one small thing to try on the felt:
+//   Session 1: seat a table and see how much of a Cube it drafts each night.
+//   Session 2: pick two colors on a sample Archetype Map.
+//   Session 3: open sample packs and read their colors.
+// The data and math live in src/lib/cube-design-tour.ts. Everything here is a sample and
+// says so. With scripts off, all three sessions show in a row with their first state.
+import { MARK_PATH, MARK_VIEWBOX } from '@/lib/brand';
+import { cdsPackage, cdsRequestHref } from '@/lib/cube-design-studio';
+import {
+  CDS_COLORS,
+  CDS_SAMPLE_ARCHETYPES,
+  CDS_SESSIONS,
+  CUBE_SIZES,
+  CUBE_SIZE_START,
+  DRAFTERS,
+  PAIR_START,
+  SAMPLE_PACK,
+  archetypeFor,
+  colorName,
+  draftMath,
+  mathLabel,
+  packSummary,
+  readPack,
+  seatAngle,
+  shareLabel,
+} from '@/lib/cube-design-tour';
+
+const foundations = cdsPackage('foundations');
+const math = draftMath(DRAFTERS.start, CUBE_SIZE_START);
+const startPair = archetypeFor(...PAIR_START)!;
+
+// The color circle on a 300 x 280 grid: White at the top, then clockwise.
+const round = (n: number) => Math.round(n * 10) / 10;
+const nodes = CDS_COLORS.map((c, i) => {
+  const a = ((-90 + 72 * i) * Math.PI) / 180;
+  return { ...c, x: round(150 + 108 * Math.cos(a)), y: round(146 + 108 * Math.sin(a)) };
+});
+const node = (key: string) => nodes.find((n) => n.key === key)!;
+const lines = CDS_SAMPLE_ARCHETYPES.map((a) => ({ pair: a.pair, from: node(a.colors[0]), to: node(a.colors[1]) }));
+---
+
+<div class="tour" data-tour>
+  <div class="tour__tabs" role="tablist" aria-label="The three sessions">
+    {
+      CDS_SESSIONS.map((s, i) => (
+        <button
+          type="button"
+          role="tab"
+          class="tour__tab"
+          id={`tab-${s.key}`}
+          aria-selected={i === 0 ? 'true' : 'false'}
+          aria-controls={s.key}
+          tabindex={i === 0 ? 0 : -1}
+          data-tour-tab={s.key}
+        >
+          <span class="tour__num" aria-hidden="true">{s.number}</span>
+          <span class="tour__tabtext">
+            <span class="tour__tabwhen">Session {s.number}</span>
+            <span class="tour__tabtitle">{s.title}</span>
+          </span>
+        </button>
+      ))
+    }
+  </div>
+
+  {
+    CDS_SESSIONS.map((s, i) => {
+      const next = CDS_SESSIONS[i + 1];
+      return (
+        <section class="tour__panel" id={s.key} role="tabpanel" aria-labelledby={`tab-${s.key}`} data-tour-panel={s.key} hidden={i > 0}>
+          <div class="tour__copy">
+            <p class="eyebrow">Session {s.number}</p>
+            <h3>{s.title}</h3>
+            <p class="tour__text">{s.text}</p>
+            <p class="tour__gets-label">You leave with</p>
+            <ul class="tour__gets">
+              {s.gets.map((g) => (
+                <li>{g}</li>
+              ))}
+            </ul>
+          </div>
+
+          <div class="cds-felt tour__toy">
+            <p class="cds-felt__label">Try it: {s.tryTitle}</p>
+            <p class="tour__try">{s.tryText}</p>
+
+            {s.key === 'session-1' && (
+              <div class="seats" data-seats>
+                <div class="seats__scene" aria-hidden="true">
+                  {Array.from({ length: DRAFTERS.max }, (_, n) => (
+                    <span class="seats__seat" data-seat data-off={n >= DRAFTERS.start ? '' : undefined} style={`--a: ${seatAngle(n, DRAFTERS.start)}deg`} />
+                  ))}
+                  <span class="seats__table">
+                    <span class="seats__count" data-seats-count>{DRAFTERS.start}</span>
+                    <span class="seats__word">drafters</span>
+                  </span>
+                </div>
+
+                <div class="seats__controls">
+                  <label class="seats__field">
+                    <span class="seats__label">Drafters at your table</span>
+                    <input
+                      class="seats__range"
+                      type="range"
+                      min={DRAFTERS.min}
+                      max={DRAFTERS.max}
+                      step="1"
+                      value={DRAFTERS.start}
+                      aria-valuetext={`${DRAFTERS.start} drafters`}
+                      data-seats-range
+                    />
+                    <span class="seats__ends" aria-hidden="true">
+                      <span>{DRAFTERS.min}</span>
+                      <span>{DRAFTERS.max}</span>
+                    </span>
+                  </label>
+
+                  <p class="seats__math">
+                    <span data-seats-math>{mathLabel(DRAFTERS.start)}</span>
+                    <span class="seats__equals">
+                      = <strong data-seats-drafted>{math.drafted} cards a night</strong>
+                    </span>
+                  </p>
+
+                  <fieldset class="seats__sizes">
+                    <legend class="seats__label">Cards in your Cube</legend>
+                    <div class="seats__pills">
+                      {CUBE_SIZES.map((size) => (
+                        <label class="seats__pill">
+                          <input class="visually-hidden" type="radio" name="cds-cube-size" value={size} checked={size === CUBE_SIZE_START} />
+                          <span>{size}</span>
+                        </label>
+                      ))}
+                    </div>
+                  </fieldset>
+                </div>
+
+                <div class="seats__result">
+                  <div class="seats__meter" aria-hidden="true" data-seats-meter data-short={math.short ? '' : undefined}>
+                    <span data-seats-fill style={`width: ${math.fill * 100}%`} />
+                  </div>
+                  <p class="seats__read" aria-live="polite">
+                    <strong data-seats-share>{shareLabel(math)}</strong>
+                    <span data-seats-line>{math.line}</span>
+                  </p>
+                  <p class="seats__note">Sample math, at 3 packs of 15 cards each. Your designer starts from your real table.</p>
+                </div>
+              </div>
+            )}
+
+            {s.key === 'session-2' && (
+              <div class="pent" data-pent>
+                <div class="pent__wheel">
+                  <svg viewBox="0 0 300 280" aria-hidden="true" focusable="false">
+                    {lines.map((l) => (
+                      <g>
+                        <line
+                          class="pent__line"
+                          x1={l.from.x}
+                          y1={l.from.y}
+                          x2={l.to.x}
+                          y2={l.to.y}
+                          data-pair={l.pair}
+                          data-on={l.pair === startPair.pair ? '' : undefined}
+                          data-seen={l.pair === startPair.pair ? '' : undefined}
+                        />
+                        <line class="pent__hit" x1={l.from.x} y1={l.from.y} x2={l.to.x} y2={l.to.y} data-pair-hit={l.pair} />
+                      </g>
+                    ))}
+                  </svg>
+                  {nodes.map((n) => (
+                    <button
+                      type="button"
+                      class="pent__node"
+                      style={`left: ${round((n.x / 300) * 100)}%; top: ${round((n.y / 280) * 100)}%`}
+                      data-slot={n.key}
+                      data-color={n.key}
+                      aria-label={n.name}
+                      aria-pressed={PAIR_START.includes(n.key) ? 'true' : 'false'}
+                    >
+                      {n.key}
+                    </button>
+                  ))}
+                </div>
+                <div class="pent__read" aria-live="polite">
+                  <p class="pent__pair" data-pent-pair>
+                    {colorName(startPair.colors[0])} + {colorName(startPair.colors[1])}
+                  </p>
+                  <p class="pent__name" data-pent-name>{startPair.name}</p>
+                  <p class="pent__line-text" data-pent-line>{startPair.line}</p>
+                  <p class="pent__note">A sample map. Yours is built around your Cube.</p>
+                </div>
+              </div>
+            )}
+
+            {s.key === 'session-3' && (
+              <div class="pack" data-pack>
+                <div class="pack__cards" role="img" aria-label={`Sample pack: ${packSummary(SAMPLE_PACK)}`} data-pack-cards>
+                  {SAMPLE_PACK.map((slot, n) => (
+                    <span class="pack__card" data-slot={slot} style={`--i: ${n}`}>
+                      <span>{slot}</span>
+                    </span>
+                  ))}
+                </div>
+                <p class="pack__read" aria-live="polite" data-pack-read>{readPack(SAMPLE_PACK)}</p>
+                <div class="pack__foot">
+                  <button type="button" class="pack__deal" data-pack-deal>
+                    <span class="pack__stack" aria-hidden="true">
+                      <span class="pack__back" />
+                      <span class="pack__back" />
+                      <span class="pack__back">
+                        <svg viewBox={MARK_VIEWBOX} focusable="false">
+                          <path fill="currentColor" fill-rule="evenodd" d={MARK_PATH} />
+                        </svg>
+                      </span>
+                    </span>
+                    <span class="pack__deal-text">
+                      <span class="pack__deal-label">Open another pack</span>
+                      <span class="pack__deal-sub">15 cards from a sample 360-card Cube</span>
+                    </span>
+                  </button>
+                  <p class="pack__key">W, U, B, R, G: the five colors. M: gold. C: colorless. L: land.</p>
+                </div>
+              </div>
+            )}
+          </div>
+
+          <div class="tour__nav">
+            {next ? (
+              <a class="button button--ghost" href={`#${next.key}`} data-tour-go={next.key}>
+                Next: Session {next.number} <span aria-hidden="true">&rarr;</span>
+              </a>
+            ) : (
+              <a class="button" href={cdsRequestHref('foundations')} data-ott-event="cds_cta_click" data-ott-pos="tour">
+                {foundations.cta}
+              </a>
+            )}
+          </div>
+        </section>
+      );
+    })
+  }
+
+  <ul class="tour__notes">
+    <li>
+      <strong>Before Session 1</strong>
+      A short questionnaire about your Cube, plus your CubeCobra link if you have one.
+    </li>
+    <li>
+      <strong>Between sessions</strong>
+      Your designer reviews your list and sends written notes, so each session starts where the last one ended.
+    </li>
+    <li>
+      <strong>Every session</strong>
+      60 to 75 minutes on video, recorded if you want it.
+    </li>
+  </ul>
+</div>
+
+<noscript>
+  <style is:inline>
+    .tour__tabs {
+      display: none !important;
+    }
+    .tour__panel[hidden] {
+      display: grid !important;
+    }
+    .tour__panel + .tour__panel {
+      margin-top: 1.5rem;
+    }
+    .pack__deal,
+    .seats__controls {
+      display: none !important;
+    }
+  </style>
+</noscript>
+
+<style>
+  .tour {
+    scroll-margin-top: 5.5rem;
+  }
+
+  /* The tabs: three steps in a row. */
+  .tour__tabs {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--space-3);
+    margin-bottom: var(--space-4);
+  }
+
+  .tour__tab {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    min-width: 0;
+    padding: var(--space-3) var(--space-4);
+    border: 2px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    background: var(--color-surface);
+    color: var(--color-text);
+    font: inherit;
+    line-height: 1.25;
+    text-align: left;
+    cursor: pointer;
+    transition: background var(--transition), border-color var(--transition), color var(--transition);
+  }
+
+  .tour__tab:hover {
+    border-color: var(--color-primary);
+  }
+
+  .tour__tab[aria-selected='true'] {
+    border-color: var(--color-primary);
+    background: var(--color-primary);
+    color: var(--color-on-primary);
+  }
+
+  .tour__num {
+    display: grid;
+    place-items: center;
+    flex: none;
+    width: 2.25rem;
+    height: 2.25rem;
+    border-radius: 50%;
+    background: var(--color-surface-alt);
+    font-family: var(--font-display);
+    font-size: var(--text-lg);
+    font-weight: 600;
+    line-height: 1;
+  }
+
+  .tour__tab[aria-selected='true'] .tour__num {
+    background: var(--color-cta);
+    color: var(--color-on-cta);
+  }
+
+  .tour__tabtext {
+    display: grid;
+    min-width: 0;
+  }
+
+  .tour__tabwhen {
+    font-size: var(--text-xs);
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    opacity: 0.85;
+  }
+
+  .tour__tabtitle {
+    font-weight: 650;
+  }
+
+  /* One session: what it is on the left, something to try on the felt. */
+  .tour__panel {
+    display: grid;
+    gap: var(--space-5);
+    padding: clamp(1.25rem, 3vw, 2rem);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-card);
+    background: var(--color-surface);
+    scroll-margin-top: 5.5rem;
+  }
+
+  .tour__panel[hidden] {
+    display: none;
+  }
+
+  .tour__copy h3 {
+    margin: 0 0 var(--space-3);
+    font-size: var(--text-2xl);
+  }
+
+  .tour__copy .eyebrow {
+    margin-bottom: var(--space-2);
+  }
+
+  .tour__text {
+    font-size: var(--text-lg);
+    color: var(--color-text-muted);
+  }
+
+  .tour__gets-label {
+    margin: var(--space-5) 0 var(--space-2);
+    font-size: var(--text-xs);
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--color-text-muted);
+  }
+
+  .tour__gets {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .tour__gets li {
+    padding: 0.35em 0.9em;
+    border-radius: var(--radius-pill);
+    background: var(--color-accent-soft);
+    font-weight: 650;
+  }
+
+  .tour__nav .button {
+    white-space: normal;
+    text-align: center;
+  }
+
+  .tour__toy {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    container-type: inline-size;
+  }
+
+  .tour__toy .cds-felt__label {
+    margin-bottom: var(--space-2);
+  }
+
+  .tour__try {
+    margin: 0 0 var(--space-5);
+    max-width: 34rem;
+  }
+
+  /* Mid-width screens: the copy sits above the felt, with what you keep beside it. */
+  @media (min-width: 44rem) and (max-width: 67.99rem) {
+    .tour__copy {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      column-gap: var(--space-7);
+      align-items: start;
+    }
+
+    .tour__copy > * {
+      grid-column: 1;
+    }
+
+    .tour__copy .tour__gets-label {
+      grid-column: 2;
+      grid-row: 1;
+      margin: 0;
+    }
+
+    .tour__copy .tour__gets {
+      grid-column: 2;
+      grid-row: 2 / span 2;
+      flex-direction: column;
+      align-items: start;
+    }
+
+    .tour__text {
+      margin-bottom: 0;
+    }
+  }
+
+  /* Wide screens: the copy on the left, the felt on the right. */
+  @media (min-width: 68rem) {
+    .tour__panel {
+      grid-template-columns: minmax(0, 19rem) minmax(0, 1fr);
+      grid-template-rows: 1fr auto;
+      column-gap: var(--space-7);
+    }
+
+    .tour__toy {
+      grid-column: 2;
+      grid-row: 1 / span 2;
+    }
+
+    .tour__nav {
+      grid-column: 1;
+      grid-row: 2;
+    }
+  }
+
+  /* Small screens: the tabs shrink to a number and "Session 1". */
+  @media (max-width: 44rem) {
+    .tour__tab {
+      flex-direction: column;
+      gap: var(--space-1);
+      padding: var(--space-3) var(--space-2);
+      text-align: center;
+    }
+
+    .tour__tabtitle {
+      display: none;
+    }
+
+    .tour__tabwhen {
+      letter-spacing: 0.04em;
+    }
+  }
+
+  .tour__notes {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+    gap: var(--space-4) var(--space-6);
+    margin: var(--space-6) 0 0;
+    padding: 0;
+    list-style: none;
+    font-size: var(--text-sm);
+    color: var(--color-text-muted);
+  }
+
+  .tour__notes li {
+    padding-top: var(--space-3);
+    border-top: 2px solid var(--color-border);
+  }
+
+  .tour__notes strong {
+    display: block;
+    margin-bottom: var(--space-1);
+    color: var(--color-text);
+  }
+
+  /* ── Session 1: seat a table ── */
+  .seats {
+    display: grid;
+    gap: var(--space-5);
+    align-items: center;
+  }
+
+  .seats__scene {
+    --seat: 1.5rem;
+    --reach: 4.6rem;
+    position: relative;
+    width: 12rem;
+    height: 12rem;
+    margin-inline: auto;
+  }
+
+  .seats__table {
+    position: absolute;
+    inset: 2.6rem;
+    display: grid;
+    place-content: center;
+    justify-items: center;
+    border-radius: 50%;
+    background: var(--brand-walnut);
+    box-shadow:
+      inset 0 0 0 3px var(--brand-walnut),
+      inset 0 0 0 4.5px rgb(224 162 59 / 0.75),
+      0 6px 16px rgb(0 0 0 / 0.3);
+    color: var(--brand-parchment);
+    line-height: 1;
+  }
+
+  .seats__count {
+    font-family: var(--font-display);
+    font-size: 2.5rem;
+    font-weight: 600;
+  }
+
+  .seats__word {
+    margin-top: 0.2rem;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  .seats__seat {
+    position: absolute;
+    left: calc(50% - var(--seat) / 2);
+    top: calc(50% - var(--seat) / 2);
+    width: var(--seat);
+    height: var(--seat);
+    border-radius: 50%;
+    background: var(--brand-parchment);
+    box-shadow: 0 2px 5px rgb(0 0 0 / 0.3);
+    transform: rotate(var(--a)) translateY(calc(var(--reach) * -1));
+    transition: transform 320ms cubic-bezier(0.2, 0.8, 0.2, 1), opacity 200ms ease, scale 200ms ease;
+  }
+
+  .seats__seat[data-off] {
+    opacity: 0;
+    scale: 0.2;
+  }
+
+  .seats__controls {
+    display: grid;
+    gap: var(--space-4);
+    min-width: 0;
+  }
+
+  .seats__field {
+    display: grid;
+    gap: var(--space-2);
+  }
+
+  .seats__label {
+    padding: 0;
+    font-size: var(--text-sm);
+    font-weight: 700;
+  }
+
+  .seats__ends {
+    display: flex;
+    justify-content: space-between;
+    font-size: var(--text-xs);
+    opacity: 0.85;
+  }
+
+  .seats__range {
+    width: 100%;
+    height: 1.75rem;
+    margin: 0;
+    background: transparent;
+    cursor: pointer;
+    appearance: none;
+    -webkit-appearance: none;
+  }
+
+  .seats__range::-webkit-slider-runnable-track {
+    height: 0.5rem;
+    border-radius: var(--radius-pill);
+    background: rgb(246 239 227 / 0.3);
+  }
+
+  .seats__range::-moz-range-track {
+    height: 0.5rem;
+    border-radius: var(--radius-pill);
+    background: rgb(246 239 227 / 0.3);
+  }
+
+  .seats__range::-webkit-slider-thumb {
+    width: 1.75rem;
+    height: 1.75rem;
+    margin-top: -0.625rem;
+    border: 3px solid var(--brand-walnut);
+    border-radius: 50%;
+    background: var(--brand-lamplight);
+    box-shadow: 0 2px 6px rgb(0 0 0 / 0.35);
+    appearance: none;
+    -webkit-appearance: none;
+  }
+
+  .seats__range::-moz-range-thumb {
+    width: 1.375rem;
+    height: 1.375rem;
+    border: 3px solid var(--brand-walnut);
+    border-radius: 50%;
+    background: var(--brand-lamplight);
+    box-shadow: 0 2px 6px rgb(0 0 0 / 0.35);
+  }
+
+  .seats__math {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 0.4em;
+    margin: 0;
+    font-size: var(--text-sm);
+  }
+
+  .seats__equals {
+    white-space: nowrap;
+  }
+
+  .seats__sizes {
+    display: grid;
+    gap: var(--space-2);
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+    border: 0;
+  }
+
+  .seats__pills {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: var(--space-2);
+    max-width: 20rem;
+  }
+
+  .seats__pill span {
+    display: grid;
+    place-items: center;
+    min-height: 2.5rem;
+    padding: 0.3em 0.4em;
+    border: 1.5px solid rgb(246 239 227 / 0.5);
+    border-radius: var(--radius-pill);
+    font-weight: 650;
+    cursor: pointer;
+    transition: background var(--transition), border-color var(--transition), color var(--transition);
+  }
+
+  .seats__pill span:hover {
+    border-color: var(--on-felt);
+  }
+
+  .seats__pill input:checked + span {
+    border-color: var(--on-felt);
+    background: var(--on-felt);
+    color: var(--brand-walnut);
+  }
+
+  .seats__pill input:focus-visible + span {
+    outline: 3px solid var(--brand-lamplight);
+    outline-offset: 3px;
+  }
+
+  .seats__result {
+    display: grid;
+    gap: var(--space-3);
+    grid-column: 1 / -1;
+    padding-top: var(--space-4);
+    border-top: 1px solid rgb(246 239 227 / 0.25);
+  }
+
+  .seats__meter {
+    height: 0.75rem;
+    border-radius: var(--radius-pill);
+    background: rgb(246 239 227 / 0.22);
+    overflow: hidden;
+  }
+
+  .seats__meter span {
+    display: block;
+    height: 100%;
+    border-radius: var(--radius-pill);
+    background: var(--brand-lamplight);
+    transition: width 320ms cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+
+  /* Too small a Cube: the full bar turns striped, so it reads without color. */
+  .seats__meter[data-short] span {
+    background: repeating-linear-gradient(-45deg, var(--brand-lamplight) 0 8px, var(--brand-walnut) 8px 14px);
+  }
+
+  .seats__read {
+    display: grid;
+    gap: var(--space-1);
+    margin: 0;
+    min-height: 5.5em;
+    align-content: start;
+  }
+
+  .seats__read strong {
+    font-family: var(--font-display);
+    font-size: var(--text-xl);
+    font-weight: 600;
+    line-height: var(--leading-tight);
+  }
+
+  @container (min-width: 26rem) {
+    .seats {
+      grid-template-columns: auto minmax(0, 1fr);
+      column-gap: var(--space-6);
+    }
+
+    .seats__read {
+      min-height: 4.2em;
+    }
+  }
+
+  /* ── Session 2: the sample Archetype Map ── */
+  .pent {
+    display: grid;
+    gap: var(--space-5);
+    align-items: center;
+  }
+
+  .pent__wheel {
+    position: relative;
+    width: min(100%, 19rem);
+    margin-inline: auto;
+    aspect-ratio: 300 / 280;
+  }
+
+  .pent__wheel svg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    overflow: visible;
+  }
+
+  .pent__line {
+    stroke: var(--on-felt);
+    stroke-width: 2;
+    stroke-linecap: round;
+    opacity: 0.22;
+    transition: opacity 200ms ease, stroke 200ms ease, stroke-width 200ms ease;
+  }
+
+  .pent__line[data-seen] {
+    opacity: 0.55;
+  }
+
+  .pent__line[data-on] {
+    stroke: var(--brand-lamplight);
+    stroke-width: 5;
+    opacity: 1;
+  }
+
+  .pent__hit {
+    stroke: transparent;
+    stroke-width: 18;
+    cursor: pointer;
+  }
+
+  .pent__wheel g:hover .pent__line:not([data-on]) {
+    opacity: 0.8;
+  }
+
+  .pent__node {
+    position: absolute;
+    display: grid;
+    place-items: center;
+    width: 3rem;
+    height: 3rem;
+    margin: -1.5rem 0 0 -1.5rem;
+    padding: 0;
+    border: 3px solid var(--on-felt);
+    border-radius: 50%;
+    background: var(--slot);
+    box-shadow: 0 3px 8px rgb(0 0 0 / 0.3);
+    color: var(--on-slot);
+    font-family: var(--font-display);
+    font-size: 1.25rem;
+    font-weight: 600;
+    line-height: 1;
+    cursor: pointer;
+    transition: scale 200ms cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 200ms ease;
+  }
+
+  .pent__node:hover {
+    scale: 1.08;
+  }
+
+  .pent__node[aria-pressed='true'] {
+    scale: 1.16;
+    box-shadow: 0 0 0 4px var(--brand-lamplight), 0 6px 14px rgb(0 0 0 / 0.35);
+  }
+
+  .pent__read {
+    min-width: 0;
+  }
+
+  .pent__pair {
+    margin: 0 0 var(--space-1);
+    font-size: var(--text-xs);
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  .pent__name {
+    margin: 0 0 var(--space-2);
+    font-family: var(--font-display);
+    font-size: clamp(2rem, 8cqw, 3rem);
+    font-weight: 600;
+    line-height: 1.05;
+  }
+
+  .pent__line-text {
+    margin: 0;
+    min-height: 3.3em;
+    font-size: var(--text-lg);
+    line-height: var(--leading-snug);
+  }
+
+  .seats__note,
+  .pent__note,
+  .pack__key {
+    margin: var(--space-4) 0 0;
+    font-size: var(--text-sm);
+    opacity: 0.85;
+  }
+
+  .seats__note {
+    margin: 0;
+  }
+
+  @container (min-width: 32rem) {
+    .pent {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      column-gap: var(--space-6);
+    }
+  }
+
+  /* ── Session 3: sample packs ── */
+  .pack {
+    display: grid;
+    gap: var(--space-4);
+  }
+
+  .pack__cards {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: clamp(0.4rem, 2cqw, 0.75rem);
+    max-width: 24rem;
+  }
+
+  .pack__card {
+    display: grid;
+    place-items: center;
+    aspect-ratio: 5 / 7;
+    border-radius: 12% / 9%;
+    background: var(--slot);
+    box-shadow:
+      inset 0 0 0 2px var(--slot),
+      inset 0 0 0 3.5px rgb(255 255 255 / 0.4),
+      0 3px 8px rgb(0 0 0 / 0.3);
+    color: var(--on-slot);
+    font-family: var(--font-display);
+    font-size: clamp(1rem, 5cqw, 1.5rem);
+    font-weight: 600;
+    line-height: 1;
+  }
+
+  .pack__card:nth-child(3n + 1) {
+    rotate: -1.5deg;
+  }
+
+  .pack__card:nth-child(3n) {
+    rotate: 1.2deg;
+  }
+
+  @keyframes pack-deal {
+    from {
+      opacity: 0;
+      transform: translate(60%, -40%) rotate(12deg) scale(0.9);
+    }
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .pack__cards.is-dealing .pack__card {
+      animation: pack-deal 360ms cubic-bezier(0.2, 0.8, 0.2, 1) backwards;
+      animation-delay: calc(var(--i) * 32ms);
+    }
+  }
+
+  .pack__read {
+    margin: 0;
+    min-height: 2.8em;
+    font-family: var(--font-display);
+    font-size: var(--text-xl);
+    font-weight: 600;
+    line-height: var(--leading-snug);
+    text-wrap: balance;
+  }
+
+  .pack__deal {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-4);
+    padding: var(--space-2) var(--space-5) var(--space-2) var(--space-3);
+    border: 1.5px solid rgb(246 239 227 / 0.5);
+    border-radius: var(--radius-lg);
+    background: transparent;
+    color: var(--on-felt);
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
+    transition: border-color var(--transition), background var(--transition);
+  }
+
+  .pack__deal:hover {
+    border-color: var(--on-felt);
+    background: rgb(246 239 227 / 0.08);
+  }
+
+  .pack__stack {
+    position: relative;
+    flex: none;
+    width: 2.6rem;
+    height: 3.6rem;
+  }
+
+  .pack__back {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    border-radius: 14% / 10%;
+    background: var(--brand-walnut);
+    box-shadow:
+      inset 0 0 0 2px var(--brand-walnut),
+      inset 0 0 0 3px rgb(224 162 59 / 0.75),
+      0 2px 6px rgb(0 0 0 / 0.35);
+    color: var(--brand-parchment);
+    transition: rotate 240ms cubic-bezier(0.2, 0.8, 0.2, 1), translate 240ms cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+
+  .pack__back:nth-child(1) {
+    rotate: -7deg;
+    translate: -3px 2px;
+  }
+
+  .pack__back:nth-child(2) {
+    rotate: 4deg;
+    translate: 2px 1px;
+  }
+
+  .pack__back svg {
+    width: 56%;
+    opacity: 0.92;
+  }
+
+  .pack__deal:hover .pack__back:nth-child(3) {
+    rotate: 3deg;
+    translate: 0 -6px;
+  }
+
+  .pack__deal-text {
+    display: grid;
+    gap: 0.1em;
+  }
+
+  .pack__deal-label {
+    font-weight: 700;
+  }
+
+  .pack__deal-sub {
+    font-size: var(--text-sm);
+    opacity: 0.85;
+  }
+
+  .pack__key {
+    margin-top: var(--space-3);
+  }
+
+  @container (min-width: 32rem) {
+    .pack {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      column-gap: var(--space-6);
+      align-items: center;
+    }
+
+    .pack__cards {
+      grid-row: 1 / span 2;
+    }
+
+    .pack__read {
+      align-self: end;
+    }
+
+    .pack__foot {
+      align-self: start;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .seats__seat,
+    .seats__meter span,
+    .pent__node,
+    .pent__line,
+    .pack__back {
+      transition: none;
+    }
+  }
+</style>
+
+<script>
+  import {
+    archetypeFor,
+    colorName,
+    dealPack,
+    draftMath,
+    mathLabel,
+    packSummary,
+    readPack,
+    seatAngle,
+    shareLabel,
+    type ColorKey,
+  } from '@/lib/cube-design-tour';
+
+  const tour = document.querySelector<HTMLElement>('[data-tour]');
+
+  // One Google Analytics event for the first use of each toy. gtag only exists on the
+  // live site, and follows the visitor's cookie choice.
+  const sent = new Set<string>();
+  const track = (widget: string, value: string | number) => {
+    if (sent.has(widget)) return;
+    sent.add(widget);
+    (window as unknown as { gtag?: (...args: unknown[]) => void }).gtag?.('event', 'cds_interact', { widget, value: String(value) });
+  };
+
+  if (tour) {
+    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const tabs = Array.from(tour.querySelectorAll<HTMLButtonElement>('[data-tour-tab]'));
+    const panels = Array.from(tour.querySelectorAll<HTMLElement>('[data-tour-panel]'));
+    const keys = tabs.map((tab) => tab.dataset.tourTab!);
+
+    const select = (key: string, focus = false) => {
+      if (!keys.includes(key)) return false;
+      for (const tab of tabs) {
+        const on = tab.dataset.tourTab === key;
+        tab.setAttribute('aria-selected', String(on));
+        tab.tabIndex = on ? 0 : -1;
+        if (on && focus) tab.focus({ preventScroll: true });
+      }
+      for (const panel of panels) panel.hidden = panel.dataset.tourPanel !== key;
+      return true;
+    };
+
+    const toTop = () => tour.scrollIntoView({ behavior: reduced.matches ? 'auto' : 'smooth', block: 'start' });
+
+    tabs.forEach((tab, i) => {
+      tab.addEventListener('click', () => {
+        select(tab.dataset.tourTab!);
+        track(`tab-${tab.dataset.tourTab}`, tab.dataset.tourTab!);
+      });
+      tab.addEventListener('keydown', (event) => {
+        const move: Record<string, number> = { ArrowRight: i + 1, ArrowLeft: i - 1, Home: 0, End: tabs.length - 1 };
+        if (!(event.key in move)) return;
+        event.preventDefault();
+        select(keys[(move[event.key] + tabs.length) % tabs.length], true);
+      });
+    });
+
+    // Hero cards and the "Next" buttons open a session and bring the tabs into view.
+    document.addEventListener('click', (event) => {
+      const link = (event.target as Element).closest<HTMLElement>('[data-tour-go]');
+      const key = link?.dataset.tourGo;
+      if (!key || !select(key, true)) return;
+      event.preventDefault();
+      history.replaceState(null, '', `#${key}`);
+      toTop();
+      track(`tab-${key}`, key);
+    });
+
+    // A link straight to a session (/cube-design-studio/#session-2) opens it.
+    const fromHash = location.hash.slice(1);
+    if (select(fromHash)) requestAnimationFrame(() => tour.scrollIntoView({ block: 'start' }));
+
+    // ── Session 1: seat a table ──
+    const seats = tour.querySelector<HTMLElement>('[data-seats]');
+    if (seats) {
+      const range = seats.querySelector<HTMLInputElement>('[data-seats-range]')!;
+      const sizes = Array.from(seats.querySelectorAll<HTMLInputElement>('input[name="cds-cube-size"]'));
+      const chairs = Array.from(seats.querySelectorAll<HTMLElement>('[data-seat]'));
+      const part = (name: string) => seats.querySelector<HTMLElement>(`[data-seats-${name}]`)!;
+      const render = () => {
+        const drafters = Number(range.value);
+        const cubeSize = Number(sizes.find((input) => input.checked)?.value ?? 0);
+        const math = draftMath(drafters, cubeSize);
+        chairs.forEach((chair, i) => {
+          chair.toggleAttribute('data-off', i >= drafters);
+          chair.style.setProperty('--a', `${seatAngle(i, drafters)}deg`);
+        });
+        range.setAttribute('aria-valuetext', `${drafters} drafters`);
+        part('count').textContent = String(drafters);
+        part('math').textContent = mathLabel(drafters);
+        part('drafted').textContent = `${math.drafted} cards a night`;
+        part('fill').style.width = `${math.fill * 100}%`;
+        part('meter').toggleAttribute('data-short', math.short);
+        part('share').textContent = shareLabel(math);
+        part('line').textContent = math.line;
+      };
+      range.addEventListener('input', () => {
+        render();
+        track('seats', range.value);
+      });
+      for (const input of sizes) {
+        input.addEventListener('change', () => {
+          render();
+          track('cube-size', input.value);
+        });
+      }
+      // A browser may restore the slider after a reload; start from what it shows.
+      render();
+    }
+
+    // ── Session 2: the sample Archetype Map ──
+    const pent = tour.querySelector<HTMLElement>('[data-pent]');
+    if (pent) {
+      const dots = Array.from(pent.querySelectorAll<HTMLButtonElement>('[data-color]'));
+      const lines = Array.from(pent.querySelectorAll<SVGLineElement>('[data-pair]'));
+      let pair = dots.filter((dot) => dot.getAttribute('aria-pressed') === 'true').map((dot) => dot.dataset.color as ColorKey);
+      const show = () => {
+        const found = archetypeFor(pair[0], pair[1]);
+        if (!found) return;
+        for (const dot of dots) dot.setAttribute('aria-pressed', String(pair.includes(dot.dataset.color as ColorKey)));
+        for (const line of lines) {
+          const on = line.dataset.pair === found.pair;
+          line.toggleAttribute('data-on', on);
+          if (on) line.setAttribute('data-seen', '');
+        }
+        pent.querySelector('[data-pent-pair]')!.textContent = `${colorName(found.colors[0])} + ${colorName(found.colors[1])}`;
+        pent.querySelector('[data-pent-name]')!.textContent = found.name;
+        pent.querySelector('[data-pent-line]')!.textContent = found.line;
+        track('archetype', found.pair);
+      };
+      // Picking a third color keeps the one picked last, so there is always a pair.
+      for (const dot of dots) {
+        dot.addEventListener('click', () => {
+          const color = dot.dataset.color as ColorKey;
+          if (pair.includes(color)) return;
+          pair = [pair[1], color];
+          show();
+        });
+      }
+      // A mouse can also pick a pair by its line.
+      for (const hit of Array.from(pent.querySelectorAll<SVGLineElement>('[data-pair-hit]'))) {
+        hit.addEventListener('click', () => {
+          const [a, b] = hit.dataset.pairHit!.split('') as ColorKey[];
+          pair = [a, b];
+          show();
+        });
+      }
+    }
+
+    // ── Session 3: sample packs ──
+    const pack = tour.querySelector<HTMLElement>('[data-pack]');
+    if (pack) {
+      const list = pack.querySelector<HTMLElement>('[data-pack-cards]')!;
+      const cards = Array.from(list.children) as HTMLElement[];
+      const read = pack.querySelector<HTMLElement>('[data-pack-read]')!;
+      pack.querySelector<HTMLButtonElement>('[data-pack-deal]')!.addEventListener('click', () => {
+        const dealt = dealPack();
+        cards.forEach((card, i) => {
+          card.dataset.slot = dealt[i];
+          card.firstElementChild!.textContent = dealt[i];
+        });
+        list.setAttribute('aria-label', `Sample pack: ${packSummary(dealt)}`);
+        read.textContent = readPack(dealt);
+        list.classList.remove('is-dealing');
+        void list.offsetWidth;
+        list.classList.add('is-dealing');
+        track('pack', 'open');
+      });
+    }
+  }
+
+  // "Where is your Cube right now?" (FitPicker.astro): note the first answer picked.
+  for (const input of Array.from(document.querySelectorAll<HTMLInputElement>('[data-fit] input[type="radio"]'))) {
+    input.addEventListener('change', () => track('fit', input.value));
+  }
+</script>

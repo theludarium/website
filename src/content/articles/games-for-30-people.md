@@ -51,7 +51,7 @@ Trivia scales because one voice serves the whole room and every team plays every
 
 ### A Wits & Wagers style number round
 
-[Wits & Wagers](https://www.amazon.com/dp/B083LH3779?tag=cubecommonw0a-20) is a party game by Dominic Crapuchettes and Nate Heasley, first published by North Star Games in 2005. Every question has a number for an answer ("How many keys are on a standard piano?"). Everyone writes a guess, the guesses go up in order, and then players bet on which guess is closest without going over. The box plays 3 to 7 players or teams, so a bigger group can play in small teams. The later Wits & Wagers Party edition is listed for 4 to 18 players.
+[Wits & Wagers](https://www.amazon.com/dp/B00Y0L8FPW?tag=cubecommonw0a-20) is a party game by Dominic Crapuchettes and Nate Heasley, first published by North Star Games in 2005. Every question has a number for an answer ("How many keys are on a standard piano?"). Everyone writes a guess, the guesses go up in order, and then players bet on which guess is closest without going over. The box plays 3 to 7 players or teams, so a bigger group can play in small teams. The later Wits & Wagers Party edition is listed for 4 to 18 players.
 
 For 30 to 100 people, you do not need the box. Borrow the idea. Each table writes one number guess on a card or small whiteboard. The host collects or reads them, lines them up from low to high on a screen, and then each table bets on the guess it thinks is closest. Nobody needs to know the answer: a table that guessed badly can still win by betting on the smartest table in the room.
 

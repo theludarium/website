@@ -1,0 +1,55 @@
+---
+// Where the request form lands. GA4 gets cds_lead_submit on load.
+import BaseLayout from '@/layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="Request received"
+  description="Thanks for requesting Cube Design Studio. We'll be in touch soon to set up your sessions with your Cube Designer."
+  noindex
+>
+  <section class="cdth">
+    <div class="container cdth__inner">
+      <p class="eyebrow">Cube Design Studio</p>
+      <h1>Thank you. Your spot request is in.</h1>
+      <p class="cdth__lede">
+        We'll reach out soon to answer your questions and set up your first session. Watch your inbox
+        for an email from The Ludarium, and check your spam folder if it isn't there.
+      </p>
+      <h2>While you wait</h2>
+      <ul>
+        <li>Pull up your CubeCobra list, if you have one. Your designer will want to see it.</li>
+        <li>Think about one draft of your Cube you loved, and one that fell flat.</li>
+        <li>Read the <a href="/cube-design-studio/policies/">client policies</a> so there are no surprises.</li>
+      </ul>
+      <p>
+        Questions now? Email <a href="mailto:lwilson@theludarium.com">lwilson@theludarium.com</a>. Back to
+        <a href="/cube-design-studio/">Cube Design Studio</a>.
+      </p>
+    </div>
+  </section>
+</BaseLayout>
+
+<script>
+  const gtag = (window as unknown as { gtag?: (...args: unknown[]) => void }).gtag;
+  gtag?.('event', 'cds_lead_submit', { package: new URLSearchParams(location.search).get('package') ?? '' });
+</script>
+
+<style>
+  .cdth {
+    padding-block: var(--space-8);
+  }
+
+  .cdth__inner {
+    max-width: calc(42rem + 2 * var(--gutter));
+  }
+
+  .cdth__lede {
+    font-size: var(--text-lg);
+    color: var(--color-text-muted);
+  }
+
+  .cdth h2 {
+    font-size: var(--text-xl);
+  }
+</style>

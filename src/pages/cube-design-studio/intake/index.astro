@@ -1,0 +1,39 @@
+---
+// Cube Design Studio intake. Linked from /cube-design-studio/welcome/ after checkout.
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import CdsIntakeForm from '@/components/CdsIntakeForm.astro';
+---
+
+<BaseLayout
+  title="Cube Design Studio Intake"
+  description="Tell your Cube Designer about your Cube before your first Cube Design Studio session."
+  noindex
+>
+  <section class="cdin" id="intake">
+    <div class="container cdin__inner">
+      <p class="eyebrow">Cube Design Studio</p>
+      <h1>Tell us about your Cube.</h1>
+      <p class="cdin__lede">
+        About ten minutes, in four short steps. There are no wrong answers: "not sure" is a fine place to start. Your
+        designer reads this before Session 1.
+      </p>
+      <CdsIntakeForm />
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .cdin {
+    padding-block: var(--space-8);
+    scroll-margin-top: 5rem;
+  }
+
+  .cdin__inner {
+    max-width: calc(44rem + 2 * var(--gutter));
+  }
+
+  .cdin__lede {
+    font-size: var(--text-lg);
+    color: var(--color-text-muted);
+  }
+</style>

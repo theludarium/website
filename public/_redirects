@@ -3,6 +3,10 @@
 /support /lounges/ 301
 /support/ /lounges/ 301
 
+# Tees and hoodies retired 2026-12-10: no more clothing, so the shirt idea form goes back to the store.
+/store/suggest-a-shirt /store/ 301
+/store/suggest-a-shirt/ /store/ 301
+
 # Lesson URLs guessed from a game's full name (one real visit to the Heat one, 2026-11-03)
 /academy/heat/how-to-play-heat-pedal-to-the-metal /academy/heat/how-to-play-heat/ 301
 /academy/heat/how-to-play-heat-pedal-to-the-metal/ /academy/heat/how-to-play-heat/ 301
