@@ -34,7 +34,7 @@ Run commands from the repo root, with wrangler signed in to the production accou
    npx wrangler d1 execute ludarium-drafts --remote --command "INSERT INTO draft_meta (name, value) VALUES ('environment', 'production')"
    ```
 
-   Without it every drafts route but the version poll answers `not-set-up`.
+   Without it every drafts route but the version poll answers `not-set-up`. Done 2026-12-11: the one row reads `environment = production`.
 
 4. **Bind it for Production only** (owner, dashboard). Workers & Pages > theludarium > Settings > Bindings, with Production chosen: Add > D1 database. Variable name `DRAFTS_DB`, database `ludarium-drafts`, then Save. Never under Preview: previews get their own database (step 12) or none. Without the binding every drafts route answers `not-set-up`.
 
