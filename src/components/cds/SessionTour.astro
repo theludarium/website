@@ -1074,12 +1074,13 @@ const lines = CDS_SAMPLE_ARCHETYPES.map((a) => ({ pair: a.pair, from: node(a.col
   const tour = document.querySelector<HTMLElement>('[data-tour]');
 
   // One Google Analytics event for the first use of each toy. gtag only exists on the
-  // live site, and follows the visitor's cookie choice.
+  // live site, and follows the visitor's cookie choice. The pick goes in `choice`, never
+  // `value`: GA4 keeps that name for money amounts.
   const sent = new Set<string>();
-  const track = (widget: string, value: string | number) => {
+  const track = (widget: string, choice: string | number) => {
     if (sent.has(widget)) return;
     sent.add(widget);
-    (window as unknown as { gtag?: (...args: unknown[]) => void }).gtag?.('event', 'cds_interact', { widget, value: String(value) });
+    (window as unknown as { gtag?: (...args: unknown[]) => void }).gtag?.('event', 'cds_interact', { widget, choice: String(choice) });
   };
 
   if (tour) {
