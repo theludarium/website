@@ -41,7 +41,7 @@ Listen, if you can. The audiobooks are Audible exclusives narrated by Jeff Hays,
 
 If you prefer to read, the Kindle edition and the print books are easy to find.
 
-- **Listen:** [Dungeon Crawler Carl audiobook](https://www.amazon.com/dp/B08V8B2CGV?tag=cubecommonw0a-20). New to Audible? It comes with a free trial.
+- **Listen:** [Dungeon Crawler Carl audiobook](https://www.amazon.com/dp/B08V8877BY?tag=cubecommonw0a-20). New to Audible? It comes with a free trial.
 - **Read:** [Dungeon Crawler Carl on Kindle](https://www.amazon.com/dp/B08BKGYQXW?tag=cubecommonw0a-20) or [in paperback](https://www.amazon.com/dp/B08JF5KSQH?tag=cubecommonw0a-20).
 
 ## Where to go from here

@@ -9,7 +9,7 @@ draft: false
 ---
 Ask a Dungeon Crawler Carl fan how to start the series and you will usually get the same answer: listen to it. The audiobooks are narrated by Jeff Hays, and for many fans his performance is the reason they fell for the books at all.
 
-**The quick answer:** the Dungeon Crawler Carl audiobook is so good because one performer, Jeff Hays, gives every character a distinct voice, from Carl's deep, tired growl to the dungeon's gleeful announcements, and plays the comedy with real timing. Later books add guest narrators. Start with [book one on Audible](https://www.amazon.com/dp/B08V8B2CGV?tag=cubecommonw0a-20); new listeners can begin with a free trial.
+**The quick answer:** the Dungeon Crawler Carl audiobook is so good because one performer, Jeff Hays, gives every character a distinct voice, from Carl's deep, tired growl to the dungeon's gleeful announcements, and plays the comedy with real timing. Later books add guest narrators. Start with [book one on Audible](https://www.amazon.com/dp/B08V8877BY?tag=cubecommonw0a-20); new listeners can begin with a free trial.
 
 ## Who narrates Dungeon Crawler Carl?
 
@@ -54,7 +54,7 @@ Soundbooth Theater has produced a full-cast version of book one, with layered so
 
 ## How to start listening
 
-1. **Get book one.** [Dungeon Crawler Carl on Audible](https://www.amazon.com/dp/B08V8B2CGV?tag=cubecommonw0a-20). If you are new to Audible, start with the free trial.
+1. **Get book one.** [Dungeon Crawler Carl on Audible](https://www.amazon.com/dp/B08V8877BY?tag=cubecommonw0a-20). If you are new to Audible, start with the free trial.
 2. **Keep going in order.** Our list of the [Dungeon Crawler Carl books in order](/articles/dungeon-crawler-carl-books-in-order/) has all eight.
 3. **Pick your listening time.** The books are long, so they fit a commute, a long drive, or game prep.
 

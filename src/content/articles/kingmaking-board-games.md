@@ -42,7 +42,7 @@ Some types are worse than others.
 
 **Games with direct attacks.** [Risk](https://www.amazon.com/dp/B01HEQHKNM?tag=cubecommonw0a-20), [Munchkin](https://www.amazon.com/dp/B0H7648MST?tag=cubecommonw0a-20), and most take-that card games let a trailing player dump everything on one leader. The eliminated or hopeless player chooses a target, and the target loses.
 
-**Games with trading or negotiation.** Catan, [Chinatown](https://www.amazon.com/dp/B00IVF4ZH0?tag=cubecommonw0a-20), and [Diplomacy](https://www.amazon.com/dp/B08TPDFW51?tag=cubecommonw0a-20) let a losing player give a leader exactly what they need. A lopsided trade near the end is kingmaking with a handshake.
+**Games with trading or negotiation.** Catan, [Chinatown](https://www.amazon.com/dp/B00IVF4ZH0?tag=cubecommonw0a-20), and [Diplomacy](https://www.amazon.com/dp/B0BRYLYW1Q?tag=cubecommonw0a-20) let a losing player give a leader exactly what they need. A lopsided trade near the end is kingmaking with a handshake.
 
 **Games with area majority.** Where you place your last pieces can tip a contested region to one player or another, even if you cannot win the region yourself. [El Grande](https://www.amazon.com/dp/B00005UN1N?tag=cubecommonw0a-20) and [Blood Rage](https://www.amazon.com/dp/B013TK5DFO?tag=cubecommonw0a-20) have this.
 

@@ -32,7 +32,7 @@ The series is planned to continue past book eight. The dungeon has eighteen floo
 
 Start with book one. It sets up the dungeon's rules, the game show, and Carl and Donut, and every later book builds on it. If you are a tabletop RPG player wondering whether the series is for you, our piece on [why RPG players love Dungeon Crawler Carl](/articles/dungeon-crawler-carl-for-rpg-players/) explains the appeal.
 
-- **Listen:** [Dungeon Crawler Carl audiobook](https://www.amazon.com/dp/B08V8B2CGV?tag=cubecommonw0a-20), narrated by Jeff Hays. New to Audible? Start with the free trial.
+- **Listen:** [Dungeon Crawler Carl audiobook](https://www.amazon.com/dp/B08V8877BY?tag=cubecommonw0a-20), narrated by Jeff Hays. New to Audible? Start with the free trial.
 - **Read:** [Kindle edition](https://www.amazon.com/dp/B08BKGYQXW?tag=cubecommonw0a-20) or [paperback](https://www.amazon.com/dp/B08JF5KSQH?tag=cubecommonw0a-20).
 
 ## Why so many fans listen instead of read

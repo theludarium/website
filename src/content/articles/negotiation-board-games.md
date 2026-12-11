@@ -59,9 +59,9 @@ Players invite allies into conflicts and split the spoils. Who you invite, who y
 | Catan | 3 to 4 | 75 min | Relationship over single deal | Medium |
 | Chinatown | 3 to 5 | 60 min | Pricing and anchoring | High |
 | [Bohnanza](https://www.amazon.com/dp/B000MLZ516?tag=cubecommonw0a-20) | 3 to 7 | 45 min | Solving the other side's problem | Low |
-| [Sheriff of Nottingham](https://www.amazon.com/dp/B007EZMABG?tag=cubecommonw0a-20) | 3 to 5 | 60 min | Credibility and reading people | Medium |
+| [Sheriff of Nottingham](https://www.amazon.com/dp/B09PSWVJDJ?tag=cubecommonw0a-20) | 3 to 5 | 60 min | Credibility and reading people | Medium |
 | For Sale | 3 to 6 | 20 min | Bidding discipline | Low |
-| [Diplomacy](https://www.amazon.com/dp/B08TPDFW51?tag=cubecommonw0a-20) (short) | 5 to 7 | 2 hrs+ | Trust and commitment | Very high |
+| [Diplomacy](https://www.amazon.com/dp/B0BRYLYW1Q?tag=cubecommonw0a-20) (short) | 5 to 7 | 2 hrs+ | Trust and commitment | Very high |
 | [Cosmic Encounter](https://www.amazon.com/dp/1589944968?tag=cubecommonw0a-20) | 3 to 5 | 90 min | Coalitions | Medium |
 
 For a sales kickoff, Bohnanza or For Sale as an opener and Chinatown as the main event is a reliable combination. Save Diplomacy for a leadership team that already trusts each other.

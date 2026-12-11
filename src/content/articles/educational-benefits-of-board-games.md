@@ -46,7 +46,7 @@ Chinatown is nothing but negotiation, and it is excellent for older kids. Monopo
 
 ## What do bluffing games teach kids?
 
-How to read people, and how hard they are to read. Coup, Skull, and [Sheriff of Nottingham](https://www.amazon.com/dp/B007EZMABG?tag=cubecommonw0a-20) all involve claiming something that might not be true and deciding whether to believe someone else's claim.
+How to read people, and how hard they are to read. Coup, Skull, and [Sheriff of Nottingham](https://www.amazon.com/dp/B09PSWVJDJ?tag=cubecommonw0a-20) all involve claiming something that might not be true and deciding whether to believe someone else's claim.
 
 Parents sometimes worry this teaches lying. In practice it teaches the opposite. A kid who plays Coup learns how often a confident claim is false, which makes them harder to fool everywhere else. They also learn that a bluff caught costs more than a bluff never made, which is a pretty good life lesson about honesty delivered with no lecture.
 
