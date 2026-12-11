@@ -12,7 +12,7 @@ Run commands from the repo root, with wrangler signed in to the production accou
    npx wrangler d1 create ludarium-drafts
    ```
 
-   Put the printed `database_id` in the `DRAFTS_DB` block of `wrangler.toml`, in place of the placeholder, and commit it. Copy the id alone, not the printed snippet: the block's own `binding` and `migrations_dir` lines must stay. Wrangler commands read the id there; the live site uses the dashboard binding of step 4. Without the database nothing below works.
+   Put the printed `database_id` in the `DRAFTS_DB` block of `wrangler.toml`, in place of the placeholder, and commit it. Copy the id alone, not the printed snippet: the block's own `binding` and `migrations_dir` lines must stay. Wrangler commands read the id there; the live site uses the dashboard binding of step 4. Without the database nothing below works. Done 2026-12-11: `ludarium-drafts` was created in eastern North America (ENAM), and its id is in `wrangler.toml`.
 
 2. **Create the tables** (owner, or Claude with the owner's yes; remote). First see what would run:
 
@@ -26,7 +26,7 @@ Run commands from the repo root, with wrangler signed in to the production accou
    npx wrangler d1 migrations apply ludarium-drafts --remote
    ```
 
-   Never `npm run db:migrate` (that is the site database) and never `execute --file`. Without the tables every drafts route answers `not-set-up`.
+   Never `npm run db:migrate` (that is the site database) and never `execute --file`. Without the tables every drafts route answers `not-set-up`. Done 2026-12-11: `0001_drafts.sql` applied, 13 tables and 28 indexes, no rows.
 
 3. **Mark the database as production** (owner, remote). Drafts compare this row with the address of each request, so a preview can never reach production drafts:
 
