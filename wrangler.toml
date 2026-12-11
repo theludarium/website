@@ -13,3 +13,18 @@ binding = "DB"
 database_name = "ludarium-site"
 # From `npx wrangler d1 create ludarium-site` (2026-10-26).
 database_id = "085f2cab-09e9-40f8-9f4d-6ea08e830cfa"
+
+# Cube Commonwealth drafts keep their own database, so a draft night never touches the
+# site's data. Its migrations live in migrations-drafts/ and are tracked by wrangler.
+# Local work:
+#   npx wrangler d1 migrations apply ludarium-drafts --local
+#   npx wrangler d1 execute ludarium-drafts --local --command "INSERT INTO draft_meta (name, value) VALUES ('environment', 'preview')"
+# Remote steps, only with the owner's OK, are in docs/drafts/SETUP.md. The dashboard binds
+# ludarium-drafts as DRAFTS_DB for Production only.
+[[d1_databases]]
+binding = "DRAFTS_DB"
+database_name = "ludarium-drafts"
+# A placeholder until the owner runs `npx wrangler d1 create ludarium-drafts` and pastes
+# the printed id here (docs/drafts/SETUP.md, step 1). The id is not a secret.
+database_id = "<paste the printed id>"
+migrations_dir = "migrations-drafts"
