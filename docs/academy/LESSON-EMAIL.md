@@ -32,6 +32,8 @@ Level ladder courses (October 2026 on): lesson 1 as soon as the reader confirms,
 
 One link to the lesson, nothing else competing with it.
 
+That link is the button. The Academy email template in Kit turns a bold link alone on its own line into a Lamplight pill (2026-12-11), so keep the line exactly as written: one paragraph, one link, the link text bold. Never make a link inside a sentence bold, or it becomes a pill in the middle of the line.
+
 ## The P.S. move, by lesson
 
 | Lesson | P.S. |

@@ -153,3 +153,20 @@ Levi gets every Ludarium email and could not tell them apart, so every sequence 
 Letter broadcasts get the prefix too (`Tabletop Letter: ...`); their header already names the letter (revenue-ops `letters/README.md`).
 
 **Any new sequence or email follows the same pattern.** `scripts/course-emails.mjs` and `scripts/guild-emails.mjs` add both for courses. When an email is added to or removed from a sequence, renumber the `X OF N` labels in that sequence. The 2026-12-04 pass kept a copy of every email as it was in the browser's IndexedDB on app.kit.com (database `ludarium-label-backup`), and Kit's own version history holds the earlier versions.
+
+## The main link is a button (2026-12-11)
+
+Levi asked for the main call to action in every email ("Read lesson 9") to be a button that stands out. The rule lives in the two Kit email templates, **The Ludarium** (5748835) and **The Ludarium Academy** (5748921), not in the emails:
+
+- **A bold link alone on its own line becomes the button**: a Lamplight pill with Walnut text, full width on a phone. In HTML that is `<p><a href="..."><strong>Read lesson 9 &rarr;</strong></a></p>`. In Kit's editor it is a line that holds one link, with the link text bold.
+- **Never make a link inside a sentence bold.** It would draw a pill in the middle of the line. Links in running text stay plain.
+- One button per email where possible. The "Want more than <Game>?" emails carry four on purpose, one per letter.
+- A second link that should stay quiet goes on its own line without bold.
+- End the button text with an arrow (`&rarr;`) to match the lessons.
+- The weekly letters have their own button, made by the letters tool. Template sources and the full note: `letters/README.md` in the `revenue-ops` repo.
+
+All 891 main links already written this way became buttons with no edit. The 36 last-lesson emails had four bold "Add me to the ... letter" links inside sentences; they are plain links now, and `scripts/course-emails.mjs` writes them plain.
+
+## Saving an email through Kit's editor endpoints: keep `version` at 2
+
+When a script saves an email body (`POST /editor/document_versions/<docId>`, then `/publish`), send `version: 2`, the number every email made in Kit's editor carries. Do not add one to it. An email saved with `version` 3 or higher still sends correctly, but Kit's editor opens it as an empty page ("Add content..."), and saving from that page would wipe the email. Found 2026-12-11 on 37 emails (the 36 last lessons and one Cube Design Studio email); all were saved again with `version: 2` and open normally. After any scripted save, open one of the emails in Kit's editor and check that the text shows.

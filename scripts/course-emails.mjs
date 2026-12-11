@@ -79,10 +79,12 @@ for (const slug of args) {
       `<p><strong>The one idea:</strong> ${esc(l.oneIdea)}</p>`,
       `<p><a href="${url}"><strong>Read lesson ${n} &rarr;</strong></a></p>`,
       `<p><strong>At your next game:</strong> ${esc(l.tryThis)}</p>`,
+      // These four links sit inside a sentence, so they stay plain. A bold link alone on
+      // its own line is the button (see docs/newsletter/KIT-SETUP.md, "The main link is a button").
       ...(n === total
         ? [
             `<p><strong>The lessons end here. The letters do not have to.</strong> If you want a weekly email from The Ludarium, pick one with one click. You already confirmed your email, so there is no form.</p>`,
-            ...letterOrder(lead).map((k) => `<p><a href="${joinUrl(k)}"><strong>Add me to ${LETTERS[k].name}</strong></a>, every ${LETTERS[k].day}: ${LETTERS[k].short}.</p>`),
+            ...letterOrder(lead).map((k) => `<p><a href="${joinUrl(k)}">Add me to ${LETTERS[k].name}</a>, every ${LETTERS[k].day}: ${LETTERS[k].short}.</p>`),
           ]
         : []),
       `<p>Levi</p>`,
