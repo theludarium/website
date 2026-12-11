@@ -78,10 +78,13 @@ New events: `cds_cta_click`, `cds_checkout_click` (with `link_position`),
 
 The service page also sends `cds_interact` the first time a visitor uses each interactive
 piece, with `widget` (`fit`, `tab-session-1` to `tab-session-3`, `seats`, `cube-size`,
-`archetype`, `pack`) and `value` (what they picked). It shows how many visitors play with
-the page before they ask for a spot. To break it down by piece in GA4 reports, register
-`widget` as an event-scoped custom dimension. "See how it works" now reports the position
-`hero-how`, so it no longer mixes with the hero's booking button.
+`archetype`, `pack`) and `choice` (what they picked, such as `flat` for "My drafts went
+flat"). It shows how many visitors play with the page before they ask for a spot, and
+which answer they pick. Both are registered in GA4 as event-scoped custom dimensions,
+Widget and Choice (2026-12-11), so a report on `cds_interact` can be split by either one.
+The pick is never sent as `value`: GA4 keeps that name for money amounts. "See how it
+works" now reports the position `hero-how`, so it no longer mixes with the hero's booking
+button.
 
 ## 6. Contractor agreement
 

@@ -1,5 +1,6 @@
 ---
 import Logo from '@/components/Logo.astro';
+import { menuRows } from '@/lib/nav-menu';
 import { MAIN_NAV } from '@/lib/site';
 
 const path = Astro.url.pathname;
@@ -50,11 +51,9 @@ const matches = (href: string) => path === href || (href !== '/' && path.startsW
                 )}
                 <div class="nav-panel" id={`nav-menu-${i}`}>
                   <ul class="nav-panel__list">
-                    {item.children.map((child, j) => (
+                    {menuRows(item.children).map(({ link: child, heading }) => (
                       <li>
-                        {child.group && child.group !== item.children![j - 1]?.group && (
-                          <span class="nav-panel__group">{child.group}</span>
-                        )}
+                        {heading && <span class="nav-panel__group">{heading}</span>}
                         <a class="nav-panel__link" href={child.href} aria-current={path === child.href ? 'page' : undefined}>
                           <span class="nav-panel__label">{child.label}</span>
                           {child.description && <span class="nav-panel__desc">{child.description}</span>}

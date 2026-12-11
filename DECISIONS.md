@@ -830,6 +830,12 @@ Levi liked Mars and asked for the same idea on the Moon, the rest of the planets
 - **Pricing:** the two packages get large cards; the add-on and Playtest Night sit in a row under them. Prices and package copy did not change.
 - **Kept:** the request form, the JSON-LD, the page title and description, and every `cds_cta_click` position. New GA4 event `cds_interact` (see `docs/cube-design-studio/SETUP.md`).
 
+## 2026-12-11: Cube Commonwealth second in the Play menu
+
+- **Levi asked for it** to sit higher in the Play dropdown, and picked second from the top, right under Everything in Play.
+- **A menu link can be pinned** (`pin: true` in `src/lib/site.ts`). Pinned links lead the menu, above the group headings; `src/lib/nav-menu.ts` works out the order and the headings. Everything in Play is pinned too, so it no longer sits under the Play online heading.
+- **The `/play/` page did not change.** A pinned link keeps its group there, so Cube Commonwealth stays in the Play in person section.
+
 ## 2026-12-10: Cube Commonwealth drafts, Stage 1 (engine and database)
 
 Levi asked on 2026-12-09 for a Cube draft tool for Cube Commonwealth. Players join a draft night, rank the Cubes on offer and may mark Cubes to avoid. The tool picks which Cubes run, seats every table, pairs Swiss rounds, and keeps standings and a round timer; a host can fix anything. Stage 1 is the engine, its own database, the server routes under `/api/drafts/` and two owner routes, all with tests, and no page. Spec: `docs/drafts/SPEC.md`, with `ENGINE.md` and `DATA-AND-API.md` beside it. Setup: `docs/drafts/SETUP.md`. Levi's calls were one list of 13 questions in SPEC.md section 5, and he answered them on 2026-12-11 (the next entry).
