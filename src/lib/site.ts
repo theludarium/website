@@ -28,8 +28,12 @@ export const FOUNDER = {
   photo: '/images/about/levi-wilson.webp',
 };
 
-/** group: a small heading drawn above the first link of each group in a menu. */
-export type NavLink = { href: string; label: string; description?: string; group?: string };
+/**
+ * group: a small heading drawn above the first link of each group in a menu.
+ * pin: drawn at the top of the menu, above the group headings (src/lib/nav-menu.ts). A pinned
+ * link keeps its group everywhere else, such as the sections of the /play/ page.
+ */
+export type NavLink = { href: string; label: string; description?: string; group?: string; pin?: boolean };
 /** topLink: the label itself links to href, and a separate chevron opens the menu. */
 export type NavItem = NavLink & { children?: NavLink[]; topLink?: boolean };
 
@@ -124,15 +128,17 @@ export const MAIN_NAV: NavItem[] = [
     href: '/play/',
     label: 'Play',
     topLink: true,
+    // Pinned links lead the menu, in this order, above the group headings. On the /play/ page
+    // every link stays in its group, in this order.
     children: [
-      { group: 'Play online', href: '/play/', label: 'Everything in Play', description: 'Every tool, community, and table in one place.' },
+      { pin: true, href: '/play/', label: 'Everything in Play', description: 'Every tool, community, and table in one place.' },
       { group: 'Play online', href: '/world/', label: 'The Game Atlas', description: 'Spin the globe. See what each country plays.' },
       { group: 'Play online', href: '/card-catalogue/', label: 'Card Catalogue', description: 'Find games by how they feel. Picks for your whole table.' },
       { group: 'Play online', href: '/rpg-demo-library/', label: 'RPG Demo Library', description: 'Try a role-playing game before you buy it.' },
       { group: 'Play online', href: '/game-night-madness/', label: 'Game Night Madness', description: 'Let a bracket pick tonight’s game.' },
       { group: 'Play online', href: '/head-judge-arbiter/', label: 'Head Judge Arbiter', description: 'Settle a Magic rules question mid-game.' },
       { group: 'Play in person', href: '/lounges/', label: 'The Lounges', description: 'A membership home for players, city by city.' },
-      { group: 'Play in person', href: '/cube-commonwealth/', label: 'Cube Commonwealth', description: 'Our Magic Cube community: weekly drafts and the CQC.' },
+      { pin: true, group: 'Play in person', href: '/cube-commonwealth/', label: 'Cube Commonwealth', description: 'Our Magic Cube community: weekly drafts and the CQC.' },
       { group: 'Play in person', href: '/lounges/indianapolis/', label: 'Indianapolis', description: 'Lounge No. 001. Join the waitlist.' },
     ],
   },
