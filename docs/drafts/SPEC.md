@@ -1,6 +1,6 @@
 # Cube Commonwealth drafts: build spec (Stage 1)
 
-The owner asked on 2026-12-09 for a free drafts tool for Cube Commonwealth, the Indianapolis Cube drafting community: weekly drafts of 8 to 16 players and a few all-day events of 24 or more. Players join a draft night, rank the Cubes on offer and may mark Cubes to avoid. The engine picks which Cubes run and seats every table. Each table (a pod) drafts its Cube, then plays Swiss rounds, with results reported from phones, live standings and a round timer. A host can fix anything. Stage 1 builds the engine, the database and the server routes, with tests, and ships no page. This file is the overview: what Stage 1 covers, where the detail lives, which file wins, and every question for the owner in one list.
+The owner asked on 2026-12-09 for a free drafts tool for Cube Commonwealth, the Indianapolis Cube drafting community: weekly drafts of 8 to 16 players and a few all-day events of 24 or more. Players join a draft night, rank the Cubes on offer and may mark Cubes to avoid. The engine picks which Cubes run and seats every table. Each table (a pod) drafts its Cube, then plays Swiss rounds, with results reported from phones, live standings and a round timer. A host can fix anything. Stage 1 builds the engine, the database and the server routes, with tests, and ships no page. This file is the overview: what Stage 1 covers, where the detail lives, which file wins, and the owner's answers in one list.
 
 ## 1. What it is
 
@@ -27,8 +27,8 @@ Kept in Stage 1 beyond the brief, each with its reason: DATA-AND-API.md decision
 | File | Holds |
 | --- | --- |
 | `src/lib/drafts/types.ts` | Every engine type and one signature type per engine export. Done; it runs under Node as is. |
-| `docs/drafts/ENGINE.md` | The engine: modules and exports (3), tables (4), Cubes (5), seating (6), avoid marks (7), ballots (8), priority (9), reasons and words (10), check and fix tools (11), pods and rounds (12 to 16), standings (17, 18), cost limits (21), worked examples (22), properties (23), decisions (24), questions (25). |
-| `docs/drafts/DATA-AND-API.md` | Everything around the engine: lifecycle (2), identity and rights (3), the schema (4), versions and retries (5), engine calls (6), routes (7), snapshots (8), safety (9), the Library link (10), files and tracks (11), tests (12), owner steps (13), decisions (14), questions (15). |
+| `docs/drafts/ENGINE.md` | The engine: modules and exports (3), tables (4), Cubes (5), seating (6), avoid marks (7), ballots (8), priority (9), reasons and words (10), check and fix tools (11), pods and rounds (12 to 16), standings (17, 18), cost limits (21), worked examples (22), properties (23), decisions (24), the owner's answers (25). |
+| `docs/drafts/DATA-AND-API.md` | Everything around the engine: lifecycle (2), identity and rights (3), the schema (4), versions and retries (5), engine calls (6), routes (7), snapshots (8), safety (9), the Library link (10), files and tracks (11), tests (12), owner steps (13), decisions (14), the owner's answers (15). |
 | `migrations-drafts/0001_drafts.sql`, `src/lib/drafts/shared.ts` | The data and API contract in code: the schema, and every request and answer type, limit and message. `codes.ts` and `validate.ts` beside `shared.ts` hold the codes and the body checks. |
 | `src/lib/drafts/`, `src/server/drafts/`, `functions/api/drafts/`, `functions/api/where-we-play/admin/drafts/`, `tests/drafts/` | The build: the engine, the server, the routes (the owner's two behind the Where We Play admin path) and the tests. ENGINE.md section 3 lists every engine module, DATA-AND-API.md section 11 every server file, and its section 12 every test file. |
 | `docs/drafts/SETUP.md` | Owner steps: wrangler commands and Cloudflare dashboard settings, from DATA-AND-API.md section 13. |
@@ -44,28 +44,31 @@ When two of them disagree:
 - **Tests:** `node --test 'tests/**/*.test.{mjs,ts}'` (`npm test`), Node built-ins only, seeded, never timed against the wall clock. The whole drafts suite stays under about 10 seconds and the calendar suite passes unchanged.
 - **Time:** a 120-player, 12-Cube staging measured about 1.5 ms on a Mac with alternatives off, as the server runs it (ENGINE.md section 21). The heaviest request is a round started in a pod of more than 20 players, where the pairing search runs: about 4.4 to 5.7 ms on a Mac for one pod of 120 in its later rounds, snapshot included (DATA-AND-API.md section 9), against the free plan's 10 ms. Check stage, fire and that `start-round` in a real Worker before launch (DATA-AND-API.md section 12).
 
-## 5. Questions for the owner
+## 5. The owner's answers
 
-Only the owner's calls are here: policy and money. Each has a default, and the build follows it until the owner answers; changing one is a small, local change. The list is numbered the same in ENGINE.md section 25 and DATA-AND-API.md section 15, which give the detail. Earlier questions on carry, missed rounds, event standings, byes against rematches, late byes, host actions without a version check and contested holds are now decisions with reasons (ENGINE.md section 24, DATA-AND-API.md section 14).
+The owner answered all 13 questions on 2026-12-11. Every default the build follows stays, so no code changed, and Workers Paid is approved for big months. The answers leave later work: a privacy page line (5), seat caps (8), season numbers (9), linking Cubes to the Library (10) and two dashboard settings (11, 12). The list is numbered the same in ENGINE.md section 25 and DATA-AND-API.md section 15, which give the detail; a new question would join it as number 14. Earlier questions on carry, missed rounds, event standings, byes against rematches, late byes, host actions without a version check and contested holds are decisions with reasons (ENGINE.md section 24, DATA-AND-API.md section 14).
 
 Before the first real draft:
-1. **Who may start a draft.** Default: the shared host key plus a human check. Or open mode: anyone, with a human check and up to 40 players?
-2. **The lineup rule.** Default: the vote picks the Cubes at every table count; avoid marks steer seats and break exact ties; the host sees the lowest-avoid lineup with its price and can switch in one action. Or fewest avoided seats first? On ENGINE.md's S12 night, the default runs Lantern (7 of 8 first choices, 1 player at a Cube they marked); fewest avoided seats first runs Thicket (1 first choice, nobody at a marked Cube).
-3. **Table sizes.** Default: up to 11 players make one table, 12 make two tables of 6, and the host can set the table count. Or one table by default up to 12 players?
-4. **Avoid marks per ballot.** Default: at most 2. Keep 2?
-5. **Retention.** Default: a 7-day fix window after close, then handles and results stay public. Keep both?
-6. **Players dropping themselves.** Default: yes, and hosts can drop anyone. Or hosts only?
+
+1. **Who may start a draft.** Kept: the shared host key plus a human check. Open mode stays off, and `closed` stops every new draft if that is ever needed.
+2. **The lineup rule.** Kept: the vote picks the Cubes at every table count; avoid marks steer seats and break exact ties; the host sees the lowest-avoid lineup with its price and can switch in one action. Fewest avoided seats first was turned down. On ENGINE.md's S12 night the vote runs Lantern (7 of 8 first choices, 1 player at a Cube they marked), and a host who thinks that mark matters more can switch to Thicket (1 first choice, nobody at a marked Cube).
+3. **Table sizes.** Kept: up to 11 players make one table, 12 make two tables of 6 when at least two Cubes are on offer, and the host can set the table count. Two tables let a second Cube run; one table of 12 would need a 540-card Cube.
+4. **Avoid marks per ballot.** Kept: at most 2.
+5. **Retention.** Kept: a 7-day fix window after close, then handles and results stay public for good; ballots and private seat data are cleared at close. The results feed Library stats and social posts, and the owner can still delete any one draft. Before the pages launch, the privacy page says so in a line on drafts.
+6. **Players dropping themselves.** Kept: players may drop themselves, and hosts may drop anyone and reinstate a player dropped by mistake.
 
 Before big days or the event stage:
-7. **Workers Paid.** Default: the free plan, with Workers Paid ($5 a month) for any month that has a day over 40 players. Approve that spend?
-8. **Seat caps per Cube.** Default: none; the host watches card counts. Or a cap on each Cube's record from its card count?
-9. **Vote totals in public.** Default: hosts only. When, and in what form, should they go public?
-10. **Cubes not in the Library.** Default: allowed by name, never counted in Library stats. Should a later stage let the owner link such a Cube to its Library id once approved?
 
-Cloudflare settings that touch the whole site (any time; Stage 1 needs none):
-11. **The zone's free rate limiting rule.** Default: drafts do not use it. Or give it to drafts, if nothing else needs it?
-12. **The pages.dev address.** Default: left as it is; drafts refuse it. Or redirect `theludarium.pages.dev` to theludarium.com?
-13. **Previews behind Access.** Default: previews stay open for review. Or put Cloudflare Access in front of every preview deployment?
+7. **Workers Paid.** Approved: Workers Paid ($5 a month) for any month that has a day over 40 players. If the check in a real Worker before launch (DATA-AND-API.md section 12) finds that starting a round in a pod of more than 20 players takes 8 ms of CPU or more, near the free plan's 10 ms, a day with such a pod turns it on too.
+8. **Seat caps per Cube.** Not for weekly drafts. A later stage adds a cap from each Cube's card count before the first all-day event runs on the tool. The Cube Library already keeps each Cube's card count, but drafts do not read it yet. Until then the host watches card counts.
+9. **Vote totals in public.** One night's totals never go public; hosts see them until the draft freezes, 7 days after close. Season numbers that point at no player, such as the most-drafted Cubes of a quarter, can go public with the Library stats stage.
+10. **Cubes not in the Library.** Yes: a later stage lets the owner link a Cube that ran by name to its Library id once it is approved, so its nights count. A draft can still run any Cube by name; until the owner links it, its nights do not count in Library stats.
+
+Cloudflare settings that touch the whole site (owner, dashboard; Stage 1 needs none):
+
+11. **The zone's free rate limiting rule.** Yes: drafts get it before the first big event, if nothing else on the site uses it by then (SETUP.md step 10).
+12. **The pages.dev address.** Yes: the owner redirects `theludarium.pages.dev` to theludarium.com, keeping the path and query string (SETUP.md step 11). Branch previews keep working.
+13. **Previews behind Access.** No: previews stay open, so they can be shared for review. Drafts on a preview never touch production data.
 
 ## 6. Conventions
 

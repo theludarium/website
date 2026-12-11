@@ -43,7 +43,7 @@ Run commands from the repo root, with wrangler signed in to the production accou
    | Name | Type | Environment | Value |
    | --- | --- | --- | --- |
    | `DRAFTS_HOST_KEY` | secret | Production | 32 random characters, for example from `openssl rand -base64 24`; at least 24. Without it no draft can start in key mode, and rescue is off |
-   | `DRAFTS_CREATE` | text | Production | optional: `key`, `open` or `closed`; unset means `key`. Who may start a draft is SPEC.md question 1 |
+   | `DRAFTS_CREATE` | text | Production | optional: `key`, `open` or `closed`; unset means `key`, which the owner kept (SPEC.md question 1). `closed` stops every new draft |
    | `DRAFTS_POLL_MS` | text | Production | optional: the shortest wait between a page's checks of a live draft, in milliseconds, 2000 to 60000 (drafts over 16 players wait longer); unset means 5000 |
 
    **Existing settings reused:** `DB` (Cube Library reads), `TURNSTILE_SECRET_KEY` (every new draft on theludarium.com needs it), `ACCESS_TEAM_DOMAIN` and `ACCESS_AUD` (the owner routes). Check that `WWP_HASH_SALT` is set: open mode needs it, and every mode is better with it.
@@ -54,11 +54,22 @@ Run commands from the repo root, with wrangler signed in to the production accou
 
 8. **Hand out the host key** (owner). Privately, for example in a Discord DM, and only to trusted hosts; never in a channel or in this repo. To rotate it, change the secret and redeploy.
 
-9. **Before a big day** (owner). Look at the account's daily requests for a normal day (Workers & Pages > Overview). For any day over 40 players, or when normal traffic already uses half of the free 100,000, turn on Workers Paid ($5 a month) for that month; approving that spend is SPEC.md question 7. Turn on the free notifications for failed deployments and for Workers usage.
+9. **Before a big day** (owner). Turn on Workers Paid ($5 a month) for any month that has a day over 40 players: the owner approved that spend on 2026-12-11 (SPEC.md question 7). If the check on Cloudflare in step 7 found that `start-round` in a pod of more than 20 players takes 8 ms of CPU or more, a day with such a pod turns it on too. Go back to the free plan when the month is over, unless the next month needs it as well. Also look at the account's daily requests for a normal day (Workers & Pages > Overview): when normal traffic already uses half of the free 100,000, a smaller day can run out as well, and the owner decides then whether that month needs Workers Paid too. Turn on the free notifications for failed deployments and for Workers usage.
 
-10. **Optional: one rate rule** (owner, dashboard), if the owner gives drafts the zone's one free rule (SPEC.md question 11). theludarium.com > Security > WAF > Rate limiting rules: when the URI path starts with `/api/drafts` (no trailing slash, so new drafts at `/api/drafts` count too), 300 requests per 10 seconds per IP, block for 10 seconds.
+10. **One rate rule, before the first big event** (owner, dashboard). On 2026-12-11 the owner agreed to give drafts the zone's one free rule before the first big event, if nothing else on the site uses it by then (SPEC.md question 11). In theludarium.com, open Security > Security rules > Create rule > Rate limiting rules, and fill it in:
+    - Rule name: `Drafts API`.
+    - Field **URI Path**, operator **starts with**, value `/api/drafts` (no trailing slash, so new drafts at `/api/drafts` count too). If the free plan offers no **starts with**, choose **contains**: no other site path holds `/api/drafts`.
+    - With the same characteristics: **IP**.
+    - When rate exceeds: 300 requests per 10 seconds.
+    - Then take action: **Block**, for 10 seconds.
+    - Select **Deploy**. On the free plan, counting is by IP over 10 seconds and a block lasts 10 seconds, and the zone gets one rule in all.
 
-11. **Optional: redirect the pages.dev address** (owner, dashboard), if the owner says yes to SPEC.md question 12. A Bulk Redirect from `theludarium.pages.dev` to `https://theludarium.com`, keeping the path, with Include subdomains off so branch previews keep working. Drafts refuse that address anyway: it counts as a preview.
+11. **Redirect the pages.dev address** (owner, dashboard, any time). The owner said yes on 2026-12-11 (SPEC.md question 12). Drafts refuse that address anyway: it counts as a preview.
+    1. In the account home, not inside theludarium.com, open **Bulk Redirects** and select **Create Bulk Redirect List**. Name it `pages_dev` and select **Next**.
+    2. Under **Or, manually add URL redirects**, add one: Source URL `theludarium.pages.dev`, Target URL `https://theludarium.com`, Status `301`.
+    3. Under **Edit parameters**, tick **Preserve query string**, **Subpath matching** and **Preserve path suffix**. Leave **Include subdomains** off. Cloudflare's own guide for this ticks it, but that would send every branch preview to the live site too.
+    4. Create the rule. If the wizard does not lead there, select **Create Bulk Redirect Rule** on the **Bulk Redirects** page. Name it `pages.dev redirect`, choose the `pages_dev` list, and select **Save and Deploy**.
+    5. Check: `https://theludarium.pages.dev/about/` lands on `https://theludarium.com/about/`, and a preview link from a pull request still opens the preview.
 
 12. **Optional: a preview database** (owner, remote), for drafts on previews:
 
