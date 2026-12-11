@@ -1,0 +1,131 @@
+# Cube Commonwealth drafts: setup
+
+Pieces outside the code. Each step says who does it.
+
+Steps that touch Cloudflare are the owner's, and so is every command marked remote: it reads or changes the live account. Claude runs one only where its step says so, and only after the owner says yes. Secrets and settings are set in the Cloudflare dashboard or through wrangler, never in this repo; the repo keeps only database ids (steps 1 and 12), which are not secrets. Until steps 1 to 6 are done, drafts answer `not-set-up` and change nothing, which is safe while no page uses them.
+
+Run commands from the repo root, with wrangler signed in to the production account (`npx wrangler whoami` says which; it reads the live account, so it is remote too: the owner runs it, or Claude as part of a step the owner said yes to). Dashboard paths list the menus in order; if a label has moved, search the dashboard for the last one. Spec: `docs/drafts/DATA-AND-API.md` section 13 (these steps) and section 9 (what each missing piece does).
+
+1. **Create the database** (owner, wrangler, production account; remote):
+
+   ```bash
+   npx wrangler d1 create ludarium-drafts
+   ```
+
+   Put the printed `database_id` in the `DRAFTS_DB` block of `wrangler.toml`, in place of the placeholder, and commit it. Copy the id alone, not the printed snippet: the block's own `binding` and `migrations_dir` lines must stay. Wrangler commands read the id there; the live site uses the dashboard binding of step 4. Without the database nothing below works.
+
+2. **Create the tables** (owner, or Claude with the owner's yes; remote). First see what would run:
+
+   ```bash
+   npx wrangler d1 migrations list ludarium-drafts --remote
+   ```
+
+   It must list only `0001_drafts.sql`. If it lists a site file such as `0002_where_we_play.sql`, stop: the `DRAFTS_DB` block is missing `migrations_dir = "migrations-drafts"`. Then apply, and confirm when asked:
+
+   ```bash
+   npx wrangler d1 migrations apply ludarium-drafts --remote
+   ```
+
+   Never `npm run db:migrate` (that is the site database) and never `execute --file`. Without the tables every drafts route answers `not-set-up`.
+
+3. **Mark the database as production** (owner, remote). Drafts compare this row with the address of each request, so a preview can never reach production drafts:
+
+   ```bash
+   npx wrangler d1 execute ludarium-drafts --remote --command "INSERT INTO draft_meta (name, value) VALUES ('environment', 'production')"
+   ```
+
+   Without it every drafts route but the version poll answers `not-set-up`.
+
+4. **Bind it for Production only** (owner, dashboard). Workers & Pages > theludarium > Settings > Bindings, with Production chosen: Add > D1 database. Variable name `DRAFTS_DB`, database `ludarium-drafts`, then Save. Never under Preview: previews get their own database (step 12) or none. Without the binding every drafts route answers `not-set-up`.
+
+5. **Variables and secrets** (owner, dashboard, Production). Workers & Pages > theludarium > Settings > Variables and Secrets, with Production chosen:
+
+   | Name | Type | Environment | Value |
+   | --- | --- | --- | --- |
+   | `DRAFTS_HOST_KEY` | secret | Production | 32 random characters, for example from `openssl rand -base64 24`; at least 24. Without it no draft can start in key mode, and rescue is off |
+   | `DRAFTS_CREATE` | text | Production | optional: `key`, `open` or `closed`; unset means `key`. Who may start a draft is SPEC.md question 1 |
+   | `DRAFTS_POLL_MS` | text | Production | optional: the shortest wait between a page's checks of a live draft, in milliseconds, 2000 to 60000 (drafts over 16 players wait longer); unset means 5000 |
+
+   **Existing settings reused:** `DB` (Cube Library reads), `TURNSTILE_SECRET_KEY` (every new draft on theludarium.com needs it), `ACCESS_TEAM_DOMAIN` and `ACCESS_AUD` (the owner routes). Check that `WWP_HASH_SALT` is set: open mode needs it, and every mode is better with it.
+
+6. **Redeploy** (owner). Push to `main`, or Retry deployment, so the binding and variables take effect.
+
+7. **Check** (owner). Open `https://theludarium.com/api/where-we-play/admin/drafts` and sign in through Access; the Where We Play policy already covers that path. Every entry under `checks` should have `"ok": true`, and one that does not names the missing piece in `says`. Before the first real draft, also run the manual checks at the end of section 12 of `docs/drafts/DATA-AND-API.md`, locally and then on Cloudflare (owner, or Claude with the owner's yes).
+
+8. **Hand out the host key** (owner). Privately, for example in a Discord DM, and only to trusted hosts; never in a channel or in this repo. To rotate it, change the secret and redeploy.
+
+9. **Before a big day** (owner). Look at the account's daily requests for a normal day (Workers & Pages > Overview). For any day over 40 players, or when normal traffic already uses half of the free 100,000, turn on Workers Paid ($5 a month) for that month; approving that spend is SPEC.md question 7. Turn on the free notifications for failed deployments and for Workers usage.
+
+10. **Optional: one rate rule** (owner, dashboard), if the owner gives drafts the zone's one free rule (SPEC.md question 11). theludarium.com > Security > WAF > Rate limiting rules: when the URI path starts with `/api/drafts` (no trailing slash, so new drafts at `/api/drafts` count too), 300 requests per 10 seconds per IP, block for 10 seconds.
+
+11. **Optional: redirect the pages.dev address** (owner, dashboard), if the owner says yes to SPEC.md question 12. A Bulk Redirect from `theludarium.pages.dev` to `https://theludarium.com`, keeping the path, with Include subdomains off so branch previews keep working. Drafts refuse that address anyway: it counts as a preview.
+
+12. **Optional: a preview database** (owner, remote), for drafts on previews:
+
+    ```bash
+    npx wrangler d1 create ludarium-drafts-preview
+    ```
+
+    Give it its own block in `wrangler.toml`, below the `DRAFTS_DB` block, so wrangler finds it and its migrations. No code reads this binding:
+
+    ```toml
+    [[d1_databases]]
+    binding = "DRAFTS_PREVIEW_DB"
+    database_name = "ludarium-drafts-preview"
+    database_id = "<the printed id>"
+    migrations_dir = "migrations-drafts"
+    ```
+
+    Then run steps 2 and 3 with `ludarium-drafts-preview` for `ludarium-drafts` and `'preview'` for `'production'`. Bind it as `DRAFTS_DB` under Preview only (step 4, with Preview chosen), and give Preview its own `DRAFTS_HOST_KEY`, or no draft can start there. Preview deployments made after that use it.
+
+13. **Local work** (anyone). On your own machine only:
+
+    ```bash
+    npx wrangler d1 migrations apply ludarium-drafts --local
+    ```
+
+    ```bash
+    npx wrangler d1 execute ludarium-drafts --local --command "INSERT INTO draft_meta (name, value) VALUES ('environment', 'preview')"
+    ```
+
+    Then copy `.dev.vars.example` to `.dev.vars` (it holds a local host key) and run `npm run build && npm run dev:functions`: drafts answer at `http://localhost:8788`, which counts as a preview. The owner list of step 7 answers there too, without Access, when the request carries the header `X-Admin-Token` with the `WWP_ADMIN_PREVIEW_TOKEN` value from `.dev.vars`. When the id in `wrangler.toml` changes (step 1), wrangler starts a new, empty local database, so run both commands again.
+
+## Later migrations
+
+- Before applying any migration to real data, note a Time Travel bookmark (owner, remote):
+
+  ```bash
+  npx wrangler d1 time-travel info ludarium-drafts
+  ```
+
+  To undo (owner, remote), `npx wrangler d1 time-travel restore ludarium-drafts --bookmark=<bookmark>` (7 days back on the free plan, 30 on Paid). A restore undoes every write after the bookmark, so never restore during a live draft. Wrangler's help text says apply captures a backup, but its code takes none; Time Travel is the only undo.
+- Migrations only add (new tables, columns, indexes). Apply one with the step 2 commands before merging the code that needs it, because every push to `main` deploys at once. Until that code deploys, the step 7 check of the newest applied migration says it is newer than the code expects; that is expected. Never edit or rename an applied file; add a new one.
+
+## Rollback and kill switches
+
+- **Bad code:** Workers & Pages > theludarium > Deployments, pick a good deployment, Rollback.
+- **Stop new drafts:** set `DRAFTS_CREATE` to `closed` and retry the deployment. Running drafts keep working.
+- **Stop everything:** remove the `DRAFTS_DB` binding and redeploy. Every drafts route answers `not-set-up`; the data stays.
+
+## When drafts stop working
+
+| What people see | Cause | Fix |
+| --- | --- | --- |
+| "Drafts are resting" (answers without `X-Drafts`) | the account's daily requests are spent | wait for 00:00 UTC (7 pm in Indianapolis in winter, 8 pm in summer); Workers Paid next time (step 9) |
+| One action keeps failing with a Cloudflare error page (no `X-Drafts`) while the rest works | that request passed the Worker CPU limit on the free plan, most likely starting a round (or a repair) in a pod of more than 20 players, else staging or firing a large night | nothing was written, and the page sends the same write again. If it repeats, turn on Workers Paid (step 9): a big pod that is already playing has no other way past it |
+| `not-set-up` | a binding, the tables, the marker or a secret is missing, or `DRAFTS_CREATE` holds another word than `key`, `open` or `closed` | the checks of step 7 name which |
+| `preview` | a preview address, or a database marked for the other place | use theludarium.com, or fix the marker (below) |
+| `unavailable` | a server error | the owner list of step 7 shows the newest errors |
+| `unavailable` on every call, reads too, and the owner list says "The drafts database failed" | the account's daily D1 rows are spent (on the free plan, 5 million read or 100,000 written a day, for every database on the account, so the site's Cube Library and calendar stop too). D1 then refuses every query, so the error log cannot record it; only the console line is left | wait for 00:00 UTC (7 pm in Indianapolis in winter, 8 pm in summer), or turn on Workers Paid (step 9), which lifts the limits within minutes |
+| `slow` on a join, by QR too, while hosts see `door.recentJoins` at 60 | the join flood: 60 joins in one draft in 10 minutes, from any address; a big arrival can reach it with nobody doing anything wrong | a place frees as each of those joins turns 10 minutes old, whatever the hour (`retryAfterMs` is 60,000). Meanwhile a host adds the player by hand, and their phone can then re-attach to that player by QR. If the joins keep coming, rotate or shut the door |
+| `slow` or `door-paused` | an hourly limit | wait for the hour; for a typed code, scan the QR code instead |
+
+A spent quota stops every Function on the site, not only drafts, until 00:00 UTC. Static pages keep working, because Pages fails open by default; there is nothing to toggle.
+
+A wrong marker is changed, not inserted again (owner, remote). `ludarium-drafts` must say `production`:
+
+```bash
+npx wrangler d1 execute ludarium-drafts --remote --command "UPDATE draft_meta SET value = 'production' WHERE name = 'environment'"
+```
+
+A preview database, if there is one, must say `preview`: the same command with `ludarium-drafts-preview` and `'preview'`.

@@ -7,3 +7,12 @@ WWP_ADMIN_PREVIEW_TOKEN=local-admin
 
 # Optional: salt for the submission rate limit's hashed IPs.
 WWP_HASH_SALT=
+
+# Cube Commonwealth drafts: the shared host key that starts a draft, 24 characters or more; this local placeholder is never a real key.
+DRAFTS_HOST_KEY=local-host-key-0000000000000000
+
+# Cube Commonwealth drafts: who may start a draft, key (with the host key, the default), open (anyone), or closed (no one).
+DRAFTS_CREATE=key
+
+# Cube Commonwealth drafts, optional: the shortest wait between polls in milliseconds (2000 to 60000, longer for big drafts); empty means 5000.
+DRAFTS_POLL_MS=
