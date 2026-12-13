@@ -80,4 +80,6 @@ Our guides to [Cube house rules](/articles/cube-house-rules/) and [house rules e
 
 Living rooms work for one pod. As a group grows, local game stores often have tables for community play. Ask what they need from you, and support the store that hosts you. In Indianapolis, our guide to [where to play Magic](/articles/where-to-play-magic-indianapolis/) lists stores, and the [Indianapolis list](/lounges/indianapolis/) brings first word on local learn-to-play nights as The Ludarium grows.
 
+If you run the game store, our free course [Cube Night for Game Stores](/cube-as-a-service/course/) covers a weekly Cube night from the store's side.
+
 <!-- AT OUR TABLE: one line from Levi on how Cube Commonwealth handled odd player counts or latecomers, and what he would keep. -->

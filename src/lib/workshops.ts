@@ -1,6 +1,8 @@
 // Workshop formats and prices for the corporate services. Levi chose the middle price
 // level on 2026-11-28 (revenue-ops/drafts/corporate-option-sheet.md, level B): the same
 // three prices for team workshops and game theory workshops. Shown as "from" prices.
+// Both lists use the same format names as Cube as a Service (src/lib/cube-as-a-service.ts), from Levi's
+// 2026-12-11 brief. Rename them in both files together.
 export type WorkshopFormat = {
   name: string;
   length: string;
@@ -11,14 +13,14 @@ export type WorkshopFormat = {
 
 export const TEAM_WORKSHOP_FORMATS: WorkshopFormat[] = [
   {
-    name: 'Table Session',
+    name: 'Strategy Session',
     length: '90 minutes',
     group: 'Up to 12 people',
     price: 'From $900',
     what: 'One game, one skill (such as clear instructions or shared decisions), and a short debrief.',
   },
   {
-    name: 'Half-Day Workshop',
+    name: 'Half-Day Strategy Lab',
     length: '3.5 hours',
     group: 'Up to 20 people',
     price: 'From $2,500',

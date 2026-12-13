@@ -1,0 +1,33 @@
+---
+// Where a game store lands after sending the booking form on /cube-as-a-service/
+// (functions/api/inquiry.ts, service "cube-stores").
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PageIntro from '@/components/PageIntro.astro';
+import { CUBE_CALCULATOR_URL, CUBE_COURSE_URL } from '@/lib/cube-as-a-service';
+---
+
+<BaseLayout
+  title="Cube night request received"
+  description="Thanks for telling us about your store. The Ludarium has your Cube night request and will reply by email with next steps for a session that fits."
+  noindex
+>
+  <PageIntro
+    eyebrow="Request received"
+    title="Thanks. Your store is on our table."
+    lede="We read every request personally and will reply by email with next steps for your store's Cube night."
+  >
+    <div class="thanks-actions">
+      <a class="button" href={CUBE_COURSE_URL}>Start the free course</a>
+      <a class="button button--ghost" href={CUBE_CALCULATOR_URL}>Run your numbers</a>
+    </div>
+  </PageIntro>
+</BaseLayout>
+
+<style>
+  .thanks-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+    margin-top: var(--space-5);
+  }
+</style>

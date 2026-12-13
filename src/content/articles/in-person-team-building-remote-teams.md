@@ -22,7 +22,7 @@ So the day needs to rebuild three things:
 2. **A shared memory.** Something that happened to all of you, that you can reference later. Remote teams have almost none of these.
 3. **A reason to reach out.** Two people who discovered they both grew up in Ohio, or both hate cilantro, or both play the same game, now have a thread to pull on.
 
-Notice what is not on the list: the strategy session. You may need one. But if the strategy session consumes the day, you will have flown twenty people in for something that could have been a document.
+Notice what is not on the list: the strategy meeting. You may need one. But if the strategy meeting consumes the day, you will have flown twenty people in for something that could have been a document.
 
 ## How should you split the day?
 

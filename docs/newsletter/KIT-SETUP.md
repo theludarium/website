@@ -149,6 +149,7 @@ Levi gets every Ludarium email and could not tell them apart, so every sequence 
 | Welcome: Indianapolis waitlist | `Indy Lounge` | `INDIANAPOLIS LOUNGE WAITLIST · EMAIL 1 OF 1` |
 | Offer: Game Night Planning Kit | `Game Night Kit` | `GAME NIGHT KIT · EMAIL X OF N` |
 | Careers: Job applications | `Careers` | `THE LUDARIUM CAREERS · EMAIL X OF N` |
+| Offer: Cube for Stores (drafted 2026-12-11, not in Kit yet; `cube-for-stores-emails.md`) | `Cube for Stores` | `CUBE FOR STORES · EMAIL X OF 5` |
 
 Letter broadcasts get the prefix too (`Tabletop Letter: ...`); their header already names the letter (revenue-ops `letters/README.md`).
 

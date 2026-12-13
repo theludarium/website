@@ -1,0 +1,49 @@
+---
+// One slider of the Cube Night Profit Calculator. The limits and starting value come
+// from src/lib/cube-as-a-service.ts; src/scripts/cube-night.ts reads every slider on
+// the page and redraws the tables and the numbers.
+//
+// The number beside the slider is not a live region: the slider itself says its value
+// (aria-valuetext), and the page says the result once in its data-cn-status line.
+import { CUBE_CALC_DEFAULTS, CUBE_CALC_LIMITS } from '@/lib/cube-as-a-service';
+import { inputLabel, type CubeNightInputs } from '@/lib/cube-night-calculator';
+
+interface Props {
+  name: keyof CubeNightInputs;
+  label: string;
+  /** A short line under the slider. */
+  hint?: string;
+  /** A lower top end than the calculator's own, for a sample that should stay modest. */
+  max?: number;
+}
+
+const { name, label, hint } = Astro.props;
+const limit = CUBE_CALC_LIMITS[name];
+const max = Math.min(limit.max, Astro.props.max ?? limit.max);
+const start = Math.min(CUBE_CALC_DEFAULTS[name], max);
+const format = (value: number) => inputLabel(name, value);
+const id = `cn-${name}`;
+---
+
+<div class="cn-field" data-pagefind-ignore>
+  <div class="cn-field__top">
+    <label class="cn-field__label" for={id}>{label}</label>
+    <output class="cn-field__value" for={id} aria-live="off" data-cn-value={name}>{format(start)}</output>
+  </div>
+  <input
+    class="cn-range"
+    id={id}
+    type="range"
+    min={limit.min}
+    max={max}
+    step={limit.step}
+    value={start}
+    aria-valuetext={format(start)}
+    data-cn-in={name}
+  />
+  <div class="cn-field__ends" aria-hidden="true">
+    <span>{format(limit.min)}</span>
+    <span>{format(max)}</span>
+  </div>
+  {hint && <p class="cn-field__hint">{hint}</p>}
+</div>

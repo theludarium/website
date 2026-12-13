@@ -1,0 +1,486 @@
+---
+// The one-page Cube Night Profit Calculator: the copy a store prints, and the copy the
+// signup emails link to. The same math as the calculator, written out as a worksheet.
+//
+// The "Starting example" column is drawn here at the starting numbers. The "Your store"
+// column is blank lines to fill in with a pen, unless the page address carries numbers
+// (the calculator's "Print a one-page copy" link does): then the script at the bottom
+// fills it in. On paper only the sheet prints.
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import {
+  CUBE_CALC_DEFAULTS,
+  CUBE_CALCULATOR_URL,
+  CUBE_CARDS_LINE,
+  CUBE_SERVICE_URL,
+  cubePaidProducts,
+  usd,
+} from '@/lib/cube-as-a-service';
+import {
+  cubeNightNumbers,
+  paybackWeeksLabel,
+  WORKSHEET_WEEK_LINE,
+  worksheetRows,
+  worksheetSalesRows,
+} from '@/lib/cube-night-calculator';
+
+const rows = worksheetRows(CUBE_CALC_DEFAULTS);
+const salesRows = worksheetSalesRows(CUBE_CALC_DEFAULTS);
+const start = cubeNightNumbers(CUBE_CALC_DEFAULTS);
+const products = cubePaidProducts();
+---
+
+<BaseLayout
+  title="Cube Night Profit Calculator: the one-page sheet"
+  description="The Cube Night Profit Calculator on one printable page. Fill in your store's nights, pods, players and entry fee, and work out what a weekly Cube night brings in."
+  noindex
+>
+  <div class="container sheet-tools" data-pagefind-ignore>
+    <a href={CUBE_CALCULATOR_URL} data-sheet-back>&larr; Back to the calculator</a>
+    <button class="button" type="button" onclick="window.print()">Print this page</button>
+  </div>
+
+  <article class="sheet" aria-labelledby="sheet-title">
+    <header class="sheet__head">
+      <p class="sheet__eyebrow">The Ludarium &middot; Cube as a Service</p>
+      <h1 id="sheet-title">Cube Night Profit Calculator</h1>
+      <p class="sheet__sub" data-sheet-sub>
+        One page for the back office. Fill in the "Your store" column with a pen, then work down the page.
+      </p>
+    </header>
+
+    <section aria-labelledby="sheet-night">
+      <h2 id="sheet-night">Your Cube night</h2>
+      <table class="sheet__table">
+        <thead>
+          <tr>
+            <th scope="col">Line</th>
+            <th scope="col" class="sheet__num">Starting example</th>
+            <th scope="col" class="sheet__num">Your store</th>
+            <th scope="col" class="sheet__num sheet__whatif">What if</th>
+          </tr>
+        </thead>
+        <tbody>
+          {
+            rows.map((row, index) => (
+              <tr class:list={{ 'sheet__row--total': index === rows.length - 1 }}>
+                <th scope="row">
+                  <span class="sheet__line">
+                    <span class="sheet__letter">{row.letter}</span>
+                    <span class="sheet__label">
+                      {row.label}
+                      <span class="sheet__how">{row.how}</span>
+                    </span>
+                  </span>
+                </th>
+                <td class="sheet__num">{row.value}</td>
+                <td class="sheet__num sheet__fill" data-sheet-row={row.letter} />
+                <td class="sheet__num sheet__fill sheet__whatif" />
+              </tr>
+            ))
+          }
+        </tbody>
+      </table>
+    </section>
+
+    <div class="sheet__grid">
+      <section aria-labelledby="sheet-payback">
+        <h2 id="sheet-payback">Weeks to pay back each step</h2>
+        <p class="sheet__rule">Price &divide; line {WORKSHEET_WEEK_LINE}, rounded up to a whole week.</p>
+        <table class="sheet__table">
+          <thead>
+            <tr>
+              <th scope="col">Step</th>
+              <th scope="col" class="sheet__num">Example</th>
+              <th scope="col" class="sheet__num">Your store</th>
+            </tr>
+          </thead>
+          <tbody>
+            {
+              products.map((product) => (
+                <tr>
+                  <th scope="row">
+                    <span class="sheet__label">
+                      {product.name}, {usd(product.price)}
+                      {product.comingSoon && <span class="sheet__how">Coming soon</span>}
+                    </span>
+                  </th>
+                  <td class="sheet__num">{paybackWeeksLabel(product.price, start.keptPerWeek)}</td>
+                  <td class="sheet__num sheet__fill" data-sheet-payback={product.price} />
+                </tr>
+              ))
+            }
+          </tbody>
+        </table>
+      </section>
+
+      <section aria-labelledby="sheet-sales">
+        <h2 id="sheet-sales">Sales on the side</h2>
+        <p class="sheet__rule">Sales are not profit, so these lines stay out of the payback.</p>
+        <table class="sheet__table">
+          <thead>
+            <tr>
+              <th scope="col">Line</th>
+              <th scope="col" class="sheet__num">Example</th>
+              <th scope="col" class="sheet__num">Your store</th>
+            </tr>
+          </thead>
+          <tbody>
+            {
+              salesRows.map((row) => (
+                <tr>
+                  <th scope="row">
+                    <span class="sheet__line">
+                      <span class="sheet__letter">{row.letter}</span>
+                      <span class="sheet__label">
+                        {row.label}
+                        <span class="sheet__how">{row.how}</span>
+                      </span>
+                    </span>
+                  </th>
+                  <td class="sheet__num">{row.value}</td>
+                  <td class="sheet__num sheet__fill" data-sheet-row={row.letter} />
+                </tr>
+              ))
+            }
+          </tbody>
+        </table>
+      </section>
+    </div>
+
+    <footer class="sheet__foot">
+      <p>
+        <strong>An estimate from your numbers, not a promise.</strong> It leaves out staff time, the cards and sleeves
+        (360 cards for each pod of eight), and what else your tables could earn. A month is 52 weeks divided by 12.
+      </p>
+      <p>{CUBE_CARDS_LINE}</p>
+      <p class="sheet__url">
+        Set the sliders and see what each step includes: <a href={CUBE_SERVICE_URL}>theludarium.com/cube-as-a-service/</a>
+      </p>
+    </footer>
+  </article>
+</BaseLayout>
+
+<style>
+  .sheet-tools {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-3);
+    padding-block: var(--space-6) var(--space-4);
+    font-weight: 600;
+  }
+
+  /* The sheet is paper: the same Parchment and Walnut in light and dark mode. */
+  .sheet {
+    max-width: 52rem;
+    margin: 0 auto var(--space-8);
+    padding: var(--space-6);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-card);
+    background: #fbf7ef;
+    color: var(--brand-walnut);
+    font-size: 0.95rem;
+    line-height: 1.4;
+  }
+
+  @media (min-width: 54rem) {
+    .sheet {
+      margin-inline: auto;
+    }
+  }
+
+  .sheet__eyebrow {
+    margin: 0;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #7f5510;
+  }
+
+  .sheet h1 {
+    margin: var(--space-1) 0;
+    font-size: clamp(1.6rem, 1.2rem + 1.5vw, 2.2rem);
+    color: var(--brand-walnut);
+  }
+
+  .sheet__sub {
+    max-width: 40rem;
+    margin: 0;
+    color: #6b5d4f;
+  }
+
+  .sheet h2 {
+    margin: var(--space-5) 0 var(--space-2);
+    font-size: 1.15rem;
+    color: var(--brand-walnut);
+  }
+
+  .sheet__rule {
+    margin: 0 0 var(--space-2);
+    font-size: 0.8125rem;
+    color: #6b5d4f;
+  }
+
+  .sheet__table {
+    width: 100%;
+    border-collapse: collapse;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .sheet__table th,
+  .sheet__table td {
+    padding: 0.4rem 0.5rem;
+    border-bottom: 1px solid rgb(43 30 22 / 0.2);
+    text-align: left;
+    vertical-align: middle;
+  }
+
+  .sheet__table thead th {
+    border-bottom: 2px solid var(--brand-walnut);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: #6b5d4f;
+  }
+
+  .sheet__table tbody th {
+    font-weight: 600;
+  }
+
+  .sheet__line {
+    display: flex;
+    gap: 0.6rem;
+    align-items: baseline;
+  }
+
+  .sheet__letter {
+    flex: none;
+    width: 1.1rem;
+    font-family: var(--font-display);
+    font-weight: 600;
+    color: #7f5510;
+  }
+
+  .sheet__how {
+    display: block;
+    font-size: 0.78rem;
+    font-weight: 400;
+    color: #6b5d4f;
+  }
+
+  .sheet__table .sheet__num {
+    width: 22%;
+    text-align: right;
+    white-space: nowrap;
+  }
+
+  .sheet__table td.sheet__num {
+    font-weight: 700;
+  }
+
+  /* A blank cell is a line to write on. A filled one holds the store's own number. Browsers
+     leave backgrounds off paper to save ink, so the line asks to be printed. */
+  .sheet__fill:empty {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+    background: linear-gradient(rgb(43 30 22 / 0.45), rgb(43 30 22 / 0.45)) no-repeat right 0.5rem bottom 0.45rem / calc(100% - 1.25rem) 1px;
+  }
+
+  .sheet__fill:not(:empty) {
+    color: #244a40;
+  }
+
+  .sheet__row--total th,
+  .sheet__row--total td {
+    border-top: 2px solid var(--brand-walnut);
+    border-bottom: 0;
+    font-family: var(--font-display);
+    font-size: 1.1rem;
+  }
+
+  .sheet__row--total .sheet__how {
+    font-family: var(--font-body);
+  }
+
+  .sheet__grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0 var(--space-6);
+    align-items: start;
+  }
+
+  .sheet__grid .sheet__num {
+    width: 25%;
+  }
+
+  .sheet__foot {
+    margin-top: var(--space-5);
+    padding-top: var(--space-3);
+    border-top: 2px solid var(--brand-walnut);
+    font-size: 0.8125rem;
+    color: #6b5d4f;
+  }
+
+  .sheet__foot p {
+    margin: 0 0 var(--space-1);
+  }
+
+  .sheet__foot strong {
+    color: var(--brand-walnut);
+  }
+
+  .sheet__url {
+    font-weight: 700;
+    color: var(--brand-walnut);
+  }
+
+  /* The sheet stays paper-colored in dark mode, so the link keeps the ink color too. */
+  .sheet__url a {
+    color: inherit;
+  }
+
+  @media (max-width: 44rem) {
+    .sheet {
+      margin-inline: var(--gutter);
+      padding: var(--space-4);
+      font-size: 0.9rem;
+    }
+
+    .sheet__grid {
+      grid-template-columns: minmax(0, 1fr);
+    }
+
+    /* Phones show the example and the store's column; the spare column is for paper. */
+    .sheet__whatif {
+      display: none;
+    }
+
+    .sheet__table .sheet__num {
+      width: 26%;
+      white-space: normal;
+    }
+  }
+
+  @media print {
+    @page {
+      size: letter;
+      margin: 0.5in;
+    }
+
+    :global(.site-header),
+    :global(.site-footer),
+    :global(.consent),
+    :global(.skip-link),
+    :global(.preview-note),
+    .sheet-tools {
+      display: none !important;
+    }
+
+    :global(body) {
+      background: #fff !important;
+    }
+
+    .sheet {
+      max-width: none;
+      margin: 0;
+      padding: 0;
+      border: 0;
+      border-radius: 0;
+      background: #fff;
+      font-size: 9.5pt;
+      line-height: 1.3;
+    }
+
+    .sheet h1 {
+      font-size: 20pt;
+    }
+
+    .sheet h2 {
+      margin: 11pt 0 3pt;
+      font-size: 11.5pt;
+    }
+
+    .sheet__table th,
+    .sheet__table td {
+      padding: 3.5pt 4pt;
+    }
+
+    .sheet__whatif {
+      display: table-cell;
+    }
+
+    .sheet__grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    /* On paper the main table's "how" notes sit on the same line as their labels, so
+       the whole sheet, footer included, fits on one letter page. */
+    .sheet > section .sheet__label {
+      display: flex;
+      flex-wrap: wrap;
+      column-gap: 0.6em;
+      align-items: baseline;
+    }
+
+    .sheet > section .sheet__how {
+      white-space: nowrap;
+    }
+
+    .sheet > section .sheet__num {
+      width: 18%;
+    }
+
+    .sheet__foot {
+      margin-top: 10pt;
+      padding-top: 6pt;
+      font-size: 8pt;
+    }
+
+    .sheet section,
+    .sheet__foot {
+      break-inside: avoid;
+    }
+
+    .sheet__fill:not(:empty) {
+      color: #000;
+    }
+  }
+</style>
+
+<script>
+  // Fills the "Your store" column when the page address carries numbers
+  // (?pods=3&fee=12, as the calculator's print link sends). An email's tracking tags alone
+  // leave the column blank for a pen. Nothing is stored or sent.
+  import { CUBE_CALC_DEFAULTS, CUBE_CALC_LIMITS } from '@/lib/cube-as-a-service';
+  import {
+    cubeNightNumbers,
+    hasCalculatorNumbers,
+    inputsFromQuery,
+    paybackWeeksLabel,
+    queryFromInputs,
+    worksheetRows,
+    worksheetSalesRows,
+  } from '@/lib/cube-night-calculator';
+
+  if (hasCalculatorNumbers(location.search)) {
+    const inputs = inputsFromQuery(location.search, CUBE_CALC_LIMITS, CUBE_CALC_DEFAULTS);
+    const numbers = cubeNightNumbers(inputs);
+    const byLetter = new Map([...worksheetRows(inputs), ...worksheetSalesRows(inputs)].map((row) => [row.letter, row.value]));
+
+    for (const cell of document.querySelectorAll<HTMLElement>('[data-sheet-row]')) {
+      cell.textContent = byLetter.get(cell.dataset.sheetRow ?? '') ?? '';
+    }
+    for (const cell of document.querySelectorAll<HTMLElement>('[data-sheet-payback]')) {
+      cell.textContent = paybackWeeksLabel(Number(cell.dataset.sheetPayback), numbers.keptPerWeek);
+    }
+
+    const sub = document.querySelector<HTMLElement>('[data-sheet-sub]');
+    if (sub) sub.textContent = 'Filled in with the numbers you set on the calculator. Use the "What if" column to try another plan with a pen.';
+    // The way back keeps the same numbers on the sliders.
+    const back = document.querySelector<HTMLAnchorElement>('[data-sheet-back]');
+    if (back) back.href = back.pathname + queryFromInputs(inputs, CUBE_CALC_DEFAULTS);
+  }
+</script>

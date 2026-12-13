@@ -79,7 +79,7 @@ Take the membership idea, apply the space standards, keep the hobby shop's gener
 - **Daytime:** quiet, coffee, a few two-player tables, remote workers who break for a game at lunch. Close to coworking in feel.
 - **Evening:** the room fills. Public game night on one side, a reserved campaign table on the other, a Cube draft in the back room.
 - **Weekends:** families in the morning, groups in the afternoon, a louder crowd at night.
-- **Revenue:** memberships first, then food and drink, then events, then a small, curated retail shelf of games the staff love and will teach.
+- **Revenue:** memberships first, then food and drink, then events. No retail shelf: [we leave selling games to the stores](/articles/why-game-lounges-dont-sell-games/).
 - **Staff:** at least one person on every shift whose only job is to teach games and remember names.
 
 This is the shape The Ludarium is building toward in Indianapolis. Coworking, but the work is playing together. The near-term version is content, public events, and a corporate tabletop events service for teams. The long-term version is the room.

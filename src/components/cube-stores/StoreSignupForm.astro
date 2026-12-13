@@ -1,0 +1,168 @@
+---
+// Email signup for game stores: the Cube Night Profit Calculator offer or the DIY Kit
+// waitlist. Posts straight to its Kit form (src/lib/config.ts, KIT_CUBE_STORES_FORMS);
+// Kit sends the confirmation email. These signups join the Cube for Stores segment and
+// never a newsletter.
+//
+// Until the Kit form exists its action is blank. Then previews show the form with a
+// reminder (sending it only opens the next page, so the flow can be reviewed; the fields
+// carry no names, so nothing typed can leave the page), and the live site shows an email
+// link instead of a form that goes nowhere.
+import PreviewNote from '@/components/PreviewNote.astro';
+import { CONTACT_EMAIL, KIT_CUBE_STORES_FORMS, type CubeStoresForm } from '@/lib/config';
+import { IS_PREVIEW } from '@/lib/env';
+
+interface Props {
+  form: CubeStoresForm;
+  buttonLabel: string;
+  /** The small line under the button. */
+  fine?: string;
+  /** Where a preview goes after sending, to show the next step. */
+  previewNext: string;
+  /** What a visitor asks for by email while the form is not live: "the Cube Night Profit Calculator". */
+  ask: string;
+  id?: string;
+}
+
+const { form, buttonLabel, fine = 'Free. This does not sign you up for our newsletters. Unsubscribe any time.', previewNext, ask, id = `cs-${form}` } = Astro.props;
+const action = KIT_CUBE_STORES_FORMS[form].action;
+const live = Boolean(action);
+const mailto = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(`Please send ${ask}`)}`;
+---
+
+{
+  live || IS_PREVIEW ? (
+    <form class="cs-form" action={live ? action : previewNext} method={live ? 'post' : 'get'} data-cs-preview={live ? undefined : previewNext}>
+      {!live && (
+        <PreviewNote>
+          This form is not connected to Kit yet (<code>KIT_CUBE_STORES_FORMS.{form}</code> in <code>src/lib/config.ts</code>).
+          Sending it here only opens the next page. On the live site, an email link shows instead until the form is
+          connected.
+        </PreviewNote>
+      )}
+      <div class="cs-form__row">
+        <label for={`${id}-first`}>
+          First name
+          <input id={`${id}-first`} name={live ? 'fields[first_name]' : undefined} autocomplete="given-name" maxlength="80" required />
+        </label>
+        <label for={`${id}-email`}>
+          Email
+          <input id={`${id}-email`} name={live ? 'email_address' : undefined} type="email" autocomplete="email" maxlength="200" required placeholder="you@yourstore.com" />
+        </label>
+      </div>
+      <div class="cs-form__row">
+        <label for={`${id}-store`}>
+          Store name
+          <input id={`${id}-store`} name={live ? 'fields[store_name]' : undefined} autocomplete="organization" maxlength="120" required />
+        </label>
+        <label for={`${id}-city`}>
+          City and state
+          <input id={`${id}-city`} name={live ? 'fields[store_city]' : undefined} autocomplete="address-level2" maxlength="100" required placeholder="Indianapolis, IN" />
+        </label>
+      </div>
+      <button class="button cs-form__submit" type="submit">
+        {buttonLabel}
+      </button>
+      <p class="cs-form__fine">
+        {fine} <a href="/privacy/">Privacy</a>
+      </p>
+    </form>
+  ) : (
+    <div class="cs-form cs-form--soon">
+      <p class="cs-form__soon">
+        Signups open soon. Until then, email <a href={mailto}>{CONTACT_EMAIL}</a> and we will send you {ask}.
+      </p>
+    </div>
+  )
+}
+
+<style>
+  .cs-form {
+    display: grid;
+    gap: var(--space-4);
+    padding: var(--space-6);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-card);
+    background: var(--color-surface);
+    box-shadow: var(--shadow-md);
+    color: var(--color-text);
+  }
+
+  .cs-form :global(.preview-note) {
+    margin: 0;
+    overflow-wrap: anywhere;
+  }
+
+  .cs-form__row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
+    gap: var(--space-4);
+  }
+
+  .cs-form label {
+    display: grid;
+    gap: var(--space-2);
+    font-size: var(--text-sm);
+    font-weight: 600;
+  }
+
+  .cs-form input {
+    width: 100%;
+    padding: 0.7em 0.9em;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    background: var(--color-bg);
+    color: var(--color-text);
+    font: inherit;
+    font-size: var(--text-base); /* At least 16px, so iPhones do not zoom in on focus. */
+    font-weight: 400;
+    scroll-margin-top: clamp(6.5rem, 100vh - 4rem, 8rem); /* A field the browser points back to clears the sticky header. */
+  }
+
+  .cs-form input::placeholder {
+    color: var(--color-text-muted);
+    opacity: 1;
+  }
+
+  .cs-form input:focus-visible {
+    outline: 3px solid var(--color-focus);
+    outline-offset: 1px;
+  }
+
+  .cs-form__submit {
+    justify-self: start;
+    white-space: normal;
+  }
+
+  .cs-form__fine,
+  .cs-form__soon {
+    margin: 0;
+    font-size: var(--text-sm);
+    color: var(--color-text-muted);
+  }
+
+  .cs-form__soon {
+    font-size: var(--text-base);
+  }
+
+  @media (max-width: 30rem) {
+    .cs-form {
+      padding: var(--space-5);
+    }
+
+    .cs-form__submit {
+      justify-self: stretch;
+    }
+  }
+</style>
+
+<script>
+  // Previews only, while a Kit form is not connected: go to the next page without sending
+  // anything, so nothing typed here ends up in a page address.
+  for (const form of document.querySelectorAll<HTMLFormElement>('form[data-cs-preview]')) {
+    form.addEventListener('submit', (event) => {
+      event.preventDefault();
+      location.href = form.dataset.csPreview ?? '/';
+    });
+  }
+</script>

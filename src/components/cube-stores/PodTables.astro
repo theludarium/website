@@ -1,0 +1,40 @@
+---
+// The picture of a Cube night: one round table per pod with a seat for every player,
+// drawn on the felt. The sliders (CalcField) seat and clear it through
+// src/scripts/cube-night.ts. Drawn here at the starting numbers, so it reads without
+// JavaScript too. Plain shapes only: no card art.
+import { CUBE_CALC_DEFAULTS, CUBE_CALC_LIMITS } from '@/lib/cube-as-a-service';
+import { seatAngle, tableSummary } from '@/lib/cube-night-calculator';
+
+interface Props {
+  /** Set where the number of pods never changes (the service page's hero), so no room is held for more tables. */
+  compact?: boolean;
+}
+
+const { compact = false } = Astro.props;
+const pods = CUBE_CALC_DEFAULTS.podsPerNight;
+const players = CUBE_CALC_DEFAULTS.playersPerPod;
+const maxPods = CUBE_CALC_LIMITS.podsPerNight.max;
+const maxSeats = CUBE_CALC_LIMITS.playersPerPod.max;
+---
+
+<div class:list={['cn-scene', { 'cn-scene--compact': compact }]} data-cn-scene data-pods={pods}>
+  <div class="cn-scene__grid" aria-hidden="true" data-pagefind-ignore>
+    {
+      Array.from({ length: maxPods }, (_, pod) => (
+        <div class="cn-pod" data-cn-pod hidden={pod >= pods}>
+          {Array.from({ length: maxSeats }, (_, seat) => (
+            <span class="cn-seat" data-cn-seat data-off={seat >= players ? '' : undefined} style={`--a: ${seatAngle(seat, players)}deg`} />
+          ))}
+          <span class="cn-table">
+            <span class="cn-table__count" data-cn-out="playersPerPod">
+              {players}
+            </span>
+            <span class="cn-table__word">players</span>
+          </span>
+        </div>
+      ))
+    }
+  </div>
+  <p class="cn-scene__caption" data-cn-out="tableSummary">{tableSummary(CUBE_CALC_DEFAULTS)}</p>
+</div>

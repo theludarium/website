@@ -301,4 +301,38 @@ const keeperStories = defineCollection({
   }),
 });
 
-export const collections = { articles, lessons, courses, courseLessons, guildLessons, keeperStories };
+// Cube Night for Game Stores: the free course for game stores at /cube-as-a-service/course/,
+// one lesson per Cube as a Service module (CUBE_MODULES in src/lib/cube-as-a-service.ts).
+// The file name is the lesson's slug and must match its module's `lesson` there
+// (tests/cube-store-course.test.ts checks it). It sits outside the Academy on purpose:
+// it sells a service to stores, so it stays out of the course catalog.
+const storeCourse = defineCollection({
+  loader: glob({ pattern: '*.md', base: './src/content/store-course' }),
+  schema: z.object({
+    title: z.string().min(1),
+    /** The search title, when it should differ from the headline (as articles have). */
+    seoTitle: z.string().max(60).optional(),
+    description: description150,
+    /** The module this lesson teaches, 1 to 6. */
+    order: z.number().int().min(1).max(6),
+    pubDate: z.coerce.date(),
+    updatedDate: z.coerce.date().optional(),
+    draft: z.boolean().default(false),
+    oneIdea: z.string().min(1),
+    /** One thing a store can do this week, shown in a box after the lesson. */
+    tryThis: z.string().min(1),
+    /** A line about the next lesson. The last lesson has none. */
+    nextTeaser: z.string().optional(),
+    /**
+     * VIDEO SLOT: the lesson's 3-minute video. Paste the YouTube id here (the 11
+     * characters after watch?v=) once the video is recorded. Until then the lesson shows
+     * a marked placeholder on previews and nothing on the live site.
+     */
+    videoId: z
+      .string()
+      .regex(/^[A-Za-z0-9_-]{11}$/, 'A YouTube id is the 11 characters after watch?v=')
+      .optional(),
+  }),
+});
+
+export const collections = { articles, lessons, courses, courseLessons, guildLessons, keeperStories, storeCourse };

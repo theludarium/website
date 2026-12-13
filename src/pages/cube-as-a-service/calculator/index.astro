@@ -1,0 +1,430 @@
+---
+// The Cube Night Profit Calculator: the free tool (and lead magnet) for Cube as a Service.
+// It works without an email address. The numbers live in the sliders and in the page
+// address, so a store owner can bookmark them or send them to a partner.
+//
+// Prices, limits and starting numbers: src/lib/cube-as-a-service.ts.
+// Math: src/lib/cube-night-calculator.ts. Behavior: src/scripts/cube-night.ts.
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import CourseNotice from '@/components/CourseNotice.astro';
+import PodTables from '@/components/cube-stores/PodTables.astro';
+import CalcField from '@/components/cube-stores/CalcField.astro';
+import StoreSignupForm from '@/components/cube-stores/StoreSignupForm.astro';
+import { SITE } from '@/lib/site';
+import {
+  CUBE_BOOK_URL,
+  CUBE_CALC_DEFAULTS,
+  CUBE_CALCULATOR_URL,
+  CUBE_CARDS_LINE,
+  CUBE_MODULES,
+  CUBE_SERVICE_URL,
+  cubeLessonUrl,
+  cubeNotice,
+  cubePaidProducts,
+  usd,
+} from '@/lib/cube-as-a-service';
+import { aboutDollars, cubeNightNumbers, dollars, payback } from '@/lib/cube-night-calculator';
+import '@/styles/cube-design-studio.css';
+import '@/styles/cube-stores.css';
+
+const start = cubeNightNumbers(CUBE_CALC_DEFAULTS);
+const products = cubePaidProducts();
+
+const counted = [
+  {
+    title: 'A month is a bit more than four weeks',
+    text: 'We count 52 weeks divided by 12, so a weekly night happens about 4.3 times a month.',
+  },
+  {
+    title: 'Payback counts what you keep',
+    text: 'Entry fees, minus the share you pay back as prizes. Then the weeks of Cube nights until the price is covered, shown in months once it passes eight weeks.',
+  },
+  {
+    title: 'What it leaves out',
+    text: 'Staff time, the cards and sleeves, and what else your tables could earn. Each pod of eight drafts 360 cards, so two pods take two Cubes of 360, or one of 720. Snack and singles sales show on their own line, because sales are not profit.',
+  },
+];
+
+const pageUrl = new URL(CUBE_CALCULATOR_URL, SITE.url).href;
+const appLd = {
+  '@context': 'https://schema.org',
+  '@type': 'WebApplication',
+  name: 'Cube Night Profit Calculator',
+  url: pageUrl,
+  applicationCategory: 'BusinessApplication',
+  operatingSystem: 'Any',
+  description:
+    'A free calculator for game stores: set the nights, pods, players, entry fee and prizes for a Magic: The Gathering Cube night and see the monthly entry fees.',
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+  provider: { '@type': 'Organization', name: SITE.name, url: SITE.url },
+};
+---
+
+<BaseLayout
+  title="Cube Night Profit Calculator for Game Stores"
+  description="A free calculator for game stores. Set your nights, pods, players, entry fee and prizes, and see what a weekly Magic: The Gathering Cube night brings in."
+  image="/og/cube-as-a-service/calculator.png"
+  imageAlt="Cube Night Profit Calculator, a free tool for game stores from The Ludarium"
+>
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(appLd)} />
+  <noscript slot="head">
+    <style is:inline>
+      /* Without scripts the sliders cannot move anything, so they step aside for the note. */
+      .calc__fields,
+      [data-cn-copy] {
+        display: none !important;
+      }
+      .calc__top {
+        grid-template-columns: minmax(0, 1fr) !important;
+      }
+    </style>
+  </noscript>
+
+  <section class="calc-intro">
+    <div class="container">
+      <p class="eyebrow"><a href={CUBE_SERVICE_URL}>Cube as a Service</a> · Free tool for game stores</p>
+      <h1>Cube Night Profit Calculator</h1>
+      <p class="lede">
+        Seat your pods, set your entry fee, and see what a weekly Cube night brings in. It works right here. No email
+        needed.
+      </p>
+    </div>
+  </section>
+
+  <section class="calc-wrap">
+    <div class="container">
+      <div class="cds-felt calc" data-cn-address>
+        <p class="cds-felt__label">Your Cube night</p>
+        <noscript>
+          <p class="calc__noscript">
+            The calculator's sliders need JavaScript. Without it, this page shows the starting numbers: {CUBE_CALC_DEFAULTS.podsPerNight} pods
+            of {CUBE_CALC_DEFAULTS.playersPerPod} at ${CUBE_CALC_DEFAULTS.entryFee}, once a week. The one-page copy below works with a pen.
+          </p>
+        </noscript>
+
+        <div class="calc__top">
+          <PodTables />
+
+          <div class="cn-fields calc__fields">
+            <CalcField name="nightsPerWeek" label="Nights a week" />
+            <CalcField name="podsPerNight" label="Pods a night" />
+            <CalcField name="playersPerPod" label="Players per pod" />
+            <CalcField name="entryFee" label="Entry fee" />
+            <CalcField
+              name="prizePayoutPercent"
+              label="Paid back as prizes"
+              hint="The share of entry fees you hand back as store credit or prize packs."
+            />
+            <CalcField
+              name="addOnSpend"
+              label="Extra spend per player"
+              hint="Optional. Snacks, drinks, sleeves, singles. Shown as sales, not profit."
+            />
+          </div>
+        </div>
+
+        <div class="calc__sheets">
+          <div class="cn-sheet">
+            <p class="cn-sheet__title">Your numbers</p>
+            <ul class="cn-rows">
+              <li class="cn-row">
+                <span class="cn-row__label">Players a night</span>
+                <span class="cn-row__dots" aria-hidden="true"></span>
+                <span class="cn-row__value" data-cn-out="playersPerNight">{start.playersPerNight}</span>
+              </li>
+              <li class="cn-row">
+                <span class="cn-row__label">Entry fees a night</span>
+                <span class="cn-row__dots" aria-hidden="true"></span>
+                <span class="cn-row__value" data-cn-out="entryPerNight">{dollars(start.entryPerNight)}</span>
+              </li>
+              <li class="cn-row">
+                <span class="cn-row__label">Entry fees a month</span>
+                <span class="cn-row__dots" aria-hidden="true"></span>
+                <span class="cn-row__value" data-cn-out="entryPerMonth">{dollars(start.entryPerMonth)}</span>
+              </li>
+              <li class="cn-row">
+                <span class="cn-row__label">Prizes a month</span>
+                <span class="cn-row__dots" aria-hidden="true"></span>
+                <span class="cn-row__value" data-cn-out="prizesPerMonth">{dollars(start.prizesPerMonth)}</span>
+              </li>
+              <li class="cn-row cn-row--total">
+                <span class="cn-row__label">Kept after prizes, a month</span>
+                <span class="cn-row__dots" aria-hidden="true"></span>
+                <span class="cn-row__value" data-cn-out="keptPerMonth">{dollars(start.keptPerMonth)}</span>
+              </li>
+              <li class="cn-row cn-row--quiet">
+                <span class="cn-row__label">Extra sales a month</span>
+                <span class="cn-row__dots" aria-hidden="true"></span>
+                <span class="cn-row__value" data-cn-out="addOnSalesPerMonth">{dollars(start.addOnSalesPerMonth)}</span>
+              </li>
+            </ul>
+            <p class="cn-sheet__note">An estimate from your numbers, not a promise.</p>
+          </div>
+
+          <div class="cn-sheet">
+            <p class="cn-sheet__title">Time to pay back each step</p>
+            <ul class="cn-rows">
+              {
+                products.map((product) => (
+                  <li class="cn-row">
+                    <span class="cn-row__label">
+                      {product.name}, {usd(product.price)}
+                      {product.comingSoon && <span class="calc__soon">Coming soon</span>}
+                    </span>
+                    <span class="cn-row__dots" aria-hidden="true" />
+                    <span class="cn-row__value" data-cn-payback={product.id}>
+                      {payback(product.price, start.keptPerWeek).label}
+                    </span>
+                  </li>
+                ))
+              }
+            </ul>
+            <p class="cn-sheet__note">
+              An estimate, counted from the entry fees you keep, before any host hours. {CUBE_CARDS_LINE}{' '}
+              <a href={`${CUBE_SERVICE_URL}#ladder`}>See what each step includes</a>
+            </p>
+          </div>
+        </div>
+
+        <div class="calc__tools">
+          <button class="calc__tool" type="button" data-cn-copy>Copy a link to these numbers</button>
+          <a class="calc__tool" href={`${CUBE_CALCULATOR_URL}sheet/`} data-cn-link>Print a one-page copy</a>
+          <button class="calc__tool" type="button" data-cn-reset hidden>Back to the starting numbers</button>
+          <p class="calc__status" role="status" data-cn-copy-status></p>
+        </div>
+        <p class="visually-hidden" role="status" data-cn-status></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="calc-signup" id="copy">
+    <div class="container calc-signup__grid">
+      <div>
+        <p class="eyebrow">Take it with you</p>
+        <h2>Get the one-page calculator and the free course by email.</h2>
+        <p>
+          We send a printable one-page calculator, then six short lessons on running a Cube night at your store. Each
+          lesson is about a five-minute read.
+        </p>
+      </div>
+      <StoreSignupForm
+        form="calculator"
+        buttonLabel="Email me the calculator"
+        previewNext={`${CUBE_CALCULATOR_URL}thanks/`}
+        ask="the one-page Cube Night Profit Calculator"
+      />
+    </div>
+  </section>
+
+  <section class="calc-counted">
+    <div class="container">
+      <h2>How we count</h2>
+      <div class="calc-counted__grid">
+        {
+          counted.map((item) => (
+            <div class="card">
+              <h3>{item.title}</h3>
+              <p>{item.text}</p>
+            </div>
+          ))
+        }
+      </div>
+      <p class="calc-counted__start">
+        The starting numbers are one night a week, {CUBE_CALC_DEFAULTS.podsPerNight} pods of {CUBE_CALC_DEFAULTS.playersPerPod}{' '}
+        players and a ${CUBE_CALC_DEFAULTS.entryFee} entry fee: {dollars(start.entryPerNight)} a night, about {aboutDollars(start.entryPerMonth)}{' '}
+        a month.
+      </p>
+    </div>
+  </section>
+
+  <section class="calc-next" aria-labelledby="calc-next-title">
+    <h2 id="calc-next-title" class="visually-hidden">Next steps</h2>
+    <div class="container calc-next__grid">
+      <a class="card" href={cubeLessonUrl(CUBE_MODULES[0].lesson)}>
+        <p class="eyebrow">Free course</p>
+        <h3>Cube Night for Game Stores</h3>
+        <p>Six short lessons, from the business case to your second pod.</p>
+        <span class="card__more">Start lesson 1</span>
+      </a>
+      <a class="card" href={CUBE_BOOK_URL}>
+        <p class="eyebrow">In person or on video</p>
+        <h3>Book a Strategy Session</h3>
+        <p>Ninety minutes on your space, your staff and your players, and a one-page Cube night plan.</p>
+        <span class="card__more">Tell us about your store</span>
+      </a>
+    </div>
+    <div class="container calc-next__notice">
+      <CourseNotice text={cubeNotice('calculator')} />
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .calc-intro {
+    padding-block: var(--space-8) var(--space-5);
+  }
+
+  .calc-intro h1 {
+    max-width: 16ch;
+    font-size: var(--text-4xl);
+  }
+
+  .calc-intro .eyebrow a {
+    color: inherit;
+  }
+
+  .calc {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-5);
+  }
+
+  .calc .cds-felt__label {
+    margin: 0;
+  }
+
+  .calc__top {
+    display: grid;
+    gap: var(--space-5);
+    align-items: center;
+  }
+
+  .calc__sheets {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-4);
+    align-items: start;
+  }
+
+  @media (min-width: 56rem) {
+    .calc__top {
+      grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+      column-gap: var(--space-7);
+    }
+
+    .calc__fields {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      column-gap: var(--space-6);
+    }
+
+    .calc__sheets {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  .calc__soon {
+    display: inline-block;
+    margin-left: 0.4em;
+    padding: 0 0.5em;
+    border: 1px solid currentColor;
+    border-radius: var(--radius-pill);
+    font-size: 0.6875rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    white-space: nowrap;
+    vertical-align: 0.1em;
+    color: var(--ink-muted);
+  }
+
+  .calc__tools {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-2) var(--space-5);
+  }
+
+  .calc__tool {
+    padding: 0;
+    border: 0;
+    background: none;
+    color: var(--on-felt);
+    font: inherit;
+    font-size: var(--text-sm);
+    font-weight: 650;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.18em;
+    cursor: pointer;
+  }
+
+  .calc__tool:hover {
+    color: var(--on-felt);
+    text-decoration-thickness: 2px;
+  }
+
+  /* Always in the page, even when empty: screen readers announce changes only to a line that was already there. */
+  .calc__status {
+    flex-basis: 100%;
+    margin: 0;
+    font-size: var(--text-sm);
+    overflow-wrap: anywhere;
+  }
+
+  .calc__noscript {
+    margin: 0;
+    font-size: var(--text-sm);
+  }
+
+  .calc-signup {
+    padding-block: var(--section-pad) var(--space-8);
+  }
+
+  .calc-signup__grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: var(--space-7);
+    align-items: start;
+  }
+
+  .calc-signup h2 {
+    margin-top: 0;
+    font-size: var(--text-3xl);
+  }
+
+  .calc-signup p {
+    max-width: 34rem;
+    color: var(--color-text-muted);
+  }
+
+  .calc-counted {
+    padding-block: var(--space-7);
+  }
+
+  .calc-counted h2 {
+    margin-top: 0;
+  }
+
+  .calc-counted__grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+    gap: var(--space-5);
+  }
+
+  .calc-counted__start {
+    max-width: var(--width-content);
+    margin: var(--space-5) 0 0;
+    color: var(--color-text-muted);
+  }
+
+  .calc-next {
+    padding-block: var(--space-7) var(--section-pad);
+  }
+
+  .calc-next__grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+    gap: var(--space-5);
+  }
+
+  @media (max-width: 56rem) {
+    .calc-signup__grid {
+      grid-template-columns: minmax(0, 1fr);
+      gap: var(--space-5);
+    }
+  }
+</style>
+
+<script>
+  import '@/scripts/cube-night';
+</script>

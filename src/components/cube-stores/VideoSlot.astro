@@ -1,0 +1,172 @@
+---
+// VIDEO SLOT: the 3-minute video at the top of each lesson of Cube Night for Game Stores.
+// Levi records the videos later. To fill a slot, add `videoId` (the 11 characters after
+// watch?v= in the YouTube address) to that lesson's frontmatter in src/content/store-course/.
+//
+// With an id, the lesson shows a play button and loads the player from
+// youtube-nocookie.com only when it is pressed, so the page stays fast and nothing
+// reaches YouTube before then. Without one, previews show a marked placeholder and the
+// live site shows nothing.
+import { IS_PREVIEW } from '@/lib/env';
+
+interface Props {
+  videoId?: string;
+  /** The lesson's title, for the player's label. */
+  title: string;
+  /** Lesson number, 1 to 6. */
+  lesson: number;
+}
+
+const { videoId, title, lesson } = Astro.props;
+const label = `Lesson ${lesson} video: ${title}`;
+---
+
+{
+  videoId ? (
+    <div class="video" data-video-slot={videoId} data-title={label} data-pagefind-ignore>
+      <button class="video__poster" type="button">
+        <span class="video__play" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="28" height="28">
+            <path fill="currentColor" d="M8 5v14l11-7z" />
+          </svg>
+        </span>
+        <span class="video__label">
+          Watch the lesson in 3 minutes<span class="visually-hidden">: {title}</span>
+        </span>
+      </button>
+      <noscript>
+        <a class="video__link" href={'https://www.youtube.com/watch?v=' + videoId}>Watch the lesson on YouTube</a>
+      </noscript>
+    </div>
+  ) : (
+    IS_PREVIEW && (
+      <aside class="video video--empty" role="note" data-pagefind-ignore>
+        <p class="video__slot-title">Video slot: lesson {lesson}</p>
+        <p>
+          A 3-minute video goes here. When it is recorded, add <code>videoId</code> to this lesson's frontmatter. This box
+          shows on previews only. The live lesson shows nothing here until the video exists.
+        </p>
+      </aside>
+    )
+  )
+}
+
+<script>
+  // Swap the play button for the player on the first press.
+  for (const box of document.querySelectorAll<HTMLElement>('[data-video-slot]')) {
+    box.querySelector('button')?.addEventListener('click', () => {
+      const frame = document.createElement('iframe');
+      frame.src = `https://www.youtube-nocookie.com/embed/${box.dataset.videoSlot}?autoplay=1&rel=0`;
+      frame.title = box.dataset.title ?? 'Lesson video';
+      frame.allow = 'accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture';
+      frame.allowFullscreen = true;
+      box.replaceChildren(frame);
+      // The button just went away, so a keyboard user lands on the player instead.
+      frame.focus();
+    });
+  }
+</script>
+
+<style>
+  .video {
+    aspect-ratio: 16 / 9;
+    margin: 0 0 var(--space-7);
+    overflow: hidden;
+    border-radius: var(--radius-card);
+    background: var(--brand-felt);
+    background-image: radial-gradient(ellipse at 70% 0%, rgb(224 162 59 / 0.28), transparent 60%);
+    box-shadow: var(--shadow-md);
+  }
+
+  .video :global(iframe) {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: 0;
+  }
+
+  .video__poster {
+    position: relative;
+    display: grid;
+    place-items: center;
+    width: 100%;
+    height: 100%;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: var(--brand-parchment);
+    font: inherit;
+    cursor: pointer;
+  }
+
+  .video__play {
+    display: grid;
+    place-items: center;
+    width: 4.5rem;
+    height: 4.5rem;
+    border-radius: 50%;
+    background: var(--brand-lamplight);
+    color: var(--brand-walnut);
+    box-shadow: var(--shadow-md);
+    transition: transform var(--transition);
+  }
+
+  .video__poster:hover .video__play,
+  .video__poster:focus-visible .video__play {
+    transform: scale(1.08);
+  }
+
+  .video__poster:focus-visible {
+    outline: 3px solid var(--brand-parchment);
+    outline-offset: -6px;
+  }
+
+  /* Without scripts the play button cannot work, so the link takes its place. */
+  .video__link {
+    display: grid;
+    place-items: center;
+    height: 100%;
+    color: var(--brand-parchment);
+    font-weight: 650;
+  }
+
+  @media (scripting: none) {
+    .video__poster {
+      display: none;
+    }
+  }
+
+  .video__label {
+    position: absolute;
+    left: var(--space-5);
+    bottom: var(--space-4);
+    font-family: var(--font-display);
+    font-size: var(--text-lg);
+  }
+
+  /* The empty slot: a dashed box, in the same colors as the site's other preview notes. */
+  .video--empty {
+    aspect-ratio: auto;
+    padding: var(--space-4) var(--space-5);
+    border: 2px dashed var(--color-cta);
+    background: var(--color-accent-soft);
+    box-shadow: none;
+    color: var(--color-text);
+    font-size: var(--text-sm);
+  }
+
+  .video--empty p {
+    margin: 0;
+  }
+
+  .video__slot-title {
+    margin-bottom: var(--space-1) !important;
+    font-weight: 700;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .video__play {
+      transition: none;
+    }
+  }
+</style>

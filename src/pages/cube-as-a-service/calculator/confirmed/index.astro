@@ -1,0 +1,33 @@
+---
+// Where Kit sends Cube Night Profit Calculator signups after they confirm (the form's
+// "after confirming" redirect). The sequence emails the one-page calculator at once.
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PageIntro from '@/components/PageIntro.astro';
+import { CUBE_CALCULATOR_URL, CUBE_COURSE, CUBE_MODULES, cubeLessonUrl } from '@/lib/cube-as-a-service';
+---
+
+<BaseLayout
+  title="Your calculator is on its way"
+  description="Your email is confirmed. The one-page Cube Night Profit Calculator and the first two lessons of the free course are on their way to your inbox."
+  noindex
+>
+  <PageIntro
+    eyebrow="Confirmed"
+    title="Your calculator is on its way."
+    lede={`Look for an email from The Ludarium in the next few minutes. It has the one-page calculator and the first two lessons of ${CUBE_COURSE.title}.`}
+  >
+    <div class="confirmed-actions">
+      <a class="button" href={`${CUBE_CALCULATOR_URL}sheet/`}>Open the one-page calculator</a>
+      <a class="button button--ghost" href={cubeLessonUrl(CUBE_MODULES[0].lesson)}>Start lesson one</a>
+    </div>
+  </PageIntro>
+</BaseLayout>
+
+<style>
+  .confirmed-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+    margin-top: var(--space-6);
+  }
+</style>
