@@ -185,6 +185,23 @@ export const KIT_MALAPHOR_FORM = { action: 'https://app.kit.com/forms/10080181/s
  */
 export const KIT_GAME_NIGHT_KIT_FORM = { action: 'https://app.kit.com/forms/10284941/subscriptions' };
 
+/**
+ * Cube as a Service signups (/cube-as-a-service/), for game stores:
+ *   calculator    the Cube Night Profit Calculator offer: a one-page copy by email, then the free course
+ *   kitWaitlist   the waitlist for the DIY Kit, Cube Night in a Box
+ * Both forms tag subscribers `cube-for-stores` in Kit (the Cube for Stores segment) and never
+ * join Ludarium Letters (Levi's rule: an offer signup is not newsletter consent). Custom fields:
+ * store_name, store_city. Kit setup steps and the five emails: docs/newsletter/cube-for-stores-emails.md.
+ * Copy each `action` from the Kit form's HTML embed. While an action is blank that signup is not
+ * live: previews show the form with a reminder, the live site shows an email link instead, and
+ * nothing is ever posted to the newsletter form.
+ */
+export const KIT_CUBE_STORES_FORMS = {
+  calculator: { action: '' },
+  kitWaitlist: { action: '' },
+};
+export type CubeStoresForm = keyof typeof KIT_CUBE_STORES_FORMS;
+
 /** The malaphor field guide on Amazon (paperback page; it links the Kindle edition too). A plain link, not an affiliate link. */
 export const MALAPHOR_BOOK_URL = 'https://www.amazon.com/dp/B0HNTSXVS6';
 

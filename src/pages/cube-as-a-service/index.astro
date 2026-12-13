@@ -1,0 +1,1252 @@
+---
+// Cube as a Service: The Ludarium helps game stores launch and run a weekly Magic: The
+// Gathering Cube night. The page is for store owners and event managers, not players.
+//
+// Top to bottom: a hero with a sample night to seat on the felt (wired to the calculator),
+// the Cube Commonwealth proof, the business case (sourced numbers), the service ladder
+// (ServiceLadder), what each in-person format delivers (FormatPicker), the Indianapolis
+// pilot offer, the DIY Kit waitlist (#kit), questions, and the booking form (#book, the
+// shared inquiry form), which closes the page as it does on the workshop pages.
+//
+// Two calls to action: "Get the free calculator" and "Book a Strategy Session". Every link
+// styled as a button goes to one of those two; everything else is a text link.
+// Every price, product, module and rule comes from src/lib/cube-as-a-service.ts (the
+// prices are drafts, changed in that one file). Math: src/lib/cube-night-calculator.ts.
+//
+// Upkeep: turn the pilot card off in the data file when the third store signs
+// (CUBE_PILOT.open), and re-read "about three years" (CUBE_PROOF) and the Kit's "Coming
+// soon" flag when they stop being true. Reopen the source links before each launch.
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import CourseNotice from '@/components/CourseNotice.astro';
+import InquiryForm from '@/components/InquiryForm.astro';
+import PreviewNote from '@/components/PreviewNote.astro';
+import CalcField from '@/components/cube-stores/CalcField.astro';
+import FormatPicker from '@/components/cube-stores/FormatPicker.astro';
+import PodTables from '@/components/cube-stores/PodTables.astro';
+import ServiceLadder from '@/components/cube-stores/ServiceLadder.astro';
+import StoreSignupForm from '@/components/cube-stores/StoreSignupForm.astro';
+import { TILE_PATH, TILE_VIEWBOX } from '@/lib/brand';
+import { SITE } from '@/lib/site';
+import {
+  CUBE_CALC_DEFAULTS,
+  CUBE_CALCULATOR_URL,
+  CUBE_CARDS_LINE,
+  CUBE_COURSE,
+  CUBE_COURSE_URL,
+  CUBE_KIT_CREDIT_DAYS,
+  CUBE_KIT_FREE_LINE,
+  CUBE_KIT_INCLUDED,
+  CUBE_KIT_NAME,
+  CUBE_KIT_WEEKS,
+  CUBE_PILOT,
+  CUBE_PRODUCTS,
+  CUBE_PROMISE,
+  CUBE_PROOF,
+  CUBE_SAMPLE_MAX,
+  CUBE_SERVICE_URL,
+  CUBE_TRAVEL_LINE,
+  cubeFormat,
+  cubeNotice,
+  cubePilotPrice,
+  cubeProduct,
+  usd,
+} from '@/lib/cube-as-a-service';
+import { aboutDollars, cubeNightNumbers, dollars, nightSummary, payback } from '@/lib/cube-night-calculator';
+import { CUBE_PILOT_CHOICE } from '../../../functions/api/inquiry';
+import '@/styles/cube-design-studio.css';
+import '@/styles/cube-stores.css';
+
+const start = cubeNightNumbers(CUBE_CALC_DEFAULTS);
+const kit = cubeProduct('kit');
+const session = cubeProduct('strategy-session');
+const pilotProduct = cubeProduct(CUBE_PILOT.product);
+const pilotFormat = cubeFormat('multi-day');
+const pilotPrice = cubePilotPrice();
+const countWord = (n: number) => ['Zero', 'One', 'Two', 'Three', 'Four', 'Five', 'Six'][n] ?? String(n);
+const pilotStores = countWord(CUBE_PILOT.stores);
+const pilotDeal = CUBE_PILOT.priceShare === 0.5 ? 'Half price.' : `${usd(pilotPrice)} each.`;
+
+// The numbers stores can check for themselves. Each one links to the pages it comes from
+// (all read on 2026-12-11). The stores named here are public listings, not clients.
+const numbers = [
+  {
+    figure: 'About 65%',
+    text: 'of players who visit their game store at least six times a year did booster drafts, Wizards of the Coast told stores in 2019. No format had a higher rate. That figure is for booster draft, not Cube. A Cube night is the same kind of draft, from one box your store owns.',
+    sources: [{ label: 'Wizards Play Network, 2019', href: 'https://wpn.wizards.com/en/news/3-habits-highly-successful-stores' }],
+  },
+  {
+    figure: '$5 to $10',
+    text: 'is the entry fee the trade site ICv2 suggested for a store Cube draft in 2025. Mox Boarding House in Chandler, Arizona and Wizard’s Keep Games in Kent, Washington both list Cube nights at $10. Other stores, such as Pat’s Games in Austin, Texas, run theirs free: the fee is your call.',
+    sources: [
+      {
+        label: 'ICv2, 2025',
+        href: 'https://icv2.com/articles/news/view/60343/horror-week-2025-building-halloween-magic-the-gathering-cube',
+      },
+      { label: 'Mox Boarding House', href: 'https://events.moxboardinghouse.com/p/n/C6fhLKtL' },
+      // The store's standing locator page, which lists its current weekly nights.
+      { label: 'Wizard’s Keep Games', href: 'https://locator.wizards.com/store/6355' },
+      {
+        label: 'Pat’s Games',
+        href: 'https://locator.wizards.com/search?searchType=magic-events&page=1&eventId=12409267',
+      },
+    ],
+  },
+  {
+    figure: '64 seats',
+    text: 'was the player cap listed for The Ice Cube 3, a Cube tournament run by the game store The Mana Vault in St. Francis, Wisconsin, in January 2026. Entry was $65. Lesson 6 of our free course covers a flagship event of your own.',
+    sources: [{ label: 'TopDeck, 2026', href: 'https://topdeck.gg/event/ice-cube-3' }],
+  },
+];
+
+// Three things that can stop a store's Cube night, and which step answers each. These are
+// our view (from the plan), not a survey, so the heading says "can". The text is our own HTML,
+// for the book title's italics.
+const gaps = [
+  {
+    title: 'Nobody on staff designs Cubes.',
+    text: 'A Cube designer works with your team from the Half-Day Strategy Lab up. The Full-Day Program ends with a finished list, built from your singles case to your budget.',
+  },
+  {
+    title: 'The night dies when its one organizer leaves.',
+    text: 'Our session playbook splits the night into five named roles, so it does not rest on one person. Your staff practices the run of show in the Half-Day Strategy Lab, and the Full-Day Program trains a host.',
+  },
+  {
+    title: 'New faces never become regulars.',
+    text: 'Our answer is a set of hosting ideas adapted from Nick Gray’s book <cite>The 2-Hour Cocktail Party</cite>: personal invites, name tags, player bios and a thank-you the next morning. Lesson 5 of the free course explains them, and the Full-Day Program puts them to work with your team.',
+  },
+];
+
+const bookSteps = [
+  'Send the form. It takes a minute or two, and you pay nothing here.',
+  'A Ludarium strategist replies by email to set a time, in your store or on video, or to plan a longer format with you.',
+  'A Strategy Session ends with a one-page Cube night plan: your night, format, entry fee, Cube type and first date.',
+];
+
+// Answers are plain text, because they also feed the FAQPage data. `sources` are the pages
+// an answer leans on, shown as links under it. Most common objection first.
+type Faq = { q: string; a: string; sources?: { label: string; href: string }[] };
+
+const faqs: Faq[] = [
+  {
+    q: 'A Cube night sells no boosters. Why give it a table?',
+    a: 'Because it sells seats. The entry fee is the sale, the same Cube is drafted again next week, and there is no sealed product to restock. Run it on a night your tables sit empty, not in place of your booster draft night. What players spend on snacks, sleeves or singles while they are in the store is yours to measure: the calculator shows it on its own line, as sales, and starts it at zero.',
+  },
+  {
+    q: 'What if nobody shows up?',
+    a: 'We cannot promise a headcount. What you get is the method in our session playbook: confirm a core group by personal message before you announce a date, invite people one at a time, and move the date if the core group cannot commit. The playbook plans on eight players a pod. With six or seven, we would still draft.',
+  },
+  {
+    q: 'Are the cards included, and what will the Cube cost?',
+    a: `No. ${CUBE_CARDS_LINE} What those cost depends on the list and on your singles case, so we will not guess. A Cube for one pod of eight is 360 cards, plus basic lands and sleeves. Two pods need twice that. CubeCobra, a free website for building and sharing Cube lists, shows a live price estimate for your list before you buy a card. The Half-Day Strategy Lab ends with a card budget. The Full-Day Program ends with a finished list that keeps to your budget.`,
+    sources: [
+      {
+        label: 'Wizards of the Coast, Building Your First Cube',
+        href: 'https://magic.wizards.com/en/news/feature/building-your-first-cube-2016-05-19',
+      },
+      { label: 'CubeCobra, the Purchase menu', href: 'https://cubecobra.com/wiki/cube-page/header-and-tools' },
+    ],
+  },
+  {
+    q: 'Who runs the night after you leave?',
+    a: 'Your own staff. A Strategy Session gives you the plan. The Half-Day Strategy Lab ends with a run of show your team has practiced, and the Full-Day Program leaves you with a trained host. In the Multi-Day Program, a Ludarium session host runs your first three nights while your host shadows, and then your host runs the night while we watch.',
+  },
+  {
+    q: 'Will players pay an entry fee for Cube night?',
+    a: 'Some stores charge and some do not. In store listings we read in December 2026, paid Cube nights were listed at $5 to $15, other stores ran theirs free, and one game cafe asked for a one-item purchase instead. Several of the paid listings offer prizes, such as store credit for a winning record or a pack for each win. The calculator lets you set the fee and the prize payout, including zero.',
+    // Wizard's Keep: its own event page carries the store-credit prize line (the same line
+    // is on its earlier event pages). Bonus Round: the listing shows $15 and pack-per-win.
+    sources: [
+      { label: 'Mox Boarding House, Chandler, Arizona', href: 'https://events.moxboardinghouse.com/p/n/C6fhLKtL' },
+      {
+        label: 'Wizard’s Keep Games, Kent, Washington',
+        href: 'https://www.wizardskeepgames.com/event-details/mtg-cube-draft-night-2026-08-18-18-00',
+      },
+      { label: 'Brooklyn Game Knight, Brooklyn, New York', href: 'https://locator.wizards.com/store/15820' },
+      {
+        label: 'Bonus Round Cafe, Chicago, Illinois',
+        href: 'https://locator.wizards.com/search?searchType=magic-events&page=1&eventId=11217057',
+      },
+      { label: 'Rerolled Games, Columbia, Maryland', href: 'https://locator.wizards.com/store/20221' },
+      {
+        label: 'Pat’s Games, Austin, Texas',
+        href: 'https://locator.wizards.com/search?searchType=magic-events&page=1&eventId=12409267',
+      },
+      { label: 'Victory Point Cafe, Berkeley, California', href: 'https://www.victorypointcafe.com/pages/trading-card-games' },
+    ],
+  },
+  {
+    q: 'Do you take a share of our entry fees?',
+    a: `No. Every price on this page is a flat fee. ${CUBE_TRAVEL_LINE} Your entry fees stay with your store.`,
+  },
+  {
+    q: 'You are planning a lounge in Indianapolis. Will you compete with our store?',
+    a: 'We see game stores as partners, not competitors. The lounge we are planning is a membership place to play, Cube included, and it has no opening date yet. We do not plan to sell cards or games there, and its hosts will point people to local stores for both. Your store owns its Cube and its Cube night, and your own staff runs it.',
+    sources: [{ label: 'Why we won’t sell games', href: '/articles/why-game-lounges-dont-sell-games/' }],
+  },
+  {
+    q: 'We tried a Cube night and it faded. Is this for us?',
+    a: 'Yes. A Strategy Session starts with an audit of your space, staff and players, so your plan starts from what stopped the last one.',
+  },
+  {
+    q: 'Can our Cube use proxies?',
+    a: 'It depends on how you run the night. If your store is in the Wizards Play Network, its retailer policies say every card used in an event scheduled in Wizards EventLink must be a genuine Magic card, that player-made playtest cards must not look like real cards, and that a WPN store may not print, sell or trade counterfeits. Wizards of the Coast also said in 2016 that it has no desire to police playtest cards made for personal, non-commercial use, even in a store. No Wizards page says whether a paid store night outside EventLink counts as personal use. Ask WPN support in writing before you use any. The Cube designer can build your list from genuine cards only.',
+    sources: [
+      { label: 'WPN Retailer Policies', href: 'https://wpn.wizards.com/wpn-retailer-policies#ProxyUse' },
+      {
+        label: 'Wizards of the Coast on proxies and playtest cards, 2016',
+        href: 'https://magic.wizards.com/en/news/announcements/proxies-policy-and-communication-2016-01-14',
+      },
+    ],
+  },
+  {
+    q: 'Does a Cube night count toward our Wizards Play Network metrics?',
+    a: 'Wizards of the Coast does not name Cube in its metrics pages. It does say casual in-store Magic play counts toward the Tickets metric when the event is scheduled and reported in Wizards EventLink. Its retailer policies add that every card used in an EventLink event must be genuine. Ask WPN support which format to file a Cube night under.',
+    sources: [
+      { label: 'Wizards Play Network on the Tickets metric', href: 'https://wpn.wizards.com/en/news/new-metrics-tickets' },
+      { label: 'WPN Retailer Policies', href: 'https://wpn.wizards.com/wpn-retailer-policies#ProxyUse' },
+    ],
+  },
+  {
+    q: 'We are not in Indianapolis. Can we still work with you?',
+    a: `Yes. The free course and the calculator work anywhere, and a Strategy Session can run on video. For the longer formats, Indianapolis-area stores come first. Farther out? Send the form, and we will tell you when we could come to you. ${CUBE_TRAVEL_LINE}`,
+  },
+  {
+    q: 'Is this an official Magic program?',
+    a: 'No. Cube as a Service is an independent service from The Ludarium. It is not affiliated with Wizards of the Coast.',
+  },
+];
+
+const pageUrl = new URL(CUBE_SERVICE_URL, SITE.url).href;
+const description =
+  'Cube as a Service helps game stores launch a weekly Magic: The Gathering Cube night: a store-owned Cube, a format that repeats, and staff trained to host.';
+const serviceLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Service',
+  name: 'Cube as a Service',
+  serviceType: 'Magic: The Gathering Cube night program for game stores',
+  description,
+  url: pageUrl,
+  audience: { '@type': 'BusinessAudience', name: 'Local game stores' },
+  provider: { '@type': 'Organization', name: SITE.name, url: SITE.url },
+  offers: CUBE_PRODUCTS.filter((p) => !p.comingSoon).map((p) => ({
+    '@type': 'Offer',
+    name: p.name,
+    price: (p.launchPrice ?? p.price).toFixed(2),
+    priceCurrency: 'USD',
+    url: pageUrl,
+    // A search engine can quote this price on its own, so the cards line travels with it.
+    description: p.price > 0 ? `${p.line} ${CUBE_CARDS_LINE}` : p.line,
+  })),
+};
+const faqLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+};
+---
+
+<BaseLayout
+  title="Cube as a Service: Cube Nights for Game Stores"
+  description={description}
+  image="/og/cube-as-a-service.png"
+  imageAlt="Cube as a Service: a Cube night your game store owns, from The Ludarium"
+>
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(serviceLd)} />
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(faqLd)} />
+  <noscript slot="head">
+    <style is:inline>
+      /* Without scripts every sheet shows, and the dead sliders and tabs step aside. */
+      [data-ct-panel][hidden] {
+        display: grid !important;
+      }
+      .cas-try__fields,
+      [data-ct] > .cds-felt__label,
+      [data-ct] [role='tablist'],
+      .formats__side {
+        display: none !important;
+      }
+      .formats__grid {
+        grid-template-columns: minmax(0, 1fr) !important;
+      }
+      .formats__panels {
+        display: grid;
+        gap: 1.5rem;
+      }
+    </style>
+  </noscript>
+
+  <section class="cas-hero">
+    <div class="container cas-hero__grid">
+      <div class="cas-hero__copy">
+        <h1>
+          <span class="cas-hero__name">Cube as a Service, for game stores<span class="visually-hidden">: </span></span>
+          {CUBE_PROMISE}
+        </h1>
+        <p class="cas-hero__sub">
+          We help your game store launch a weekly Magic: The Gathering Cube night, then train your staff to host it.
+        </p>
+        <div class="cas-hero__actions">
+          <a class="button" href={CUBE_CALCULATOR_URL} data-cn-link>Get the free calculator</a>
+          <a class="button button--ghost" href="#book" data-inquiry-pick={session.name}>Book a Strategy Session</a>
+        </div>
+        <p class="cas-fine">The calculator is free and needs no email.</p>
+      </div>
+
+      <div class="cds-felt cas-try">
+        <p class="cds-felt__label">Try it: seat a sample night</p>
+        <PodTables compact />
+        <div class="cn-fields cas-try__fields">
+          <CalcField name="playersPerPod" label="Pod size" max={CUBE_SAMPLE_MAX.playersPerPod} />
+          <CalcField name="entryFee" label="Entry fee" max={CUBE_SAMPLE_MAX.entryFee} />
+        </div>
+        <div class="cn-sheet cas-try__slip">
+          <p class="cas-try__math" data-cn-out="nightSummary">{nightSummary(CUBE_CALC_DEFAULTS)}</p>
+          <ul class="cn-rows">
+            <li class="cn-row">
+              <span class="cn-row__label">Entry fees a night</span>
+              <span class="cn-row__dots" aria-hidden="true"></span>
+              <span class="cn-row__value" data-cn-out="entryPerNight">{dollars(start.entryPerNight)}</span>
+            </li>
+            <li class="cn-row cn-row--total">
+              <span class="cn-row__label">A month, about</span>
+              <span class="cn-row__dots" aria-hidden="true"></span>
+              <span class="cn-row__value" data-cn-out="entryPerMonthAbout">{aboutDollars(start.entryPerMonth)}</span>
+            </li>
+          </ul>
+          <p class="cn-sheet__note">
+            A sample, not a forecast. Entry fees are sales, not profit: prizes, cards and staff time are not counted.
+            A typical Cube Commonwealth draft is {CUBE_PROOF.weeklyPlayers} players, and {CUBE_PROOF.weeklyMax} is a full
+            one.{' '}
+            <a href={CUBE_CALCULATOR_URL} data-cn-link>Add nights, pods, prizes and snack sales</a>
+          </p>
+        </div>
+        <p class="visually-hidden" role="status" data-cn-status></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section cas-proof" id="proof" aria-labelledby="cas-proof-title">
+    <div class="container">
+      <div class="cas-night">
+        <div class="cas-night__copy">
+          <p class="eyebrow">Where this comes from</p>
+          <h2 id="cas-proof-title">Built on years of weekly Cube drafts.</h2>
+          <p>
+            Cube Commonwealth is The Ludarium's Cube community in Indianapolis: players, not a store.
+            It has {CUBE_PROOF.years} of weekly in-person drafts behind it. Your store's host script and run of show
+            (the night written down block by block) come from the Cube Commonwealth session playbook, new in December
+            2026.
+          </p>
+          <p>
+            Near Indianapolis, Commonwealth players can help fill your first tables.{' '}
+            <a href="/cube-commonwealth/">Meet Cube Commonwealth</a>
+          </p>
+        </div>
+        <dl class="cas-night__stats">
+          <div>
+            <dt>{CUBE_PROOF.years.charAt(0).toUpperCase() + CUBE_PROOF.years.slice(1)}</dt>
+            <dd>of weekly in-person drafts in Indianapolis</dd>
+          </div>
+          <div>
+            <dt>{CUBE_PROOF.weeklyPlayers}</dt>
+            <dd>players at a typical weekly draft, and up to {CUBE_PROOF.weeklyMax}</dd>
+          </div>
+          <div>
+            <dt>{CUBE_PROOF.discordMembers}</dt>
+            <dd>members in the Indianapolis Discord</dd>
+          </div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="section cas-why" id="why" aria-labelledby="cas-why-title">
+    <div class="container">
+      <div class="cds-head">
+        <p class="eyebrow">The business case</p>
+        <h2 id="cas-why-title">Turn a quiet weeknight into paid play.</h2>
+        <p>
+          A Cube is a set of Magic cards your store picks, 360 of them for a pod of eight, that players draft, play
+          and hand back. Build one and you can run a draft every week without opening a booster. You are selling
+          seats, not packs, on a night your tables sit empty.
+        </p>
+      </div>
+
+      <ul class="cas-numbers">
+        {
+          numbers.map((n) => (
+            <li class="card">
+              <p class="cas-numbers__figure">{n.figure}</p>
+              <p class="cas-numbers__text">{n.text}</p>
+              <p class="cas-numbers__source">
+                {n.sources.length > 1 ? 'Sources' : 'Source'}:{' '}
+                {n.sources.map((source, i) => (
+                  <>
+                    {i > 0 && '; '}
+                    <a href={source.href} rel="noopener">{source.label}</a>
+                  </>
+                ))}
+              </p>
+            </li>
+          ))
+        }
+      </ul>
+
+      <h3 class="cas-gaps__title">What can stop a store's Cube night, and which step answers it</h3>
+      <ul class="cas-gaps">
+        {
+          gaps.map((gap) => (
+            <li>
+              <h4>{gap.title}</h4>
+              <p set:html={gap.text} />
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+  </section>
+
+  <section class="section cas-ladder" id="ladder" aria-labelledby="cas-ladder-title">
+    <div class="container">
+      <div class="cds-head">
+        <p class="eyebrow">The service ladder</p>
+        <h2 id="cas-ladder-title">Six steps. Each one does more of the work.</h2>
+        <p>
+          The course explains. The Kit equips. The in-person formats do it with you. Start at step 1 and climb one
+          step at a time, or book the step that fits your store.
+        </p>
+      </div>
+      <PreviewNote>
+        Levi: every price here is a draft from <code>src/lib/cube-as-a-service.ts</code>. Change it there and the
+        ladder, the calculator, the payback numbers and the booking form all follow.
+      </PreviewNote>
+      <ServiceLadder />
+    </div>
+  </section>
+
+  <section class="section cas-formats" id="formats" aria-labelledby="cas-formats-title">
+    <div class="container">
+      <div class="cds-head">
+        <p class="eyebrow">In person</p>
+        <h2 id="cas-formats-title">What your store leaves with.</h2>
+        <p>
+          The Strategy Session tells you what to do. The Multi-Day Program does it with you and hosts your first
+          nights.
+        </p>
+      </div>
+      <PreviewNote>
+        Levi: two lines here need your check. One: the plan says both "3 to 4 visits" and "the first three nights
+        hosted by us". Read together, that is six dates in the store: two working visits, three hosted nights, and the
+        night we watch your host run. The page says "plus hosted nights" so no store is surprised
+        (<code>CUBE_VISITS</code> in the data file). Is six right at this price, and at half price for a pilot? Two: the
+        plan gives every in-person buyer the Kit free. The Kit does not exist yet, so the page promises it "when it is
+        ready" (<code>CUBE_KIT_FREE_LINE</code>).
+      </PreviewNote>
+      <FormatPicker />
+    </div>
+  </section>
+
+  {
+    CUBE_PILOT.open && (
+      <section class="section cas-pilot" id="pilot" aria-labelledby="cas-pilot-title">
+        <div class="container">
+          <div class="cas-pilot__card">
+            <div class="cas-pilot__copy">
+              <p class="eyebrow">{CUBE_PILOT.area} stores</p>
+              <h2 id="cas-pilot-title">
+                {pilotStores} pilot stores. {pilotDeal}
+              </h2>
+              <p class="cas-pilot__honest">
+                We cannot show you a client store's results yet. The pilot is how we earn them.
+              </p>
+              <p class="cas-pilot__lede">
+                The first {pilotStores.toLowerCase()} {CUBE_PILOT.area} stores get the {pilotProduct.name} for{' '}
+                <strong>{usd(pilotPrice)}</strong>. The regular price is {usd(pilotProduct.price)}.
+              </p>
+              <div class="cas-pilot__cols">
+                <div>
+                  <h3>Your store gets</h3>
+                  <ul class="cas-checks">
+                    {pilotFormat.leavesWith.map((item) => <li>{item}</li>)}
+                  </ul>
+                </div>
+                <div>
+                  <h3>In return, we ask for</h3>
+                  <ul class="cas-checks">
+                    {CUBE_PILOT.inReturn.map((item) => <li>{item}</li>)}
+                  </ul>
+                </div>
+              </div>
+              <p class="cas-pilot__payback">
+                <span>Sample payback from entry fees, at the pilot price:</span>{' '}
+                <strong data-cn-payback-price={pilotPrice} data-cn-none="None">{payback(pilotPrice, start.keptPerWeek).label}</strong>
+              </p>
+              <p class="cas-fine">
+                The sample is the night at the top of this page, before staff time and cards. Each pod of eight drafts
+                360 cards, so two pods take two Cubes of 360, or one of 720. {CUBE_CARDS_LINE}{' '}
+                <a href="#formats" data-ct-go="formats:multi-day">See the visit plan</a>
+              </p>
+              <a class="button" href="#book" data-inquiry-pick={CUBE_PILOT_CHOICE}>Ask about the pilot</a>
+            </div>
+            <div class="cas-pilot__tiles" aria-hidden="true">
+              {Array.from({ length: CUBE_PILOT.stores }, (_, i) => (
+                <svg viewBox={TILE_VIEWBOX} focusable="false">
+                  <path d={TILE_PATH} />
+                  <text x="32" y="38" text-anchor="middle">
+                    {i + 1}
+                  </text>
+                </svg>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+    )
+  }
+
+  <section class="section cas-kit" id="kit" aria-labelledby="cas-kit-title">
+    <div class="container cas-kit__grid">
+      <div class="cas-kit__copy">
+        <div class="cds-head">
+          <p class="eyebrow">
+            Do it yourself{' '}
+            {kit.comingSoon && <span class="cas-flag">Coming soon</span>}
+          </p>
+          <h2 id="cas-kit-title">The DIY Kit: {CUBE_KIT_NAME}.</h2>
+          <p>
+            The same six modules as a four-week build your team runs on its own. We will write it from what the pilot
+            stores teach us, so it is not on sale yet.
+          </p>
+        </div>
+
+        <ol class="cas-weeks">
+          {
+            CUBE_KIT_WEEKS.map((week) => (
+              <li>
+                <span class="cas-weeks__num">Week {week.week}</span>
+                <span class="cas-weeks__does">{week.does}</span>
+                <span class="cas-weeks__with">{week.materials}</span>
+              </li>
+            ))
+          }
+        </ol>
+
+        <ul class="cas-kit__included">
+          {CUBE_KIT_INCLUDED.map((item) => <li>{item}</li>)}
+          <li>The Kit price comes off any in-person format you book within {CUBE_KIT_CREDIT_DAYS} days</li>
+        </ul>
+        <p class="cas-fine">{CUBE_KIT_FREE_LINE}</p>
+        <p class="cas-fine">
+          Planned price: {usd(kit.price)}{kit.launchPrice && `, or ${usd(kit.launchPrice)} at launch`}. {CUBE_CARDS_LINE} Live
+          support is not included: if your team gets stuck, book a {session.name}.
+        </p>
+      </div>
+
+      <div class="cas-kit__form">
+        <h3>Join the Kit waitlist</h3>
+        <p>We will email you once, when the Kit is ready.</p>
+        <StoreSignupForm
+          form="kitWaitlist"
+          buttonLabel="Join the Kit waitlist"
+          previewNext={`${CUBE_SERVICE_URL}kit-waitlist/thanks/`}
+          ask="a note when the DIY Kit is ready"
+        />
+      </div>
+    </div>
+  </section>
+
+  <section class="section cas-faq" id="questions" aria-labelledby="cas-faq-title">
+    <div class="container cas-faq__grid">
+      <div class="cds-head">
+        <h2 id="cas-faq-title">Questions</h2>
+        <p>
+          New to the idea? <a href={CUBE_COURSE_URL}>{CUBE_COURSE.title}</a> is a free course of six short lessons.
+        </p>
+        <PreviewNote>
+          Levi: stores will hold us to two answers here, so please check them. The one about the lounge comes from your
+          live articles: stores are partners, you do not plan to sell cards or games there, its hosts point people to
+          local stores, and it has no opening date. The one about entry fees says flat fees only, because the plan lists
+          flat prices and nothing else.
+        </PreviewNote>
+      </div>
+      <div class="cas-faq__list">
+        {
+          faqs.map((f) => (
+            <details class="cas-faq__item">
+              <summary>{f.q}</summary>
+              <p>{f.a}</p>
+              {f.sources && (
+                <p class="cas-faq__sources">
+                  {f.sources.length === 1 ? 'Source: ' : 'Sources: '}
+                  {f.sources.map((s, i) => (
+                    <>
+                      {i > 0 && '; '}
+                      <a href={s.href} rel="noopener">{s.label}</a>
+                    </>
+                  ))}
+                </p>
+              )}
+            </details>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  <section class="section cas-book" id="book" aria-labelledby="cas-book-title">
+    <div class="container cas-book__grid">
+      <div class="cas-book__copy">
+        <div class="cds-head">
+          <p class="eyebrow">Book a Strategy Session</p>
+          <h2 id="cas-book-title">Tell us about your store.</h2>
+          <p>Two short steps. We reply by email.</p>
+        </div>
+        <p class="cas-book__picked" data-inquiry-picked hidden>
+          You are asking about: <strong data-inquiry-picked-name></strong>. You can change it in step two.
+        </p>
+        <ol class="cas-next">
+          {bookSteps.map((step) => <li>{step}</li>)}
+        </ol>
+        <p class="cas-fine">
+          The {session.name} is {usd(session.price)}, {session.length.toLowerCase()}, for {session.group.toLowerCase()}. You do not need
+          one before a longer format. {CUBE_CARDS_LINE} Not sure which format fits? Choose "Not sure yet".
+        </p>
+        <PreviewNote>
+          Levi: this is the same form and function as the corporate pages, with store questions
+          (<code>service="cube-stores"</code>). It emails you and lands on <code>/cube-as-a-service/thanks/</code>. A
+          form sent from a preview can reach your inbox for real. On your own computer (localhost), Send ends on a 404
+          page, because the function runs only on Cloudflare. One gap: nothing here says when a store pays. Tell me your
+          terms and I will add a line.
+        </PreviewNote>
+      </div>
+      {/* A request that could not be sent comes back to #bookform, so the message at the top of the form is on screen. */}
+      <div class="cas-book__form" id="bookform">
+        <InquiryForm service="cube-stores" />
+      </div>
+    </div>
+  </section>
+
+  <section class="cas-foot" aria-label="Notices">
+    <div class="container cas-narrow">
+      <p class="cas-fine">
+        <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a>
+      </p>
+      <CourseNotice text={cubeNotice('service')} />
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  /* ── Hero ── */
+  .cas-hero {
+    padding-block: clamp(1.5rem, 1rem + 2vw, 3rem) var(--space-6);
+  }
+
+  .cas-hero__grid {
+    display: grid;
+    gap: var(--space-6);
+    align-items: center;
+  }
+
+  .cas-hero h1 {
+    margin-bottom: var(--space-4);
+    font-size: clamp(1.75rem, 1.2rem + 2.6vw, 3.25rem);
+  }
+
+  .cas-hero__name {
+    display: block;
+    margin-bottom: var(--space-3);
+    font-family: var(--font-body);
+    font-size: var(--text-xs);
+    font-weight: 700;
+    line-height: var(--leading-body);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--color-accent);
+  }
+
+  .cas-hero__sub {
+    max-width: 36rem;
+    font-size: var(--text-lg);
+    color: var(--color-text-muted);
+  }
+
+  .cas-hero__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+    margin-block: var(--space-5) var(--space-3);
+  }
+
+  .cas-fine {
+    font-size: var(--text-sm);
+    color: var(--color-text-muted);
+  }
+
+  @media (min-width: 60rem) {
+    .cas-hero__grid {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 0.95fr);
+      gap: var(--space-7);
+    }
+  }
+
+  /* The sample night on the felt. */
+  .cas-try {
+    display: grid;
+    gap: var(--space-4);
+    min-width: 0;
+  }
+
+  .cas-try .cds-felt__label {
+    margin: 0;
+  }
+
+  .cas-try__fields {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
+    column-gap: var(--space-5);
+  }
+
+  .cas-try__slip {
+    padding: var(--space-4);
+  }
+
+  /* The night in words, above the totals it leads to. */
+  .cas-try__math {
+    margin: 0 0 var(--space-2);
+    font-size: var(--text-sm);
+    font-weight: 650;
+  }
+
+  /* ── Anchors land below the sticky header ── */
+  #why,
+  #ladder,
+  #formats,
+  #kit,
+  #proof,
+  #pilot,
+  #book,
+  #questions {
+    scroll-margin-top: 4.5rem;
+  }
+
+  #bookform {
+    min-width: 0;
+    scroll-margin-top: 5.5rem;
+  }
+
+  /* ── The proof: the one dark card on the page ── */
+  .cas-proof {
+    padding-block: 0 var(--space-4);
+  }
+
+  .cas-night {
+    display: grid;
+    gap: var(--space-6);
+    align-items: center;
+    padding: clamp(1.5rem, 4vw, 3rem);
+    border-radius: var(--radius-card);
+    background:
+      radial-gradient(70% 90% at 88% 8%, rgb(224 162 59 / 0.16), transparent 70%),
+      var(--brand-walnut);
+    box-shadow: inset 0 0 0 1px rgb(246 239 227 / 0.08);
+    color: var(--brand-parchment);
+  }
+
+  .cas-night .eyebrow {
+    color: var(--brand-lamplight);
+  }
+
+  .cas-night h2 {
+    margin: 0 0 var(--space-4);
+    font-size: var(--text-3xl);
+    color: var(--brand-parchment);
+  }
+
+  .cas-night p {
+    max-width: 36rem;
+  }
+
+  .cas-night p:last-child {
+    margin-bottom: 0;
+  }
+
+  .cas-night a {
+    color: inherit;
+    font-weight: 650;
+  }
+
+  .cas-night :focus-visible {
+    outline: 3px solid var(--brand-parchment);
+    outline-offset: 3px;
+  }
+
+  .cas-night__stats {
+    display: grid;
+    gap: var(--space-5);
+    margin: 0;
+  }
+
+  .cas-night__stats div {
+    padding-left: var(--space-4);
+    border-left: 3px solid var(--brand-lamplight);
+  }
+
+  .cas-night__stats dt {
+    font-family: var(--font-display);
+    font-size: var(--text-3xl);
+    font-weight: 600;
+    line-height: 1.1;
+  }
+
+  .cas-night__stats dd {
+    margin: var(--space-1) 0 0;
+    color: rgb(246 239 227 / 0.85);
+    text-wrap: balance;
+  }
+
+  @media (min-width: 56rem) {
+    .cas-night {
+      grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr);
+      gap: var(--space-8);
+    }
+  }
+
+  /* ── The business case ── */
+  .cas-numbers {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+    gap: var(--space-5);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .cas-numbers li {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+  }
+
+  .cas-numbers p {
+    margin: 0;
+  }
+
+  .cas-numbers__figure {
+    font-family: var(--font-display);
+    font-size: var(--text-3xl);
+    font-weight: 600;
+    line-height: 1.1;
+    color: var(--color-text);
+  }
+
+  .cas-numbers .cas-numbers__text {
+    color: var(--color-text-muted);
+  }
+
+  .cas-numbers .cas-numbers__source {
+    margin-top: auto;
+    padding-top: var(--space-2);
+    font-size: var(--text-sm);
+    color: var(--color-text-muted);
+  }
+
+  .cas-gaps__title {
+    margin: var(--space-8) 0 var(--space-5);
+    font-size: var(--text-2xl);
+  }
+
+  .cas-gaps {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+    gap: var(--space-5);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .cas-gaps li {
+    padding: var(--space-5);
+    border-top: 3px solid var(--color-primary);
+    border-radius: 0 0 var(--radius-card) var(--radius-card);
+    background: var(--color-surface);
+  }
+
+  .cas-gaps h4 {
+    margin: 0 0 var(--space-2);
+    font-size: var(--text-lg);
+  }
+
+  .cas-gaps p {
+    margin: 0;
+    color: var(--color-text-muted);
+  }
+
+  .cas-ladder,
+  .cas-formats,
+  .cas-pilot {
+    padding-top: 0;
+  }
+
+  /* ── The pilot offer ── */
+  .cas-pilot__card {
+    display: grid;
+    gap: var(--space-5);
+    padding: clamp(1.5rem, 4.5vw, 3rem);
+    border-radius: var(--radius-card);
+    background: var(--color-accent-soft);
+  }
+
+  .cas-pilot h2 {
+    margin: 0 0 var(--space-3);
+    font-size: var(--text-3xl);
+  }
+
+  .cas-pilot__honest {
+    max-width: 38rem;
+    margin: 0 0 var(--space-3);
+    font-family: var(--font-display);
+    font-size: var(--text-xl);
+    line-height: var(--leading-snug);
+  }
+
+  .cas-pilot__lede {
+    max-width: 38rem;
+    font-size: var(--text-lg);
+  }
+
+  .cas-pilot__cols {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+    gap: var(--space-5);
+    margin-block: var(--space-5);
+  }
+
+  .cas-pilot__cols h3 {
+    margin: 0 0 var(--space-3);
+    font-family: var(--font-body);
+    font-size: var(--text-xs);
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  .cas-checks {
+    display: grid;
+    gap: var(--space-2);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .cas-checks li {
+    position: relative;
+    padding-left: 1.6rem;
+  }
+
+  .cas-checks li::before {
+    content: '';
+    position: absolute;
+    left: 0.3rem;
+    top: 0.3em;
+    width: 0.4rem;
+    height: 0.75rem;
+    border-right: 3px solid var(--color-primary);
+    border-bottom: 3px solid var(--color-primary);
+    rotate: 45deg;
+  }
+
+  .cas-pilot__payback {
+    margin: 0 0 var(--space-2);
+  }
+
+  .cas-pilot__payback strong {
+    font-family: var(--font-display);
+    font-size: var(--text-lg);
+    font-weight: 600;
+  }
+
+  .cas-pilot__copy .cas-fine {
+    max-width: 40rem;
+    margin: 0 0 var(--space-5);
+  }
+
+  .cas-pilot__tiles {
+    display: flex;
+    gap: var(--space-3);
+    align-items: center;
+    justify-content: center;
+  }
+
+  .cas-pilot__tiles svg {
+    width: clamp(4rem, 9vw, 6rem);
+    height: auto;
+    overflow: visible;
+  }
+
+  .cas-pilot__tiles path {
+    fill: none;
+    stroke: var(--color-primary);
+    stroke-width: 1.5;
+    stroke-dasharray: 4 3;
+  }
+
+  .cas-pilot__tiles text {
+    font-family: var(--font-display);
+    font-size: 18px;
+    font-weight: 600;
+    fill: var(--color-primary);
+  }
+
+  @media (min-width: 56rem) {
+    .cas-pilot__card {
+      grid-template-columns: minmax(0, 1fr) auto;
+      align-items: center;
+      gap: var(--space-7);
+    }
+
+    .cas-pilot__tiles {
+      flex-direction: column;
+    }
+  }
+
+  /* ── The DIY Kit ── */
+  .cas-kit {
+    background: var(--color-surface-alt);
+  }
+
+  .cas-kit__grid {
+    display: grid;
+    gap: var(--space-6);
+    align-items: start;
+  }
+
+  .cas-flag {
+    display: inline-block;
+    margin-left: 0.6em;
+    padding: 0.1em 0.7em;
+    border-radius: var(--radius-pill);
+    background: var(--color-cta);
+    color: var(--color-on-cta);
+    letter-spacing: 0.04em;
+  }
+
+  .cas-weeks {
+    display: grid;
+    gap: var(--space-3);
+    margin: 0 0 var(--space-5);
+    padding: 0;
+    list-style: none;
+  }
+
+  .cas-weeks li {
+    display: grid;
+    grid-template-columns: 4.75rem minmax(0, 1fr);
+    gap: 0 var(--space-4);
+    padding: var(--space-4);
+    border-radius: var(--radius-lg);
+    background: var(--color-surface);
+  }
+
+  .cas-weeks__num {
+    grid-row: span 2;
+    font-family: var(--font-display);
+    font-size: var(--text-lg);
+    font-weight: 600;
+    color: var(--color-primary);
+  }
+
+  .cas-weeks__does {
+    font-weight: 650;
+  }
+
+  .cas-weeks__with {
+    font-size: var(--text-sm);
+    color: var(--color-text-muted);
+  }
+
+  .cas-kit__included {
+    display: grid;
+    gap: var(--space-2);
+    margin: 0 0 var(--space-4);
+    padding-left: 1.2rem;
+  }
+
+  .cas-kit__form h3 {
+    margin: 0 0 var(--space-2);
+    font-size: var(--text-2xl);
+  }
+
+  .cas-kit__form > p {
+    margin: 0 0 var(--space-4);
+    color: var(--color-text-muted);
+  }
+
+  @media (min-width: 60rem) {
+    .cas-kit__grid {
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+      gap: var(--space-8);
+    }
+
+    .cas-kit__form {
+      position: sticky;
+      top: 5.5rem;
+    }
+  }
+
+  /* ── Questions ── */
+  .cas-faq__grid {
+    display: grid;
+    gap: var(--space-4) var(--space-8);
+    align-items: start;
+  }
+
+  .cas-faq__list {
+    border-top: 1px solid var(--color-border);
+  }
+
+  .cas-faq__item {
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .cas-faq__item summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-4);
+    padding-block: var(--space-4);
+    font-size: var(--text-lg);
+    font-weight: 650;
+    line-height: var(--leading-snug);
+    list-style: none;
+    cursor: pointer;
+  }
+
+  .cas-faq__item summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .cas-faq__item summary::after {
+    content: '';
+    flex: none;
+    width: 0.65rem;
+    height: 0.65rem;
+    margin-right: 0.3rem;
+    border-right: 2px solid var(--color-primary);
+    border-bottom: 2px solid var(--color-primary);
+    rotate: 45deg;
+    translate: 0 -0.15rem;
+    transition:
+      rotate 200ms ease,
+      translate 200ms ease;
+  }
+
+  .cas-faq__item[open] summary::after {
+    rotate: -135deg;
+    translate: 0 0.15rem;
+  }
+
+  .cas-faq__item p {
+    max-width: 40rem;
+    margin: 0 0 var(--space-4);
+    color: var(--color-text-muted);
+  }
+
+  .cas-faq__item .cas-faq__sources {
+    margin-top: calc(-1 * var(--space-2));
+    font-size: var(--text-sm);
+  }
+
+  @media (min-width: 56rem) {
+    .cas-faq__grid {
+      grid-template-columns: minmax(0, 0.62fr) minmax(0, 1.38fr);
+    }
+  }
+
+  /* ── Book a Strategy Session: the close ── */
+  .cas-book {
+    background: var(--color-surface-alt);
+  }
+
+  .cas-book__grid {
+    display: grid;
+    gap: var(--space-6);
+    align-items: start;
+  }
+
+  /* Says which format a button further up the page picked. */
+  .cas-book__picked {
+    max-width: 30rem;
+    margin: 0 0 var(--space-5);
+    padding: var(--space-3) var(--space-4);
+    border-left: 3px solid var(--color-cta);
+    border-radius: 0 var(--radius-md) var(--radius-md) 0;
+    background: var(--color-surface);
+  }
+
+  .cas-next {
+    display: grid;
+    gap: var(--space-4);
+    max-width: 30rem;
+    margin: 0 0 var(--space-5);
+    padding: 0;
+    list-style: none;
+    counter-reset: cas-next;
+  }
+
+  .cas-next li {
+    position: relative;
+    min-height: 2rem;
+    padding-left: 3rem;
+    counter-increment: cas-next;
+  }
+
+  .cas-next li::before {
+    content: counter(cas-next);
+    position: absolute;
+    left: 0;
+    top: -0.1rem;
+    display: grid;
+    place-items: center;
+    width: 2rem;
+    height: 2rem;
+    border-radius: 50%;
+    background: var(--color-primary);
+    color: var(--color-on-primary);
+    font-family: var(--font-display);
+    font-weight: 600;
+    line-height: 1;
+  }
+
+  @media (min-width: 60rem) {
+    .cas-book__grid {
+      grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+      gap: var(--space-8);
+    }
+  }
+
+  /* ── Notices under the form ── */
+  .cas-foot {
+    padding-block: var(--space-6) var(--space-7);
+  }
+
+  .cas-narrow {
+    max-width: calc(48rem + 2 * var(--gutter));
+  }
+
+  @media (max-width: 30rem) {
+    .cas-hero__actions .button {
+      flex: 1 1 100%;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .cas-faq__item summary::after {
+      transition: none;
+    }
+  }
+</style>
+
+<script>
+  import '@/scripts/cube-night';
+  import '@/scripts/cube-tabs';
+</script>

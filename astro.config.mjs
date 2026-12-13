@@ -21,7 +21,10 @@ const NOT_IN_SITEMAP = ['/search/', '/cube-design-studio/welcome/', '/cube-desig
   '/academy/guild/toolkit/feedback-card/', '/academy/guild/toolkit/self-assessment/',
   '/cube-commonwealth/where-we-play/thanks/', '/cube-commonwealth/where-we-play/edit/', '/cube-commonwealth/where-we-play/admin/',
   // The other admin pages (events calendar, Cube queue) and the owner's change or remove form for a Cube.
-  '/cube-commonwealth/where-we-play/admin/calendar/', '/cube-commonwealth/where-we-play/admin/cubes/', '/cube-commonwealth/cubes/request/'];
+  '/cube-commonwealth/where-we-play/admin/calendar/', '/cube-commonwealth/where-we-play/admin/cubes/', '/cube-commonwealth/cubes/request/',
+  // Cube as a Service: the booking thanks page, the printable calculator sheet, and the two signups' thanks and confirmed pages.
+  '/cube-as-a-service/thanks/', '/cube-as-a-service/calculator/sheet/', '/cube-as-a-service/calculator/thanks/', '/cube-as-a-service/calculator/confirmed/',
+  '/cube-as-a-service/kit-waitlist/thanks/', '/cube-as-a-service/kit-waitlist/confirmed/'];
 
 // The Guild register stays out of search until it lists someone (see src/pages/academy/guild/register.astro).
 if (JSON.parse(fs.readFileSync('src/data/guild-register.json', 'utf8')).length === 0) NOT_IN_SITEMAP.push('/academy/guild/register/');
@@ -54,6 +57,14 @@ for (const course of fs.readdirSync('src/content/course-lessons')) {
   for (const f of fs.readdirSync(dir)) {
     const d = dateOf(`${dir}/${f}`);
     if (d) LASTMOD.set(`/academy/${course}/${f.replace(/\.mdx?$/, '')}/`, d);
+  }
+}
+
+// The free course for game stores (Cube Night for Game Stores) dates its lessons the same way.
+if (fs.existsSync('src/content/store-course')) {
+  for (const f of fs.readdirSync('src/content/store-course')) {
+    const d = dateOf(`src/content/store-course/${f}`);
+    if (d) LASTMOD.set(`/cube-as-a-service/course/${f.replace(/\.mdx?$/, '')}/`, d);
   }
 }
 

@@ -1,0 +1,33 @@
+---
+// Where Kit sends DIY Kit waitlist signups after they confirm (the form's "after
+// confirming" redirect).
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PageIntro from '@/components/PageIntro.astro';
+import { CUBE_CALCULATOR_URL, CUBE_COURSE_URL, CUBE_KIT_NAME } from '@/lib/cube-as-a-service';
+---
+
+<BaseLayout
+  title="You are on the Kit waitlist"
+  description="Your email is confirmed. Your store is on the waitlist for Cube Night in a Box, and The Ludarium will write when the Kit is ready."
+  noindex
+>
+  <PageIntro
+    eyebrow="Confirmed"
+    title="Your store is on the waitlist."
+    lede={`We will email you when ${CUBE_KIT_NAME} is ready. Until then, the free course and the calculator are open to you.`}
+  >
+    <div class="confirmed-actions">
+      <a class="button" href={CUBE_COURSE_URL}>Start the free course</a>
+      <a class="button button--ghost" href={CUBE_CALCULATOR_URL}>Run your numbers</a>
+    </div>
+  </PageIntro>
+</BaseLayout>
+
+<style>
+  .confirmed-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+    margin-top: var(--space-6);
+  }
+</style>

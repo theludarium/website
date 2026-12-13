@@ -1,0 +1,486 @@
+---
+// Cube Night for Game Stores: the free six-lesson course for game stores, and step one on
+// the Cube as a Service ladder. Laid out like the Academy's course pages (Read the Table),
+// but it lives under the service it leads to, outside the Academy catalog.
+//
+// Lessons: src/content/store-course/. Course copy, modules and the two closing calls to
+// action: src/lib/cube-as-a-service.ts.
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import CourseNotice from '@/components/CourseNotice.astro';
+import LessonActions from '@/components/cube-stores/LessonActions.astro';
+import PodTables from '@/components/cube-stores/PodTables.astro';
+import StoreSignupForm from '@/components/cube-stores/StoreSignupForm.astro';
+import {
+  CUBE_CALC_DEFAULTS,
+  CUBE_CALCULATOR_URL,
+  CUBE_COURSE,
+  CUBE_MODULES,
+  CUBE_PROOF,
+  CUBE_SERVICE_URL,
+  cubeNotice,
+} from '@/lib/cube-as-a-service';
+import { cubeNightNumbers, dollars } from '@/lib/cube-night-calculator';
+import { SITE } from '@/lib/site';
+import { getStoreLessons, storeLessonHasPage, storeLessonMinutes, storeLessonUrl } from '@/lib/store-course';
+import '@/styles/cube-design-studio.css';
+import '@/styles/cube-stores.css';
+
+const lessons = await getStoreLessons();
+const byModule = CUBE_MODULES.map((mod) => ({ mod, lesson: lessons.find((l) => l.id === mod.lesson) }));
+const first = byModule[0]?.lesson;
+const firstHref = first && storeLessonHasPage(first) ? storeLessonUrl(first) : undefined;
+const published = lessons.filter((l) => !l.data.draft);
+const start = cubeNightNumbers(CUBE_CALC_DEFAULTS);
+const canonical = new URL(Astro.url.pathname, Astro.site).href;
+
+const faqs = [
+  {
+    q: 'Is the course really free?',
+    a: 'Yes. All six lessons are on this site, and you can read them without giving an email address. If you sign up, we email you the one-page calculator and walk you through the lessons.',
+  },
+  {
+    q: 'Do we need a Cube before we start?',
+    a: 'No. The course starts with the business case, then helps you choose what kind of Cube fits your players. Nobody on your staff needs to have built one.',
+  },
+  {
+    q: 'Will this course build our Cube for us?',
+    a: 'No. The lessons teach the why and the what of a store Cube night. The step-by-step how is in the DIY Kit, which is coming soon, and in the in-person formats. In the Multi-Day Program, we build the Cube with you. Cards are not included in any of them.',
+  },
+  {
+    q: 'Who is behind it?',
+    a: `The Ludarium. Its own Cube community, Cube Commonwealth, has ${CUBE_PROOF.years} of weekly in-person drafts in Indianapolis behind it: ${CUBE_PROOF.weeklyPlayers} players at a typical draft, up to ${CUBE_PROOF.weeklyMax}, and ${CUBE_PROOF.discordMembers.toLowerCase()} members in its Indianapolis Discord.`,
+  },
+  {
+    q: 'Does signing up add us to your newsletters?',
+    a: 'No. A course signup gets the calculator, the lessons and a note about the Kit and the Strategy Session. It never joins a Ludarium newsletter.',
+  },
+  {
+    q: 'Is this an official Wizards of the Coast program?',
+    a: 'No. The Ludarium is independent and is not affiliated with Wizards of the Coast. Your store’s Cube is its own: a set of Magic cards you choose.',
+  },
+];
+
+const structuredData = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Course',
+    name: CUBE_COURSE.title,
+    description: CUBE_COURSE.description,
+    url: canonical,
+    inLanguage: 'en-US',
+    isAccessibleForFree: true,
+    about: 'Running a Magic: The Gathering Cube night at a game store',
+    audience: { '@type': 'Audience', audienceType: 'Game store owners and event managers' },
+    numberOfLessons: published.length,
+    provider: { '@id': `${SITE.url}/#organization` },
+    offers: { '@type': 'Offer', category: 'Free', price: 0, priceCurrency: 'USD' },
+    hasCourseInstance: {
+      '@type': 'CourseInstance',
+      courseMode: 'Online',
+      courseWorkload: `PT${Math.max(1, published.reduce((sum, l) => sum + storeLessonMinutes(l), 0))}M`,
+    },
+    hasPart: published.map((l) => ({
+      '@type': 'LearningResource',
+      name: l.data.title,
+      url: new URL(storeLessonUrl(l), SITE.url).href,
+      position: l.data.order,
+    })),
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Cube as a Service', item: new URL(CUBE_SERVICE_URL, SITE.url).href },
+      { '@type': 'ListItem', position: 2, name: CUBE_COURSE.title, item: canonical },
+    ],
+  },
+];
+---
+
+<BaseLayout
+  title={`${CUBE_COURSE.title}: A Free Course`}
+  description={CUBE_COURSE.description}
+  image="/og/cube-as-a-service/course.png"
+  imageAlt={`${CUBE_COURSE.title}, a free course from The Ludarium`}
+>
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(structuredData)} />
+
+  <section class="course-hero">
+    <div class="container course-hero__grid">
+      <div>
+        <p class="eyebrow"><a href={CUBE_SERVICE_URL}>Cube as a Service</a> &middot; Free course for game stores</p>
+        <h1>{CUBE_COURSE.title}</h1>
+        <p class="course-hero__sub">{CUBE_COURSE.promise}</p>
+        <div class="course-hero__actions">
+          {
+            firstHref && (
+              <a class="button" href={firstHref}>
+                Start lesson one
+              </a>
+            )
+          }
+          <a class="button button--ghost" href="#by-email">Get the lessons by email</a>
+        </div>
+        <p class="course-hero__fine">Free. Read every lesson here, no email needed.</p>
+      </div>
+
+      <a class="course-calc" href={CUBE_CALCULATOR_URL}>
+        <span class="cds-felt course-calc__felt">
+          <PodTables />
+        </span>
+        <span class="course-calc__label">
+          <strong>Free Cube Night Profit Calculator</strong>
+          <span>
+            A sample night: two pods of {CUBE_CALC_DEFAULTS.playersPerPod} at ${CUBE_CALC_DEFAULTS.entryFee} is{' '}
+            {dollars(start.entryPerNight)} in entry fees. Set your own numbers.
+          </span>
+        </span>
+      </a>
+    </div>
+  </section>
+
+  <section class="section course-lessons" aria-labelledby="course-lessons-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="course-lessons-title">Six lessons, one for each module</h2>
+        {firstHref && <a class="text-link" href={firstHref}>Start with lesson one</a>}
+      </div>
+      <ol class="course-lessons__list">
+        {
+          byModule.map(({ mod, lesson }) => {
+            const linked = lesson && storeLessonHasPage(lesson);
+            return (
+              <li>
+                <span class="course-lessons__num">{mod.number}</span>
+                <span class="course-lessons__text">
+                  <span class="course-lessons__title">
+                    {lesson ? linked ? <a href={storeLessonUrl(lesson)}>{lesson.data.title}</a> : <span>{lesson.data.title}</span> : <span>{mod.name}</span>}
+                    {lesson?.data.draft && linked && <span class="draft-badge">Draft</span>}
+                  </span>
+                  <span class="course-lessons__line">
+                    {lesson && <>Module {mod.number}: {mod.name}.{' '}</>}
+                    {mod.line}
+                    {lesson && linked && <> {storeLessonMinutes(lesson)} min read.</>}
+                  </span>
+                </span>
+              </li>
+            );
+          })
+        }
+      </ol>
+    </div>
+  </section>
+
+  <section class="section course-for" aria-labelledby="course-for-title">
+    <div class="container course-for__grid">
+      <div>
+        <h2 id="course-for-title">Who it is for</h2>
+        <ul class="course-for__list">
+          {CUBE_COURSE.audience.map((line) => <li>{line}</li>)}
+        </ul>
+        <h2 class="course-for__second">What you will be able to do</h2>
+        <ul class="course-for__list">
+          {CUBE_COURSE.outcomes.map((line) => <li>{line}</li>)}
+        </ul>
+      </div>
+      <dl class="course-facts">
+        {
+          CUBE_COURSE.facts.map((fact) => (
+            <div>
+              <dt>{fact.term}</dt>
+              <dd>{fact.detail}</dd>
+            </div>
+          ))
+        }
+      </dl>
+    </div>
+  </section>
+
+  <section class="section course-email" id="by-email" aria-labelledby="course-email-title">
+    <div class="container course-email__grid">
+      <div>
+        <p class="eyebrow">Optional</p>
+        <h2 id="course-email-title">
+          Get the lessons and the <span class="course-email__keep">one-page</span> calculator by email.
+        </h2>
+        <p>We send the printable calculator first, then walk you through the six lessons over a few emails.</p>
+      </div>
+      <StoreSignupForm
+        form="calculator"
+        id="course-signup"
+        buttonLabel="Email me the course"
+        previewNext={`${CUBE_CALCULATOR_URL}thanks/`}
+        ask="the Cube Night for Game Stores course and the one-page calculator"
+      />
+    </div>
+  </section>
+
+  <section class="section course-actions">
+    <div class="container">
+      <LessonActions id="course-actions" title="When you are ready for the how" />
+    </div>
+  </section>
+
+  <section class="section course-faq" aria-labelledby="course-faq-title">
+    <div class="container">
+      <h2 id="course-faq-title">Questions</h2>
+      <div class="course-faq__list">
+        {
+          faqs.map((f) => (
+            <details>
+              <summary>{f.q}</summary>
+              <p>{f.a}</p>
+            </details>
+          ))
+        }
+      </div>
+      <CourseNotice text={cubeNotice('course')} />
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .course-hero {
+    padding-block: var(--space-8) var(--space-6);
+  }
+
+  .course-hero__grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+    align-items: center;
+    gap: var(--space-7);
+  }
+
+  .course-hero .eyebrow a {
+    color: inherit;
+  }
+
+  .course-hero h1 {
+    margin-bottom: var(--space-4);
+    font-size: var(--text-4xl);
+  }
+
+  .course-hero__sub {
+    max-width: 34rem;
+    margin-bottom: var(--space-5);
+    font-size: var(--text-lg);
+    color: var(--color-text-muted);
+  }
+
+  .course-hero__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+  }
+
+  .course-hero__fine {
+    margin: var(--space-3) 0 0;
+    font-size: var(--text-sm);
+    color: var(--color-text-muted);
+  }
+
+  /* The calculator card: the same felt and pods as the calculator, standing still. */
+  .course-calc {
+    display: grid;
+    gap: var(--space-3);
+    padding: var(--space-3);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-card);
+    background: var(--color-surface);
+    color: var(--color-text);
+    text-decoration: none;
+    box-shadow: var(--shadow-sm);
+  }
+
+  .course-calc__felt {
+    display: block;
+    padding: var(--space-4);
+    border-radius: var(--radius-lg);
+  }
+
+  .course-calc__felt :global(.cn-scene__grid) {
+    min-height: 0;
+  }
+
+  .course-calc__label {
+    display: grid;
+    gap: var(--space-1);
+    padding: 0 var(--space-2) var(--space-2);
+  }
+
+  .course-calc__label span {
+    font-size: var(--text-sm);
+    color: var(--color-text-muted);
+  }
+
+  .course-calc:hover strong {
+    text-decoration: underline;
+  }
+
+  .course-lessons__list {
+    display: grid;
+    gap: var(--space-3);
+    max-width: 48rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .course-lessons__list li {
+    display: grid;
+    grid-template-columns: 2.25rem minmax(0, 1fr);
+    align-items: baseline;
+    gap: var(--space-3);
+    padding-bottom: var(--space-3);
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .course-lessons__num {
+    font-family: var(--font-display);
+    font-size: var(--text-xl);
+    font-weight: 700;
+    color: var(--color-primary);
+  }
+
+  .course-lessons__text {
+    display: grid;
+    gap: var(--space-1);
+  }
+
+  .course-lessons__title {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: var(--space-2) var(--space-3);
+    font-size: var(--text-lg);
+    font-weight: 600;
+  }
+
+  .course-lessons__line {
+    font-size: var(--text-sm);
+    color: var(--color-text-muted);
+  }
+
+  .course-for__grid,
+  .course-email__grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+    gap: var(--space-7);
+    align-items: start;
+  }
+
+  .course-for h2,
+  .course-email h2 {
+    margin-top: 0;
+  }
+
+  .course-for .course-for__second {
+    margin-top: var(--space-6);
+  }
+
+  .course-for__list {
+    display: grid;
+    gap: var(--space-3);
+    padding-left: 1.2em;
+    font-size: var(--text-lg);
+  }
+
+  .course-facts {
+    display: grid;
+    gap: var(--space-3);
+    margin: 0;
+    padding: var(--space-5) var(--space-6);
+    border-radius: var(--radius-card);
+    background: var(--color-accent-soft);
+  }
+
+  .course-facts div {
+    display: grid;
+    gap: 2px;
+  }
+
+  .course-facts dt {
+    font-size: var(--text-xs);
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+
+  .course-facts dd {
+    margin: 0;
+  }
+
+  .course-email {
+    background: var(--color-surface-alt);
+  }
+
+  .course-email__grid {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+
+  .course-email p {
+    max-width: 34rem;
+    color: var(--color-text-muted);
+  }
+
+  /* "one-page" never breaks at its hyphen. */
+  .course-email__keep {
+    white-space: nowrap;
+  }
+
+  .course-email .eyebrow {
+    color: var(--color-accent);
+  }
+
+  .course-actions :global(.actions) {
+    margin-top: 0;
+  }
+
+  .course-faq {
+    padding-top: 0;
+  }
+
+  .course-faq__list {
+    display: grid;
+    gap: var(--space-3);
+    max-width: 48rem;
+  }
+
+  .course-faq details {
+    padding: var(--space-4) var(--space-5);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    background: var(--color-surface);
+  }
+
+  .course-faq summary {
+    font-weight: 650;
+    cursor: pointer;
+  }
+
+  .course-faq details p {
+    margin: var(--space-3) 0 0;
+    color: var(--color-text-muted);
+  }
+
+  #by-email {
+    scroll-margin-top: 4.5rem;
+  }
+
+  @media (max-width: 56rem) {
+    .course-hero__grid,
+    .course-for__grid,
+    .course-email__grid {
+      grid-template-columns: minmax(0, 1fr);
+    }
+
+    .course-hero__grid {
+      gap: var(--space-6);
+    }
+  }
+</style>

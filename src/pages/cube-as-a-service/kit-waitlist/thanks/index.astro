@@ -1,0 +1,43 @@
+---
+// Where Kit sends DIY Kit waitlist signups (the form's redirect after subscribing).
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PageIntro from '@/components/PageIntro.astro';
+import { CUBE_COURSE_URL, CUBE_KIT_NAME } from '@/lib/cube-as-a-service';
+import { CONTACT_EMAIL } from '@/lib/config';
+---
+
+<BaseLayout
+  title="Check your email to join the Kit waitlist"
+  description="One more step: confirm your email and you are on the waitlist for Cube Night in a Box, the do-it-yourself Cube night kit for game stores."
+  noindex
+>
+  <PageIntro
+    eyebrow="Almost there"
+    title="Check your email to join the waitlist."
+    lede={`Open the email we just sent and click the button inside. That puts your store on the ${CUBE_KIT_NAME} waitlist.`}
+  >
+    <ul class="thanks-tips">
+      <li>Don't see it? Check your spam or promotions folder.</li>
+      <li>It comes from The Ludarium, {CONTACT_EMAIL}.</li>
+      <li>This is not a newsletter signup. We write when the Kit is ready, and you can unsubscribe any time.</li>
+    </ul>
+    <div class="thanks-actions">
+      <a class="button button--ghost" href={CUBE_COURSE_URL}>Read the free course while you wait</a>
+    </div>
+  </PageIntro>
+</BaseLayout>
+
+<style>
+  .thanks-tips {
+    max-width: var(--width-content);
+    padding-left: 1.2em;
+    color: var(--color-text-muted);
+  }
+
+  .thanks-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+    margin-top: var(--space-6);
+  }
+</style>

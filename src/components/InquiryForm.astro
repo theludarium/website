@@ -1,10 +1,21 @@
 ---
-// Corporate event inquiry form. Posts to the Cloudflare Function at
-// functions/api/inquiry.ts, which emails Levi. Two steps when JavaScript runs
-// (the landing page rules split forms over five fields); one long form without it.
-import { TURNSTILE_SITE_KEY } from '@/lib/config';
+// Inquiry form for the services sold by conversation. Posts to the Cloudflare Function
+// at functions/api/inquiry.ts, which emails Levi. Two steps when JavaScript runs
+// (the landing page rules split forms over five fields). The spam check needs JavaScript,
+// so without it a note says to email instead.
+//
+// The corporate pages ask about a team. service="cube-stores" (/cube-as-a-service/)
+// asks about a game store instead: store name, city, where its Cube night stands,
+// and which format it wants.
+import { CONTACT_EMAIL, TURNSTILE_SITE_KEY } from '@/lib/config';
 import { IS_PREVIEW } from '@/lib/env';
-import { TEAM_SIZES, TIMINGS, type InquiryService } from '../../functions/api/inquiry';
+import {
+  CUBE_INQUIRY_FORMATS,
+  CUBE_NIGHT_STAGES,
+  TEAM_SIZES,
+  TIMINGS,
+  type InquiryService,
+} from '../../functions/api/inquiry';
 
 interface Props {
   /** Which service the inquiry is about (functions/api/inquiry.ts INQUIRY_SERVICES). */
@@ -13,11 +24,37 @@ interface Props {
   goalsPlaceholder?: string;
 }
 
-const {
-  service = 'team',
-  goalsLabel = 'What do you want your team to get better at?',
-  goalsPlaceholder = 'Communication across departments, decisions under pressure, trust in a new team...',
-} = Astro.props;
+const { service = 'team' } = Astro.props;
+const forStore = service === 'cube-stores';
+
+const copy = forStore
+  ? {
+      email: 'Email',
+      company: 'Store name',
+      rolePlaceholder: 'Owner, event manager',
+      next: 'Next: your Cube night',
+      step2: 'About your Cube night',
+      timing: 'When do you want to start?',
+      goals: 'What would a win look like, or what stopped your last Cube night? (optional)',
+      goalsPlaceholder: 'A weeknight that fills, a host we can count on, a reason for regulars to come back...',
+      submit: 'Send my request',
+      fine: 'We reply by email. Your details are used only to plan your Cube night.',
+    }
+  : {
+      email: 'Work email',
+      company: 'Company',
+      rolePlaceholder: 'Head of L&D',
+      next: 'Next: your team',
+      step2: 'About your team',
+      timing: 'When are you hoping to run it?',
+      goals: 'What do you want your team to get better at?',
+      goalsPlaceholder: 'Communication across departments, decisions under pressure, trust in a new team...',
+      submit: 'Send my inquiry',
+      fine: 'We reply by email. Your details are used only to plan your event.',
+    };
+
+const goalsLabel = Astro.props.goalsLabel ?? copy.goals;
+const goalsPlaceholder = Astro.props.goalsPlaceholder ?? copy.goalsPlaceholder;
 
 const TEST_SITE_KEY = '1x00000000000000000000AA'; // Cloudflare's always-pass test key
 const siteKey = IS_PREVIEW ? TEST_SITE_KEY : TURNSTILE_SITE_KEY;
@@ -26,6 +63,11 @@ const siteKey = IS_PREVIEW ? TEST_SITE_KEY : TURNSTILE_SITE_KEY;
 <form class="inquiry" action="/api/inquiry" method="post" data-inquiry novalidate>
   <input type="hidden" name="service" value={service} />
   <p class="inquiry__error" role="alert" data-inquiry-error hidden></p>
+  <noscript>
+    <p class="inquiry__error">
+      This form needs JavaScript for its spam check. With it off, email us at <a href={'mailto:' + CONTACT_EMAIL}>{CONTACT_EMAIL}</a> instead.
+    </p>
+  </noscript>
 
   <fieldset class="inquiry__step" data-step="1">
     <legend><span class="inquiry__count">Step 1 of 2</span> About you</legend>
@@ -35,44 +77,92 @@ const siteKey = IS_PREVIEW ? TEST_SITE_KEY : TURNSTILE_SITE_KEY;
         <input name="name" autocomplete="name" maxlength="100" required />
       </label>
       <label>
-        Work email
+        {copy.email}
         <input name="email" type="email" autocomplete="email" maxlength="200" required />
       </label>
     </div>
     <div class="inquiry__row">
       <label>
-        Company
+        {copy.company}
         <input name="company" autocomplete="organization" maxlength="150" required />
       </label>
+      {
+        forStore && (
+          <label>
+            City and state
+            <input name="city" autocomplete="address-level2" maxlength="100" placeholder="Indianapolis, IN" required />
+          </label>
+        )
+      }
       <label>
         Your role
-        <input name="role" autocomplete="organization-title" maxlength="100" placeholder="Head of L&D" required />
+        <input name="role" autocomplete="organization-title" maxlength="100" placeholder={copy.rolePlaceholder} required />
       </label>
     </div>
-    <button class="button inquiry__next" type="button" data-next hidden>Next: your team</button>
+    <button class="button inquiry__next" type="button" data-next hidden>{copy.next}</button>
   </fieldset>
 
   <fieldset class="inquiry__step" data-step="2">
-    <legend><span class="inquiry__count">Step 2 of 2</span> About your team</legend>
-    <div class="inquiry__row">
-      <label>
-        Team size
-        <select name="team_size" required>
-          <option value="">Choose one</option>
-          {TEAM_SIZES.map((size) => <option>{size}</option>)}
-        </select>
-      </label>
-      <label>
-        When are you hoping to run it?
-        <select name="timing" required>
-          <option value="">Choose one</option>
-          {TIMINGS.map((timing) => <option>{timing}</option>)}
-        </select>
-      </label>
-    </div>
+    <legend><span class="inquiry__count">Step 2 of 2</span> {copy.step2}</legend>
+    {
+      forStore ? (
+        <>
+          <div class="inquiry__row">
+            <label>
+              Your Cube night today
+              <select name="cube_night" required>
+                <option value="">Choose one</option>
+                {CUBE_NIGHT_STAGES.map((stage) => (
+                  <option>{stage}</option>
+                ))}
+              </select>
+            </label>
+            <label>
+              Format you are curious about
+              <select name="format" required data-inquiry-format>
+                <option value="">Choose one</option>
+                {CUBE_INQUIRY_FORMATS.map((format) => (
+                  <option>{format}</option>
+                ))}
+              </select>
+            </label>
+          </div>
+          <label>
+            {copy.timing}
+            <select name="timing" required>
+              <option value="">Choose one</option>
+              {TIMINGS.map((timing) => (
+                <option>{timing}</option>
+              ))}
+            </select>
+          </label>
+        </>
+      ) : (
+        <div class="inquiry__row">
+          <label>
+            Team size
+            <select name="team_size" required>
+              <option value="">Choose one</option>
+              {TEAM_SIZES.map((size) => (
+                <option>{size}</option>
+              ))}
+            </select>
+          </label>
+          <label>
+            {copy.timing}
+            <select name="timing" required>
+              <option value="">Choose one</option>
+              {TIMINGS.map((timing) => (
+                <option>{timing}</option>
+              ))}
+            </select>
+          </label>
+        </div>
+      )
+    }
     <label>
       {goalsLabel}
-      <textarea name="goals" rows="4" maxlength="3000" required placeholder={goalsPlaceholder}></textarea>
+      <textarea name="goals" rows="4" maxlength="3000" required={!forStore} placeholder={goalsPlaceholder}></textarea>
     </label>
 
     <div class="inquiry__trap" aria-hidden="true">
@@ -83,9 +173,9 @@ const siteKey = IS_PREVIEW ? TEST_SITE_KEY : TURNSTILE_SITE_KEY;
 
     <div class="inquiry__actions">
       <button class="button button--ghost" type="button" data-back hidden>Back</button>
-      <button class="button" type="submit">Send my inquiry</button>
+      <button class="button" type="submit">{copy.submit}</button>
     </div>
-    <p class="inquiry__fine">We reply by email. Your details are used only to plan your event. <a href="/privacy/">Privacy</a></p>
+    <p class="inquiry__fine">{copy.fine} <a href="/privacy/">Privacy</a></p>
   </fieldset>
 </form>
 
@@ -104,6 +194,7 @@ const siteKey = IS_PREVIEW ? TEST_SITE_KEY : TURNSTILE_SITE_KEY;
 
   .inquiry__step {
     display: grid;
+    grid-template-columns: minmax(0, 1fr);
     gap: var(--space-4);
     margin: 0;
     padding: 0;
@@ -151,11 +242,21 @@ const siteKey = IS_PREVIEW ? TEST_SITE_KEY : TURNSTILE_SITE_KEY;
     background: var(--color-bg);
     color: var(--color-text);
     font: inherit;
+    font-size: var(--text-base); /* At least 16px, so iPhones do not zoom in on focus. */
     font-weight: 400;
+    /* Clears the sticky header, with the step title still in view. Smaller in a very short window, such as a laptop
+       zoomed to 400 percent, so the whole field shows. */
+    scroll-margin-top: clamp(6.5rem, 100vh - 4rem, 12rem);
   }
 
   .inquiry textarea {
     resize: vertical;
+  }
+
+  .inquiry input::placeholder,
+  .inquiry textarea::placeholder {
+    color: var(--color-text-muted);
+    opacity: 1;
   }
 
   .inquiry input:focus-visible,
@@ -183,6 +284,11 @@ const siteKey = IS_PREVIEW ? TEST_SITE_KEY : TURNSTILE_SITE_KEY;
     justify-self: start;
   }
 
+  /* Next and Back work only with scripts, which unhide them. .button would show them anyway. */
+  .inquiry .button[hidden] {
+    display: none;
+  }
+
   .inquiry__fine {
     margin: 0;
     font-size: var(--text-sm);
@@ -197,6 +303,13 @@ const siteKey = IS_PREVIEW ? TEST_SITE_KEY : TURNSTILE_SITE_KEY;
     font-weight: 600;
   }
 
+  @media (max-width: 30rem) {
+    /* A little less padding, so the 300px spam check fits inside the card at 360px wide. */
+    .inquiry {
+      padding: var(--space-5) var(--space-4);
+    }
+  }
+
   /* With JavaScript: one step at a time */
   .inquiry.is-stepped:not(.on-step-2) [data-step='2'],
   .inquiry.is-stepped.on-step-2 [data-step='1'] {
@@ -209,8 +322,8 @@ const siteKey = IS_PREVIEW ? TEST_SITE_KEY : TURNSTILE_SITE_KEY;
     missing: 'Please fill in every field.',
     email: 'That email address does not look right. Please check it.',
     long: 'One of your answers is a little long. Please shorten it.',
-    verify: 'We could not confirm you are human. Please try again.',
-    unavailable: 'Sorry, the form is not working right now. Please try again later.',
+    verify: 'We could not confirm you are human. Please try again, or email hello@theludarium.com.',
+    unavailable: 'Sorry, the form is not working right now. Please try again, or email hello@theludarium.com.',
   };
 
   const form = document.querySelector<HTMLFormElement>('[data-inquiry]');
@@ -220,6 +333,8 @@ const siteKey = IS_PREVIEW ? TEST_SITE_KEY : TURNSTILE_SITE_KEY;
     const back = form.querySelector<HTMLButtonElement>('[data-back]')!;
     const step1 = form.querySelector<HTMLElement>('[data-step="1"]')!;
     const step2 = form.querySelector<HTMLElement>('[data-step="2"]')!;
+    const submit = form.querySelector<HTMLButtonElement>('button[type="submit"]')!;
+    const submitLabel = submit.textContent;
 
     const showError = (code: string | null) => {
       const message = code ? MESSAGES[code] : '';
@@ -249,20 +364,67 @@ const siteKey = IS_PREVIEW ? TEST_SITE_KEY : TURNSTILE_SITE_KEY;
     });
     back.addEventListener('click', () => goTo(1));
 
+    // Enter in step one works like Next. The browser would try to send the whole form, and
+    // step two is still empty and out of sight.
+    step1.addEventListener('keydown', (event) => {
+      if (event.key !== 'Enter' || event.isComposing || !(event.target instanceof HTMLInputElement)) return;
+      event.preventDefault();
+      next.click();
+    });
+
+    // What was typed is kept in this tab, in case the server sends the visitor back. Each
+    // service has its own, and the trap field and the spam check are left out.
+    const DRAFT = 'inquiry-draft-' + (form.querySelector<HTMLInputElement>('input[name="service"]')?.value ?? '');
+    const answers = Array.from(
+      form.querySelectorAll<HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement>(
+        'input[name]:not([type="hidden"], [name="website"]), select[name], textarea[name]',
+      ),
+    );
+
+    // Send locks after one press. The spam check works once, so a second request would come
+    // back as an error. Every showing of the page unlocks it, the back button's included.
+    const unlock = () => {
+      submit.disabled = false;
+      submit.textContent = submitLabel;
+    };
+    window.addEventListener('pageshow', unlock);
+
     form.addEventListener('submit', (event) => {
       if (!valid(step1)) {
         event.preventDefault();
         goTo(1);
-      } else if (!valid(step2)) {
-        event.preventDefault();
+        return;
       }
+      if (!valid(step2)) {
+        event.preventDefault();
+        return;
+      }
+      try {
+        sessionStorage.setItem(DRAFT, JSON.stringify(Object.fromEntries(answers.map((el) => [el.name, el.value]))));
+      } catch {
+        // Private browsing can refuse storage. The form still sends.
+      }
+      submit.disabled = true;
+      submit.textContent = 'Sending...';
+      setTimeout(unlock, 15000); // Still on this page by then? The send was stopped, so let them try again.
     });
 
-    // Coming back from the server with a problem: say what happened.
+    // Coming back from the server with a problem: say what happened, refill the form, and
+    // open the step that needs a look.
     const error = new URLSearchParams(location.search).get('error');
     if (error) {
       showError(error);
-      form.classList.add('on-step-2');
+      try {
+        const draft = JSON.parse(sessionStorage.getItem(DRAFT) ?? '{}') as Record<string, unknown>;
+        for (const el of answers) {
+          const saved = draft[el.name];
+          if (!el.value && typeof saved === 'string') el.value = saved;
+        }
+      } catch {
+        // Nothing saved. Leave the form empty.
+      }
+      const step1Done = Array.from(step1.querySelectorAll<HTMLInputElement>('input[required]')).every((el) => el.value.trim());
+      form.classList.toggle('on-step-2', step1Done && error !== 'email');
     }
   }
 </script>

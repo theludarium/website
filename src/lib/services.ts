@@ -40,4 +40,13 @@ export const SERVICES: Service[] = [
       'Three video sessions with an experienced Cube Designer: your Cube’s identity, an archetype for every color pair, and a card-by-card review, with written deliverables after each one.',
     cta: 'See Cube Design Studio',
   },
+  {
+    href: '/cube-as-a-service/',
+    name: 'Cube as a Service',
+    menuLine: 'A weekly Cube night your game store owns.',
+    audience: 'For game stores',
+    blurb:
+      'We help your store choose its Cube and format, train your own staff to host, invite the first players, and launch a weekly Magic: The Gathering Cube night. Start with the free course and the profit calculator.',
+    cta: 'See Cube as a Service',
+  },
 ];

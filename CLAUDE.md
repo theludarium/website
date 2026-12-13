@@ -123,6 +123,9 @@ Keep it simple. No CMS, database, or user accounts. Add a dependency only when i
 | `/services/` | Services | Hub for everything The Ludarium sells as a service; one card per entry in `src/lib/services.ts`, which also fills the Services menu |
 | `/corporate-events/` | Corporate Events | Leadership and team training through tabletop games; inquiry form |
 | `/game-theory-workshops/` | Game Theory Workshops | Strategy, negotiation, and incentive workshops for companies, built on the Read the Table course; same inquiry form tagged `service=game-theory`. Plan: `docs/corporate/GAME-THEORY-WORKSHOPS.md` |
+| `/cube-as-a-service/` | Cube as a Service | Service page for game stores: a weekly Magic: The Gathering Cube night the store owns. Six-step ladder, in-person formats, DIY Kit waitlist, Indianapolis pilot offer, and the shared inquiry form tagged `service=cube-stores`. Every price and rule lives in `src/lib/cube-as-a-service.ts` (prices are drafts) |
+| `/cube-as-a-service/calculator/` | Cube Night Profit Calculator | The lead magnet: works without an email; math in `src/lib/cube-night-calculator.ts`. `/calculator/sheet/` is the one-page printable copy. Signups go to the Cube for Stores forms in `KIT_CUBE_STORES_FORMS`, never to Ludarium Letters |
+| `/cube-as-a-service/course/` | Cube Night for Game Stores | Free six-lesson course for game stores, one lesson per module, in `src/content/store-course/` (file names and order come from `CUBE_MODULES`). Laid out like the Academy lessons but outside the Academy catalog. Emails: `docs/newsletter/cube-for-stores-emails.md` |
 | `/lounges/` | The Lounges | The membership lounge vision and the network idea |
 | `/lounges/indianapolis/` | Indianapolis | The first lounge: what it will be, plus a waitlist signup |
 | `/about/` | About | Togethering, the mission, the story |
