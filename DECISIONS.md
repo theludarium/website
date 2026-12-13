@@ -891,6 +891,7 @@ Levi answered the 13 questions in `docs/drafts/SPEC.md` section 5, taking Claude
 - **Not done, on purpose:** no Kit forms, tags or sequence exist yet; no photo (the illustrated felt table only).
 - **These pages are Levi's request,** so they are outside the new-page pause to 2027-01-08.
 - **Published 2026-12-13 at Levi's request,** after Levi reviewed the pages locally. The Kit forms did not exist yet, so the two signups show an email link until `KIT_CUBE_STORES_FORMS` is filled in. The three answers flagged above, the lounge answer and the payment terms went live as written; the preview notes beside them stay on previews only.
+- **Kit forms and analytics connected 2026-12-13** (Levi: "Yes, set them up"): two Kit forms, the five-email sequence, two rules, tags and the Cube for Stores segment, plus the three GA4 key events. IDs in `docs/newsletter/cube-for-stores-emails.md`.
 
 ## 2026-12-12: The same format names on every workshop line
 

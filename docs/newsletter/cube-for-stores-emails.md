@@ -1,6 +1,6 @@
 # Cube for Stores: emails
 
-Drafts for Levi to paste into Kit. Nothing here is in Kit yet, and nothing sends until the forms, the rule and the sequence below exist.
+The emails for the two Cube as a Service signups. All of it is live in Kit since 2026-12-13: the forms, the rules, the sequence and these emails. When you change an email here, change it in Kit too.
 
 Cube as a Service (`/cube-as-a-service/`) has two email signups, both for game stores:
 
@@ -21,7 +21,7 @@ Neither signup joins a Ludarium letter (Levi's rule: an offer signup is not news
 
 ## First: Google Analytics
 
-Make three key events in GA4 from page views of the thank-you pages, the way `corporate_inquiry` is made. Key events count only from the day they are made, and the booking form has worked since the pages went live.
+Done 2026-12-13: three key events in GA4 from page views of the thank-you pages (Admin, Events, Create event, page_view where the URL contains the path), counted once per session with no value, like `corporate_inquiry`. Key events count only from the day they are made, and the booking form has worked since the pages went live.
 
 - `cube_store_inquiry`: `/cube-as-a-service/thanks/`
 - `cube_calculator_signup`: `/cube-as-a-service/calculator/thanks/` (the course signup uses this page too)
@@ -31,7 +31,7 @@ The pages also send `cube_night_calc` and `cube_service_interact`. Both carry `w
 
 ## Kit setup
 
-Do these in order. The pages went live before the forms existed, so until the last row is done the live pages show an email link in place of each signup form. Once the forms are connected, test one real signup on each form. Use the live site, not a preview: the redirects and the links in the emails go to theludarium.com.
+Done 2026-12-13, in this order. The pages went live before the forms existed, so until the last row was done the live pages showed an email link in place of each signup form. Test one real signup on each form. Use the live site, not a preview: the redirects and the links in the emails go to theludarium.com.
 
 | Piece | Kit | Notes |
 | --- | --- | --- |
@@ -45,7 +45,7 @@ Do these in order. The pages went live before the forms existed, so until the la
 | Rule | Waitlist form subscribes → tags `cube-for-stores` and `cube-kit-waitlist` | No sequence. These stores get one email, at launch. |
 | Site | `KIT_CUBE_STORES_FORMS` in `src/lib/config.ts` | Paste each form's `action` address from its HTML embed (`https://app.kit.com/forms/<id>/subscriptions`). Until then the live site shows an email link instead of the form, and previews show the form with a reminder. |
 
-After the forms exist, add their IDs and the sequence ID to this table. Then change "Nothing here is in Kit yet" at the top of this page, and take "drafted 2026-12-11, not in Kit yet" out of the Cube for Stores row in `KIT-SETUP.md`.
+**Kit IDs (2026-12-13):** custom fields `store_name` 1468727 and `store_city` 1468728; tags `cube-for-stores` 27331763 and `cube-kit-waitlist` 27331764; segment Cube for Stores 617018; form Offer: Cube Night Profit Calculator 10328752; form Waitlist: Cube Night in a Box 10328753; sequence Offer: Cube for Stores 3012947 (emails 10732278, 10732279, 10732281, 10732282, 10732284); rules 5763290 (calculator form) and 5763291 (waitlist form). Both forms were copied from the free-download template form 10298135, so their confirmation emails open with "Hi," and sign off "The Ludarium", like the other offer forms.
 
 A store on the waitlist that later asks for the calculator gets the five emails too, which is fine: they asked for both.
 

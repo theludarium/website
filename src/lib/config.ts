@@ -197,8 +197,8 @@ export const KIT_GAME_NIGHT_KIT_FORM = { action: 'https://app.kit.com/forms/1028
  * nothing is ever posted to the newsletter form.
  */
 export const KIT_CUBE_STORES_FORMS = {
-  calculator: { action: '' },
-  kitWaitlist: { action: '' },
+  calculator: { action: 'https://app.kit.com/forms/10328752/subscriptions' },
+  kitWaitlist: { action: 'https://app.kit.com/forms/10328753/subscriptions' },
 };
 export type CubeStoresForm = keyof typeof KIT_CUBE_STORES_FORMS;
 
