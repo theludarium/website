@@ -71,11 +71,15 @@ export const CUBE_INQUIRY_FORMATS = [
   CUBE_UNDECIDED_CHOICE,
 ];
 
-const LIMITS = { name: 100, email: 200, company: 150, role: 100, goals: 3000, city: 100 };
+const LIMITS = { name: 100, email: 200, company: 150, role: 100, goals: 3000, city: 100, state: 50, phone: 30 };
 const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+/** A phone number: 7 to 15 digits, with any spaces, dashes, dots, brackets or a leading +. */
+const PHONE_PATTERN = /^\+?[\d\s().-]+$/;
+const phoneDigits = (phone: string) => phone.replace(/\D/g, '').length;
 
 export type Inquiry = {
   service: InquiryService;
+  /** The full name. A store inquiry asks for first and last name and joins them here. */
   name: string;
   email: string;
   /** The company, or the store's name on a game store inquiry. */
@@ -88,6 +92,8 @@ export type Inquiry = {
   timing: string;
   /** Game store inquiries only; blank on the others. */
   city: string;
+  state: string;
+  phone: string;
   cubeNight: string;
   format: string;
 };
@@ -107,7 +113,9 @@ export function parseInquiry(form: FormData): Inquiry | { error: string } {
   const forStore = service === 'cube-stores';
   const inquiry: Inquiry = {
     service,
-    name: oneLine(field(form, 'name')),
+    name: forStore
+      ? oneLine([field(form, 'first_name'), field(form, 'last_name')].filter(Boolean).join(' '))
+      : oneLine(field(form, 'name')),
     email: oneLine(field(form, 'email')),
     company: oneLine(field(form, 'company')),
     role: oneLine(field(form, 'role')),
@@ -116,13 +124,23 @@ export function parseInquiry(form: FormData): Inquiry | { error: string } {
     goals: field(form, 'goals').replace(/\r\n/g, '\n'),
     timing: field(form, 'timing'),
     city: forStore ? oneLine(field(form, 'city')) : '',
+    state: forStore ? oneLine(field(form, 'state')) : '',
+    phone: forStore ? oneLine(field(form, 'phone')) : '',
     cubeNight: forStore ? field(form, 'cube_night') : '',
     format: forStore ? field(form, 'format') : '',
   };
 
   if (!inquiry.name || !inquiry.email || !inquiry.company || !inquiry.role) return { error: 'missing' };
-  if (forStore ? !inquiry.city : !inquiry.goals) return { error: 'missing' };
+  if (forStore) {
+    if (!field(form, 'first_name') || !field(form, 'last_name')) return { error: 'missing' };
+    if (!inquiry.city || !inquiry.state || !inquiry.phone) return { error: 'missing' };
+  } else if (!inquiry.goals) {
+    return { error: 'missing' };
+  }
   if (!EMAIL_PATTERN.test(inquiry.email)) return { error: 'email' };
+  if (forStore && (!PHONE_PATTERN.test(inquiry.phone) || phoneDigits(inquiry.phone) < 7 || phoneDigits(inquiry.phone) > 15)) {
+    return { error: 'phone' };
+  }
   if (!TIMINGS.includes(inquiry.timing)) return { error: 'missing' };
   if (forStore) {
     if (!CUBE_NIGHT_STAGES.includes(inquiry.cubeNight) || !CUBE_INQUIRY_FORMATS.includes(inquiry.format)) {
@@ -137,7 +155,9 @@ export function parseInquiry(form: FormData): Inquiry | { error: string } {
     inquiry.company.length > LIMITS.company ||
     inquiry.role.length > LIMITS.role ||
     inquiry.goals.length > LIMITS.goals ||
-    inquiry.city.length > LIMITS.city
+    inquiry.city.length > LIMITS.city ||
+    inquiry.state.length > LIMITS.state ||
+    inquiry.phone.length > LIMITS.phone
   ) {
     return { error: 'long' };
   }
@@ -159,8 +179,10 @@ export function emailText(inquiry: Inquiry): string {
       '',
       `Name:        ${inquiry.name}`,
       `Email:       ${inquiry.email}`,
+      `Phone:       ${inquiry.phone}`,
       `Store:       ${inquiry.company}`,
       `City:        ${inquiry.city}`,
+      `State:       ${inquiry.state}`,
       `Role:        ${inquiry.role}`,
       `Cube night:  ${inquiry.cubeNight}`,
       `Format:      ${inquiry.format}`,
