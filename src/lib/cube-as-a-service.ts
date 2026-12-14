@@ -69,7 +69,6 @@ export const CUBE_PRODUCTS: CubeProduct[] = [
     name: 'DIY Kit',
     tier: 'Online, do it yourself',
     price: 149,
-    launchPrice: 99,
     comingSoon: true,
     length: 'Self-run, about 4 weeks',
     group: 'Your store’s team',
@@ -355,8 +354,9 @@ export const CUBE_VISITS = [
 ];
 
 // ---------------------------------------------------------------------------
-// The DIY Kit's four-week path. The Kit is built after the pilot stores, so the
-// page shows it as coming soon with a waitlist.
+// The DIY Kit's four-week path. Levi chose a founding edition, built now, with free
+// updates once the pilot stores run (2026-12-14). Until it is on sale the page shows it
+// as coming soon with a waitlist.
 // ---------------------------------------------------------------------------
 
 export const CUBE_KIT_WEEKS = [
