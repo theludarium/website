@@ -3,7 +3,7 @@ title: "Best Board Games of 2026 for Families and Adults"
 seoTitle: "Best Board Games of 2026 for Adults and Families"
 description: "The best new board games of 2026 for adults, families and kids, and who each one suits: Cozy Stickerville, JinxO, Dino Racer, Duel of Meloch and more."
 pubDate: 2026-10-22
-updatedDate: 2026-11-17
+updatedDate: 2026-12-14
 category: What to Play
 tags: ["best board games 2026", "new board games 2026", "top board games this year", "best new board games", "board game releases 2026", "board games worth buying 2026", "What to play"]
 draft: false
@@ -15,13 +15,15 @@ topPicks:
   - name: "Duel of Meloch"
     who: "For two players who want a real head-to-head fight."
     href: "https://www.amazon.com/dp/B0H7TF38VP?tag=cubecommonw0a-20"
-  - name: "Wingspan Pocket"
-    who: "For a calm half hour. Wingspan ideas in a small box."
-    href: "https://www.amazon.com/dp/B0H7YNXCYG?tag=cubecommonw0a-20"
+  - name: "The Two Towers Trick-Taking Game"
+    who: "For one to four players who would rather work together. Twenty-minute chapters."
+    href: "https://www.amazon.com/dp/B0G8K7FTKV?tag=cubecommonw0a-20"
 ---
 A list of the best board games of 2026 should answer one question: which new releases are worth a place on a table that already has [Codenames](https://www.amazon.com/dp/B014Q1XX9S?tag=cubecommonw0a-20), [Wingspan](https://www.amazon.com/dp/B07YQ641NQ?tag=cubecommonw0a-20), and [Ticket to Ride](https://www.amazon.com/dp/0975277324?tag=cubecommonw0a-20) on it? The bar is high. Hundreds of games come out every year, and most of them are fine. A handful change what a game night looks like.
 
-**The quick answer:** [Cozy Stickerville](https://www.amazon.com/dp/B0GBCW56V8?tag=cubecommonw0a-20) for families, [Duel of Meloch](https://www.amazon.com/dp/B0H7TF38VP?tag=cubecommonw0a-20) for two players who want strategy, and [Wingspan Pocket](https://www.amazon.com/dp/B0H7YNXCYG?tag=cubecommonw0a-20) for a calm half hour. Two more picks, JinxO for a party of adults and Dino Racer for ten loud minutes, are hard to find right now, so they sit lower on the list.
+**The quick answer:** [Cozy Stickerville](https://www.amazon.com/dp/B0GBCW56V8?tag=cubecommonw0a-20) for families, [Duel of Meloch](https://www.amazon.com/dp/B0H7TF38VP?tag=cubecommonw0a-20) for two players who want strategy, and [The Two Towers Trick-Taking Game](https://www.amazon.com/dp/B0G8K7FTKV?tag=cubecommonw0a-20) for a small group that would rather work together. Three more picks, Wingspan Pocket for a calm half hour, JinxO for a party of adults and Dino Racer for ten loud minutes, are hard to find right now, so they sit lower on the list.
+
+Buying a gift? Our [holiday board game gift guide](/articles/holiday-board-game-gift-guide-2026/) sorts picks by who you are buying for, and [last-minute board game gifts](/articles/last-minute-board-game-gifts/) sticks to games that are easy to get quickly.
 
 This is a running list. We update it as the year goes on and as more groups report back on the new releases. Before the picks, here is how we judge, so you can argue with us.
 
@@ -70,13 +72,13 @@ A 2026 game does not need to beat these. It needs to belong next to them.
 |---|---|---|---|
 | Cozy Stickerville | 1 to 6 | 30 to 60 min | A legacy game that teaches itself with stickers |
 | [Flip 7: With a Vengeance](https://www.amazon.com/dp/B0GK9XK2N4?tag=cubecommonw0a-20) | 3+ | 20 min | Push-your-luck with a mean streak |
-| Wingspan Pocket | 1 to 5 | 25 to 35 min | Wingspan in a small box and half an hour |
 | [The Two Towers Trick-Taking Game](https://www.amazon.com/dp/B0G8K7FTKV?tag=cubecommonw0a-20) | 1 to 4 | 20 min | Cooperative trick-taking with a story |
 | Duel of Meloch | 1 to 2 | 45 min | A tight two-player duel in the Scythe world |
+| Wingspan Pocket | 1 to 5 | 25 to 35 min | Wingspan in a small box and half an hour |
 | JinxO | 3 to 7 | 30 min | Word-matching party game, Spiel des Jahres 2026 |
 | Dino Racer | 2 to 6 | 10 to 20 min | A ten-minute race that gets a whole table shouting |
 
-JinxO and Dino Racer are hard to find right now, so they sit at the end. That is about stock, not quality.
+Wingspan Pocket, JinxO and Dino Racer are hard to find right now, so they sit at the end. That is about stock, not quality.
 
 ### Cozy Stickerville
 
@@ -86,10 +88,6 @@ JinxO and Dino Racer are hard to find right now, so they sit at the end. That is
 
 [Flip 7: With a Vengeance](https://www.amazon.com/dp/B0GK9XK2N4?tag=cubecommonw0a-20) from The Op (a Walmart exclusive in the US) is a standalone follow-up to the push-your-luck hit, adding action cards that steal, force draws, and cut scores. It trades innocence for interaction, which is what groups who found [Flip 7](https://www.amazon.com/dp/B0DWGVM7RY?tag=cubecommonw0a-20) too polite wanted. The teach is still under five minutes.
 
-### Wingspan Pocket
-
-[Wingspan Pocket](https://www.amazon.com/dp/B0H7YNXCYG?tag=cubecommonw0a-20) is Elizabeth Hargrave's compact take on her own engine builder, a small box released on Stonemaier's store in July and in shops in August. It is not Wingspan and does not try to be; it is the game you bring when half the table is new and you have half an hour.
-
 ### The Two Towers Trick-Taking Game
 
 [The Lord of the Rings: The Two Towers Trick-Taking Game](https://boardgamegeek.com/boardgame/452808/the-lord-of-the-rings-the-two-towers-trick-taking) continues the cooperative trick-taking series that began with the Fellowship game, released in January and playable standalone. Chapter scenarios run about twenty minutes each. If your group liked The Crew, this is the next box.
@@ -97,6 +95,10 @@ JinxO and Dino Racer are hard to find right now, so they sit at the end. That is
 ### Duel of Meloch
 
 [Duel of Meloch](https://www.amazon.com/dp/B0H7TF38VP?tag=cubecommonw0a-20) is Jamey Stegmaier's standalone two-player game in the [Scythe](https://www.amazon.com/dp/B01IPUGYK6?tag=cubecommonw0a-20) world, released in August: five-minute setup, a small map, a race to four stars. The heaviest game here, and short enough that a tense game is easy to run back. For couples who have worn out Sky Team.
+
+### Wingspan Pocket
+
+[Wingspan Pocket](https://www.amazon.com/dp/B0H7YNXCYG?tag=cubecommonw0a-20) is Elizabeth Hargrave's compact take on her own engine builder, a small box released on Stonemaier's store in July and in shops in August. It is not Wingspan and does not try to be; it is the game you bring when half the table is new and you have half an hour. It has been hard to find on Amazon lately, so check the Stonemaier store too.
 
 ### JinxO
 
