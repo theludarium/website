@@ -5,8 +5,8 @@
 // so without it a note says to email instead.
 //
 // The corporate pages ask about a team. service="cube-stores" (/cube-as-a-service/)
-// asks about a game store instead: store name, city, where its Cube night stands,
-// and which format it wants.
+// asks about a game store instead: first and last name, phone, store name, city, state,
+// where its Cube night stands, and which format it wants (Levi, 2026-12-14).
 import { CONTACT_EMAIL, TURNSTILE_SITE_KEY } from '@/lib/config';
 import { IS_PREVIEW } from '@/lib/env';
 import {
@@ -71,34 +71,75 @@ const siteKey = IS_PREVIEW ? TEST_SITE_KEY : TURNSTILE_SITE_KEY;
 
   <fieldset class="inquiry__step" data-step="1">
     <legend><span class="inquiry__count">Step 1 of 2</span> About you</legend>
-    <div class="inquiry__row">
-      <label>
-        Your name
-        <input name="name" autocomplete="name" maxlength="100" required />
-      </label>
-      <label>
-        {copy.email}
-        <input name="email" type="email" autocomplete="email" maxlength="200" required />
-      </label>
-    </div>
-    <div class="inquiry__row">
-      <label>
-        {copy.company}
-        <input name="company" autocomplete="organization" maxlength="150" required />
-      </label>
-      {
-        forStore && (
-          <label>
-            City and state
-            <input name="city" autocomplete="address-level2" maxlength="100" placeholder="Indianapolis, IN" required />
-          </label>
-        )
-      }
-      <label>
-        Your role
-        <input name="role" autocomplete="organization-title" maxlength="100" placeholder={copy.rolePlaceholder} required />
-      </label>
-    </div>
+    {
+      forStore ? (
+        <>
+          <div class="inquiry__row">
+            <label>
+              First name
+              <input name="first_name" autocomplete="given-name" maxlength="50" required />
+            </label>
+            <label>
+              Last name
+              <input name="last_name" autocomplete="family-name" maxlength="50" required />
+            </label>
+          </div>
+          <div class="inquiry__row">
+            <label>
+              Email address
+              <input name="email" type="email" autocomplete="email" maxlength="200" required />
+            </label>
+            <label>
+              Phone number
+              <input name="phone" type="tel" autocomplete="tel" inputmode="tel" maxlength="30" pattern="\+?[0-9 .\(\)\-]{7,30}" title="A phone number, like 317-555-0142" required />
+            </label>
+          </div>
+          <div class="inquiry__row inquiry__row--place">
+            <label class="inquiry__store">
+              {copy.company}
+              <input name="company" autocomplete="organization" maxlength="150" required />
+            </label>
+            <label>
+              City
+              <input name="city" autocomplete="address-level2" maxlength="100" placeholder="Indianapolis" required />
+            </label>
+            <label>
+              State
+              <input name="state" autocomplete="address-level1" maxlength="50" placeholder="IN" required />
+            </label>
+          </div>
+          <div class="inquiry__row inquiry__row--half">
+            <label>
+              Your role
+              <input name="role" autocomplete="organization-title" maxlength="100" placeholder={copy.rolePlaceholder} required />
+            </label>
+          </div>
+        </>
+      ) : (
+        <>
+          <div class="inquiry__row">
+            <label>
+              Your name
+              <input name="name" autocomplete="name" maxlength="100" required />
+            </label>
+            <label>
+              {copy.email}
+              <input name="email" type="email" autocomplete="email" maxlength="200" required />
+            </label>
+          </div>
+          <div class="inquiry__row">
+            <label>
+              {copy.company}
+              <input name="company" autocomplete="organization" maxlength="150" required />
+            </label>
+            <label>
+              Your role
+              <input name="role" autocomplete="organization-title" maxlength="100" placeholder={copy.rolePlaceholder} required />
+            </label>
+          </div>
+        </>
+      )
+    }
     <button class="button inquiry__next" type="button" data-next hidden>{copy.next}</button>
   </fieldset>
 
@@ -225,6 +266,31 @@ const siteKey = IS_PREVIEW ? TEST_SITE_KEY : TURNSTILE_SITE_KEY;
     gap: var(--space-4);
   }
 
+  /* Store name, city and state: the store gets the full width on a phone, then city and
+     state share a line, then all three share one line on a wide form. */
+  .inquiry__row--place {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+
+  .inquiry__row--place .inquiry__store {
+    grid-column: 1 / -1;
+  }
+
+  @media (min-width: 64rem) {
+    .inquiry__row--place {
+      grid-template-columns: minmax(0, 2fr) minmax(0, 1.5fr) minmax(0, 1fr);
+    }
+
+    .inquiry__row--place .inquiry__store {
+      grid-column: auto;
+    }
+  }
+
+  /* One field alone keeps the width of one column instead of the whole row. */
+  .inquiry__row--half {
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 14rem), 1fr));
+  }
+
   .inquiry label {
     display: grid;
     gap: var(--space-2);
@@ -321,6 +387,7 @@ const siteKey = IS_PREVIEW ? TEST_SITE_KEY : TURNSTILE_SITE_KEY;
   const MESSAGES: Record<string, string> = {
     missing: 'Please fill in every field.',
     email: 'That email address does not look right. Please check it.',
+    phone: 'That phone number does not look right. Please check it.',
     long: 'One of your answers is a little long. Please shorten it.',
     verify: 'We could not confirm you are human. Please try again, or email hello@theludarium.com.',
     unavailable: 'Sorry, the form is not working right now. Please try again, or email hello@theludarium.com.',
@@ -424,7 +491,7 @@ const siteKey = IS_PREVIEW ? TEST_SITE_KEY : TURNSTILE_SITE_KEY;
         // Nothing saved. Leave the form empty.
       }
       const step1Done = Array.from(step1.querySelectorAll<HTMLInputElement>('input[required]')).every((el) => el.value.trim());
-      form.classList.toggle('on-step-2', step1Done && error !== 'email');
+      form.classList.toggle('on-step-2', step1Done && error !== 'email' && error !== 'phone');
     }
   }
 </script>

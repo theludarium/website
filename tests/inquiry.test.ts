@@ -30,10 +30,13 @@ const team = {
 };
 const store = {
   service: 'cube-stores',
-  name: 'Jo Park',
+  first_name: 'Jo',
+  last_name: 'Park',
   email: 'jo@example.com',
+  phone: '(317) 555-0142',
   company: 'Good Games',
-  city: 'Indianapolis, IN',
+  city: 'Indianapolis',
+  state: 'IN',
   role: 'Owner',
   cube_night: 'No Cube night yet',
   format: 'Strategy Session',
@@ -191,7 +194,10 @@ test('a complete store inquiry parses without a team size', () => {
   const inquiry = parseInquiry(formOf(store)) as Inquiry;
   assert.equal(inquiry.service, 'cube-stores');
   assert.equal(inquiry.company, 'Good Games');
-  assert.equal(inquiry.city, 'Indianapolis, IN');
+  assert.equal(inquiry.name, 'Jo Park');
+  assert.equal(inquiry.phone, '(317) 555-0142');
+  assert.equal(inquiry.city, 'Indianapolis');
+  assert.equal(inquiry.state, 'IN');
   assert.equal(inquiry.cubeNight, 'No Cube night yet');
   assert.equal(inquiry.format, 'Strategy Session');
   assert.equal(inquiry.teamSize, '');
@@ -204,14 +210,32 @@ test('a store may leave the open question blank, and a team size is ignored', ()
   assert.match(emailText(inquiry), /What a win looks like:\n\(left blank\)/);
 });
 
-test('a store inquiry needs the store, city, role, and answers from the lists', () => {
-  for (const key of ['name', 'email', 'company', 'city', 'role', 'cube_night', 'format', 'timing']) {
+test('a store inquiry needs both names, phone, store, city, state, role, and answers from the lists', () => {
+  for (const key of ['first_name', 'last_name', 'email', 'phone', 'company', 'city', 'state', 'role', 'cube_night', 'format', 'timing']) {
     assert.deepEqual(parseInquiry(formOf({ ...store, [key]: '' })), { error: 'missing' }, key);
   }
   assert.deepEqual(parseInquiry(formOf({ ...store, cube_night: 'Maybe' })), { error: 'missing' });
   assert.deepEqual(parseInquiry(formOf({ ...store, format: 'Table Session' })), { error: 'missing' });
   assert.deepEqual(parseInquiry(formOf({ ...store, email: 'jo@' })), { error: 'email' });
   assert.deepEqual(parseInquiry(formOf({ ...store, city: 'x'.repeat(101) })), { error: 'long' });
+  assert.deepEqual(parseInquiry(formOf({ ...store, state: 'x'.repeat(51) })), { error: 'long' });
+});
+
+test('a store phone number needs 7 to 15 digits and only phone punctuation', () => {
+  for (const phone of ['317-555-0142', '+1 317 555 0142', '(317) 555.0142', '5550142']) {
+    assert.ok(!('error' in parseInquiry(formOf({ ...store, phone }))), phone);
+  }
+  for (const phone of ['555-01', 'call me', '317 555 0142 ext 4', '1'.repeat(16)]) {
+    assert.deepEqual(parseInquiry(formOf({ ...store, phone })), { error: 'phone' }, phone);
+  }
+});
+
+test('the team forms still take one name field and ask for no phone', () => {
+  const inquiry = parseInquiry(formOf(team)) as Inquiry;
+  assert.equal(inquiry.name, 'Sam Rivera');
+  assert.equal(inquiry.phone, '');
+  assert.equal(inquiry.state, '');
+  assert.ok(!/Phone:/.test(emailText(inquiry)));
 });
 
 test('every format and stage the form offers is accepted', () => {
@@ -225,13 +249,16 @@ test('every format and stage the form offers is accepted', () => {
   assert.ok(TEAM_SIZES.length > 0);
 });
 
-test('the store email names the store, city, stage and format, and never a team size', () => {
+test('the store email names the person, phone, store, city, state, stage and format, and never a team size', () => {
   const inquiry = parseInquiry(formOf(store)) as Inquiry;
   assert.equal(subjectOf(inquiry), 'Cube night inquiry: Good Games (Strategy Session)');
   const text = emailText(inquiry);
   assert.match(text, /^New Cube night inquiry from theludarium\.com\n/);
   assert.match(text, /Store:\s+Good Games/);
-  assert.match(text, /City:\s+Indianapolis, IN/);
+  assert.match(text, /Name:\s+Jo Park/);
+  assert.match(text, /Phone:\s+\(317\) 555-0142/);
+  assert.match(text, /City:\s+Indianapolis\n/);
+  assert.match(text, /State:\s+IN\n/);
   assert.match(text, /Cube night:\s+No Cube night yet/);
   assert.match(text, /Format:\s+Strategy Session/);
   assert.match(text, /A weekly night that runs without me\./);
