@@ -129,7 +129,7 @@ Card games are the easiest place to start, because most people already know at l
 Games bridge generations better than almost anything. Grandparents bring patience and experience; kids bring energy and fresh eyes. Look for games where young and old can play as equals.
 
 - **[Kingdomino](https://www.amazon.com/dp/B01N3A4070?tag=cubecommonw0a-20) and Qwirkle:** simple enough for a 7-year-old, interesting for an adult.
-- **[Just One](https://www.amazon.com/dp/B07GJ7NDZQ?tag=cubecommonw0a-20) and Codenames:** play in mixed teams so grandparents and grandkids work together.
+- **[Just One](https://www.amazon.com/dp/B0GWN8YVXS?tag=cubecommonw0a-20) and Codenames:** play in mixed teams so grandparents and grandkids work together.
 - **Dominoes and card games:** teach a classic you grew up with, and pass it on.
 - **Ticket to Ride:** a long-time family favorite that kids pick up fast.
 

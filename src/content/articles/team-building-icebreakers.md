@@ -10,7 +10,7 @@ topPicksHeading: "Want the boxed versions?"
 topPicks:
   - name: "Just One"
     who: "The game behind One-Clue Guess. Cooperative, and great for a mixed team."
-    href: "https://www.amazon.com/dp/B07GJ7NDZQ?tag=cubecommonw0a-20"
+    href: "https://www.amazon.com/dp/B0GWN8YVXS?tag=cubecommonw0a-20"
   - name: "Wavelength"
     who: "The game behind the Spectrum Line. Teams argue over where an answer lands."
     href: "https://www.amazon.com/dp/B07T446163?tag=cubecommonw0a-20"
@@ -24,7 +24,7 @@ The best team building icebreakers are tiny games. A game gives people a job, a 
 
 **Who this is for:** managers, facilitators, and HR or L&D leads who need to warm up a meeting, an offsite, or a new team without making anyone squirm. Every pick works with no prep, and none needs a box. If you want boxed versions to keep in the office, these three are the best:
 
-- [Just One](https://www.amazon.com/dp/B07GJ7NDZQ?tag=cubecommonw0a-20) for mixed teams. It is cooperative, so the whole table wins together.
+- [Just One](https://www.amazon.com/dp/B0GWN8YVXS?tag=cubecommonw0a-20) for mixed teams. It is cooperative, so the whole table wins together.
 - [Wavelength](https://www.amazon.com/dp/B07T446163?tag=cubecommonw0a-20) for teams that like a friendly debate.
 - [Telestrations](https://www.amazon.com/dp/B0F699VTB2?tag=cubecommonw0a-20) for a big group that needs a laugh. The 12-player box seats a whole team.
 
@@ -93,7 +93,7 @@ These take a little more time and set up a workshop or planning session well.
 
 **Time:** 10 to 15 minutes. **Group size:** tables of 4 to 7. **Gear:** sticky notes and pens.
 
-Inspired by the party game [Just One](https://www.amazon.com/dp/B07GJ7NDZQ?tag=cubecommonw0a-20), which won the Spiel des Jahres in 2019. One person at each table is the guesser and closes their eyes. Everyone else sees a secret word and writes a one-word clue. Before the guesser looks, the writers compare clues and remove any that match. The guesser gets one try from the clues that are left. Rotate the guesser. It is cooperative, so the whole table wins or misses together, and it quietly teaches the value of thinking differently from the person next to you.
+Inspired by the party game [Just One](https://www.amazon.com/dp/B0GWN8YVXS?tag=cubecommonw0a-20), which won the Spiel des Jahres in 2019. One person at each table is the guesser and closes their eyes. Everyone else sees a secret word and writes a one-word clue. Before the guesser looks, the writers compare clues and remove any that match. The guesser gets one try from the clues that are left. Rotate the guesser. It is cooperative, so the whole table wins or misses together, and it quietly teaches the value of thinking differently from the person next to you.
 
 ### 6. The Spectrum Line
 

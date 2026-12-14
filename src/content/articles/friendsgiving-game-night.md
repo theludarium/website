@@ -10,7 +10,7 @@ A Friendsgiving game night works best with three short acts: a quick opener whil
 
 Friendsgiving is a different crowd than family Thanksgiving. Everyone is an adult, most people know each other, and the group is often bigger than any game box expects. That gives you more room to be clever, a little competitive, and a little rude.
 
-**The quick answer:** open with [Herd Mentality](https://www.amazon.com/dp/B093HBBMPT?tag=cubecommonw0a-20) or [Just One](https://www.amazon.com/dp/B07GJ7NDZQ?tag=cubecommonw0a-20), make [Wavelength](https://www.amazon.com/dp/B07T446163?tag=cubecommonw0a-20) or [Codenames](https://www.amazon.com/dp/B014Q1XX9S?tag=cubecommonw0a-20) the main event, and close with [Telestrations](https://www.amazon.com/dp/B0F699VTB2?tag=cubecommonw0a-20) or [Skull](https://www.amazon.com/dp/B08R2BPLSN?tag=cubecommonw0a-20). If the group is seven or more and cannot agree, let them vote from their phones with [Game Night Madness](/game-night-madness/).
+**The quick answer:** open with [Herd Mentality](https://www.amazon.com/dp/B093HBBMPT?tag=cubecommonw0a-20) or [Just One](https://www.amazon.com/dp/B0GWN8YVXS?tag=cubecommonw0a-20), make [Wavelength](https://www.amazon.com/dp/B07T446163?tag=cubecommonw0a-20) or [Codenames](https://www.amazon.com/dp/B014Q1XX9S?tag=cubecommonw0a-20) the main event, and close with [Telestrations](https://www.amazon.com/dp/B0F699VTB2?tag=cubecommonw0a-20) or [Skull](https://www.amazon.com/dp/B08R2BPLSN?tag=cubecommonw0a-20). If the group is seven or more and cannot agree, let them vote from their phones with [Game Night Madness](/game-night-madness/).
 
 ## What makes a good Friendsgiving game?
 

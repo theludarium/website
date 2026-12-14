@@ -18,7 +18,7 @@ After-work events exclude people. Parents, commuters, caregivers, and anyone wit
 
 Lunch also sets a natural limit. Sixty minutes, hard stop. That limit shapes which games work, and it is a good thing: short games, quick teaches, and people leaving while they still want more.
 
-A few teams run it as a half-hour. That is tight but workable with games like [Sushi Go!](https://www.amazon.com/dp/B00J57VU44?tag=cubecommonw0a-20) or [Just One](https://www.amazon.com/dp/B07GJ7NDZQ?tag=cubecommonw0a-20). Forty-five to sixty minutes is the sweet spot.
+A few teams run it as a half-hour. That is tight but workable with games like [Sushi Go!](https://www.amazon.com/dp/B00J57VU44?tag=cubecommonw0a-20) or [Just One](https://www.amazon.com/dp/B0GWN8YVXS?tag=cubecommonw0a-20). Forty-five to sixty minutes is the sweet spot.
 
 ## What does a workplace game club need to start?
 

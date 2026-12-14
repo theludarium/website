@@ -66,7 +66,7 @@ One big table, one game of bluffing. [The Resistance: Avalon](https://www.amazon
 
 ### 8. Potluck and Party Night
 
-Food first, games second, lightweight only. [Wavelength](https://www.amazon.com/dp/B07T446163?tag=cubecommonw0a-20), [Just One](https://www.amazon.com/dp/B07GJ7NDZQ?tag=cubecommonw0a-20), [Telestrations](https://www.amazon.com/dp/B0F699VTB2?tag=cubecommonw0a-20), Codenames. Everyone brings a dish; the host provides nothing but a table.
+Food first, games second, lightweight only. [Wavelength](https://www.amazon.com/dp/B07T446163?tag=cubecommonw0a-20), [Just One](https://www.amazon.com/dp/B0GWN8YVXS?tag=cubecommonw0a-20), [Telestrations](https://www.amazon.com/dp/B0F699VTB2?tag=cubecommonw0a-20), Codenames. Everyone brings a dish; the host provides nothing but a table.
 
 **The rule:** no game may require reading more than one page of rules. This is the theme for partners and roommates who "don't really play games."
 

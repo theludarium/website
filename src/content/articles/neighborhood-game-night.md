@@ -49,7 +49,7 @@ The games for a neighborhood night need to pass three tests: teachable in three 
 | Codenames | 4 to 8+ | Team-based, all conversation, easy to join mid-game |
 | [Wavelength](https://www.amazon.com/dp/B07T446163?tag=cubecommonw0a-20) | 2 to 12 | Runs on opinions; everyone has one |
 | [Telestrations](https://www.amazon.com/dp/B0F699VTB2?tag=cubecommonw0a-20) | 4 to 8 (12 with the big box) | Drawing badly is the fun; zero skill barrier |
-| [Just One](https://www.amazon.com/dp/B07GJ7NDZQ?tag=cubecommonw0a-20) | 3 to 7 | Cooperative, gentle, nobody loses |
+| [Just One](https://www.amazon.com/dp/B0GWN8YVXS?tag=cubecommonw0a-20) | 3 to 7 | Cooperative, gentle, nobody loses |
 | [Sushi Go Party!](https://www.amazon.com/dp/B01CETNKE2?tag=cubecommonw0a-20) | 2 to 8 | Fast card game, cute, three-minute teach |
 | [Azul](https://www.amazon.com/dp/B077MZ2MPW?tag=cubecommonw0a-20) | 2 to 4 | For a quieter side table |
 

@@ -22,7 +22,7 @@ The hard part is that you cannot mandate it. Telling people "this is a safe spac
 
 ## Why does a game produce that evidence so quickly?
 
-A game is a machine for generating small, public risks with no real cost. Consider what happens in one round of [Just One](https://www.amazon.com/dp/B07GJ7NDZQ?tag=cubecommonw0a-20):
+A game is a machine for generating small, public risks with no real cost. Consider what happens in one round of [Just One](https://www.amazon.com/dp/B0GWN8YVXS?tag=cubecommonw0a-20):
 
 Everyone writes a one-word clue for the guesser. Duplicate clues get removed. The guesser sees what is left and guesses. Sometimes the guess is wrong. Sometimes someone's clue was so odd that it got everyone laughing. Sometimes the senior person's clue was the one that got eliminated because it was too obvious.
 

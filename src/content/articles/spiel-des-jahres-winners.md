@@ -130,7 +130,7 @@ An award is a snapshot of one year. Some winners from the 1980s are hard to find
 
 **[Codenames](https://www.amazon.com/dp/B014Q1XX9S?tag=cubecommonw0a-20) (2016).** Two teams, one clue-giver each, a grid of words. It works for 4 to 8 or more and still runs at holiday parties everywhere. See our [Codenames course](/academy/codenames/).
 
-**[Just One](https://www.amazon.com/dp/B07GJ7NDZQ?tag=cubecommonw0a-20) (2019).** A cooperative word game for 3 to 7: everyone writes a one-word clue, and matching clues cancel. The gentlest way to bring a whole group into a game.
+**[Just One](https://www.amazon.com/dp/B0GWN8YVXS?tag=cubecommonw0a-20) (2019).** A cooperative word game for 3 to 7: everyone writes a one-word clue, and matching clues cancel. The gentlest way to bring a whole group into a game.
 
 **[Dixit](https://www.amazon.com/dp/B09BSP7B7V?tag=cubecommonw0a-20) (2010).** Dreamlike art cards and clues that should be neither too obvious nor too obscure. Still the best "creative" party game for mixed groups.
 

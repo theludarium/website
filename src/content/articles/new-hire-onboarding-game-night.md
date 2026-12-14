@@ -40,7 +40,7 @@ Aim for one new hire for every two or three existing employees. Too many new hir
 
 ### Who you invite from the existing team
 
-Not just the new hire's manager and immediate team. Invite people from the departments they will depend on: the finance person who approves their expenses, the IT person who fixes their laptop, the ops lead they will email every week. One hour of playing [Just One](https://www.amazon.com/dp/B07GJ7NDZQ?tag=cubecommonw0a-20) with the IT person is worth a dozen tickets.
+Not just the new hire's manager and immediate team. Invite people from the departments they will depend on: the finance person who approves their expenses, the IT person who fixes their laptop, the ops lead they will email every week. One hour of playing [Just One](https://www.amazon.com/dp/B0GWN8YVXS?tag=cubecommonw0a-20) with the IT person is worth a dozen tickets.
 
 ### Table size and rotation
 

@@ -51,7 +51,7 @@ With that in mind, some reliable picks:
 
 **[The Crew](https://link.amazon/B099S9RKf).** Short missions, cooperative, and a built-in reason to pay attention to every card played. When a mission fails you just start another one.
 
-**[Just One](https://www.amazon.com/dp/B07GJ7NDZQ?tag=cubecommonw0a-20).** A cooperative word game where every player writes at once. Zero downtime, lots of laughing.
+**[Just One](https://www.amazon.com/dp/B0GWN8YVXS?tag=cubecommonw0a-20).** A cooperative word game where every player writes at once. Zero downtime, lots of laughing.
 
 **[Wavelength](https://www.amazon.com/dp/B07T446163?tag=cubecommonw0a-20).** Fast rounds, a physical dial, and everyone shouting guesses. Works even for people who think they don't like games.
 

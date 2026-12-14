@@ -90,7 +90,7 @@ The campaign co-op, with dozens of scenarios, character retirement, and a box yo
 
 | Game | Players | Approx. time | Weight | Best for |
 |---|---|---|---|---|
-| [Just One](https://www.amazon.com/dp/B07GJ7NDZQ?tag=cubecommonw0a-20) | 3 to 7 | 20 min | Very light | Parties, mixed ages |
+| [Just One](https://www.amazon.com/dp/B0GWN8YVXS?tag=cubecommonw0a-20) | 3 to 7 | 20 min | Very light | Parties, mixed ages |
 | [The Mind](https://www.amazon.com/dp/B07C4F3KLF?tag=cubecommonw0a-20) | 2 to 4 | 20 min | Very light | A quiet, strange laugh |
 | [Forbidden Island](https://www.amazon.com/dp/B003D7F4YY?tag=cubecommonw0a-20) | 2 to 4 | 30 min | Light | Families, first co-op |
 | Hanabi | 2 to 5 | 25 min | Light | Thinkers, small groups |

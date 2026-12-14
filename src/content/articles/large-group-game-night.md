@@ -22,7 +22,7 @@ A good mix for a room of forty:
 
 | Type | How many tables | Examples | Why |
 |---|---|---|---|
-| Party games, 6 to 10 players | 3 | [Codenames](https://www.amazon.com/dp/B014Q1XX9S?tag=cubecommonw0a-20), [Wavelength](https://www.amazon.com/dp/B07T446163?tag=cubecommonw0a-20), [Just One](https://www.amazon.com/dp/B07GJ7NDZQ?tag=cubecommonw0a-20), [Telestrations](https://www.amazon.com/dp/B0F699VTB2?tag=cubecommonw0a-20) | Absorb a crowd fast, teach in two minutes |
+| Party games, 6 to 10 players | 3 | [Codenames](https://www.amazon.com/dp/B014Q1XX9S?tag=cubecommonw0a-20), [Wavelength](https://www.amazon.com/dp/B07T446163?tag=cubecommonw0a-20), [Just One](https://www.amazon.com/dp/B0GWN8YVXS?tag=cubecommonw0a-20), [Telestrations](https://www.amazon.com/dp/B0F699VTB2?tag=cubecommonw0a-20) | Absorb a crowd fast, teach in two minutes |
 | Light strategy, 3 to 5 players | 4 | [Azul](https://www.amazon.com/dp/B077MZ2MPW?tag=cubecommonw0a-20), [Ticket to Ride](https://www.amazon.com/dp/0975277324?tag=cubecommonw0a-20), [Sushi Go](https://www.amazon.com/dp/B00J57VU44?tag=cubecommonw0a-20), [Kingdomino](https://www.amazon.com/dp/B01N3A4070?tag=cubecommonw0a-20) | The middle of the room |
 | Dexterity or quick-fire | 2 | [Rhino Hero](https://www.amazon.com/dp/B006ZBLFHA?tag=cubecommonw0a-20), [Klask](https://www.amazon.com/dp/B07PKJZQ9G?tag=cubecommonw0a-20), [Jenga](https://www.amazon.com/dp/B09TBG3G5L?tag=cubecommonw0a-20) | Standing tables, no commitment |
 | One big-table game | 1 | [Werewolf](https://www.amazon.com/dp/B00HS7GG5G?tag=cubecommonw0a-20), Two Rooms and a Boom | A 15-to-20-person event in the second hour |

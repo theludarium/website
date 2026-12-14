@@ -44,7 +44,7 @@ Not all games are equal here. Some produce a satisfying session and nothing memo
 | Betrayal and negotiation | Someone made a deal and broke it | Catan, [Diplomacy](https://www.amazon.com/dp/B0BRYLYW1Q?tag=cubecommonw0a-20), [Cosmic Encounter](https://www.amazon.com/dp/1589944968?tag=cubecommonw0a-20) |
 | Shared failure | Everyone lost together on the last turn | Pandemic, [The Crew](https://link.amazon/B099S9RKf), [Forbidden Island](https://www.amazon.com/dp/B003D7F4YY?tag=cubecommonw0a-20) |
 | Public blunder | One move everyone watched go wrong | Ticket to Ride, Azul, [Wingspan](https://www.amazon.com/dp/B07YQ641NQ?tag=cubecommonw0a-20) |
-| Mind reading | A clue that should not have worked, did | Codenames, Wavelength, [Just One](https://www.amazon.com/dp/B07GJ7NDZQ?tag=cubecommonw0a-20) |
+| Mind reading | A clue that should not have worked, did | Codenames, Wavelength, [Just One](https://www.amazon.com/dp/B0GWN8YVXS?tag=cubecommonw0a-20) |
 | Long campaign | A character or saga that spanned months | [Gloomhaven](https://www.amazon.com/dp/B01LZXVN4P?tag=cubecommonw0a-20), D&D, [Pandemic Legacy](https://www.amazon.com/dp/B00TQ5SEAI?tag=cubecommonw0a-20) |
 
 Notice that the pure optimization games, the quiet heads-down puzzles, show up less. They are good games. They just produce fewer moments that six people witness together. A table that plays only solitaire-style games may be having a good time and building few stories.

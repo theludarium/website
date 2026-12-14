@@ -83,7 +83,7 @@ Address it directly only when calm, and keep it short: "When you move your piece
 | Outfoxed!, Forbidden Island, The Crew | Cooperative. No one to lose to. | Monopoly, Risk | Elimination and slow, visible collapse. |
 | [Sushi Go!](https://www.amazon.com/dp/B00J57VU44?tag=cubecommonw0a-20), Dragomino, Rhino Hero | Short and lucky. Many results per hour. | Chess, checkers | Pure skill. The adult always wins or obviously throws it. |
 | Kingdomino, Ticket to Ride, Azul | Hidden scores. No slow dread. | Uno, Sorry!, Trouble | Direct attacks. The child gets targeted and feels it personally. |
-| [Telestrations](https://www.amazon.com/dp/B0F699VTB2?tag=cubecommonw0a-20), [Just One](https://www.amazon.com/dp/B07GJ7NDZQ?tag=cubecommonw0a-20) | Nobody really wins or loses. Just laughs. | Any game over an hour | One big loss after a long investment. |
+| [Telestrations](https://www.amazon.com/dp/B0F699VTB2?tag=cubecommonw0a-20), [Just One](https://www.amazon.com/dp/B0GWN8YVXS?tag=cubecommonw0a-20) | Nobody really wins or loses. Just laughs. | Any game over an hour | One big loss after a long investment. |
 
 Avoid anything where players can target each other directly. A kid who has to win experiences a "take that" card as a personal attack, and the sibling who played it knows exactly what they are doing. We have more on that dynamic in [cooperative games for siblings who fight](/articles/cooperative-games-for-kids/).
 

@@ -58,7 +58,7 @@ Big Potato also sells a Christmas Expansion with 100 festive questions that shuf
 
 ### Just One
 
-[Just One](https://www.amazon.com/dp/B07GJ7NDZQ?tag=cubecommonw0a-20) is a cooperative word game. One player has a mystery word, and everyone else writes a one-word clue for it. Before the guesser looks, any matching clues are erased. So the obvious clue cancels itself out, and the table has to get creative. It plays 3 to 7, ages 8 and up, in about twenty minutes, and lists for about $25. Nobody loses alone, which suits a group of near strangers.
+[Just One](https://www.amazon.com/dp/B0GWN8YVXS?tag=cubecommonw0a-20) is a cooperative word game. One player has a mystery word, and everyone else writes a one-word clue for it. Before the guesser looks, any matching clues are erased. So the obvious clue cancels itself out, and the table has to get creative. It plays 3 to 7, ages 8 and up, in about twenty minutes, and lists for about $25. Nobody loses alone, which suits a group of near strangers.
 
 ### The Chameleon
 

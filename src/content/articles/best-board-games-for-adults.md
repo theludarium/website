@@ -59,7 +59,7 @@ The last point matters most. Adults want to feel smart. A game that lets a first
 | [Azul](https://www.amazon.com/dp/B077MZ2MPW?tag=cubecommonw0a-20) | 2 to 4 | 30 to 45 min | A quiet table | Beautiful tiles, one simple rule, surprising depth |
 | [Ticket to Ride](https://www.amazon.com/dp/0975277324?tag=cubecommonw0a-20) | 2 to 5 | 45 to 60 min | Families and first-timers | Collect cards, build train routes, feel clever |
 | [The Crew](https://link.amazon/B099S9RKf) | 2 to 5 | 20 min | Card players | A card game where you win or lose together |
-| [Just One](https://www.amazon.com/dp/B07GJ7NDZQ?tag=cubecommonw0a-20) | 3 to 7 | 20 min | Anyone afraid of losing | Cooperative word game, no one looks bad |
+| [Just One](https://www.amazon.com/dp/B0GWN8YVXS?tag=cubecommonw0a-20) | 3 to 7 | 20 min | Anyone afraid of losing | Cooperative word game, no one looks bad |
 | [Splendor](https://www.amazon.com/dp/B00IZEUFIA?tag=cubecommonw0a-20) | 2 to 4 | 30 min | Planners | Gem chips and a satisfying engine |
 | [Sushi Go!](https://www.amazon.com/dp/B00J57VU44?tag=cubecommonw0a-20) | 2 to 5 | 15 min | Short attention spans | Pass cards, collect sets, done in a quarter hour |
 | [Skull](https://www.amazon.com/dp/B08R2BPLSN?tag=cubecommonw0a-20) | 3 to 6 | 15 to 30 min | A night with drinks | Pure bluffing with four discs each |

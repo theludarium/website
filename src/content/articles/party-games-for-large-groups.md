@@ -32,7 +32,7 @@ The most common mistake is trying to stretch a four-player game to eight. It is 
 |---|---|---|---|
 | Codenames | 4 to 8+ | 15 min | Two teams, any size, one grid of words |
 | Wavelength | 2 to 12 | 30 min | Debate where a clue lands on a spectrum |
-| [Just One](https://www.amazon.com/dp/B07GJ7NDZQ?tag=cubecommonw0a-20) | 3 to 7 (more with house rules) | 20 min | Cooperative clues, big laughs |
+| [Just One](https://www.amazon.com/dp/B0GWN8YVXS?tag=cubecommonw0a-20) | 3 to 7 (more with house rules) | 20 min | Cooperative clues, big laughs |
 | Telestrations | 4 to 8 (12 with Party Pack) | 30 min | Telephone meets Pictionary |
 | Monikers | 4 to 16 | 30 to 60 min | Celebrity in three escalating rounds |
 | Werewolf / [One Night Ultimate Werewolf](https://www.amazon.com/dp/B00HS7GG5G?tag=cubecommonw0a-20) | 3 to 10 | 10 min | Hidden roles, accusations, ten-minute rounds |

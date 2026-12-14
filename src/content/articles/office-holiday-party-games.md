@@ -42,7 +42,7 @@ An office party is not a party among friends. People are there with their manage
 
 ### Just One
 
-[Just One](https://www.amazon.com/dp/B07GJ7NDZQ?tag=cubecommonw0a-20) is cooperative, so the whole table is on one side. One person guesses a mystery word while everyone else writes a one-word clue. Matching clues cancel out before the guesser sees them. It plays 3 to 7, ages 8 and up, in about twenty minutes, for about $25. For a bigger party, run two or three copies at separate tables.
+[Just One](https://www.amazon.com/dp/B0GWN8YVXS?tag=cubecommonw0a-20) is cooperative, so the whole table is on one side. One person guesses a mystery word while everyone else writes a one-word clue. Matching clues cancel out before the guesser sees them. It plays 3 to 7, ages 8 and up, in about twenty minutes, for about $25. For a bigger party, run two or three copies at separate tables.
 
 ### Herd Mentality
 

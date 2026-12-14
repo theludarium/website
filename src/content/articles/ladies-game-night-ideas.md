@@ -49,7 +49,7 @@ Each pick lists its player count and roughly how long one game takes. We chose g
 
 #### 2. Just One (3 to 7 players, 20 minutes)
 
-[Just One](https://www.amazon.com/dp/B07GJ7NDZQ?tag=cubecommonw0a-20) is a cooperative word game that won the 2019 Spiel des Jahres, Germany's top game award. Everyone writes a one-word clue to help one player guess a secret word, but any duplicate clues get erased. It is gentle, clever, and perfect for friends who don't play games yet.
+[Just One](https://www.amazon.com/dp/B0GWN8YVXS?tag=cubecommonw0a-20) is a cooperative word game that won the 2019 Spiel des Jahres, Germany's top game award. Everyone writes a one-word clue to help one player guess a secret word, but any duplicate clues get erased. It is gentle, clever, and perfect for friends who don't play games yet.
 
 #### 3. Codenames (2 to 8+ players, 15 minutes)
 

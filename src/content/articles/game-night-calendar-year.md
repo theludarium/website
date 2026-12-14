@@ -65,7 +65,7 @@ Wedding season, graduation season, and the month when attendance gets unpredicta
 
 ### July: Big-Box Party Night
 
-Holiday weekends mean half the group is away and the other half has visiting relatives. Program for a crowd of unknown size and composition: [Wavelength](https://www.amazon.com/dp/B07T446163?tag=cubecommonw0a-20), [Just One](https://www.amazon.com/dp/B07GJ7NDZQ?tag=cubecommonw0a-20), [Telestrations](https://www.amazon.com/dp/B0F699VTB2?tag=cubecommonw0a-20), Codenames. Potluck, loose start time, no game with more than one page of rules. It is the easiest month to host and the one most likely to bring a partner who "doesn't play games."
+Holiday weekends mean half the group is away and the other half has visiting relatives. Program for a crowd of unknown size and composition: [Wavelength](https://www.amazon.com/dp/B07T446163?tag=cubecommonw0a-20), [Just One](https://www.amazon.com/dp/B0GWN8YVXS?tag=cubecommonw0a-20), [Telestrations](https://www.amazon.com/dp/B0F699VTB2?tag=cubecommonw0a-20), Codenames. Potluck, loose start time, no game with more than one page of rules. It is the easiest month to host and the one most likely to bring a partner who "doesn't play games."
 
 ### August: Gen Con Debrief
 

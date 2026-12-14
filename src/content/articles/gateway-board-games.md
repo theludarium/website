@@ -105,7 +105,7 @@ Leads to: anything with trading or negotiation. Catan remains the most common fi
 
 Think about what they already enjoy.
 
-- Crossword or Wordle people: Codenames or [Just One](https://www.amazon.com/dp/B07GJ7NDZQ?tag=cubecommonw0a-20).
+- Crossword or Wordle people: Codenames or [Just One](https://www.amazon.com/dp/B0GWN8YVXS?tag=cubecommonw0a-20).
 - Puzzle people: Azul, Kingdomino, or Carcassonne.
 - Poker or card people: Sushi Go! or Splendor.
 - People who hate conflict: Pandemic or Azul.

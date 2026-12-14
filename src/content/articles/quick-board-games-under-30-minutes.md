@@ -40,7 +40,7 @@ The times below are for a table where at least one person has played before and 
 | [Kingdomino](https://www.amazon.com/dp/B01N3A4070?tag=cubecommonw0a-20) | 2 to 4 | 15 to 20 min | Build a five-by-five kingdom from dominoes |
 | [Codenames](https://www.amazon.com/dp/B014Q1XX9S?tag=cubecommonw0a-20) | 4 to 8+ | 15 min | Team word clues, teaches in a minute |
 | The Crew | 2 to 5 | 20 min | Cooperative trick-taking, one mission at a time |
-| [Just One](https://www.amazon.com/dp/B07GJ7NDZQ?tag=cubecommonw0a-20) | 3 to 7 | 20 min | Cooperative one-word clues |
+| [Just One](https://www.amazon.com/dp/B0GWN8YVXS?tag=cubecommonw0a-20) | 3 to 7 | 20 min | Cooperative one-word clues |
 | [Hanabi](https://www.amazon.com/dp/B01MXTGT21?tag=cubecommonw0a-20) | 2 to 5 | 25 min | Fireworks cards you hold facing out |
 | [Point Salad](https://www.amazon.com/dp/B07PGQKT5V?tag=cubecommonw0a-20) | 2 to 6 | 15 to 30 min | Draft vegetables, score sets, done |
 | [6 nimmt!](https://www.amazon.com/dp/B0CYTGQG9J?tag=cubecommonw0a-20) | 2 to 10 | 20 to 30 min | Simultaneous card play, avoid the bull heads |

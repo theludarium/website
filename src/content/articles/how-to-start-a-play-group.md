@@ -72,7 +72,7 @@ The first three sessions decide whether this is a group or a nice idea. Keep the
 
 ### Session one: gateway games only
 
-Pull from what we call [The Teacher's Shelf](/articles/teachers-shelf/): games you can teach in five minutes to anyone. [Codenames](https://www.amazon.com/dp/B014Q1XX9S?tag=cubecommonw0a-20), [Sushi Go!](https://www.amazon.com/dp/B00J57VU44?tag=cubecommonw0a-20), [Just One](https://www.amazon.com/dp/B07GJ7NDZQ?tag=cubecommonw0a-20), [Ticket to Ride](https://www.amazon.com/dp/0975277324?tag=cubecommonw0a-20), [Azul](https://www.amazon.com/dp/B077MZ2MPW?tag=cubecommonw0a-20). Nothing with a rulebook over eight pages. The goal of session one is not a great game. It is a great evening that ends with "same time in two weeks?"
+Pull from what we call [The Teacher's Shelf](/articles/teachers-shelf/): games you can teach in five minutes to anyone. [Codenames](https://www.amazon.com/dp/B014Q1XX9S?tag=cubecommonw0a-20), [Sushi Go!](https://www.amazon.com/dp/B00J57VU44?tag=cubecommonw0a-20), [Just One](https://www.amazon.com/dp/B0GWN8YVXS?tag=cubecommonw0a-20), [Ticket to Ride](https://www.amazon.com/dp/0975277324?tag=cubecommonw0a-20), [Azul](https://www.amazon.com/dp/B077MZ2MPW?tag=cubecommonw0a-20). Nothing with a rulebook over eight pages. The goal of session one is not a great game. It is a great evening that ends with "same time in two weeks?"
 
 Play two or three short games rather than one long one. Short games give you natural breaks for food and talk, and nobody gets stuck losing for ninety minutes.
 

@@ -79,7 +79,7 @@ This is the classic game night. You want tension, table talk, and a game that ru
 If your usual gathering is a crowd, your anchor should be a party game, and it should work with people who do not think of themselves as gamers.
 
 - **[Codenames](https://www.amazon.com/dp/B014Q1XX9S?tag=cubecommonw0a-20)**, word clues in teams, scales to a whole room.
-- **[Just One](https://www.amazon.com/dp/B07GJ7NDZQ?tag=cubecommonw0a-20)**, cooperative word guessing where everyone writes a clue; impossible to lose friends over.
+- **[Just One](https://www.amazon.com/dp/B0GWN8YVXS?tag=cubecommonw0a-20)**, cooperative word guessing where everyone writes a clue; impossible to lose friends over.
 - **[Wavelength](https://www.amazon.com/dp/B07T446163?tag=cubecommonw0a-20)**, a guessing game on a spectrum that gets a room arguing happily.
 
 ## What not to buy first

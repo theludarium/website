@@ -76,7 +76,7 @@ It is real, and it is a bonus rather than the point.
 - **Reading:** Card text in games like Wingspan and Pandemic gives reluctant readers a reason to read. The motivation is the difference.
 - **Memory:** Memory-matching games for little kids, then Hanabi and Codenames for working memory in older ones.
 - **Fine motor skills:** Stacking games like [Rhino Hero](https://www.amazon.com/dp/B006ZBLFHA?tag=cubecommonw0a-20) and [Animal Upon Animal](https://www.amazon.com/dp/B0DD2JZSML?tag=cubecommonw0a-20) for the under-sevens.
-- **Vocabulary:** Codenames, [Just One](https://www.amazon.com/dp/B07GJ7NDZQ?tag=cubecommonw0a-20), and [Dixit](https://www.amazon.com/dp/B09BSP7B7V?tag=cubecommonw0a-20) all stretch word knowledge in both directions.
+- **Vocabulary:** Codenames, [Just One](https://www.amazon.com/dp/B0GWN8YVXS?tag=cubecommonw0a-20), and [Dixit](https://www.amazon.com/dp/B09BSP7B7V?tag=cubecommonw0a-20) all stretch word knowledge in both directions.
 
 There is some research suggesting that board game play helps numeracy in young children. In a [Carnegie Mellon and University of Maryland study](https://www.edweek.org/education/study-board-games-boost-preschoolers-math-skills/2009/08) of 88 Head Start preschoolers, a few short sessions with a simple number-line board game improved children's grasp of number and magnitude, with the biggest gains for the kids who started furthest behind. The studies tend to be small, though, and the games studied are much simpler than the ones in this article. Treat it as a nice side effect. The social skills are the main course.
 

@@ -43,7 +43,7 @@ The most common table in most homes is two people, and most big games are tuned 
 
 ### Party (6+)
 
-Sooner or later eight people are in your living room, half of whom do not think of themselves as gamers. The party role has to scale to a crowd, teach in two minutes, and make the room laugh. [Codenames](https://www.amazon.com/dp/B014Q1XX9S?tag=cubecommonw0a-20), [Just One](https://www.amazon.com/dp/B07GJ7NDZQ?tag=cubecommonw0a-20), and [Wavelength](https://www.amazon.com/dp/B07T446163?tag=cubecommonw0a-20) all do this. No strategy game does, no matter how good it is.
+Sooner or later eight people are in your living room, half of whom do not think of themselves as gamers. The party role has to scale to a crowd, teach in two minutes, and make the room laugh. [Codenames](https://www.amazon.com/dp/B014Q1XX9S?tag=cubecommonw0a-20), [Just One](https://www.amazon.com/dp/B0GWN8YVXS?tag=cubecommonw0a-20), and [Wavelength](https://www.amazon.com/dp/B07T446163?tag=cubecommonw0a-20) all do this. No strategy game does, no matter how good it is.
 
 ### Co-op
 

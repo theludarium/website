@@ -56,7 +56,7 @@ Here are the games that pass the test, grouped by what they are good at.
 | Codenames | 10+ | 4+ | 15 min | Teams mix ages. Everyone contributes a guess. |
 | [Sushi Go](https://www.amazon.com/dp/B00J57VU44?tag=cubecommonw0a-20) | 8+ | 2 to 5 | 15 min | Pass cards, collect sets. Teaches in two minutes. |
 | [Kingdomino](https://www.amazon.com/dp/B01N3A4070?tag=cubecommonw0a-20) | 8+ | 2 to 4 | 15 min | Dominoes meets map-building. Almost no text. |
-| [Just One](https://www.amazon.com/dp/B07GJ7NDZQ?tag=cubecommonw0a-20) | 8+ | 3 to 7 | 20 min | Cooperative word game. Nobody loses alone. |
+| [Just One](https://www.amazon.com/dp/B0GWN8YVXS?tag=cubecommonw0a-20) | 8+ | 3 to 7 | 20 min | Cooperative word game. Nobody loses alone. |
 | [Qwirkle](https://www.amazon.com/dp/1933054395?tag=cubecommonw0a-20) | 6+ | 2 to 4 | 45 min | Shapes and colors. Accessible to the youngest and oldest. |
 | [Carcassonne](https://www.amazon.com/dp/B00NX627HW?tag=cubecommonw0a-20) | 7+ | 2 to 5 | 35 min | Tile laying. Kids love placing meeples; adults love the scoring. |
 | [Catan](https://www.amazon.com/dp/B0DYK1ZH2D?tag=cubecommonw0a-20) | 10+ | 3 to 4 | 60 to 90 min | Trading creates talk. Best when the youngest is 10 or older. |

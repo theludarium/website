@@ -73,7 +73,7 @@ The table below uses the "Best" result from each game's BGG poll as of November 
 | [Patchwork](https://www.amazon.com/dp/B0FPXTLZ21?tag=cubecommonw0a-20)  | 2 | 2 | A quilting duel in under 30 minutes. |
 | [Jaipur](https://www.amazon.com/dp/B07SRMXRZB?tag=cubecommonw0a-20)  | 2 | 2 | A quick trading duel. |
 | [Wavelength](https://www.amazon.com/dp/B07T446163?tag=cubecommonw0a-20)  | 2 to 12 | 6 | Two teams make the debate. |
-| [Just One](https://www.amazon.com/dp/B07GJ7NDZQ?tag=cubecommonw0a-20)  | 3 to 7 | 6 | More clue-givers, more duplicate clues to cancel. |
+| [Just One](https://www.amazon.com/dp/B0GWN8YVXS?tag=cubecommonw0a-20)  | 3 to 7 | 6 | More clue-givers, more duplicate clues to cancel. |
 | [Cartographers](https://www.amazon.com/dp/B07PDNNLGR?tag=cubecommonw0a-20)  | 1 to 100 | 4 | A flip-and-write; any number can draw, but four is the poll's pick. |
 | [The Quacks of Quedlinburg](https://www.amazon.com/dp/B08T21DYKV?tag=cubecommonw0a-20)  | 2 to 4 | 4 | Everyone draws at once, so four costs little time. |
 | [Agricola](https://www.amazon.com/dp/B07JZFN8WS?tag=cubecommonw0a-20)  | 1 to 4 (revised) | 4 | The 2007 edition goes to 5. Four players fight over every space. |

@@ -89,7 +89,7 @@ A practical method that works for most groups:
 1. **Count your real window.** From the time the last person usually arrives to the time the first person usually leaves. Be honest. It is shorter than you think.
 2. **Subtract thirty minutes.** Greetings, snacks, choosing a game, and the one person who is always late.
 3. **Pick games that fit the remainder using session time, not box time.** For a two-hour window, that means box times of 45 minutes or less for a group learning something new.
-4. **Have a short closer ready.** A fifteen-minute game like Codenames, [Just One](https://www.amazon.com/dp/B07GJ7NDZQ?tag=cubecommonw0a-20), or [Wavelength](https://www.amazon.com/dp/B07T446163?tag=cubecommonw0a-20) lets you end on a high note instead of a half-finished board.
+4. **Have a short closer ready.** A fifteen-minute game like Codenames, [Just One](https://www.amazon.com/dp/B0GWN8YVXS?tag=cubecommonw0a-20), or [Wavelength](https://www.amazon.com/dp/B07T446163?tag=cubecommonw0a-20) lets you end on a high note instead of a half-finished board.
 5. **Call the end before you start.** "We stop at 10 either way" removes the awkwardness later. Groups that say this out loud finish more games, not fewer.
 
 ## FAQ

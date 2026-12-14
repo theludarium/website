@@ -53,7 +53,7 @@ Not every game works remotely. The ones that do tend to share a profile: limited
 **Best over a video call:**
 - **Codenames**: the online version is free and the game is all talking anyway.
 - **Wavelength**: opinions and arguments translate perfectly.
-- **[Just One](https://www.amazon.com/dp/B07GJ7NDZQ?tag=cubecommonw0a-20)**: everyone writes a clue on paper and holds it to the camera.
+- **[Just One](https://www.amazon.com/dp/B0GWN8YVXS?tag=cubecommonw0a-20)**: everyone writes a clue on paper and holds it to the camera.
 - **Decrypto**: a team word game that works with each team on its own call.
 
 **Best for turn-based over days:**

@@ -99,7 +99,7 @@ One box will not cover thirty people, but three will, one per table of ten to tw
 
 ### Just One, team version
 
-[Just One](https://www.amazon.com/dp/B07GJ7NDZQ?tag=cubecommonw0a-20) is a cooperative word game for 3 to 7 players, designed by Ludovic Roudy and Bruno Sautter and published by Repos Production. It won the Spiel des Jahres in 2019. One player guesses a mystery word while the others each write a one-word clue. Any matching clues are cancelled before the guesser sees them.
+[Just One](https://www.amazon.com/dp/B0GWN8YVXS?tag=cubecommonw0a-20) is a cooperative word game for 3 to 7 players, designed by Ludovic Roudy and Bruno Sautter and published by Repos Production. It won the Spiel des Jahres in 2019. One player guesses a mystery word while the others each write a one-word clue. Any matching clues are cancelled before the guesser sees them.
 
 For a crowd, run it table by table with five to seven people each, using paper or small whiteboards. Or flip it for a whole-room version: the host projects a mystery word for everyone except one guesser per table, and tables race to get their guesser to the word.
 

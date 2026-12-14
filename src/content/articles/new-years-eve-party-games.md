@@ -36,7 +36,7 @@ Games fix the sag. They give people something to do with their hands and a reaso
 
 People arrive in waves, so the first hour needs games that let a new person sit down mid-game.
 
-[Just One](https://www.amazon.com/dp/B07GJ7NDZQ?tag=cubecommonw0a-20) is a cooperative word game. One player guesses a mystery word, and everyone else writes a one-word clue. The catch: any clues that match are erased before the guesser sees them. Three to seven players, about twenty minutes, ages 8 and up. Each round is short, so a latecomer joins on the next word.
+[Just One](https://www.amazon.com/dp/B0GWN8YVXS?tag=cubecommonw0a-20) is a cooperative word game. One player guesses a mystery word, and everyone else writes a one-word clue. The catch: any clues that match are erased before the guesser sees them. Three to seven players, about twenty minutes, ages 8 and up. Each round is short, so a latecomer joins on the next word.
 
 [Flip 7](https://www.amazon.com/dp/B0DWGVM7RY?tag=cubecommonw0a-20) is a push-your-luck card game for three or more. Flip cards and add them up, but a repeated number busts you. About twenty minutes, ages 8 and up. It seats a crowd, and anyone can learn it by watching one round. Our free [Flip 7 course](/academy/flip-7/) has a quick teach.
 

@@ -50,7 +50,7 @@ The Oaks buy twenty games too, but every purchase lands in a lane and nobody buy
 | Member (lane) | Purchases (illustration) |
 |---|---|
 | Oak 1 (strategy) | Catan, Wingspan, [7 Wonders](https://www.amazon.com/dp/B08F65MX4L?tag=cubecommonw0a-20), [Terraforming Mars](https://www.amazon.com/dp/B01GSYA4K2?tag=cubecommonw0a-20), Azul |
-| Oak 2 (party) | Codenames, [Just One](https://www.amazon.com/dp/B07GJ7NDZQ?tag=cubecommonw0a-20), [Wavelength](https://www.amazon.com/dp/B07T446163?tag=cubecommonw0a-20), plus two more party games |
+| Oak 2 (party) | Codenames, [Just One](https://www.amazon.com/dp/B0GWN8YVXS?tag=cubecommonw0a-20), [Wavelength](https://www.amazon.com/dp/B07T446163?tag=cubecommonw0a-20), plus two more party games |
 | Oak 3 (co-op) | Pandemic, [The Crew](https://link.amazon/B099S9RKf), [Spirit Island](https://www.amazon.com/dp/B01MUHP51S?tag=cubecommonw0a-20), plus two more co-ops |
 | Oak 4 (2-player and filler) | [Patchwork](https://www.amazon.com/dp/B0FPXTLZ21?tag=cubecommonw0a-20), [Jaipur](https://www.amazon.com/dp/B07SRMXRZB?tag=cubecommonw0a-20), [Hive](https://www.amazon.com/dp/B000EN5ZLW?tag=cubecommonw0a-20), Sushi Go!, Love Letter |
 

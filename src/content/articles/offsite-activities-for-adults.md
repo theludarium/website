@@ -41,7 +41,7 @@ Here is a shortlist of options that have worked for real teams, grouped by that 
 
 ### For getting people talking
 
-- **A hosted game session with mixed tables.** Four to six people per table, two or three short games, tables reshuffled between rounds. [Codenames](https://www.amazon.com/dp/B014Q1XX9S?tag=cubecommonw0a-20), [Wavelength](https://www.amazon.com/dp/B07T446163?tag=cubecommonw0a-20), [Just One](https://www.amazon.com/dp/B07GJ7NDZQ?tag=cubecommonw0a-20), and [Telestrations](https://www.amazon.com/dp/B0F699VTB2?tag=cubecommonw0a-20) all teach in minutes and get strangers arguing happily. Our full list is in [team-building board games that don't feel like team building](/articles/team-building-board-games/).
+- **A hosted game session with mixed tables.** Four to six people per table, two or three short games, tables reshuffled between rounds. [Codenames](https://www.amazon.com/dp/B014Q1XX9S?tag=cubecommonw0a-20), [Wavelength](https://www.amazon.com/dp/B07T446163?tag=cubecommonw0a-20), [Just One](https://www.amazon.com/dp/B0GWN8YVXS?tag=cubecommonw0a-20), and [Telestrations](https://www.amazon.com/dp/B0F699VTB2?tag=cubecommonw0a-20) all teach in minutes and get strangers arguing happily. Our full list is in [team-building board games that don't feel like team building](/articles/team-building-board-games/).
 - **Cook-together dinners.** A kitchen with stations and a menu. People who have never spoken end up negotiating over garlic.
 - **Walking meetings in pairs.** Low tech. Assign pairs across departments, give one open question, walk for thirty minutes.
 

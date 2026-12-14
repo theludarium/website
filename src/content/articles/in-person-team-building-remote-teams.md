@@ -56,7 +56,7 @@ The constraint is time. Nobody should spend twenty minutes learning rules when t
 
 **For the early-afternoon reset (15 to 30 min each):**
 
-- [Just One](https://www.amazon.com/dp/B07GJ7NDZQ?tag=cubecommonw0a-20). Cooperative, fast, impossible to embarrass yourself.
+- [Just One](https://www.amazon.com/dp/B0GWN8YVXS?tag=cubecommonw0a-20). Cooperative, fast, impossible to embarrass yourself.
 - [Wavelength](https://www.amazon.com/dp/B07T446163?tag=cubecommonw0a-20). Produces opinions and laughter immediately.
 - Codenames. Mixed teams, quick rounds, reveals thinking styles.
 

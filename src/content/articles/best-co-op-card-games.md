@@ -70,7 +70,7 @@ It plays one to five in about 20 minutes and works for families with kids old en
 
 ### 5. Regicide
 
-[Regicide](https://www.amazon.com/dp/B0CXS1171H?tag=cubecommonw0a-20) is a cooperative fantasy game played with a standard deck of 52 cards. The twelve face cards become enemies: four Jacks, then four Queens, then four Kings. You attack with number cards, and each suit has a power: hearts heal the deck, diamonds draw cards, clubs double damage, and spades shield you from the enemy's counterattack. After you attack, the enemy hits back, and you have to discard enough cards to absorb it.
+[Regicide](https://www.amazon.com/dp/B0DR34V8MC?tag=cubecommonw0a-20) is a cooperative fantasy game played with a standard deck of 52 cards. The twelve face cards become enemies: four Jacks, then four Queens, then four Kings. You attack with number cards, and each suit has a power: hearts heal the deck, diamonds draw cards, clubs double damage, and spades shield you from the enemy's counterattack. After you attack, the enemy hits back, and you have to discard enough cards to absorb it.
 
 Designed by Paul Abrahams, Luke Badger and Andy Richdale and published by Badgers from Mars, it plays one to four in 10 to 30 minutes. The rules fit on a card, and you can try it with any deck you already own before buying the illustrated edition.
 

@@ -66,7 +66,7 @@ Not every game is a good first-contact game. You want short teaches, lots of tab
 
 | Goal | Games that do it well |
 |---|---|
-| Get a big group laughing fast | Codenames, [Wavelength](https://www.amazon.com/dp/B07T446163?tag=cubecommonw0a-20), [Just One](https://www.amazon.com/dp/B07GJ7NDZQ?tag=cubecommonw0a-20), [Telestrations](https://www.amazon.com/dp/B0F699VTB2?tag=cubecommonw0a-20) |
+| Get a big group laughing fast | Codenames, [Wavelength](https://www.amazon.com/dp/B07T446163?tag=cubecommonw0a-20), [Just One](https://www.amazon.com/dp/B0GWN8YVXS?tag=cubecommonw0a-20), [Telestrations](https://www.amazon.com/dp/B0F699VTB2?tag=cubecommonw0a-20) |
 | Learn how people think | [The Crew](https://link.amazon/B099S9RKf), Pandemic, [Forbidden Island](https://www.amazon.com/dp/B003D7F4YY?tag=cubecommonw0a-20) (cooperative) |
 | Give quiet people a way in | [Azul](https://www.amazon.com/dp/B077MZ2MPW?tag=cubecommonw0a-20), [Cascadia](https://www.amazon.com/dp/B093H8RGXX?tag=cubecommonw0a-20), [Ticket to Ride](https://www.amazon.com/dp/0975277324?tag=cubecommonw0a-20) (low talk pressure, easy to learn) |
 | Signal you are a regular | Bring [Wingspan](https://www.amazon.com/dp/B07YQ641NQ?tag=cubecommonw0a-20) or Catan, know the rules cold, offer to teach |

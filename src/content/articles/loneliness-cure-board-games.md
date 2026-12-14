@@ -54,7 +54,7 @@ Not all games are equal here. A game that rewards the most studious player can m
 |---|---|---|---|
 | Codenames | 4 to 8+ | 15 min | Teams, laughter, no reading rules |
 | [Wavelength](https://www.amazon.com/dp/B07T446163?tag=cubecommonw0a-20) | 2 to 12 | 30 min | You learn how your friends think |
-| [Just One](https://www.amazon.com/dp/B07GJ7NDZQ?tag=cubecommonw0a-20) | 3 to 7 | 20 min | Cooperative, zero elimination |
+| [Just One](https://www.amazon.com/dp/B0GWN8YVXS?tag=cubecommonw0a-20) | 3 to 7 | 20 min | Cooperative, zero elimination |
 | Ticket to Ride | 2 to 5 | 60 min | Easy to teach, enough to talk over |
 | [The Crew](https://link.amazon/B099S9RKf) | 3 to 5 | 20 min | Quiet teamwork, builds trust fast |
 

@@ -7,7 +7,7 @@ category: Game Night
 tags: ["Thanksgiving board games", "games for Thanksgiving family gathering", "holiday board games for large groups", "games for all ages Thanksgiving", "after dinner games", "family reunion games", "Family and intergenerational play"]
 draft: false
 ---
-The best Thanksgiving board games handle three things most games cannot: a crowd of eight or more, an age range from kindergarten to retirement, and a room full of people who are tired, full, and did not come to learn rules. Codenames, Telestrations, [Just One](https://www.amazon.com/dp/B07GJ7NDZQ?tag=cubecommonw0a-20), [Wavelength](https://www.amazon.com/dp/B07T446163?tag=cubecommonw0a-20), and [Rummikub](https://www.amazon.com/dp/B00000IZJB?tag=cubecommonw0a-20) all pass. They teach in two minutes, run with big uneven groups, and let people drift in and out between pie and dishes.
+The best Thanksgiving board games handle three things most games cannot: a crowd of eight or more, an age range from kindergarten to retirement, and a room full of people who are tired, full, and did not come to learn rules. Codenames, Telestrations, [Just One](https://www.amazon.com/dp/B0GWN8YVXS?tag=cubecommonw0a-20), [Wavelength](https://www.amazon.com/dp/B07T446163?tag=cubecommonw0a-20), and [Rummikub](https://www.amazon.com/dp/B00000IZJB?tag=cubecommonw0a-20) all pass. They teach in two minutes, run with big uneven groups, and let people drift in and out between pie and dishes.
 
 **The quick answer:** if you bring one game, bring Codenames: it splits a crowd into teams and a round takes about fifteen minutes. Add Telestrations or Just One for the loud middle of the evening and Rummikub or [Qwirkle](https://www.amazon.com/dp/1933054395?tag=cubecommonw0a-20) for a quieter side table.
 

@@ -77,7 +77,7 @@ After dinner, people are full and slow. This is the time for games that seat a c
 
 ### Just One
 
-[Just One](https://www.amazon.com/dp/B07GJ7NDZQ?tag=cubecommonw0a-20) is cooperative. One person guesses a mystery word while everyone else writes a one-word clue. Matching clues get erased before the guesser sees them, so the obvious answer cancels out. It plays 3 to 7, ages 8 and up, in about twenty minutes, for about $25. Younger kids can team up with an adult to write a clue.
+[Just One](https://www.amazon.com/dp/B0GWN8YVXS?tag=cubecommonw0a-20) is cooperative. One person guesses a mystery word while everyone else writes a one-word clue. Matching clues get erased before the guesser sees them, so the obvious answer cancels out. It plays 3 to 7, ages 8 and up, in about twenty minutes, for about $25. Younger kids can team up with an adult to write a clue.
 
 ### Ticket to Ride: First Journey
 

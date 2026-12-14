@@ -6,7 +6,7 @@ category: Game Night
 tags: ["games to play while the turkey cooks", "Thanksgiving games no table", "no setup party games", "word games for groups", "Thanksgiving games for adults and kids", "games without a board"]
 draft: false
 ---
-The best games to play while the turkey cooks need no table, no setup, and no rulebook. Spoken word games like Contact and Twenty Questions, pass-around games like [Telestrations](https://www.amazon.com/dp/B0F699VTB2?tag=cubecommonw0a-20) and [Just One](https://www.amazon.com/dp/B07GJ7NDZQ?tag=cubecommonw0a-20), and a pencil-and-paper round of Categories all work from a couch, a kitchen stool, or the floor. Everyone can play, and anyone can step away to baste.
+The best games to play while the turkey cooks need no table, no setup, and no rulebook. Spoken word games like Contact and Twenty Questions, pass-around games like [Telestrations](https://www.amazon.com/dp/B0F699VTB2?tag=cubecommonw0a-20) and [Just One](https://www.amazon.com/dp/B0GWN8YVXS?tag=cubecommonw0a-20), and a pencil-and-paper round of Categories all work from a couch, a kitchen stool, or the floor. Everyone can play, and anyone can step away to baste.
 
 The dining table is busy on Thanksgiving. It is getting set, or it is holding pies, or it is about to. That leaves the hours before dinner with a full house and nowhere to spread out a board. These games fill that gap.
 

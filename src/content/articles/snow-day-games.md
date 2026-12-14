@@ -89,7 +89,7 @@ For more ideas, see our list of [board games for winter break with kids](/articl
 
 At some point everyone ends up in the same room. Pick a game that seats a crowd and works across ages.
 
-- **[Just One](https://www.amazon.com/dp/B07GJ7NDZQ?tag=cubecommonw0a-20)** A cooperative word game. One player guesses a mystery word while everyone else writes a one-word clue. Matching clues cancel out, so you have to be clever. Three to seven players, about 15 to 20 minutes, ages 8 and up.
+- **[Just One](https://www.amazon.com/dp/B0GWN8YVXS?tag=cubecommonw0a-20)** A cooperative word game. One player guesses a mystery word while everyone else writes a one-word clue. Matching clues cancel out, so you have to be clever. Three to seven players, about 15 to 20 minutes, ages 8 and up.
 - **[Telestrations](https://www.amazon.com/dp/B0F699VTB2?tag=cubecommonw0a-20)** from The Op. It is the telephone game with drawing. Each player sketches a word, the next guesses it, the next draws the guess, and the results are often hilarious. Four to eight players, about 30 minutes, ages 12 and up. About $30 to $34 at major retailers at the time of writing.
 
 Mixed tables with grandparents and little kids have their own needs. Our guide to [board games for all ages](/articles/multigenerational-board-games/) has more picks that work from 6 to 86.

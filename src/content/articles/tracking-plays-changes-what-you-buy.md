@@ -56,7 +56,7 @@ Here is what three weeks of it looks like for an illustrative four-person group:
 | Date | Game | Players | Minutes | Again? |
 |---|---|---|---|---|
 | Oct 2 | [Codenames](https://www.amazon.com/dp/B014Q1XX9S?tag=cubecommonw0a-20) | 6 | 20 | Yes |
-| Oct 2 | [Just One](https://www.amazon.com/dp/B07GJ7NDZQ?tag=cubecommonw0a-20) | 6 | 25 | Yes |
+| Oct 2 | [Just One](https://www.amazon.com/dp/B0GWN8YVXS?tag=cubecommonw0a-20) | 6 | 25 | Yes |
 | Oct 9 | [Wingspan](https://www.amazon.com/dp/B07YQ641NQ?tag=cubecommonw0a-20) | 4 | 95 | Yes |
 | Oct 9 | [Sushi Go!](https://www.amazon.com/dp/B00J57VU44?tag=cubecommonw0a-20) | 4 | 15 | Yes |
 | Oct 16 | [Terraforming Mars](https://www.amazon.com/dp/B01GSYA4K2?tag=cubecommonw0a-20) | 3 | 160 | No |
