@@ -896,3 +896,11 @@ Levi answered the 13 questions in `docs/drafts/SPEC.md` section 5, taking Claude
 ## 2026-12-12: The same format names on every workshop line
 
 Levi asked for this in the Cube as a Service brief, to be done after reviewing those pages. On Corporate Events, the Table Session is now the Strategy Session and the Half-Day Workshop is now the Half-Day Strategy Lab. The Full-Day Program keeps its name, and Game Theory Workshops already used all three names. Only names changed (`src/lib/workshops.ts`): lengths, group sizes, what each format covers and prices are the same. One article that warned against "the strategy session" at an offsite now says "strategy meeting", so it does not read as a warning against the format. The 2026-11-28 entry keeps the old names as a record of that day.
+
+## 2026-12-14: Cube Night in a Box, the founding edition
+
+- **Built now as a founding edition,** not after the pilot stores (Levi). Every buyer gets free updates as the pilot stores teach us more. The page says so and stays "Coming soon" with the waitlist until the Kit is on sale.
+- **One price, $149.** Levi dropped the $99 launch price, so `launchPrice` is gone from the Kit.
+- **Levi records the voice-overs and the on-camera video;** Claude writes the scripts and slides.
+- **Starter Cubes:** Claude researches popular public Cubes on CubeCobra; Levi adds the Cubes to showcase later.
+- **Files and checkout are Claude's call:** a PDF guide, editable Word and Excel files, printable PDFs and a Google Sheets tracker, sold as a zip on Lemon Squeezy. The Lemon Squeezy product waits for Levi's OK.
