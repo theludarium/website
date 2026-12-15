@@ -1175,7 +1175,7 @@ export const DRAFT_MESSAGES = {
   /** 6 live co-host links, or 20 links ever. */
   links: 'This draft has all the host links it can hold.',
   /** A handle that breaks the handle rules. */
-  name: 'Pick a name of 2 to 24 letters, numbers, and spaces.',
+  name: "Pick a name of 2 to 24 characters. Use letters, numbers, spaces, and . _ ' - only, and start with a letter or number.",
   /** The handle is taken in this draft; the answer carries that player's id. */
   'name-taken': 'Someone in this draft already has that name.',
   /** The draft has all the players its creation mode allows. */

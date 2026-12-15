@@ -1,13 +1,30 @@
 ---
-// Step 0 stub (lane C). The layout of every drafts page. It stands alone and does not wrap BaseLayout: no Header,
-// Footer, ConsentBanner, form or inline script. The full head tags, the theme metas, the notice and the legal
-// links wait for lane C. Spec: docs/drafts/PAGES.md sections 5, 7.2 and 14.
+// The layout of every Cube drafts page (lane C). It stands alone and does not wrap BaseLayout, so no site chrome
+// reaches these pages: no Header, Footer, ConsentBanner, analytics, `/ott.js`, form or inline script. The strict
+// Content Security Policy in `public/_headers` would block any of them.
+//
+// The frame, top to bottom. The element with `data-drafts-root` is what a page entry hands to the painter:
+//   bar     the Walnut bar: the hex mark (home), then the `top` part
+//   banner  the `banner` part: connection and draft state
+//   strip   the `strip` part, host page only: the pinned clock strip
+//   main    the page's own content from its slot, which holds the `main` part (and `side` on the host page)
+//   foot    the Fan Content note and the legal links
+//   dock    pinned to the bottom of the screen: the `status` part, then `tabs` (player) or `nav` (host)
+//   sheet   one native dialog, `dialog[data-sheet]`, that holds the `sheet` part
+//   live    two regions for screen readers: `[data-live="polite"]` and `[data-live="alert"]`
+// The gallery page gets the bar, the main area and the foot only, and brings its own frame.
+// An empty part takes no room. `boot.js` sets `data-theme`, `data-dr-view` and `data-dr-standalone` on <html>.
+// Spec: docs/drafts/PAGES.md sections 5, 7.2, 8.1, 11.1 and 14.
+import '@fontsource-variable/fraunces';
+import '@/styles/global.css';
+import '@/styles/drafts/base.css';
 import DraftsBar from '@/components/drafts/DraftsBar.astro';
 import FanContentNotice from '@/components/drafts/FanContentNotice.astro';
+import { DRAFTS_APP, PAGES } from '@/lib/drafts/client/app';
 import type { PageKind } from '@/lib/drafts/client/app';
-import '@/styles/drafts/base.css';
 
 interface Props {
+  /** Short and plain: an iPhone uses it as the app name when someone adds the page to the Home Screen. */
   title: string;
   description: string;
   page: PageKind | 'gallery';
@@ -15,22 +32,71 @@ interface Props {
 
 const { title, description, page } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site ?? Astro.url).href;
+const image = new URL('/og/default.png', Astro.site ?? Astro.url).href;
+// Only the home view is ever indexed, and only once the owner turns `listed` on.
+const listed: boolean = DRAFTS_APP.listed;
+const installable: boolean = DRAFTS_APP.installable;
+const noindex = !(listed && page === 'player');
+const app = page !== 'gallery';
 ---
 <!doctype html>
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>{title}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
-    <meta name="robots" content="noindex" />
+    {noindex && <meta name="robots" content="noindex" />}
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <meta name="theme-color" content="#2b1e16" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#1c140f" media="(prefers-color-scheme: dark)" />
+    <meta property="og:site_name" content="The Ludarium" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content={image} />
+    {installable && <link rel="manifest" href={`${DRAFTS_APP.scope}manifest.webmanifest`} />}
+    {installable && <link rel="apple-touch-icon" sizes="180x180" href={`${DRAFTS_APP.scope}apple-touch-icon.png`} />}
+    {installable && <meta name="apple-mobile-web-app-title" content={DRAFTS_APP.shortName} />}
+    <script is:inline src="/cube-commonwealth/drafts/boot.js"></script>
   </head>
-  <body data-drafts-page={page}>
-    <DraftsBar />
-    <main>
-      <slot />
-    </main>
-    <FanContentNotice />
+  <body class="dr-body" data-drafts-page={page}>
+    <a class="skip-link" href="#dr-main">Skip to content</a>
+    <div class="dr-app" data-drafts-root>
+      <DraftsBar part={app} />
+      {app && <div class="dr-banner" data-part="banner"></div>}
+      {page === 'host' && <div class="dr-strip" data-part="strip"></div>}
+      <main id="dr-main" class="dr-main" tabindex="-1">
+        <slot />
+      </main>
+      <footer class="dr-foot">
+        <FanContentNotice />
+        <p class="dr-foot__links">
+          <a href={PAGES.home}>Drafts home</a>
+          <a href="/privacy/">Privacy</a>
+          <a href="/terms/">Terms</a>
+        </p>
+      </footer>
+      {
+        app && (
+          <div class="dr-dock">
+            <div class="dr-status" data-part="status" />
+            {page === 'player' && <nav class="dr-tabs" data-part="tabs" aria-label="Draft views" />}
+            {page === 'host' && <nav class="dr-tabs dr-tabs--host" data-part="nav" aria-label="Host views" />}
+          </div>
+        )
+      }
+      {
+        app && (
+          <dialog class="dr-sheet" data-sheet>
+            <div class="dr-sheet__body" data-part="sheet" />
+          </dialog>
+        )
+      }
+      {app && <div class="visually-hidden" data-live="polite" role="status" aria-live="polite" />}
+      {app && <div class="visually-hidden" data-live="alert" role="alert" aria-live="assertive" />}
+    </div>
   </body>
 </html>

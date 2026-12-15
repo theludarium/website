@@ -1,7 +1,11 @@
 // GET /api/drafts/:slug answers the snapshot (the cookie adds `me`, X-Drafts-Host adds `host`); POST /api/drafts/:slug
 // runs a player action (join, reattach, release, rename, leave, ballot, report, drop) and answers the fresh snapshot.
-// Spec: docs/drafts/DATA-AND-API.md sections 7 (Routes, Player actions) and 8; the work is in src/server/drafts/players.ts and view.ts.
+// A GET with no host header may take the public part of its answer from the snapshot cache (src/server/drafts/cache.ts),
+// which changes no answer; host requests and writes never use it.
+// Spec: docs/drafts/DATA-AND-API.md sections 7 (Routes, Player actions) and 8; docs/drafts/PAGES.md section 13.1; the
+// work is in src/server/drafts/players.ts and view.ts.
 import { HOST_HEADER } from '../../../src/lib/drafts/shared.ts';
+import { defaultCache } from '../../../src/server/drafts/cache.ts';
 import type { DraftsContext } from '../../../src/server/drafts/env.ts';
 import { answer, hostEnvironment, isMissingTable, liveTools, platformOf, readBody, readCookie, refuse, subjectOf } from '../../../src/server/drafts/http.ts';
 import { logError } from '../../../src/server/drafts/log.ts';
@@ -27,7 +31,8 @@ export async function onRequestGet({ request, env, params }: DraftsContext): Pro
   // The header as sent: an empty or malformed one is still a host claim, refused 401 `host` (section 7).
   const hostToken = request.headers.get(HOST_HEADER);
   try {
-    const snapshot = await readSnapshot(draftsDb, env, environment, slugOf(params), { deviceToken: cookie, hostToken }, now);
+    const caching = { cache: defaultCache(), origin: new URL(request.url).origin };
+    const snapshot = await readSnapshot(draftsDb, env, environment, slugOf(params), { deviceToken: cookie, hostToken }, now, caching);
     return 'error' in snapshot ? refuse(snapshot) : answer(snapshot);
   } catch (err) {
     if (isMissingTable(err)) {

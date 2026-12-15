@@ -49,7 +49,7 @@ export const TIMING = {
   pollBackoffMs: [5_000, 10_000, 20_000, 30_000],
   /** A ranking waits this long after the last tap before it is sent. */
   ballotDelayMs: 1_200,
-  /** A write younger than this is sent again after a reload without asking. */
+  /** A 429 on join or reattach that asks for this wait or less is counted down and sent again (PAGES.md section 6.5). */
   autoRetryUnderMs: 90_000,
   /** A device clock that moves more than this between samples starts the offset over. */
   clockJumpSlackMs: 250,

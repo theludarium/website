@@ -13,10 +13,15 @@ const ACCEPT_BELOW = DOOR_ALPHABET.length * Math.floor(256 / DOOR_ALPHABET.lengt
 const MAX_DRAWS = 64;
 /** 16 random bytes are 22 base64url characters, DOOR_KEY_LENGTH. */
 const DOOR_KEY_BYTES = 16;
+/** 32 random bytes are 43 base64url characters, inside TOKEN_PATTERN. */
+const TOKEN_BYTES = 32;
+/** 16 random bytes are 22 base64url characters, inside the 16 to 64 an action id may have. */
+const ACTION_ID_BYTES = 16;
 const BASE64URL = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_';
 
 const DOOR_CODE = new RegExp(`^[${DOOR_ALPHABET}]{${DOOR_LENGTH}}$`);
 const DOOR_KEY = new RegExp(`^[A-Za-z0-9_-]{${DOOR_KEY_LENGTH}}$`);
+const SLUG = new RegExp(`^[${DOOR_ALPHABET}]{${SLUG_LENGTH}}$`);
 /** Spaces, dots and hyphens typed inside a code. Dash look-alikes and the minus sign count as hyphens. */
 const CODE_SEPARATORS = /[\s.\u2010-\u2015\u2212-]/g;
 /** Ids in bodies are decimal text from 1, at most 15 digits, so every one is a safe integer. */
@@ -48,6 +53,32 @@ export function newSlug(random: RandomBytes): string {
 export function newSeed(random: RandomBytes): Seed {
   const [a, b, c, d] = takeBytes(random, 4);
   return ((a * 256 + b) * 256 + c) * 256 + d;
+}
+
+/**
+ * A new host or device token: 32 random bytes in base64url, 43 characters. Drawn again until isToken passes, which a
+ * fair source does on the first draw (43 random symbols hold fewer than 20 different ones far less than once in
+ * 10^9). Throws only when `random` is broken.
+ */
+export function newToken(random: RandomBytes): string {
+  return drawUntil(random, TOKEN_BYTES, isToken);
+}
+
+/**
+ * A new action id: 16 random bytes in base64url, 22 characters. Drawn again until isActionId passes, so it never
+ * starts with the prefix clean-up keeps. Throws only when `random` is broken.
+ */
+export function newActionId(random: RandomBytes): string {
+  return drawUntil(random, ACTION_ID_BYTES, isActionId);
+}
+
+/** `count` random bytes in base64url, drawn again until `passes` says yes, at most MAX_DRAWS calls in all. */
+function drawUntil(random: RandomBytes, count: number, passes: (text: string) => boolean): string {
+  for (let draw = 0; draw < MAX_DRAWS; draw += 1) {
+    const text = base64url(takeBytes(random, count));
+    if (passes(text)) return text;
+  }
+  throw new Error('The random source gave no usable bytes.');
 }
 
 /** `count` symbols of the door alphabet. Bytes of 252 and up are drawn again, at most MAX_DRAWS calls in all. */
@@ -100,6 +131,11 @@ export function cleanDoorCode(value: unknown): string | null {
 /** True for 22 characters of base64url, the shape of a door key. Whether it opens a draft is the lookup's job. */
 export function isDoorKey(value: unknown): value is string {
   return typeof value === 'string' && DOOR_KEY.test(value);
+}
+
+/** True for a slug as links carry it: exactly 10 symbols of the door alphabet. Whether a draft has it is the lookup's job. */
+export function isSlug(value: unknown): value is string {
+  return typeof value === 'string' && SLUG.test(value);
 }
 
 /** True for 16 to 64 characters of `[A-Za-z0-9_-]` that do not start with `system-`. */

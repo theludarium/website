@@ -24,7 +24,9 @@ const NOT_IN_SITEMAP = ['/search/', '/cube-design-studio/welcome/', '/cube-desig
   '/cube-commonwealth/where-we-play/admin/calendar/', '/cube-commonwealth/where-we-play/admin/cubes/', '/cube-commonwealth/cubes/request/',
   // Cube as a Service: the booking thanks page, the printable calculator sheet, and the two signups' thanks and confirmed pages.
   '/cube-as-a-service/thanks/', '/cube-as-a-service/calculator/sheet/', '/cube-as-a-service/calculator/thanks/', '/cube-as-a-service/calculator/confirmed/',
-  '/cube-as-a-service/kit-waitlist/thanks/', '/cube-as-a-service/kit-waitlist/confirmed/'];
+  '/cube-as-a-service/kit-waitlist/thanks/', '/cube-as-a-service/kit-waitlist/confirmed/',
+  // Cube Commonwealth drafts: unlinked until the owner says so (docs/drafts/PAGES.md section 2.1). The home view comes off this list when DRAFTS_APP.listed turns on.
+  '/cube-commonwealth/drafts/', '/cube-commonwealth/drafts/host/', '/cube-commonwealth/drafts/new/', '/cube-commonwealth/drafts/gallery/', '/cube-commonwealth/drafts/screen/'];
 
 // The Guild register stays out of search until it lists someone (see src/pages/academy/guild/register.astro).
 if (JSON.parse(fs.readFileSync('src/data/guild-register.json', 'utf8')).length === 0) NOT_IN_SITEMAP.push('/academy/guild/register/');
