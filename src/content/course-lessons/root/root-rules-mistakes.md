@@ -1,17 +1,18 @@
 ---
-title: "Root Rules New Players Get Wrong"
-description: "The Root rules new players get wrong most: moving without rule, the hit cap, removing buildings before warriors, crafting limits, Outrage, and reaching 30."
+title: "Common Root Rules Mistakes New Players Make"
+description: "The Root rules new players most often get wrong: rule when moving, the hit cap, warriors before buildings, crafting limits, Outrage, and winning at 30 points."
 course: root
 order: 3
 level: 0
 emailSubject: "The small Root rules that change everything"
 pubDate: 2026-10-25
+updatedDate: 2026-12-15
 draft: false
 oneIdea: "Most first-game Root errors are about the shared rules, not the factions. Check rule, battle, and crafting against the Law once, and your whole table plays the same game."
 tryThis: "Before your next game, read this list aloud to the table and ask everyone to name one rule they had been playing differently."
 nextTeaser: "Level 1 starts with the Marquise de Cat: how her buildings score, how to stretch three actions, and how to survive as the early target."
 ---
-New [Root](https://www.amazon.com/dp/B07F454YF3?tag=cubecommonw0a-20) tables rarely get a faction badly wrong, because each faction board spells out its turn. The slips happen in the shared rules, the ones everyone uses and nobody reads twice. This lesson collects the common ones, each checked against the Law of Root dated October 13, 2025.
+New [Root](https://www.amazon.com/dp/B07F454YF3?tag=cubecommonw0a-20) tables rarely get a faction badly wrong, because each faction board spells out its turn. The slips happen in the shared rules, the ones everyone uses and nobody reads twice. The most common: moving between two clearings you do not rule, rolling more hits than you have warriors, removing a building before the warriors, using one workshop twice in a turn, and forgetting Outrage. This lesson collects the common ones, each checked against the Law of Root dated October 13, 2025.
 
 The Law asks to be read literally. If a rule does not say something happens, it does not happen, and if a card disagrees with the Law, the card wins.
 
