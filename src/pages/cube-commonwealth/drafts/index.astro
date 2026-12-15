@@ -1,0 +1,14 @@
+---
+// Step 0 stub (lane C). The player page: home, join and play. The shell: one static h1, the root element, a noscript line and one script that imports
+// its entry. Spec: docs/drafts/PAGES.md sections 2.1 and 14.
+import DraftsLayout from '@/layouts/DraftsLayout.astro';
+---
+<DraftsLayout title="Cube Commonwealth Drafts" description="Find your seat at a Cube Commonwealth draft night: join with the door code, rank the Cubes and send your results." page="player">
+  <h1>Cube Commonwealth Drafts</h1>
+  <div data-drafts-root></div>
+  <noscript><p>This page needs JavaScript to run.</p></noscript>
+</DraftsLayout>
+
+<script>
+  import '@/scripts/drafts/player';
+</script>

@@ -1,0 +1,36 @@
+---
+// Step 0 stub (lane C). The layout of every drafts page. It stands alone and does not wrap BaseLayout: no Header,
+// Footer, ConsentBanner, form or inline script. The full head tags, the theme metas, the notice and the legal
+// links wait for lane C. Spec: docs/drafts/PAGES.md sections 5, 7.2 and 14.
+import DraftsBar from '@/components/drafts/DraftsBar.astro';
+import FanContentNotice from '@/components/drafts/FanContentNotice.astro';
+import type { PageKind } from '@/lib/drafts/client/app';
+import '@/styles/drafts/base.css';
+
+interface Props {
+  title: string;
+  description: string;
+  page: PageKind | 'gallery';
+}
+
+const { title, description, page } = Astro.props;
+const canonical = new URL(Astro.url.pathname, Astro.site ?? Astro.url).href;
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <meta name="robots" content="noindex" />
+  </head>
+  <body data-drafts-page={page}>
+    <DraftsBar />
+    <main>
+      <slot />
+    </main>
+    <FanContentNotice />
+  </body>
+</html>
