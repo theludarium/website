@@ -81,7 +81,7 @@ const buyLink = (pos: string) => ({
 ---
 
 <BaseLayout
-  title="Commonwealth Match Log: life totals and match records for Cube"
+  title="Commonwealth Match Log, a match log for Cube"
   description="A 60-page match log for Magic Cube drafters: 13 session pages and 39 match pages with life total ladders, so a whole season of Cube fits in one paperback."
   image={coverImage.src}
   imageAlt={BOOK_COVER_ALTS[book.slug]}
@@ -199,7 +199,7 @@ const buyLink = (pos: string) => ({
         <p><a href="/cube-commonwealth/">Meet the Cube Commonwealth</a></p>
       </div>
       <a class="bk-pair" href={`/books/${PASSPORT_BOOK.slug}/`}>
-        <Image src={passportCover} alt="" widths={[160, 320]} sizes="160px" />
+        <Image src={passportCover} alt={BOOK_COVER_ALTS[PASSPORT_BOOK.slug]} widths={[160, 320]} sizes="160px" />
         <span>
           <span class="bk-pair__kicker">The companion</span>
           <strong>{PASSPORT_BOOK.title}</strong>
