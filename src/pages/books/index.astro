@@ -5,7 +5,7 @@
 import { Image } from 'astro:assets';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import PageIntro from '@/components/PageIntro.astro';
-import { BOOKS, bookFormats } from '@/lib/books';
+import { BOOKS, bookFormats, bookLinkRel } from '@/lib/books';
 import { BOOK_COVERS, BOOK_COVER_ALTS } from '@/lib/book-covers';
 ---
 
@@ -48,7 +48,14 @@ import { BOOK_COVERS, BOOK_COVER_ALTS } from '@/lib/book-covers';
                         Get the PDF free
                       </a>
                     ) : (
-                      <a class="shelf__link" href={b.paperbackUrl} rel="noopener" target="_blank">
+                      <a
+                        class="shelf__link"
+                        href={b.paperbackUrl}
+                        rel={bookLinkRel(b)}
+                        target="_blank"
+                        data-ott-event={b.affiliate ? 'affiliate_click' : undefined}
+                        data-ott-pos={b.affiliate ? `books-shelf:${b.slug}` : undefined}
+                      >
                         Buy on Amazon<span class="visually-hidden"> (opens in a new tab)</span>
                       </a>
                     )
@@ -61,6 +68,14 @@ import { BOOK_COVERS, BOOK_COVER_ALTS } from '@/lib/book-covers';
       </ul>
       <p class="shelf__fine">
         Amazon prints, sells and ships every paperback. Free PDFs come by email: enter your address, confirm it, and the download opens.
+        {
+          BOOKS.some((b) => b.affiliate) && (
+            <>
+              {' '}The Match Log's Amazon links are affiliate links: The Ludarium may earn a small commission at no extra cost to you.{' '}
+              <a href="/affiliate-disclosure/">How it works</a>.
+            </>
+          )
+        }
       </p>
     </div>
   </section>
