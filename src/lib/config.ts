@@ -216,6 +216,13 @@ export const MALAPHOR_KINDLE_URL = 'https://www.amazon.com/dp/B0HNTT7KKV';
 export const PASSPORT_BOOK_URL = 'https://www.amazon.com/dp/B0HVBY8J1B';
 
 /**
+ * The Commonwealth Match Log on Amazon (paperback only). An affiliate link with the site's
+ * Amazon tag, at Levi's request (2026-12-15), so every button for it is marked sponsored and
+ * sits next to the affiliate note.
+ */
+export const MATCH_LOG_BOOK_URL = 'https://www.amazon.com/dp/B0HVFXM527?tag=cubecommonw0a-20';
+
+/**
  * Kit form for each Academy course, keyed by course slug (see src/lib/academy.ts).
  * Copy `action` from the Kit form's HTML embed. Setup steps, tags, and custom
  * fields (catan_experience, state) are in docs/academy/catan/KIT-SETUP.md.

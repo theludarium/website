@@ -1,9 +1,11 @@
-// Books by The Ludarium's people, sold on Amazon. Plain Amazon links, not
-// affiliate links. The Ludarium does not sell them itself; Amazon prints,
+// Books by The Ludarium's people, sold on Amazon. Most links are plain Amazon
+// links; a book with `affiliate: true` links with the site's Amazon tag, and its
+// buttons are marked sponsored with the affiliate note beside them.
+// The Ludarium does not sell them itself; Amazon prints,
 // sells and ships. Prices are left off the site because KDP prices can change.
 // A book can also be a free PDF (freePdf): the same email flow as every other
 // free download, see src/lib/downloads.ts. Covers: src/lib/book-covers.ts.
-import { MALAPHOR_BOOK_URL, MALAPHOR_KINDLE_URL, PASSPORT_BOOK_URL } from '@/lib/config';
+import { MALAPHOR_BOOK_URL, MALAPHOR_KINDLE_URL, MATCH_LOG_BOOK_URL, PASSPORT_BOOK_URL } from '@/lib/config';
 
 export interface Book {
   slug: string;
@@ -17,6 +19,8 @@ export interface Book {
   paperbackUrl: string;
   /** Leave out when there is no Kindle edition. */
   kindleUrl?: string;
+  /** True when the Amazon links carry the site's affiliate tag (see MATCH_LOG_BOOK_URL). */
+  affiliate?: boolean;
   /** Slug in src/lib/downloads.ts when the whole book is also a free PDF. */
   freePdf?: string;
   /** Leave out until the ISBN is known. */
@@ -64,8 +68,28 @@ export const PASSPORT_BOOK: Book = {
   publishedLabel: 'December 2026',
 };
 
+/** The Passport's companion: life total ladders and match records for one season (a quarter) of Cube. */
+export const MATCH_LOG_BOOK: Book = {
+  slug: 'commonwealth-match-log',
+  title: 'Commonwealth Match Log',
+  subtitle: 'Life Totals and Match Records for a Season of Cube Drafts',
+  author: 'The Ludarium',
+  kind: 'A match log for Cube drafters',
+  blurb:
+    'A slim log that sits beside your playmat. Every session gets a page for the draft and three match pages with life total ladders, so a whole season of Cube lives in one book.',
+  paperbackUrl: MATCH_LOG_BOOK_URL,
+  affiliate: true,
+  pages: 60,
+  format: 'Paperback, 5.5 x 8.5 in.',
+  published: '2026-12-15',
+  publishedLabel: 'December 2026',
+};
+
 /** Newest first. */
-export const BOOKS: Book[] = [PASSPORT_BOOK, MALAPHOR_BOOK];
+export const BOOKS: Book[] = [MATCH_LOG_BOOK, PASSPORT_BOOK, MALAPHOR_BOOK];
+
+/** Link attributes for a book's Amazon buttons: sponsored when the link carries the affiliate tag. */
+export const bookLinkRel = (b: Book): string => (b.affiliate ? 'sponsored noopener' : 'noopener');
 
 /** The ways to get a book, in the order the chips show them. */
 export const bookFormats = (b: Book): string[] => [

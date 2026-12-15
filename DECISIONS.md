@@ -904,3 +904,9 @@ Levi asked for this in the Cube as a Service brief, to be done after reviewing t
 - **Levi records the voice-overs and the on-camera video;** Claude writes the scripts and slides.
 - **Starter Cubes:** Claude researches popular public Cubes on CubeCobra; Levi adds the Cubes to showcase later.
 - **Files and checkout are Claude's call:** a PDF guide, editable Word and Excel files, printable PDFs and a Google Sheets tracker, sold as a zip on Lemon Squeezy. The Lemon Squeezy product waits for Levi's OK.
+
+## 2026-12-15: Commonwealth Match Log on the Books shelf
+
+- **The Match Log gets its own book page,** `/books/commonwealth-match-log/`, like the other two books, and leads the shelf as the newest.
+- **Its Amazon links are affiliate links** with the site's tag `cubecommonw0a-20` (Levi asked for an affiliate link). The other two books keep plain links until Levi says otherwise. A book marks this with `affiliate: true` in `src/lib/books.ts`, which makes its buttons `rel="sponsored noopener"`, tracks them as `affiliate_click`, and puts the affiliate note beside each one. The disclosure page now says some of our own books use affiliate links.
+- **Images come from the KDP print files:** the front panel of the wrap cover and four interior pages, trimmed of bleed.
