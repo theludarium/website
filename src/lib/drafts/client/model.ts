@@ -62,6 +62,8 @@ export type PlayerSheet =
   | { kind: 'other-player'; wanted: string; wantedId: PlayerId | null }
   | { kind: 'confirm-score'; key: string }
   | { kind: 'other-score' }
+  /** The score pad, opened again by Change, Not right? or Change my score (section 3.9). Added by lane D. */
+  | { kind: 'pad' }
   | { kind: 'drop'; askWon: boolean }
   | { kind: 'release' }
   | { kind: 'phone-help' }
@@ -147,6 +149,12 @@ export type HostModel = {
   preview: Preview | null;
   lasting: boolean;
   library: ReadonlyMap<string, PublicCube> | null;
+  /**
+   * This device's own host link, for the "Show my host link" sheet (section 4.7). Added by lane F. The controller
+   * sets it only while that sheet is open and leaves it out or null at every other time, so the token is in no
+   * other paint.
+   */
+  hostLink?: string | null;
 };
 
 /** One Cube picked on the create page: from the Library, or by a typed name. */

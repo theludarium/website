@@ -1,1 +1,893 @@
-/* Step 0 stub (lane D): .dr-pod- the table picture, seat list, pairings, standings, clock face and Cube card. No url() images and no imported image files (docs/drafts/PAGES.md section 7.3). */
+/*
+  The shared views of the Cube drafts pages (lane D): the table picture, the seat list, pairings, standings, the
+  clock face, Cube cards, the score pad, the ranking editor and the QR card. Markup: src/lib/drafts/client/render-pod.ts.
+  Every class starts with .dr-pod-. Colors are the role tokens, so light and dark come for free; the felt stays
+  Felt Green and the QR card stays light in both themes. No url() and no image files. Motion sits inside
+  prefers-reduced-motion: no-preference and uses transform and opacity only.
+  Spec: docs/drafts/PAGES.md sections 5.2 to 5.7.
+*/
+
+/* ---------- the table picture ---------- */
+
+.dr-pod-table {
+  display: block;
+  width: 100%;
+  max-width: 22rem;
+  height: auto;
+  margin-inline: auto;
+  overflow: visible;
+}
+
+.dr-pod-table--hero {
+  max-width: none;
+}
+
+.dr-pod-table--screen {
+  max-width: none;
+  max-height: 100%;
+}
+
+.dr-pod-table__rim {
+  stroke: var(--brand-parchment);
+  stroke-opacity: 0.22;
+  stroke-width: 1.5;
+}
+
+/* The name keeps a felt halo, so a match line never runs through its letters. */
+.dr-pod-table__cube {
+  fill: var(--brand-parchment);
+  font-family: var(--font-display);
+  font-size: 19px;
+  font-weight: 600;
+  paint-order: stroke;
+  stroke: var(--brand-felt);
+  stroke-width: 7px;
+  stroke-linejoin: round;
+}
+
+.dr-pod-table__line {
+  stroke: var(--brand-parchment);
+  stroke-opacity: 0.7;
+  stroke-width: 2;
+  stroke-linecap: round;
+}
+
+.dr-pod-table__line--open {
+  stroke-dasharray: 5 6;
+}
+
+.dr-pod-table__tag {
+  fill: var(--brand-walnut);
+  font-size: 11px;
+  font-weight: 700;
+  paint-order: stroke;
+  stroke: var(--brand-parchment);
+  stroke-width: 5px;
+  stroke-linejoin: round;
+}
+
+.dr-pod-chair__tile {
+  fill: var(--color-surface-alt);
+  stroke: var(--color-stone);
+  stroke-width: 1.5;
+}
+
+.dr-pod-chair__num {
+  fill: var(--color-text);
+  font-family: var(--font-display);
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.dr-pod-chair__num--word {
+  font-family: var(--font-body);
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.dr-pod-chair__name {
+  fill: var(--color-text);
+  font-size: 11.5px;
+  font-weight: 600;
+}
+
+.dr-pod-chair--me .dr-pod-chair__tile {
+  fill: var(--brand-lamplight);
+  stroke: var(--brand-lamplight);
+}
+
+.dr-pod-chair--me .dr-pod-chair__num {
+  fill: var(--brand-walnut);
+}
+
+.dr-pod-chair--me .dr-pod-chair__name {
+  font-weight: 800;
+}
+
+.dr-pod-chair__halo {
+  fill: none;
+  stroke: var(--color-text);
+  stroke-width: 1.5;
+}
+
+.dr-pod-chair--out .dr-pod-chair__tile,
+.dr-pod-chair--out .dr-pod-chair__name {
+  opacity: 0.45;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  /* Chairs arrive one after another, the first time a pod is shown: the seat reveal and the home picture. */
+  .dr-pod-arrive .dr-pod-chair,
+  .dr-hero__art .dr-pod-chair {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: dr-pod-sit 260ms ease-out both;
+  }
+
+  .dr-pod-chair--d1 { animation-delay: 40ms; }
+  .dr-pod-chair--d2 { animation-delay: 80ms; }
+  .dr-pod-chair--d3 { animation-delay: 120ms; }
+  .dr-pod-chair--d4 { animation-delay: 160ms; }
+  .dr-pod-chair--d5 { animation-delay: 200ms; }
+  .dr-pod-chair--d6 { animation-delay: 240ms; }
+  .dr-pod-chair--d7 { animation-delay: 280ms; }
+  .dr-pod-chair--d8 { animation-delay: 320ms; }
+  .dr-pod-chair--d9 { animation-delay: 360ms; }
+  .dr-pod-chair--d10 { animation-delay: 400ms; }
+  .dr-pod-chair--d11 { animation-delay: 440ms; }
+
+  [data-dr-seat-seen] .dr-pod-arrive .dr-pod-chair {
+    animation: none;
+  }
+}
+
+@keyframes dr-pod-sit {
+  from {
+    opacity: 0;
+    transform: scale(0.6);
+  }
+}
+
+/* ---------- small shared lines ---------- */
+
+.dr-pod-empty {
+  margin: 0;
+  padding: var(--space-4);
+  border: 1px dashed var(--color-stone);
+  border-radius: var(--radius-md);
+  color: var(--color-text-muted);
+}
+
+.dr-pod-note {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-2);
+  margin: 0;
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-md);
+  background: var(--color-accent-soft);
+  color: var(--color-text);
+  font-size: var(--text-sm);
+  line-height: var(--leading-snug);
+}
+
+.dr-pod-note .dr-icon {
+  margin-top: 0.1em;
+  color: var(--color-accent);
+}
+
+/* ---------- the seat list ---------- */
+
+.dr-pod-seats {
+  display: grid;
+  gap: var(--space-1);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.dr-pod-seats__row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-1) var(--space-2);
+  min-height: 40px;
+  padding: var(--space-1) var(--space-2);
+  border-radius: var(--radius-md);
+}
+
+.dr-pod-seats__row--me {
+  background: var(--color-surface-alt);
+  font-weight: 700;
+}
+
+.dr-pod-seats__num {
+  flex: none;
+  width: 1.75rem;
+  font-family: var(--font-display);
+  font-size: var(--text-lg);
+  font-weight: 600;
+  text-align: center;
+  color: var(--color-primary);
+}
+
+.dr-pod-seats__name {
+  min-width: 0;
+}
+
+.dr-pod-seats__row--out .dr-pod-seats__name {
+  color: var(--color-text-muted);
+}
+
+.dr-pod-seats__mark {
+  font-size: var(--text-xs);
+  color: var(--color-text-muted);
+}
+
+/* ---------- pairings ---------- */
+
+.dr-pod-pairs {
+  display: grid;
+  gap: var(--space-3);
+}
+
+.dr-pod-pairs__list {
+  display: grid;
+  gap: var(--space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.dr-pod-pair {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 2px var(--space-3);
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+}
+
+.dr-pod-pair--mine {
+  border-color: var(--color-primary);
+  border-width: 2px;
+}
+
+.dr-pod-pair__num {
+  font-size: var(--text-xs);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+
+.dr-pod-pair__who {
+  font-weight: 650;
+}
+
+.dr-pod-pair__vs {
+  font-weight: 400;
+  color: var(--color-text-muted);
+}
+
+.dr-pod-pair__res {
+  font-size: var(--text-sm);
+}
+
+.dr-pod-pair__res--open,
+.dr-pod-pair__by {
+  color: var(--color-text-muted);
+}
+
+.dr-pod-pair .dr-chip {
+  justify-self: start;
+}
+
+.dr-pod-pair__tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.dr-pod-pairs__notes {
+  margin: 0;
+  padding-left: 1.2em;
+  font-size: var(--text-sm);
+  line-height: var(--leading-snug);
+  color: var(--color-text-muted);
+}
+
+/* ---------- standings ---------- */
+
+.dr-pod-stand {
+  width: 100%;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+
+.dr-pod-stand caption {
+  padding-bottom: var(--space-3);
+  font-family: var(--font-display);
+  font-size: var(--text-lg);
+  font-weight: 600;
+  text-align: left;
+}
+
+.dr-pod-stand th,
+.dr-pod-stand td {
+  padding: var(--space-2);
+  border-bottom: 1px solid var(--color-border);
+  text-align: left;
+  vertical-align: top;
+}
+
+.dr-pod-stand thead th {
+  font-size: var(--text-xs);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+
+.dr-pod-stand__place {
+  width: 2.25rem;
+  font-family: var(--font-display);
+  font-weight: 600;
+}
+
+.dr-pod-stand__name {
+  font-weight: 400;
+}
+
+.dr-pod-stand__pts,
+.dr-pod-stand__rec {
+  white-space: nowrap;
+}
+
+.dr-pod-stand th.dr-pod-stand__pts,
+.dr-pod-stand td.dr-pod-stand__pts {
+  font-weight: 700;
+}
+
+.dr-pod-stand__row--me {
+  background: var(--color-surface-alt);
+}
+
+/* The whole name cell is the tap target that opens a row, at least 44 px tall. */
+.dr-pod-stand tbody th.dr-pod-stand__name {
+  padding: 0;
+}
+
+.dr-pod-stand__more summary {
+  box-sizing: border-box;
+  min-height: 44px;
+  padding: var(--space-2);
+  cursor: pointer;
+}
+
+.dr-pod-stand__who {
+  font-weight: 650;
+}
+
+.dr-pod-stand__marks {
+  font-size: var(--text-xs);
+  color: var(--color-text-muted);
+}
+
+.dr-pod-stand__facts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-1) var(--space-3);
+  margin: 0 var(--space-2) var(--space-2);
+  font-size: var(--text-xs);
+}
+
+.dr-pod-stand__facts div {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-2);
+}
+
+.dr-pod-stand__facts dt {
+  color: var(--color-text-muted);
+}
+
+.dr-pod-stand__facts dd {
+  margin: 0;
+  font-weight: 700;
+}
+
+.dr-pod-stand .dr-pod-stand__wide {
+  display: none;
+}
+
+@media (min-width: 60rem) {
+  .dr-pod-stand .dr-pod-stand__wide {
+    display: table-cell;
+    white-space: nowrap;
+  }
+}
+
+/* ---------- the clock face ---------- */
+
+.dr-pod-clock {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: min(100%, 17rem);
+  margin-inline: auto;
+  aspect-ratio: 1;
+}
+
+.dr-pod-clock__ring {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.dr-pod-clock__track {
+  stroke: var(--color-border);
+  stroke-width: 3;
+}
+
+.dr-pod-clock__left {
+  stroke: var(--color-primary);
+  stroke-width: 3;
+  stroke-linecap: round;
+}
+
+.dr-pod-clock--paused .dr-pod-clock__left {
+  stroke: var(--color-stone);
+}
+
+.dr-pod-clock--time .dr-pod-clock__track {
+  stroke: var(--color-text);
+}
+
+.dr-pod-clock__words {
+  position: relative;
+  display: grid;
+  justify-items: center;
+  gap: 2px;
+  padding: var(--space-4);
+  text-align: center;
+}
+
+.dr-pod-clock__label,
+.dr-pod-clock__state {
+  margin: 0;
+  line-height: var(--leading-tight);
+}
+
+.dr-pod-clock__label {
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+}
+
+.dr-pod-clock__state {
+  font-size: var(--text-xs);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-text);
+}
+
+.dr-pod-clock__digits {
+  font-size: clamp(3rem, 18vw, 4.25rem);
+  font-weight: 700;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+  color: var(--color-text);
+}
+
+.dr-pod-clock--idle .dr-pod-clock__digits,
+.dr-pod-clock--paused .dr-pod-clock__digits {
+  color: var(--color-text-muted);
+}
+
+/* The host's pinned strip: one line, no ring. */
+.dr-pod-clock--strip {
+  display: block;
+  width: auto;
+  margin: 0;
+  aspect-ratio: auto;
+}
+
+.dr-pod-clock--strip .dr-pod-clock__ring {
+  display: none;
+}
+
+.dr-pod-clock--strip .dr-pod-clock__words {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: flex-start;
+  gap: var(--space-1) var(--space-3);
+  padding: 0;
+  text-align: left;
+}
+
+.dr-pod-clock--strip .dr-pod-clock__digits {
+  order: -1;
+  font-size: var(--text-2xl);
+}
+
+.dr-pod-clock--screen {
+  width: min(100%, 60vh);
+}
+
+.dr-pod-clock--screen .dr-pod-clock__digits {
+  font-size: clamp(3rem, 16vh, 12rem);
+}
+
+.dr-pod-clock--screen .dr-pod-clock__label,
+.dr-pod-clock--screen .dr-pod-clock__state {
+  font-size: var(--text-lg);
+}
+
+/* ---------- Cubes ---------- */
+
+.dr-pod-thumb,
+.dr-pod-tile {
+  display: block;
+  flex: none;
+  width: 82px;
+  height: 60px;
+}
+
+.dr-pod-thumb {
+  border-radius: var(--radius-md);
+  object-fit: cover;
+  background: var(--color-surface-alt);
+}
+
+.dr-pod-tile polygon {
+  stroke-width: 1.5;
+}
+
+.dr-pod-tile text {
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.dr-pod-tile--t0 polygon { fill: var(--brand-felt); stroke: var(--brand-felt); }
+.dr-pod-tile--t0 text { fill: var(--brand-parchment); }
+.dr-pod-tile--t1 polygon { fill: var(--brand-lamplight); stroke: var(--brand-lamplight); }
+.dr-pod-tile--t1 text { fill: var(--brand-walnut); }
+.dr-pod-tile--t2 polygon { fill: var(--brand-stone); stroke: var(--brand-stone); }
+.dr-pod-tile--t2 text { fill: var(--brand-walnut); }
+.dr-pod-tile--t3 polygon { fill: var(--brand-walnut); stroke: var(--brand-stone); }
+.dr-pod-tile--t3 text { fill: var(--brand-parchment); }
+
+.dr-pod-cube {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-4);
+  min-width: 0;
+}
+
+.dr-pod-cube__body {
+  flex: 1;
+  min-width: 0;
+  display: grid;
+  gap: 2px;
+}
+
+.dr-pod-cube__name {
+  margin: 0;
+  font-size: var(--text-xl);
+  line-height: var(--leading-tight);
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+}
+
+.dr-pod-cube__owner,
+.dr-pod-cube__detail,
+.dr-pod-cube__credit,
+.dr-pod-cube__link {
+  margin: 0;
+  font-size: var(--text-sm);
+  line-height: var(--leading-snug);
+  color: var(--color-text-muted);
+}
+
+.dr-pod-cube__credit {
+  font-size: var(--text-xs);
+}
+
+.dr-pod-cube__link a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-weight: 650;
+}
+
+/* With Library art the picture is shown large, as the Cube Library shows it. */
+.dr-pod-cube--art {
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.dr-pod-cube--art .dr-pod-cube__media {
+  width: 100%;
+}
+
+.dr-pod-cube--art .dr-pod-thumb {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 82 / 60;
+  max-height: 14rem;
+  border-radius: var(--radius-lg);
+}
+
+/* ---------- the score pad ---------- */
+
+.dr-pod-pad {
+  display: grid;
+  gap: var(--space-2);
+}
+
+.dr-pod-pad__grid,
+.dr-pod-pad__row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-2);
+}
+
+.dr-pod-pad__extra {
+  display: grid;
+  gap: var(--space-2);
+}
+
+.dr-pod-pad__key {
+  min-height: 64px;
+  padding: var(--space-2) var(--space-3);
+  border: 2px solid var(--color-primary);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  color: var(--color-text);
+  font: inherit;
+  font-size: var(--text-lg);
+  font-weight: 700;
+  line-height: 1.2;
+  cursor: pointer;
+}
+
+.dr-pod-pad__key:hover {
+  background: var(--color-surface-alt);
+}
+
+.dr-pod-pad__key--wide {
+  min-height: 48px;
+  font-size: var(--text-base);
+  font-weight: 650;
+}
+
+.dr-pod-pad__row .dr-pod-pad__key {
+  min-height: 48px;
+  font-size: var(--text-base);
+}
+
+.dr-pod-pad__key--quiet {
+  border-color: var(--color-stone);
+  font-weight: 650;
+}
+
+.dr-pod-pad__key--quiet[aria-expanded='true'] {
+  background: var(--color-surface-alt);
+}
+
+.dr-pod-pad__concede {
+  display: grid;
+  gap: var(--space-2);
+  padding-top: var(--space-2);
+}
+
+.dr-pod-pad__ask {
+  margin: 0;
+  font-weight: 650;
+  color: var(--color-text);
+}
+
+.dr-pod-pad__concede .dr-pod-pad__key {
+  min-height: 48px;
+  font-size: var(--text-base);
+}
+
+.dr-pod-pad__more summary {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-weight: 650;
+  color: var(--color-primary);
+  cursor: pointer;
+}
+
+/* ---------- the ranking editor ---------- */
+
+.dr-pod-rank {
+  display: grid;
+  gap: var(--space-5);
+}
+
+@media (min-width: 56rem) {
+  /* On a laptop: Not ranked on the left, the order on the right. */
+  .dr-pod-rank {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+  }
+
+  .dr-pod-rank__mine {
+    order: 2;
+  }
+}
+
+.dr-pod-rank__mine,
+.dr-pod-rank__rest {
+  display: grid;
+  gap: var(--space-3);
+  min-width: 0;
+}
+
+.dr-pod-rank__head {
+  margin: 0;
+  font-size: var(--text-lg);
+}
+
+.dr-pod-rank__list {
+  display: grid;
+  gap: var(--space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.dr-pod-rank__row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  min-width: 0;
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+}
+
+.dr-pod-rank__row--rest {
+  flex-wrap: wrap;
+}
+
+.dr-pod-rank__row--avoid {
+  border-style: dashed;
+  border-color: var(--color-accent);
+}
+
+.dr-pod-rank__num {
+  flex: none;
+  width: 2rem;
+  font-family: var(--font-display);
+  font-size: var(--text-2xl);
+  font-weight: 600;
+  line-height: 1;
+  text-align: center;
+  color: var(--color-primary);
+}
+
+.dr-pod-rank__who {
+  flex: 1 1 8rem;
+  min-width: 0;
+  display: grid;
+  gap: 1px;
+}
+
+.dr-pod-rank__name {
+  font-family: var(--font-display);
+  font-size: var(--text-lg);
+  font-weight: 600;
+  line-height: var(--leading-tight);
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+}
+
+.dr-pod-rank__owner,
+.dr-pod-rank__detail {
+  font-size: var(--text-xs);
+  color: var(--color-text-muted);
+}
+
+.dr-pod-rank__tools {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+  margin-left: auto;
+}
+
+.dr-pod-rank__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-bg);
+  color: var(--color-primary);
+  cursor: pointer;
+}
+
+.dr-pod-rank__btn:disabled {
+  color: var(--color-stone);
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.dr-pod-rank__avoid {
+  min-height: 44px;
+  padding: 0 var(--space-3);
+  border: 1px solid var(--color-stone);
+  border-radius: var(--radius-pill);
+  background: transparent;
+  color: var(--color-text);
+  font: inherit;
+  font-size: var(--text-sm);
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.dr-pod-rank__avoid[aria-pressed='true'] {
+  border-color: var(--color-accent);
+  background: var(--color-accent-soft);
+}
+
+.dr-pod-rank__avoid:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.dr-pod-rank__one {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+}
+
+/* ---------- the QR card: light in both themes ---------- */
+
+.dr-pod-qr {
+  display: grid;
+  justify-items: center;
+  gap: var(--space-3);
+  margin: 0;
+  padding: var(--space-5);
+  border-radius: var(--radius-card);
+  background: var(--brand-parchment);
+  color: var(--brand-walnut);
+  text-align: center;
+}
+
+.dr-pod-qr__code {
+  width: min(100%, 20rem);
+  min-width: min(100%, 280px);
+}
+
+.dr-pod-qr__code svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.dr-pod-qr__typed {
+  margin: 0;
+}
+
+.dr-pod-qr__caption {
+  font-size: var(--text-sm);
+}
