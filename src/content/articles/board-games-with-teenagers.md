@@ -118,6 +118,6 @@ Once a week is ideal, but even twice a month builds the habit. Consistency matte
 
 ---
 
-The Ludarium is building a lounge in Indianapolis where families, including teens who would never admit they are having fun, can find a table and a game that fits. For more ideas for the table at home, subscribe to the newsletter at theludarium.com.
+For more ideas for the table at home, subscribe to the newsletter at theludarium.com.
 
 The game is the reason. The people are the point.

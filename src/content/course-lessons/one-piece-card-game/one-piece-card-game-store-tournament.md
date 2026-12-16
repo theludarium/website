@@ -74,4 +74,4 @@ Report your result in the app or to staff. At the end, everyone who took part ge
 
 You will probably lose more games than you win. That is normal, and it is also the fastest way to learn the game. Count something else as success: finishing every round, learning two new cards, and leaving with one person you would like to play again.
 
-If no store near you runs events yet, Bandai's [events page](https://en.onepiece-cardgame.com/events/) lists every kind of official event, and our guide to [starting a play group](/articles/how-to-start-a-play-group/) helps you build one. Near Indianapolis? Join the [Indianapolis list](/lounges/indianapolis/) for first word on local learn-to-play nights as The Ludarium grows.
+If no store near you runs events yet, Bandai's [events page](https://en.onepiece-cardgame.com/events/) lists every kind of official event, and our guide to [starting a play group](/articles/how-to-start-a-play-group/) helps you build one. If you are near Indianapolis, our [guide to public game nights in Indianapolis](/articles/indianapolis-game-nights/) lists where to play now.

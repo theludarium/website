@@ -88,7 +88,7 @@ Sagrada has a solo mode in the box, where you play against a target score with a
 - You like dice, and the small pleasure of a finished, colorful object.
 - You have a player who shuts down when targeted.
 
-**Buy both if** you want the two best-looking games on your shelf and host different moods. Azul is the game for when the table is lively. Sagrada is the game for when it is tired. They cost about the same and neither takes much space. Both will be on the shelves at the Indianapolis lounge, probably next to each other, where they belong.
+**Buy both if** you want the two best-looking games on your shelf and host different moods. Azul is the game for when the table is lively. Sagrada is the game for when it is tired. They cost about the same and neither takes much space.
 
 ## FAQ
 
@@ -110,7 +110,7 @@ No. The original Azul is complete on its own. [Azul: Summer Pavilion](https://ww
 
 ## One recommendation a week, no filler
 
-The game is the reason. The people are the point. Both of these boxes earn their place because they get people to sit down together over something beautiful. For new pieces on games and the people who play them, plus updates on the Indianapolis lounge, subscribe to The Ludarium newsletter.
+The game is the reason. The people are the point. Both of these boxes earn their place because they get people to sit down together over something beautiful. For new pieces on games and the people who play them, subscribe to The Ludarium newsletter.
 
 ## Sources
 

@@ -123,6 +123,6 @@ Build toward a port. A two-to-one port removes your dependence on the table and 
 
 ## Get new game-night ideas
 
-We write guides like this one because a game you understand is a game you can teach, and a game you can teach is an excuse to get people around a table. The Ludarium newsletter sends new pieces on games, play, and the lounge we are building in Indianapolis. If you want the Ticket to Ride guide and the next one after it before anyone else, [subscribe](/newsletter). No spam, one email, unsubscribe any time.
+We write guides like this one because a game you understand is a game you can teach, and a game you can teach is an excuse to get people around a table. The Ludarium newsletter sends new pieces on games and play. If you want the Ticket to Ride guide and the next one after it before anyone else, [subscribe](/newsletter). No spam, one email, unsubscribe any time.
 
 For a different kind of planning puzzle, our [Ticket to Ride strategy guide](/articles/ticket-to-ride-strategy/) covers the other game most tables learn first.

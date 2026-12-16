@@ -103,4 +103,4 @@ Games do not treat grief, but a regular group can reduce isolation, give the wee
 
 ## A chair when you want it
 
-The Ludarium is building a game lounge in Indianapolis where a single person can always find a table, and we think about this situation more than most. If more gentle pieces like this would help, subscribe to the Ludarium newsletter. No pressure, and you can read it whenever you are ready.
+If more gentle pieces like this would help, subscribe to the Ludarium newsletter. No pressure, and you can read it whenever you are ready.

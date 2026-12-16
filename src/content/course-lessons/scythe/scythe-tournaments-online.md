@@ -38,7 +38,7 @@ Most Scythe tournaments are local: a game store, a café, or a club runs a one-d
 - **Search BoardGameGeek.** The Scythe forums on BoardGameGeek carry event announcements and regional groups.
 - **Check convention schedules.** Regional board game conventions often list Scythe events.
 
-For The Ludarium's home city, the [Indianapolis lounge list](/lounges/indianapolis/) is the place for first word on local learn-to-play nights as The Ludarium grows.
+For The Ludarium's home city, our [guide to public game nights in Indianapolis](/articles/indianapolis-game-nights/) lists where to play now.
 
 ## Online play
 

@@ -63,6 +63,6 @@ Keep four numbers from week to week:
 
 A practice plan can make a game feel like work. Keep the point in view. Every match is a game against someone who loves Magic too. Learn their names. Talk through the strange endings afterward. The players you meet on the way to a qualifier are a big part of why the trip is worth it.
 
-If you are near Indianapolis, our guide to [where to play Magic in Indianapolis](/articles/where-to-play-magic-indianapolis/) lists stores by area, and the [Indianapolis list](/lounges/indianapolis/) gets first word on local learn-to-play nights as The Ludarium grows.
+If you are near Indianapolis, our guide to [where to play Magic in Indianapolis](/articles/where-to-play-magic-indianapolis/) lists stores by area.
 
 That is the end of the course. You started with one box. You can now play and teach, build a deck that casts its spells, win combat, draft with a plan, build a Commander deck, use the stack, put odds on your draws, find your role, sideboard, follow the tournament rules, and plan a path to the Pro Tour. The game is the reason. The people across the table are the point.

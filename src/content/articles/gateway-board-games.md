@@ -145,4 +145,4 @@ Yes, with a caveat. It is longer and luckier than newer options, so it suits gro
 
 ## Get the next game first
 
-The Ludarium newsletter sends ideas for what to play and who to play it with. Subscribers hear first about new picks, the Indianapolis lounge, and the games we would put on every table. The game is the reason. The people are the point. Subscribe, and bring one friend who doesn't play yet to the next night.
+The Ludarium newsletter sends ideas for what to play and who to play it with. Subscribers hear first about new picks and the games we would put on every table. The game is the reason. The people are the point. Subscribe, and bring one friend who doesn't play yet to the next night.

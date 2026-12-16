@@ -80,4 +80,4 @@ Never take a Cube card home, even by accident. If you find one in your bag later
 
 Cube owners spend money, hours, and care on a box they share for free. A thank you, a hand with cleanup, and a word about your favorite card in their Cube mean more than you would guess. The best way to say thanks is to come back next time.
 
-If you are near Indianapolis, join the [Indianapolis list](/lounges/indianapolis/) for first word on local learn-to-play nights as The Ludarium grows.
+If you are near Indianapolis, our [guide to public game nights in Indianapolis](/articles/indianapolis-game-nights/) lists where to play now.

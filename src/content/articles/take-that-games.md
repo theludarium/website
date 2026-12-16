@@ -115,4 +115,4 @@ Sorry!, Uno, and King of Tokyo are the usual picks, because the attacks are smal
 
 A take-that card is a tiny act of aggression aimed at someone you presumably like. Whether that is delightful or miserable depends entirely on who is sitting across from you and what kind of night they came for. The game is the reason. The people are the point.
 
-We send new pieces like this to subscribers, on choosing games that fit real tables. Subscribe to The Ludarium newsletter, and if you are in Indianapolis, our membership lounge will have Munchkin on the shelf, next to a sign suggesting you ask first.
+We send new pieces like this to subscribers, on choosing games that fit real tables. Subscribe to The Ludarium newsletter.

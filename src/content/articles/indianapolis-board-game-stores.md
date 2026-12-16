@@ -89,7 +89,7 @@ Then walk in and say, "I'm new, what should I try?" Every good store has heard t
 
 A store is a store. Its tables exist to support sales and events, which means open play can get bumped for a tournament, seating is first come, and a quiet two-player evening is not what the room is built for.
 
-That gap is why board game cafes exist, and why The Ludarium is building a membership lounge in Indianapolis: a reserved seat, a curated library, and no pressure to buy. We will not sell games. We will send you to the stores above when you want to own what you played. The two models need each other, and a city with strong stores is the right city for a lounge. The full picture is in our [guide to board game cafes in Indianapolis](/articles/board-game-cafes-indianapolis/).
+That gap is why board game cafes exist: a reserved seat, a curated library, and no pressure to buy. The two models need each other. The full picture is in our [guide to board game cafes in Indianapolis](/articles/board-game-cafes-indianapolis/).
 
 ## FAQ
 

@@ -105,4 +105,4 @@ Card games and games with wooden pieces on a cloth. Patchwork, Sprawlopolis, Oni
 
 Twenty minutes across a table from your partner, after the longest day, is not a small thing. It is the thing. The game is the reason. The people are the point.
 
-The Ludarium newsletter sends new game-night ideas, including short ones for people whose nights are not their own right now. Subscribe, and when the kids are older, come find us at The Ludarium's Indianapolis lounge once it opens.
+The Ludarium newsletter sends new game-night ideas, including short ones for people whose nights are not their own right now. Subscribe to get the next one.

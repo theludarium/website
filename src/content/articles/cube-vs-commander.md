@@ -123,4 +123,4 @@ Anything from [under $100 for a pauper Cube](https://draftsim.com/pauper-cube-mt
 
 ## Draft with us, in print first
 
-The game is the reason. The people are the point. Cube Commonwealth met weekly for about three years because the people kept coming back, and the format just gave them a reason. For new pieces on playing together, including Cube and Commander nights at the Indianapolis lounge when it opens, subscribe to The Ludarium newsletter.
+The game is the reason. The people are the point. Cube Commonwealth met weekly for about three years because the people kept coming back, and the format just gave them a reason. For new pieces on playing together, including Cube and Commander nights, subscribe to The Ludarium newsletter.

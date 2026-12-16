@@ -99,4 +99,4 @@ Research associates regular social contact and non-digital game play with better
 
 ## One game a week, for a lifetime
 
-The Ludarium is building a game lounge in Indianapolis where a grandparent and a grandchild can find a table any afternoon. If you want new ideas for keeping the generations at the same table, subscribe to the Ludarium newsletter. New pieces on play and longevity go to subscribers first.
+If you want new ideas for keeping the generations at the same table, subscribe to the Ludarium newsletter. New pieces on play and longevity go to subscribers first.

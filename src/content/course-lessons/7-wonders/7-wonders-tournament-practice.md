@@ -71,6 +71,6 @@ The WBC preview asks owners to bring a copy of the game. If you are buying, the 
 
 ## The people across the table
 
-A tournament can make a game feel like work. Keep one thing in view. Every game in this plan is a game with other people, many of whom love 7 Wonders as much as you do. Learn their names. Talk through the close finishes afterward. If you are near Indianapolis, join the [Indianapolis list](/lounges/indianapolis/) for first word on local learn-to-play nights as The Ludarium grows.
+A tournament can make a game feel like work. Keep one thing in view. Every game in this plan is a game with other people, many of whom love 7 Wonders as much as you do. Learn their names. Talk through the close finishes afterward. If you are near Indianapolis, our [guide to public game nights in Indianapolis](/articles/indianapolis-game-nights/) lists where to play now.
 
 That is the end of the course. You can play, teach, and score 7 Wonders; open with a plan; read Wonder boards and neighbors; run a coin economy; count the endgame and track every hand; and walk into a tournament knowing its rules. For two players, the [7 Wonders Duel course](/academy/7-wonders-duel/) picks up from here. The game is the reason. The people across the table are the point.

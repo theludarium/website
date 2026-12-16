@@ -112,4 +112,4 @@ Early enough that three hours ends before people are tired. For adults, 7 p.m. i
 
 ## Short, useful, on time, every week
 
-The Ludarium newsletter sends new practical pieces on hosting and playing well, and it respects your time the way a good game night does. Subscribe and you will also be the first to hear when our Indianapolis lounge opens, closing time posted on the door.
+The Ludarium newsletter sends new practical pieces on hosting and playing well, and it respects your time the way a good game night does. Subscribe if you want the next one.

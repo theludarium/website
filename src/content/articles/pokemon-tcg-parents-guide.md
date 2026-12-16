@@ -115,7 +115,7 @@ Once your kid attends regularly, they will want a **Play! Pokémon Player ID**, 
 
 Stay for the first visit. Watch a game or two, meet whoever runs League, and decide together how often to come. Our course lesson on [your first League night](/academy/pokemon-tcg/pokemon-league-first-night/) covers what to bring, how a night runs, and the table manners that make a new player welcome.
 
-In Indianapolis, our guides to [game stores](/articles/indianapolis-board-game-stores/) and [family-friendly game cafes](/articles/family-friendly-game-cafes-indianapolis/) list local stores with Pokémon play, including a Saturday Pokémon League downtown. For first word on local learn-to-play nights as The Ludarium grows, join the [Indianapolis list](/lounges/indianapolis/).
+In Indianapolis, our guides to [game stores](/articles/indianapolis-board-game-stores/) and [family-friendly game cafes](/articles/family-friendly-game-cafes-indianapolis/) list local stores with Pokémon play, including a Saturday Pokémon League downtown.
 
 ## What age is right for Pokémon cards?
 

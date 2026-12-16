@@ -74,7 +74,7 @@ Less than people assume.
 - **Dice.** For D&D, the standard seven-die polyhedral set. For many other systems, a handful of ordinary six-sided dice will do.
 - **Paper and pencils.** Character sheets are usually free printables.
 - **An adventure.** For a first game, use a published "one-shot," a short self-contained story built to finish in one evening. Writing your own comes later.
-- **A table and three hours.** Kitchen tables work. Game lounges work better, which is a big part of why we are building one.
+- **A table and three hours.** Kitchen tables work.
 
 Total cost for a first evening can be zero if someone at the table already owns dice.
 

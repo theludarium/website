@@ -74,4 +74,4 @@ You do not need a Top 32 to have a great weekend. Many players go for the Public
 
 That is the course. You came back to a game that kept going without you. Now you know what changed, how a modern turn works, how to read and teach any card, how to build a consistent deck, how to stop your opponent and break their board, how the tournament rules work, and where the road goes from your first store night to a World Championship Qualifier.
 
-You never have to climb all of it. If you are near Indianapolis, join the [Indianapolis list](/lounges/indianapolis/) for first word on local learn-to-play nights as The Ludarium grows. The game is the reason. The people across the table are the point.
+You never have to climb all of it. If you are near Indianapolis, our [guide to public game nights in Indianapolis](/articles/indianapolis-game-nights/) lists where to play now. The game is the reason. The people across the table are the point.

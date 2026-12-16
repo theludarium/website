@@ -101,7 +101,7 @@ It is a friendship built through a shared activity rather than direct conversati
 
 ---
 
-The Ludarium exists to make the first move easier. The newsletter sends new pieces on getting people to a table and keeping them there, and it is the first place we will announce the Indianapolis lounge. Subscribe at theludarium.com.
+The Ludarium exists to make the first move easier. The newsletter sends new pieces on getting people to a table and keeping them there. Subscribe at theludarium.com.
 
 The game is the reason. The people are the point.
 

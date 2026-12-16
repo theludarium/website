@@ -128,6 +128,6 @@ Aim for under an hour, including the teach. If your first prototype runs longer,
 
 ## Bring your prototype to a table
 
-Every published game started as a stack of index cards in front of a few patient friends. If you have an idea, the only thing between you and a first playable is one weekend. The Ludarium newsletter sends new pieces on design and playtesting, plus notice of prototype nights when the Indianapolis lounge opens. Subscribe at theludarium.com.
+Every published game started as a stack of index cards in front of a few patient friends. If you have an idea, the only thing between you and a first playable is one weekend. The Ludarium newsletter sends new pieces on design and playtesting. Subscribe at theludarium.com.
 
 The game is the reason. The people are the point.

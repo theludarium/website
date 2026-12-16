@@ -112,6 +112,6 @@ Set up before guests arrive, teach from a short script, use a turn timer only if
 
 ## Plan the evening, not just the game
 
-Picking a game that fits the time you have is one of the small skills that keeps a group playing together for years. The Ludarium newsletter sends new pieces like this, practical and short, with real session times for the games we cover. Subscribe at theludarium.com, and we will tell you when the Indianapolis lounge opens.
+Picking a game that fits the time you have is one of the small skills that keeps a group playing together for years. The Ludarium newsletter sends new pieces like this, practical and short, with real session times for the games we cover. Subscribe at theludarium.com.
 
 The game is the reason. The people are the point.

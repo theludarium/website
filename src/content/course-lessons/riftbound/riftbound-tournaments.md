@@ -76,7 +76,7 @@ Big events are a few weekends a year. The game lives at the store.
 - **Your local game store.** Ask the staff which night draws the most Riftbound players, and whether they run casual multiplayer or 2v2 nights.
 - **Start your own.** A few friends and a Proving Grounds box are a play group. If you end up running a small tournament for them, our guide on [running a board game tournament](/articles/how-to-run-a-board-game-tournament/) covers Swiss pairings and tiebreaks.
 
-If you are near Indianapolis, our list of [board game stores in Indianapolis](/articles/indianapolis-board-game-stores/) is a good place to start, and the [Indianapolis list](/lounges/indianapolis/) brings first word on local learn-to-play nights as The Ludarium grows.
+If you are near Indianapolis, our list of [board game stores in Indianapolis](/articles/indianapolis-board-game-stores/) is a good place to start, and our [guide to public game nights in Indianapolis](/articles/indianapolis-game-nights/) lists where to play now.
 
 ## How to practice like a competitor
 

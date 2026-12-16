@@ -71,7 +71,7 @@ You do not need a tournament to find good opponents.
 - **Your library or community center.** Many host board game meetups, and Azul is a common choice because it teaches fast.
 - **Start your own.** Our guide on [how to start a play group](/articles/how-to-start-a-play-group/) walks through it. If you want a small event of your own, our guide to [running a board game tournament](/articles/how-to-run-a-board-game-tournament/) covers formats that suit a four-player game like Azul.
 
-If you are near Indianapolis, join the [Indianapolis list](/lounges/indianapolis/) for first word on local learn-to-play nights as The Ludarium grows.
+If you are near Indianapolis, our [guide to public game nights in Indianapolis](/articles/indianapolis-game-nights/) lists where to play now.
 
 ## How to practice like a competitor
 

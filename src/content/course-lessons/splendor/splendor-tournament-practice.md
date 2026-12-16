@@ -73,6 +73,6 @@ Your notes sheet is legal, so make it count. A good one fits on one side:
 
 Write down every game: your seat, your place, your score, the winner's score, and the turn you fell behind. That record is the start of your next four weeks.
 
-If you are near Indianapolis, join the [Indianapolis list](/lounges/indianapolis/) for first word on local learn-to-play nights as The Ludarium grows. For every other city, the [store locator](https://storelocator.asmodee.com/) and our guide to [running a board game tournament](/articles/how-to-run-a-board-game-tournament/) will get you to a table.
+If you are near Indianapolis, our [guide to public game nights in Indianapolis](/articles/indianapolis-game-nights/) lists where to play now. For every other city, the [store locator](https://storelocator.asmodee.com/) and our guide to [running a board game tournament](/articles/how-to-run-a-board-game-tournament/) will get you to a table.
 
 That is the whole ladder. You can play, teach, open, read the table, win a noble race, time the finish, read the decks, and sit down at a tournament with a plan. The game is the reason. The people across the table are the point.

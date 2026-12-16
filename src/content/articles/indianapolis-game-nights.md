@@ -73,10 +73,6 @@ Look at the table again and two gaps stand out.
 
 Gaps like these are usually filled by one person willing to be at the same table at the same time every week for two months. If you are that person, we wrote [how to start a game night group](/articles/how-to-start-a-game-night-group/). Tell us when you do and we will list it.
 
-## What would The Ludarium add to the calendar?
-
-The missing nights. The Ludarium is building a membership game lounge in Indianapolis, and the gaps above are the ones we most want it to fill: weekend evenings, taught tables for beginners, and a standing north-side night. Members would get reserved seats and the library, and the city would get a room that is for playing and nothing else.
-
 ## FAQ
 
 ### Is there a free board game night in Indianapolis?
@@ -99,4 +95,4 @@ Most brewery meetups are adult rooms, and Red Lion is 21+. The Garage food hall'
 
 There is a table in this city with a seat open for you tonight or tomorrow. The game is the reason. The people are the point.
 
-For new Indianapolis pieces and news of The Ludarium's lounge as it takes shape, subscribe to the newsletter. Short emails, and it is free.
+For new Indianapolis pieces, subscribe to the newsletter. Short emails, and it is free.

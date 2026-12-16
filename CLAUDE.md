@@ -15,7 +15,7 @@ The Ludarium is the epicenter of tabletop gaming, and its Game Lounges are the n
 - **A place people see as part of their culture.** Somewhere locals go to socialize and belong.
 - **Bigger than games, in the end.** The game is the hook and the medium. The point is people being social with each other: togethering.
 
-Write copy that points toward this scale and warmth without overpromising what exists today. Today there are articles and tools; the first lounge is coming.
+Write copy that points toward this scale and warmth without overpromising what exists today. Today there are articles and tools. **The lounge stays off the site for now** (Levi, 2026-12-15: "I don't want to reference it yet"): no copy, links, or calls to action about The Ludarium's own lounge until Levi says otherwise. Generic mentions of game lounges as a kind of place are fine.
 
 **The flywheel:** content builds an audience, the audience becomes a community, and the community supports revenue. Revenue from the digital business and corporate events funds the physical lounges. The site's first job is content and community; every other stream builds on that.
 
@@ -54,7 +54,7 @@ Write copy that points toward this scale and warmth without overpromising what e
 - **Revenue paths are visible but quiet.** Store and affiliate links sit where they help, never as clutter or ads.
 - **The Academy teaches in public.** Free lessons are real content that ranks and earns subscribers; the paid membership is the next step for people who want more.
 - **Corporate events get a real sales page** with an inquiry form.
-- **The lounge vision is public.** One page tells the story and collects interest for Indianapolis (a waitlist), which also proves demand.
+- **The lounge vision is private for now (2026-12-15).** The lounge pages are kept in `src/pages/_lounges/` (not built), `/lounges/*` redirects to the newsletter, and nine lounge articles are drafts. When Levi brings it back, one page tells the story and collects interest for Indianapolis (a waitlist).
 - **Built to scale to many cities.** Use `/lounges/[city]/` for lounge pages so new cities slot in without restructuring.
 
 Success, in order:
@@ -126,8 +126,8 @@ Keep it simple. No CMS, database, or user accounts. Add a dependency only when i
 | `/cube-as-a-service/` | Cube as a Service | Service page for game stores: a weekly Magic: The Gathering Cube night the store owns. Six-step ladder, in-person formats, DIY Kit waitlist, Indianapolis pilot offer, and the shared inquiry form tagged `service=cube-stores`. Every price and rule lives in `src/lib/cube-as-a-service.ts` (prices are drafts) |
 | `/cube-as-a-service/calculator/` | Cube Night Profit Calculator | The lead magnet: works without an email; math in `src/lib/cube-night-calculator.ts`. `/calculator/sheet/` is the one-page printable copy. Signups go to the Cube for Stores forms in `KIT_CUBE_STORES_FORMS`, never to Ludarium Letters |
 | `/cube-as-a-service/course/` | Cube Night for Game Stores | Free six-lesson course for game stores, one lesson per module, in `src/content/store-course/` (file names and order come from `CUBE_MODULES`). Laid out like the Academy lessons but outside the Academy catalog. Emails: `docs/newsletter/cube-for-stores-emails.md` |
-| `/lounges/` | The Lounges | The membership lounge vision and the network idea |
-| `/lounges/indianapolis/` | Indianapolis | The first lounge: what it will be, plus a waitlist signup |
+| `/lounges/` | The Lounges | The membership lounge vision and the network idea. Off the site since 2026-12-15 (files in `src/pages/_lounges/`) |
+| `/lounges/indianapolis/` | Indianapolis | The first lounge: what it will be, plus a waitlist signup. Off the site since 2026-12-15 |
 | `/about/` | About | Togethering, the mission, the story |
 | `/careers/` | Careers | Open positions, one card each, from `src/lib/careers.ts` |
 | `/careers/[slug]/` | Position | One role: duties, fit, how pay works (in words; no pay figures on these pages, Levi 2026-12-07), and the application form (name, email, phone, optional resume), which posts to `functions/api/apply.ts`; JobPosting structured data while it is open. Kit tag `job-applicant` and two automatic emails: `docs/newsletter/careers-emails.md` |

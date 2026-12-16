@@ -71,4 +71,4 @@ Win or lose, say "good game." If you see a rules slip that hurts your opponent, 
 
 ## Can't find a Nexus Night nearby?
 
-Start your own play group. Our guide on [how to start a play group](/articles/how-to-start-a-play-group/) walks through finding players and picking a night. And if you are near Indianapolis, join the [Indianapolis list](/lounges/indianapolis/) for first word on local learn-to-play nights as The Ludarium grows.
+Start your own play group. Our guide on [how to start a play group](/articles/how-to-start-a-play-group/) walks through finding players and picking a night. If you are near Indianapolis, our [guide to public game nights in Indianapolis](/articles/indianapolis-game-nights/) lists where to play now.

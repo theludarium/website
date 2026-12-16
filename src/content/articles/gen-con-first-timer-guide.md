@@ -75,9 +75,9 @@ The same five things every year.
 - **Not talking to anyone.** The room is full of people who want to teach you their favorite game. Let them.
 - **Treating Sunday as a throwaway.** It is the quietest day, the best for a last demo, and the cheapest badge.
 
-## Why does a game lounge care about Gen Con?
+## Why does The Ludarium care about Gen Con?
 
-Because the convention is the once-a-year version of what we want every week. For four days, downtown Indianapolis is a place where strangers sit down and play. Then it leaves, and most of those people go home to cities, including this one, with nowhere to keep that going. The Ludarium is building a membership lounge in Indianapolis to be the other fifty-one weeks. If Gen Con is why you fall in love with the hobby, a standing table is how you stay in it.
+Because the convention is the once-a-year version of what we want every week. For four days, downtown Indianapolis is a place where strangers sit down and play. Then it leaves, and most of those people go home to cities, including this one, with nowhere to keep that going. If Gen Con is why you fall in love with the hobby, a standing table is how you stay in it.
 
 ## FAQ
 
@@ -101,4 +101,4 @@ Yes. Children 10 and under get a free Child Wristband; 11 and older need a badge
 
 Plan a little, wander a lot, and say yes when someone offers to teach you a game. The game is the reason. The people are the point.
 
-For a packing list, registration-day tips, and what to do in Indianapolis the rest of the year, subscribe to The Ludarium newsletter. Short emails, plus news of our Indianapolis lounge as it takes shape.
+For a packing list, registration-day tips, and what to do in Indianapolis the rest of the year, subscribe to The Ludarium newsletter. Short emails.

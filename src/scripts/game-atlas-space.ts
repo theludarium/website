@@ -20,21 +20,21 @@ export interface Stop {
 }
 
 export const STOPS: Stop[] = [
-  { id: 'moon', eyebrow: 'The Moon', title: 'Future Lunar Ludarium Lounge', text: "Gravity here is about a sixth of Earth's, so every dice roll takes its time landing.", size: 0.17 },
-  { id: 'mars', eyebrow: 'Mars', title: 'Future Mars Ludarium Lounge', text: 'A day on Mars runs about 40 minutes longer than ours. That is time for one more round.', size: 0.19 },
-  { id: 'jupiter', eyebrow: 'Jupiter', title: 'Future Jupiter Ludarium Lounge', text: 'A day on Jupiter lasts under 10 hours, so game night starts early.', size: 0.27 },
-  { id: 'saturn', eyebrow: 'Saturn', title: 'Future Saturn Ludarium Lounge', text: 'Saturn is less dense than water, so the whole lounge practically floats.', size: 0.2 },
-  { id: 'uranus', eyebrow: 'Uranus', title: 'Future Uranus Ludarium Lounge', text: 'Uranus spins tipped on its side, so every table here leans a little. And yes, we have heard every joke about the seating.', size: 0.2 },
-  { id: 'neptune', eyebrow: 'Neptune', title: 'Future Neptune Ludarium Lounge', text: 'One year on Neptune lasts about 165 Earth years. Long enough to finish the campaign.', size: 0.2 },
-  { id: 'venus', eyebrow: 'Venus', title: 'Future Venus Ludarium Lounge', text: 'A day on Venus is longer than its year. Game night has never gone later.', size: 0.2 },
-  { id: 'mercury', eyebrow: 'Mercury', title: 'Future Mercury Ludarium Lounge', text: 'A year on Mercury lasts 88 Earth days, so birthday game night comes around four times as often.', size: 0.15 },
+  { id: 'moon', eyebrow: 'The Moon', title: 'Game night on the Moon', text: "Gravity here is about a sixth of Earth's, so every dice roll takes its time landing.", size: 0.17 },
+  { id: 'mars', eyebrow: 'Mars', title: 'Game night on Mars', text: 'A day on Mars runs about 40 minutes longer than ours. That is time for one more round.', size: 0.19 },
+  { id: 'jupiter', eyebrow: 'Jupiter', title: 'Game night on Jupiter', text: 'A day on Jupiter lasts under 10 hours, so game night starts early.', size: 0.27 },
+  { id: 'saturn', eyebrow: 'Saturn', title: 'Game night on Saturn', text: 'Saturn is less dense than water, so the whole table practically floats.', size: 0.2 },
+  { id: 'uranus', eyebrow: 'Uranus', title: 'Game night on Uranus', text: 'Uranus spins tipped on its side, so every table here leans a little. And yes, we have heard every joke about the seating.', size: 0.2 },
+  { id: 'neptune', eyebrow: 'Neptune', title: 'Game night on Neptune', text: 'One year on Neptune lasts about 165 Earth years. Long enough to finish the campaign.', size: 0.2 },
+  { id: 'venus', eyebrow: 'Venus', title: 'Game night on Venus', text: 'A day on Venus is longer than its year. Game night has never gone later.', size: 0.2 },
+  { id: 'mercury', eyebrow: 'Mercury', title: 'Game night on Mercury', text: 'A year on Mercury lasts 88 Earth days, so birthday game night comes around four times as often.', size: 0.15 },
   {
     id: 'sun',
     eyebrow: 'End of the line',
-    title: 'The first Ludarium Lounge is coming to Indianapolis',
-    text: 'That is every planet. For now, the real table is back on Earth.',
+    title: 'That is every planet',
+    text: 'For now, the real table is back on Earth.',
     size: 0.27,
-    cta: { href: '/lounges/indianapolis/', label: 'Join the Indianapolis waitlist' },
+    cta: { href: '/newsletter/', label: 'Get game night ideas by email' },
   },
 ];
 

@@ -102,7 +102,7 @@ Partly. Absorption works alone, and solo modes in games like Wingspan and Cascad
 
 ## One game a week, before you need it
 
-The Ludarium is building a place in Indianapolis where a hard, calming game and good company are always available. New articles on play and health go to subscribers first. Subscribe to the Ludarium newsletter for new pieces on playing for a lifetime.
+New articles on play and health go to subscribers first. Subscribe to the Ludarium newsletter for new pieces on playing for a lifetime.
 
 ## Sources
 

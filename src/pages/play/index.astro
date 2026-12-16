@@ -39,15 +39,6 @@ const DETAILS: Record<string, Detail> = {
     cta: 'Ask the judge',
     more: { href: '/academy/magic/', label: 'Learn Magic' },
   },
-  '/lounges/': {
-    blurb: 'A membership game lounge and community center where every kind of tabletop group meets: clubs, leagues, campaigns, and designers. One membership, a lounge in every city.',
-    cta: 'See the vision',
-  },
-  '/lounges/indianapolis/': {
-    status: 'Waitlist',
-    blurb: 'Lounge No. 001 is coming to Indianapolis. Join the waitlist to hear first, and to help shape what the first lounge becomes.',
-    cta: 'Join the waitlist',
-  },
   '/cube-commonwealth/': {
     blurb: 'Our community for Magic: The Gathering Cube players: weekly drafts in Indianapolis, the Cube Quarterly Celebration, guides, and a Discord.',
     cta: 'Meet the Commonwealth',
@@ -65,18 +56,18 @@ const groups = [...new Set(items.map((i) => i.group ?? 'More'))].map((name) => (
 
 const GROUP_LEDES: Record<string, string> = {
   'Play online': 'Free tools for players and game nights. No account needed.',
-  'Play in person': 'Tables, communities, and the lounge we are building.',
+  'Play in person': 'Tables and communities where players meet.',
 };
 ---
 
 <BaseLayout
   title="Play"
-  description="Everything to play at The Ludarium: the Game Atlas, Card Catalogue, RPG Demo Library, and more free tools, plus our Cube community and the lounges."
+  description="Everything to play at The Ludarium: the Game Atlas, Card Catalogue, RPG Demo Library, and more free tools, plus our Magic Cube community in Indianapolis."
 >
   <section class="play-intro container">
     <p class="eyebrow">Play</p>
     <h1>Come play, online and in person</h1>
-    <p class="lede">Free tools for your table, and the communities and lounges where players meet. Pick where to start.</p>
+    <p class="lede">Free tools for your table, and the communities where players meet. Pick where to start.</p>
 
     <nav class="play-tabs" aria-label="Everything in Play">
       {

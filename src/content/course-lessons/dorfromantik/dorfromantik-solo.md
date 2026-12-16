@@ -57,6 +57,6 @@ Dorfromantik is a calm game, and solo it can be the calmest hour of the week. If
 
 ## Where to play with others
 
-When you want a table again, the [Pegasus Dorfromantik page](https://pegasus.de/en/Dorfromantik-The-Board-Game-Game-of-the-Year-2023/51240E) has the rules and news, and local game stores often host open game nights. In Indianapolis, join [the lounge list](/lounges/indianapolis/) for first word on local learn-to-play nights as The Ludarium grows.
+When you want a table again, the [Pegasus Dorfromantik page](https://pegasus.de/en/Dorfromantik-The-Board-Game-Game-of-the-Year-2023/51240E) has the rules and news, and local game stores often host open game nights. If you are near Indianapolis, our [guide to public game nights in Indianapolis](/articles/indianapolis-game-nights/) lists where to play now.
 
 You have reached the end of the course. For more games that shine alone, see [the best solo board games](/articles/best-solo-board-games/), and for the company Dorfromantik keeps, the [Spiel des Jahres winners](/articles/spiel-des-jahres-winners/).

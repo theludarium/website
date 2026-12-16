@@ -66,7 +66,7 @@ Chairs matter as much as the table and get half the attention. A three-hour game
 
 Look for a seat with some padding, a back that supports the lower spine, and arms that fit under the table so people can pull in close. Swivel is a bonus for big tables where you are reaching for the far corner. Avoid anything with wheels unless the floor is carpet; the slow drift away from the table is real.
 
-For a [board game lounge](/articles/coworking-vs-game-stores/), chairs are where comfort lives and where cheap venues give themselves away. Customers never praise the chairs. They just stay longer when the chairs are good.
+For a [board game lounge](/articles/what-is-a-board-game-cafe/), chairs are where comfort lives and where cheap venues give themselves away. Customers never praise the chairs. They just stay longer when the chairs are good.
 
 ## Does a game table need storage or a vault?
 
@@ -116,4 +116,4 @@ No. A sturdy dining table, a playmat, and good light do the job for most groups.
 
 A great game table is mostly about removing friction: enough room, the right height, light you can read by, a chair you can forget about. Get those right and people stop noticing the furniture and start noticing each other. The game is the reason. The people are the point.
 
-The Ludarium is specifying tables for its Indianapolis lounge right now, and the newsletter will show what we chose and why. Subscribe for new short pieces on the craft of bringing people to the table.
+Subscribe to The Ludarium newsletter for new short pieces on the craft of bringing people to the table.

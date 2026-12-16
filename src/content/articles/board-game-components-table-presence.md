@@ -111,6 +111,6 @@ Sculpted plastic miniatures cost far more to produce than wooden or cardboard pi
 
 ## Come see what is on the table
 
-Table presence is why a game lounge works. People see something they have never seen before and ask to play. The Ludarium newsletter is built on the same idea: new pieces on a game worth looking at twice, and updates on the shelf we are choosing for the Indianapolis lounge. Subscribe at theludarium.com.
+Table presence is why a game lounge works. People see something they have never seen before and ask to play. The Ludarium newsletter is built on the same idea: new pieces on a game worth looking at twice. Subscribe at theludarium.com.
 
 The game is the reason. The people are the point.

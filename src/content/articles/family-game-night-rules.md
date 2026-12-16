@@ -121,6 +121,6 @@ About an hour for families with young kids, up to two for older ones. Set the en
 
 ## Rules for the table, people around it
 
-The Ludarium is building a game lounge in Indianapolis, and most of what we are building is a set of tables where the rules around the game are already settled so the people at it can relax and play. The game is the reason. The people are the point.
+Settle the rules around the game, and the people at the table can relax and play. The game is the reason. The people are the point.
 
 Subscribe to the newsletter at theludarium.com for new family game-night ideas, including the house rules that go with it. Never stop playing.

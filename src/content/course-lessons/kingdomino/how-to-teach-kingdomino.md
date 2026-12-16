@@ -81,6 +81,6 @@ New players chase the prettiest domino or the one with the most crowns. Share on
 
 **Online.** [Board Game Arena](https://boardgamearena.com/gamepanel?game=kingdomino) has Kingdomino in your browser, with the two-player, three-player, Mighty Duel, Harmony, and Middle Kingdom options. It is a quick way to play several games in an evening.
 
-**Locally.** Kingdomino is a staple of game store and library shelves. Blue Orange's [store locator](https://www.blueorangegames.com/store-locator) finds shops near you that carry its games. Near Indianapolis? Join the [Indianapolis list](/lounges/indianapolis/) for first word on local learn-to-play nights as The Ludarium grows.
+**Locally.** Kingdomino is a staple of game store and library shelves. Blue Orange's [store locator](https://www.blueorangegames.com/store-locator) finds shops near you that carry its games. If you are near Indianapolis, our [guide to public game nights in Indianapolis](/articles/indianapolis-game-nights/) lists where to play now.
 
 That is the teach: three ideas, one scoring example, and the draft shown rather than explained. The rest of the course goes deeper. The game is the reason. The people around the table are the point.

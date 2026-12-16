@@ -39,7 +39,7 @@ These are three separate scales. Do not compare numbers across them.
 - **Tournaments:** the [US Chess upcoming tournaments list](https://new.uschess.org/upcoming-tournaments) filters by state and by distance from your ZIP code.
 - **For a first event,** look for a one-day event with a slow time control, or an "under" section with a rating cap, such as Under 1200. Many club tournaments run one round a week, which is a gentle start.
 
-If you live near Indianapolis, join the [Indianapolis list](/lounges/indianapolis/) for first word on local game nights as The Ludarium grows.
+If you are near Indianapolis, our [guide to public game nights in Indianapolis](/articles/indianapolis-game-nights/) lists where to play now.
 
 ## Before the first round
 

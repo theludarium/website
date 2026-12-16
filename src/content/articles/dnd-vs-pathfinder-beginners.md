@@ -116,6 +116,6 @@ The complete rules are legally free online through Archives of Nethys. You still
 
 Both have community resources for small tables. The Pathfinder Beginner Box includes a solo tutorial adventure, which makes it the easier way to try the hobby alone before finding a group.
 
-## Join the table before the lounge opens
+## Join the table
 
-The game is the reason. The people are the point. Whichever system you choose, the goal is the same: a few people around a table, inventing a story out loud. For new short pieces on tabletop play, including RPG nights at the Indianapolis lounge once it opens, subscribe to The Ludarium newsletter.
+The game is the reason. The people are the point. Whichever system you choose, the goal is the same: a few people around a table, inventing a story out loud. For new short pieces on tabletop play, including RPG nights, subscribe to The Ludarium newsletter.

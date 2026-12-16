@@ -94,7 +94,7 @@ If you or someone close to you notices memory lapses that interfere with daily l
 
 The Ludarium exists because we believe play is a lifelong practice, not a childhood phase. Our work with the LEV Institute looks at games the way others look at diet and exercise: as a social and mental health habit worth building on purpose. The game is the reason. The people are the point.
 
-New articles on play and health go to subscribers first. Subscribe to the Ludarium newsletter for new pieces, and if you're in Indianapolis, come find a table at the lounge.
+New articles on play and health go to subscribers first. Subscribe to the Ludarium newsletter for new pieces.
 
 ## Sources
 

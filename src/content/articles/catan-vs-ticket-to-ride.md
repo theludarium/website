@@ -103,7 +103,7 @@ Catan's 10-and-up is also honest. Younger kids can roll and build, but the tradi
 - You are fine with a 90-minute evening and a 15-minute teach.
 - You want the base box to stay interesting for dozens of plays.
 
-**Buy both if** you host for different kinds of people. They do not overlap much. Ticket to Ride is the one you reach for when you do not know who is coming. Catan is the one you reach for when the right four people show up. Both are usually in stock in Indianapolis game stores and both appear on the shelves of nearly every game cafe, including the one we are building.
+**Buy both if** you host for different kinds of people. They do not overlap much. Ticket to Ride is the one you reach for when you do not know who is coming. Catan is the one you reach for when the right four people show up. Both are usually in stock in Indianapolis game stores and both appear on the shelves of nearly every game cafe.
 
 If you have tried both and want the next step, [the strategy guide to Catan](/articles/how-to-win-at-catan/) and [the Ticket to Ride strategy guide](/articles/ticket-to-ride-strategy/) go deeper.
 
@@ -127,4 +127,4 @@ Both have deep expansion lines. Catan's add players and new systems (Seafarers, 
 
 ## Get one game recommendation a week
 
-The game is the reason. The people are the point. Either of these boxes will get people to a table, and that is what matters. If you want help choosing the next one, subscribe to The Ludarium newsletter: one short, practical piece on games and the people who play them, with updates on the Indianapolis lounge as it comes together.
+The game is the reason. The people are the point. Either of these boxes will get people to a table, and that is what matters. If you want help choosing the next one, subscribe to The Ludarium newsletter: one short, practical piece on games and the people who play them.

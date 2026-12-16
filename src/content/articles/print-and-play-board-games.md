@@ -134,4 +134,4 @@ It works best for card games, roll-and-writes, and games with small boards and c
 
 ## Print one, bring it
 
-If you have a print-and-play prototype, put a printed copy in front of strangers as early as you can. The Ludarium plans open playtest nights for designers once its Indianapolis lounge opens. And for new articles on design, play, and the people who gather around it, subscribe to the newsletter. Subscribers get new pieces first.
+If you have a print-and-play prototype, put a printed copy in front of strangers as early as you can. For new articles on design, play, and the people who gather around it, subscribe to the newsletter. Subscribers get new pieces first.

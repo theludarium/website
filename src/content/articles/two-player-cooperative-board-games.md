@@ -130,4 +130,4 @@ Codenames: Duet and Sky Team both fit, and a single mission of [The Crew](https:
 
 ## One table, new side, one ideas
 
-The game is the reason. The people are the point. The best two-player co-op is the one that leaves you both on the same side when the box closes. Subscribe to the Ludarium newsletter for new game-night ideas, including picks for two. And when our Indianapolis lounge opens, the small tables by the window are for exactly this.
+The game is the reason. The people are the point. The best two-player co-op is the one that leaves you both on the same side when the box closes. Subscribe to the Ludarium newsletter for new game-night ideas, including picks for two.

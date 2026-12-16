@@ -110,7 +110,7 @@ Among games with a wide audience, Twilight Imperium Fourth Edition ([around 4.3]
 
 The weight number exists to answer one question: can the people at this table enjoy this game tonight? Used that way, it is the most considerate statistic in the hobby. Used as a badge, it empties tables. The game is the reason. The people are the point.
 
-We send subscribers more pieces like this, on picking games for real groups and keeping those groups together. Subscribe to The Ludarium newsletter to get the next one, and if you are in Indianapolis, our membership lounge will have a shelf for every weight.
+We send subscribers more pieces like this, on picking games for real groups and keeping those groups together. Subscribe to The Ludarium newsletter to get the next one.
 
 ## Sources
 

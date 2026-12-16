@@ -103,7 +103,7 @@ Euchre, cribbage, dominoes, and poker are classics that need no explanation. Tic
 
 ## Build the Tuesday before you need it
 
-The Ludarium is building a place in Indianapolis where a standing game is easy to join and nobody has to host. New articles on play and health go to subscribers first. Subscribe to the Ludarium newsletter for new pieces on togethering for a lifetime.
+New articles on play and health go to subscribers first. Subscribe to the Ludarium newsletter for new pieces on togethering for a lifetime.
 
 ## Sources
 

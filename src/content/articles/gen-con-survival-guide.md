@@ -103,4 +103,4 @@ One or two. Leave at least half of each day open for the Exhibit Hall, demos, an
 
 The convention will be there all four days. Make sure you are too. The game is the reason. The people are the point.
 
-For the packing list, registration tips, and the places to play in Indianapolis the other fifty-one weeks, subscribe to The Ludarium newsletter. Short emails, and first word when our Indianapolis lounge opens.
+For the packing list, registration tips, and the places to play in Indianapolis the other fifty-one weeks, subscribe to The Ludarium newsletter. Short emails.

@@ -61,6 +61,6 @@ Play one last relaxed game as whichever side you plan to bid for. Then stop. A t
 
 ## After the first event
 
-The War of the Ring community plays all year, mostly online. Keep up one game a week and alternate sides, and you will arrive at your second event a much stronger player. The [tournament lesson](/academy/war-of-the-ring/war-of-the-ring-tournaments/) lists where to find games, and for local tables in Indianapolis, the [Indianapolis list](/lounges/indianapolis/) gives first word on learn-to-play nights as The Ludarium grows.
+The War of the Ring community plays all year, mostly online. Keep up one game a week and alternate sides, and you will arrive at your second event a much stronger player. The [tournament lesson](/academy/war-of-the-ring/war-of-the-ring-tournaments/) lists where to find games. If you are near Indianapolis, our [guide to public game nights in Indianapolis](/articles/indianapolis-game-nights/) lists where to play now.
 
 You have finished the course. The game is the reason. The people across the table are the point, so thank your opponent, win or lose.

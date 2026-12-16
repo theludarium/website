@@ -95,7 +95,7 @@ The box says 3 or more, and past 18 players the rulebook recommends a second dec
 
 The publisher's [news and events page](https://theop.games/blogs/events) does not list an official Flip 7 championship or organized-play program.
 
-**Locally.** Many game stores run open game nights, and one deck of cards is easy to bring. The publisher's [where to buy page](https://theop.games/pages/where-to-buy-our-games) includes a store locator. If you are near Indianapolis, join the [Indianapolis list](/lounges/indianapolis/) for first word on local learn-to-play nights as The Ludarium grows.
+**Locally.** Many game stores run open game nights, and one deck of cards is easy to bring. The publisher's [where to buy page](https://theop.games/pages/where-to-buy-our-games) includes a store locator. If you are near Indianapolis, our [guide to public game nights in Indianapolis](/articles/indianapolis-game-nights/) lists where to play now.
 
 ## Your own copy, and what comes after
 

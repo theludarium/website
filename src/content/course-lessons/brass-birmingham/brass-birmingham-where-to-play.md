@@ -26,7 +26,7 @@ At the time of writing, we could not find a current official way to buy and play
 - **Conventions.** Board game conventions often run open gaming late into the night, and heavy games find players there. The [WBC](https://www.boardgamers.org/wbcindex.html) is the obvious one for Brass, and the BPA site has an open gaming page for the convention.
 - **Start your own.** Our guide on [how to start a play group](/articles/how-to-start-a-play-group/) walks through it, from the first invite to a regular night.
 
-If you are near Indianapolis, join the [Indianapolis list](/lounges/indianapolis/) for first word on local learn-to-play nights as The Ludarium grows.
+If you are near Indianapolis, our [guide to public game nights in Indianapolis](/articles/indianapolis-game-nights/) lists where to play now.
 
 ## Finding the right opponents
 

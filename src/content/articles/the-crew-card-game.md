@@ -104,4 +104,4 @@ Planet Nine has fifty fixed missions with a steady difficulty ramp. Mission Deep
 
 ## One mission a week
 
-The game is the reason. The people are the point. The Crew is proof that a group can learn to trust each other in an hour with a deck of cards. Subscribe to the Ludarium newsletter for new game-night ideas, plus news of our Indianapolis lounge as it takes shape.
+The game is the reason. The people are the point. The Crew is proof that a group can learn to trust each other in an hour with a deck of cards. Subscribe to the Ludarium newsletter for new game-night ideas.

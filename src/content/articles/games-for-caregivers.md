@@ -104,4 +104,4 @@ Area Agencies on Aging, hospices, the Alzheimer's Association, the Family Caregi
 
 ## One hour, every week
 
-The Ludarium is building a game lounge in Indianapolis where a caregiver can walk in alone and be handed a seat. If new short pieces on play, rest, and togethering would help, subscribe to the Ludarium newsletter. Read it in the waiting room. We will keep it short.
+If new short pieces on play, rest, and togethering would help, subscribe to the Ludarium newsletter. Read it in the waiting room. We will keep it short.

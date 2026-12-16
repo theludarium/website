@@ -62,7 +62,7 @@ Pandemic does not need a tournament. It needs two to four people who want to com
 - **Libraries and community centers.** Many host board game meetups and keep games to borrow.
 - **Start your own.** Co-ops are great for new groups, because nobody has to beat a friend to have a good night. Our guide on [how to start a play group](/articles/how-to-start-a-play-group/) walks through it.
 
-If you are near Indianapolis, join the [Indianapolis list](/lounges/indianapolis/) for first word on local learn-to-play nights as The Ludarium grows.
+If you are near Indianapolis, our [guide to public game nights in Indianapolis](/articles/indianapolis-game-nights/) lists where to play now.
 
 When your group wants more co-ops after Pandemic, our list of [co-op games without a quarterback problem](/articles/co-op-games-without-quarterback-problem/) is a good next stop.
 

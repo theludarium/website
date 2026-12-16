@@ -76,7 +76,7 @@ The best game programs are porous. Families and outside volunteers come in, and 
 
 **Volunteers.** Local game groups, high school clubs, churches, and scout troops will often send people. Give them one job: be the fourth at a table. Do not ask them to run the room.
 
-**Game lounges and cafes.** Where a community has one nearby, a monthly outing to a game lounge in the afternoon is a real event for independent-living residents, and the lounge gets a table of people who know how to play. The Ludarium intends to host exactly this in Indianapolis.
+**Game lounges and cafes.** Where a community has one nearby, a monthly outing to a game lounge in the afternoon is a real event for independent-living residents, and the lounge gets a table of people who know how to play.
 
 **Social prescribing.** A growing number of health systems and community organizations refer isolated older adults to group activities directly. [Social prescribing and game nights](/articles/social-prescribing-game-nights/) explains the model and how a community program can be on the receiving end of it.
 
@@ -113,4 +113,4 @@ Sixty to ninety minutes in the early or mid-afternoon, with a pause, is a reliab
 
 ## More ideas for your activity calendar
 
-The Ludarium writes about play across the whole lifespan, and the Indianapolis lounge we are building will have a standing afternoon table for exactly this crowd. If you run programs for older adults, subscribe to the Ludarium newsletter for new usable ideas on games and togethering.
+The Ludarium writes about play across the whole lifespan. If you run programs for older adults, subscribe to the Ludarium newsletter for new usable ideas on games and togethering.

@@ -43,7 +43,7 @@ Online communities, from the [BoardGameGeek Twilight Imperium forums](https://bo
 
 ## Where to play locally
 
-Ask at your local game store, since many run long-game days and know who plays. BoardGameGeek's regional forums are another good place to post. In Indianapolis, join the [Indianapolis list](/lounges/indianapolis/) for first word on local learn-to-play nights as The Ludarium grows.
+Ask at your local game store, since many run long-game days and know who plays. BoardGameGeek's regional forums are another good place to post. If you are near Indianapolis, our [guide to public game nights in Indianapolis](/articles/indianapolis-game-nights/) lists where to play now.
 
 ## A six-week practice plan
 

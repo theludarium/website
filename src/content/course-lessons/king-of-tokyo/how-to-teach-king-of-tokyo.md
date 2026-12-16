@@ -101,6 +101,6 @@ WBC 2027 is scheduled for July 24 to August 1, 2027, according to the [WBC page]
 
 Ask your local game store whether it runs open game nights; King of Tokyo is an easy game to bring because it teaches in minutes. To build your own group, our guide on [how to start a play group](/articles/how-to-start-a-play-group/) walks through it.
 
-If you are near Indianapolis, join the [Indianapolis list](/lounges/indianapolis/) for first word on local learn-to-play nights as The Ludarium grows.
+If you are near Indianapolis, our [guide to public game nights in Indianapolis](/articles/indianapolis-game-nights/) lists where to play now.
 
 That is the host's side: set up, teach, and run King of Tokyo from a single sheet. The rest of the course is about playing well, from your first three games to the endgame math, and the [final lesson](/academy/king-of-tokyo/king-of-tokyo-tournaments/) goes further into online play and tournaments. The game is the reason. The people around the table, groaning and cheering at every roll, are the point.

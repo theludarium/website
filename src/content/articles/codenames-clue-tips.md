@@ -108,4 +108,4 @@ Two to three operatives per team is ideal. Larger teams argue; a single operativ
 
 ## One good clue a week
 
-We play Codenames the first time a group meets, because it tells us more about how people think than an hour of conversation does. The game is the reason. The people are the point. The Ludarium newsletter sends new pieces on games like this and on the lounge we are building in Indianapolis, where there will always be a copy on the shelf. [Subscribe](/newsletter) and bring better clues to the next game night.
+We play Codenames the first time a group meets, because it tells us more about how people think than an hour of conversation does. The game is the reason. The people are the point. The Ludarium newsletter sends new pieces on games like this. [Subscribe](/newsletter) and bring better clues to the next game night.

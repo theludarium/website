@@ -127,7 +127,7 @@ The publisher lists 101 scenarios at one to two hours each, so a group that play
 
 ## One table, one night a week
 
-The game is the reason. The people are the point. A campaign game is a standing appointment with the same people for months, which is the most valuable thing a board game can give you. For new short pieces on building that habit, with news from the Indianapolis lounge as it opens, subscribe to The Ludarium newsletter.
+The game is the reason. The people are the point. A campaign game is a standing appointment with the same people for months, which is the most valuable thing a board game can give you. For new short pieces on building that habit, subscribe to The Ludarium newsletter.
 
 ## Sources
 

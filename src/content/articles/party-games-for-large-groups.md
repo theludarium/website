@@ -200,4 +200,4 @@ Ten to twenty minutes. Short rounds let people join late, leave early, and switc
 
 ## Ideas for your next crowd
 
-The Ludarium newsletter sends new short pieces on what to play and how to host it well, from two players to twenty. Indianapolis readers also hear first about the lounge. The game is the reason. The people are the point. Subscribe before the next big night.
+The Ludarium newsletter sends new short pieces on what to play and how to host it well, from two players to twenty. The game is the reason. The people are the point. Subscribe before the next big night.

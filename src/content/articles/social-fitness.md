@@ -74,7 +74,7 @@ Keep it as plain as a workout plan.
 
 If you don't have a group yet, [how to start a game night group](/articles/how-to-start-a-game-night-group/) walks through it step by step.
 
-The LEV Institute, which the Ludarium works alongside, treats social fitness as one of the core longevity practices, alongside sleep, movement, and diet. The lounge is built to be the gym. The game is the reason. The people are the point.
+The LEV Institute, which the Ludarium works alongside, treats social fitness as one of the core longevity practices, alongside sleep, movement, and diet. The game is the reason. The people are the point.
 
 ## FAQ
 
@@ -96,7 +96,7 @@ Yes. A weekly game night provides fixed people, a fixed time, repeated interacti
 
 ## Start training this week
 
-The Ludarium is building a place in Indianapolis to do your social fitness the way you'd do any other kind: regularly, with people, and without having to host. New articles on play and health go to subscribers first. Subscribe to the Ludarium newsletter for new pieces on togethering for a lifetime.
+New articles on play and health go to subscribers first. Subscribe to the Ludarium newsletter for new pieces on togethering for a lifetime.
 
 ## Sources
 

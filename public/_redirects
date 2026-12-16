@@ -1,7 +1,7 @@
 # Cloudflare Pages redirects (https://developers.cloudflare.com/pages/configuration/redirects/)
-# Support page retired 2026-10-23: support comes through memberships, so send people to the lounge vision.
-/support /lounges/ 301
-/support/ /lounges/ 301
+# Support page retired 2026-10-23; it pointed at the lounge vision until the lounge left the site (2026-12-15).
+/support /newsletter/ 301
+/support/ /newsletter/ 301
 
 # Tees and hoodies retired 2026-12-10: no more clothing, so the shirt idea form goes back to the store.
 /store/suggest-a-shirt /store/ 301
@@ -28,3 +28,25 @@
 # Game Guides split into What to Play and How to Play (2026-11-19)
 /articles/category/game-guides /articles/category/what-to-play/ 301
 /articles/category/game-guides/ /articles/category/what-to-play/ 301
+
+# The lounge is off the site for now (Levi, 2026-12-15). Temporary redirects, so the pages can come back.
+/lounges /newsletter/ 302
+/lounges/* /newsletter/ 302
+/articles/why-we-are-building-a-game-lounge /articles/ 302
+/articles/why-we-are-building-a-game-lounge/ /articles/ 302
+/articles/game-lounge-membership /articles/ 302
+/articles/game-lounge-membership/ /articles/ 302
+/articles/coworking-vs-game-stores /articles/ 302
+/articles/coworking-vs-game-stores/ /articles/ 302
+/articles/why-game-lounges-dont-sell-games /articles/ 302
+/articles/why-game-lounges-dont-sell-games/ /articles/ 302
+/articles/game-lounge-expansion-plan /articles/ 302
+/articles/game-lounge-expansion-plan/ /articles/ 302
+/articles/game-lounge-membership-model /articles/ 302
+/articles/game-lounge-membership-model/ /articles/ 302
+/articles/choosing-a-space-for-a-game-lounge /articles/ 302
+/articles/choosing-a-space-for-a-game-lounge/ /articles/ 302
+/articles/building-a-game-lounge-library /articles/ 302
+/articles/building-a-game-lounge-library/ /articles/ 302
+/articles/ludarium-library-50-games /articles/ 302
+/articles/ludarium-library-50-games/ /articles/ 302

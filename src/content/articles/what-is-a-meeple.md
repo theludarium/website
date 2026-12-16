@@ -111,7 +111,7 @@ The Carcassonne follower is [about 16 mm tall](https://www.carcassonnecentral.co
 
 The meeple is a small thing with a big job. It turns a flat map into a place where you have a stake, and it does it in one piece of painted wood. That is also what a game does for the people around it: a reason to sit down, a stake in the next hour, and someone to share it with. The game is the reason. The people are the point.
 
-We write new pieces like this on the words, games, and habits that make tables work, and we are building a membership game lounge in Indianapolis to put them into practice. Subscribe to The Ludarium newsletter and we will send the next one straight to you.
+We write new pieces like this on the words, games, and habits that make tables work. Subscribe to The Ludarium newsletter and we will send the next one straight to you.
 
 ## Sources
 

@@ -116,7 +116,7 @@ Deck building is one way to build an engine, where the engine is your deck. Engi
 
 The best part of an engine builder is the turn where everything finally works, and the second best part is watching someone else have that turn. Both are better with people in the room to see it. The game is the reason. The people are the point.
 
-We write new pieces like this on the mechanisms, games, and habits that keep tables full. Subscribe to The Ludarium newsletter to get the next one, and keep an eye out for our membership lounge in Indianapolis, where the engine builders will have a shelf of their own.
+We write new pieces like this on the mechanisms, games, and habits that keep tables full. Subscribe to The Ludarium newsletter to get the next one.
 
 ## Sources
 

@@ -85,7 +85,7 @@ Dominion is abstract and quiet. Kids who like card games take to it, and it has 
 - You have kids or newer players who learn better from a board than from a card list.
 - You do not mind an hour and some luck.
 
-**Buy both if** your shelf has room for one abstract and one adventure. They do not feel like the same game, even though one borrowed the other's idea. Dominion is the one you teach someone who wants to understand deck building. Clank! is the one you play to show them why it is fun. Both are on the list for the Indianapolis lounge library.
+**Buy both if** your shelf has room for one abstract and one adventure. They do not feel like the same game, even though one borrowed the other's idea. Dominion is the one you teach someone who wants to understand deck building. Clank! is the one you play to show them why it is fun.
 
 ## FAQ
 
@@ -107,7 +107,7 @@ Thirty to sixty minutes, longer with four new players. The escape countdown keep
 
 ## One deck, one week, one newsletter
 
-The game is the reason. The people are the point. Both of these games give a table something to argue about on the way to the car, and that is the sign of a good evening. For new short pieces on games and the people who play them, plus updates on the Indianapolis lounge, subscribe to The Ludarium newsletter.
+The game is the reason. The people are the point. Both of these games give a table something to argue about on the way to the car, and that is the sign of a good evening. For new short pieces on games and the people who play them, subscribe to The Ludarium newsletter.
 
 ## Sources
 

@@ -110,4 +110,4 @@ On coasters, away from the board and player areas. A separate side table for dri
 
 ## More good ideas, no crumbs
 
-The Ludarium newsletter sends new practical pieces on hosting and playing well, from snack tables to game lineups. Subscribe and you will also hear first when our Indianapolis lounge opens its doors, snack station included.
+The Ludarium newsletter sends new practical pieces on hosting and playing well, from snack tables to game lineups. Subscribe to get the next one.

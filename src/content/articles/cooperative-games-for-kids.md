@@ -99,6 +99,6 @@ Yes, and they should once they know the rules. Play the first few games together
 
 ## Same team, every week
 
-The Ludarium is building a game lounge in Indianapolis, and one of the scenes we picture most is two kids who fight in the car the whole way there, then spend forty minutes saving the same sinking island. The game is the reason. The people are the point.
+One of the scenes we picture most is two kids who fight the whole car ride, then spend forty minutes saving the same sinking island. The game is the reason. The people are the point.
 
 For new pieces on playing well with the people you live with, subscribe to the newsletter at theludarium.com. Never stop playing.

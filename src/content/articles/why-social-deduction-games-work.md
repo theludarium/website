@@ -108,6 +108,6 @@ Elimination. Being voted out in the first round means watching for the rest of t
 
 ## Bring a deck and a few friends
 
-The appeal of social deduction games is that they need almost nothing. A deck of role cards, a table, and people willing to look each other in the eye. If that is your kind of evening, subscribe to The Ludarium newsletter at theludarium.com: new pieces on games and the people who play them, plus first word when the Indianapolis lounge opens.
+The appeal of social deduction games is that they need almost nothing. A deck of role cards, a table, and people willing to look each other in the eye. If that is your kind of evening, subscribe to The Ludarium newsletter at theludarium.com: new pieces on games and the people who play them.
 
 The game is the reason. The people are the point.

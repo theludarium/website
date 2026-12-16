@@ -37,7 +37,7 @@ Video play works better than you might expect, because each player only needs to
 - **Your local game store.** Many stores that carry Living Card Games host casual co-op nights. Ask at the counter.
 - **BoardGameGeek.** The Marvel Champions forums there have threads for finding players, rules questions, and deck ideas.
 - **Fan communities.** Discord servers and subreddit communities for the game share decks, house rules, and challenge runs.
-- **Indianapolis.** If you live near Indianapolis, join [the Indianapolis list](/lounges/indianapolis/) for first word on local learn-to-play nights as The Ludarium grows.
+- **Indianapolis.** If you are near Indianapolis, our [guide to public game nights in Indianapolis](/articles/indianapolis-game-nights/) lists where to play now.
 
 ## A six-week practice plan
 

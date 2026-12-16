@@ -101,7 +101,7 @@ Most of these show up in the first few plays if you watch for them. A [structure
 
 Deck builders have a quality that few genres share: they are easy to teach and hard to exhaust. Draw five, buy cards, shuffle. A new player understands it in two minutes. A veteran is still finding combinations after a hundred plays. That gap between entry and ceiling is why Dominion is still in print and still on cafe shelves nearly two decades on.
 
-They also play well across experience levels. A new player who buys sensible cards will have a good deck and a close game. That matters at a lounge table, where the goal is not to crown a champion but to give five people a reason to sit together for an hour. The game is the reason. The people are the point.
+They also play well across experience levels. A new player who buys sensible cards will have a good deck and a close game. That matters at a shared table, where the goal is not to crown a champion but to give five people a reason to sit together for an hour. The game is the reason. The people are the point.
 
 Deck building is one of many mechanics. Our [field guide to board game mechanics](/articles/board-game-mechanics-explained/) explains sixteen of them, each with a good first game.
 
@@ -127,4 +127,4 @@ Most play in 30 to 60 minutes. Games with boards or campaign elements, like Clan
 
 ## Keep building
 
-For deck-builder prototypes, a table of patient strangers is the best tool you will find. The Ludarium plans open playtest nights for designers once its Indianapolis lounge opens. If you would rather start with the reading, subscribe to the newsletter. New pieces on design, play, and the people around the table, delivered before they hit the site.
+For deck-builder prototypes, a table of patient strangers is the best tool you will find. If you would rather start with the reading, subscribe to the newsletter. New pieces on design, play, and the people around the table, delivered before they hit the site.

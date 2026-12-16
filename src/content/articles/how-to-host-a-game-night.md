@@ -125,4 +125,4 @@ Clear one table completely, pick games with small footprints like Azul or The Cr
 
 ## Get new hosting ideas
 
-The Ludarium newsletter sends one practical piece on hosting, playing, and gathering, with first word on game nights at our Indianapolis lounge as it opens. If this checklist helped, subscribe and we will keep them coming.
+The Ludarium newsletter sends one practical piece on hosting, playing, and gathering. If this checklist helped, subscribe and we will keep them coming.

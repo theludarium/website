@@ -52,7 +52,7 @@ CGE lists a Pluto promo card, first offered at SPIEL 2024, among the game's extr
 
 ## Where to play
 
-SETI has no official organized play or tournament circuit that we could find, so this course stops at mastery rather than a championship. For opponents, try BoardGameGeek's SETI forums for local groups, your local game store's open game nights, and the [Indianapolis lounge list](/lounges/indianapolis/) for first word on local learn-to-play nights as The Ludarium grows.
+SETI has no official organized play or tournament circuit that we could find, so this course stops at mastery rather than a championship. For opponents, try BoardGameGeek's SETI forums for local groups, and your local game store's open game nights. If you are near Indianapolis, our [guide to public game nights in Indianapolis](/articles/indianapolis-game-nights/) lists where to play now.
 
 We found no official online version of SETI open to the public, so this course does not point to one.
 

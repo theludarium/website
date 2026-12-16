@@ -82,4 +82,4 @@ Adjust it to your life. The habit matters more than the hours.
 
 ## Keep it social
 
-Chess is a two-player game, and it is better with people around it. Find a club, a study partner, or a friend at about your level and review games together. If you are near Indianapolis, the [Indianapolis list](/lounges/indianapolis/) brings first word on local game nights as The Ludarium grows. Our article on [luck versus skill in board games](/articles/luck-vs-skill-board-games/) explains why chess feels so personal, and why it rewards every hour you put in.
+Chess is a two-player game, and it is better with people around it. Find a club, a study partner, or a friend at about your level and review games together. If you are near Indianapolis, our [guide to public game nights in Indianapolis](/articles/indianapolis-game-nights/) lists where to play now. Our article on [luck versus skill in board games](/articles/luck-vs-skill-board-games/) explains why chess feels so personal, and why it rewards every hour you put in.

@@ -67,6 +67,6 @@ If your margin is rising and your city is full at the end, the plan is working, 
 
 ## The table around the tree
 
-Tournament prep can make a cozy game feel like work. Keep one thing in view. Every game in this plan is a game with other people, often people who love this valley as much as you do. Learn their names. Talk through the closest finishes afterward. If you are near Indianapolis, join the [Indianapolis list](/lounges/indianapolis/) for first word on local learn-to-play nights as The Ludarium grows.
+Tournament prep can make a cozy game feel like work. Keep one thing in view. Every game in this plan is a game with other people, often people who love this valley as much as you do. Learn their names. Talk through the closest finishes afterward. If you are near Indianapolis, our [guide to public game nights in Indianapolis](/articles/indianapolis-game-nights/) lists where to play now.
 
 That is the end of the course. You can play, teach, and read any card; open with green cards and make every worker pay; race for Events; build combos and count your score; choose a path, value each space, and time the seasons; win at two and at four; and walk into a tournament ready. The game is the reason. The people around the tree are the point.

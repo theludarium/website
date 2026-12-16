@@ -116,7 +116,7 @@ Partly. Taking train cards from the face-up row is an open draft, but the rest o
 
 A draft is a conversation held in cards. Every pick you make says something to the player beside you, and every hand you receive tells you what the players before you wanted. It rewards attention to other people more than almost any other mechanic in the hobby. The game is the reason. The people are the point.
 
-We send new pieces like this to subscribers, covering the mechanics, the games, and the groups that make them worth playing. Subscribe to The Ludarium newsletter, and if you are near Indianapolis, our membership lounge will have a drafting table waiting.
+We send new pieces like this to subscribers, covering the mechanics, the games, and the groups that make them worth playing. Subscribe to The Ludarium newsletter.
 
 ## Sources
 

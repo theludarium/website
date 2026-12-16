@@ -120,4 +120,4 @@ Sometimes. Arrive about ten minutes early with enough $2 generics to cover the e
 
 ## Get the registration reminder
 
-Every spring, we send one short note when the Gen Con catalog goes live and another the day before registration opens, with a wish-list checklist. Subscribe to The Ludarium newsletter and you will not miss the noon rush. We are building a game lounge in Indianapolis, which makes Gen Con week our home turf.
+Every spring, we send one short note when the Gen Con catalog goes live and another the day before registration opens, with a wish-list checklist. Subscribe to The Ludarium newsletter and you will not miss the noon rush.

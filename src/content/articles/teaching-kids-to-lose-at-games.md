@@ -114,6 +114,6 @@ Treat it calmly and address it once the game is over, not mid-turn. Cheating at 
 
 ## Lose a few, together
 
-The Ludarium is a game lounge coming to Indianapolis, and a lot of what we care about comes down to this: a table is one of the only places a person practices losing in public, in front of people who like them, and then gets dealt back in. Kids who get that practice early carry it for life. The game is the reason. The people are the point.
+A lot of what we care about at The Ludarium comes down to this: a table is one of the only places a person practices losing in public, in front of people who like them, and then gets dealt back in. Kids who get that practice early carry it for life. The game is the reason. The people are the point.
 
 For new pieces on playing well with the people you love, subscribe to the newsletter at theludarium.com. Never stop playing.

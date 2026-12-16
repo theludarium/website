@@ -73,7 +73,7 @@ A game night scores on every row, which is why we keep coming back to it. It als
 The hard part is the first month, and the barriers are mostly social, not logistical.
 
 1. **Invite two people, not ten.** A big launch fails because nobody feels responsible. Three people who said yes is a group.
-2. **Name the night.** "Thursdays at seven, my place or the lounge." Repeat it until it becomes a noun.
+2. **Name the night.** "Thursdays at seven, my place or yours." Repeat it until it becomes a noun.
 3. **Pick a game that teaches in five minutes.** [Codenames](https://www.amazon.com/dp/B014Q1XX9S?tag=cubecommonw0a-20), Ticket to Ride, [Azul](https://www.amazon.com/dp/B077MZ2MPW?tag=cubecommonw0a-20), [The Crew](https://link.amazon/B099S9RKf). The game should never be the obstacle.
 4. **Hold an open chair.** Tell the group that anyone can bring someone. Groups that can absorb a newcomer survive moves and losses; closed groups end when one person leaves.
 5. **Do not cancel for low turnout.** Two people is a game night. Cancelling once makes cancelling easy.
@@ -109,4 +109,4 @@ Research associates weak social ties and loneliness with higher risk of heart di
 
 ## Get your Thursday back
 
-The Ludarium is building a game lounge in Indianapolis so that a standing night with the same people is easy to keep, without anyone having to host. If you want new ideas for reversing the fade, subscribe to the Ludarium newsletter. New pieces on play and longevity go to subscribers first.
+If you want new ideas for reversing the fade, subscribe to the Ludarium newsletter. New pieces on play and longevity go to subscribers first.

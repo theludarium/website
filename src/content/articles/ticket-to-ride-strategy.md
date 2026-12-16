@@ -133,4 +133,4 @@ Only when the locomotive completes a route you will claim next turn. Otherwise, 
 
 ## One game, one guide, once a week
 
-We write strategy guides so that someone at your table is confident enough to teach, because a taught game is a played game. The Ludarium newsletter sends new pieces on tabletop play and the membership lounge we are building in Indianapolis. [Subscribe](/newsletter) for the next guide before it goes on the site, and bring the longest route to your next game night.
+We write strategy guides so that someone at your table is confident enough to teach, because a taught game is a played game. The Ludarium newsletter sends new pieces on tabletop play. [Subscribe](/newsletter) for the next guide before it goes on the site, and bring the longest route to your next game night.

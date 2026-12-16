@@ -72,4 +72,4 @@ The 2026 report says the World Championship playoff matches go up on the Tracey 
 
 ## Finding a game near you
 
-Start with the NCA's club list and its Tour schedule. Game stores and cafes sometimes keep a board, so ask. If you are near Indianapolis, join the [Indianapolis list](/lounges/indianapolis/) for first word on local learn-to-play nights as The Ludarium grows.
+Start with the NCA's club list and its Tour schedule. Game stores and cafes sometimes keep a board, so ask. If you are near Indianapolis, our [guide to public game nights in Indianapolis](/articles/indianapolis-game-nights/) lists where to play now.

@@ -73,7 +73,7 @@ The best opponents are often regulars at one store.
 - **Your local game store.** Ask staff which night the One Piece players meet, and whether there is a casual night alongside the tournament.
 - **Start your own.** Two friends with starter decks is a play group. Our guide on [how to start a play group](/articles/how-to-start-a-play-group/) shows how to keep one going, and [how to run a tournament](/articles/how-to-run-a-board-game-tournament/) covers brackets if your group grows.
 
-If you are near Indianapolis, browse [Indianapolis board game stores](/articles/indianapolis-board-game-stores/) and join the [Indianapolis list](/lounges/indianapolis/) for first word on local learn-to-play nights as The Ludarium grows.
+If you are near Indianapolis, browse [Indianapolis board game stores](/articles/indianapolis-board-game-stores/) and our [guide to public game nights in Indianapolis](/articles/indianapolis-game-nights/) for where to play now.
 
 <!-- AT OUR TABLE: one line on which kind of event Levi would suggest after a new player's first three store nights. -->
 

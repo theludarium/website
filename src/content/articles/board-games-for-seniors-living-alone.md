@@ -106,4 +106,4 @@ Many people who say this mean they do not like losing, or do not like learning r
 
 A standing game is one of the simplest things you can set up for someone who lives alone. It gives the week a shape. The game is the reason. The people are the point.
 
-The Ludarium newsletter sends new pieces like this, including what we are learning as we build an Indianapolis lounge where every generation has a seat. Subscribe if you want the next one.
+The Ludarium newsletter sends new pieces like this. Subscribe if you want the next one.

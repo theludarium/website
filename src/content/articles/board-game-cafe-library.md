@@ -89,9 +89,9 @@ The rest of the time, the best use of your acquisition budget is replacing worn 
 
 ## How does the library connect to the rest of the business?
 
-Everything flows through it. The teach your staff give is only as good as the games on the shelf. The [public game night](/articles/board-game-night-near-me/) runs on the "start here" section. The corporate events service pulls from the cooperative and party rows. The regulars who pay for a [game lounge membership](/articles/game-lounge-membership/) are there for the heavy cabinet and the people who play from it.
+Everything flows through it. The teach your staff give is only as good as the games on the shelf. The [public game night](/articles/board-game-night-near-me/) runs on the "start here" section. The corporate events service pulls from the cooperative and party rows. The regulars who pay for a membership are there for the heavy cabinet and the people who play from it.
 
-A good library is also a statement of taste. It tells customers that someone here cares what they play, which is a different message than a wall of boxes sends. The Ludarium is building its own list of fifty games it would put on every table; for now, the shelf above is where to start.
+A good library is also a statement of taste. It tells customers that someone here cares what they play, which is a different message than a wall of boxes sends.
 
 ## FAQ
 
@@ -115,4 +115,4 @@ A small number, kept in a cabinet for regulars and requests. They rarely fit a w
 
 A library of three hundred games that every staff member can teach is a service. A library of three thousand is a storage problem with good intentions. The game is the reason. The people are the point.
 
-If you want new notes on what belongs on the table, and first word when The Ludarium's Indianapolis lounge opens its shelves, subscribe to the newsletter. Game-night ideas, no filler.
+If you want new notes on what belongs on the table, subscribe to the newsletter. Game-night ideas, no filler.

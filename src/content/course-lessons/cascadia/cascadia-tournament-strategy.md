@@ -73,4 +73,4 @@ Random cards are why the [hardest cards lesson](/academy/cascadia/cascadia-harde
 
 Review every game you lost. Which bonus slipped away? Which shape stayed unfinished? Which nature token did you spend for nothing? Those three questions improve your play more than any single win.
 
-That is the end of the course. You can now play, teach, and score a game by hand, build around any set of cards, read the bag, win the duel, clear the scenarios, and walk into a tournament with a plan. If you are near Indianapolis, join the [Indianapolis list](/lounges/indianapolis/) for first word on local learn-to-play nights as The Ludarium grows. The game is the reason. The people across the table are the point.
+That is the end of the course. You can now play, teach, and score a game by hand, build around any set of cards, read the bag, win the duel, clear the scenarios, and walk into a tournament with a plan. If you are near Indianapolis, our [guide to public game nights in Indianapolis](/articles/indianapolis-game-nights/) lists where to play now. The game is the reason. The people across the table are the point.

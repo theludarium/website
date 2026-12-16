@@ -71,7 +71,7 @@ Read the Play! Pokémon Standards of Conduct before your first event. It sets th
 
 ## Where to play next
 
-The official [Event Locator](https://events.pokemon.com/EventLocator/?locale=en-us) lists Leagues, League Challenges, League Cups, and prereleases near you. In Indianapolis, our guides to [game nights](/articles/indianapolis-game-nights/) and [game stores](/articles/indianapolis-board-game-stores/) show where Pokémon is played each week. For first word on local learn-to-play nights as The Ludarium grows, join the [Indianapolis list](/lounges/indianapolis/).
+The official [Event Locator](https://events.pokemon.com/EventLocator/?locale=en-us) lists Leagues, League Challenges, League Cups, and prereleases near you. In Indianapolis, our guides to [game nights](/articles/indianapolis-game-nights/) and [game stores](/articles/indianapolis-board-game-stores/) show where Pokémon is played each week.
 
 ## The point of it all
 

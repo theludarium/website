@@ -53,7 +53,7 @@ If the campaign runs out before you are done, the guide explains how to reset th
 - **The r/Gloomhaven subreddit** covers Jaws of the Lion along with the other Haven games.
 - **The digital Gloomhaven game** sells Jaws of the Lion as downloadable content on PC, Mac, and consoles, a way to practice with the monsters run for you.
 - **Local game stores** often host campaign groups. Ask at yours, since a weekly table is the hardest part of any campaign.
-- **Indianapolis:** join the [Indianapolis list](/lounges/indianapolis/) for first word on local learn-to-play nights as The Ludarium grows.
+- **Indianapolis:** our [guide to public game nights in Indianapolis](/articles/indianapolis-game-nights/) lists where to play now.
 
 ## What mastery looks like
 

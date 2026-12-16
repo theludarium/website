@@ -65,7 +65,7 @@ A few patterns show up in nearly every collection:
 - Games you own because of a sale, a campaign, or a review, not because anyone asked to play them.
 - Expansions for games you no longer play.
 
-The best home for an unplayed game is a shelf where it gets played. A local game lounge, a library with a game collection, a friend who just started hosting. If you are in Indianapolis, we would love to talk about how donated games end up on a [curated lounge library](/articles/board-game-cafe-library/).
+The best home for an unplayed game is a shelf where it gets played. A local game lounge, a library with a game collection, a friend who just started hosting.
 
 ## How do you make big boxes smaller?
 
@@ -115,4 +115,4 @@ A tall bookcase with adjustable shelves holds somewhere in the range of 40 to 60
 
 ## More shelf-worthy ideas
 
-The Ludarium newsletter sends new practical pieces on hosting, storing, and playing well, with no filler and no twelve-game listicles. Subscribe and you will also hear first when our Indianapolis lounge opens, with a library you can play from instead of storing at home.
+The Ludarium newsletter sends new practical pieces on hosting, storing, and playing well, with no filler and no twelve-game listicles. Subscribe to get the next one.

@@ -70,10 +70,6 @@ Because sitting side by side or across a small table with a shared task is how m
 
 It is also cheap. A table at Elf 'N Moon is free with a drink. A library night is free. Compared with a concert or a nice dinner, a game date is the best value in the city, and it is the one you will remember.
 
-## What is coming for couples in Indianapolis?
-
-The Ludarium is building a membership game lounge in Indianapolis with quiet daytime hours for two-player games and campaign sessions, and a library curated so that the staff can hand a couple the right game in thirty seconds. A couple's membership that covers two seats at a good table every week is part of the plan. For a pair who already plays, that is a standing date with no planning.
-
 ## FAQ
 
 ### Where can couples play board games in Indianapolis?
@@ -96,4 +92,4 @@ Often just drinks and dinner. Elf 'N Moon's tables and library are free; library
 
 The game gives you a reason to sit down together. What happens across the table is the point. The game is the reason. The people are the point.
 
-For new date-night game ideas, new places to play as they open, and first word on memberships when The Ludarium opens in Indianapolis, subscribe to the newsletter. Short emails.
+For new date-night game ideas, and new places to play as they open, subscribe to the newsletter. Short emails.

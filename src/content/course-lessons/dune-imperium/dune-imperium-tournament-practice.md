@@ -76,6 +76,6 @@ If your win rate and average score rise while your games get shorter, the plan i
 
 ## The table across from you
 
-A tournament can turn a game into work. Keep one thing in view. Every opponent across the table chose to spend their weekend on the same game you love. Learn their names. Talk through the close Conflicts afterward. If you are near Indianapolis, the Gen Con championship has been coming to your city, and you can join the [Indianapolis list](/lounges/indianapolis/) for first word on local learn-to-play nights as The Ludarium grows.
+A tournament can turn a game into work. Keep one thing in view. Every opponent across the table chose to spend their weekend on the same game you love. Learn their names. Talk through the close Conflicts afterward. If you are near Indianapolis, the Gen Con championship has been coming to your city, and our [guide to public game nights in Indianapolis](/articles/indianapolis-game-nights/) lists where to play now.
 
 That is the end of the course. You can play, teach, and read the board; plan a hand and run an economy; build a deck, fight the right Conflicts, and race the tracks; time Intrigue, play Uprising's spies and worms, count your odds, and beat the Rivals; read a four-player table under event rules; and walk into a tournament with a plan. The game is the reason. The people across the table are the point.

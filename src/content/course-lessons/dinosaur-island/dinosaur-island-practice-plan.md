@@ -82,4 +82,4 @@ The biggest scores tend to share a shape, built from the ideas in this course:
 
 A practice plan needs opponents. Your local game store is the best place to ask about open board game nights, and [Pandasaurus Games](https://pandasaurusgames.com/) shares news about its games on its own site. Our piece on [how to start a play group](/articles/how-to-start-a-play-group/) covers building a regular table of your own.
 
-The Ludarium is working toward a game lounge in Indianapolis. Join [the Indianapolis list](/lounges/indianapolis/) for first word on local learn-to-play nights as The Ludarium grows.
+If you are near Indianapolis, our [guide to public game nights in Indianapolis](/articles/indianapolis-game-nights/) lists where to play now.

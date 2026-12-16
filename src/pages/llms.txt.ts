@@ -24,7 +24,7 @@ export const GET: APIRoute = async ({ site }) => {
   lines.push(`- [The Academy](${url('/academy/')}): free courses that teach a board game, then how to play it well`);
   lines.push(`- [Free tools](${url('/play/')}): the Card Catalogue, the RPG Demo Library, Game Night Madness, Head Judge Arbiter`);
   lines.push(`- [Store](${url('/store/')}): print-and-play games, one-page RPGs, teach cards, and a 2027 calendar`);
-  lines.push(`- [About](${url('/about/')}): togethering, and the game lounge planned for Indianapolis`, '');
+  lines.push(`- [About](${url('/about/')}): togethering, and why The Ludarium exists`, '');
 
   for (const c of CATEGORIES) {
     const picks = bySlugs(START_HERE[c.slug] ?? [], articles);

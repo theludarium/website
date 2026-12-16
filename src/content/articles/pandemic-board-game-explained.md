@@ -79,7 +79,7 @@ First, the theme has a different weight after 2020 than it did before. Some grou
 
 Second, there are now co-ops that do specific things better. [Spirit Island](https://www.amazon.com/dp/B01MUHP51S?tag=cubecommonw0a-20) is deeper. [The Crew](https://www.amazon.com/dp/B084GP7X3P?tag=cubecommonw0a-20) is a better teaching game. [Sky Team](https://www.amazon.com/dp/B0CHD8RCSJ?tag=cubecommonw0a-20) is a better two-player experience. But Pandemic is still the best general-purpose co-op for four adults who have forty-five minutes and want a fair fight.
 
-That is why it belongs on the shelf of any game lounge, including ours. It is the game you hand to a table that has never played together, because by the end they will have.
+That is why it belongs on the shelf of any game lounge. It is the game you hand to a table that has never played together, because by the end they will have.
 
 ## FAQ
 
@@ -101,4 +101,4 @@ Legacy uses the same core rules but adds a campaign where cards are torn, sticke
 
 ## Cure new things
 
-The game is the reason. The people are the point. The Ludarium newsletter sends new articles like this, on what to play and how to get more out of it. Subscribe, and when the Indianapolis lounge opens, there will be a copy of Pandemic waiting on the first table.
+The game is the reason. The people are the point. The Ludarium newsletter sends new articles like this, on what to play and how to get more out of it. Subscribe to get the next one.

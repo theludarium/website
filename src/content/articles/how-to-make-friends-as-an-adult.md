@@ -131,7 +131,7 @@ Give it more than one visit. Regulars are often friendly but busy on your first 
 
 ## Find your table
 
-The Ludarium is building toward a membership game lounge in Indianapolis, a place where a standing night with the same people is easy to keep without anyone having to host. Until it opens, Ludarium Letters sends ideas for what to play and who to play it with. Subscribe below, and bring a new friend to your next game night.
+Ludarium Letters sends ideas for what to play and who to play it with. Subscribe below, and bring a new friend to your next game night.
 
 The game is the reason. The people are the point.
 

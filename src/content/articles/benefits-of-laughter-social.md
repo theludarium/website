@@ -88,7 +88,7 @@ Party games like Telestrations, Wavelength, Just One, and Codenames are built fo
 
 ## Come laugh at our table
 
-The Ludarium is building a place in Indianapolis where the laughter is loud and the games are good. New articles on play and health go to subscribers first. Subscribe to the Ludarium newsletter for new pieces on togethering for a lifetime.
+New articles on play and health go to subscribers first. Subscribe to the Ludarium newsletter for new pieces on togethering for a lifetime.
 
 ## Sources
 

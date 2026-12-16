@@ -70,8 +70,6 @@ Running your first session is less frightening than it sounds, and our guide for
 
 Rooms. The players exist; the stores are generous with their tables but are stores first, and the libraries serve teens well and adults less so. What is missing is a place built for a five-hour campaign session: a reserved table, a door that closes, a kettle, and no one needing the space for a tournament at seven.
 
-That is one of the specific reasons The Ludarium is building a membership game lounge in the Indianapolis area. Campaign groups are the ideal member: they show up on the same night for years. When the doors open, we want a standing D&D table to be one of the first things on the calendar.
-
 ## FAQ
 
 ### Where can I play D&D in Carmel, Indiana?
@@ -94,4 +92,4 @@ Yes. Free RPG days, library programs, and one-shots are designed for first-timer
 
 The north side has the players and the stores. It will have the rooms. The game is the reason. The people are the point.
 
-For new pieces on finding and running a table, and news of The Ludarium's lounge as it takes shape, subscribe to the newsletter. Short emails, and it is free.
+For new pieces on finding and running a table, subscribe to the newsletter. Short emails, and it is free.

@@ -49,7 +49,7 @@ For face-to-face games:
 
 - **Game stores.** Capstone Games has a store finder on its site. Heavy games like this often appear on a store's strategy night.
 - **BoardGameGeek.** The Terra Mystica forums are the place for rules questions and strategy threads, and the regional forums list local game groups.
-- **Indianapolis.** If you are near Indianapolis, join [the Indianapolis list](/lounges/indianapolis/) for first word on local learn-to-play nights as The Ludarium grows.
+- **Indianapolis.** If you are near Indianapolis, our [guide to public game nights in Indianapolis](/articles/indianapolis-game-nights/) lists where to play now.
 
 ## Choosing a format to start
 

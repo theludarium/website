@@ -81,4 +81,4 @@ Drills build shots; games build judgment. Play under the NCA rules as often as y
 
 ## Where to go from here
 
-You have the rules, the shot, the strategy, the gear, and the path to an event. If you are near Indianapolis, join the [Indianapolis list](/lounges/indianapolis/) for first word on local learn-to-play nights as The Ludarium grows. And when friends come over, the [teach sheet](/academy/crokinole/teach-sheet/) will have them playing in five minutes.
+You have the rules, the shot, the strategy, the gear, and the path to an event. If you are near Indianapolis, our [guide to public game nights in Indianapolis](/articles/indianapolis-game-nights/) lists where to play now. And when friends come over, the [teach sheet](/academy/crokinole/teach-sheet/) will have them playing in five minutes.

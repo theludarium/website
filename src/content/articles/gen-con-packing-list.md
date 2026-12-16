@@ -125,4 +125,4 @@ A lot. Veterans consistently describe days of many miles on concrete across the 
 
 ## Get the list before you need it
 
-We send new pieces like this: a packing list, a game night idea, a local event. Subscribe to The Ludarium newsletter and have next year's Gen Con list in your inbox before badge registration opens. We are building a game lounge in Indianapolis, so we will be the ones on the convention center floor handing out directions.
+We send new pieces like this: a packing list, a game night idea, a local event. Subscribe to The Ludarium newsletter and have next year's Gen Con list in your inbox before badge registration opens.

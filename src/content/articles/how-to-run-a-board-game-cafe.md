@@ -33,7 +33,7 @@ There are three common models, and each pulls the business in a different direct
 | No cover, food and drink minimum | Low barrier | Tables full of people nursing one coffee for four hours |
 | Membership | Recurring revenue, loyal regulars | Slower to build, needs a strong community first |
 
-Many owners start on a cover and move toward a [membership model](/articles/game-lounge-membership/) once regulars form. Whatever you pick, explain it clearly at the door, and do not change it every quarter.
+Many owners start on a cover and move toward a membership model once regulars form. Whatever you pick, explain it clearly at the door, and do not change it every quarter.
 
 ## Lesson 4: Build a library of 300, not 3,000
 
@@ -83,7 +83,7 @@ Measure it. How many first-timers came, how many came back, how many joined some
 
 Daytime hours are usually quiet, and a team of twelve from a nearby office will pay more for a two-hour facilitated session than a full Saturday night of covers. Companies want team-building that does not feel like team-building, and a well-run game of [Pandemic](https://www.amazon.com/dp/B00A2HD40E?tag=cubecommonw0a-20) or a round of [The Crew](https://www.amazon.com/dp/B084GP7X3P?tag=cubecommonw0a-20) shows a manager more about how their team communicates than a quarter of meetings.
 
-Build a simple offer: a facilitator, three games matched to the group's goals, a room, and food. Price it per head. The Ludarium offers this as a standalone service in Indianapolis ahead of its lounge, because the demand is there and the margins support everything else.
+Build a simple offer: a facilitator, three games matched to the group's goals, a room, and food. Price it per head. The Ludarium offers this as a standalone service in Indianapolis, because the demand is there and the margins support everything else.
 
 ## Lesson 12: You will be tempted to open too big
 

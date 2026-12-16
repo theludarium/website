@@ -130,4 +130,4 @@ Magic Maze and Space Alert both use a clock so nobody has time to plan for every
 
 ## Everyone thinks, everyone plays
 
-The game is the reason. The people are the point. The co-ops on this list make sure every person at the table has something only they can do. Subscribe to the Ludarium newsletter for new game-night ideas, including which co-op to try when your group has a Dave. These games will be on the shelf at our Indianapolis lounge.
+The game is the reason. The people are the point. The co-ops on this list make sure every person at the table has something only they can do. Subscribe to the Ludarium newsletter for new game-night ideas, including which co-op to try when your group has a Dave.

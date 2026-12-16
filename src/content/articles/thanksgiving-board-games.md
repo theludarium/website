@@ -118,6 +118,6 @@ Not if you want them on Thursday. Black Friday is the day after Thanksgiving, bu
 
 ## Save us a seat next year
 
-We plan to open a lounge in Indianapolis, and the holiday table is the model for the whole idea: three generations, one game, nobody looking at a phone. The game is the reason. The people are the point. If you are nearby, the [Indianapolis lounge waitlist](/lounges/indianapolis/) is open.
+The holiday table is what togethering looks like: three generations, one game, nobody looking at a phone. The game is the reason. The people are the point.
 
 Subscribe to the newsletter at theludarium.com and we will send a holiday game plan, with picks by group size and age, before each one arrives. Never stop playing.

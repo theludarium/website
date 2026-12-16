@@ -111,4 +111,4 @@ A soft timer with a friendly default move can help. A strict stopwatch tends to 
 
 ## More table-tested ideas
 
-The Ludarium newsletter sends new practical pieces on hosting, playing, and keeping a table happy, including the small fixes that keep a slow night moving. Subscribe and you will also be first to hear when our Indianapolis lounge opens.
+The Ludarium newsletter sends new practical pieces on hosting, playing, and keeping a table happy, including the small fixes that keep a slow night moving. Subscribe to get the next one.

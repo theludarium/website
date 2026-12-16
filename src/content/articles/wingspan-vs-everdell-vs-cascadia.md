@@ -108,4 +108,4 @@ Yes. All three include solo modes. Wingspan's Automa is the most developed, and 
 
 ## One comparison like this, every week
 
-The Ludarium newsletter sends new short pieces on what to play and which version fits your table. Subscribers also hear first about the Indianapolis lounge, where all three of these will be on the shelf. The game is the reason. The people are the point. Subscribe and pick your bird.
+The Ludarium newsletter sends new short pieces on what to play and which version fits your table. The game is the reason. The people are the point. Subscribe and pick your bird.

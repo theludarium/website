@@ -119,4 +119,4 @@ The common norm is to play for the best score you can and ignore who benefits. I
 
 Kingmaking is what happens when the game's goal stops working on one of the players. Nothing in a rulebook can fully replace that goal, because the person behind it is a person. Which is the whole point of playing with people instead of a screen. The game is the reason. The people are the point.
 
-We write about the small frictions that make or break a game group, and we send each piece to subscribers first. Subscribe to The Ludarium newsletter for new articles, and keep an eye out for our membership lounge opening in Indianapolis.
+We write about the small frictions that make or break a game group, and we send each piece to subscribers first. Subscribe to The Ludarium newsletter for new articles.
