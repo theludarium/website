@@ -1797,7 +1797,7 @@ Last email in **Catan L5: Champion**, delay 1 day (lands on the next Tuesday or 
 >
 > **Find a qualifier.** Local qualifiers run at game stores and conventions all season. [Here's how the ladder works and how to find one near you](https://theludarium.com/articles/catan-tournament-qualifier/?utm_source=kit&utm_medium=email&utm_campaign=academy-catan&utm_content=complete-qualifier).
 >
-> **Keep the games coming.** The Ludarium newsletter shares game night ideas, new tools, and news about the lounge we're building in Indianapolis. [Join here](https://theludarium.com/newsletter/?utm_source=kit&utm_medium=email&utm_campaign=academy-catan&utm_content=complete-newsletter) if you haven't already.
+> **Keep the games coming.** The Ludarium newsletter shares game night ideas and new tools. [Join here](https://theludarium.com/newsletter/?utm_source=kit&utm_medium=email&utm_campaign=academy-catan&utm_content=complete-newsletter) if you haven't already.
 >
 > **Tell me how it goes.** When you play your first qualifier, reply and tell me. Win or lose, I want to hear it.
 >
