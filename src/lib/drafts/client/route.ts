@@ -4,7 +4,7 @@
 // Spec: docs/drafts/PAGES.md sections 2.2, 2.3 and 15.
 import { cleanDoorCode, isDoorKey, isId, isSlug, isToken } from '../codes.ts';
 import { FRAGMENT_KEYS } from '../shared.ts';
-import { PAGES } from './app.ts';
+import { DRAFTS_APP, PAGES } from './app.ts';
 import type { PageKind } from './app.ts';
 
 export type Route = { slug: string | null; view: string | null; pod: string | null };
@@ -109,6 +109,25 @@ export function hostLink(origin: string, slug: string, token: string): string {
 /** The big screen link: `<origin>/cube-commonwealth/drafts/screen/#d=<slug>&k=<key>&c=<code>`. */
 export function screenLink(origin: string, slug: string, key: string, code: string): string {
   return `${base(origin)}${PAGES.screen}${linkHash({ slug, view: null, pod: null }, { doorKey: key, doorCode: code })}`;
+}
+
+/** The plain link to a draft, with no key: `<origin>/cube-commonwealth/drafts/#d=<slug>`. Safe to print and to copy from a record. */
+export function draftLink(origin: string, slug: string): string {
+  return `${base(origin)}${PAGES.home}${linkHash({ slug, view: null, pod: null }, {})}`;
+}
+
+/**
+ * The address a printed door sign tells people to type: the host name and the short path when there is one, else
+ * the home path. No scheme, and never a fragment. An origin that does not parse is used as written, scheme off.
+ */
+export function shortAddress(origin: string): string {
+  let host: string;
+  try {
+    host = new URL(origin).host;
+  } catch {
+    host = base(String(origin)).replace(/^[a-z][a-z0-9+.-]*:\/\//i, '');
+  }
+  return `${host}${DRAFTS_APP.shortPath ?? PAGES.home}`;
 }
 
 /** A URL from pasted text, or null. Text with no scheme is tried as an address on the origin's scheme. */

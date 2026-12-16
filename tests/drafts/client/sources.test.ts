@@ -238,7 +238,7 @@ test('the first-paint file stays small, imports nothing and stores nothing', () 
 const LAYOUT = 'src/layouts/DraftsLayout.astro';
 const BAR = 'src/components/drafts/DraftsBar.astro';
 const NOTICE = 'src/components/drafts/FanContentNotice.astro';
-const SHELLS = ['index.astro', 'host/index.astro', 'new/index.astro', 'gallery/index.astro'].map((name) => `src/pages/cube-commonwealth/drafts/${name}`);
+const SHELLS = ['index.astro', 'host/index.astro', 'new/index.astro', 'gallery/index.astro', 'screen/index.astro'].map((name) => `src/pages/cube-commonwealth/drafts/${name}`);
 
 /** An `.astro` file's markup: the part after its code fence, with HTML comments off. */
 const markupOf = (path: string): string => read(path).replace(/^---[\s\S]*?\n---\n/, '').replace(/<!--[\s\S]*?-->/g, '');

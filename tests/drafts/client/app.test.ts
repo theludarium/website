@@ -7,8 +7,8 @@ import assert from 'node:assert/strict';
 import { existsSync } from 'node:fs';
 import { test } from 'node:test';
 import { CUBES_API } from '../../../src/lib/cube-library.ts';
-import { HOST_ACT, NEW_ACT, PLAYER_ACT, SCORE_KEYS } from '../../../src/lib/drafts/client/acts.ts';
-import { API, CSP, DRAFTS_APP, PAGES, PRACTICE_NAMES, TIMING } from '../../../src/lib/drafts/client/app.ts';
+import { HOST_ACT, NEW_ACT, PLAYER_ACT, SCORE_KEYS, SCREEN_ACT } from '../../../src/lib/drafts/client/acts.ts';
+import { API, CSP, DRAFTS_APP, INSTALL, PAGES, PRACTICE_NAMES, SCREEN, TIMING } from '../../../src/lib/drafts/client/app.ts';
 import { readResult } from '../../../src/lib/drafts/pod.ts';
 import { DRAFT_LIMITS, POLL } from '../../../src/lib/drafts/shared.ts';
 import { cleanHandle, handleKey } from '../../../src/lib/drafts/validate.ts';
@@ -85,9 +85,45 @@ test('every act value is its key in kebab case, and no table says one value twic
     for (const [key, value] of Object.entries(acts)) assert.equal(value, kebab(key), `${table}.${key}`);
     assert.equal(new Set(Object.values(acts)).size, Object.keys(acts).length, table);
   }
-  assert.equal(Object.keys(PLAYER_ACT).length, 43);
-  assert.equal(Object.keys(HOST_ACT).length, 137);
+  assert.equal(Object.keys(PLAYER_ACT).length, 47);
+  assert.equal(Object.keys(HOST_ACT).length, 144);
   assert.equal(HOST_ACT.pasteOpen, 'paste-open');
   assert.equal(HOST_ACT.showAllPlayers, 'show-all-players');
   assert.equal(Object.keys(NEW_ACT).length, 14);
+});
+
+test('the M3 acts: install and the record for players, print and the screen link for hosts', () => {
+  assert.deepEqual(
+    [PLAYER_ACT.installOpen, PLAYER_ACT.install, PLAYER_ACT.installLater, PLAYER_ACT.copyRecord],
+    ['install-open', 'install', 'install-later', 'copy-record'],
+  );
+  assert.deepEqual(
+    [HOST_ACT.print, HOST_ACT.printPick, HOST_ACT.printNow, HOST_ACT.printBack, HOST_ACT.screenLink, HOST_ACT.screenCopy, HOST_ACT.screenShare],
+    ['print', 'print-pick', 'print-now', 'print-back', 'screen-link', 'screen-copy', 'screen-share'],
+  );
+});
+
+test('every big screen act is its key behind screen-, and none is a player, host or create act', () => {
+  const kebab = (key: string) => key.replace(/[A-Z]/g, (letter) => `-${letter.toLowerCase()}`);
+  assert.deepEqual(Object.keys(SCREEN_ACT), ['start', 'go', 'sound', 'forget']);
+  for (const [key, value] of Object.entries(SCREEN_ACT)) assert.equal(value, `screen-${kebab(key)}`, key);
+  const others = new Set<string>([...Object.values(PLAYER_ACT), ...Object.values(HOST_ACT), ...Object.values(NEW_ACT)]);
+  for (const value of Object.values(SCREEN_ACT)) assert.ok(!others.has(value), value);
+});
+
+test('the app facts the manifest reads: a known icon, brand colors, a plain description, no short path yet', () => {
+  assert.ok(['cube-tile', 'lit-chair', 'mark'].includes(DRAFTS_APP.icon));
+  assert.equal(DRAFTS_APP.icon, 'cube-tile');
+  assert.equal(DRAFTS_APP.background, '#F6EFE3');
+  assert.equal(DRAFTS_APP.theme, '#2B1E16');
+  assert.ok(DRAFTS_APP.description.length > 20 && DRAFTS_APP.description.length <= 160);
+  assert.ok(/Cube/.test(DRAFTS_APP.description) && !/\bcubes?\b/.test(DRAFTS_APP.description));
+  assert.equal(DRAFTS_APP.shortPath, null, 'the short redirect is not part of this milestone');
+  assert.ok(!DRAFTS_APP.startUrl.includes('?'), 'no query string on the start address');
+});
+
+test('the install hint and big screen settings', () => {
+  assert.deepEqual(INSTALL, { hideDays: 30, homeAtDrafts: 2 });
+  assert.deepEqual(SCREEN, { doorCheckMs: 60_000, pageMs: 12_000, podsPerPage: 4, chime: true });
+  assert.ok(SCREEN.doorCheckMs >= TIMING.doorRefreshMs, 'the screen checks its door no more often than a host tab');
 });

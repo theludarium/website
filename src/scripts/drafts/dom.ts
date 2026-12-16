@@ -3,7 +3,6 @@
 // writes markup into the DOM, and it only ever writes strings made by the `html` template, which escapes them.
 // Nothing here decides anything: a tap goes to the controller as an act name, and state comes back as parts.
 // Spec: docs/drafts/PAGES.md sections 6.6, 6.7, 7.3, 11.1, 14 and 15.
-import type { HostAct, NewAct, PlayerAct } from '@/lib/drafts/client/acts';
 import { clockText } from '@/lib/drafts/client/clock';
 import type { ClockNow } from '@/lib/drafts/client/clock';
 import type { Safe } from '@/lib/drafts/client/html';
@@ -231,7 +230,7 @@ const ACT_SHAPE = /^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$/;
  * name the page does not know is ignored by the handler's own switch. Left and Right also move between the tabs of
  * a tab bar, so a keyboard walks it like one control.
  */
-export function onAct<A extends PlayerAct | HostAct | NewAct>(root: HTMLElement, handler: (act: A, el: HTMLElement, event: Event) => void, signal: AbortSignal): void {
+export function onAct<A extends string>(root: HTMLElement, handler: (act: A, el: HTMLElement, event: Event) => void, signal: AbortSignal): void {
   root.addEventListener(
     'click',
     (event) => {

@@ -14,7 +14,7 @@
 import type { PublicCube } from '../../cube-library.ts';
 import { MAX_ROUNDS } from '../pod.ts';
 import { DRAFT_LIMITS, DRAFT_MESSAGES, DRAFTS_ENGINE_VERSION } from '../shared.ts';
-import type { HostFlightView, HostView, PodView, Snapshot } from '../shared.ts';
+import type { HostFlightView, HostView, PodView, PublicView, Snapshot } from '../shared.ts';
 import type { CubeId, Match, MatchResult, Names, PlayerId, ReasonFacts, SeatedTable, SeatRow, StagingTotals } from '../types.ts';
 import { cleanHandle, cleanText } from '../validate.ts';
 import { noteText, reasonText, summaryText } from '../words.ts';
@@ -31,6 +31,8 @@ import type { HostModel, HostSheet, Pending } from './model.ts';
 import { fixConfirm, fixForm, fixSheet, fixTools, renameItem, seatRowTools } from './render-host-fixes.ts';
 import { linksConfirm, linksForm, linksSection, linksSheet, rescueCard, rescueFormPart, rescueKeyPart, settingsSection, takeOverCard, takeOverPart } from './render-host-links.ts';
 import { activitySection, fixWindowCard } from './render-host-log.ts';
+import { doorRoomButtons, roomSection, screenLinkSheet } from './render-host-room.ts';
+import { printView } from './render-print.ts';
 import { fireSheetExtras, placeMenuItems, planConfirm, planOpenExtras, planReviewPart, planSheet } from './render-host-plan.ts';
 import { ALERT_ICON, actButton, argAttrs, button, closeButton, count, cubeName, note, openFlight, playerName, qrPicture, sheetHead, warn } from './render-host-kit.ts';
 import type { HostCx } from './render-host-kit.ts';
@@ -485,7 +487,7 @@ function doorQrPart(cx: Cx): Safe {
   const joins = `${door.recentJoins} joined in the last ${DRAFT_LIMITS.joinFlood.minutes} minutes. ${DRAFT_LIMITS.joinFlood.joins} is the limit, so open the door early at a big event.`;
   return html`<div class="dr-stack">${head}<section class="card dr-h-door dr-stack"><p class="dr-h-door__state"><span class="${door.open ? 'dr-chip dr-chip--live' : 'dr-chip dr-chip--warn'}">${door.open ? L.doorOpen : L.doorShut}</span></p>${qr}<p class="dr-h-actions">${button(HOST_ACT.scan, L.scan, {}, 'main')}${button(HOST_ACT.copyJoin, L.copyJoin)}${button(HOST_ACT.shareJoin, L.shareJoin)}</p><p class="dr-h-actions">${
     door.open ? button(HOST_ACT.door, L.shut, { value: 'shut' }) : button(HOST_ACT.door, L.open, { value: 'open' })
-  }${button(HOST_ACT.newCode, L.newCode)}</p><p class="dr-hint">${joins}</p>${door.paused ? warn(L.pausedLine) : null}</section></div>`;
+  }${button(HOST_ACT.newCode, L.newCode)}</p>${doorRoomButtons({ live: cx.live, hasDoor: true })}<p class="dr-hint">${joins}</p>${door.paused ? warn(L.pausedLine) : null}</section></div>`;
 }
 
 /** The add-a-player field. It reads UI state only, so a poll never replaces it. */
@@ -858,7 +860,7 @@ function moreMain(cx: Cx): Safe {
         )}${playing.length === 0 ? null : html`<p class="dr-hint">${L.playRoundHint}</p>`}</section>`
       : null;
   const href = `${PAGES.home}${routeHash({ slug: cx.snap.draft.slug, view: null, pod: null })}`;
-  return html`<div class="dr-h-view dr-stack">${alertLine(cx)}${note(cx.model.ui.note)}${closing}<section class="card dr-stack"><h3 class="dr-h-head">${L.linkHead}</h3><div class="dr-h-menu"><button type="button" class="dr-h-menu__item" data-act="${HOST_ACT.showLink}">${L.showLink}</button><button type="button" class="dr-h-menu__item" data-act="${HOST_ACT.forgetLink}">${L.forgetHere}</button><button type="button" class="dr-h-menu__item" role="switch" aria-checked="${cx.model.ui.wake ? 'true' : 'false'}" data-act="${HOST_ACT.wake}"><span>${L.wake}</span><span class="dr-h-switch__state">${cx.model.ui.wake ? L.on : L.off}</span></button><a class="dr-h-menu__item" href="${href}">${L.playerView}</a></div><p class="dr-hint">${L.forgetHint}</p></section>${linksSection(cx)}${settingsSection(cx)}${practice}${activitySection(cx)}</div>`;
+  return html`<div class="dr-h-view dr-stack">${alertLine(cx)}${note(cx.model.ui.note)}${closing}<section class="card dr-stack"><h3 class="dr-h-head">${L.linkHead}</h3><div class="dr-h-menu"><button type="button" class="dr-h-menu__item" data-act="${HOST_ACT.showLink}">${L.showLink}</button><button type="button" class="dr-h-menu__item" data-act="${HOST_ACT.forgetLink}">${L.forgetHere}</button><button type="button" class="dr-h-menu__item" role="switch" aria-checked="${cx.model.ui.wake ? 'true' : 'false'}" data-act="${HOST_ACT.wake}"><span>${L.wake}</span><span class="dr-h-switch__state">${cx.model.ui.wake ? L.on : L.off}</span></button><a class="dr-h-menu__item" href="${href}">${L.playerView}</a></div><p class="dr-hint">${L.forgetHint}</p></section>${roomSection({ live: cx.live, hasDoor: cx.host.door.key !== null && cx.host.door.code !== null })}${linksSection(cx)}${settingsSection(cx)}${practice}${activitySection(cx)}</div>`;
 }
 
 // ---------- no link, a dead link ----------
@@ -1223,6 +1225,9 @@ function sheetPart(model: HostModel, cx: Cx | null): Safe | null {
         return scanSheet(cx);
       case 'late':
         return lateSheet(cx, sheet.playerId);
+      case 'screen-link':
+        // M3. The note is said once, by the wrapper below. The link itself is never drawn: host.ts builds it at the tap.
+        return screenLinkSheet({ slug: cx.snap.draft.slug, hasDoor: cx.live && cx.host.door.key !== null && cx.host.door.code !== null, note: null });
       default:
         return html`<p class="dr-h-actions">${closeButton(L.close, true)}</p>`;
     }
@@ -1236,6 +1241,14 @@ function sheetPart(model: HostModel, cx: Cx | null): Safe | null {
 /** True when a drawn part places the holder of a nested part. */
 function holds(part: Safe | null, name: string): boolean {
   return part !== null && part.html.includes(`data-part="${name}"`);
+}
+
+/** The public view alone, so nothing of `host` or `me` can reach paper even by a later mistake in the print file. */
+function publicOnly(snap: Snapshot): PublicView {
+  const { host: _host, me: _me, ...view } = snap;
+  void _host;
+  void _me;
+  return view;
 }
 
 /**
@@ -1293,6 +1306,20 @@ export function renderHost(model: HostModel): Parts {
   parts.sheet = sheetPart(model, cx);
   // The fields of a sheet are drawn from UI state alone, in the holder the sheet places, so a poll never replaces them.
   if (parts.sheet !== null && holds(parts.sheet, 'sheet.form')) parts['sheet.form'] = fixForm(model) ?? linksForm(model);
+  // M3: the print view (v=print) takes the main area. It is handed the public view and the door, never the host part.
+  const print = model.ui.print ?? null;
+  if (print !== null) {
+    const door = cx.host.door;
+    parts.main = html`${note(model.ui.note)}${printView({
+      view: publicOnly(snap),
+      version: snap.version,
+      door: cx.live && door.key !== null && door.code !== null ? { key: door.key, code: door.code } : null,
+      origin: model.origin,
+      nowMs: model.nowMs,
+      pick: print,
+    })}`;
+    return parts;
+  }
   switch (model.ui.tab) {
     case 'door':
       parts.main = doorMain(cx);

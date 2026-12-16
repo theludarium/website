@@ -3,10 +3,10 @@
 // Spec: docs/drafts/PAGES.md sections 3.3, 5.8 and 7.2.
 (function () {
   var root = document.documentElement;
-  // The site's saved theme choice, so there is no flash. The bar tint follows it.
+  // The site's saved theme choice, so there is no flash. The bar tint follows it. A page that set its own stays.
   try {
     var saved = localStorage.getItem('theme');
-    if (saved === 'light' || saved === 'dark') {
+    if (!root.dataset.theme && (saved === 'light' || saved === 'dark')) {
       root.dataset.theme = saved;
       var tint = saved === 'dark' ? '#1c140f' : '#2b1e16';
       document.querySelectorAll('meta[name="theme-color"]').forEach(function (meta) {

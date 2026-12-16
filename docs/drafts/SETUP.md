@@ -113,6 +113,18 @@ Run commands from the repo root, with wrangler signed in to the production accou
 
 14. **Try one Cube swap on a practice draft** (owner, production, once, before the first real night). Start a practice draft with two Cubes and enough practice players for two pods, seat everyone, then on a pod choose the button that changes its Cube, and swap Cubes with the other pod. The two pods should show each other's Cube at once. The swap is one write that leans on SQLite's deferred foreign key check (`PRAGMA defer_foreign_keys`), which the tests prove on a stand-in and on the local database only. If the swap is refused or shows an error, tell Claude before a real night; until it is fixed, a host can swap through a third Cube that is at no pod.
 
+15. **Milestone 3 checks on real devices** (owner, once, before the pages are linked from anywhere). Milestone 3 needs no new binding, secret, table or dashboard setting: the big screen, the printed sheets and the owner page use the routes that are already live, and the manifest and icons are plain files. Use a practice draft.
+    1. **Owner page.** Open `https://theludarium.com/cube-commonwealth/where-we-play/admin/drafts/` and sign in through Access. It shows the same checks as step 7, the clean-up line, the newest drafts and the newest errors. Delete the practice draft from it at the end and see it leave the list. On a preview or locally the page asks for the preview token (`WWP_ADMIN_PREVIEW_TOKEN`) instead.
+    2. **Big screen.** From the host page's Door tab, copy the big screen link and open it on the venue's TV or projector. Choose Start. Scan the QR code with a phone from 2 m and from 4 m. Leave the screen on for 10 minutes: the "Updated" corner keeps counting and the screen does not sleep.
+    3. **A new code.** On the host page, make a new door code. Within about a minute the screen says the host has a new code. Open the new screen link and see the new code on it. Shut the door and see the screen say so.
+    4. **Same laptop.** On the laptop that holds the host link, use "Open the big screen here" and drag that window to the projector. Make a new code again: this screen follows it by itself.
+    5. **Time.** Start a round with a 1 minute timer. The screen chimes once at time, and not again on a reload.
+    6. **Print.** From the host page, print the door sign, the seats and one round's pairings on the venue's printer. Each pod starts a new page, and no menu or button is on the paper.
+    7. **Install** (only after `DRAFTS_APP.installable` is turned on, which waits on the owner's choice of name and icon). On an iPhone in Safari: Share, Add to Home Screen, open it from the icon, and the draft is still there. On an iPhone in Chrome: the help says to open the page in Safari. On an Android phone in Chrome: the Install button opens Chrome's own prompt. Then turn the phone to airplane mode and open the installed app, and write down what it shows: that answer decides whether drafts ever need a service worker (`docs/drafts/PAGES.md` section 8.2).
+    8. **Screen readers.** With VoiceOver on the iPhone and TalkBack on the Android phone: join, rank the Cubes, find the seat, send a result. Every button says what it does and the clock is not read out each second.
+
+    If any step fails, tell Claude which one and what the device showed.
+
 ## Later migrations
 
 - Before applying any migration to real data, note a Time Travel bookmark (owner, remote):

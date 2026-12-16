@@ -1,5 +1,5 @@
 // What the Cube drafts pages keep on a device, behind one small interface: host tokens, My drafts, the saved name,
-// the door, unsent writes in two tiers, prefs, the last setup of the create page and the ping that wakes other tabs. Storage and the clock are passed
+// the door, the big screen's door, unsent writes in two tiers, prefs, the last setup of the create page and the ping that wakes other tabs. Storage and the clock are passed
 // in, so this runs in Node tests. When a storage is missing or throws, that tier lives in memory for the life of
 // the page. Everything read back is checked before it is used, since any script on the origin can write here.
 // Spec: docs/drafts/PAGES.md sections 2.4, 6.4, 7.1 and 15.
@@ -10,6 +10,8 @@ import { cleanText } from '../validate.ts';
 
 export type StorageLike = Pick<Storage, 'getItem' | 'setItem' | 'removeItem'>;
 export type Door = { key: string } | { code: string };
+/** M3. The big screen's own door: the code it shows, and the key behind its QR, or null when only a code was typed. */
+export type ScreenDoor = { key: string | null; code: string };
 export type MineEntry = { slug: string; title: string; handle: string | null; host: boolean; status: DraftStatus; seenAt: number };
 /** `holdId` is `me.holdId` at the tap, and null for host and create writes. */
 export type StoredWrite = {
@@ -70,6 +72,11 @@ export type Store = {
   flagsHidden(slug: string): string[];
   /** Adds one flag key to that list. A key that is not a short id is not kept. */
   hideFlag(slug: string, key: string): void;
+  /** M3. The big screen's door for one draft (`ludarium.drafts.screen.<slug>`), checked, or null. The tab tier only. */
+  screenDoor(slug: string): ScreenDoor | null;
+  /** Keeps the big screen's door in the tab tier, checked on the way in. A door that fails its check is not kept. */
+  setScreenDoor(slug: string, door: ScreenDoor): void;
+  clearScreenDoor(slug: string): void;
 };
 
 /** Every key this module writes. Per-draft keys end in the slug. */
@@ -86,6 +93,7 @@ export const KEYS = {
   pending: (slug: string): string => `ludarium.drafts.pending.${slug}`,
   ping: (slug: string): string => `ludarium.drafts.ping.${slug}`,
   flags: (slug: string): string => `ludarium.drafts.flags.${slug}`,
+  screen: (slug: string): string => `ludarium.drafts.screen.${slug}`,
 } as const;
 
 /** The limits of what is kept. */
@@ -256,6 +264,15 @@ function readDoor(value: unknown): Door | null {
   return code === null ? null : { code };
 }
 
+/** A stored big screen door, checked: a clean code, and a door key or null. Anything else reads as none. */
+function readScreenDoor(value: unknown): ScreenDoor | null {
+  if (!isRecord(value)) return null;
+  const code = cleanDoorCode(value.code);
+  if (code === null) return null;
+  if (value.key === null || value.key === undefined) return { key: null, code };
+  return isDoorKey(value.key) ? { key: value.key, code } : null;
+}
+
 function readPrefs(value: unknown): Prefs {
   if (!isRecord(value)) return { ...DEFAULT_PREFS, seatSeen: [] };
   const seen = Array.isArray(value.seatSeen) ? value.seatSeen.filter(isSlug) : [];
@@ -355,6 +372,7 @@ export function openStore(local: StorageLike | null, session: StorageLike | null
     lastingTier.remove(KEYS.ping(slug));
     tabTier.remove(KEYS.door(slug));
     tabTier.remove(KEYS.pending(slug));
+    tabTier.remove(KEYS.screen(slug));
   }
 
   const store: Store = {
@@ -549,6 +567,20 @@ export function openStore(local: StorageLike | null, session: StorageLike | null
       if (!isSlug(slug) || typeof key !== 'string' || !FLAG_KEY.test(key)) return;
       const keys = readFlags(readJson(lastingTier, KEYS.flags(slug))).filter((item) => item !== key);
       lastingTier.set(KEYS.flags(slug), JSON.stringify([...keys, key].slice(-KEEP.flags)));
+    },
+
+    screenDoor(slug) {
+      return isSlug(slug) ? readScreenDoor(readJson(tabTier, KEYS.screen(slug))) : null;
+    },
+
+    setScreenDoor(slug, door) {
+      const clean = readScreenDoor(door);
+      if (!isSlug(slug) || clean === null) return;
+      tabTier.set(KEYS.screen(slug), JSON.stringify(clean));
+    },
+
+    clearScreenDoor(slug) {
+      if (isSlug(slug)) tabTier.remove(KEYS.screen(slug));
     },
   };
   return store;

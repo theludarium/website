@@ -4,6 +4,7 @@
 //   home.code   the door code box and Go. UI state only, so a poll never replaces the field.
 //   home.paste  the paste-a-link box. UI state only.
 //   home.mine   the Continue card and My drafts.
+//   home.install  M3: the install card, on the home view only.
 //   join.head   the draft title and the player count. Polled. The open door reuses it, so the card around the
 //               code box holds only holders and a poll never replaces the field. The watch view shows it too.
 //   join.form   the name field and its buttons. UI state only.
@@ -26,8 +27,10 @@ import { clockNow } from './clock.ts';
 import { html, raw } from './html.ts';
 import type { Safe } from './html.ts';
 import type { Pending, PlayerField, PlayerModel, PlayerSheet } from './model.ts';
+import { installCard, installLine, installMenuItem, installSheet } from './render-install.ts';
 import { leaveSheet, lostHostLink, meExtras, renameForm, renameSheet, renameToButton } from './render-player-me.ts';
 import { clockFace, cubeCard, emptyTable, lateJoiners, ownerLine, pairings, podTable, rankEditor, scorePad, seatList, standingsTable } from './render-pod.ts';
+import { recordHead, roundHistory } from './render-record.ts';
 import { routeHash } from './route.ts';
 import { ballotShown, myMatch, mySeat, namesOf, roundFacts, standingsFor } from './select.ts';
 import { myResultText, timeText } from './text.ts';
@@ -416,7 +419,7 @@ function minePart(model: PlayerModel): Safe | null {
 
 /** The home view. Its own string never changes with what is typed or polled, so a mounted demo is never replaced. */
 function homeMain(model: PlayerModel): Safe {
-  return html`<div class="dr-p-home dr-stack"><section class="card dr-p-door"><h2 class="dr-p-h">${L.joinHead}</h2><div data-part="home.code"></div></section><div data-part="home.mine"></div><section class="card dr-p-try"><h2 class="dr-p-h">${L.tryHead}</h2><p>${L.tryLine}</p><p class="dr-p-actions"><button type="button" class="button button--ghost" data-act="${PLAYER_ACT.tryDemo}">${L.tryButton}</button></p><div class="dr-p-demo" data-demo></div></section><ul class="dr-p-points" role="list"><li>${L.point1}</li><li>${L.point2}</li><li>${L.point3}</li></ul><p class="dr-p-hosting">${L.hosting} <a href="${PAGES.create}">${L.hostingLink}</a></p><details class="dr-p-paste"${model.standalone ? raw(' open') : null}><summary>${L.pasteHead}</summary><div data-part="home.paste"></div></details></div>`;
+  return html`<div class="dr-p-home dr-stack"><section class="card dr-p-door"><h2 class="dr-p-h">${L.joinHead}</h2><div data-part="home.code"></div></section><div data-part="home.mine"></div><div data-part="home.install"></div><section class="card dr-p-try"><h2 class="dr-p-h">${L.tryHead}</h2><p>${L.tryLine}</p><p class="dr-p-actions"><button type="button" class="button button--ghost" data-act="${PLAYER_ACT.tryDemo}">${L.tryButton}</button></p><div class="dr-p-demo" data-demo></div></section><ul class="dr-p-points" role="list"><li>${L.point1}</li><li>${L.point2}</li><li>${L.point3}</li></ul><p class="dr-p-hosting">${L.hosting} <a href="${PAGES.create}">${L.hostingLink}</a></p><details class="dr-p-paste"${model.standalone ? raw(' open') : null}><summary>${L.pasteHead}</summary><div data-part="home.paste"></div></details></div>`;
 }
 
 // ---------- opening, trouble, join, door ----------
@@ -662,7 +665,7 @@ function doneMain(cx: Ctx, pod: PodView): Safe {
   const mine = myRecord(cx, pod);
   const standing = standingsFor(cx.snap, pod.id);
   const lead = mine === null ? L.podDone : `You finished ${nth(mine.place)} of ${mine.of}. ${mine.record}, ${count(mine.points, 'point', 'points')}.`;
-  return html`<div class="dr-stack"><section class="card dr-p-done"><p class="eyebrow">Pod ${pod.table}, ${L.finished.toLowerCase()}</p><p class="dr-p-lead">${lead}</p></section>${standingsTable(standing.rows, cx.names, { me: cx.me?.playerId ?? null, final: true, caption: standingsCaption(cx, pod, true), late: lateJoiners([pod]) })}<p><a class="button button--ghost" href="${PAGES.home}">${L.home}</a></p></div>`;
+  return html`<div class="dr-stack"><section class="card dr-p-done"><p class="eyebrow">Pod ${pod.table}, ${L.finished.toLowerCase()}</p><p class="dr-p-lead">${lead}</p></section>${standingsTable(standing.rows, cx.names, { me: cx.me?.playerId ?? null, final: true, caption: standingsCaption(cx, pod, true), late: lateJoiners([pod]) })}<p><a class="button button--ghost" href="${PAGES.home}">${L.home}</a></p>${installLine(cx.model.installNudge?.done === true)}</div>`;
 }
 
 function watchMain(cx: Ctx): Safe {
@@ -703,8 +706,13 @@ function podMain(cx: Ctx): Safe {
   const earlier = rounds.slice(1);
   const clock = cx.live && !podDone(pod) && (pod.timer.state !== 'idle' || pod.state.rounds.length > 0);
   return html`<div class="dr-stack dr-p-podtab">${podChips(cx, pod)}<div class="dr-p-podhead"><h3 class="dr-p-big">Pod ${pod.table}: ${cubeName}</h3><p><span class="dr-chip${podDone(pod) ? raw(' dr-chip--closed') : raw(' dr-chip--live')}">${podState(pod)}</span></p></div><div class="dr-p-podgrid"><div class="dr-stack">${podPicture(cx, pod)}${clock ? clockStripHolder : null}<h4 class="dr-p-h">Seats</h4>${seatList(pod, cx.names, meId)}</div><div class="dr-stack">${
-    latest === null ? null : html`<h4 class="dr-p-h">Round ${latest.number} pairings</h4>${pairings(pod, latest, cx.names, { me: meId, host: false })}`
-  }${earlier.map((round) => html`<details class="dr-p-earlier"><summary>Round ${round.number}</summary>${pairings(pod, round, cx.names, { me: meId, host: false })}</details>`)}</div></div></div>`;
+    // M3: a closed or frozen draft lists every round in the open, oldest first. A live one keeps the earlier rounds folded.
+    !cx.live
+      ? roundHistory(pod, cx.names, meId)
+      : html`${latest === null ? null : html`<h4 class="dr-p-h">Round ${latest.number} pairings</h4>${pairings(pod, latest, cx.names, { me: meId, host: false })}`}${earlier.map(
+          (round) => html`<details class="dr-p-earlier"><summary>Round ${round.number}</summary>${pairings(pod, round, cx.names, { me: meId, host: false })}</details>`,
+        )}`
+  }</div></div></div>`;
 }
 
 function standingsCaption(cx: Ctx, pod: PodView | null, final: boolean): string {
@@ -764,7 +772,7 @@ function meSheet(cx: Ctx | null, model: PlayerModel): Safe {
     canDrop ? html`<button type="button" class="dr-p-menu__item" data-act="${PLAYER_ACT.drop}">${L.dropOut}</button>` : null
   }${meExtras({ live: cx.live, contested: me.contested, seated: pod !== null })}${cx.live ? html`<button type="button" class="dr-p-menu__item" data-act="${PLAYER_ACT.release}">${L.notYou}</button>` : null}${
     model.hostHere ? html`<a class="dr-p-menu__item" href="${hostHref}">${L.hostConsole}</a>` : null
-  }<button type="button" class="dr-p-menu__item" data-act="${PLAYER_ACT.phoneHelp}">${L.phoneHelp}</button></div>${cx.live ? lostHostLink(cx.snap.draft.slug) : null}<p class="dr-p-actions">${closeButton()}</p>`;
+  }${installMenuItem(cx.model.install ?? null)}<button type="button" class="dr-p-menu__item" data-act="${PLAYER_ACT.phoneHelp}">${L.phoneHelp}</button></div>${cx.live ? lostHostLink(cx.snap.draft.slug) : null}<p class="dr-p-actions">${closeButton()}</p>`;
 }
 
 function pickSheet(cx: Ctx | null): Safe {
@@ -875,6 +883,8 @@ function sheetPart(model: PlayerModel, cx: Ctx | null): Safe | null {
         return renameSheet({ name: cx?.myName ?? '' });
       case 'leave':
         return leaveSheet({ name: cx?.myName ?? '' });
+      case 'install':
+        return installSheet(model.install ?? null);
       default:
         return html`<p class="dr-p-actions">${closeButton()}</p>`;
     }
@@ -909,6 +919,7 @@ export function renderPlayer(model: PlayerModel): Parts {
     'home.code': null,
     'home.paste': null,
     'home.mine': null,
+    'home.install': null,
     'join.head': null,
     'join.form': null,
     'now.clock': null,
@@ -921,6 +932,8 @@ export function renderPlayer(model: PlayerModel): Parts {
     parts['home.code'] = codePart(model);
     parts['home.paste'] = pastePart(model);
     parts['home.mine'] = minePart(model);
+    // M3: the install card. Home only, never on the join or door views.
+    parts['home.install'] = installCard(model.installNudge?.home === true);
     return parts;
   }
   if (phase.kind === 'trouble') {
@@ -985,7 +998,11 @@ export function renderPlayer(model: PlayerModel): Parts {
         parts.main = waitMain(cx);
     }
   }
-  if (tab !== 'now' && phase.kind !== 'record') {
+  if (phase.kind === 'record') {
+    // M3: the record head sits over the Pod and Standings tabs of a closed or frozen draft, with the note over it.
+    const head = tab === 'pod' || tab === 'standings' ? recordHead(cx.snap, cx.names, { me: cx.me?.playerId ?? null, nowMs: model.nowMs }) : null;
+    if (parts.main !== null) parts.main = html`${note(model.ui.note)}${head}${parts.main}`;
+  } else if (tab !== 'now') {
     // The note a controller sets shows on every tab, above the tab's own content.
     const said = note(model.ui.note);
     if (said !== null && parts.main !== null) parts.main = html`${said}${parts.main}`;

@@ -38,7 +38,7 @@ const FOLDERS = [
 ];
 
 /** Drafts files that live in folders shared with the rest of the site: the layout and the two build scripts. */
-const LONE_FILES = ['src/layouts/DraftsLayout.astro', 'scripts/drafts-pages-check.mjs', 'scripts/drafts-local-night.mjs'];
+const LONE_FILES = ['src/layouts/DraftsLayout.astro', 'scripts/drafts-pages-check.mjs', 'scripts/drafts-local-night.mjs', 'src/pages/cube-commonwealth/where-we-play/admin/drafts.astro', 'src/scripts/drafts-owner.ts'];
 
 /** The server files, one of which must use each DRAFT_MESSAGES code. */
 const SERVER_FOLDERS = ['src/server/drafts/', 'functions/api/drafts/', 'functions/api/where-we-play/admin/drafts/'];

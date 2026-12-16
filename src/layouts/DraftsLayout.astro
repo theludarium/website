@@ -13,6 +13,9 @@
 //   sheet   one native dialog, `dialog[data-sheet]`, that holds the `sheet` part
 //   live    two regions for screen readers: `[data-live="polite"]` and `[data-live="alert"]`
 // The gallery page gets the bar, the main area and the foot only, and brings its own frame.
+// The big screen is always dark (section 5.8): its `data-theme` is set here and `boot.js` leaves it alone.
+// The manifest and the Home Screen icon are linked from the drafts home path, never from the scope, so a wider
+// scope later does not move them. Both stay off until the owner turns `DRAFTS_APP.installable` on.
 // An empty part takes no room. `boot.js` sets `data-theme`, `data-dr-view` and `data-dr-standalone` on <html>.
 // Spec: docs/drafts/PAGES.md sections 5, 7.2, 8.1, 11.1 and 14.
 import '@fontsource-variable/fraunces';
@@ -22,6 +25,7 @@ import DraftsBar from '@/components/drafts/DraftsBar.astro';
 import FanContentNotice from '@/components/drafts/FanContentNotice.astro';
 import { DRAFTS_APP, PAGES } from '@/lib/drafts/client/app';
 import type { PageKind } from '@/lib/drafts/client/app';
+import { MANIFEST_PATH } from '@/lib/drafts/client/manifest';
 
 interface Props {
   /** Short and plain: an iPhone uses it as the app name when someone adds the page to the Home Screen. */
@@ -45,7 +49,7 @@ const noindex = !(listed && page === 'player');
 const app = page !== 'gallery';
 ---
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme={page === 'screen' ? 'dark' : undefined}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
@@ -62,8 +66,8 @@ const app = page !== 'gallery';
     <meta property="og:url" content={canonical} />
     <meta property="og:type" content="website" />
     <meta property="og:image" content={image} />
-    {installable && <link rel="manifest" href={`${DRAFTS_APP.scope}manifest.webmanifest`} />}
-    {installable && <link rel="apple-touch-icon" sizes="180x180" href={`${DRAFTS_APP.scope}apple-touch-icon.png`} />}
+    {installable && <link rel="manifest" href={MANIFEST_PATH} />}
+    {installable && <link rel="apple-touch-icon" sizes="180x180" href={`${PAGES.home}apple-touch-icon.png`} />}
     {installable && <meta name="apple-mobile-web-app-title" content={DRAFTS_APP.shortName} />}
     <script is:inline src="/cube-commonwealth/drafts/boot.js"></script>
   </head>

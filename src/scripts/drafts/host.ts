@@ -73,7 +73,9 @@ import { practiceBallot, practiceFill, practiceRound } from '@/lib/drafts/client
 import { HOST_LABEL, renderHost } from '@/lib/drafts/client/render-host';
 import { FIX_LABEL } from '@/lib/drafts/client/render-host-fixes';
 import { LINKS_LABEL } from '@/lib/drafts/client/render-host-links';
-import { hostLink, joinLink, readPasted, readRoute, routeHash } from '@/lib/drafts/client/route';
+import { defaultPick, isPrintSheet } from '@/lib/drafts/client/render-print';
+import type { PrintDoor } from '@/lib/drafts/client/render-print';
+import { hostLink, joinLink, readPasted, readRoute, routeHash, screenLink } from '@/lib/drafts/client/route';
 import type { Route, Secrets } from '@/lib/drafts/client/route';
 import { findDoor, loadLibrary, openSession, rescueDraft } from '@/lib/drafts/client/runner';
 import type { Session } from '@/lib/drafts/client/runner';
@@ -134,6 +136,7 @@ const SAID = {
   copied: 'Copied.',
   notCopied: 'Could not copy. Press and hold the text to copy it.',
   noDoor: 'The door has no link right now.',
+  noScreenLink: 'There is no screen link to send right now.',
   noWake: 'This device will not keep the screen on.',
   forgot: 'This device forgot the host link.',
   seatsOut: 'Seats are out. Players see them now.',
@@ -312,6 +315,8 @@ function start(root: HTMLElement): void {
   let wantPod: string | null = null;
   let paintQueued = false;
   let doorWatched = false;
+  /** M3: the address asked for the print view before the first snapshot was in. Filled at the first paint that can. */
+  let printWanted = false;
   let beatKey = '';
   /** The open preview, and the snapshot it was worked out for, so the engine never runs on a plain repaint. */
   let lastPreview: Preview | null = null;
@@ -406,9 +411,19 @@ function start(root: HTMLElement): void {
     return planNow;
   }
 
+  /** M3: the door as paper needs it, from the snapshot already on screen. Null without a live door. */
+  function printDoor(snap: Snapshot): PrintDoor {
+    const door = snap.host?.door ?? null;
+    return snap.draft.status === 'live' && door !== null && door.key !== null && door.code !== null ? { key: door.key, code: door.code } : null;
+  }
+
   function model(): HostModel {
     const state = session === null ? null : session.get();
     const snap = state?.snapshot ?? null;
+    if (printWanted && snap !== null && snap.host !== null && snap.host !== undefined) {
+      printWanted = false;
+      ui.print = ui.print ?? defaultPick(snap, printDoor(snap));
+    }
     const offsetMs = session === null ? 0 : session.offsetMs();
     const lineConn: Conn = state === null ? 'ok' : state.conn;
     const conn: Conn = lineConn === 'reconnecting' && navigator.onLine === false ? 'offline' : lineConn;
@@ -530,9 +545,15 @@ function start(root: HTMLElement): void {
   }
 
   /** A tab or pod change: a new history step with `v=` and `p=`, so the Back button steps through tabs. */
-  function pushView(): void {
+  function pushView(keepPrint: boolean = false): void {
     if (route.slug === null) return;
-    route = { slug: route.slug, view: ui.tab === 'now' ? null : ui.tab, pod: ui.podId };
+    // M3: the print view is left by any move to a tab or a pod.
+    if (!keepPrint) {
+      ui.print = null;
+      printWanted = false;
+    }
+    const printing = (ui.print ?? null) !== null;
+    route = { slug: route.slug, view: printing ? 'print' : ui.tab === 'now' ? null : ui.tab, pod: ui.podId };
     const next = `${location.pathname}${routeHash(route)}`;
     if (`${location.pathname}${location.hash}` !== next) {
       // With a sheet open, the newest step is the sheet's own. The new view takes that step over, so Back from it
@@ -552,7 +573,14 @@ function start(root: HTMLElement): void {
       ui = { ...freshUi(prefs), wake: ui.wake };
       if (next.slug !== null) openDraft(next.slug);
     }
-    ui.tab = isTab(next.view) ? next.view : next.view === 'pods' ? 'seats' : 'now';
+    // M3: `v=print` is a view over the tabs, so the tab under it stays as it was.
+    if (next.view === 'print') {
+      if ((ui.print ?? null) === null) printWanted = true;
+    } else {
+      ui.print = null;
+      printWanted = false;
+      ui.tab = isTab(next.view) ? next.view : next.view === 'pods' ? 'seats' : 'now';
+    }
     ui.podId = next.pod;
     paint();
     if (moved) window.scrollTo(0, 0);
@@ -879,6 +907,14 @@ function start(root: HTMLElement): void {
     const snap = snapshot();
     const key = snap?.host?.door.key ?? null;
     return snap === null || key === null ? null : joinLink(location.origin, snap.draft.slug, key);
+  }
+
+  /** M3: the big screen link, made from the door this console holds now. Null without a live door. */
+  function screenLinkNow(): string | null {
+    const snap = snapshot();
+    const door = snap?.host?.door ?? null;
+    if (snap === null || door === null || snap.draft.status !== 'live' || door.key === null || door.code === null) return null;
+    return screenLink(location.origin, snap.draft.slug, door.key, door.code);
   }
 
   async function copyText(text: string | null, missing: string = SAID.noDoor): Promise<void> {
@@ -2016,6 +2052,45 @@ function start(root: HTMLElement): void {
       case A.copyJoin:
         void copyText(doorLink());
         return;
+
+      // ----- M3: the room -----
+      case A.screenLink:
+        ui.sheet = { kind: 'screen-link' };
+        break;
+      case A.screenCopy:
+        // Built at the tap from the door on screen. Never kept in state, never drawn, never logged.
+        void copyText(screenLinkNow(), SAID.noScreenLink);
+        return;
+      case A.screenShare:
+        void shareText(screenLinkNow(), snap === null ? 'Cube draft big screen' : `Big screen: ${snap.draft.title}`, SAID.noScreenLink);
+        return;
+      case A.print: {
+        if (snap === null || snap.host === null || snap.host === undefined) return;
+        leaveSheet();
+        const door = printDoor(snap);
+        const first = defaultPick(snap, door);
+        ui.print = isPrintSheet(data.value) ? { sheet: data.value, round: null } : first;
+        pushView(true);
+        window.scrollTo(0, 0);
+        break;
+      }
+      case A.printPick: {
+        if (!isPrintSheet(data.value)) return;
+        const round = Number(data.round);
+        ui.print = { sheet: data.value, round: data.round !== undefined && Number.isInteger(round) && round >= 1 && round <= MAX_ROUNDS ? round : null };
+        pushView(true);
+        break;
+      }
+      case A.printNow:
+        if ((ui.print ?? null) === null) return;
+        leaveSheet();
+        paint();
+        window.print();
+        return;
+      case A.printBack:
+        ui.print = null;
+        pushView();
+        break;
       case A.shareJoin:
         void shareText(doorLink(), snap === null ? 'Join the Cube draft' : `Join ${snap.draft.title}`);
         return;

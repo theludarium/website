@@ -2,7 +2,7 @@
 // render modules, which write a name into `data-act`, and the controllers, which act on it. Data only, no markup.
 // A control carries its arguments in `data-id`, `data-cube`, `data-pod`, `data-round`, `data-player` or `data-value`.
 // Each key's value is the key in kebab case. The M1 acts come first in each table and the M2 acts ("hosts can fix
-// anything") follow under their own headings. Owned by the orchestrator after step 0: a new act name goes through it.
+// anything") follow under their own headings, then the M3 acts ("the room and the record, and install"). Owned by the orchestrator after step 0: a new act name goes through it.
 // Spec: docs/drafts/PAGES.md sections 14 and 15 (the three act tables).
 import type { ResultInput } from '../types.ts';
 
@@ -110,6 +110,16 @@ export const PLAYER_ACT = {
   leave: 'leave',
   /** Sends `leave`. */
   leaveYes: 'leave-yes',
+
+  // ---------- M3: install help and the record (sections 3.13 and 8.3) ----------
+  /** Sheet `install`. */
+  installOpen: 'install-open',
+  /** Shows the browser's own install prompt, kept from `beforeinstallprompt`. */
+  install: 'install',
+  /** "Not now": hides the hint for `INSTALL.hideDays` days, then closes the sheet. */
+  installLater: 'install-later',
+  /** Copies the plain link to this record (`#d=<slug>`, no key). */
+  copyRecord: 'copy-record',
 } as const;
 
 /** Taps on the host console. */
@@ -392,6 +402,22 @@ export const HOST_ACT = {
   // ---------- M2 log: the Now tab (section 4.2) ----------
   /** `data-id` (a `flagKey`): 'Looks right', hides the flag on this device. */
   flagOk: 'flag-ok',
+
+  // ---------- M3: printed sheets and the big screen link (sections 4.3, 4.7, 10.1 and 10.2) ----------
+  /** `data-value` (a `PrintSheet`, or none for the default): opens the print view (`v=print`). */
+  print: 'print',
+  /** `data-value` (a `PrintSheet`) and `data-round` for pairings: local, picks the sheet. */
+  printPick: 'print-pick',
+  /** Calls the browser's print. */
+  printNow: 'print-now',
+  /** Leaves the print view. */
+  printBack: 'print-back',
+  /** Sheet `screen-link`. */
+  screenLink: 'screen-link',
+  /** Copies the big screen link, built at the tap. */
+  screenCopy: 'screen-copy',
+  /** Shares the big screen link, built at the tap. */
+  screenShare: 'screen-share',
 } as const;
 
 /** Taps on the create page. */
@@ -424,6 +450,19 @@ export const NEW_ACT = {
   openConsole: 'open-console',
 } as const;
 
+/** Taps on the big screen (section 10.1). Each name starts with `screen-`, so none can be read as a player or host act. */
+export const SCREEN_ACT = {
+  /** The Start tap: unlocks the chime, asks for the wake lock and for full screen. */
+  start: 'screen-start',
+  /** Reads `ui.code`: find the draft behind the typed door code. */
+  go: 'screen-go',
+  /** Turns the chime on or off. */
+  sound: 'screen-sound',
+  /** Drops this screen's door and goes back to the start view. */
+  forget: 'screen-forget',
+} as const;
+
 export type PlayerAct = (typeof PLAYER_ACT)[keyof typeof PLAYER_ACT];
 export type HostAct = (typeof HOST_ACT)[keyof typeof HOST_ACT];
 export type NewAct = (typeof NEW_ACT)[keyof typeof NEW_ACT];
+export type ScreenAct = (typeof SCREEN_ACT)[keyof typeof SCREEN_ACT];

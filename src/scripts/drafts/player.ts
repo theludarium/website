@@ -11,12 +11,13 @@ import type { PlayerAct } from '@/lib/drafts/client/acts';
 import { agreeBody, ballotBody, joinBody, leaveBody, playerDropBody, reattachBody, releaseBody, renameBody, reportBody } from '@/lib/drafts/client/actions';
 import type { PlayerBody } from '@/lib/drafts/client/actions';
 import { DRAFTS_APP, PAGES } from '@/lib/drafts/client/app';
+import { hideUntil, installHelp, installNudge } from '@/lib/drafts/client/install';
 import { clockNow } from '@/lib/drafts/client/clock';
 import type { ClockNow } from '@/lib/drafts/client/clock';
 import type { Conn, Pending, PlayerField, PlayerModel, PlayerUi, Settled } from '@/lib/drafts/client/model';
 import { PLAYER_LABEL, renderPlayer, scoreLine } from '@/lib/drafts/client/render-player';
 import { meRefusal } from '@/lib/drafts/client/render-player-me';
-import { hostLink, readPasted, readRoute, routeHash } from '@/lib/drafts/client/route';
+import { draftLink, hostLink, readPasted, readRoute, routeHash } from '@/lib/drafts/client/route';
 import type { Route, Secrets } from '@/lib/drafts/client/route';
 import { findDoor, loadLibrary, openSession, peekVersion } from '@/lib/drafts/client/runner';
 import type { Session } from '@/lib/drafts/client/runner';
@@ -31,7 +32,9 @@ import { DRAFT_LIMITS, DRAFT_MESSAGES } from '@/lib/drafts/shared';
 import type { PodView, Snapshot } from '@/lib/drafts/shared';
 import type { CubeId, MatchResult, PlayerId } from '@/lib/drafts/types';
 import { cleanHandle, handleKey } from '@/lib/drafts/validate';
-import { alarm, hold, hush, isSheetStep, onAct, onField, painter, say, sheet, ticker, wake } from '@/scripts/drafts/dom';
+import { alarm, copy, hold, hush, isSheetStep, onAct, onField, painter, say, sheet, ticker, wake } from '@/scripts/drafts/dom';
+import { watchInstall } from '@/scripts/drafts/install';
+import type { InstallWatch } from '@/scripts/drafts/install';
 import { bindPage, browserDeps } from '@/scripts/drafts/net';
 
 // The fragment is read here, once, before any other code of this page runs and before any await (rule R7).
@@ -55,6 +58,9 @@ const SAID = {
   badLink: 'That is not a draft link from this site.',
   screenLink: 'That link is for a room screen. It does not open on this page.',
   noWake: 'This phone will not keep the screen on.',
+  copied: 'Copied.',
+  notCopied: 'Could not copy the link. Copy it from the address bar.',
+  noInstall: 'This browser did not show its install box. Use the browser menu to add the app.',
   noDemo: 'The demo did not load. Try again.',
   joining: 'Lots of people are joining.',
   askHost: 'Ask a host to settle this one.',
@@ -143,6 +149,8 @@ function start(root: HTMLElement): void {
   let mine: MineEntry[] = [];
   let savedName: string | null = store.savedName();
   let hostHere = false;
+  /** M3: the install watcher, only while the owner's switch is on. */
+  const installing: InstallWatch | null = DRAFTS_APP.installable ? watchInstall(() => paintSoon()) : null;
   let library: ReadonlyMap<string, PublicCube> | null = null;
   let libraryAsked = false;
   let demoOff: (() => void) | null = null;
@@ -210,6 +218,8 @@ function start(root: HTMLElement): void {
     if (ui.ballot !== null && snap !== null && phase.kind !== 'trouble' && (phase.kind !== 'rank' || phase.flightId !== ui.ballot.flightId)) ui.ballot = null;
     const lineConn: Conn = state === null ? 'ok' : state.conn;
     const conn: Conn = lineConn === 'reconnecting' && navigator.onLine === false ? 'offline' : lineConn;
+    // M3: install help. Null, and so nothing drawn, while `DRAFTS_APP.installable` is off.
+    const help = installing === null ? null : installHelp({ installable: DRAFTS_APP.installable, env: installing.env() });
     return {
       phase,
       snapshot: snap,
@@ -222,6 +232,8 @@ function start(root: HTMLElement): void {
       mine,
       hostHere,
       standalone: top.hasAttribute('data-dr-standalone'),
+      install: help,
+      installNudge: installNudge({ help, hiddenUntil: prefs.installHiddenUntil, nowMs: deviceNow, drafts: mine.length }),
       library,
       saveData,
       origin,
@@ -1109,9 +1121,47 @@ function start(root: HTMLElement): void {
       case A.closeSheet:
         ui.sheet = null;
         break;
+
+      // ----- M3: install help and the record -----
+      case A.installOpen:
+        ui.sheet = { kind: 'install' };
+        break;
+      case A.install:
+        void install();
+        return;
+      case A.installLater:
+        prefs = { ...prefs, installHiddenUntil: hideUntil(Date.now()) };
+        store.setPrefs(prefs);
+        if (ui.sheet !== null && ui.sheet.kind === 'install') ui.sheet = null;
+        break;
+      case A.copyRecord:
+        void copyRecord();
+        return;
       default:
         return;
     }
+    paint();
+  }
+
+  /** M3: the browser's own install box, asked for inside the tap. The kept event is spent either way, so the sheet closes. */
+  async function install(): Promise<void> {
+    const answer = installing === null ? 'unavailable' : await installing.prompt();
+    if (ui.sheet !== null && ui.sheet.kind === 'install') ui.sheet = null;
+    if (answer === 'unavailable') {
+      ui.note = SAID.noInstall;
+      alarm(SAID.noInstall);
+    }
+    paint();
+  }
+
+  /** M3: the plain link to this record. No key and no code is in it. */
+  async function copyRecord(): Promise<void> {
+    const slug = route?.slug ?? null;
+    if (slug === null) return;
+    const done = await copy(draftLink(origin, slug));
+    ui.note = done ? SAID.copied : SAID.notCopied;
+    if (done) say(SAID.copied);
+    else alarm(SAID.notCopied);
     paint();
   }
 

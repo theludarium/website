@@ -21,7 +21,7 @@ const NOT_IN_SITEMAP = ['/search/', '/cube-design-studio/welcome/', '/cube-desig
   '/academy/guild/toolkit/feedback-card/', '/academy/guild/toolkit/self-assessment/',
   '/cube-commonwealth/where-we-play/thanks/', '/cube-commonwealth/where-we-play/edit/', '/cube-commonwealth/where-we-play/admin/',
   // The other admin pages (events calendar, Cube queue) and the owner's change or remove form for a Cube.
-  '/cube-commonwealth/where-we-play/admin/calendar/', '/cube-commonwealth/where-we-play/admin/cubes/', '/cube-commonwealth/cubes/request/',
+  '/cube-commonwealth/where-we-play/admin/calendar/', '/cube-commonwealth/where-we-play/admin/cubes/', '/cube-commonwealth/where-we-play/admin/drafts/', '/cube-commonwealth/cubes/request/',
   // Cube as a Service: the booking thanks page, the printable calculator sheet, and the two signups' thanks and confirmed pages.
   '/cube-as-a-service/thanks/', '/cube-as-a-service/calculator/sheet/', '/cube-as-a-service/calculator/thanks/', '/cube-as-a-service/calculator/confirmed/',
   '/cube-as-a-service/kit-waitlist/thanks/', '/cube-as-a-service/kit-waitlist/confirmed/',

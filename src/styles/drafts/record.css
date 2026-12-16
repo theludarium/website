@@ -1,0 +1,185 @@
+/* Cube drafts, M3: the record of a closed or frozen draft. Classes start with .dr-r-. Imported by the player page
+   and the gallery. Role tokens only, so light and dark both come from src/styles/tokens.css. No images and no
+   motion. Markup: src/lib/drafts/client/render-record.ts. Spec: docs/drafts/PAGES.md sections 3.13 and 4.9.
+
+    .dr-r-head              the head card: eyebrow, title, date, counts, winners, the viewer's line, the fix line
+    .dr-r-head__copy        "Copy the link to this record"
+    .dr-r-history           every round of one pod, oldest first
+    .dr-r-round             one round: its name, its matches, its notes
+    .dr-r-match (--mine)    one match as one line; the viewer's own carries a "You" chip and a thicker edge
+*/
+
+/* ---------- the head card ---------- */
+
+.dr-r-head {
+  display: grid;
+  gap: var(--space-2);
+}
+
+.dr-r-head > * {
+  margin: 0;
+}
+
+.dr-r-head__title {
+  font-family: var(--font-display);
+  font-size: var(--text-2xl);
+  line-height: var(--leading-tight);
+  color: var(--color-text);
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+}
+
+.dr-r-head__date,
+.dr-r-head__sums {
+  font-size: var(--text-base);
+  color: var(--color-text-muted);
+}
+
+.dr-r-head__winners {
+  display: grid;
+  gap: var(--space-1);
+  margin: var(--space-2) 0 0;
+  padding: var(--space-3) 0 0;
+  border-top: 1px solid var(--color-border);
+  list-style: none;
+  font-weight: 650;
+  color: var(--color-text);
+  overflow-wrap: anywhere;
+}
+
+.dr-r-head__mine {
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  line-height: var(--leading-snug);
+  color: var(--color-text);
+}
+
+.dr-r-head__mine strong {
+  font-weight: inherit;
+}
+
+.dr-r-head__fix {
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+}
+
+.dr-r-head__actions {
+  margin-top: var(--space-2);
+}
+
+.dr-r-head__copy {
+  min-height: 44px;
+  min-width: 44px;
+}
+
+/* ---------- every round ---------- */
+
+.dr-r-history {
+  display: grid;
+  gap: var(--space-3);
+}
+
+.dr-r-history > * {
+  margin: 0;
+}
+
+.dr-r-history__name {
+  font-size: var(--text-xs);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+
+.dr-r-rounds {
+  display: grid;
+  gap: var(--space-5);
+  padding: 0;
+  list-style: none;
+}
+
+.dr-r-round {
+  display: grid;
+  gap: var(--space-2);
+}
+
+.dr-r-round > * {
+  margin: 0;
+}
+
+.dr-r-round__name {
+  font-size: var(--text-lg);
+  line-height: var(--leading-tight);
+  color: var(--color-text);
+}
+
+.dr-r-round__note {
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+  overflow-wrap: anywhere;
+}
+
+.dr-r-matches {
+  display: grid;
+  gap: var(--space-2);
+  padding: 0;
+  list-style: none;
+}
+
+.dr-r-match {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 2px var(--space-3);
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  overflow-wrap: anywhere;
+}
+
+.dr-r-match--mine {
+  border-color: var(--color-primary);
+  border-width: 2px;
+}
+
+.dr-r-match__num {
+  font-size: var(--text-xs);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+
+.dr-r-match__who {
+  font-weight: 650;
+  color: var(--color-text);
+}
+
+.dr-r-match__res {
+  color: var(--color-text);
+}
+
+.dr-r-match .dr-chip {
+  justify-self: start;
+}
+
+/* On a wide screen a match reads across: number, players, result. */
+@media (min-width: 720px) {
+  .dr-r-match {
+    grid-template-columns: 6rem minmax(0, 1fr) minmax(0, 1fr) auto;
+    align-items: baseline;
+  }
+}
+
+/* On paper the record is black on white with thin rules. */
+@media print {
+  .dr-r-head__actions {
+    display: none;
+  }
+
+  .dr-r-match {
+    border-color: currentColor;
+    background: none;
+    break-inside: avoid;
+  }
+}

@@ -5,7 +5,7 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { DEFAULT_PREFS, KEEP, KEYS, openStore } from '../../../src/lib/drafts/client/store.ts';
-import type { MineEntry, Setup, StorageLike, Store, StoredWrite } from '../../../src/lib/drafts/client/store.ts';
+import type { MineEntry, ScreenDoor, Setup, StorageLike, Store, StoredWrite } from '../../../src/lib/drafts/client/store.ts';
 import { isActionId, isDoorKey, isSlug, isToken } from '../../../src/lib/drafts/codes.ts';
 
 // Invented values with the right shapes. None opens anything.
@@ -600,4 +600,90 @@ test('hidden flags live in memory when storage is blocked', () => {
   const store = openStore(null, null, () => T0);
   store.hideFlag(SLUG, '41');
   assert.deepEqual(store.flagsHidden(SLUG), ['41']);
+});
+
+test('the big screen door round trips in the tab tier only, under the key the spec names', () => {
+  const { local, session, store } = world();
+  assert.equal(store.screenDoor(SLUG), null);
+  store.setScreenDoor(SLUG, { key: KEY, code: 'B7KQ2' });
+  assert.deepEqual(store.screenDoor(SLUG), { key: KEY, code: 'B7KQ2' });
+  assert.equal(KEYS.screen(SLUG), `ludarium.drafts.screen.${SLUG}`);
+  assert.equal(session.getItem(KEYS.screen(SLUG)), JSON.stringify({ key: KEY, code: 'B7KQ2' }));
+  assert.equal(local.dump(), '', 'nothing of the door reaches lasting storage');
+  // A typed code has no key.
+  store.setScreenDoor(OTHER, { key: null, code: 'b7kq2' });
+  assert.deepEqual(store.screenDoor(OTHER), { key: null, code: 'B7KQ2' }, 'the code is cleaned on the way in');
+  assert.ok(!local.dump().includes('B7KQ2') && !local.dump().includes(KEY));
+  // It is its own key: the player door of the same draft is untouched, and so is the other way round.
+  assert.equal(store.door(SLUG), null);
+  store.setDoor(SLUG, { code: 'M4T8W' });
+  assert.deepEqual(store.screenDoor(SLUG), { key: KEY, code: 'B7KQ2' });
+  store.clearDoor(SLUG);
+  assert.deepEqual(store.screenDoor(SLUG), { key: KEY, code: 'B7KQ2' });
+  store.clearScreenDoor(SLUG);
+  assert.equal(store.screenDoor(SLUG), null);
+  assert.equal(session.getItem(KEYS.screen(SLUG)), null);
+  assert.deepEqual(store.screenDoor(OTHER), { key: null, code: 'B7KQ2' }, 'another draft keeps its own');
+});
+
+test('a big screen door of the wrong shape is never kept and never read', () => {
+  const { session, store } = world();
+  const bad: unknown[] = [
+    null,
+    'B7KQ2',
+    [],
+    {},
+    { key: KEY },
+    { key: KEY, code: '' },
+    { key: KEY, code: 'no' },
+    { key: 'short', code: 'B7KQ2' },
+    { key: 7, code: 'B7KQ2' },
+    { key: TOKEN, code: 'B7KQ2' },
+    { key: null, code: '<b>' },
+  ];
+  for (const door of bad) {
+    store.setScreenDoor(SLUG, door as ScreenDoor);
+    assert.equal(store.screenDoor(SLUG), null, JSON.stringify(door));
+    assert.equal(session.getItem(KEYS.screen(SLUG)), null, JSON.stringify(door));
+    session.setItem(KEYS.screen(SLUG), JSON.stringify(door));
+    assert.equal(store.screenDoor(SLUG), null, `read back: ${JSON.stringify(door)}`);
+    session.removeItem(KEYS.screen(SLUG));
+  }
+  session.setItem(KEYS.screen(SLUG), '{not json');
+  assert.equal(store.screenDoor(SLUG), null);
+  // Extra fields are dropped on the way in, so nothing rides along with the door.
+  store.setScreenDoor(SLUG, { key: KEY, code: 'B7KQ2', hostToken: TOKEN } as ScreenDoor);
+  assert.equal(session.getItem(KEYS.screen(SLUG)), JSON.stringify({ key: KEY, code: 'B7KQ2' }));
+  store.setScreenDoor('not a slug', { key: KEY, code: 'B7KQ2' });
+  assert.equal(store.screenDoor('not a slug'), null);
+  store.clearScreenDoor('not a slug');
+});
+
+test('forgetting a draft, or pruning its old record, drops the big screen door with it', () => {
+  const { session, store, clock } = world();
+  store.remember(entry(SLUG, T0));
+  store.setScreenDoor(SLUG, { key: KEY, code: 'B7KQ2' });
+  store.forget(SLUG);
+  assert.equal(store.screenDoor(SLUG), null);
+  assert.equal(session.getItem(KEYS.screen(SLUG)), null);
+  // A closed record that ages out takes its screen door along.
+  store.remember(entry(OTHER, T0, { status: 'closed' }));
+  store.setScreenDoor(OTHER, { key: null, code: 'B7KQ2' });
+  clock.now = T0 + (KEEP.recordDays + 1) * DAY;
+  assert.deepEqual(store.mine(), []);
+  assert.equal(store.screenDoor(OTHER), null);
+  // Forgetting only the host link leaves the screen door: it is not a host power.
+  clock.now = T0;
+  store.setHostToken(SLUG, TOKEN);
+  store.setScreenDoor(SLUG, { key: KEY, code: 'B7KQ2' });
+  store.forgetHost(SLUG);
+  assert.deepEqual(store.screenDoor(SLUG), { key: KEY, code: 'B7KQ2' });
+});
+
+test('the big screen door lives in memory when storage is blocked', () => {
+  const store = openStore(BLOCKED, BLOCKED, () => T0);
+  store.setScreenDoor(SLUG, { key: KEY, code: 'B7KQ2' });
+  assert.deepEqual(store.screenDoor(SLUG), { key: KEY, code: 'B7KQ2' });
+  store.clearScreenDoor(SLUG);
+  assert.equal(store.screenDoor(SLUG), null);
 });

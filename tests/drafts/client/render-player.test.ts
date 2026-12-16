@@ -25,7 +25,7 @@ const L = PLAYER_LABEL;
 const DASH = new RegExp(`[${String.fromCodePoint(0x2013)}${String.fromCodePoint(0x2014)}]`);
 const TABS = ['now', 'pod', 'standings', 'cubes'] as const;
 const OUTER = ['top', 'banner', 'main', 'status', 'tabs', 'sheet'];
-const NESTED = ['home.code', 'home.paste', 'home.mine', 'join.head', 'join.form', 'now.clock', 'me.rename'];
+const NESTED = ['home.code', 'home.paste', 'home.mine', 'home.install', 'join.head', 'join.form', 'now.clock', 'me.rename'];
 const ACTS = new Set<string>(Object.values(PLAYER_ACT));
 const TAGS = new Set([
   'svg', 'defs', 'radialGradient', 'stop', 'circle', 'line', 'text', 'g', 'polygon', 'path', 'rect',
@@ -134,7 +134,7 @@ function check(parts: Parts, where: string, hostile = false): void {
   const holders = new Set([...all(parts).matchAll(/data-part="([^"]+)"/g)].map((m) => m[1]));
   for (const name of NESTED) {
     if (parts[name] !== null) assert.ok(holders.has(name), `${where}: nested part ${name} has no holder`);
-    else if (holders.has(name)) assert.equal(name, 'home.mine', `${where}: holder ${name} is left empty`);
+    else if (holders.has(name)) assert.ok(name === 'home.mine' || name === 'home.install', `${where}: holder ${name} is left empty`);
   }
   for (const name of holders) assert.ok(NESTED.includes(name), `${where}: holder ${name} is not a part the render returns`);
   assert.ok(!/data-part=/.test(NESTED.map((name) => parts[name]?.html ?? '').join('')), `${where}: a nested part holds another`);

@@ -3,6 +3,9 @@
 // bundle can hold it. The policy strings are also written in `public/_headers`; a test and the build check compare
 // the two. Spec: docs/drafts/PAGES.md sections 6, 7.2, 8.1 and 15.
 
+/** The three icons drawn in icon.ts. `DRAFTS_APP.icon` picks one. */
+export type IconName = 'cube-tile' | 'lit-chair' | 'mark';
+
 /** What the installed app is called and where it lives. The two switches stay off until the owner says so. */
 export const DRAFTS_APP = {
   /** Owner question 1. */
@@ -10,16 +13,35 @@ export const DRAFTS_APP = {
   /** Owner question 1. */
   shortName: 'Cube Drafts',
   /** Owner question 2: 'cube-tile', 'lit-chair' or 'mark'. */
-  icon: 'cube-tile',
+  icon: 'cube-tile' as IconName,
+  /** The manifest's one line about the app. */
+  description: 'Join a Cube Commonwealth draft, rank the Cubes, find your seat and send results.',
+  /** The splash ground (Parchment) and the bar color (Walnut) of the installed app. */
+  background: '#F6EFE3',
+  theme: '#2B1E16',
   /** Owner question 3. */
   scope: '/cube-commonwealth/drafts/',
   id: '/cube-commonwealth/drafts/',
   startUrl: '/cube-commonwealth/drafts/',
+  /**
+   * Owner question 4: a short path that forwards to the home page, such as '/drafts', for the printed door sign.
+   * Null until the redirect exists; the sign then prints the full path.
+   */
+  shortPath: null as string | null,
   /** The manifest link and the install hint. */
   installable: false,
   /** Indexing of the home view, the sitemap and the hub card. */
   listed: false,
 } as const;
+
+/** The install hint (section 8.3): how long "Not now" hides it, and how many drafts on a device before home shows it. */
+export const INSTALL = { hideDays: 30, homeAtDrafts: 2 } as const;
+
+/**
+ * The big screen (section 10.1): how often it checks its door, how long a page of pods stays up, how many pods a
+ * page holds, and whether the chime at time is offered at all (owner question 13).
+ */
+export const SCREEN = { doorCheckMs: 60_000, pageMs: 12_000, podsPerPage: 4, chime: true } as const;
 
 /** The static pages. Every path keeps its trailing slash. */
 export const PAGES = {

@@ -5,7 +5,7 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { PAGES } from '../../../src/lib/drafts/client/app.ts';
-import { hostLink, joinLink, PAGE_KEYS, readPasted, readRoute, routeHash, screenLink } from '../../../src/lib/drafts/client/route.ts';
+import { draftLink, hostLink, joinLink, PAGE_KEYS, readPasted, readRoute, routeHash, screenLink, shortAddress } from '../../../src/lib/drafts/client/route.ts';
 import { isDoorKey, isSlug, isToken } from '../../../src/lib/drafts/codes.ts';
 import { FRAGMENT_KEYS } from '../../../src/lib/drafts/shared.ts';
 
@@ -223,4 +223,22 @@ test('anything that is not a drafts link with a slug is refused', () => {
   for (const text of refused) assert.equal(readPasted(text, SITE), null, text.slice(0, 60));
   assert.equal(readPasted(joinLink(SITE, SLUG, KEY), 'not an origin'), null);
   for (const value of [null, undefined, 7]) assert.equal(readPasted(value as unknown as string, SITE), null);
+});
+
+test('the plain draft link names the draft and holds no secret', () => {
+  const link = draftLink(SITE, SLUG);
+  assert.equal(link, `https://theludarium.com/cube-commonwealth/drafts/#d=${SLUG}`);
+  assert.equal(draftLink(`${SITE}/`, SLUG), link, 'one slash before the path');
+  assert.deepEqual(readRoute(new URL(link).hash), { route: { slug: SLUG, view: null, pod: null }, secrets: {} });
+  assert.deepEqual(readPasted(link, SITE), { page: 'player', hash: `#d=${SLUG}` });
+  assert.ok(!link.includes('?') && !link.includes(KEY) && !link.includes(TOKEN));
+  assert.equal(draftLink(SITE, 'nope'), `${SITE}${PAGES.home}`, 'a slug that fails its check is left out');
+});
+
+test('the short address for a printed sign is the host and a path, with no scheme and no fragment', () => {
+  assert.equal(shortAddress(SITE), `theludarium.com${PAGES.home}`);
+  assert.equal(shortAddress(`${SITE}/`), `theludarium.com${PAGES.home}`);
+  assert.equal(shortAddress('http://localhost:8789'), `localhost:8789${PAGES.home}`);
+  assert.equal(shortAddress('theludarium.com'), `theludarium.com${PAGES.home}`, 'an origin with no scheme is used as written');
+  for (const text of [shortAddress(SITE), shortAddress('http://localhost:8789')]) assert.ok(!/[#?]|:\/\//.test(text), text);
 });

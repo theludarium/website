@@ -9,7 +9,9 @@ import type { HostAct } from './acts.ts';
 import type { Changed } from './diff.ts';
 import type { Preview } from './host-engine.ts';
 import type { PlanExtras, PlanReview, SeatTools, TableTools } from './host-plan.ts';
-import type { HostLinkEntry, MineEntry } from './store.ts';
+import type { InstallHelp } from './install.ts';
+import type { PrintPick } from './render-print.ts';
+import type { HostLinkEntry, MineEntry, ScreenDoor } from './store.ts';
 
 /**
  * How one write ended. The second shape is a refusal from the server. The third never reached a final answer:
@@ -72,7 +74,9 @@ export type PlayerSheet =
   /** M2. "Change my name" (section 3.14): one field, `newName`, in the nested part `me.rename`. */
   | { kind: 'rename' }
   /** M2. "Leave the draft", before a seat (section 3.15). */
-  | { kind: 'leave' };
+  | { kind: 'leave' }
+  /** M3. "Add to Home Screen" help (section 8.3), opened from the Me sheet, the Done line or the home card. */
+  | { kind: 'install' };
 
 /** The player fields a refusal line can sit under: the door code box, the paste box, the name box and the new name box. */
 export type PlayerField = 'code' | 'pasted' | 'handle' | 'newName';
@@ -125,6 +129,11 @@ export type PlayerModel = {
   saveData?: boolean;
   /** The page origin, such as 'https://theludarium.com', supplied by the controller at init. Left out reads as unknown. */
   origin?: string;
+  // ---------- M3. Both are worked out by the controller with install.ts, and left out reads as nothing to show. ----------
+  /** How this browser can add the app to the Home Screen, or null when it cannot or the switch is off. The Me sheet row follows it. */
+  install?: InstallHelp | null;
+  /** Where the quiet hint shows by itself: the Done screen and the home card. Both obey "Not now". */
+  installNudge?: { done: boolean; home: boolean };
 };
 
 /** The sheet open on the host console. */
@@ -159,7 +168,9 @@ export type HostSheet =
   | { kind: 'new-link'; label: string }
   | { kind: 'revoke'; hostId: string }
   | { kind: 'settings' }
-  | { kind: 'save-link' };
+  | { kind: 'save-link' }
+  // M3, the big screen link (sections 4.3 and 4.7). The link itself is never in state: it is built at the tap.
+  | { kind: 'screen-link' };
 
 /** The text fields of the host's M2 sheets and lost screens, by their `data-field` name. The host key is never one of them. */
 export type HostFormField = 'renameHandle' | 'cohostLabel' | 'setTitle' | 'setMinutes' | 'rescueCode' | 'rescueLabel' | 'takeCode';
@@ -204,6 +215,8 @@ export type HostUi = {
   reseat?: PlayerId[] | null;
   /** True while the take-over form is open on a lost screen. */
   rescue?: boolean;
+  /** M3. The sheet picked in the print view (`v=print`), or null or left out when the console shows its tabs. */
+  print?: PrintPick | null;
 };
 
 /** Everything `renderHost` reads. */
@@ -242,6 +255,41 @@ export type HostModel = {
   moveCheck?: MoveCheck | null;
   /** The co-host link just made, set only while the `new-link` sheet is open, so its token is in no other paint. */
   newLink?: string | null;
+};
+
+/** M3. What the big screen controller keeps between paints. `code` is copied in on `input`. */
+export type ScreenUi = {
+  /** True after the Start tap, which unlocks sound, the wake lock and full screen. */
+  started: boolean;
+  /** The chime is on. */
+  sound: boolean;
+  /** The typed door code. */
+  code: string;
+  /** The refusal line under the code box, or null. */
+  fieldError: string | null;
+  /** A door lookup is out. */
+  busy: boolean;
+};
+
+/**
+ * M3. Everything `renderScreen` reads. The snapshot never holds a host part beyond `host.door` (sync.ts strips it for
+ * this page). `door` is the screen's own stored door; `doorState` turns to 'changed' when its check says the host
+ * made a new code.
+ */
+export type ScreenModel = {
+  slug: string | null;
+  /** The pod pinned by `p=`, or null to show them all. */
+  pinned: string | null;
+  snapshot: Snapshot | null;
+  trouble: Trouble | null;
+  ui: ScreenUi;
+  net: Net;
+  offsetMs: number;
+  nowMs: number;
+  origin: string;
+  door: ScreenDoor | null;
+  doorState: 'ok' | 'changed';
+  library: ReadonlyMap<string, PublicCube> | null;
 };
 
 /** One Cube picked on the create page: from the Library, or by a typed name. */
