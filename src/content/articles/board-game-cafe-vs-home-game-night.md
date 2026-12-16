@@ -8,13 +8,13 @@ draft: false
 ---
 Board game cafe vs home is a question most groups answer by habit rather than by thinking. Some groups always meet at someone's house. Some always go out. Both are missing something, because the two settings are good at different things, and the best game groups we know use each for what it does well.
 
-This is an unusual comparison for us to write, since we are building a game lounge in Indianapolis. So we will be clear about the home game night's advantages, which are real and which no venue can fully replace. Then we will be clear about what a good lounge or cafe adds, and when it is worth the trip.
+We will be clear about the home game night's advantages, which are real and which no venue can fully replace. Then we will be clear about what a good lounge or cafe adds, and when it is worth the trip.
 
 **The quick answer:** stay home for long or campaign games, small close groups, and tight budgets. Go out to try games you do not own, to seat more than six people, or when nobody wants to host. The groups that last do both.
 
 ## What counts as a board game cafe?
 
-The term covers a range. At one end is a coffee shop with a shelf of games and no cover charge. In the middle is the classic board game cafe: a library of several hundred games, a small table fee or minimum spend, food and drink, and staff who can teach. At the far end are membership lounges, including the one we are building, where a monthly fee replaces per-visit charges and the space is designed for regulars rather than walk-ins.
+The term covers a range. At one end is a coffee shop with a shelf of games and no cover charge. In the middle is the classic board game cafe: a library of several hundred games, a small table fee or minimum spend, food and drink, and staff who can teach. At the far end are membership lounges, where a monthly fee replaces per-visit charges and the space is designed for regulars rather than walk-ins.
 
 For this article, "cafe" means any of those: a place you go to play games that is not someone's home. The tradeoffs are similar across the range, with cost and crowd varying by model.
 
@@ -93,7 +93,7 @@ The best groups we know do both. A standing night out for variety and new faces,
 - Your group is shrinking and needs a way to meet new players.
 - You need a standing reason to leave the house.
 
-**Do both if** you want the group to last. Our bet, and the reason The Ludarium is a membership lounge rather than a per-visit cafe, is that the people who play most are the ones who want a second home for it: a place that expects them every week, costs the same whether they come once or five times, and has a library and a room full of people who want to play. That is not a replacement for the kitchen table. It is the other half.
+**Do both if** you want the group to last. Our bet is that the people who play most are the ones who want a second home for it: a place that expects them every week, costs the same whether they come once or five times, and has a library and a room full of people who want to play. That is not a replacement for the kitchen table. It is the other half.
 
 ## FAQ
 
@@ -115,5 +115,5 @@ Rotate hosts, keep a shared list of games people want to try, buy or borrow one 
 
 ## One night a week, wherever the table is
 
-The game is the reason. The people are the point. Whether the table is in your kitchen or in a lounge in Indianapolis, the thing that matters is that it is set and that people come. For new short pieces on building that habit, and updates on the lounge as it opens, subscribe to The Ludarium newsletter.
+The game is the reason. The people are the point. Whether the table is in your kitchen or in a cafe, the thing that matters is that it is set and that people come. For new short pieces on building that habit, subscribe to The Ludarium newsletter.
 

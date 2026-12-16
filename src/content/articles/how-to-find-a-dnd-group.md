@@ -26,7 +26,7 @@ Here are the seven places that reliably produce groups, in rough order of how we
 
 **1. Organized play at game stores.** Most game stores that carry D&D run weekly drop-in sessions, often under a publisher's organized-play program. You show up, you are seated at a table, and you play a short adventure with whoever else came. No invitation needed. This is the single most reliable entry point in most cities.
 
-**2. Game lounges and board game cafes.** These are increasingly running RPG nights alongside board game nights, and the audience skews toward adults who are new or returning. The host has a vested interest in making you feel welcome. This is what we built The Ludarium to be.
+**2. Game lounges and board game cafes.** These are increasingly running RPG nights alongside board game nights, and the audience skews toward adults who are new or returning. The host has a vested interest in making you feel welcome.
 
 **3. Public library programs.** Libraries have quietly become regular hosts of tabletop RPGs, with many running adult and teen D&D programs; Washington's state library, for one, recently [sent D&D kits and program grants to more than 50 public libraries](https://sos.wa.gov/node/12894). They are free, they are run by people trained to be welcoming, and nobody there is going to be snobbish about your experience level.
 

@@ -118,4 +118,4 @@ Yes, when placed early in a gap where tiles will naturally be laid. Opponents he
 
 ## More game-night ideas
 
-Carcassonne is the game we most often suggest to someone who says they want a step up from [Ticket to Ride](https://www.amazon.com/dp/0975277324?tag=cubecommonw0a-20), and this is the guide we would hand them. The Ludarium newsletter sends new pieces on games, the people who play them, and the lounge we are building in Indianapolis. [Subscribe](/newsletter) for the next strategy guide before it goes on the site.
+Carcassonne is the game we most often suggest to someone who says they want a step up from [Ticket to Ride](https://www.amazon.com/dp/0975277324?tag=cubecommonw0a-20), and this is the guide we would hand them. The Ludarium newsletter sends new pieces on games, the people who play them. [Subscribe](/newsletter) for the next strategy guide before it goes on the site.

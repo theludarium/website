@@ -106,6 +106,6 @@ Around four or five, starting with turn-taking, color matching, and handling sma
 
 ## A second classroom, with snacks
 
-The Ludarium is building a game lounge in Indianapolis, and part of what we are building is a place where families can run this curriculum on a bigger shelf than they have at home. The game is the reason. The people are the point.
+The game is the reason. The people are the point.
 
 If you want new pieces on what happens at a table full of people who are paying attention to each other, subscribe to the newsletter at theludarium.com. Never stop playing.

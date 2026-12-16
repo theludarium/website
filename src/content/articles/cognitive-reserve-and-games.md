@@ -94,4 +94,4 @@ The Lothian cohort found that people who increased their game playing in their 7
 
 ## Keep your mind at the table
 
-The Ludarium is building a game lounge in Indianapolis where a weekly game with the same people is easy to keep. If you want careful, sourced writing on play and the aging brain, subscribe to the Ludarium newsletter. New pieces on play and longevity go to subscribers first.
+If you want careful, sourced writing on play and the aging brain, subscribe to the Ludarium newsletter. New pieces on play and longevity go to subscribers first.

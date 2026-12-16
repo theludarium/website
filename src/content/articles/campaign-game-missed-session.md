@@ -112,4 +112,4 @@ Every two weeks is a sustainable rhythm for most adults. Weekly is better for mo
 
 ## Keep the people, finish the story
 
-The game is the reason. The people are the point. A campaign that finishes is rare, and it is rare because of calendars, not cardboard. The Ludarium newsletter sends new ideas for keeping a group playing. Subscribe, and when our Indianapolis lounge opens, campaign tables you can leave set up will make the next session that much easier to show up for.
+The game is the reason. The people are the point. A campaign that finishes is rare, and it is rare because of calendars, not cardboard. The Ludarium newsletter sends new ideas for keeping a group playing. Subscribe to get the next one.

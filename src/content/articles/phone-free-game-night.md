@@ -104,7 +104,7 @@ Let them keep it with the ringer on. The rule targets scrolling, not safety, and
 
 ---
 
-Every table at The Ludarium's Indianapolis lounge will have a phone basket. It is a small thing, but it is the first thing we decided. For more small things that build a table people cannot wait to come back to, subscribe to the newsletter at theludarium.com: new ideas, no scrolling required.
+For more small things that build a table people cannot wait to come back to, subscribe to the newsletter at theludarium.com: new ideas, no scrolling required.
 
 The game is the reason. The people are the point.
 

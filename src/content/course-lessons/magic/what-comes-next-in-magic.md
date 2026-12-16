@@ -62,6 +62,6 @@ Whichever path you pick, Magic is better with a regular group.
 
 - The [Wizards store and event locator](https://locator.wizards.com) lists stores and events near you.
 - Pick one night a week and keep going. The same Commander table for two months does more for you than six different stores once each.
-- If you are near Indianapolis, our guide to [where to play Magic in Indianapolis](/articles/where-to-play-magic-indianapolis/) lists stores by area. Join the [Indianapolis list](/lounges/indianapolis/) for first word on local learn-to-play nights as The Ludarium grows.
+- If you are near Indianapolis, our guide to [where to play Magic in Indianapolis](/articles/where-to-play-magic-indianapolis/) lists stores by area.
 
 If the competitive path is the one that pulled at you, the last two lessons of the course are for you: the road to the Pro Tour, then a practice plan to get on it. If your path is Commander or Cube, the links above are your next step, and the rest of this course will still be here when you want it.

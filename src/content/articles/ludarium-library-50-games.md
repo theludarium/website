@@ -4,7 +4,7 @@ description: "The Ludarium library: 50 games we would put in any board game loun
 pubDate: 2026-10-22
 category: What to Play
 tags: ["board game lounge library", "board game cafe game list", "essential board games", "best board games for a cafe", "must have board games", "board game collection list", "What to play"]
-draft: false
+draft: true
 ---
 A board game lounge library is not a collection. A collection is what you love. A library is what works for strangers who walked in an hour ago. The two overlap, but not as much as most new owners expect. This is the list of fifty games we would put on the shelves of The Ludarium in Indianapolis on day one, and the reasoning behind each slot.
 

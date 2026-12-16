@@ -125,4 +125,4 @@ Nobles come to you automatically at the end of your turn once your permanent bon
 
 ## New guides first, to subscribers
 
-Splendor is in the Indianapolis lounge's first-ten list for exactly the reasons above: it teaches in five minutes and rewards a hundred plays. The Ludarium newsletter sends new pieces on games, the people who play them, and the lounge as it comes together. [Subscribe](/newsletter) and get the next strategy guide before it goes on the site.
+Splendor earns its place on the shelf for exactly the reasons above: it teaches in five minutes and rewards a hundred plays. The Ludarium newsletter sends new pieces on games, and the people who play them. [Subscribe](/newsletter) and get the next strategy guide before it goes on the site.

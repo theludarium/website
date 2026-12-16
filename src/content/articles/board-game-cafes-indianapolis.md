@@ -1,12 +1,13 @@
 ---
 title: "Board Game Cafes in Indianapolis: The 2026 Guide"
-description: "Board game cafes in Indianapolis for 2026: how to pick one, what to expect on pricing and crowds, and where to play, plus the new game lounge coming soon."
+description: "Board game cafes in Indianapolis for 2026: how to pick one, what to expect on pricing and crowds, and where to play, plus free game store and library nights."
 pubDate: 2026-10-22
+updatedDate: 2026-12-15
 category: Togethering
 tags: ["board game cafe Indianapolis", "board game cafe Indy", "where to play board games in Indianapolis", "Indianapolis game night", "board game bar Indianapolis", "Indianapolis tabletop", "Game lounges and third places"]
 draft: false
 ---
-If you are looking for a board game cafe in Indianapolis, you have more options than you did five years ago and fewer than you will have in five more. This guide covers how to choose among the places that exist, what to expect when you walk in, which neighborhoods tend to have the best options, and what The Ludarium is building for the city next.
+If you are looking for a board game cafe in Indianapolis, you have more options than you did five years ago and fewer than you will have in five more. This guide covers how to choose among the places that exist, what to expect when you walk in, and which neighborhoods tend to have the best options.
 
 **The quick answer:** Start with Elf 'N Moon in Fountain Square, which has free first-come tables and a free game library, or Hitherto Coffee & Gaming Parlour in Greenfield, which has coffee, food, and a large library. Game stores with play space and free library game nights round out the list.
 
@@ -69,9 +70,6 @@ Pricing follows the same models you see nationally, and most game stores in the 
 | Brewery with a game shelf | Free with purchase | Drinks |
 | Game store open play | Free or a small event fee | Nothing required, though buying something is good manners |
 | Library game night | Free | Nothing |
-| Membership lounge | A monthly fee for unlimited visits | Belonging |
-
-The last row is the model The Ludarium is building toward, and it changes the math for regulars. If you play twice a week, a [game lounge membership](/articles/game-lounge-membership/) costs less than covers and comes with a seat that is yours.
 
 *If this is useful, the newsletter sends more like it.*
 
@@ -104,12 +102,6 @@ Game stores, mostly. Friendly local game stores run the city's recurring Dungeon
 If you want Magic without buying packs, look for a Cube draft. [Cube Commonwealth](/articles/cube-draft-indianapolis/), The Ludarium's own Cube group, is relaunching, and subscribers hear first when the first night is set; here is [what a Magic Cube is](/articles/what-is-a-magic-cube/) if the format is new to you.
 
 
-## What is The Ludarium building in Indianapolis?
-
-A game lounge you belong to rather than one you visit. The idea is closest to coworking: a membership, a reserved seat at a good table, a curated library, and regulars who know your name. Daytime quiet for two-player games and campaign sessions. Evening tables for open game nights. A room for the corporate events service, where teams come to play [Pandemic](https://www.amazon.com/dp/B00A2HD40E?tag=cubecommonw0a-20) and learn more about each other in 45 minutes than in a quarter of meetings.
-
-It is coming in stages. First the content and community you are reading now, then the doors. We do not have a date yet; when we do, the newsletter is where it lands first.
-
 ## What makes a city good for board game cafes?
 
 Indianapolis has most of the ingredients. A large metro with a dense core and growing suburbs. A deep bench of families with young children in the north. Universities nearby. Commercial rents that still allow a small venue to make the math work, which is the trait that squeezes the format in the most expensive cities.
@@ -138,4 +130,4 @@ Yes. Library game nights are free, and some breweries keep games you can use wit
 
 Indianapolis is a good city for a game night, and it is getting better. The game is the reason. The people are the point.
 
-For new Indianapolis pieces and first word on The Ludarium's opening, subscribe to the newsletter. Short emails, nothing more.
+For new Indianapolis pieces, subscribe to the newsletter. Short emails, nothing more.

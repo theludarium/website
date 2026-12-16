@@ -133,4 +133,4 @@ No. Hive, Azul, and Cascadia are all easy to learn and played seriously by peopl
 
 ## One sentence a week is all it takes
 
-The Ludarium newsletter sends new short pieces on what to play and how to teach it well, with the one-sentence version for every game we recommend. Indianapolis readers will hear first when the lounge opens its doors. The game is the reason. The people are the point. Subscribe and start the next night in one sentence.
+The Ludarium newsletter sends new short pieces on what to play and how to teach it well, with the one-sentence version for every game we recommend. The game is the reason. The people are the point. Subscribe and start the next night in one sentence.

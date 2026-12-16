@@ -101,4 +101,4 @@ Two to three hours with a hard stop. Short enough to say yes to every week, long
 
 Pick the night this week. Text four people one sentence: "Thursdays at 7 are game night at my place, starting this week, come whenever you can." Then hold the night whether two show or six.
 
-If you want help keeping it going, The Ludarium newsletter sends new game-night ideas, and it is where we will announce the Indianapolis lounge first. Subscribe at theludarium.com. Until then, never stop playing.
+If you want help keeping it going, The Ludarium newsletter sends new game-night ideas. Subscribe at theludarium.com. Never stop playing.

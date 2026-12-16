@@ -162,4 +162,4 @@ Above six or seven players, two tables almost always beats one. Downtime drops, 
 
 ## The right game for the room, every week
 
-The Ludarium newsletter sends new practical pieces on picking, hosting, and playing well, including game picks sorted by headcount. Subscribe and you will also be first to know as our plans for an Indianapolis lounge, with tables sized for every group, take shape.
+The Ludarium newsletter sends new practical pieces on picking, hosting, and playing well, including game picks sorted by headcount. Subscribe to get the next one.

@@ -64,7 +64,7 @@ If you are closing the gap to the winner and finishing on time, the plan is work
 
 ## Finding the players
 
-Five-player practice needs five players. A local game store, a library meetup, or your own group can get you there. Our guides on [finding a public game night](/articles/board-game-night-near-me/) and [starting a play group](/articles/how-to-start-a-play-group/) help. If you are near Indianapolis, join the [Indianapolis list](/lounges/indianapolis/) for first word on local learn-to-play nights as The Ludarium grows.
+Five-player practice needs five players. A local game store, a library meetup, or your own group can get you there. Our guides on [finding a public game night](/articles/board-game-night-near-me/) and [starting a play group](/articles/how-to-start-a-play-group/) help. If you are near Indianapolis, our [guide to public game nights in Indianapolis](/articles/indianapolis-game-nights/) lists where to play now.
 
 <!-- AT OUR TABLE: one line on how Levi would gather five players for a regular Power Grid practice night. -->
 

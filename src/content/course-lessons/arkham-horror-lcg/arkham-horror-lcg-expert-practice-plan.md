@@ -54,7 +54,7 @@ Arkham is easy to play solo or with a steady group, and hard to drop into as a s
 - **BoardGameGeek** and other forums, to find players near you.
 - **Standalone scenarios** as a way to meet new players without a campaign commitment.
 
-The Ludarium is building toward a game lounge in Indianapolis. Join the [Indianapolis list](/lounges/indianapolis/) for first word on local learn-to-play nights as The Ludarium grows.
+If you are near Indianapolis, our [guide to public game nights in Indianapolis](/articles/indianapolis-game-nights/) lists where to play now.
 
 ## A six-week plan to an Expert win
 

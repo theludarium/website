@@ -54,4 +54,4 @@ If you prefer real-time play, Board Game Arena's ranked games work the same way.
 
 ## Keep it social
 
-Terra Mystica is a long game, and practice can make it feel like work. Mix in games with friends at home, where you teach rather than compete, using the [how to teach lesson](/academy/terra-mystica/how-to-teach-terra-mystica/). Teaching makes you explain your own reasoning, which is its own kind of practice. And if you are near Indianapolis, [join the Indianapolis list](/lounges/indianapolis/) for first word on local learn-to-play nights as The Ludarium grows.
+Terra Mystica is a long game, and practice can make it feel like work. Mix in games with friends at home, where you teach rather than compete, using the [how to teach lesson](/academy/terra-mystica/how-to-teach-terra-mystica/). Teaching makes you explain your own reasoning, which is its own kind of practice. And if you are near Indianapolis, our [guide to public game nights in Indianapolis](/articles/indianapolis-game-nights/) lists where to play now.

@@ -140,4 +140,4 @@ A filler is a short game played between or around longer ones. The term comes fr
 
 ## More game ideas, quick to read
 
-The Ludarium newsletter sends new short pieces on what to play and how to play it well. It takes less time to read than a round of Love Letter. Indianapolis readers also hear first about the lounge. The game is the reason. The people are the point. Subscribe and keep a filler in your bag.
+The Ludarium newsletter sends new short pieces on what to play and how to play it well. It takes less time to read than a round of Love Letter. The game is the reason. The people are the point. Subscribe and keep a filler in your bag.

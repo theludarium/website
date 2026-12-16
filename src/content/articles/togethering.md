@@ -103,7 +103,7 @@ Games give the gathering something to do, which makes it easier to sustain, more
 
 ## Togethering for a lifetime
 
-That is the Ludarium's mission line, and the Indianapolis lounge is where we intend to practice it. New articles on play, health, and togethering go to subscribers first. Subscribe to the Ludarium newsletter for new pieces, and never stop playing.
+That is the Ludarium's mission line. New articles on play, health, and togethering go to subscribers first. Subscribe to the Ludarium newsletter for new pieces, and never stop playing.
 
 ## Sources
 

@@ -119,4 +119,4 @@ When the Province pile is empty, or when any three supply piles are empty. Watch
 
 ## Get new game-night ideas
 
-Dominion will be on the shelf at the Indianapolis lounge with every expansion we can find, because it is the game that teaches people to think about a deck as a system. The Ludarium newsletter sends new pieces on games, play, and the lounge as it comes together. [Subscribe](/newsletter) and get the next strategy guide before anyone else.
+Dominion is the game that teaches people to think about a deck as a system. The Ludarium newsletter sends new pieces on games and play. [Subscribe](/newsletter) and get the next strategy guide before anyone else.

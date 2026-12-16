@@ -123,4 +123,4 @@ No. Once a color is on a wall row, that color can never go in that row's pattern
 
 ## Get new game-night ideas
 
-Azul is in the first ten games we would put on the shelf at the Indianapolis lounge, and this is the guide we would hand you with it. The Ludarium newsletter sends new pieces: a strategy guide, a game night idea, or a note on the lounge as it comes together. [Subscribe](/newsletter) and get the next one first.
+The Ludarium newsletter sends new pieces: a strategy guide or a game night idea. [Subscribe](/newsletter) and get the next one first.

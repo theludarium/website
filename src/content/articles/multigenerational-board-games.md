@@ -122,7 +122,7 @@ Choose games with short turns and give kids a job like dealing or placing pieces
 
 ---
 
-The Ludarium is opening a game lounge in Indianapolis built for tables like this, where three generations can sit down and find a game that fits. For new all-ages game ideas, subscribe to the newsletter at theludarium.com.
+For new all-ages game ideas, subscribe to the newsletter at theludarium.com.
 
 The game is the reason. The people are the point.
 

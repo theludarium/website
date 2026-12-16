@@ -113,6 +113,6 @@ Pick games the youngest can play and the oldest does not mind, like Kingdomino o
 
 ## Get new game-night ideas
 
-The Ludarium is building a place in Indianapolis where families can do this on a bigger table, with a bigger shelf, and other families at the next one over. Until then, your kitchen table works fine. The game is the reason. The people are the point.
+Your kitchen table works fine. The game is the reason. The people are the point.
 
 Subscribe to the newsletter at theludarium.com for new short family game-night ideas, timed to land before Saturday. Never stop playing.

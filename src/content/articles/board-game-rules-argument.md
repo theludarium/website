@@ -111,4 +111,4 @@ Apply a fixed process evenly: short rulebook check, then a named final authority
 
 ## Fewer arguments, better nights
 
-The Ludarium newsletter sends new practical pieces on hosting and playing well, including the small procedures that keep a table friendly. Subscribe and you will also be first to hear when our Indianapolis lounge opens, where the host always has the rulebook handy.
+The Ludarium newsletter sends new practical pieces on hosting and playing well, including the small procedures that keep a table friendly. Subscribe.

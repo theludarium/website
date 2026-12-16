@@ -92,7 +92,7 @@ That feeling is common and it fades fast. Most people find that a few plays in, 
 
 ## Make it a habit
 
-The Ludarium is building a place in Indianapolis where adults play on purpose, every week, with people they like. New articles on play and health go to subscribers first. Subscribe to the Ludarium newsletter for new ideas on how to keep playing for a lifetime.
+New articles on play and health go to subscribers first. Subscribe to the Ludarium newsletter for new ideas on how to keep playing for a lifetime.
 
 ## Sources
 

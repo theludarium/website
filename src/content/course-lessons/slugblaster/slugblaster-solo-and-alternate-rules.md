@@ -69,6 +69,6 @@ The core book is [Slugblaster: Kickflip Over a Quantum Centipede](https://www.am
 
 ## Finding players
 
-Roleplaying groups gather at game stores, libraries, and conventions, and online through Discord servers and sites that list games. Our guides to [easy tabletop RPGs for beginners](/articles/easy-tabletop-rpgs-for-beginners/) and [drop-in RPG nights](/articles/drop-in-rpg-night/) cover how to recruit a table. If you are near Indianapolis, join the [Indianapolis list](/lounges/indianapolis/) for first word on local learn-to-play nights as The Ludarium grows.
+Roleplaying groups gather at game stores, libraries, and conventions, and online through Discord servers and sites that list games. Our guides to [easy tabletop RPGs for beginners](/articles/easy-tabletop-rpgs-for-beginners/) and [drop-in RPG nights](/articles/drop-in-rpg-night/) cover how to recruit a table. If you are near Indianapolis, our [guide to public game nights in Indianapolis](/articles/indianapolis-game-nights/) lists where to play now.
 
 Then go cheese it. The portal is closing.

@@ -14,7 +14,7 @@ const articleCount = (await getArticles()).filter((a) => !a.data.draft).length;
 const courseCount = (await getGameCourses()).filter((c) => !c.data.draft).length;
 const roundDown = (n: number, step: number) => (n >= step ? `${Math.floor(n / step) * step}+` : String(n));
 
-const boilerplate = `The Ludarium is a tabletop gaming brand from Indianapolis, built on one idea: the game is the reason, the people are the point. It publishes free guides to board games, card games, and role-playing games, free Academy courses that teach specific games, and free tools for game night. Its next step is The Ludarium Game Lounge, a membership space in Indianapolis where every kind of tabletop group can meet and play.`;
+const boilerplate = `The Ludarium is a tabletop gaming brand from Indianapolis, built on one idea: the game is the reason, the people are the point. It publishes free guides to board games, card games, and role-playing games, free Academy courses that teach specific games, and free tools for game night. It also runs the Cube Commonwealth, a Magic: The Gathering Cube community in Indianapolis.`;
 
 const facts = [
   { label: 'Based in', value: FOUNDER.city },
@@ -22,7 +22,6 @@ const facts = [
   { label: 'Articles', value: `${roundDown(articleCount, 50)} free guides and essays` },
   { label: 'Academy', value: `${courseCount} free game courses, each with a printable teach sheet` },
   { label: 'Tools', value: 'The Card Catalogue, the RPG Demo Library, and Game Night Madness' },
-  { label: 'Coming next', value: 'The Ludarium Game Lounge, Indianapolis (waitlist open)' },
 ];
 
 const topics = [
@@ -32,7 +31,7 @@ const topics = [
   'Leadership and team training through tabletop games',
   'Board game gift ideas for every kind of player',
   'Magic: The Gathering, Cube drafting, and trading card games',
-  'Game lounges and third places: where communities meet to play',
+  'Third places: where communities meet to play',
 ];
 
 const logos = [

@@ -51,7 +51,7 @@ Playing a few different reconstructions is the best way to feel how much each gu
 
 ## Where to play in person
 
-The easiest way is to teach it: the free kit on [the course page](/academy/ludus-latrunculorum/#course-offer) prints a full set in minutes. It is also worth asking a local museum, history club, or board game cafe whether they ever run an ancient-games day. For Indianapolis, join the list at [/lounges/indianapolis/](/lounges/indianapolis/) for first word on local learn-to-play nights as The Ludarium grows.
+The easiest way is to teach it: the free kit on [the course page](/academy/ludus-latrunculorum/#course-offer) prints a full set in minutes. It is also worth asking a local museum, history club, or board game cafe whether they ever run an ancient-games day. If you are near Indianapolis, our [guide to public game nights in Indianapolis](/articles/indianapolis-game-nights/) lists where to play now.
 
 ## The end of the ladder
 

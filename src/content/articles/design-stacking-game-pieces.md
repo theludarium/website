@@ -166,7 +166,7 @@ Design your own instead. Our set is made of original shapes, not measured copies
 
 ## Bring it to a table
 
-A new piece is only a drawing until someone has to bid on it. Draw a few shapes this week, stack the cardboard copies, then bring the finished set to a table and watch which piece everyone fights to avoid. The Ludarium is building toward a [membership game lounge in Indianapolis](/lounges/indianapolis/), a home for every kind of tabletop group, game designers included.
+A new piece is only a drawing until someone has to bid on it. Draw a few shapes this week, stack the cardboard copies, then bring the finished set to a table and watch which piece everyone fights to avoid.
 
 Bandu and Bausack are trademarks of their owners, and The Ludarium is not affiliated with either.
 

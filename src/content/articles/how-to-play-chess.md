@@ -170,7 +170,7 @@ The best way to improve is to play a lot of games, then look back at the ones yo
 - **Play slower games.** Fast games are fun, but longer ones give you time to think, which is where learning happens.
 - **Find people to play with.** Many towns have chess clubs that meet at libraries, cafes, and schools, and nearly all of them welcome new players. Ask around, check your local library, or search for a club near you.
 
-Chess has always been a social game. Clubs meet in parks and coffee shops all over the world, and that is the kind of group The Ludarium wants to give a home. The Ludarium is building toward a [membership game lounge in Indianapolis](/lounges/indianapolis/), a place where chess clubs and every other kind of table can meet under one roof.
+Chess has always been a social game. Clubs meet in parks and coffee shops all over the world.
 
 ## FAQ
 

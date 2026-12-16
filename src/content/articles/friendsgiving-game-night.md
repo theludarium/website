@@ -139,4 +139,4 @@ Yes. Fishbowl, Twenty Questions, and Contact all need nothing but people, paper,
 
 ## Get more game night plans
 
-The Ludarium newsletter sends short, useful pieces on games and the people who play them, including full lineups for holidays like this one. Subscribe before the next one sneaks up on you. We plan to open a game lounge in Indianapolis, and subscribers hear about it first.
+The Ludarium newsletter sends short, useful pieces on games and the people who play them, including full lineups for holidays like this one. Subscribe before the next one sneaks up on you.

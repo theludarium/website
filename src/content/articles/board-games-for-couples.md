@@ -100,4 +100,4 @@ Often, but check the box. Many games have special two-player rules or play diffe
 
 A couple that plays together has a built-in reason to put the phones down and sit across from each other. The game is the reason. The people are the point.
 
-If you want more ideas like these, subscribe to The Ludarium newsletter. You get new game-night ideas, including picks for two, and early word on what we are building for couples at our Indianapolis lounge. For date-night-specific picks, see [two-player board games for date night](/articles/two-player-board-games-date-night/).
+If you want more ideas like these, subscribe to The Ludarium newsletter. You get new game-night ideas, including picks for two. For date-night-specific picks, see [two-player board games for date night](/articles/two-player-board-games-date-night/).

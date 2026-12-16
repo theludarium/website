@@ -102,7 +102,7 @@ They help some, especially for staying in touch at a distance, but the research 
 
 ---
 
-The Ludarium is building a home for exactly this kind of table, starting with a game lounge in Indianapolis. If you want a steady stream of ideas for your own game night, and new articles on play and health before anyone else, subscribe to the newsletter at theludarium.com.
+If you want a steady stream of ideas for your own game night, and new articles on play and health before anyone else, subscribe to the newsletter at theludarium.com.
 
 The game is the reason. The people are the point.
 

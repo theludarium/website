@@ -67,7 +67,7 @@ A digital edition is the fastest way to practice the card play, because it enfor
 
 ## Find a table near you
 
-If you are in central Indiana, join our [Indianapolis list](/lounges/indianapolis/) for first word on local learn-to-play nights as The Ludarium grows. Until then, the store locator and BoardGameGeek groups are the best starting points.
+If you are near Indianapolis, our [guide to public game nights in Indianapolis](/articles/indianapolis-game-nights/) lists where to play now. Beyond that, the store locator and BoardGameGeek groups are the best starting points.
 
 ## What tournament play changes
 

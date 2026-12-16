@@ -34,7 +34,7 @@ Sushi Go! is one of the easiest games to bring to an open game night: one small 
 
 - **Your local game store.** Many run open game nights. Gamewright's [store locator](https://gamewright.com/wheretobuy/) lists shops near you that carry its games.
 - **Libraries, cafes, and community centers.** Our guide to [finding a board game night near you](/articles/board-game-night-near-me/) covers where to look and what to expect.
-- **Indianapolis.** Our [guide to public game nights in Indianapolis](/articles/indianapolis-game-nights/) lists where to play now. And join the [Indianapolis list](/lounges/indianapolis/) for first word on local learn-to-play nights as The Ludarium grows.
+- **Indianapolis.** Our [guide to public game nights in Indianapolis](/articles/indianapolis-game-nights/) lists where to play now.
 
 ## Run a Sushi Go! tournament at home
 

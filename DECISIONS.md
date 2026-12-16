@@ -917,3 +917,18 @@ Built on the branch `cube/drafts-pages`, still unlinked and `noindex`. The full 
 - **Timer taps on a finished pod are refused** by the server too.
 - **A co-host link and a delete are never held for "Send now".** When their tries run out they are dropped (`dropLate` in the policy table). A link sent late would be live with a token nobody has, and a delete should only go on a fresh confirm.
 - **Hosts do not see a placed or featured seat of a player who left.** The host view leaves it out, and `set-flight` drops such a stored lock when a page sends it back, so one player leaving cannot block placing another.
+
+## 2026-12-15: Commonwealth Match Log on the Books shelf
+
+- **The Match Log gets its own book page,** `/books/commonwealth-match-log/`, like the other two books, and leads the shelf as the newest.
+- **Its Amazon links are affiliate links** with the site's tag `cubecommonw0a-20` (Levi asked for an affiliate link). The other two books keep plain links until Levi says otherwise. A book marks this with `affiliate: true` in `src/lib/books.ts`, which makes its buttons `rel="sponsored noopener"`, tracks them as `affiliate_click`, and puts the affiliate note beside each one. The disclosure page now says some of our own books use affiliate links.
+- **Images come from the KDP print files:** the front panel of the wrap cover and four interior pages, trimmed of bleed.
+
+## 2026-12-15: The lounge comes off the site
+
+- **Levi: "Pertaining to the Ludarium game lounge, take this off the website. I don't want to reference it yet."** Nothing is deleted, so it can come back.
+- **Pages:** `src/pages/lounges/` moved to `src/pages/_lounges/`, which Astro does not build. `/lounges` and `/lounges/*` redirect to `/newsletter/` with temporary (302) redirects, so browsers and search engines do not cache them as permanent. `/support` now goes to the newsletter too.
+- **Articles:** nine lounge-centered posts are now drafts (files kept): why-we-are-building-a-game-lounge, game-lounge-membership, coworking-vs-game-stores, why-game-lounges-dont-sell-games, game-lounge-expansion-plan, game-lounge-membership-model, choosing-a-space-for-a-game-lounge, building-a-game-lounge-library, ludarium-library-50-games. Their URLs redirect (302) to `/articles/`.
+- **Everywhere else:** the home page lounge band, the About roadmap, menu and footer links, the article and course waitlist boxes, the Atlas space stops, press facts, and about 280 passing mentions in articles and lessons are gone. The common "join the Indianapolis list" line now points to the Indianapolis game nights guide. Generic mentions of game lounges as a kind of place stay.
+- **Kept but unused:** `src/lib/lounges.ts`, `WaitlistForm.astro`, `LoungeFloorPlan.astro`, and `KIT_WAITLIST_FORMS`. Kit is unchanged: the waitlist form, its tag, and its subscribers are still there.
+

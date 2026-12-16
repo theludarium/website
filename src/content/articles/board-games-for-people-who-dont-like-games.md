@@ -123,4 +123,4 @@ Cooperative games: Just One, The Crew, Hanabi, and Telestrations (which nobody s
 
 Almost everyone who says they do not like games has simply not met the right one at the right table. The game is the reason. The people are the point.
 
-The Ludarium newsletter sends new game-night ideas, many of them chosen for exactly this person. Subscribe, and when our Indianapolis lounge opens, bring them. We will have Wavelength on the table.
+The Ludarium newsletter sends new game-night ideas, many of them chosen for exactly this person. Subscribe, then bring them to the table.

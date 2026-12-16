@@ -145,4 +145,4 @@ It is a fine first-round icebreaker. The complaint is that the jokes are on the 
 
 ## Get a better deck, one idea at a time
 
-The Ludarium newsletter sends new short pieces on what to play and how to host it, including the games we keep on the shelf at the Indianapolis lounge. The game is the reason. The people are the point. Subscribe and retire the black box.
+The Ludarium newsletter sends new short pieces on what to play and how to host it. The game is the reason. The people are the point. Subscribe and retire the black box.

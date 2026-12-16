@@ -4,7 +4,7 @@ description: "Choosing a game cafe location is mostly saying no. The checklist w
 pubDate: 2026-10-22
 category: Game Culture
 tags: ["game cafe location", "board game lounge space", "game lounge lease", "retail space for board game cafe", "where to open a game cafe", "Indianapolis commercial space", "Building The Ludarium"]
-draft: false
+draft: true
 ---
 Picking a game cafe location is the decision we are most afraid of getting wrong, because it is the hardest one to undo. A bad library can be rebuilt. A bad price can be changed. A bad lease sits there for five years. So before we tour anything, we wrote down what the first Ludarium space in Indianapolis needs, what it would be nice to have, and what we will walk away from no matter how good the light is. This is that list.
 

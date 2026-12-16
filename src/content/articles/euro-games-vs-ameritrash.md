@@ -118,4 +118,4 @@ Neither, really. The axis is about how players compete, and co-ops remove that. 
 
 The eurogame vs Ameritrash argument is fun to have once and tiresome to have twice. What matters is whether the people at your table want control or drama, and whether you can find the game that gives them enough of each. Most games now do. The game is the reason. The people are the point.
 
-We send more articles like this to subscribers, on the words and the games and the habits that keep a group playing. If that sounds useful, subscribe to The Ludarium newsletter. And if you are in Indianapolis, our lounge is coming, with a library that leans both ways.
+We send more articles like this to subscribers, on the words and the games and the habits that keep a group playing. If that sounds useful, subscribe to The Ludarium newsletter.

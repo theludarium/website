@@ -133,4 +133,4 @@ Start a game with a friend so the table looks alive, stand at the aisle edge, an
 
 ## More ideas for people who run tables
 
-Whether you are demoing your own design or teaching Catan to a room, the problem is the same: get people to the fun part fast. The Ludarium newsletter sends new pieces like this on teaching, hosting, and running game events. Subscribe, and once our Indianapolis lounge opens, come run a demo there.
+Whether you are demoing your own design or teaching Catan to a room, the problem is the same: get people to the fun part fast. The Ludarium newsletter sends new pieces like this on teaching, hosting, and running game events. Subscribe to get the next one.

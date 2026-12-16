@@ -70,6 +70,6 @@ Tournament tables run on trust. Keep your food visible, since it is public. Take
 - **BPA online tournaments.** The Boardgame Players Association lists them on its [online tournaments page](https://www.boardgamers.org/pbem.html).
 - **Your local store and Stonemaier's [demo store map](https://stonemaiergames.com/retailer-locator/demo-stores/).** Four-player practice tables are easier to find than you think.
 
-If you are near Indianapolis, join the [Indianapolis list](/lounges/indianapolis/) for first word on local learn-to-play nights as The Ludarium grows.
+If you are near Indianapolis, our [guide to public game nights in Indianapolis](/articles/indianapolis-game-nights/) lists where to play now.
 
 That is the end of the course. You can play, teach, read every card, run the feeder, time an engine, count every point, read the table, beat the Automa, and walk into a heat with a plan. The game is the reason. The people across the table are the point.

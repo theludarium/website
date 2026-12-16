@@ -65,6 +65,6 @@ Now play the way the event plays.
 
 ## Where to play next
 
-Online ladders and championships are open now, as the [competitive Dominion lesson](/academy/dominion/dominion-tournaments/) covers. For face-to-face play, ask your local game store about open game nights, and look at our guides on [starting a play group](/articles/how-to-start-a-play-group/) and [running a league](/articles/board-game-league-format/). If you are near Indianapolis, join the [Indianapolis list](/lounges/indianapolis/) for first word on local learn-to-play nights as The Ludarium grows.
+Online ladders and championships are open now, as the [competitive Dominion lesson](/academy/dominion/dominion-tournaments/) covers. For face-to-face play, ask your local game store about open game nights, and look at our guides on [starting a play group](/articles/how-to-start-a-play-group/) and [running a league](/articles/board-game-league-format/). If you are near Indianapolis, our [guide to public game nights in Indianapolis](/articles/indianapolis-game-nights/) lists where to play now.
 
 That is the whole course: from seven Coppers and three Estates to a seat at a championship table. Whatever level you stop at, keep playing. The game is the reason. The people are the point.

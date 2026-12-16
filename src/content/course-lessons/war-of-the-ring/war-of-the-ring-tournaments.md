@@ -53,7 +53,7 @@ The War of the Ring community has long played online through a fan-made Java cli
 
 ## Finding a game near you
 
-War of the Ring is a two-player game that takes an evening, so finding a regular opponent matters more than finding an event. Try the BoardGameGeek forums and your local game store's bulletin board. For Indianapolis, join the [Indianapolis list](/lounges/indianapolis/) for first word on local learn-to-play nights as The Ludarium grows.
+War of the Ring is a two-player game that takes an evening, so finding a regular opponent matters more than finding an event. Try the BoardGameGeek forums and your local game store's bulletin board. If you are near Indianapolis, our [guide to public game nights in Indianapolis](/articles/indianapolis-game-nights/) lists where to play now.
 
 ## Before your first event
 

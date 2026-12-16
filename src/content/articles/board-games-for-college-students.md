@@ -108,4 +108,4 @@ Search your student organizations list for "tabletop," "board game," or "gaming.
 
 College is one of the last times you will live within walking distance of a hundred potential game partners. Use it. The game is the reason. The people are the point.
 
-The Ludarium newsletter sends new game-night ideas, many of them cheap and small. Subscribe, and if you are in Indianapolis, you will hear first when The Ludarium's lounge opens.
+The Ludarium newsletter sends new game-night ideas, many of them cheap and small. Subscribe.

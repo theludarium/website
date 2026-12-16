@@ -115,6 +115,6 @@ Correct it calmly in the moment without accusing, switch to cooperative games fo
 
 ## Keep dealing them in
 
-The Ludarium is building a game lounge in Indianapolis, and the kid who has to win is welcome at every table. Most of the adults we know who are good at losing were that kid once, and somebody kept dealing them in. The game is the reason. The people are the point.
+Most of the adults we know who are good at losing were that kid once, and somebody kept dealing them in. The game is the reason. The people are the point.
 
 Subscribe to the newsletter at theludarium.com for new pieces on playing well with the people you love, including the hard ones. Never stop playing.

@@ -62,7 +62,7 @@ The best way to stay sharp is to keep playing with people. Two more ways to grow
 - **Teach.** Every new player you teach makes you explain the rules clearly again, and makes your local scene bigger. The [teaching lesson](/academy/one-piece-card-game/how-to-teach-one-piece-card-game/) is still the place to start.
 - **Build a group.** Our guide on [how to start a play group](/articles/how-to-start-a-play-group/) shows how to keep one going between store nights.
 
-Near Indianapolis? Join the [Indianapolis list](/lounges/indianapolis/) for first word on local learn-to-play nights as The Ludarium grows.
+If you are near Indianapolis, our [guide to public game nights in Indianapolis](/articles/indianapolis-game-nights/) lists where to play now.
 
 <!-- AT OUR TABLE: one line on how Levi keeps up with a new set: the first thing he reads, or the first deck he tries. -->
 

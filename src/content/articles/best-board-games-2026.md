@@ -142,7 +142,7 @@ A few habits help:
 
 - Wait for the second wave of opinions. The first reviews come from people who played a prototype or a review copy once. The useful signal arrives when ordinary groups have played it five times.
 - Check it against your own shelf. If you own Wingspan, do you need another engine builder? Maybe. But a new game that fills a hole on your shelf, a good two-player game or a party game that works at ten, is worth more than a better version of something you already have.
-- Try before you buy where you can. A game lounge or cafe lets you play a new release for the price of a coffee. That is one reason we plan to open one in Indianapolis. The library model is the subject of [the library problem](/articles/board-game-cafe-library/).
+- Try before you buy where you can. A game lounge or cafe lets you play a new release for the price of a coffee. The library model is the subject of [the library problem](/articles/board-game-cafe-library/).
 
 New to it? Our full guide on [how to play JinxO](/articles/how-to-play-jinxo/) walks through every rule and scoring question.
 
@@ -166,4 +166,4 @@ Five tests: a short teach, a clever first play, a requested second play, a livel
 
 ## Get the list as it grows
 
-The Ludarium newsletter sends new short pieces on what to play, along with news from the Indianapolis lounge as it comes together. The game is the reason. The people are the point. Subscribe and tell us what we missed.
+The Ludarium newsletter sends new short pieces on what to play. The game is the reason. The people are the point. Subscribe and tell us what we missed.

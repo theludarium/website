@@ -104,6 +104,6 @@ Often, yes. Public game spaces have low obligations: you can play one game and l
 
 ## New articles on play and health, first to subscribers
 
-A table with a game on it is one of the few social settings where you can be fully present without being on display. That is why we are building one in Indianapolis where showing up alone is normal. The game is the reason. The people are the point.
+A table with a game on it is one of the few social settings where you can be fully present without being on display. The game is the reason. The people are the point.
 
 The Ludarium newsletter sends new pieces like this, on play, connection, and the spaces that make them easier. Subscribe if you want the next one.

@@ -117,4 +117,4 @@ No. Dominion's cards cycle through your deck and are never permanently placed, w
 
 A tableau is a picture of a game played, visible to everyone who sat down for it. It is one of the few things in the hobby you can point to at the end of the night and say, "that is what I did." The game is the reason. The people are the point.
 
-We write new explainers like this, and subscribers get them first. Subscribe to The Ludarium newsletter, and if you are in Indianapolis, watch for our membership lounge, where there will be plenty of table space for a tableau that gets out of hand.
+We write new explainers like this, and subscribers get them first. Subscribe to The Ludarium newsletter.

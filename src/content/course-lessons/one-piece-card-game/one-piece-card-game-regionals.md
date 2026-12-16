@@ -74,4 +74,4 @@ Every player also receives participation prizes, and Bandai's page lists more fo
 
 ## Near Indianapolis
 
-Indianapolis hosted a Season 2 Regional at Gen Con on August 1, 2026, and Peoria, Illinois, has a Regional and Treasure Cup listed for December 6, 2026. Check Bandai's page for the next season's list. And join the [Indianapolis list](/lounges/indianapolis/) for first word on local learn-to-play nights as The Ludarium grows.
+Indianapolis hosted a Season 2 Regional at Gen Con on August 1, 2026, and Peoria, Illinois, has a Regional and Treasure Cup listed for December 6, 2026. Check Bandai's page for the next season's list.

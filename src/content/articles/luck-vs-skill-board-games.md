@@ -119,4 +119,4 @@ Randomness that occurs after a player decides, such as declaring an attack and t
 
 ---
 
-Games that hand you a problem and let you solve it are the ones people keep asking to play. The Ludarium newsletter sends new pieces on how those games are built and why they hold a table, with news from the Indianapolis lounge as it comes. Subscribe at theludarium.com. The game is the reason. The people are the point.
+Games that hand you a problem and let you solve it are the ones people keep asking to play. The Ludarium newsletter sends new pieces on how those games are built and why they hold a table. Subscribe at theludarium.com. The game is the reason. The people are the point.

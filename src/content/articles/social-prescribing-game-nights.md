@@ -102,7 +102,7 @@ Not as a national program, but pilots are growing, and the Surgeon General's 202
 
 ## Be the Tuesday on someone's list
 
-The Ludarium is building a place in Indianapolis that a doctor, a link worker, or a lonely neighbor could point someone toward. New articles on play and health go to subscribers first. Subscribe to the Ludarium newsletter for new pieces on togethering for a lifetime.
+New articles on play and health go to subscribers first. Subscribe to the Ludarium newsletter for new pieces on togethering for a lifetime.
 
 ## Sources
 

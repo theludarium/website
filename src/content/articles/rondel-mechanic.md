@@ -112,4 +112,4 @@ Navegador is the most approachable of the Gerdts games. Imperial is the deepest 
 
 The rondel teaches something that applies beyond games: what you just did shapes what you can afford to do next. You cannot stand still, and you cannot go back. All you can do is pick a good path and keep moving around the table with the people beside you. The game is the reason. The people are the point.
 
-Subscribe to The Ludarium newsletter and we will send new pieces on the mechanics and games that make a table worth sitting at. Our membership lounge is coming to Indianapolis, and Imperial will be on the shelf.
+Subscribe to The Ludarium newsletter and we will send new pieces on the mechanics and games that make a table worth sitting at.

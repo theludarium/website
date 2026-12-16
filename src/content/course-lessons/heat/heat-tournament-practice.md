@@ -77,6 +77,6 @@ If your event uses weather, draw tokens and redo the lap plan with them, as in [
 
 ## Finding the races
 
-For tables to practice at, start with your local game store, BoardGameGeek's local groups, and the ideas in our guide on [how to start a play group](/articles/how-to-start-a-play-group/). If you run a practice event yourself, [how to run a board game tournament](/articles/how-to-run-a-board-game-tournament/) covers formats and tiebreaks. Near Indianapolis, join the [Indianapolis list](/lounges/indianapolis/) for first word on local learn-to-play nights as The Ludarium grows.
+For tables to practice at, start with your local game store, BoardGameGeek's local groups, and the ideas in our guide on [how to start a play group](/articles/how-to-start-a-play-group/). If you run a practice event yourself, [how to run a board game tournament](/articles/how-to-run-a-board-game-tournament/) covers formats and tiebreaks. If you are near Indianapolis, our [guide to public game nights in Indianapolis](/articles/indianapolis-game-nights/) lists where to play now.
 
 That is the full course: from your first race on the USA track to a seat at a tournament table. The game is the reason. The people across the table are the point.

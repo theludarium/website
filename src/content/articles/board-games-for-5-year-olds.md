@@ -141,8 +141,8 @@ Ten to twenty minutes. Short enough to play twice, short enough to stop before a
 
 They are easier, especially for the first year of playing. Mix in competitive games with lots of luck so losing becomes normal and small.
 
-## Play with us, little ones included
+## Play together, little ones included
 
-The Ludarium is building a game lounge in Indianapolis where families can play, and it will have a shelf for the youngest players. Every game on it will have to pass the same test: a five-year-old wants to play it again, and so does the grown-up across the table. The game is the reason. The people are the point.
+Every game on this list passes the same test: a five-year-old wants to play it again, and so does the grown-up across the table. The game is the reason. The people are the point.
 
 For new tested family picks, with the real play time and the age it actually works at, subscribe to the newsletter at theludarium.com. Never stop playing.

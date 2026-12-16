@@ -58,7 +58,7 @@ Leder Games' [FAQ](https://ledergames.com/pages/faqs) points rules questions to 
 
 ## Local play
 
-Leder Games has a [store locator](https://ledergames.com/pages/store-locator) for shops that carry its games, and many game stores host open play nights where a Root table is easy to start. If you are near Indianapolis, join the [Indianapolis list](/lounges/indianapolis/) for first word on local learn-to-play nights as The Ludarium grows.
+Leder Games has a [store locator](https://ledergames.com/pages/store-locator) for shops that carry its games, and many game stores host open play nights where a Root table is easy to start. If you are near Indianapolis, our [guide to public game nights in Indianapolis](/articles/indianapolis-game-nights/) lists where to play now.
 
 <!-- AT OUR TABLE: one line on whether Levi has played Root at a convention or store event, and what surprised him about it. -->
 

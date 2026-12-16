@@ -43,9 +43,7 @@ Coworkers are underrated because they already share a schedule. If you leave the
 
 Most game stores run open play nights. Go to two or three and sit at a table. You are not shopping for games, you are shopping for people who show up weekly, teach kindly, and lose gracefully. Those three traits are visible within one session. Exchange numbers with the ones who have them.
 
-### The Ludarium Game Lounge
-
-We are building a membership game lounge in Indianapolis for exactly this reason: people who want to play with other people. The tables will be mixed on purpose. Until it opens, [join the Indianapolis waitlist](/lounges/indianapolis/). Wherever you play, say you are starting a group and ask who lives nearby. You will be surprised how many people are waiting for someone else to organize it.
+Wherever you play, say you are starting a group and ask who lives nearby. You will be surprised how many people are waiting for someone else to organize it.
 
 ## How often should a board game group meet?
 
