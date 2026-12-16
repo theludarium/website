@@ -56,6 +56,7 @@ function modelOf(snapshot: Snapshot | null, over: Over = {}): HostModel {
     lasting: over.lasting ?? true,
     library: over.library ?? null,
     hostLink: over.hostLink ?? null,
+    hostLinks: over.hostLinks,
   };
 }
 
@@ -102,8 +103,10 @@ function check(parts: Parts, where: string, hostile = false): void {
     for (const input of text.matchAll(/<input\b((?:"[^"]*"|[^">])*)>/g)) {
       const id = /\sid="([^"]+)"/.exec(input[1]);
       assert.ok(id !== null && text.includes(`<label class="dr-label" for="${id[1]}">`), `${at}: a field with no label`);
-      assert.ok(/\sdata-field="(addName|cubeName)"/.test(input[1]), `${at}: a field the controller does not know`);
-      assert.ok(name === 'door.add' || name === 'seats.add', `${at}: a field outside its own part`);
+      const field = /\sdata-field="(addName|cubeName|pasted)"/.exec(input[1])?.[1] ?? null;
+      assert.ok(field !== null, `${at}: a field the controller does not know`);
+      // The paste box lives on the screens with no console, which are all of `main`.
+      assert.ok(field === 'pasted' ? name === 'main' : name === 'door.add' || name === 'seats.add', `${at}: a field outside its own part`);
       for (const describes of /\saria-describedby="([^"]+)"/.exec(input[1])?.[1].split(' ') ?? []) assert.ok(text.includes(`id="${describes}"`), `${at}: ${describes} is not on the page`);
     }
     for (const image of text.matchAll(/<img\b((?:"[^"]*"|[^">])*)>/g)) assert.ok(/\salt=""/.test(image[1]), `${at}: a picture with no alt`);
@@ -289,9 +292,13 @@ test('a snapshot with no host part shows no control and nothing private', () => 
           const at = `${m.name} ${who} ${linkState} ${tab}`;
           check(parts, at);
           assert.deepEqual([parts.nav, parts.side, parts.strip, parts.sheet, parts['door.qr'], parts['seats.plan']], [null, null, null, null, null, null], at);
-          assert.ok(acts(parts).every((act) => act === HOST_ACT.forgetLink), `${at}: ${acts(parts).join(' ')}`);
+          assert.ok(acts(parts).every((act) => act === HOST_ACT.forgetLink || act === HOST_ACT.pasteOpen), `${at}: ${acts(parts).join(' ')}`);
           assert.ok(!all(parts).includes(TOKEN), `${at}: the host link`);
-          assert.ok(!/<input\b/.test(all(parts)), `${at}: a field`);
+          // The one field is the paste box, on the screens that say the link is missing or dead.
+          const fields = [...all(parts).matchAll(/data-field="([^"]+)"/g)].map((found) => found[1]);
+          const lost: boolean = linkState !== 'live' && snapshot.draft.status !== 'frozen';
+          assert.deepEqual(fields, lost ? ['pasted'] : [], `${at}: fields`);
+          assert.equal(acts(parts).includes(HOST_ACT.pasteOpen), lost, `${at}: the paste box`);
         }
       }
     }
@@ -299,6 +306,8 @@ test('a snapshot with no host part shows no control and nothing private', () => 
   const none = renderHost(modelOf(null, { ui: { linkState: 'none' } }));
   check(none, 'no draft');
   assert.ok(words(none).includes(L.noDraftHead));
+  assert.deepEqual(acts(none), [HOST_ACT.pasteOpen]);
+  assert.ok(!words(none).includes(L.linksHead), 'no list with no stored link');
   const opening = renderHost(modelOf(null, { ui: { linkState: 'live' } }));
   check(opening, 'opening');
   assert.deepEqual(acts(opening), []);
@@ -501,6 +510,14 @@ test('the result and settle sheets carry what the controller sends', () => {
   for (const key of keys) assert.ok(Object.hasOwn(SCORE_KEYS, key), key);
   const names = namesOf(open);
   assert.ok(words(result, 'sheet').includes(names.players.get(match.a) ?? 'nobody'));
+  // Either player may have conceded. Side b's keys name side b as the teller; side a's take the sheet's own player.
+  const concedes = [...sheet.matchAll(/<button\b[^>]*data-value="concede:[01]"[^>]*>/g)].map((m) => m[0]);
+  assert.equal(concedes.length, 4, 'two for each side');
+  const forB = concedes.filter((tag) => tag.includes(`data-player="${match.b}"`));
+  assert.equal(forB.length, 2);
+  for (const tag of forB) assert.ok(tag.includes(`data-pod="${pod.id}"`) && tag.includes('data-round="1"'), tag);
+  assert.equal(concedes.filter((tag) => tag.includes('data-player=')).length, 2, 'side a keys carry no teller of their own');
+  assert.ok(words(result, 'sheet').includes(`${names.players.get(match.b ?? '') ?? 'nobody'} conceded, no games won`));
   const disputed = moment('dispute').views.host;
   const dpod = disputed.pods[0];
   const dmatch = dpod.state.rounds.at(-1)?.matches.find((item) => item.dispute !== null);
@@ -659,4 +676,124 @@ test('the list under the card does not repeat the one pod the card is about', ()
   const list = /<ul class="dr-h-attn__list"[\s\S]*?<\/ul>/.exec(parts.side?.html ?? '')?.[0] ?? '';
   assert.ok(!list.includes(card.text), 'the card sentence is not said again in the list');
   assert.ok(list.includes('Pod 2 is seated and has no round.'), 'the other ready pod keeps its own line and button');
+});
+
+test('the no-link screens hold a paste box, its refusal, and the host links on this device', () => {
+  const none = renderHost(modelOf(null, { ui: { linkState: 'none' } }));
+  assert.match(none.main?.html ?? '', /<input id="dr-h-paste"[^>]*data-field="pasted" value=""/);
+  assert.ok(!/data-act="paste-open"[^>]*aria-disabled/.test(none.main?.html ?? ''), 'a tap with nothing typed still reaches the controller, which puts the cursor in the box');
+  const typed = renderHost(modelOf(null, { ui: { linkState: 'none', pasted: 'theludarium.com/x', pasteError: 'That is not a host link from this site.' } }));
+  check(typed, 'a refused paste');
+  assert.match(typed.main?.html ?? '', /data-field="pasted" value="theludarium.com\/x"[^>]*aria-describedby="dr-h-paste-hint dr-h-paste-error" aria-invalid="true"/);
+  assert.ok(!/data-act="paste-open" aria-disabled/.test(typed.main?.html ?? ''));
+  assert.ok(words(typed).includes('That is not a host link from this site.'));
+  const hostile = renderHost(modelOf(null, { ui: { linkState: 'none', pasted: POISON_MARK, pasteError: POISON_MARK } }));
+  check(hostile, 'a hostile paste', true);
+
+  const links = [
+    { slug: 'K7M2QX9BTW', title: 'Thursday Cube night', status: 'live' as const, seenAt: 5 },
+    { slug: 'HF82CMMWC3', title: null, status: null, seenAt: null },
+    { slug: 'P7TZ6BSDK3', title: POISON_MARK, status: 'closed' as const, seenAt: 1 },
+  ];
+  const listed = renderHost(modelOf(null, { ui: { linkState: 'none' }, hostLinks: links }));
+  check(listed, 'stored host links', true);
+  assert.ok(words(listed).includes(L.linksHead));
+  assert.ok(words(listed).includes('Thursday Cube night') && words(listed).includes(`${L.linkUntitled} HF82CMMWC3`));
+  const hrefs = [...(listed.main?.html ?? '').matchAll(/<a class="dr-h-links__item" href="([^"]+)"/g)].map((found) => found[1]);
+  assert.deepEqual(hrefs, links.map((entry) => `/cube-commonwealth/drafts/host/#d=${entry.slug}`), 'each is the bare address of its console, in the order given');
+  assert.ok(!all(listed).includes(TOKEN) && !/[#&]h=/.test(all(listed)), 'never a token');
+
+  // Over a draft with no working link, the draft on screen is left out of the list.
+  const snapshot = moment('lobby').views.stranger;
+  assert.ok(snapshot !== null);
+  const mine = [{ slug: snapshot.draft.slug, title: snapshot.draft.title, status: 'live' as const, seenAt: 9 }, links[0]];
+  for (const linkState of ['dead', 'none'] as const) {
+    const lost = renderHost(modelOf(snapshot, { ui: { linkState }, hostLinks: mine }));
+    check(lost, `lost ${linkState}`);
+    assert.equal((lost.main?.html ?? '').match(/dr-h-links__item/g)?.length, 1, linkState);
+    assert.ok(acts(lost).includes(HOST_ACT.pasteOpen), linkState);
+  }
+  // A console that works shows neither.
+  const live = renderHost(modelOf(moment('lobby').views.host, { ui: { pasted: 'x', pasteError: 'y' }, hostLinks: links }));
+  assert.ok(!all(live).includes('dr-h-paste') && !all(live).includes('dr-h-links'));
+  // A frozen draft takes no host link.
+  const frozen = renderHost(modelOf(moment('frozen').views.host, { ui: { linkState: 'none' }, hostLinks: links }));
+  assert.ok(!acts(frozen).includes(HOST_ACT.pasteOpen) && !all(frozen).includes('dr-h-links'));
+});
+
+test('Show unranked lists only the players with no ranking, and Everyone brings the rest back', () => {
+  const snapshot = moment('rankings-in').views.host;
+  const flight = snapshot.host?.flights.find((item) => item.status === 'open');
+  assert.ok(flight !== undefined);
+  const unranked = flight.entries.filter((entry) => !entry.hasBallot).map((entry) => entry.playerId);
+  assert.ok(snapshot.cubes.length > 1 && unranked.length > 0 && unranked.length < snapshot.players.length, 'the moment has both kinds');
+  const rowsOf = (parts: Parts): string[] => [...(parts.main?.html ?? '').matchAll(/data-act="player-sheet" data-player="([^"]+)"/g)].map((found) => found[1]);
+
+  const everyone = renderHost(modelOf(snapshot, { ui: { tab: 'players' } }));
+  check(everyone, 'everyone');
+  assert.deepEqual(rowsOf(everyone), snapshot.players.map((player) => player.id), 'join order');
+  assert.match(everyone.main?.html ?? '', /data-act="show-all-players" aria-pressed="true"/);
+  assert.match(everyone.main?.html ?? '', /data-act="show-unranked" aria-pressed="false"/);
+  assert.ok(words(everyone).includes(L.notRankedYet));
+
+  const only = renderHost(modelOf(snapshot, { ui: { tab: 'players', unranked: true } }));
+  check(only, 'unranked only');
+  assert.deepEqual(rowsOf(only), snapshot.players.map((player) => player.id).filter((id) => unranked.includes(id)), 'the same order, fewer rows');
+  assert.match(only.main?.html ?? '', /data-act="show-unranked" aria-pressed="true"/);
+  assert.ok(words(only).includes(`${snapshot.players.length} here`), 'the count is still the whole room');
+  assert.ok(!words(only).includes(L.notRankedYet), 'the names are not said twice');
+
+  // A ranked player marked for removal stays in sight under the filter, so the Remove bar counts only rows shown.
+  const rankedId = snapshot.players.map((player) => player.id).find((id) => !unranked.includes(id));
+  assert.ok(rankedId !== undefined);
+  const marked = renderHost(modelOf(snapshot, { ui: { tab: 'players', unranked: true, picked: [rankedId] } }));
+  check(marked, 'unranked with a mark');
+  assert.deepEqual(rowsOf(marked), snapshot.players.map((player) => player.id).filter((id) => unranked.includes(id) || id === rankedId));
+  assert.ok(words(marked).includes('Remove 1 player'));
+
+  // Everyone ranked: the filter says so and still offers the way back.
+  const done = renderHost(modelOf(moment('contested').views.host, { ui: { tab: 'players', unranked: true } }));
+  check(done, 'all ranked');
+  assert.deepEqual(rowsOf(done), []);
+  assert.ok(words(done).includes(L.allRanked));
+  assert.ok(acts(done, 'main').includes(HOST_ACT.showAllPlayers));
+
+  // One Cube, or seats already out: no ranking, so no filter, and the flag hides nobody.
+  for (const name of ['twelve-one-cube', 'round-1-open'] as const) {
+    const plainRoster = renderHost(modelOf(moment(name).views.host, { ui: { tab: 'players', unranked: true } }));
+    check(plainRoster, name);
+    assert.ok(!acts(plainRoster, 'main').includes(HOST_ACT.showUnranked) && !acts(plainRoster, 'main').includes(HOST_ACT.showAllPlayers), name);
+    assert.equal(rowsOf(plainRoster).length, moment(name).views.host.players.length, name);
+  }
+});
+
+test('a closed draft says when the fix window ends in its banner, whatever takes the Now card', () => {
+  const closed = moment('closed').views.host;
+  assert.ok(closed.draft.closedAt !== null);
+  const ends = Date.parse(closed.draft.closedAt) + 7 * 86_400_000;
+  const banner = plain(renderHost(modelOf(closed)).banner ?? ({ html: '' } as never));
+  assert.ok(banner.includes(L.closedUntil), banner);
+  const day = new Date(ends).getDate();
+  assert.match(banner, new RegExp(`\\b${day}\\b`), 'the day of the month the window ends');
+  assert.ok(!banner.includes(L.closedBanner));
+  // With no close time on record the plain sentence stands in.
+  const undated = renderHost(modelOf({ ...closed, draft: { ...closed.draft, closedAt: null } }));
+  assert.ok(plain(undated.banner ?? ({ html: '' } as never)).includes(L.closedBanner));
+});
+
+test('the practice round tool offers both ways, and the bar keeps its chips in one group', () => {
+  const base = moment('round-1-open').views.host;
+  const practice: Snapshot = { ...base, draft: { ...base.draft, practice: true } };
+  for (const tab of ['seats', 'more'] as const) {
+    const parts = renderHost(modelOf(practice, { ui: { tab } }));
+    check(parts, `practice ${tab}`);
+    const tools = [...(parts.main?.html ?? '').matchAll(/<button\b([^>]*data-act="practice-round"[^>]*)>/g)].map((found) => found[1]);
+    assert.ok(tools.some((attrs) => !/data-value=/.test(attrs)), `${tab}: play every open match`);
+    assert.ok(tools.some((attrs) => /data-value="skip"/.test(attrs)), `${tab}: leave matches with a phone`);
+    assert.ok(tools.every((attrs) => /data-pod="[^"]+"/.test(attrs)), `${tab}: each names its pod`);
+  }
+  assert.ok(words(renderHost(modelOf(practice, { ui: { tab: 'more' } }))).includes(L.playRoundHint));
+  const top = renderHost(modelOf(practice)).top?.html ?? '';
+  assert.match(top, /^<h2 class="dr-title">[^<]*<\/h2><span class="dr-h-topchips">(<span class="dr-chip[^"]*">[^<]+<\/span>){3}<\/span>$/);
+  assert.equal(HOST_LABEL.planReload.includes('Reload'), true);
 });

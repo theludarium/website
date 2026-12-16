@@ -5,7 +5,7 @@
 import { readResult } from '../pod.ts';
 import { DRAFT_LIMITS } from '../shared.ts';
 import type { CreateBody, DoorBody, HostAction, PlayerAction, RescueBody, TimerOp } from '../shared.ts';
-import type { CubeId, PlayerId, ResultInput } from '../types.ts';
+import type { CubeId, MatchResult, PlayerId, ResultInput } from '../types.ts';
 import { SCORE_KEYS } from './acts.ts';
 import type { TIMING } from './app.ts';
 import type { PodFix } from './diff.ts';
@@ -178,6 +178,24 @@ export function reportBody(podId: string, round: number, key: string, extra?: { 
   if (extra === undefined && key === 'both-lose') return null;
   const result = resultFor(key, extra);
   return result === null ? null : { action: 'report', podId, round, result };
+}
+
+/**
+ * The stored result told again from one side, for "Agree". A score with games goes back as those games; a bare
+ * result goes back as the same bare result. Null for a result a player cannot send (both lost) and for games that
+ * do not fit a match.
+ */
+export function agreeBody(podId: string, round: number, stored: MatchResult, side: 'a' | 'b'): PlayerBody | null {
+  if (stored.how === 'intentional-draw') return reportBody(podId, round, 'id');
+  if (stored.games !== null) {
+    const won = side === 'a' ? stored.games.a : stored.games.b;
+    const lost = side === 'a' ? stored.games.b : stored.games.a;
+    return reportBody(podId, round, '', { won, lost, drawn: stored.games.drawn });
+  }
+  if (stored.winner === 'draw') return reportBody(podId, round, 'draw');
+  if (stored.winner === 'neither') return null;
+  if (stored.winner !== side) return reportBody(podId, round, 'concede:0');
+  return { action: 'report', podId, round, result: { kind: 'win' } };
 }
 
 export function releaseBody(): PlayerBody {

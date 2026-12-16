@@ -264,7 +264,7 @@ test('the frame holds every outer slot a render may fill', () => {
   assert.deepEqual(frame.sort(), ['banner', 'nav', 'sheet', 'status', 'strip', 'tabs', 'top']);
   assert.ok(partsIn('src/pages/cube-commonwealth/drafts/host/index.astro').includes('side'));
   // The gallery frame brings every part itself, since the layout gives that page none.
-  assert.deepEqual(partsIn('src/pages/cube-commonwealth/drafts/gallery/index.astro').sort(), ['banner', 'controls', 'main', 'nav', 'sheet', 'side', 'status', 'strip', 'tabs']);
+  assert.deepEqual(partsIn('src/pages/cube-commonwealth/drafts/gallery/index.astro').sort(), ['banner', 'controls', 'extras', 'main', 'nav', 'sheet', 'side', 'status', 'strip', 'tabs']);
   const layout = markupOf(LAYOUT);
   assert.match(layout, /data-drafts-root/);
   assert.match(layout, /<dialog\b[^>]*\bdata-sheet\b/);
@@ -272,6 +272,41 @@ test('the frame holds every outer slot a render may fill', () => {
   assert.match(layout, /data-live="alert"[^>]*role="alert"/);
   assert.match(layout, /class="skip-link" href="#dr-main"/);
   assert.match(layout, /<main id="dr-main"/);
+});
+
+test('the create shell hands the human check to its entry on the root, from the shared site key', () => {
+  const layout = markupOf(LAYOUT);
+  assert.match(layout, /data-drafts-root data-site-key=\{humanCheck\?\.siteKey\} data-preview=\{humanCheck \? String\(humanCheck\.preview\) : undefined\}/);
+  const create = read('src/pages/cube-commonwealth/drafts/new/index.astro');
+  assert.match(create, /import \{ TURNSTILE_SITE_KEY \} from '@\/lib\/config';/);
+  assert.match(create, /import \{ IS_PREVIEW \} from '@\/lib\/env';/);
+  assert.match(create, /siteKey: IS_PREVIEW \? TEST_SITE_KEY : TURNSTILE_SITE_KEY, preview: IS_PREVIEW/);
+  assert.match(markupOf('src/pages/cube-commonwealth/drafts/new/index.astro'), /humanCheck=\{humanCheck\}/);
+  // The live key has one home, and no other shell asks for a human check.
+  assert.ok(!/0x4[A-Za-z0-9]{10,}/.test(create), 'the live site key is imported, never pasted');
+  for (const path of SHELLS.filter((name) => !name.endsWith('new/index.astro'))) assert.ok(!/humanCheck|SITE_KEY/.test(read(path)), path);
+  // The entry reads these two names.
+  const entry = read('src/scripts/drafts/new.ts');
+  assert.match(entry, /\[data-drafts-root\]\[data-site-key\]/);
+  assert.match(entry, /dataset\.preview === 'true'/);
+});
+
+test('the shared styles: bar chips tap at 44 px, the laptop round view has no tab bar, the gallery leads with a screen', () => {
+  const css = read('src/styles/drafts/base.css');
+  const chip = css.match(/\.dr-bar button\.dr-chip,\s*\.dr-bar a\.dr-chip \{([^}]*)\}/);
+  assert.ok(chip !== null);
+  assert.match(chip[1], /min-height: 44px;/);
+  assert.match(chip[1], /border: 6px solid transparent;/);
+  assert.match(css, /@media \(min-width: 60rem\) \{\s*\.dr-app:has\(\.dr-main \.dr-p-aside--wide\) > \.dr-dock > \[data-part='tabs'\] \{\s*display: none;/);
+  assert.match(read('src/lib/drafts/client/render-player.ts'), /class="dr-p-aside dr-p-aside--wide"/, 'the class the tab bar rule reads');
+  // The gallery: the pickers come first in the markup but only two stay in view, and the frame is next.
+  const gallery = markupOf('src/pages/cube-commonwealth/drafts/gallery/index.astro');
+  const order = ['data-part="controls"', 'data-gallery-frame', 'data-part="extras"'].map((mark) => gallery.indexOf(mark));
+  assert.ok(order.every((at) => at >= 0) && order[0] < order[1] && order[1] < order[2]);
+  const entry = read('src/scripts/drafts/gallery.ts');
+  assert.match(entry, /<details class="dr-gallery__more" data-gallery-more/);
+  assert.match(entry, /choices: false,/, 'the extra pickers start shut');
+  assert.match(css, /\.dr-gallery__picks \{[^}]*grid-template-columns: repeat\(2, minmax\(0, 1fr\)\);/);
 });
 
 test('the layout carries no site chrome, and the head tags the build needs', () => {

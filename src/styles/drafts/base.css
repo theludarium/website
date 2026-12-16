@@ -419,6 +419,15 @@ html {
   outline-offset: -3px;
 }
 
+/* A laptop shows the pod picture, the pairings and the standings beside the match card during rounds, so that
+   view has no tab bar (section 5.6). The other tabs keep theirs, so there is always a way back to Now. Only the
+   page's own dock is meant: the gallery's frame keeps its tabs, so a reviewer can walk a screen. */
+@media (min-width: 60rem) {
+  .dr-app:has(.dr-main .dr-p-aside--wide) > .dr-dock > [data-part='tabs'] {
+    display: none;
+  }
+}
+
 /* ---------- the sheet ---------- */
 
 .dr-sheet {
@@ -613,7 +622,12 @@ html {
 
 .dr-bar button.dr-chip,
 .dr-bar a.dr-chip {
-  min-height: 32px;
+  /* 44 px to tap, 32 px to look at: the clear border is part of the target, and the outline is drawn inside it. */
+  box-sizing: border-box;
+  min-height: 44px;
+  border: 6px solid transparent;
+  background-clip: padding-box;
+  box-shadow: inset 0 0 0 1px var(--brand-stone);
   cursor: pointer;
 }
 
@@ -700,10 +714,57 @@ html {
 
 /* ---------- the gallery ---------- */
 
+/* On a phone: two pickers, then the drawn frame, then everything else. The first view must show a screen. */
 .dr-gallery {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
-  gap: var(--space-5);
+  gap: var(--space-4);
+}
+
+[data-drafts-page='gallery'] .dr-h1--page {
+  margin-bottom: var(--space-3);
+}
+
+.dr-app .dr-gallery__card {
+  display: grid;
+  gap: var(--space-2);
+  padding: var(--space-3) var(--space-4);
+}
+
+.dr-gallery__picks {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-2) var(--space-3);
+}
+
+.dr-gallery__picks .dr-field {
+  gap: var(--space-1);
+  min-width: 0;
+}
+
+.dr-gallery__picks .dr-label {
+  font-size: var(--text-sm);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.dr-gallery__picks .dr-input {
+  min-height: 44px;
+  padding-block: 0.4em;
+}
+
+.dr-gallery__more summary {
+  /* A list item keeps the open and shut marker; the line height makes the row 44 px tall to tap. */
+  display: list-item;
+  line-height: 44px;
+  color: var(--color-primary);
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.dr-gallery__more[open] summary {
+  margin-bottom: var(--space-2);
 }
 
 .dr-gallery__stage {
@@ -712,6 +773,43 @@ html {
   flex-wrap: wrap;
   align-items: flex-start;
   gap: var(--space-5);
+}
+
+.dr-gallery__extras {
+  min-width: 0;
+}
+
+@media (min-width: 60rem) {
+  /* A laptop has the room: the pickers and the QR check in a left column, the frames beside them. */
+  .dr-gallery {
+    grid-template-columns: 20rem minmax(0, 1fr);
+    grid-template-rows: auto 1fr;
+    gap: var(--space-5) var(--space-6);
+    align-items: start;
+  }
+
+  .dr-gallery__controls {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .dr-gallery__extras {
+    grid-column: 1;
+    grid-row: 2;
+  }
+
+  .dr-gallery__stage {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+  }
+
+  .dr-app .dr-gallery__card {
+    padding: var(--space-5);
+  }
+
+  .dr-gallery__picks {
+    grid-template-columns: minmax(0, 1fr);
+  }
 }
 
 .dr-frame {

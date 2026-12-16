@@ -8,12 +8,12 @@
 import { cleanDoorCode, isId, isSlug } from '@/lib/drafts/codes';
 import { PLAYER_ACT, SCORE_KEYS } from '@/lib/drafts/client/acts';
 import type { PlayerAct } from '@/lib/drafts/client/acts';
-import { ballotBody, joinBody, playerDropBody, reattachBody, releaseBody, reportBody } from '@/lib/drafts/client/actions';
+import { agreeBody, ballotBody, joinBody, playerDropBody, reattachBody, releaseBody, reportBody } from '@/lib/drafts/client/actions';
 import type { PlayerBody } from '@/lib/drafts/client/actions';
 import { DRAFTS_APP, PAGES } from '@/lib/drafts/client/app';
 import { clockNow } from '@/lib/drafts/client/clock';
 import type { ClockNow } from '@/lib/drafts/client/clock';
-import type { Conn, Pending, PlayerModel, PlayerUi, Settled } from '@/lib/drafts/client/model';
+import type { Conn, Pending, PlayerField, PlayerModel, PlayerUi, Settled } from '@/lib/drafts/client/model';
 import { PLAYER_LABEL, renderPlayer, scoreLine } from '@/lib/drafts/client/render-player';
 import { hostLink, readPasted, readRoute, routeHash } from '@/lib/drafts/client/route';
 import type { Route, Secrets } from '@/lib/drafts/client/route';
@@ -30,7 +30,7 @@ import { DRAFT_LIMITS, DRAFT_MESSAGES } from '@/lib/drafts/shared';
 import type { PodView, Snapshot } from '@/lib/drafts/shared';
 import type { CubeId, MatchResult, PlayerId } from '@/lib/drafts/types';
 import { cleanHandle, handleKey } from '@/lib/drafts/validate';
-import { alarm, hold, onAct, onField, painter, say, sheet, ticker, wake } from '@/scripts/drafts/dom';
+import { alarm, hold, hush, isSheetStep, onAct, onField, painter, say, sheet, ticker, wake } from '@/scripts/drafts/dom';
 import { bindPage, browserDeps } from '@/scripts/drafts/net';
 
 // The fragment is read here, once, before any other code of this page runs and before any await (rule R7).
@@ -109,27 +109,11 @@ function freshUi(): PlayerUi {
     ballot: null,
     score: { more: false, won: 2, lost: 0, drawn: 0 },
     fieldError: null,
+    fieldErrorAt: null,
     note: null,
     clockChangedAt: null,
     wake: false,
   };
-}
-
-/**
- * The stored result told again from one side, for "Agree". A score with games goes back as those games; a bare
- * result goes back as the same bare result. Null for a result a player cannot send (both lost).
- */
-function agreeBody(podId: string, round: number, stored: MatchResult, side: 'a' | 'b'): PlayerBody | null {
-  if (stored.how === 'intentional-draw') return reportBody(podId, round, 'id');
-  if (stored.games !== null) {
-    const won = side === 'a' ? stored.games.a : stored.games.b;
-    const lost = side === 'a' ? stored.games.b : stored.games.a;
-    return reportBody(podId, round, '', { won, lost, drawn: stored.games.drawn });
-  }
-  if (stored.winner === 'draw') return reportBody(podId, round, 'draw');
-  if (stored.winner === 'neither') return null;
-  if (stored.winner !== side) return reportBody(podId, round, 'concede:0');
-  return { action: 'report', podId, round, result: { kind: 'win' } };
 }
 
 function start(root: HTMLElement): void {
@@ -140,6 +124,9 @@ function start(root: HTMLElement): void {
   const lock = wake();
   const top = document.documentElement;
   const dialog = root.querySelector<HTMLElement>('dialog[data-sheet]');
+  // Read once, at the start: whether the phone asks to save data, and the address this page is served from.
+  const saveData = (navigator as Navigator & { connection?: { saveData?: boolean } }).connection?.saveData === true;
+  const origin = location.origin;
 
   let route: Route | null = null;
   let session: Session | null = null;
@@ -172,6 +159,19 @@ function start(root: HTMLElement): void {
   let clockHeard: { key: string; state: ClockNow['state']; leftMs: number; lastMinute: boolean } | null = null;
   let myPodId: string | null = null;
   let paintQueued = false;
+  /** A note or a field refusal was on the page at the last paint, so the alert region may still hold its words. */
+  let loud = false;
+
+  /** A refusal line and the field it sits under, set together. */
+  const refuseAt = (field: PlayerField, words: string): void => {
+    ui.fieldError = words;
+    ui.fieldErrorAt = field;
+  };
+  /** Takes the refusal line away, with its field. */
+  const clearRefusal = (): void => {
+    ui.fieldError = null;
+    ui.fieldErrorAt = null;
+  };
 
   const sheets = sheet(root, () => {
     ui.sheet = null;
@@ -218,6 +218,8 @@ function start(root: HTMLElement): void {
       hostHere,
       standalone: top.hasAttribute('data-dr-standalone'),
       library,
+      saveData,
+      origin,
     };
   }
 
@@ -225,6 +227,10 @@ function start(root: HTMLElement): void {
     const current = model();
     const parts = renderPlayer(current);
     paints.paint(parts);
+    // The alert region read the note or the refusal out. Once neither is on the page, its words go too.
+    const nowLoud = current.ui.note !== null || current.ui.fieldError !== null;
+    if (loud && !nowLoud) hush();
+    loud = nowLoud;
     clockShown = parts['now.clock'] !== null && parts['now.clock'] !== undefined;
     document.title = current.snapshot === null ? DRAFTS_APP.name : `${current.snapshot.draft.title} | ${DRAFTS_APP.shortName}`;
 
@@ -292,7 +298,10 @@ function start(root: HTMLElement): void {
       if (route !== null && route.slug === next.slug) door = { key: secrets.doorKey };
     }
     const clean = `${location.pathname}${routeHash(next)}`;
-    if (push) history.pushState(null, '', clean);
+    // With a sheet open, the newest step is the sheet's own. A new address takes that step over, so Back from it
+    // never lands on a spent sheet step.
+    if (push && isSheetStep(history.state)) history.replaceState(null, '', clean);
+    else if (push) history.pushState(null, '', clean);
     else if (`${location.pathname}${location.search}${location.hash}` !== clean) history.replaceState(history.state, '', clean);
     enter(next);
   }
@@ -307,7 +316,11 @@ function start(root: HTMLElement): void {
     if (route === null || route.slug === null) return;
     route = { slug: route.slug, view: ui.tab === 'now' ? null : ui.tab, pod: ui.podId };
     const next = `${location.pathname}${routeHash(route)}`;
-    if (`${location.pathname}${location.hash}` !== next) history.pushState(null, '', next);
+    if (`${location.pathname}${location.hash}` !== next) {
+      // As in `land`: a view change with a sheet open takes the sheet's step over.
+      if (isSheetStep(history.state)) history.replaceState(null, '', next);
+      else history.pushState(null, '', next);
+    }
     top.dataset.drView = 'draft';
   }
 
@@ -321,10 +334,22 @@ function start(root: HTMLElement): void {
       if (next.slug === null) enterHome();
       else openDraft(next.slug);
     }
+    const tabBefore = ui.tab;
     ui.tab = isTab(next.view) ? next.view : 'now';
     ui.podId = next.pod;
     paint();
-    if (moved) window.scrollTo(0, 0);
+    // A new draft, or another tab by Back or Forward, starts at its top. A redraw of the same tab never scrolls.
+    if (moved || ui.tab !== tabBefore) toTop();
+  }
+
+  /**
+   * The top of the main area. Without this a tab opens at the scroll position of the one before it, with its
+   * heading under the top bar. Called on a tab change only, never on a poll's redraw.
+   */
+  function toTop(): void {
+    window.scrollTo(0, 0);
+    const main = root.querySelector<HTMLElement>('main');
+    if (main !== null && main.scrollTop !== 0) main.scrollTop = 0;
   }
 
   function enterHome(): void {
@@ -414,16 +439,14 @@ function start(root: HTMLElement): void {
       clockSeen = { pod: seat.pod.id, round: timer.round, idle: timer.state === 'idle', key };
     }
 
-    // Library extras come after the first paint, and never on a phone that asks to save data.
+    // Library extras come after the first paint. On a phone that asks to save data the one small list is still
+    // read, for the card counts and the list links; the views leave every picture out (`model.saveData`).
     if (!libraryAsked && snap !== null && snap.cubes.some((cube) => cube.libraryId !== null)) {
       libraryAsked = true;
-      const saving = (navigator as Navigator & { connection?: { saveData?: boolean } }).connection?.saveData === true;
-      if (!saving) {
-        void loadLibrary(deps).then((cubes) => {
-          library = cubes.size > 0 ? cubes : null;
-          if (library !== null) paint();
-        });
-      }
+      void loadLibrary(deps).then((cubes) => {
+        library = cubes.size > 0 ? cubes : null;
+        if (library !== null) paint();
+      });
     }
 
     // A write that stopped trying asks the person once: send it now, or discard it.
@@ -488,7 +511,7 @@ function start(root: HTMLElement): void {
     if (looking) return;
     const code = cleanDoorCode(ui.code);
     if (code === null) {
-      ui.fieldError = L.codeRule;
+      refuseAt('code', L.codeRule);
       wantFocus = 'code';
       paint();
       return;
@@ -503,7 +526,7 @@ function start(root: HTMLElement): void {
       // The typed code is the door from here on. A shut door still shows the draft, so people see they found it.
       store.setDoor(slug, { code });
       ui.code = '';
-      ui.fieldError = null;
+      clearRefusal();
       ui.watching = false;
       if (route !== null && route.slug === slug) {
         door = { code };
@@ -516,14 +539,14 @@ function start(root: HTMLElement): void {
       words = found.error === 'door' ? SAID.noDraft : messageFor({ error: found.error, retryAfterMs: found.retryAfterMs ?? undefined }, Date.now());
       if (found.error === 'slow') words = words.replace('Too many tries.', SAID.manyTries);
     }
-    ui.fieldError = words;
+    refuseAt('code', words);
     alarm(words);
     paint();
   }
 
   function pasteOpen(): void {
     const refuse = (words: string): void => {
-      ui.fieldError = words;
+      refuseAt('pasted', words);
       wantFocus = 'pasted';
       alarm(words);
     };
@@ -533,6 +556,7 @@ function start(root: HTMLElement): void {
     const { route: next, secrets } = readRoute(read.hash);
     if (next.slug === null) return refuse(SAID.badLink);
     ui.pasted = '';
+    clearRefusal();
     if (read.page === 'host' && secrets.hostToken === undefined) {
       location.assign(`${PAGES.host}${routeHash({ slug: next.slug, view: null, pod: null })}`);
       return;
@@ -568,7 +592,7 @@ function start(root: HTMLElement): void {
     if (session === null || slug === null || doorBusy()) return;
     const handle = cleanHandle(typed);
     if (handle === null) {
-      ui.fieldError = DRAFT_MESSAGES.name;
+      refuseAt('handle', DRAFT_MESSAGES.name);
       wantFocus = 'handle';
       return;
     }
@@ -605,7 +629,7 @@ function start(root: HTMLElement): void {
       dropDoor();
       ui.sheet = null;
       ui.handle = '';
-      ui.fieldError = null;
+      clearRefusal();
       ui.note = null;
       ui.watching = false;
       paint();
@@ -619,13 +643,13 @@ function start(root: HTMLElement): void {
     let words: string | null = settled.message;
     switch (settled.error) {
       case 'name':
-        ui.fieldError = settled.message;
+        refuseAt('handle', settled.message);
         wantFocus = 'handle';
         break;
       case 'door':
         dropDoor();
         ui.sheet = null;
-        ui.fieldError = SAID.oldCode;
+        refuseAt('code', SAID.oldCode);
         words = SAID.oldCode;
         break;
       case 'door-shut':
@@ -638,7 +662,7 @@ function start(root: HTMLElement): void {
         if (isId(taken)) {
           ui.sheet = { kind: 'clash', playerId: taken, handle };
           words = null;
-        } else ui.fieldError = settled.message;
+        } else refuseAt('handle', settled.message);
         break;
       }
       case 'other-player':
@@ -900,15 +924,26 @@ function start(root: HTMLElement): void {
         dropDoor();
         break;
       case A.watch:
-        // Looking only. The door stays in this tab's storage, so a reload brings the join form back.
+        if (data.value === 'off') {
+          // "Join this draft" on the watch view. A door this tab still holds (a scanned QR, a typed code) leads
+          // straight to the name form; with none the door view asks for the code.
+          ui.watching = false;
+          door = route !== null && route.slug !== null ? store.door(route.slug) : null;
+          break;
+        }
+        // Looking only. The door stays in this tab's storage, so "Join this draft" or a reload brings the form back.
         ui.watching = true;
         door = null;
         break;
-      case A.tab:
+      case A.tab: {
         if (!isTab(data.value)) return;
+        const changed = ui.tab !== data.value;
         ui.tab = data.value;
         pushView();
-        break;
+        paint();
+        if (changed) toTop();
+        return;
+      }
       case A.pod:
         if (!isId(data.pod)) return;
         ui.podId = data.pod;
@@ -1001,7 +1036,7 @@ function start(root: HTMLElement): void {
       else if (field === 'handle') ui.handle = value;
       else if (field === 'pasted') ui.pasted = value;
       else return;
-      ui.fieldError = null;
+      clearRefusal();
       paint();
     },
     page.signal,

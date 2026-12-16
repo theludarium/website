@@ -5,7 +5,7 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { DEFAULT_PREFS, KEEP, KEYS, openStore } from '../../../src/lib/drafts/client/store.ts';
-import type { MineEntry, StorageLike, Store, StoredWrite } from '../../../src/lib/drafts/client/store.ts';
+import type { MineEntry, Setup, StorageLike, Store, StoredWrite } from '../../../src/lib/drafts/client/store.ts';
 import { isActionId, isDoorKey, isSlug, isToken } from '../../../src/lib/drafts/codes.ts';
 
 // Invented values with the right shapes. None opens anything.
@@ -463,4 +463,102 @@ test('an outbox keeps only the writes of the lasting tier, and the tab tier only
   assert.equal(session.dump(), '');
   session.setItem(KEYS.pending(SLUG), JSON.stringify(write(ID_1, { kind: 'report' })));
   assert.equal(store.pending(SLUG), null);
+});
+
+const SETUP: Setup = {
+  title: 'Thursday Cube night',
+  minutes: 45,
+  picks: [{ libraryId: '12', name: 'Lantern', owner: 'Rook' }, { name: 'Thicket' }],
+  recent: [{ libraryId: '12', name: 'Lantern', owner: 'Rook' }, { libraryId: '7', name: 'Saltmarsh', owner: '' }],
+};
+
+test('the last setup round trips under the key the spec names, in lasting storage only', () => {
+  const { store, local, session } = world();
+  assert.equal(KEYS.setup, 'ludarium.drafts.setup');
+  assert.equal(store.setup(), null);
+  assert.equal(store.hasSetup(), false);
+  store.setSetup(SETUP);
+  assert.deepEqual(store.setup(), SETUP);
+  assert.equal(store.hasSetup(), true);
+  assert.deepEqual(JSON.parse(local.getItem(KEYS.setup) ?? 'null'), SETUP);
+  assert.equal(session.dump(), '');
+  store.setSetup(null);
+  assert.equal(local.getItem(KEYS.setup), null);
+  assert.equal(store.setup(), null);
+  assert.equal(store.hasSetup(), false);
+});
+
+test('a setup with no title and no picks has nothing to fill', () => {
+  const { store } = world();
+  store.setSetup({ title: '', minutes: 50, picks: [], recent: SETUP.recent });
+  assert.deepEqual(store.setup()?.recent, SETUP.recent, 'the recent picks are still kept');
+  assert.equal(store.hasSetup(), false);
+  store.setSetup({ title: 'Friday', minutes: 50, picks: [], recent: [] });
+  assert.equal(store.hasSetup(), true);
+  store.setSetup({ title: '', minutes: 50, picks: [{ name: 'Thicket' }], recent: [] });
+  assert.equal(store.hasSetup(), true);
+});
+
+test('a stored setup is checked on the way in and on the way out', () => {
+  const { store, local } = world();
+  for (const junk of ['x', '[]', '7', 'null', '"setup"']) {
+    local.setItem(KEYS.setup, junk);
+    assert.equal(store.setup(), null, junk);
+    assert.equal(store.hasSetup(), false, junk);
+  }
+  local.setItem(
+    KEYS.setup,
+    JSON.stringify({
+      title: 'x'.repeat(500),
+      minutes: 9999,
+      hostKey: HOST_KEY,
+      picks: [null, 7, { name: 9 }, { name: '' }, { name: 'Thicket', extra: TOKEN }, { libraryId: '../1', name: 'Bad id' }, { libraryId: 12, name: 'Number id' }, { libraryId: '12', name: 'Lantern', owner: 4 }],
+      recent: [{ name: 'Typed' }, { libraryId: '12', name: 'Lantern', owner: 'Rook' }, { libraryId: '12', name: 'Lantern again', owner: 'Rook' }],
+    }),
+  );
+  assert.deepEqual(store.setup(), {
+    title: '',
+    minutes: 50,
+    picks: [{ name: 'Thicket' }, { libraryId: '12', name: 'Lantern', owner: '' }],
+    recent: [{ libraryId: '12', name: 'Lantern', owner: 'Rook' }],
+  });
+  // What is written is the checked copy: a key or token riding along never reaches storage.
+  store.setSetup({ ...SETUP, hostKey: HOST_KEY, picks: [{ name: 'Thicket', token: TOKEN } as never] } as never);
+  assert.ok(!local.dump().includes(HOST_KEY) && !local.dump().includes(TOKEN));
+  assert.deepEqual(store.setup()?.picks, [{ name: 'Thicket' }]);
+  store.setSetup('junk' as never);
+  assert.equal(local.getItem(KEYS.setup), null, 'a value that is no setup removes the key');
+  // The caps: 12 Cubes picked, 12 kept as recent.
+  const many = Array.from({ length: 30 }, (_, n) => ({ libraryId: String(n + 1), name: `Cube ${n + 1}`, owner: '' }));
+  store.setSetup({ title: '', minutes: 10, picks: many, recent: many });
+  assert.equal(store.setup()?.picks.length, 12);
+  assert.equal(store.setup()?.recent.length, KEEP.recent);
+  assert.equal(store.setup()?.minutes, 10);
+});
+
+test('the setup lives in memory when storage is blocked', () => {
+  const store = openStore(BLOCKED, BLOCKED, () => T0);
+  store.setSetup(SETUP);
+  assert.deepEqual(store.setup(), SETUP);
+  assert.equal(store.hasSetup(), true);
+});
+
+test('host links on this device: slugs and public titles, seen newest first, never a token', () => {
+  const { store } = world();
+  assert.deepEqual(store.hostLinks(), []);
+  const third = slugNumber(3);
+  store.setHostToken(third, TOKEN);
+  store.setHostToken(SLUG, TOKEN);
+  store.setHostToken(OTHER, TOKEN_2);
+  store.remember(entry(SLUG, T0 - 5, { title: 'Older night', status: 'closed' }));
+  store.remember(entry(OTHER, T0, { title: 'Newer night' }));
+  store.remember(entry(slugNumber(4), T0 + 9, { title: 'Not hosted here' }));
+  assert.deepEqual(store.hostLinks(), [
+    { slug: OTHER, title: 'Newer night', status: 'live', seenAt: T0 },
+    { slug: SLUG, title: 'Older night', status: 'closed', seenAt: T0 - 5 },
+    { slug: third, title: null, status: null, seenAt: null },
+  ]);
+  assert.ok(!JSON.stringify(store.hostLinks()).includes(TOKEN) && !JSON.stringify(store.hostLinks()).includes(TOKEN_2));
+  store.forgetHost(OTHER);
+  assert.deepEqual(store.hostLinks().map((link) => link.slug), [SLUG, third]);
 });

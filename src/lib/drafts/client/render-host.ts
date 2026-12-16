@@ -18,17 +18,17 @@ import { HOST_ACT, SCORE_KEYS } from './acts.ts';
 import type { HostAct } from './acts.ts';
 import { PAGES } from './app.ts';
 import { previewPod } from './host-engine.ts';
-import { attention, closeBlockers, hostNow, podNow } from './host-now.ts';
+import { attention, closeBlockers, dayTimeText, hostNow, podNow } from './host-now.ts';
 import type { AttentionItem, NowAct, NowCard, PodNow } from './host-now.ts';
 import { hostMessageFor, listText } from './host-text.ts';
 import { html, raw } from './html.ts';
 import type { Safe } from './html.ts';
 import type { HostModel, HostSheet, Pending } from './model.ts';
-import { qrMatrix } from './qr.ts';
+import { qrSvg } from './qr.ts';
 import type { Parts } from './render-player.ts';
 import { clockFace, cubeDetail, cubeThumb, ownerLine, pairings, podTable, qrCard, rankEditor, scorePad, seatList, standingsTable } from './render-pod.ts';
 import { joinLink, routeHash } from './route.ts';
-import { myMatch, namesOf, waitingPlayers } from './select.ts';
+import { fixWindowEnds, myMatch, namesOf, waitingPlayers } from './select.ts';
 import { resultText, timeText } from './text.ts';
 
 export type { Parts };
@@ -59,6 +59,7 @@ export const HOST_LABEL = {
   offline: 'This device is offline. Changes wait until it is back.',
   reconnecting: 'Reconnecting. What you see may be a little old.',
   closedBanner: 'This draft is closed. Results can still be fixed for a while.',
+  closedUntil: 'This draft is closed. Results can still be fixed until',
   frozenBanner: 'This draft is frozen. It is a record now.',
   notLasting: 'This browser cannot save your host link. Keep the link somewhere safe.',
   sending: 'Sending',
@@ -70,13 +71,19 @@ export const HOST_LABEL = {
   playerPage: 'Open your player page',
   playerView: 'Open the player view',
   deadHead: 'This host link no longer works.',
-  deadBody: 'A host may have turned it off, or it was never a link for this draft.',
+  deadBody: 'A host may have turned it off, or it was never a link for this draft. If you have another host link for it, paste it below.',
   frozenHead: 'Host links stop when the fix window ends.',
   frozenBody: 'This draft is a record now. Anyone with its address can read it.',
   noLinkHead: 'This device has no host link for this draft.',
-  noLinkBody: 'Open your saved host link on this device and the console comes back. If you have the link as text, paste it on the drafts home page.',
+  noLinkBody: 'Open your saved host link on this device and the console comes back. If you have the link as text, paste it below.',
   noDraftHead: 'Open your host link to run a draft.',
-  noDraftBody: 'The link you saved when you started the draft brings the console back. If you have it as text, paste it on the drafts home page.',
+  noDraftBody: 'The link you saved when you started the draft brings the console back. If you have it as text, paste it below.',
+  pasteLabel: 'Paste your host link',
+  pasteHint: 'The whole link, as you saved it. It stays on this device.',
+  pasteOpen: 'Open',
+  linksHead: 'Your host links on this device',
+  linkUntitled: 'Draft',
+  linkOpen: 'Open the console',
   home: 'Go to the drafts home page',
   startDraft: 'Start a new draft',
   forgetLink: 'Forget this host link',
@@ -110,6 +117,10 @@ export const HOST_LABEL = {
   mark: 'Mark to remove',
   unmark: 'Marked to remove',
   notRankedYet: 'Not ranked yet:',
+  showGroup: 'Which players to list',
+  showAll: 'Everyone',
+  showUnranked: 'Not ranked',
+  allRanked: 'Everyone here has ranked.',
   phones: 'Phones',
   noPhones: 'No phone holds this name. Enter their results from Pods.',
   confirmPhone: 'Confirm this phone',
@@ -134,7 +145,7 @@ export const HOST_LABEL = {
   planHead: 'A seat plan is stored',
   planStale: 'Players or rankings changed since this plan was made.',
   planOld: 'This seat plan was made by another version of the drafts tool. Go back to open, then seat everyone from the preview.',
-  planReload: 'This page is older than the seat plan. Reload it.',
+  planReload: 'This page is out of date. Reload it, then seat everyone again.',
   podsLabel: 'Pods',
   podsAuto: 'Auto',
   podsHint: 'Auto makes one pod up to 11 players, then pods of about 8, one Cube a pod.',
@@ -181,6 +192,8 @@ export const HOST_LABEL = {
   reopenPod: 'Reopen pod',
   reopenToChange: 'Reopen pod to change a result',
   playRound: 'Play this round for me',
+  playRoundSkip: 'Play it, but leave matches with a phone',
+  playRoundHint: 'The second choice leaves your own match, and any match a player with a phone sits in, for them to send.',
   lateHead: 'Waiting for a seat',
   lateWarn: 'Rounds already paired count as losses for a late player.',
   tooMany: 'More players than the pods can take? Seat them late, or start a second draft.',
@@ -290,27 +303,10 @@ const note = (text: string | null): Safe | null => (text === null || text === ''
 const warn = (text: string): Safe => html`<p class="dr-h-warn">${ICON.alert}<span>${text}</span></p>`;
 const sheetHead = (text: string): Safe => html`<h3 class="dr-h-sheet__head">${text}</h3>`;
 
-/**
- * A QR code as one SVG path in module units, Walnut on nothing, with a 4-module quiet zone. Drawn from the matrix
- * here, through the escaping template, so it is safe markup whatever shape the encoder's own SVG helper returns.
- * Null when the text is too long for the encoder.
- */
+/** A QR code from the encoder's own picture: Walnut modules and a 4-module quiet zone. Null when the text is too long to encode. */
 export function qrPicture(text: string, label: string): Safe | null {
   try {
-    const { size, dark } = qrMatrix(text);
-    const quiet = 4;
-    let d = '';
-    for (let y = 0; y < size; y += 1) {
-      for (let x = 0; x < size; x += 1) {
-        if (!dark[y * size + x]) continue;
-        let end = x + 1;
-        while (end < size && dark[y * size + end]) end += 1;
-        d += `M${x + quiet} ${y + quiet}h${end - x}v1h${x - end}z`;
-        x = end;
-      }
-    }
-    const box = size + quiet * 2;
-    return html`<svg class="qr" viewBox="0 0 ${box} ${box}" role="img" aria-label="${label}" shape-rendering="crispEdges"><path fill="#2B1E16" d="${d}" /></svg>`;
+    return qrSvg(text, { label });
   } catch {
     return null;
   }
@@ -344,13 +340,15 @@ function shownPod(cx: Cx): PodNow | null {
 
 // ---------- the frame: top, banner, strip, status, nav ----------
 
-function topPart(model: HostModel): Safe {
+function topPart(model: HostModel): Safe | null {
   const snap = model.snapshot;
-  if (snap === null) return html`<h2 class="dr-title">${L.opening}</h2>`;
+  // With no draft to open (no link in the address), the bar keeps the app's own name.
+  if (snap === null) return model.ui.linkState === 'live' ? html`<h2 class="dr-title">${L.opening}</h2>` : null;
   const status = snap.draft.status;
   const chip = status === 'live' ? html`<span class="dr-chip dr-chip--live">${L.live}</span>` : html`<span class="dr-chip dr-chip--closed">${status === 'closed' ? L.closed : L.frozen}</span>`;
   const role = snap.host === null ? null : html`<span class="dr-chip">${snap.host.role === 'host' ? L.mainHost : L.coHost}</span>`;
-  return html`<h2 class="dr-title">${snap.draft.title}</h2>${chip}${role}${snap.draft.practice ? html`<span class="dr-chip dr-chip--practice">${L.practice}</span>` : null}`;
+  // The chips are one group, so on a narrow phone they drop to a second line together and the title keeps the first.
+  return html`<h2 class="dr-title">${snap.draft.title}</h2><span class="dr-h-topchips">${chip}${role}${snap.draft.practice ? html`<span class="dr-chip dr-chip--practice">${L.practice}</span>` : null}</span>`;
 }
 
 function bannerPart(model: HostModel): Safe | null {
@@ -360,7 +358,12 @@ function bannerPart(model: HostModel): Safe | null {
   if (model.net.conn === 'reconnecting') lines.push(html`<p class="dr-h-banner__line">${L.reconnecting}</p>`);
   const snap = model.snapshot;
   if (snap !== null && snap.host !== null) {
-    if (snap.draft.status === 'closed') lines.push(html`<p class="dr-h-banner__line">${L.closedBanner}</p>`);
+    if (snap.draft.status === 'closed') {
+      // The date is said here too: an open dispute takes the Now card, which would otherwise be the only place for it.
+      const ends = fixWindowEnds(snap);
+      const until = ends === null ? '' : dayTimeText(ends);
+      lines.push(html`<p class="dr-h-banner__line">${until === '' ? L.closedBanner : `${L.closedUntil} ${until}.`}</p>`);
+    }
     if (!model.lasting) lines.push(html`<p class="dr-h-banner__line">${L.notLasting}</p>`);
   }
   if (snap !== null && snap.draft.status === 'frozen') lines.push(html`<p class="dr-h-banner__line">${L.frozenBanner}</p>`);
@@ -578,10 +581,19 @@ function playersMain(cx: Cx): Safe {
   const ranked = rows.filter((row) => row.ranking === 'ranked' || row.ranking === 'host').length;
   const unranked = rows.filter((row) => row.ranking === 'none');
   const counts = showRanking ? `${rows.length} here, ${ranked} ranked` : `${rows.length} here`;
+  // "Show unranked" lists only the players with no ranking, in join order. It means nothing once rankings are done with.
+  const onlyUnranked = showRanking && cx.model.ui.unranked === true;
+  // A player marked for removal stays in the list under the filter, so "Remove N players" never counts a hidden row.
+  const shown = onlyUnranked ? rows.filter((row) => row.ranking === 'none' || picked.includes(row.id)) : rows;
+  const filter = !showRanking
+    ? null
+    : html`<div class="dr-h-filter" role="group" aria-label="${L.showGroup}"><span class="dr-h-seg"><button type="button" class="dr-h-seg__btn" data-act="${HOST_ACT.showAllPlayers}" aria-pressed="${onlyUnranked ? 'false' : 'true'}">${L.showAll} <span class="dr-h-seg__n">${rows.length}</span></button><button type="button" class="dr-h-seg__btn" data-act="${HOST_ACT.showUnranked}" aria-pressed="${onlyUnranked ? 'true' : 'false'}">${L.showUnranked} <span class="dr-h-seg__n">${unranked.length}</span></button></span></div>`;
   const list =
     rows.length === 0
       ? html`<p class="dr-h-empty">${L.nobody}</p>`
-      : html`<ul class="dr-h-roster" role="list">${rows.map((row) => {
+      : shown.length === 0
+        ? html`<p class="dr-h-empty">${L.allRanked}</p>`
+        : html`<ul class="dr-h-roster" role="list">${shown.map((row) => {
           const marked = picked.includes(row.id);
           const device = row.contested
             ? html`<span class="dr-chip dr-chip--warn">${ICON.alert}${L.needsConfirming}</span>`
@@ -605,8 +617,8 @@ function playersMain(cx: Cx): Safe {
       : tooMany
         ? html`<p class="dr-h-removebar">${warn(L.removeLimit)}</p>`
         : html`<p class="dr-h-actions dr-h-removebar">${button(HOST_ACT.removePlayers, `Remove ${count(picked.length, 'player', 'players')}`, {}, 'ghost')}</p>`;
-  const missing = unranked.length === 0 ? null : html`<p class="dr-h-unranked"><strong>${L.notRankedYet}</strong> ${listText(unranked.map((row) => row.handle))}.</p>`;
-  return html`<div class="dr-h-view dr-stack">${alertLine(cx)}${note(cx.model.ui.note)}<section class="card dr-stack"><h3 class="dr-h-head">${L.roster} <span class="dr-h-count">${counts}</span></h3>${missing}${list}${removeBar}<p class="dr-hint">${L.noPhoneHelp}</p></section></div>`;
+  const missing = unranked.length === 0 || onlyUnranked ? null : html`<p class="dr-h-unranked"><strong>${L.notRankedYet}</strong> ${listText(unranked.map((row) => row.handle))}.</p>`;
+  return html`<div class="dr-h-view dr-stack">${alertLine(cx)}${note(cx.model.ui.note)}<section class="card dr-stack"><h3 class="dr-h-head">${L.roster} <span class="dr-h-count">${counts}</span></h3>${filter}${missing}${list}${removeBar}<p class="dr-hint">${L.noPhoneHelp}</p></section></div>`;
 }
 
 // ---------- Seats: the open preview, a found plan, Cubes ----------
@@ -778,7 +790,10 @@ function fixMenu(cx: Cx, now: PodNow): Safe | null {
     if (cx.live && latest > 0) tools.push(button(HOST_ACT.undoRound, `Take back round ${latest}`, { pod: pod.id, round: String(latest) }));
     if (cx.live && now.clock.state !== 'idle') tools.push(button(HOST_ACT.resetClock, L.resetClock, { pod: pod.id, round: String(pod.timer.round) }));
     if (latest > 0 && (now.stage === 'pair' || now.stage === 'finish')) tools.push(button(HOST_ACT.finishPod, now.stage === 'pair' ? `${L.finishPod} early` : L.finishPod, { pod: pod.id }));
-    if (cx.live && cx.snap.draft.practice && (now.stage === 'open' || now.stage === 'time')) tools.push(button(HOST_ACT.practiceRound, L.playRound, { pod: pod.id }));
+    if (cx.live && cx.snap.draft.practice && (now.stage === 'open' || now.stage === 'time')) {
+      tools.push(button(HOST_ACT.practiceRound, L.playRound, { pod: pod.id }));
+      tools.push(button(HOST_ACT.practiceRound, L.playRoundSkip, { pod: pod.id, value: 'skip' }));
+    }
   }
   if (tools.length === 0) return null;
   return html`<details class="dr-h-fix"><summary>${L.fix}</summary><div class="dr-h-fix__tools">${tools}</div></details>`;
@@ -886,11 +901,13 @@ function moreMain(cx: Cx): Safe {
     : main
       ? html`<section class="card dr-stack"><h3 class="dr-h-head">${L.closeDraft}</h3><p>${L.closeDoes}</p><p class="dr-h-actions">${button(HOST_ACT.close, L.closeDraft)}</p></section>`
       : html`<section class="card dr-stack"><h3 class="dr-h-head">${L.closeDraft}</h3><p>${L.cannotClose}${closes === '' ? null : ` It closes on its own at ${closes}.`}</p></section>`;
+  const playing = cx.pods.filter((now) => now.stage === 'open' || now.stage === 'time');
   const practice =
     cx.live && cx.snap.draft.practice
-      ? html`<section class="card dr-stack"><h3 class="dr-h-head">${L.practiceHead}</h3><p>${L.practiceHint}</p><p class="dr-h-actions">${cx.seatsOut ? null : button(HOST_ACT.practiceFill, L.practiceFill)}${cx.pods
-          .filter((now) => now.stage === 'open' || now.stage === 'time')
-          .map((now) => button(HOST_ACT.practiceRound, `${L.playRound}: pod ${now.pod.table}`, { pod: now.pod.id }))}</p></section>`
+      ? html`<section class="card dr-stack"><h3 class="dr-h-head">${L.practiceHead}</h3><p>${L.practiceHint}</p>${cx.seatsOut ? null : html`<p class="dr-h-actions">${button(HOST_ACT.practiceFill, L.practiceFill)}</p>`}${playing.map(
+          (now) =>
+            html`<p class="dr-h-actions">${button(HOST_ACT.practiceRound, `${L.playRound}: pod ${now.pod.table}`, { pod: now.pod.id })}${button(HOST_ACT.practiceRound, `${L.playRoundSkip}: pod ${now.pod.table}`, { pod: now.pod.id, value: 'skip' }, 'quiet')}</p>`,
+        )}${playing.length === 0 ? null : html`<p class="dr-hint">${L.playRoundHint}</p>`}</section>`
       : null;
   const href = `${PAGES.home}${routeHash({ slug: cx.snap.draft.slug, view: null, pod: null })}`;
   return html`<div class="dr-h-view dr-stack">${alertLine(cx)}${note(cx.model.ui.note)}${closing}<section class="card dr-stack"><h3 class="dr-h-head">${L.linkHead}</h3><div class="dr-h-menu"><button type="button" class="dr-h-menu__item" data-act="${HOST_ACT.showLink}">${L.showLink}</button><button type="button" class="dr-h-menu__item" data-act="${HOST_ACT.forgetLink}">${L.forgetHere}</button><button type="button" class="dr-h-menu__item" role="switch" aria-checked="${cx.model.ui.wake ? 'true' : 'false'}" data-act="${HOST_ACT.wake}"><span>${L.wake}</span><span class="dr-h-switch__state">${cx.model.ui.wake ? L.on : L.off}</span></button><a class="dr-h-menu__item" href="${href}">${L.playerView}</a></div><p class="dr-hint">${L.forgetHint}</p></section>${practice}</div>`;
@@ -898,11 +915,34 @@ function moreMain(cx: Cx): Safe {
 
 // ---------- no link, a dead link ----------
 
+/** The paste box for a host link. It reads UI state only. The link is never drawn back anywhere but this field. */
+function pasteBox(model: HostModel): Safe {
+  const typed = typeof model.ui.pasted === 'string' ? model.ui.pasted : '';
+  const error = typeof model.ui.pasteError === 'string' && model.ui.pasteError !== '' ? model.ui.pasteError : null;
+  return html`<div class="dr-field dr-h-paste"><label class="dr-label" for="dr-h-paste">${L.pasteLabel}</label><div class="dr-h-inline"><input id="dr-h-paste" class="dr-input" type="text" data-field="pasted" value="${typed}" autocapitalize="none" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="go" aria-describedby="${error === null ? 'dr-h-paste-hint' : 'dr-h-paste-hint dr-h-paste-error'}"${error === null ? null : raw(' aria-invalid="true"')} /><button type="button" class="button button--ghost" data-act="${HOST_ACT.pasteOpen}">${L.pasteOpen}</button></div><p class="dr-hint" id="dr-h-paste-hint">${L.pasteHint}</p>${error === null ? null : html`<p class="dr-error" id="dr-h-paste-error">${error}</p>`}</div>`;
+}
+
+/** "Your host links on this device": slugs and public titles only, each a plain link the fragment reader takes. */
+function hostLinksList(model: HostModel, skip: string | null): Safe | null {
+  const links = (model.hostLinks ?? []).filter((entry) => entry.slug !== skip);
+  if (links.length === 0) return null;
+  return html`<section class="card dr-narrow dr-stack dr-h-links"><h3 class="dr-h-head">${L.linksHead}</h3><ul class="dr-h-links__list" role="list">${links.map((entry) => {
+    const title = typeof entry.title === 'string' && entry.title !== '' ? entry.title : `${L.linkUntitled} ${entry.slug}`;
+    const chip =
+      entry.status === 'live'
+        ? html`<span class="dr-chip dr-chip--live">${L.live}</span>`
+        : entry.status === 'closed' || entry.status === 'frozen'
+          ? html`<span class="dr-chip dr-chip--closed">${entry.status === 'closed' ? L.closed : L.frozen}</span>`
+          : null;
+    return html`<li><a class="dr-h-links__item" href="${PAGES.host}${routeHash({ slug: entry.slug, view: null, pod: null })}" aria-label="${L.linkOpen}: ${title}"><span class="dr-h-links__name">${title}</span>${chip}</a></li>`;
+  })}</ul></section>`;
+}
+
 function lostMain(model: HostModel): Safe {
   const snap = model.snapshot;
   if (snap === null) {
     if (model.ui.linkState === 'live') return html`<section class="card dr-narrow dr-stack">${note(model.ui.note)}<h3 class="dr-h-big">${L.opening}</h3></section>`;
-    return html`<section class="card dr-narrow dr-stack">${note(model.ui.note)}<h3 class="dr-h-big">${L.noDraftHead}</h3><p>${L.noDraftBody}</p><p class="dr-h-actions"><a class="button" href="${PAGES.create}">${L.startDraft}</a><a class="button button--ghost" href="${PAGES.home}">${L.home}</a></p></section>`;
+    return html`<div class="dr-h-lost dr-stack">${hostLinksList(model, null)}<section class="card dr-narrow dr-stack">${note(model.ui.note)}<h3 class="dr-h-big">${L.noDraftHead}</h3><p>${L.noDraftBody}</p>${pasteBox(model)}<p class="dr-h-actions"><a class="button" href="${PAGES.create}">${L.startDraft}</a><a class="button button--ghost" href="${PAGES.home}">${L.home}</a></p></section></div>`;
   }
   const href = `${PAGES.home}${routeHash({ slug: snap.draft.slug, view: null, pod: null })}`;
   const frozen = snap.draft.status === 'frozen';
@@ -911,9 +951,10 @@ function lostMain(model: HostModel): Safe {
   const dead = model.ui.linkState === 'dead';
   const headText = frozen ? L.frozenHead : dead ? L.deadHead : L.noLinkHead;
   const body = frozen ? L.frozenBody : dead ? L.deadBody : L.noLinkBody;
-  return html`<section class="card dr-narrow dr-stack">${note(model.ui.note)}<p class="eyebrow">${snap.draft.title}</p><h3 class="dr-h-big">${headText}</h3><p>${body}</p><p class="dr-h-actions"><a class="button" href="${href}">${L.playerView}</a>${
+  // A frozen draft takes no host link, so it gets no paste box. Every other lost screen does (section 4.10).
+  return html`<div class="dr-h-lost dr-stack"><section class="card dr-narrow dr-stack">${note(model.ui.note)}<p class="eyebrow">${snap.draft.title}</p><h3 class="dr-h-big">${headText}</h3><p>${body}</p>${frozen ? null : pasteBox(model)}<p class="dr-h-actions"><a class="button" href="${href}">${L.playerView}</a>${
     dead && !frozen ? button(HOST_ACT.forgetLink, L.forgetLink) : null
-  }${frozen ? null : html`<a class="button button--ghost" href="${PAGES.home}">${L.home}</a>`}</p></section>`;
+  }${frozen ? null : html`<a class="button button--ghost" href="${PAGES.home}">${L.home}</a>`}</p></section>${frozen ? null : hostLinksList(model, snap.draft.slug)}</div>`;
 }
 
 // ---------- sheets ----------
@@ -966,7 +1007,7 @@ function resultSheet(cx: Cx, sheet: Extract<HostSheet, { kind: 'result' }>): Saf
   const dropped = now.pod.state.players.some((player) => (player.id === match.a || player.id === match.b) && player.droppedAfter !== null);
   const canClear = cx.live && match.result !== null && latest && !dropped;
   const mine = cx.me !== null && (match.a === cx.me || match.b === cx.me);
-  return html`${sheetHead(`Pod ${now.pod.table}, round ${sheet.round}, match ${match.table ?? ''}`)}<p class="dr-h-lead">${a} and ${b}</p>${match.result === null ? null : html`<p class="dr-hint">Now: ${resultText(match, cx.names)}${sourceWords(match.reportedBy, cx.names) === '' ? null : `, ${sourceWords(match.reportedBy, cx.names)}`}.</p>`}${scorePad({ a, b }, { more: false, host: true })}<p class="dr-hint">${mine ? L.ownMatch : L.byHost}</p><p class="dr-h-actions">${canClear ? button(HOST_ACT.clearResult, L.clearResult) : null}${closeButton(L.cancel)}</p>`;
+  return html`${sheetHead(`Pod ${now.pod.table}, round ${sheet.round}, match ${match.table ?? ''}`)}<p class="dr-h-lead">${a} and ${b}</p>${match.result === null ? null : html`<p class="dr-hint">Now: ${resultText(match, cx.names)}${sourceWords(match.reportedBy, cx.names) === '' ? null : `, ${sourceWords(match.reportedBy, cx.names)}`}.</p>`}${scorePad({ a, b }, { more: false, host: true, match: { podId: now.pod.id, round: sheet.round, a: match.a, b: match.b as PlayerId } })}<p class="dr-hint">${mine ? L.ownMatch : L.byHost}</p><p class="dr-h-actions">${canClear ? button(HOST_ACT.clearResult, L.clearResult) : null}${closeButton(L.cancel)}</p>`;
 }
 
 function settleSheet(cx: Cx, sheet: Extract<HostSheet, { kind: 'settle' }>): Safe {

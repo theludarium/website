@@ -3,7 +3,8 @@
 // `main` is one fixed frame of holders and each nested part is drawn by itself, so typing in one field never
 // replaces another: `new.setup`, `new.cubes`, `new.options`, `new.more`, `new.key`, `new.check` and `new.send`.
 // The host key field and the human check sit in parts whose markup does not change while the rest is typed, so
-// the key stays in its field for a retry and the check keeps its widget. The host key carries no `data-field`: the
+// the key stays in its field for a retry and the check keeps its widget. The frame is a real form that posts nowhere,
+// so a password manager offers to save and fill the key. The host key carries no `data-field`: the
 // controller reads it from the element at send and it never enters the model. After the draft is made, `main`
 // shows the link once, with `new.qr` (the link as a QR code for a second device) and `new.done` (the tick box and
 // the way on). Spec: docs/drafts/PAGES.md sections 4.1, 5.6, 14 and 15.
@@ -14,7 +15,7 @@ import { NEW_ACT } from './acts.ts';
 import { html, raw } from './html.ts';
 import type { Safe } from './html.ts';
 import type { NewModel, NewPick } from './model.ts';
-import { qrMatrix } from './qr.ts';
+import { qrSvg } from './qr.ts';
 import type { Parts } from './render-player.ts';
 import { ownerLine, qrCard } from './render-pod.ts';
 
@@ -23,6 +24,7 @@ export type { Parts };
 /** The create page's own labels. */
 export const NEW_LABEL = {
   lead: 'Name the night, pick the Cubes, and you get a host link and a door code for the room.',
+  formLabel: 'Start a Cube draft',
   lastSetup: 'Use my last setup',
   title: 'Title',
   titleHint: 'Optional. Players see it when they join.',
@@ -101,23 +103,10 @@ function errorOf(model: NewModel, code: string): string | null {
 
 const errorLine = (id: string, text: string | null): Safe | null => (text === null ? null : html`<p class="dr-error" id="${id}">${text}</p>`);
 
-/** The QR code of a link as one SVG path, through the escaping template. Null when the link is too long to encode. */
+/** The QR code of a link, from the encoder's own picture. Null when the link is too long to encode. */
 function qrPicture(text: string, label: string): Safe | null {
   try {
-    const { size, dark } = qrMatrix(text);
-    const quiet = 4;
-    let d = '';
-    for (let y = 0; y < size; y += 1) {
-      for (let x = 0; x < size; x += 1) {
-        if (!dark[y * size + x]) continue;
-        let end = x + 1;
-        while (end < size && dark[y * size + end]) end += 1;
-        d += `M${x + quiet} ${y + quiet}h${end - x}v1h${x - end}z`;
-        x = end;
-      }
-    }
-    const box = size + quiet * 2;
-    return html`<svg class="qr" viewBox="0 0 ${box} ${box}" role="img" aria-label="${label}" shape-rendering="crispEdges"><path fill="#2B1E16" d="${d}" /></svg>`;
+    return qrSvg(text, { label });
   } catch {
     return null;
   }
@@ -127,9 +116,9 @@ const pickKey = (pick: NewPick): string => ('libraryId' in pick ? `l:${pick.libr
 
 // ---------- the form, part by part ----------
 
-function setupPart(model: NewModel): Safe {
+function setupPart(model: NewModel, lastSetup: boolean): Safe {
   const error = errorOf(model, 'title');
-  return html`<div class="dr-stack"><p class="dr-n-quiet"><button type="button" class="dr-quiet" data-act="${NEW_ACT.lastSetup}">${L.lastSetup}</button></p><div class="dr-field"><label class="dr-label" for="dr-n-title">${L.title}</label><input id="dr-n-title" class="dr-input" type="text" data-field="title" value="${model.title}" maxlength="${DRAFT_LIMITS.title}" placeholder="${L.titlePlaceholder}" autocomplete="off" enterkeyhint="next" aria-describedby="${error === null ? 'dr-n-title-hint' : 'dr-n-title-hint dr-n-title-error'}"${error === null ? null : raw(' aria-invalid="true"')} /><p class="dr-hint" id="dr-n-title-hint">${L.titleHint}</p>${errorLine('dr-n-title-error', error)}</div></div>`;
+  return html`<div class="dr-stack">${lastSetup ? html`<p class="dr-n-quiet"><button type="button" class="dr-quiet" data-act="${NEW_ACT.lastSetup}">${L.lastSetup}</button></p>` : null}<div class="dr-field"><label class="dr-label" for="dr-n-title">${L.title}</label><input id="dr-n-title" class="dr-input" type="text" data-field="title" value="${model.title}" maxlength="${DRAFT_LIMITS.title}" placeholder="${L.titlePlaceholder}" autocomplete="off" enterkeyhint="next" aria-describedby="${error === null ? 'dr-n-title-hint' : 'dr-n-title-hint dr-n-title-error'}"${error === null ? null : raw(' aria-invalid="true"')} /><p class="dr-hint" id="dr-n-title-hint">${L.titleHint}</p>${errorLine('dr-n-title-error', error)}</div></div>`;
 }
 
 function pickRow(pick: NewPick, i: number, last: number): Safe {
@@ -225,18 +214,24 @@ function sendPart(model: NewModel): Safe {
   const lines = [retry, over, ...rest, down].filter((text): text is string => text !== null);
   const none = model.picks.length === 0;
   const mainButton = sending
-    ? html`<button type="button" class="button dr-n-start" data-act="${NEW_ACT.start}" data-working disabled>${L.starting}</button>`
+    ? html`<button type="submit" class="button dr-n-start" data-act="${NEW_ACT.start}" data-working disabled>${L.starting}</button>`
     : over !== null
-      ? html`<button type="button" class="button dr-n-start" data-act="${NEW_ACT.startOver}">${L.startOver}</button>`
+      ? html`<button type="submit" class="button dr-n-start" data-act="${NEW_ACT.startOver}">${L.startOver}</button>`
       : retry !== null
-        ? html`<button type="button" class="button dr-n-start" data-act="${NEW_ACT.retry}">${L.retry}</button>`
-        : html`<button type="button" class="button dr-n-start" data-act="${NEW_ACT.start}"${none ? raw(' aria-disabled="true" aria-describedby="dr-n-need"') : null}>${L.start}</button>`;
+        ? html`<button type="submit" class="button dr-n-start" data-act="${NEW_ACT.retry}">${L.retry}</button>`
+        : html`<button type="submit" class="button dr-n-start" data-act="${NEW_ACT.start}"${none ? raw(' aria-disabled="true" aria-describedby="dr-n-need"') : null}>${L.start}</button>`;
   return html`<div class="dr-stack dr-n-send">${lines.length === 0 ? null : html`<div class="dr-n-errors" role="alert">${lines.map((text) => html`<p class="dr-n-errors__line">${ICON.alert}<span>${text}</span></p>`)}</div>`}${mainButton}${none && !sending ? html`<p class="dr-hint" id="dr-n-need">${L.needCube}</p>` : null}</div>`;
 }
 
-/** One fixed frame while the form is up: the same string whatever is typed, so no holder is ever replaced. */
+/**
+ * One fixed frame while the form is up: the same string whatever is typed, so no holder is ever replaced. The card
+ * is a real form, so a password manager sees the account name and the host key as a sign-in and offers to save and
+ * fill them. It has no `action` and posts nowhere: the page's policy has `form-action 'none'`, the controller stops
+ * every submit, and `method="post"` keeps the key out of the address even if neither held. The one submit button
+ * is the Start button, which the controller reads as a tap like any other.
+ */
 function formMain(): Safe {
-  return html`<section class="card dr-n-form dr-stack"><p class="dr-n-lead">${L.lead}</p><div data-part="new.setup"></div><div data-part="new.cubes"></div><div data-part="new.options"></div><div data-part="new.more"></div><div data-part="new.key"></div><div data-part="new.check"></div><div data-part="new.send"></div></section>`;
+  return html`<form class="card dr-n-form dr-stack" method="post" novalidate data-new-form aria-label="${L.formLabel}"><p class="dr-n-lead">${L.lead}</p><div data-part="new.setup"></div><div data-part="new.cubes"></div><div data-part="new.options"></div><div data-part="new.more"></div><div data-part="new.key"></div><div data-part="new.check"></div><div data-part="new.send"></div></form>`;
 }
 
 // ---------- the save-your-link step ----------
@@ -265,8 +260,11 @@ function troubleMain(why: string): Safe {
 
 // ---------- the whole page ----------
 
-/** Every part of the create page for one model. */
-export function renderNew(model: NewModel): Parts {
+/**
+ * Every part of the create page for one model. `opts.lastSetup` is whether this device has a saved setup
+ * (`store.hasSetup()`): "Use my last setup" is left out when it is false. Left out, the button shows.
+ */
+export function renderNew(model: NewModel, opts: { lastSetup?: boolean } = {}): Parts {
   const parts: Record<string, Safe | null> = {
     main: null,
     sheet: null,
@@ -291,7 +289,7 @@ export function renderNew(model: NewModel): Parts {
     return parts;
   }
   parts.main = formMain();
-  parts['new.setup'] = setupPart(model);
+  parts['new.setup'] = setupPart(model, opts.lastSetup !== false);
   parts['new.cubes'] = cubesPart(model);
   parts['new.options'] = optionsPart(model);
   parts['new.more'] = morePart(model);

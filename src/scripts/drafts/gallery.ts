@@ -1,4 +1,4 @@
-// The gallery entry (lane E): every screen of the Cube drafts pages, drawn from recorded snapshots, for review in
+// The gallery entry (lanes E and C): every screen of the Cube drafts pages, drawn from recorded snapshots, for review in
 // light and dark at phone width. It opens no session, makes no request and stores nothing. A moment picker, a viewer
 // picker and a few switches build a model by hand; the same render modules and the same painter as the real pages
 // draw it. The tab bar, the pod chips and the sheets answer taps, so a reviewer can walk a screen. Nothing else
@@ -21,7 +21,7 @@ import { renderPlayer } from '@/lib/drafts/client/render-player';
 import { qrCard } from '@/lib/drafts/client/render-pod';
 import { joinLink } from '@/lib/drafts/client/route';
 import { playerPhase } from '@/lib/drafts/client/select';
-import type { MineEntry } from '@/lib/drafts/client/store';
+import type { HostLinkEntry, MineEntry } from '@/lib/drafts/client/store';
 import type { Snapshot } from '@/lib/drafts/shared';
 import { onAct, onField, painter } from '@/scripts/drafts/dom';
 
@@ -112,6 +112,16 @@ const THEMES: readonly Option[] = [
   { value: 'dark', label: 'Dark' },
 ];
 
+/** Screens that need a switch no snapshot carries. Each one says which page it is for. */
+const EXTRAS: readonly Option[] = [
+  { value: 'none', label: 'Nothing extra' },
+  { value: 'save-data', label: 'Player: a phone that saves data (no pictures)' },
+  { value: 'refused', label: 'Player: a refused field (use with the join form)' },
+  { value: 'unranked', label: 'Host: only the players not ranked (Players tab)' },
+  { value: 'no-link', label: 'Host: no host link on this device' },
+  { value: 'bad-paste', label: 'Host: a refused pasted link' },
+];
+
 const QR_WORDS = {
   head: 'QR check',
   caption: 'The join link for this moment, as a host shows it.',
@@ -123,6 +133,14 @@ const QR_WORDS = {
   noReader: 'This browser has no QR reader of its own. Scan the code with a phone to check it.',
   long: 'The join link at this address is too long for the code.',
 } as const;
+
+const CONTROL_WORDS = {
+  more: 'More choices',
+  about: 'Every screen here is drawn from a recorded practice night. Nothing on this page is sent or stored. The players and Cubes are invented.',
+} as const;
+
+/** From this width the pickers sit beside the frame, so they all start open. The same width as base.css uses. */
+const WIDE = '(min-width: 60rem)';
 
 /** An id for the write the gallery pretends is waiting. It is never sent anywhere. */
 const HELD_ID = 'gallery-held-write';
@@ -140,9 +158,12 @@ const state = {
   line: 'ok',
   names: 'recorded',
   theme: 'device',
+  extra: 'none',
   podId: null as string | null,
   more: false,
   eventStandings: false,
+  /** Whether "More choices" is open. Shut on a phone at first, so the drawn screen is near the top. */
+  choices: false,
   /** What the browser's reader made of the QR code, keyed by the text it should hold. */
   qr: { text: '', note: '' },
 };
@@ -267,7 +288,8 @@ function playerModel(at: Moment): PlayerModel {
     watching: state.screen === 'watch',
     ballot: null,
     score: { more: state.more, won: 2, lost: 0, drawn: 1 },
-    fieldError: null,
+    fieldError: state.extra === 'refused' ? 'That name is taken at this draft. Pick another.' : null,
+    fieldErrorAt: state.extra === 'refused' ? 'handle' : null,
     note: null,
     clockChangedAt: null,
     wake: false,
@@ -285,6 +307,8 @@ function playerModel(at: Moment): PlayerModel {
     hostHere: false,
     standalone: false,
     library: null,
+    saveData: state.extra === 'save-data',
+    origin: location.origin,
   };
 }
 
@@ -344,14 +368,22 @@ function previewFor(snapshot: Snapshot): Preview | null {
   }
 }
 
+/** A short "Your host links on this device" list, from the recorded nights. Slugs and titles only. */
+function hostLinksFor(nowMs: number): HostLinkEntry[] {
+  return mineFor(nowMs).map((entry, i) => ({ slug: entry.slug, title: i === 1 ? null : entry.title, status: i === 1 ? null : entry.status, seenAt: i === 1 ? null : entry.seenAt }));
+}
+
 function hostModel(at: Moment): HostModel {
-  const snapshot = dressed(at.views.host);
-  const nowMs = timeOf(snapshot);
+  const noLink = state.extra === 'no-link' || state.extra === 'bad-paste';
+  const recorded = dressed(at.views.host);
+  const nowMs = timeOf(recorded);
+  // With no host link there is no draft to show: the page has only the paste box and the links this device holds.
+  const snapshot = noLink ? null : recorded;
   const tab = state.hostTab === 'door' || state.hostTab === 'players' || state.hostTab === 'seats' || state.hostTab === 'more' ? state.hostTab : 'now';
   const ui: HostUi = {
     tab,
     podId: state.podId,
-    sheet: hostSheet(snapshot),
+    sheet: noLink ? null : hostSheet(recorded),
     addName: '',
     cubeName: '',
     picked: [],
@@ -361,7 +393,10 @@ function hostModel(at: Moment): HostModel {
     note: null,
     report: [],
     wake: false,
-    linkState: snapshot.host === null ? 'dead' : 'live',
+    linkState: noLink ? 'none' : recorded.host === null ? 'dead' : 'live',
+    pasted: state.extra === 'bad-paste' ? `${location.origin}${PAGES.home}#d=K7M2QX9BTW` : '',
+    pasteError: state.extra === 'bad-paste' ? 'That is a player link. A host link is longer: it holds the key that runs the draft.' : null,
+    unranked: state.extra === 'unranked',
   };
   return {
     snapshot,
@@ -371,9 +406,10 @@ function hostModel(at: Moment): HostModel {
     offsetMs: 0,
     nowMs,
     origin: location.origin,
-    preview: previewFor(at.views.host),
+    preview: noLink ? null : previewFor(at.views.host),
     lasting: true,
     library: null,
+    hostLinks: noLink ? hostLinksFor(nowMs) : [],
   };
 }
 
@@ -448,11 +484,17 @@ function controls(at: Moment | null): Safe {
   const host = state.viewer === 'host';
   const moments = MOMENTS.map((item) => ({ value: item.name, label: item.label }));
   const viewers = VIEWERS.filter((option) => option.value !== 'contested' || (at !== null && at.views.contested !== null));
-  return html`<div class="dr-stack"><section class="card dr-stack"><p class="dr-hint">Every screen here is drawn from a recorded practice night. Nothing on this page is sent or stored. The players and Cubes are invented.</p>${picker('moment', 'Moment', moments, state.moment)}${picker('viewer', 'Who is looking', viewers, state.viewer)}${
+  // Two pickers stay in view; the rest fold away, so a phone shows a drawn screen first, not a column of pickers.
+  return html`<section class="card dr-gallery__card"><div class="dr-gallery__picks">${picker('moment', 'Moment', moments, state.moment)}${picker('viewer', 'Who is looking', viewers, state.viewer)}</div><details class="dr-gallery__more" data-gallery-more${state.choices ? raw(' open') : null}><summary>${CONTROL_WORDS.more}</summary><div class="dr-gallery__picks">${
     host
       ? html`${picker('hostTab', 'Tab', HOST_TABS, state.hostTab)}${picker('hostSheet', 'Sheet', HOST_SHEETS, state.hostSheet)}`
       : html`${picker('screen', 'Screen', SCREENS, state.screen)}${picker('tab', 'Tab', PLAYER_TABS, state.tab)}${picker('sheet', 'Sheet', PLAYER_SHEETS, state.sheet)}`
-  }${picker('line', 'The line to the server', LINES, state.line)}${picker('names', 'Names', NAMES, state.names)}${picker('theme', 'Theme', THEMES, state.theme)}<p class="dr-hint"><a href="${PAGES.home}">Drafts home</a></p></section>${qrPanel(at)}</div>`;
+  }${picker('line', 'The line to the server', LINES, state.line)}${picker('names', 'Names', NAMES, state.names)}${picker('theme', 'Theme', THEMES, state.theme)}${picker('extra', 'Extra', EXTRAS, state.extra)}</div></details></section>`;
+}
+
+/** Below the frame on a phone, beside it on a laptop: what the gallery is, the QR check and the way home. */
+function extras(at: Moment | null): Safe {
+  return html`<div class="dr-stack"><p class="dr-hint">${CONTROL_WORDS.about}</p>${qrPanel(at)}<p class="dr-hint"><a href="${PAGES.home}">Drafts home</a></p></div>`;
 }
 
 // ---------- drawing ----------
@@ -475,7 +517,7 @@ function draw(): void {
     }
   }
   // Every outer slot is named, so what the last view left behind is cleared.
-  paints.paint({ ...EMPTY_FRAME, ...parts, controls: controls(at) });
+  paints.paint({ ...EMPTY_FRAME, ...parts, controls: controls(at), extras: extras(at) });
 }
 
 function setTheme(): void {
@@ -499,7 +541,12 @@ function act(name: PlayerAct | HostAct, el: HTMLElement): void {
   } else if (name === PLAYER_ACT.closeSheet || name === PLAYER_ACT.stay) {
     if (host) state.hostSheet = 'none';
     else state.sheet = 'none';
-  } else if (!host && name === PLAYER_ACT.me) state.sheet = 'me';
+  } else if (host && name === HOST_ACT.showUnranked) {
+    state.extra = 'unranked';
+    state.hostTab = 'players';
+    state.hostSheet = 'none';
+  } else if (host && name === HOST_ACT.showAllPlayers) state.extra = 'none';
+  else if (!host && name === PLAYER_ACT.me) state.sheet = 'me';
   else if (!host && name === PLAYER_ACT.eventStandings) state.eventStandings = data.value === 'on';
   else if (!host && name === PLAYER_ACT.scoreMore) state.more = !state.more;
   else if (!host && name === PLAYER_ACT.changeScore) state.sheet = 'pad';
@@ -553,6 +600,10 @@ function pick(field: string, value: string): void {
       if (!has(NAMES, value)) return;
       state.names = value;
       break;
+    case 'extra':
+      if (!has(EXTRAS, value)) return;
+      state.extra = value;
+      break;
     case 'theme':
       if (!has(THEMES, value)) return;
       state.theme = value;
@@ -570,6 +621,15 @@ if (stage !== null) {
   paints = painter(stage);
   onAct<PlayerAct | HostAct>(stage, (name, el) => act(name, el), page.signal);
   onField(stage, (field, value) => pick(field, value), page.signal);
+  state.choices = typeof window.matchMedia === 'function' && window.matchMedia(WIDE).matches;
+  // `toggle` does not bubble, so it is caught on the way down. The next paint then draws the block as it was left.
+  stage.addEventListener(
+    'toggle',
+    (event) => {
+      if (event.target instanceof HTMLDetailsElement && event.target.hasAttribute('data-gallery-more')) state.choices = event.target.open;
+    },
+    { capture: true, signal: page.signal },
+  );
   // A link inside a frame would leave the gallery for a page with no draft behind it.
   stage.addEventListener(
     'click',

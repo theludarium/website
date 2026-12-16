@@ -22,7 +22,7 @@ const FORM = ['new.setup', 'new.cubes', 'new.options', 'new.more', 'new.key', 'n
 const SAVE = ['new.qr', 'new.done'];
 const NAMES = ['main', 'sheet', ...FORM, ...SAVE];
 const FIELDS = ['title', 'search', 'typed', 'minutes', 'handle', 'closesAt', 'practice', 'playing'];
-const TAGS = new Set(['svg', 'path', 'div', 'span', 'p', 'ol', 'ul', 'li', 'button', 'details', 'summary', 'section', 'h2', 'label', 'input', 'fieldset', 'legend', 'figure', 'figcaption']);
+const TAGS = new Set(['svg', 'path', 'div', 'span', 'p', 'ol', 'ul', 'li', 'button', 'details', 'summary', 'section', 'h2', 'label', 'input', 'fieldset', 'legend', 'figure', 'figcaption', 'form']);
 const LINK = hostLink('https://theludarium.com', 'K7M2QX9BTW', 'Tk'.repeat(21) + 'T');
 
 const cube = (name: string, owner: string): PublicCube => ({ name, owner, listUrl: 'https://cubecobra.com/cube/list/x', location: 'Indianapolis', description: null, note: null, style: 'Vintage', cardCount: 540, updatedAt: null, lending: null, format: null, discord: null }) as unknown as PublicCube;
@@ -82,7 +82,8 @@ function check(parts: Parts, where: string, hostile = false): void {
     assert.ok(!/[<>]/.test(left), `${at}: a stray angle bracket`);
     for (const button of text.matchAll(/<button\b((?:"[^"]*"|[^">])*)>([\s\S]*?)<\/button>/g)) {
       assert.ok(/\saria-label="[^"]+"/.test(button[1]) || button[2].replace(/<[^>]*>/g, '').trim() !== '', `${at}: a button with no name`);
-      assert.ok(/\stype="button"/.test(button[1]), `${at}: a button with no type`);
+      // The Start button is the form's one submit button. Every other button is a plain one.
+      assert.ok(/\sclass="[^"]*\bdr-n-start\b[^"]*"/.test(button[1]) && name === 'new.send' ? /\stype="submit"/.test(button[1]) : /\stype="button"/.test(button[1]), `${at}: a button with the wrong type`);
     }
     for (const act of text.matchAll(/data-act="([^"]*)"/g)) assert.ok(ACTS.has(act[1]), `${at}: act ${act[1]} is not a create act`);
     for (const input of text.matchAll(/<input\b((?:"[^"]*"|[^">])*)>/g)) {
@@ -355,4 +356,42 @@ test('the labels keep the house style', () => {
     assert.ok(!/(^|[^\w-])cubes?(?![\w-])/.test(text), `${name}: Cube takes a capital`);
     assert.ok(!/\bthe host\b(?! console)/i.test(text), `${name}: "the host"`);
   }
+});
+
+test('the form is a real one that posts nowhere, so a password manager can save and fill the host key', () => {
+  const parts = renderNew(modelOf(FULL));
+  const main = parts.main?.html ?? '';
+  assert.match(main, /^<form class="card dr-n-form dr-stack" method="post" novalidate data-new-form aria-label="[^"]+">/);
+  assert.match(main, /<\/form>$/);
+  assert.ok(!/\saction=/.test(main), 'no address to post to');
+  assert.equal((main.match(/<form\b/g) ?? []).length, 1);
+  // Every holder, the account name and the key among them, sits inside the form.
+  const inside = /<form\b[^>]*>([\s\S]*)<\/form>/.exec(main)?.[1] ?? '';
+  for (const name of FORM) assert.ok(inside.includes(`data-part="${name}"`), name);
+  assert.ok(!FORM.some((name) => /<form\b/.test(parts[name]?.html ?? '')), 'no form inside the form');
+  const key = parts['new.key']?.html ?? '';
+  assert.ok(key.indexOf('autocomplete="username"') < key.indexOf('autocomplete="current-password"'), 'the account name comes first');
+  assert.match(key, /name="username"/);
+  assert.match(key, /name="password"/);
+  // One submit button on the page, whatever it says.
+  for (const model of [modelOf(), modelOf(FULL), modelOf({ ...FULL, step: 'sending' }), modelOf({ ...FULL, errors: { [NEW_ERROR.retry]: 'x' } }), modelOf({ ...FULL, errors: { [NEW_ERROR.startOver]: 'x' } })]) {
+    assert.equal((all(renderNew(model)).match(/type="submit"/g) ?? []).length, 1);
+  }
+  // The save step is no form: the key field is gone with it.
+  assert.ok(!/<form\b|type="password"/.test(all(renderNew(modelOf({ step: 'save-link', link: LINK, slug: 'K7M2QX9BTW' })))));
+});
+
+test('Use my last setup shows only when this device has one', () => {
+  const shown = renderNew(modelOf(), { lastSetup: true });
+  check(shown, 'a saved setup');
+  assert.ok(acts(shown, 'new.setup').includes(NEW_ACT.lastSetup));
+  const hidden = renderNew(modelOf(), { lastSetup: false });
+  check(hidden, 'no saved setup');
+  assert.deepEqual(acts(hidden, 'new.setup'), []);
+  assert.ok(!everyWord(hidden).includes(L.lastSetup));
+  assert.match(hidden['new.setup']?.html ?? '', /data-field="title"/, 'the title field stays');
+  // A caller that does not say gets the button, as before.
+  assert.ok(acts(renderNew(modelOf()), 'new.setup').includes(NEW_ACT.lastSetup));
+  // Only that one part reads the flag.
+  for (const name of [...FORM.filter((part) => part !== 'new.setup'), 'main']) assert.equal(hidden[name]?.html, shown[name]?.html, name);
 });

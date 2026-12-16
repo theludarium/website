@@ -28,9 +28,14 @@ interface Props {
   title: string;
   description: string;
   page: PageKind | 'gallery';
+  /**
+   * The create page only: the public Turnstile site key and whether this build is a preview. They ride on the root
+   * as `data-site-key` and `data-preview`, where the create entry reads them. A site key is public, never a secret.
+   */
+  humanCheck?: { siteKey: string; preview: boolean };
 }
 
-const { title, description, page } = Astro.props;
+const { title, description, page, humanCheck } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site ?? Astro.url).href;
 const image = new URL('/og/default.png', Astro.site ?? Astro.url).href;
 // Only the home view is ever indexed, and only once the owner turns `listed` on.
@@ -64,7 +69,7 @@ const app = page !== 'gallery';
   </head>
   <body class="dr-body" data-drafts-page={page}>
     <a class="skip-link" href="#dr-main">Skip to content</a>
-    <div class="dr-app" data-drafts-root>
+    <div class="dr-app" data-drafts-root data-site-key={humanCheck?.siteKey} data-preview={humanCheck ? String(humanCheck.preview) : undefined}>
       <DraftsBar part={app} />
       {app && <div class="dr-banner" data-part="banner"></div>}
       {page === 'host' && <div class="dr-strip" data-part="strip"></div>}

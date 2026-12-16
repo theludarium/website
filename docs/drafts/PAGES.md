@@ -409,7 +409,7 @@ Opened from the "You: Juniper" chip.
 
 ### 3.15 Watching without joining
 
-Anyone with `#d=<slug>` sees the public parts: pods, pairings, results, clocks, standings and Cubes. No read sits behind a sign-in. While the draft is live and the door is open, the Now tab offers the code box and "Join". If seats are already out it says "You can still join. A host will fit you in." From M2 the watch view also carries the quiet "Host lost their phone?" link.
+Anyone with `#d=<slug>` sees the public parts: pods, pairings, results, clocks, standings and Cubes. No read sits behind a sign-in. While the draft is live, the Now tab offers one button and no code box. With the door open it reads "Join this draft"; with the door shut it reads "Pick your name". The button ends watching and takes the door stored for this tab back, so a scanned QR or a typed code lands on the name form, and a phone with no door lands on the door view with the code box. If seats are already out it says "You can still join. A host will fit you in." From M2 the watch view also carries the quiet "Host lost their phone?" link.
 
 ### 3.16 Error and connection states (both pages)
 
@@ -464,7 +464,11 @@ Every host body carries `actionId` and `seen`. One host write is out at a time, 
 | Host key | `type="password"`, `autocomplete="current-password"`, beside a read-only username field, so a password manager can keep it. The page never stores it. |
 | Human check | Turnstile, explicit render, `appearance: 'interaction-only'`. The site key and the preview flag come from the page's frontmatter through `data-site-key` and `data-preview`. |
 
-"Use my last setup" fills everything but the key from `localStorage` (`ludarium.drafts.setup`: title, round length, Cube picks).
+"Use my last setup" fills everything but the key from `Store.setup()` (the key `ludarium.drafts.setup`: title, round length, Cube picks). The button is left out while `Store.hasSetup()` is false, so it never shows with nothing saved.
+
+The whole card is one real `<form method="post" novalidate>` with no `action`, drawn by script, so a password manager offers to save the host key. It never sends: the controller stops every `submit`, and Enter in any input, and the policy says `form-action 'none'`. The Start, Try again and Start over buttons are `type="submit"`; every other button is `type="button"`. The static shell still holds no form (section 12.2).
+
+On a page served from this machine (`localhost`, `127.0.0.1`, `[::1]`) the controller uses the Turnstile test key whatever the shell gives, since a local production build carries the live key and the check refuses it there.
 
 **Start the draft** sends `POST /api/drafts` with `CreateBody`. The page makes `actionId`, `hostToken`, and `deviceToken` when the host plays.
 
@@ -673,7 +677,10 @@ Shown only when `draft.practice` is true. They let one person rehearse a whole n
 | Control | Does |
 | --- | --- |
 | Fill with 7 test players | One `add-player` then one `set-ballot` per player, in turn, with invented handles from `PRACTICE_NAMES` and a random ranking each. It stops at the first refusal and says how far it got. |
-| Play this round for me | A random `set-result` for each open match of the chosen pod's latest round, in turn. The host's own match and any match a real player holds are left alone when the host asks. |
+| Play this round for me | A random `set-result` for every open match of the chosen pod's latest round, in turn, the host's own match and matches a phone holds included. |
+| Play it, but leave matches with a phone | The same act with `data-value="skip"`: the host's own match and any match a real player holds are left alone. |
+
+Both round buttons show on the More tab and in the pod's Fix menu.
 
 Both are built by pure functions in `practice.ts` that return a list of host bodies; the controller sends them one at a time through the normal session.
 
@@ -684,7 +691,7 @@ Both are built by pure functions in `practice.ts` that return a list of host bod
 
 ### 4.10 The dead-link screen
 
-When the snapshot GET with the header answers 401 `host`, the page fetches again with no header, so the public view still shows. Over it: "This host link no longer works." with three exits: **Forget this host link**, **Take over with the host key** (while live; M2; the form of section 4.7, with the door code and the key), and **Open the player view**. On a frozen draft the page forgets the token by itself and says "Host links stop when the fix window ends." The same screen, with a paste box, shows when the host page is opened for a draft with no stored token.
+When the snapshot GET with the header answers 401 `host`, the page fetches again with no header, so the public view still shows. Over it: "This host link no longer works." with three exits: **Forget this host link**, **Take over with the host key** (while live; M2; the form of section 4.7, with the door code and the key), and **Open the player view**. On a frozen draft the page forgets the token by itself and says "Host links stop when the fix window ends." The same screen, with a paste box, shows when the host page is opened for a draft with no stored token. The paste box (`data-field="pasted"`, act `paste-open`, Enter works) is on the no-draft, no-link and dead-link screens, never on a frozen draft. A refusal shows under the box: not a link from this site, a big screen link, or a link with no key. Under it, "Your host links on this device" lists `Store.hostLinks()` as plain `#d=<slug>` links, leaving out the draft on screen; it never holds a token.
 
 ## 5. Visual design
 
@@ -754,7 +761,7 @@ All drafts CSS uses the `.dr-` prefix and lives in `src/styles/drafts/`.
 | Join | the title, one field and one button, all above the fold | a centered card 28 rem wide |
 | Rank | My order, then Not ranked, with the status line pinned above the tab bar | two columns: Not ranked on the left, My order on the right |
 | Seat | one tall card: pod, Cube, seat, picture, why | the card beside the pod picture |
-| Now during rounds | the match card with the clock on top | left: match card and clock; right: the pod picture, pairings and standings together, with no tabs |
+| Now during rounds | the match card with the clock on top | left: match card and clock; right: the pod picture, pairings and standings together, with no tabs. Under them two quiet buttons lead to the Cubes and, with more than one pod, the other pods |
 | Pod | picture, seat list, pairings | picture and pairings side by side |
 | Standings | 4 columns, rows open for more | all columns |
 | Host: Now | the Now card, then the attention list | a right column that stays visible beside the other tabs |
@@ -1177,7 +1184,8 @@ New tests live in `tests/drafts/client/`. `tests/drafts/house-rules.test.ts` get
 | `actions.test.ts` | every body the page builds is accepted by the server's own readers; tokens pass `isToken`; ids pass `isActionId`; `POLICY` has a row for every action |
 | `diff.test.ts` | `podFixMark` for each of the five fixes; `changedSince`; `announce` says each thing once |
 | `sync.test.ts` | `toOutcome` for each status with and without `X-Drafts`; a 409 with no snapshot; a write dropped when the hold changes, when `me` turns null, and after release, leave and switch; the ranking delay as `nextAt`; the pod fix resends from `spareIds` and the busy stop; one poll back-off list; then one test per rule in sections 6.2 to 6.5, by scripted events: when to poll, when to fetch, a late poll after a newer write, equal versions, effective close by status, each answer's outcome, back-off, `retryAfterMs`, resting, held writes and their windows, the mirrored drop that always asks, the host-part rule, the outbox order, the header rule with the screen exception |
-| `fixtures.test.ts` | the recorded moments equal fresh output from the real routes; `UPDATE_FIXTURES=1` rewrites the file |
+| `fixtures.test.ts` | the recorded moments equal fresh output from the real routes; `UPDATE_FIXTURES=1` rewrites the file; `scripts/drafts-local-night.mjs` talks to one local address and nothing else (its address check against look-alike addresses, its host link reader, its flags, and help text that prints the local limits reset and names `--remote` only to forbid it) |
+| `runner.test.ts` | `loadLibrary` keeps the list 10 minutes, a forced load asks again, and a failed load answers the list last kept |
 | `client-flow.test.ts` | a whole pickup night driven through the real `openSession` in `runner.ts`, with a `fetch` stand-in wired to the real route handlers on the harness in `tests/drafts/helpers.ts`, one cookie jar per player: create, a Cube added and one removed, 8 joins, a name clash and re-attach, a re-attach from a device that holds another player, rankings, a pod count set, a join that makes fire stale, fire, 3 rounds, a dispute settled, a pod fix resent once after a rival report, a drop and a bring back, a round taken back, finish, close, then a fix in the window as `reopen-pod`, `set-result`, `finish-pod`. Every store ends with equal standings. |
 | `render-pod.test.ts`, `render-player.test.ts`, `render-host.test.ts`, `render-new.test.ts` | every phase and viewer from the fixtures; poisoned snapshots come out inert; no `style=` and no `on...=` in any output; buttons and inputs have names; a host snapshot fed to the player render never shows a ranking, a reason or a vote; for every view with a `data-field`, changing only the snapshot leaves that part's string unchanged; the dispute card for the storer, the disputer, a host-stored result and an earlier round |
 | `host-now.test.ts` | the Now table row by row; alerts first; the order with pods in different states; the one-Cube rows; clock actions per timer state; the shut-door item; controls per role and status; the attention list |
@@ -1191,7 +1199,7 @@ New tests live in `tests/drafts/client/`. `tests/drafts/house-rules.test.ts` get
 | `demo-night.test.ts` | the invented night stages, and a new ranking moves the seat |
 | `tests/drafts/server-cache.test.ts` | section 13.1 |
 
-**Fixtures.** `tests/drafts/client/night.ts` plays scripted nights through the real route handlers in process (the `world()` helper, a fixed clock, seeded bytes) and returns snapshots for each moment and viewer: stranger, player, contested player, host. `src/lib/drafts/client/fixtures/night.json` is the recorded copy, about 16 labeled moments (lobby, a one-Cube lobby, 12 players with 1 Cube and with 3 Cubes, rankings in, seated, round 1 open, a dispute, a drop, round 3 done, finished, closed, frozen, a 3-pod flight, a contested hold, a latecomer waiting, a found seat plan). `fixtures.ts` exports them as `MOMENTS` and exports `poison(snapshot)`, which swaps every string leaf for markup-like text. The same file feeds the render tests, the hostile-string tests, the rendered-text house-style check and the gallery page. If the contract changes, `fixtures.test.ts` fails first.
+**Fixtures.** `tests/drafts/client/night.ts` plays scripted nights through the real route handlers in process (the `world()` helper, a fixed clock, seeded bytes) and returns snapshots for each moment and viewer: stranger, player, contested player, host. `src/lib/drafts/client/fixtures/night.json` is the recorded copy, 22 labeled moments: lobby, rankings in, seated, round 1 open, a dispute, a drop, round 3 done, finished, closed, frozen, a one-Cube lobby, 12 players with 1 Cube before seats and seated, 12 players with 3 Cubes before seats and seated, a 3-pod flight in play and finished, a contested hold in the lobby and in round 1, a latecomer waiting, and a found seat plan, fresh and stale. `fixtures.ts` exports them as `MOMENTS`, with `moment(name)` to take one by name (it throws on a name that was never recorded). It also exports `poison(snapshot)`, which swaps every string leaf for markup-like text, `poisonNames(snapshot)`, which poisons only the strings a person typed so every view still takes its usual branch, and `poisonText(text)` with `POISON_MARK` for one string. The same file feeds the render tests, the hostile-string tests, the rendered-text house-style check and the gallery page. If the contract changes, `fixtures.test.ts` fails first.
 
 ### 12.2 The build check
 
@@ -1253,10 +1261,13 @@ Kept as small as it can be, since the routes are live in production.
 - **`src/lib/drafts/codes.ts`:** add `newToken(random)`, `newActionId(random)` and `isSlug(value)`. Pages and tests then share one maker.
 - **The snapshot cache** (`DATA-AND-API.md` decision 13). It changes no answer.
   - Anonymous and player GETs first read a small head batch: the draft row with its version, the marker, and the viewer's private rows.
-  - The public part is then looked up in the Cache API under slug, version and effective status. A hit counts only if the cached entry carries `X-Drafts-Cache: 1` and its body names the same slug and version. The header is a marker on the cached entry; the page sends nothing to steer the cache.
+  - The public part is then looked up in the Cache API under slug, version and effective status. The key is a GET request on the site's own origin at `/api/drafts/_cache/v1/<slug>/<version>/<status>`. The `v1` is the shape of an entry: raise it when `PublicView` changes shape, so entries from an older deploy all miss.
+  - An entry's body is `{ slug, version, view }`, where `view` is the public part built field by field from its seven parts (`draft`, `cubes`, `players`, `flights`, `pods`, `standings`, `standingsFinal`). It is stored with a life of one hour (`max-age=3600`). Nothing removes it sooner: a new version has a new key.
+  - A hit counts only if the cached entry carries `X-Drafts-Cache: 1` and its body names the same slug and version, beside the view and inside it. The header is a marker on the cached entry; the page sends nothing to steer the cache. `readPublic` returns only the seven public parts, in the order a whole read gives them, so an extra key on an entry never reaches an answer. Anything else is a miss: no cache, no entry, a broken or forged entry, or a cache that throws.
   - On a miss the route runs today's one-batch read for the whole answer and stores only the public part.
+  - One public part is never stored: a draft past its effective close (closed or frozen by the clock) with a stored pod timer still running. The effective close stops that timer at the moment of the read, so the time left is different a second later.
   - Host requests skip the cache. Private parts are never cached. Every answer stays `no-store`.
-  - Tests: a hit and a miss give byte-equal answers; a new version misses; an effective close misses; no private field is ever in a cached body; a forged cache entry without the header is ignored.
+  - Tests: a hit and a miss give byte-equal answers; a new version misses; an effective close misses; no private field is ever in a cached body; a forged cache entry without the header is ignored; a marked entry padded with private and extra keys answers the same bytes as no cache, and `readPublic` returns exactly the seven parts.
 - **`DRAFT_MESSAGES.name`:** say what `cleanHandle` really allows (letters, digits, spaces and `. _ ' -`).
 - **`tests/drafts/house-rules.test.ts`:** the new folders and the `.astro` text scan. This one edit lands after step 0, since the test fails on a folder with no file (section 12.1). The rest of M0 does not wait.
 
@@ -1331,14 +1342,14 @@ Folders: `src/lib/drafts/client/` holds pure code, tested in Node, with relative
 | B | `src/scripts/drafts/net.ts` | new | binds `window` globals to the runner; the visibility, online, pagehide and storage listeners |
 | B | `tests/drafts/client/night.ts` | new | scripted nights through the real routes |
 | B | `src/lib/drafts/client/fixtures/night.json`, `src/lib/drafts/client/fixtures.ts`, `tests/drafts/client/fixtures.test.ts` | new | the recorded moments, `MOMENTS`, `poison()` |
-| B | `tests/drafts/client/actions.test.ts`, `diff.test.ts`, `sync.test.ts`, `client-flow.test.ts` | new | |
+| B | `tests/drafts/client/actions.test.ts`, `diff.test.ts`, `sync.test.ts`, `runner.test.ts`, `client-flow.test.ts` | new | |
 | B | `scripts/drafts-local-night.mjs` | new | the local practice night |
-| C Shell | `src/layouts/DraftsLayout.astro` | new | props `title`, `description`, `page`; head tags for `check-seo` (title, description, canonical, the default `og:image`, robots), theme metas, the bar, one `<h1>`, the notice, legal links; no Header, Footer, ConsentBanner, `/ott.js`, form or inline script |
+| C Shell | `src/layouts/DraftsLayout.astro` | new | props `title`, `description`, `page`, and the optional `humanCheck` (`{ siteKey, preview }`, which the create shell fills; it becomes `data-site-key` and `data-preview` on the root element); head tags for `check-seo` (title, description, canonical, the default `og:image`, robots), theme metas, the bar, one `<h1>`, the notice, legal links; no Header, Footer, ConsentBanner, `/ott.js`, form or inline script |
 | C | `src/components/drafts/DraftsBar.astro`, `src/components/drafts/FanContentNotice.astro` | new | markup only |
 | C | `src/styles/drafts/base.css` | new | `.dr-` layout, chips, sheets, tabs, banners, fields, the status line |
 | C | `public/cube-commonwealth/drafts/boot.js` | new | theme and first-paint classes; no imports, under 1 KB |
 | C | `public/_headers` | edit | the three rules in section 7.2 |
-| C | `src/pages/cube-commonwealth/drafts/index.astro`, `host/index.astro`, `new/index.astro`, `gallery/index.astro` | new | the shells: one static h1, the root element with `data-part` slots, a noscript line, the style imports, one script that imports its entry. The home shell also holds the static hero, with the picture from `podTable` run at build time on lane I's `demo-night.ts` data. |
+| C | `src/pages/cube-commonwealth/drafts/index.astro`, `host/index.astro`, `new/index.astro`, `gallery/index.astro` | new | the shells: one static h1, the root element with `data-part` slots, a noscript line, the style imports, one script that imports its entry. The gallery shell brings its own frame parts plus `controls` (the pickers) and `extras` (the intro line, the QR check and the home link, below the frame); its "Extra" picker draws the screens no snapshot carries: a save-data phone, a refused field, the unranked filter, and the no-link host screen. The home shell also holds the static hero, with the picture from `podTable` run at build time on lane I's `demo-night.ts` data. |
 | C | `astro.config.mjs` | edit | `NOT_IN_SITEMAP` |
 | C | `scripts/drafts-pages-check.mjs`, `package.json` | new, edit | the build check and its place in the chain |
 | C | `tests/drafts/client/headers.test.ts`, `pages-check.test.ts`, `imports.test.ts`, `sources.test.ts` | new | |
@@ -1390,7 +1401,7 @@ The contract between a render module and its controller:
 
 ## 15. Interfaces
 
-Frozen in step 0. `PlayerId`, `CubeId`, `Round`, `Match`, `ResultInput`, `StandingRow`, `SeatRow`, `ReasonFacts`, `Names`, `StageResult` and `PodNotice` come from `types.ts`; `Snapshot`, `PublicView`, `PodView`, `TimerView`, `HostFlightView`, `PlayerAction`, `HostAction`, `CreateBody`, `RescueBody`, `WriteAnswer`, `ErrorAnswer` and `DraftStatus` from `shared.ts`; `PublicCube` from `src/lib/cube-library.ts`.
+Frozen in step 0. `PlayerId`, `CubeId`, `Round`, `Match`, `MatchResult`, `ResultInput`, `StandingRow`, `SeatRow`, `ReasonFacts`, `Names`, `StageResult` and `PodNotice` come from `types.ts`; `Snapshot`, `PublicView`, `PodView`, `TimerView`, `HostFlightView`, `PlayerAction`, `HostAction`, `CreateBody`, `RescueBody`, `WriteAnswer`, `ErrorAnswer` and `DraftStatus` from `shared.ts`; `PublicCube` from `src/lib/cube-library.ts`.
 
 ```ts
 // src/lib/drafts/client/app.ts
@@ -1431,11 +1442,15 @@ export type StorageLike = Pick<Storage, 'getItem' | 'setItem' | 'removeItem'>;
 export type Door = { key: string } | { code: string };
 export type MineEntry = { slug: string; title: string; handle: string | null; host: boolean; status: DraftStatus; seenAt: number };
 export type StoredWrite = { id: string; route: 'player' | 'host' | 'create'; kind: string; body: Record<string, unknown>; label: string; bornAt: number; holdId: string | null };   // holdId: me.holdId at the tap, null for host and create writes
+export type HostLinkEntry = { slug: string; title: string | null; status: DraftStatus | null; seenAt: number | null };   // one stored host link, joined with its My drafts entry; never a token
+export type SetupPick = { libraryId: string; name: string; owner: string } | { name: string };                       // the same shape as NewPick
+export type Setup = { title: string; minutes: number; picks: SetupPick[]; recent: SetupPick[] };                     // 'Use my last setup'; never the host key
 export type Prefs = { wake: boolean; startTimer: boolean; draftMinutes: number; installHiddenUntil: number; seatSeen: string[] };
 export type Store = {
   readonly lasting: boolean;                                      // false when localStorage is blocked
   hostToken(slug: string): string | null; setHostToken(slug: string, token: string): void; forgetHost(slug: string): void;
   hostSlugs(): string[];
+  hostLinks(): HostLinkEntry[];                                   // every slug with a stored host token: seen entries newest first, then links with no My drafts entry
   mine(): MineEntry[]; remember(entry: MineEntry): void; forget(slug: string): void;
   savedName(): string | null; saveName(handle: string): void;
   door(slug: string): Door | null; setDoor(slug: string, door: Door): void; clearDoor(slug: string): void;
@@ -1443,9 +1458,12 @@ export type Store = {
   pending(slug: string): StoredWrite | null; setPending(slug: string, write: StoredWrite | null): void;                      // the tab tier: join, reattach
   creating(): StoredWrite | null; setCreating(write: StoredWrite | null): void;                                             // the tab tier: create, no key
   prefs(): Prefs; setPrefs(prefs: Prefs): void;
+  setup(): Setup | null; setSetup(setup: Setup | null): void;     // checked on read and on write: bad picks dropped, picks capped at DRAFT_LIMITS.cubes, recent is Library picks only, each id once, at most KEEP.recent (12); null removes the key
+  hasSetup(): boolean;                                            // a saved title or at least one saved pick
   ping(slug: string): void;
 };
 export function openStore(local: StorageLike | null, session: StorageLike | null, now: () => number): Store;
+// KEYS names every storage key (KEYS.setup is 'ludarium.drafts.setup'); KEEP holds the caps (mine 20, recordDays 60, outbox 40, seatSeen 40, recent 12).
 
 // html.ts
 export type Safe = { readonly html: string };
@@ -1497,16 +1515,20 @@ export type PlayerPhase =
   | { kind: 'rank'; flightId: string } | { kind: 'wait-seat' } | { kind: 'seat'; podId: string } | { kind: 'round'; podId: string; round: number }
   | { kind: 'between'; podId: string } | { kind: 'done'; podId: string } | { kind: 'record'; status: 'closed' | 'frozen' };
 export type PlayerSheet = { kind: 'me' } | { kind: 'pick-name' } | { kind: 'clash'; playerId: PlayerId; handle: string } | { kind: 'other-player'; wanted: string; wantedId: PlayerId | null }
-  | { kind: 'confirm-score'; key: string } | { kind: 'other-score' } | { kind: 'drop'; askWon: boolean } | { kind: 'release' } | { kind: 'phone-help' } | { kind: 'held'; id: string };
+  | { kind: 'confirm-score'; key: string } | { kind: 'other-score' } | { kind: 'pad' } | { kind: 'drop'; askWon: boolean } | { kind: 'release' } | { kind: 'phone-help' } | { kind: 'held'; id: string };
+export type PlayerField = 'code' | 'pasted' | 'handle';
 export type PlayerUi = {
   tab: 'now' | 'pod' | 'standings' | 'cubes'; podId: string | null; eventStandings: boolean; sheet: PlayerSheet | null;
   code: string; handle: string; pasted: string; watching: boolean;
   ballot: { flightId: string; ranking: CubeId[]; avoid: CubeId[]; dirty: boolean; savedAt: number | null } | null;
   score: { more: boolean; won: number; lost: number; drawn: number };
   fieldError: string | null; note: string | null; clockChangedAt: number | null; wake: boolean;
+  fieldErrorAt?: PlayerField | null;   // the field fieldError is about; set and cleared with it. Left out or null: render-player.ts falls back to its own rule
 };
 export type PlayerModel = { phase: PlayerPhase; snapshot: Snapshot | null; ui: PlayerUi; net: Net; pending: Pending[]; offsetMs: number; nowMs: number;
-  savedName: string | null; mine: MineEntry[]; hostHere: boolean; standalone: boolean; library: ReadonlyMap<string, PublicCube> | null };
+  savedName: string | null; mine: MineEntry[]; hostHere: boolean; standalone: boolean; library: ReadonlyMap<string, PublicCube> | null;
+  saveData?: boolean;                  // the phone asks to save data; the controller reads it once at init
+  origin?: string };                   // the page origin, from the controller at init
 export type HostSheet = { kind: 'fire'; flightId: string; changed: Changed | null; staleCount: number } | { kind: 'result'; podId: string; round: number; playerId: PlayerId }
   | { kind: 'settle'; podId: string; round: number; playerId: PlayerId } | { kind: 'player'; playerId: PlayerId } | { kind: 'ballot'; playerId: PlayerId; flightId: string }
   | { kind: 'confirm'; act: HostAct; args: Record<string, string> } | { kind: 'drop'; podId: string; playerId: PlayerId; askWon: boolean } | { kind: 'draft-clock'; podIds: string[] } | { kind: 'close'; open: string[] }
@@ -1515,9 +1537,15 @@ export type HostUi = {
   tab: 'now' | 'door' | 'players' | 'seats' | 'more'; podId: string | null; sheet: HostSheet | null;
   addName: string; cubeName: string; picked: PlayerId[]; ballot: { ranking: CubeId[]; avoid: CubeId[] } | null; startTimer: boolean;
   hidden: string[]; note: string | null; report: string[]; wake: boolean; linkState: 'none' | 'live' | 'dead';
+  pasted?: string;                     // the paste box on the no-link and dead-link screens (data-field="pasted")
+  pasteError?: string | null;          // the refusal line under that paste box
+  unranked?: boolean;                  // the 'Show unranked' filter on the Players tab
 };
 export type HostModel = { snapshot: Snapshot | null; ui: HostUi; net: Net; pending: Pending[]; offsetMs: number; nowMs: number; origin: string;
-  preview: Preview | null; lasting: boolean; library: ReadonlyMap<string, PublicCube> | null };
+  preview: Preview | null; lasting: boolean; library: ReadonlyMap<string, PublicCube> | null;
+  hostLink?: string | null;            // this device's own host link, set only while the 'link' sheet is open, so the token is in no other paint
+  hostLinks?: HostLinkEntry[] };       // 'Your host links on this device', from store.hostLinks(); never holds a token
+// The optional fields above were added after step 0. They stay optional until every lane sets them.
 export type NewPick = { libraryId: string; name: string; owner: string } | { name: string };
 export type NewModel = { step: 'form' | 'sending' | 'save-link'; title: string; picks: NewPick[]; search: string; typed: string; minutes: number; practice: boolean;
   playing: boolean; handle: string; closesAt: string | null; saved: boolean; errors: Record<string, string>; link: string | null; slug: string | null;
@@ -1535,6 +1563,7 @@ export function joinBody(door: Door, handle: string, ids: Ids): PlayerBody;     
 export function reattachBody(door: Door, playerId: PlayerId, ids: Ids, opts?: { switch?: boolean }): PlayerBody;
 export function ballotBody(flightId: string, ranking: readonly CubeId[], avoid: readonly CubeId[], stored: boolean): PlayerBody | null;   // null when there is nothing to send
 export function reportBody(podId: string, round: number, key: string, extra?: { won: number; lost: number; drawn: number }): PlayerBody | null;   // through SCORE_KEYS (acts.ts) and readResult
+export function agreeBody(podId: string, round: number, stored: MatchResult, side: 'a' | 'b'): PlayerBody | null;   // 'Agree': the stored result told again from this side; null for a double loss and for games that fit no match
 export function createBody(model: NewModel, hostKey: string, turnstileToken: string | null, ids: Ids): CreateBody;      // draws the ids once
 export function withCreateSecrets(stored: StoredWrite, hostKey: string, turnstileToken: string | null): CreateBody;     // a resend: same ids, fresh secrets
 // plus one small builder per M1 host action: doorBody, addPlayerBody, setBallotBody, removePlayersBody, confirmHoldBody, removeHoldBody,
@@ -1556,7 +1585,8 @@ export function toOutcome(status: number, drafts: boolean, body: unknown): Outco
 export type QueuedWrite = { id: string; route: 'player' | 'host'; kind: string; body: Record<string, unknown>; label: string; policy: Policy;
   holdId: string | null;                                   // player writes: me.holdId at the tap; dropped when the hold changes
   fix: PodFix | null; mark: string | null; spareIds: string[]; resends: number;   // pod fixes: up to 3 quiet resends, one spare id each
-  bornAt: number; tries: number; nextAt: number; state: Pending['state']; ask: boolean };   // nextAt also holds the 1.2 s ranking delay
+  bornAt: number; tries: number; nextAt: number; state: Pending['state']; ask: boolean;      // nextAt also holds the 1.2 s ranking delay
+  orphan?: boolean };                                      // true when the write came back from storage, so nobody waits on its promise; its refusal is said aloud
 export type SyncState = {
   slug: string; page: PageKind;
   snapshot: Snapshot | null; snapshotSentAt: number;
@@ -1565,6 +1595,10 @@ export type SyncState = {
   minPollMs: number; wakeAt: number | null; visible: boolean; doorWatch: boolean; stopped: boolean;
   busy: { get: 'version' | 'snapshot' | null; write: string | null };
   outbox: QueuedWrite[]; samples: Sample[]; staleFires: number;
+  want: 'version' | 'snapshot' | null;                     // the GET to send as soon as none is out; a wanted snapshot is never downgraded to a poll
+  getSentAt: number;                                       // when the last GET left, for the 2 second floor on polls
+  doorAt: number | null;                                   // when the host's Door tab next fetches the snapshot
+  selfLeft: boolean;                                       // this phone sent its own release or leave, so a null me is not a host's doing
 };
 export type SyncEvent =
   | { type: 'start' | 'visible' | 'hidden' | 'online' | 'timer' | 'ping'; at: number }
@@ -1580,11 +1614,14 @@ export function initSync(opts: { slug: string; page: PageKind; hostToken: boolea
 export function step(state: SyncState, event: SyncEvent): { state: SyncState; effects: SyncEffect[] };
 export function shouldAdopt(shown: { version: number; sentAt: number } | null, next: { version: number; sentAt: number }): boolean;
 export function pendingOf(state: SyncState): Pending[];
+export function lastingOf(state: SyncState): StoredWrite[];        // the lasting tier as storage keeps it
+export function tabOf(state: SyncState): StoredWrite | null;       // the tab tier: the join or re-attach that has not settled
 
 // runner.ts (src/lib/drafts/client/; relative imports, no globals, loads in Node)
 export type Deps = { fetch: typeof fetch; setTimeout(run: () => void, ms: number): unknown; clearTimeout(handle: unknown): void; now(): number; ids: Ids };
 export type Session = {
   get(): SyncState; on(listener: (state: SyncState) => void): () => void;
+  onSay(listener: (text: string, urgent: boolean) => void): () => void;              // what the live regions should say; urgent goes to the alert region; returns the unbind
   start(): void; stop(): void; refresh(): void; watchDoor(on: boolean): void;
   signal(what: 'visible' | 'hidden' | 'online' | 'ping' | 'pagehide'): void;         // net.ts calls this from the listeners
   player(body: PlayerBody, opts: { label: string }): Promise<Settled>;                 // seals, queues, resolves when settled or held
@@ -1592,12 +1629,12 @@ export type Session = {
   sendNow(id: string): void; discard(id: string): void; forgetHost(): void;
   offsetMs(): number;
 };
-export function openSession(opts: { slug: string; page: PageKind; store: Store; deps: Deps }): Session;
+export function openSession(opts: { slug: string; page: PageKind; store: Store; deps: Deps; say?: (text: string, urgent: boolean) => void }): Session;
 export function findDoor(deps: Deps, body: { code: string } | { key: string }): Promise<{ ok: true; slug: string; title: string } | { ok: false; status: number; error: string; snapshot: Snapshot | null; retryAfterMs: number | null }>;
 export function createDraft(deps: Deps, body: CreateBody): Promise<Settled>;
 export function rescueDraft(deps: Deps, slug: string, body: RescueBody): Promise<Settled>;        // M2
 export function peekVersion(deps: Deps, slug: string): Promise<{ status: DraftStatus } | 'gone' | null>;   // for My drafts on home
-export function loadLibrary(deps: Deps): Promise<ReadonlyMap<string, PublicCube>>;     // kept 10 minutes
+export function loadLibrary(deps: Deps, opts?: { force?: boolean }): Promise<ReadonlyMap<string, PublicCube>>;   // kept 10 minutes; force asks again; a failed load answers the list last kept, or an empty map with none
 
 // src/scripts/drafts/net.ts (browser; the only file that touches window for the session)
 export function browserDeps(): Deps;                                                    // window.fetch, timers, Date.now, ids from crypto
@@ -1609,28 +1646,34 @@ export function painter(root: HTMLElement): { paint(parts: Record<string, Safe |
 export function onAct<A extends PlayerAct | HostAct | NewAct>(root: HTMLElement, handler: (act: A, el: HTMLElement, event: Event) => void, signal: AbortSignal): void;   // an unknown data-act is ignored
 export function onField(root: HTMLElement, handler: (field: string, value: string) => void, signal: AbortSignal): void;
 export function say(text: string): void; export function alarm(text: string): void;
+export function hush(): void;   // empties the alert region once its note or refusal has left the page; a line still waiting to be read is left
 export function hold(root: HTMLElement, on: boolean, pressed?: HTMLElement | null): void;
-export function sheet(root: HTMLElement): { open(): void; close(): void };
+export function sheet(root: HTMLElement, onClosed?: () => void): { open(): void; close(): void };   // onClosed runs when the person closes it (Escape, a tap on the dimmed page, or Back), never for close(). An open sheet adds one history step at the same address, so Back closes the sheet and leaves the view alone; create it before the controller's own popstate listener
+export const isSheetStep: (state: unknown) => boolean;   // true for that history step; a controller replaces it instead of pushing when the address changes with a sheet open
 export function ticker(root: HTMLElement, read: (podId: string) => ClockNow | null): { stop(): void };
 export function wake(): { set(on: boolean): Promise<boolean>; readonly on: boolean };
 export function copy(text: string): Promise<boolean>; export function share(data: { title: string; url: string }): Promise<boolean>;
 
 // render-pod.ts (shared, pure)
 export function podTable(pod: PodView, names: Names, opts: { me: PlayerId | null; cubeName: string; size: 'card' | 'hero' | 'screen' }): Safe;   // empty above 12 seats
-export function seatList(pod: PodView, names: Names, me: PlayerId | null): Safe;
+export function seatList(pod: PodView, names: Names, me: PlayerId | null, opts?: { youChip?: boolean }): Safe;   // youChip: false keeps the row highlight and drops the "You" chip (the demo)
+export function emptyTable(seats?: number): Safe;   // a small felt with empty dashed chairs, for the wait-for-seat card
 export function pairings(pod: PodView, round: Round, names: Names, opts: { me: PlayerId | null; host: boolean }): Safe;
-export function standingsTable(rows: readonly StandingRow[], names: Names, opts: { me: PlayerId | null; final: boolean; caption: string }): Safe;
+export function standingsTable(rows: readonly StandingRow[], names: Names, opts: { me: PlayerId | null; final: boolean; caption: string; late?: ReadonlySet<PlayerId> }): Safe;   // a player in `late` reads "joined late"
+export function lateJoiners(pods: readonly PodView[]): Set<PlayerId>;   // players whose missed rounds run from round 1 with no gap
 export function clockFace(pod: PodView, now: ClockNow, size: 'card' | 'strip' | 'screen'): Safe;
 export function cubeCard(cube: PublicView['cubes'][number], library: PublicCube | null, opts: { art: boolean; link: boolean }): Safe;
-export function scorePad(names: { me: string; them: string } | { a: string; b: string }, opts: { more: boolean; host: boolean }): Safe;
-export function rankEditor(cubes: PublicView['cubes'], ballot: { ranking: readonly CubeId[]; avoid: readonly CubeId[] }, library: ReadonlyMap<string, PublicCube> | null, opts: { actPrefix: string }): Safe;
+export function scorePad(names: { me: string; them: string } | { a: string; b: string }, opts: { more: boolean; host: boolean; match?: { podId: string; round: number; a: PlayerId; b: PlayerId } }): Safe;   // with `match`, the host pad adds side b's concede keys, which name b in data-player
+export function rankEditor(cubes: PublicView['cubes'], ballot: { ranking: readonly CubeId[]; avoid: readonly CubeId[] }, library: ReadonlyMap<string, PublicCube> | null, opts: { actPrefix: string; heading?: string; art?: boolean }): Safe;   // heading names the order list; art: false draws tiles, never a picture
 export function qrCard(svg: Safe, opts: { code: string | null; caption: string }): Safe;
 
 // render-player.ts, render-host.ts, render-new.ts, render-demo.ts (pure)
 export type Parts = Readonly<Record<string, Safe | null>>;   // outer slots plus dotted nested parts (section 14)
 export function renderPlayer(model: PlayerModel): Parts;     // outer: top, banner, main, status, tabs, sheet. Nested with fields: home.code, home.paste, join.form. Polled beside them: join.head, home.mine.
 export function renderHost(model: HostModel): Parts;         // outer: top, banner, strip, main, side, nav, sheet. Nested: door.qr (polled), door.add (field).
-export function renderNew(model: NewModel): Parts;           // outer: main, sheet
+export function renderNew(model: NewModel, opts?: { lastSetup?: boolean }): Parts;   // outer: main, sheet. lastSetup: false leaves "Use my last setup" out
+export const DEMO_RANK_PREFIX = 'demo';                      // render-demo.ts: the demo's rank editor acts are demo-rank-it and its kin
+export const DEMO_EDIT_ACT: Readonly<Record<string, DemoEdit>>;   // those act names, each with the local edit demo.ts makes
 export function renderDemo(model: DemoModel): Parts;         // demo
 
 // host-engine.ts, host-now.ts, practice.ts (pure)
@@ -1649,12 +1692,16 @@ export function practiceRound(snapshot: Snapshot, podId: string, random: () => n
 
 // qr.ts (pure)
 export function qrMatrix(text: string, opts?: { mask?: number }): { size: number; version: number; mask: number; dark: Uint8Array };   // throws RangeError past 213 bytes
-export function qrSvg(text: string, opts: { label: string; quiet?: number }): Safe;
+export function qrSvg(text: string, opts: { label: string; quiet?: number }): Safe;   // a real Safe from html.ts, so a view drops it straight into a template; throws RangeError for text that is too long or a bad quiet zone
 
 // fixtures.ts
 export type Moment = { name: string; label: string; views: { stranger: Snapshot; player: Snapshot; contested: Snapshot | null; host: Snapshot } };
 export const MOMENTS: readonly Moment[];
-export function poison<T>(value: T): T;
+export function moment(name: string): Moment;                 // throws on a name that was never recorded
+export const POISON_MARK: string;                             // the markup-like text put in front of a poisoned string
+export function poisonText(text: string): string;
+export function poison<T>(value: T): T;                       // every string leaf
+export function poisonNames<T>(value: T): T;                  // only the strings a person typed or a device sent
 
 // src/lib/drafts/codes.ts (three additions)
 export function newToken(random: RandomBytes): string;       // 32 bytes in base64url; draws again until isToken passes
@@ -1662,9 +1709,16 @@ export function newActionId(random: RandomBytes): string;    // 16 bytes in base
 export function isSlug(value: unknown): value is string;
 
 // src/server/drafts/cache.ts
+export type SnapshotCache = { match(request: Request): Promise<Response | undefined>; put(request: Request, response: Response): Promise<void> };   // caches.default fits, and so does a test stand-in
+export const CACHE_HEADER = 'X-Drafts-Cache';                // marks an entry this file stored
 export function cacheKey(origin: string, slug: string, version: number, status: DraftStatus): Request;
-export function readPublic(cache: Cache | undefined, key: Request, want: { slug: string; version: number }): Promise<PublicView | null>;
-export function storePublic(cache: Cache | undefined, key: Request, view: PublicView, version: number): Promise<void>;
+export function readPublic(cache: SnapshotCache | undefined, key: Request, want: { slug: string; version: number }): Promise<PublicView | null>;   // only the seven public parts, or null
+export function storePublic(cache: SnapshotCache | undefined, key: Request, view: PublicView, version: number): Promise<void>;
+export function defaultCache(): SnapshotCache | undefined;   // the Cache API's default cache where the runtime has one, else undefined
+
+// src/server/drafts/view.ts (one addition: the optional seventh argument)
+export type SnapshotCaching = { cache: SnapshotCache | undefined; origin: string };
+export function readSnapshot(db: DraftsD1, env: DraftsEnv, environment: HostEnvironment, slug: string, viewer: Viewer, now: Date, caching?: SnapshotCaching): Promise<Snapshot | SnapshotRefusal>;   // only the snapshot GET passes caching
 ```
 
 `DemoModel` is a plain record owned by lane I.
@@ -1695,7 +1749,7 @@ Every act below is M1. An M2 or M3 control adds its own constant when it is buil
 | `thatsMe` | `data-player` | `reattachBody` |
 | `otherName`, `stay` | none | focus the name field; close the sheet |
 | `switchPlayer` | `data-player` | `reattachBody` with `switch` |
-| `watch` | none | sets `ui.watching` |
+| `watch` | `data-value` (`off`, or none) | sets `ui.watching`; with `off` it ends watching and takes the door stored for this tab back |
 | `tab` | `data-value` (`now`, `pod`, `standings`, `cubes`) | `pushState` with `v=` |
 | `pod` | `data-pod` | `pushState` with `p=` |
 | `eventStandings` | `data-value` (`on`, `off`) | local |
@@ -1705,7 +1759,7 @@ Every act below is M1. An M2 or M3 control adds its own constant when it is buil
 | `scorePick` | `data-id` (`won`, `lost`, `drawn`), `data-value` | local, the three pickers |
 | `sendScore` | none (reads the sheet) | `reportBody` |
 | `changeScore` | none | opens the pad |
-| `agree` | none | `reportBody` with the stored result from this side |
+| `agree` | none | `agreeBody`: the stored result told again from this side |
 | `me` | none | sheet `me` |
 | `release`, `releaseYes` | none | sheet `release`; `releaseBody` |
 | `drop`, `dropYes` | none; `data-value` (`0`, `1` game won) | sheet `drop`; `playerDropBody` |
@@ -1718,7 +1772,9 @@ Every act below is M1. An M2 or M3 control adds its own constant when it is buil
 | --- | --- | --- |
 | `tab` | `data-value` (`now`, `door`, `players`, `seats`, `more`) | `pushState` with `v=` |
 | `pod`, `goPod` | `data-pod` | picks the pod; `goPod` also opens the Pods tab |
-| `goDoor`, `showUnranked` | none | opens Door; opens Players filtered |
+| `goDoor`, `showUnranked` | none | opens Door; opens Players filtered to those with no ranking (sets `ui.unranked`) |
+| `showAllPlayers` | none | clears `ui.unranked`, so Players lists everyone again |
+| `pasteOpen` | none (reads `ui.pasted`) | reads the pasted host link, stores its token, then the route (sections 2.3 and 4.10) |
 | `confirmHold` | `data-id` (hold) | `confirmHoldBody` |
 | `removeHold`, `removeHoldYes` | `data-id` (hold) | sheet `confirm`; `removeHoldBody` |
 | `lockPlayer` | `data-player`, `data-value` (`on`, `off`) | `lockPlayerBody` |
@@ -1762,13 +1818,13 @@ Every act below is M1. An M2 or M3 control adds its own constant when it is buil
 | `forgetLink`, `forgetLinkYes` | none | sheet `confirm`; `Session.forgetHost` |
 | `wake` | none | the wake lock switch |
 | `practiceFill` | none | `practiceFill`, then `practiceBallot` per answer |
-| `practiceRound` | `data-pod` | `practiceRound` |
+| `practiceRound` | `data-pod`, `data-value` (`skip`, or none) | `practiceRound`; with `skip` the host's own match and matches a phone holds are left alone |
 | `sendNow`, `discard` | `data-id` (write id) | `Session.sendNow`, `Session.discard` |
 | `closeSheet` | none | closes the open sheet |
 
 | `NEW_ACT` | `data-` arguments | Does |
 | --- | --- | --- |
-| `lastSetup` | none | fills the form from `ludarium.drafts.setup` |
+| `lastSetup` | none | fills the form from `Store.setup()` (`ludarium.drafts.setup`) |
 | `pickCube` | `data-id` (Library id) | adds the pick |
 | `addByName` | none (reads the typed name) | adds the pick |
 | `cubeUp`, `cubeDown`, `cubeRemove` | `data-value` (index) | local |
@@ -1779,7 +1835,9 @@ Every act below is M1. An M2 or M3 control adds its own constant when it is buil
 | `saved` | none | the "I saved it" tick |
 | `openConsole` | none | goes to the host page with `#d=<slug>` |
 
-Fields (`data-field`): player `code`, `handle`, `pasted`; host `addName`, `cubeName`; create `title`, `search`, `typed`, `minutes`, `handle`, `closesAt`. The host key input carries no `data-field`: it is read from the element at send and never copied into state.
+`HOST_ACT` holds 77 acts, which `app.test.ts` counts. A stored host link in "Your host links on this device" needs no act: it is a plain link to `#d=<slug>`, which the `hashchange` reader routes.
+
+Fields (`data-field`): player `code`, `handle`, `pasted`; host `addName`, `cubeName`, `pasted`; create `title`, `search`, `typed`, `minutes`, `handle`, `closesAt`. The host key input carries no `data-field`: it is read from the element at send and never copied into state.
 
 ## 16. Open questions for the owner
 

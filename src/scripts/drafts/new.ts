@@ -16,7 +16,7 @@ import { NEW_ERROR, NEW_LABEL, renderNew } from '@/lib/drafts/client/render-new'
 import { hostLink, routeHash } from '@/lib/drafts/client/route';
 import { createDraft, loadLibrary } from '@/lib/drafts/client/runner';
 import { openStore } from '@/lib/drafts/client/store';
-import type { StorageLike, StoredWrite } from '@/lib/drafts/client/store';
+import type { Setup, StorageLike, StoredWrite } from '@/lib/drafts/client/store';
 import { isSlug, isToken } from '@/lib/drafts/codes';
 import { TURNSTILE_SITE_KEY } from '@/lib/config';
 import { DRAFT_LIMITS, DRAFT_MESSAGES } from '@/lib/drafts/shared';
@@ -29,10 +29,6 @@ const A = NEW_ACT;
 const L = NEW_LABEL;
 const KNOWN: ReadonlySet<string> = new Set(Object.values(NEW_ACT));
 
-/** The last setup on this device: title, round length and Cube picks. Public things only, never the key. */
-const SETUP_KEY = 'ludarium.drafts.setup';
-/** Library picks kept for "Picked here before". */
-const RECENT_KEEP = 12;
 /** A resend of the same ids is refused once the first try is this old (the server's retry window). */
 const RETRY_WINDOW_MS = 15 * 60_000;
 
@@ -61,6 +57,8 @@ const SAID = {
   copied: 'Copied.',
   notCopied: 'Could not copy. Press and hold the link to copy it.',
   ready: 'Your draft is ready. Save your host link.',
+  libraryGone: (names: readonly string[]): string =>
+    names.length === 1 ? `${names[0]} is no longer in the Cube Library, so it is off the list. Add it by name, or pick another.` : `${names.join(', ')} are no longer in the Cube Library, so they are off the list. Add them by name, or pick others.`,
   added: (name: string, n: number): string => `${name} is Cube ${n}.`,
   removed: (name: string): string => `${name} is off the list.`,
   moved: (name: string, n: number): string => `${name} is now Cube ${n}.`,
@@ -90,47 +88,18 @@ const isRecord = (value: unknown): value is Record<string, unknown> => value !==
 /** A Library id as the Library route gives it: a short run of letters, digits, hyphens or underscores. */
 const LIBRARY_ID = /^[A-Za-z0-9_-]{1,64}$/;
 
-/** One stored pick, checked: anything else in storage is dropped. */
-function readPick(value: unknown): NewPick | null {
-  if (!isRecord(value)) return null;
-  const name = cleanText(value.name, DRAFT_LIMITS.cubeName);
-  if (name === null) return null;
-  if (value.libraryId === undefined) return { name };
-  if (typeof value.libraryId !== 'string' || !LIBRARY_ID.test(value.libraryId)) return null;
-  return { libraryId: value.libraryId, name, owner: cleanText(value.owner, 80) ?? '' };
-}
-
-type Setup = { title: string; minutes: number; picks: NewPick[]; recent: NewPick[] };
-
-function readSetup(storage: StorageLike | null): Setup | null {
-  if (storage === null) return null;
-  let parsed: unknown = null;
-  try {
-    parsed = JSON.parse(storage.getItem(SETUP_KEY) ?? 'null');
-  } catch {
-    parsed = null;
-  }
-  if (!isRecord(parsed)) return null;
-  const picks = (Array.isArray(parsed.picks) ? parsed.picks : []).map(readPick).filter((pick): pick is NewPick => pick !== null);
-  const recent = (Array.isArray(parsed.recent) ? parsed.recent : []).map(readPick).filter((pick): pick is NewPick => pick !== null && 'libraryId' in pick);
-  const range = DRAFT_LIMITS.roundMinutes;
-  const minutes = typeof parsed.minutes === 'number' && Number.isInteger(parsed.minutes) && parsed.minutes >= range.min && parsed.minutes <= range.max ? parsed.minutes : range.default;
-  return { title: cleanText(parsed.title, DRAFT_LIMITS.title) ?? '', minutes, picks: picks.slice(0, DRAFT_LIMITS.cubes), recent: recent.slice(0, RECENT_KEEP) };
-}
-
-function writeSetup(storage: StorageLike | null, setup: Setup): void {
-  if (storage === null) return;
-  try {
-    storage.setItem(SETUP_KEY, JSON.stringify(setup));
-  } catch {
-    // Storage is full or blocked. The setup is a comfort, not a need.
-  }
-}
-
 const pickKey = (pick: NewPick): string => ('libraryId' in pick ? `l:${pick.libraryId}` : `n:${handleKey(pick.name)}`);
 
-/** The site key and the preview flag: from the page when its shell gives them, else worked out from the address. */
+/** A page served from this machine: a dev server, or a production build run locally (section 12.3). */
+const LOCAL_HOSTS: readonly string[] = ['localhost', '127.0.0.1', '[::1]'];
+
+/**
+ * The site key and the preview flag: from the page when its shell gives them, else worked out from the address.
+ * On this machine the test key is used whatever the page says: a local production build carries the live key,
+ * which the human check refuses for localhost, and the form would sit through its timeouts.
+ */
 function humanCheck(): { siteKey: string; preview: boolean } {
+  if (LOCAL_HOSTS.includes(location.hostname)) return { siteKey: TEST_SITE_KEY, preview: true };
   const el = document.querySelector<HTMLElement>('[data-drafts-root] [data-site-key], [data-drafts-root][data-site-key], body[data-site-key]');
   if (el !== null && typeof el.dataset.siteKey === 'string') return { siteKey: el.dataset.siteKey, preview: el.dataset.preview === 'true' };
   const live = LIVE_HOSTS.includes(location.hostname);
@@ -138,13 +107,15 @@ function humanCheck(): { siteKey: string; preview: boolean } {
 }
 
 function start(root: HTMLElement): void {
-  const local = storageOf('localStorage');
-  const store = openStore(local, storageOf('sessionStorage'), () => Date.now());
+  const store = openStore(storageOf('localStorage'), storageOf('sessionStorage'), () => Date.now());
   const deps = browserDeps();
   const paints = painter(root);
   const page = new AbortController();
   const check = humanCheck();
-  const setup = readSetup(local);
+  // The last setup on this device: title, round length and Cube picks. The store checks it on the way in and out.
+  const setup: Setup | null = store.setup();
+  /** Whether "Use my last setup" has anything to fill. Looked up again after each save. */
+  let hasSetup = store.hasSetup();
 
   const model: NewModel = {
     step: 'form',
@@ -181,7 +152,7 @@ function start(root: HTMLElement): void {
   function paint(): void {
     // The key lives only in its field. A repaint of that part must not lose it before a retry.
     const typedKey = keyField()?.value ?? '';
-    paints.paint(renderNew(model));
+    paints.paint(renderNew(model, { lastSetup: hasSetup }));
     const field = keyField();
     if (field !== null && typedKey !== '' && field.value === '') field.value = typedKey;
     document.title = model.step === 'save-link' ? `${L.saveHead} | ${DRAFTS_APP.shortName}` : `Start a Cube draft | ${DRAFTS_APP.shortName}`;
@@ -292,18 +263,22 @@ function start(root: HTMLElement): void {
       seen.add(pick.libraryId);
       recent.push(pick);
     }
-    model.recent = recent.slice(0, RECENT_KEEP);
-    writeSetup(local, {
+    store.setSetup({
       title: cleanText(model.title, DRAFT_LIMITS.title) ?? '',
       minutes: Number.isInteger(model.minutes) ? model.minutes : DRAFT_LIMITS.roundMinutes.default,
       picks: model.picks,
-      recent: model.recent,
+      recent,
     });
+    // What the store kept is what the page shows: it caps the list and drops anything that fails its check.
+    model.recent = store.setup()?.recent ?? recent;
+    hasSetup = store.hasSetup();
   }
 
   function useLastSetup(): void {
-    const last = readSetup(local);
-    if (last === null || (last.picks.length === 0 && last.title === '')) {
+    const last = store.hasSetup() ? store.setup() : null;
+    if (last === null) {
+      // Cleared in another tab since this page drew the button.
+      hasSetup = false;
       alarm(SAID.noSetup);
       model.errors = { ...model.errors, setup: SAID.noSetup };
       return;
@@ -524,8 +499,12 @@ function start(root: HTMLElement): void {
       case 'name-taken':
         fail(code, settled.message, 'handle');
         break;
-      case 'cubes':
       case 'cube':
+        // A picked Cube is no longer in the Cube Library: the kept list is out of date, so it is asked for again.
+        fail(code, settled.message, 'search');
+        reloadLibrary();
+        break;
+      case 'cubes':
       case 'cube-name':
         fail(code, settled.message, 'search');
         break;
@@ -542,6 +521,30 @@ function start(root: HTMLElement): void {
         fail(code, settled.message);
     }
     paint();
+  }
+
+  /**
+   * Asks for the Cube Library again, past the kept copy. Picks that the new list no longer holds come off the form,
+   * by name, since the server would refuse them again. A reload that fails changes nothing.
+   */
+  function reloadLibrary(): void {
+    const before = model.library;
+    void loadLibrary(deps, { force: true }).then((cubes) => {
+      if (page.signal.aborted || cubes.size === 0 || cubes === before) return;
+      model.library = cubes;
+      if (model.step === 'form') {
+        const gone = model.picks.filter((pick) => 'libraryId' in pick && !cubes.has(pick.libraryId));
+        if (gone.length > 0) {
+          forgetPending();
+          model.picks = model.picks.filter((pick) => !gone.includes(pick));
+          model.recent = model.recent.filter((pick) => !('libraryId' in pick) || cubes.has(pick.libraryId));
+          const words = SAID.libraryGone(gone.map((pick) => pick.name));
+          model.errors = { ...model.errors, cube: words };
+          alarm(words);
+        }
+      }
+      paint();
+    });
   }
 
   // ---------- the save-your-link step ----------
@@ -677,13 +680,19 @@ function start(root: HTMLElement): void {
     { signal: page.signal },
   );
 
-  // Enter in a field is its button. The fields sit in no form, so nothing is ever sent by the browser itself.
+  // The card is a real form, so a password manager offers to save and fill the host key. Nothing is ever sent by
+  // the browser itself: every submit is stopped here (the page's policy has `form-action 'none'` as well), and the
+  // Start button's tap has already reached `onAct` as a click by the time its submit fires.
+  root.addEventListener('submit', (event) => event.preventDefault(), { signal: page.signal });
+
+  // Enter in a field is its button, never the form's: without this, Enter in any field would press Start.
   root.addEventListener(
     'keydown',
     (event) => {
       const el = event.target;
-      if (event.key !== 'Enter' || event.isComposing || !(el instanceof HTMLInputElement) || el.type === 'checkbox') return;
+      if (event.key !== 'Enter' || event.isComposing || !(el instanceof HTMLInputElement)) return;
       event.preventDefault();
+      if (el.type === 'checkbox') return;
       if (el.dataset.field === 'typed') act(A.addByName, el);
       else if (el.dataset.field === 'search') {
         const first = root.querySelector<HTMLElement>('.dr-n-results [data-act]');

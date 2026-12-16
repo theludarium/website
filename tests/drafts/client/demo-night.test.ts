@@ -5,7 +5,7 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { test } from 'node:test';
-import { PLAYER_ACT } from '../../../src/lib/drafts/client/acts.ts';
+import { HOST_ACT, PLAYER_ACT } from '../../../src/lib/drafts/client/acts.ts';
 import {
   cleanDemoBallot,
   DEMO_CUBES,
@@ -22,7 +22,7 @@ import {
 import type { DemoBallot } from '../../../src/lib/drafts/client/demo-night.ts';
 import { plain } from '../../../src/lib/drafts/client/html.ts';
 import type { Safe } from '../../../src/lib/drafts/client/html.ts';
-import { DEMO_ACT, DEMO_LABEL, demoEditSaid, renderDemo } from '../../../src/lib/drafts/client/render-demo.ts';
+import { DEMO_ACT, DEMO_EDIT_ACT, DEMO_LABEL, demoEditSaid, renderDemo } from '../../../src/lib/drafts/client/render-demo.ts';
 import type { DemoModel } from '../../../src/lib/drafts/client/render-demo.ts';
 import { podTable } from '../../../src/lib/drafts/client/render-pod.ts';
 import { DRAFT_LIMITS } from '../../../src/lib/drafts/shared.ts';
@@ -290,7 +290,7 @@ test('the ranking step: the real editor on the three Cubes, and one main button'
   for (const cube of DEMO_CUBES) assert.ok(text.includes(cube.name));
   assert.ok(text.includes('My order') && text.includes('Not ranked'));
   assert.ok(text.includes(DEMO_LABEL.facts) && text.includes(DEMO_LABEL.noneRanked));
-  assert.equal((part.html.match(new RegExp(`data-act="${PLAYER_ACT.rankIt}"`, 'g')) ?? []).length, 3);
+  assert.equal((part.html.match(/data-act="demo-rank-it"/g) ?? []).length, 3);
   assert.equal((part.html.match(new RegExp(`data-act="${DEMO_ACT.seat}"`, 'g')) ?? []).length, 1);
   // One Lamplight button: the main action. The editor's own "Rank it" buttons are the shared view's.
   assert.equal((part.html.match(/class="button" data-act="demo-seat"/g) ?? []).length, 1);
@@ -302,8 +302,8 @@ test('the ranking step: the real editor on the three Cubes, and one main button'
   assert.match(plain(ranked), /1 Hollow Crown .* 2 Lantern /);
   assert.ok(plain(ranked).includes(`${DEMO_LABEL.night} 3 of ${DEMO_NIGHTS}`));
   assert.ok(plain(ranked).includes(DEMO_LABEL.seatHint));
-  assert.equal((ranked.html.match(new RegExp(`data-act="${PLAYER_ACT.rankIt}"`, 'g')) ?? []).length, 1);
-  assert.ok(ranked.html.includes(`data-act="${PLAYER_ACT.rankUp}" data-cube="${LANTERN}"`));
+  assert.equal((ranked.html.match(/data-act="demo-rank-it"/g) ?? []).length, 1);
+  assert.ok(ranked.html.includes(`data-act="demo-rank-up" data-cube="${LANTERN}"`));
 });
 
 test('the seat step: the pod, the Cube, the seat, the picture, the real reason and both pods, on every night', () => {
@@ -324,6 +324,10 @@ test('the seat step: the pod, the Cube, the seat, the picture, the real reason a
       assert.equal((part.html.match(/<svg class="dr-pod-table dr-pod-table--card"/g) ?? []).length, 1, where);
       assert.equal((part.html.match(/dr-pod-chair--me/g) ?? []).length, 1, where);
       assert.equal((part.html.match(/class="dr-pod-seats__row/g) ?? []).length, 6, where);
+      // The visitor is named "You" once in the list, with no "You" chip beside the name.
+      const list = part.html.slice(part.html.indexOf('<ol class="dr-pod-seats"'), part.html.indexOf('</ol>'));
+      assert.equal((list.match(/>You</g) ?? []).length, 1, where);
+      assert.ok(!list.includes('dr-chip'), where);
       // Every one of the 12 is named: 6 in the list and 6 on the other pod's line.
       for (const name of model.seats.names.players.values()) assert.ok(text.includes(name), `${where}: ${name}`);
       const other = model.seats.pods.find((pod) => pod.id !== model.seats?.pod.id);
@@ -369,6 +373,16 @@ test('the demo acts are its own, and never a name the page controllers know', ()
     assert.ok(!taken.has(act));
   }
   assert.equal(new Set(Object.values(DEMO_ACT)).size, Object.keys(DEMO_ACT).length);
+  // The ranking editor inside the demo carries prefixed acts too, so no tap has to be stopped on its way up.
+  const others = new Set<string>([...taken, ...Object.values(HOST_ACT), ...Object.values(DEMO_ACT)]);
+  assert.deepEqual(Object.keys(DEMO_EDIT_ACT).sort(), ['demo-avoid', 'demo-rank-down', 'demo-rank-it', 'demo-rank-remove', 'demo-rank-up']);
+  for (const act of Object.keys(DEMO_EDIT_ACT)) assert.ok(!others.has(act), act);
+  for (const model of [rankModel(ballot([])), rankModel(ballot([CROWN, LANTERN])), rankModel(ballot([LANTERN], [CROWN]))]) {
+    const drawn = [...(renderDemo(model)['demo.rank']?.html ?? '').matchAll(/data-act="([^"]+)"/g)].map((match) => match[1]);
+    assert.ok(drawn.length > 0);
+    for (const act of drawn) assert.ok(act === DEMO_ACT.seat || Object.hasOwn(DEMO_EDIT_ACT, act), `${act} has no handler in the demo`);
+  }
+  assert.ok(!/stopPropagation\(/.test(readFileSync(new URL('../../../src/scripts/drafts/demo.ts', import.meta.url), 'utf8')));
 });
 
 test('every label follows the writing rules', () => {

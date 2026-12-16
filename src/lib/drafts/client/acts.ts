@@ -50,7 +50,7 @@ export const PLAYER_ACT = {
   stay: 'stay',
   /** `data-player`: re-attach with `switch`. */
   switchPlayer: 'switch-player',
-  /** Sets `ui.watching`. */
+  /** Sets `ui.watching`. With `data-value="off"` it ends watching and takes the door stored for this tab back. */
   watch: 'watch',
   /** `data-value` (`now`, `pod`, `standings`, `cubes`): `pushState` with `v=`. */
   tab: 'tab',
@@ -110,8 +110,12 @@ export const HOST_ACT = {
   goPod: 'go-pod',
   /** Opens Door. */
   goDoor: 'go-door',
-  /** Opens Players, filtered to those with no ranking. */
+  /** Opens Players, filtered to those with no ranking: sets `ui.unranked`. */
   showUnranked: 'show-unranked',
+  /** Clears `ui.unranked`, so Players lists everyone again. */
+  showAllPlayers: 'show-all-players',
+  /** Reads `ui.pasted`: read the pasted host link, store its token, then route (sections 2.3 and 4.10). */
+  pasteOpen: 'paste-open',
   /** `data-id` (hold): sends `confirm-hold`. */
   confirmHold: 'confirm-hold',
   /** `data-id` (hold): sheet `confirm`. */

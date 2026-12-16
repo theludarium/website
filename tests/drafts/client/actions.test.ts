@@ -336,3 +336,26 @@ test('each pod fix names its target, and no other action does', () => {
   assert.deepEqual(actions.fixFor({ action: 'set-pod-cube', podId: '5', cubeId: '2' }), { kind: 'pod-cube', podId: '5' });
   assert.equal(actions.fixFor(actions.fireBody('1')), null);
 });
+
+test('agreeing sends the stored result back from the other side, and the server reads it', () => {
+  const told = (body: PlayerBody | null): unknown => (body !== null && body.action === 'report' ? body.result : null);
+  // Side a won 2-1 with a drawn game. Side b agrees: 1 won, 2 lost, 1 drawn.
+  const games = { winner: 'a' as const, games: { a: 2, b: 1, drawn: 1 } };
+  assert.deepEqual(told(actions.agreeBody('5', 2, games, 'b')), { kind: 'games', won: 1, lost: 2, drawn: 1 });
+  assert.deepEqual(told(actions.agreeBody('5', 2, games, 'a')), { kind: 'games', won: 2, lost: 1, drawn: 1 });
+  playerReads(actions.agreeBody('5', 2, games, 'b'), 'agree with games');
+  assert.deepEqual(told(actions.agreeBody('5', 2, { winner: 'b', games: { a: 0, b: 2, drawn: 0 } }, 'a')), { kind: 'games', won: 0, lost: 2 });
+  // Bare results go back as the same bare result.
+  assert.deepEqual(told(actions.agreeBody('5', 2, { winner: 'a', games: null }, 'a')), { kind: 'win' });
+  assert.deepEqual(told(actions.agreeBody('5', 2, { winner: 'a', games: null, how: 'conceded' }, 'b')), { kind: 'concede' });
+  assert.deepEqual(told(actions.agreeBody('5', 2, { winner: 'draw', games: null }, 'b')), { kind: 'draw' });
+  assert.deepEqual(told(actions.agreeBody('5', 2, { winner: 'draw', games: null, how: 'intentional-draw' }, 'a')), { kind: 'intentional-draw' });
+  playerReads(actions.agreeBody('5', 2, { winner: 'a', games: null }, 'a'), 'agree with a bare win');
+  playerReads(actions.agreeBody('5', 2, { winner: 'a', games: null }, 'b'), 'agree with a bare loss');
+  playerReads(actions.agreeBody('5', 2, { winner: 'draw', games: null }, 'a'), 'agree with a draw');
+  // A player cannot send that both lost, and games that fit no match build nothing.
+  assert.equal(actions.agreeBody('5', 2, { winner: 'neither', games: null }, 'a'), null);
+  assert.equal(actions.agreeBody('5', 2, { winner: 'a', games: { a: 9, b: 0, drawn: 0 } }, 'a'), null);
+  const body = actions.agreeBody('5', 2, games, 'b');
+  assert.ok(body !== null && body.action === 'report' && body.podId === '5' && body.round === 2);
+});

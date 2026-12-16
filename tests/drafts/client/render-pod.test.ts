@@ -12,8 +12,9 @@ import { clockNow } from '../../../src/lib/drafts/client/clock.ts';
 import { moment, MOMENTS, poison, POISON_MARK, poisonNames } from '../../../src/lib/drafts/client/fixtures.ts';
 import { html, plain } from '../../../src/lib/drafts/client/html.ts';
 import type { Safe } from '../../../src/lib/drafts/client/html.ts';
-import { clockFace, cubeCard, pairings, POD_LABEL, podTable, qrCard, rankEditor, scorePad, seatList, standingsTable } from '../../../src/lib/drafts/client/render-pod.ts';
+import { clockFace, cubeCard, emptyTable, lateJoiners, pairings, POD_LABEL, podTable, qrCard, rankEditor, scorePad, seatList, standingsTable } from '../../../src/lib/drafts/client/render-pod.ts';
 import { namesOf } from '../../../src/lib/drafts/client/select.ts';
+import { readResult } from '../../../src/lib/drafts/pod.ts';
 import type { PodView, Snapshot } from '../../../src/lib/drafts/shared.ts';
 
 const DASH = new RegExp(`[${String.fromCodePoint(0x2013)}${String.fromCodePoint(0x2014)}]`);
@@ -166,6 +167,35 @@ test('the seat list names every seat in order and marks the viewer', () => {
   }
   const drop = moment('drop').views.player;
   assert.match(plain(seatList(drop.pods[0], namesOf(drop), null)), /dropped (after round \d|before round 1)/);
+
+  // The home demo names the viewer "You". With the chip the row would read "You You"; the option leaves it off
+  // and keeps the row's highlight.
+  const seated = moment('seated').views.player;
+  const me = seated.me?.playerId ?? '';
+  const names = namesOf(seated);
+  const asYou = { ...names, players: new Map([...names.players, [me, 'You']]) };
+  const pod = seated.pods.find((item) => item.state.players.some((player) => player.id === me)) ?? seated.pods[0];
+  assert.equal((plain(seatList(pod, asYou, me)).match(/\bYou\b/g) ?? []).length, 2, 'the doubled word, as it was');
+  const quiet = seatList(pod, asYou, me, { youChip: false });
+  inert(quiet, 'seat list without the chip');
+  assert.equal((plain(quiet).match(/\bYou\b/g) ?? []).length, 1);
+  assert.ok(quiet.html.includes('dr-pod-seats__row--me') && !quiet.html.includes('dr-chip'));
+  assert.equal(seatList(pod, names, me, {}).html, seatList(pod, names, me).html, 'left out, the chip shows as before');
+});
+
+test('the quiet table: empty chairs, no names, hidden from readers', () => {
+  for (const seats of [2, 6, 8, 12]) {
+    const table = emptyTable(seats);
+    inert(table, `quiet table of ${seats}`);
+    assert.equal((table.html.match(/<polygon class="dr-pod-chair__tile"/g) ?? []).length, seats);
+    assert.ok(table.html.includes('aria-hidden="true"') && table.html.includes('dr-pod-table--quiet') && !table.html.includes('<text'));
+  }
+  assert.equal(emptyTable().html, emptyTable(6).html);
+  assert.equal((emptyTable(40).html.match(/dr-pod-chair__tile/g) ?? []).length, 12, 'never more chairs than the picture holds');
+  assert.equal((emptyTable(Number.NaN).html.match(/dr-pod-chair__tile/g) ?? []).length, 6);
+  assert.equal((emptyTable(0).html.match(/dr-pod-chair__tile/g) ?? []).length, 2);
+  const real = moment('seated').views.player;
+  assert.ok(!podTable(real.pods[0], namesOf(real), { me: null, cubeName: 'Lantern', size: 'card' }).html.includes('id="dr-pod-glow-quiet"'), 'its glow shares no id with a real table');
 });
 
 test('pairings: every match by number, the bye last, and host buttons only for hosts', () => {
@@ -217,6 +247,23 @@ test('standings: a real table with a caption, header cells, and the viewer marke
   const one = standingsTable([{ ...rows[0], omw: 0.6667, byes: 1, missed: 2, dropped: true }], namesOf(moment('finished').views.player), { me: null, final: true, caption: 'Final' });
   const text = plain(one);
   assert.ok(text.includes('66.67%') && text.includes('1 bye') && text.includes('missed 2 rounds') && text.includes('dropped'));
+
+  // "joined late" where the pod says so: every missed round runs from round 1 with no gap.
+  const finished = moment('finished').views.player;
+  const pod = finished.pods[0];
+  const [late, gap, back, clean] = pod.state.players.map((player) => player.id);
+  const missing = new Map<string, number[]>([[late, [1, 2]], [gap, [2]], [back, [1, 3]]]);
+  const withMissed = { ...pod, state: { ...pod.state, players: pod.state.players.map((player) => ({ ...player, missed: missing.get(player.id) ?? [] })) } };
+  assert.deepEqual([...lateJoiners([withMissed])], [late]);
+  assert.deepEqual([...lateJoiners([withMissed, pod])], [late], 'across pods');
+  assert.equal(lateJoiners(finished.pods).size, 0);
+  assert.ok(!lateJoiners([withMissed]).has(clean));
+  const row = { ...rows[0], player: late, missed: 2, byes: 1 };
+  const lateRow = plain(standingsTable([row], namesOf(finished), { me: null, final: false, caption: 'So far', late: lateJoiners([withMissed]) }));
+  assert.ok(lateRow.includes('1 bye, joined late') && !lateRow.includes('missed 2 rounds'));
+  const gapRow = plain(standingsTable([{ ...row, player: gap, missed: 1 }], namesOf(finished), { me: null, final: false, caption: 'So far', late: lateJoiners([withMissed]) }));
+  assert.ok(gapRow.includes('missed 1 round') && !gapRow.includes('joined late'));
+  assert.ok(!plain(standingsTable([{ ...row, missed: 0 }], namesOf(finished), { me: null, final: false, caption: 'So far', late: new Set([late]) })).includes('joined late'), 'no mark without a missed round');
 });
 
 test('the clock face: one timer element per clock, and each state in a word', () => {
@@ -285,7 +332,23 @@ test('the score pad: every key is a known score, told from the right side', () =
     assert.ok(!host.html.includes(`data-act="${PLAYER_ACT.score}"`) && host.html.includes(`data-act="${HOST_ACT.setResult}"`));
     assert.ok(plain(host).includes('Okafor won 2-1') && plain(host).includes('Juniper won 2-0'));
     assert.equal(/<details class="dr-pod-pad__more" open>/.test(host.html), more);
+    assert.ok(!host.html.includes('data-player='), 'with no match named, every key is told from side a');
+
+    // With the match named, either player can be the one who conceded. Side b's keys name their own teller.
+    const both = scorePad({ a: 'Juniper', b: 'Okafor' }, { more, host: true, match: { podId: '3', round: 2, a: '11', b: '12' } });
+    inert(both, 'host pad for both sides');
+    house(both, 'host pad for both sides');
+    assert.deepEqual(keys(both), ['g:2:0', 'g:2:1', 'g:1:2', 'g:0:2', 'g:1:1', 'draw', 'id', 'concede:0', 'concede:1', 'concede:0', 'concede:1', 'both-lose']);
+    for (const key of keys(both)) assert.ok(Object.hasOwn(SCORE_KEYS, key), `${key} is a score key`);
+    assert.ok(plain(both).includes('Juniper conceded, no games won') && plain(both).includes('Juniper conceded, one game won') && plain(both).includes('Okafor conceded, no games won') && plain(both).includes('Okafor conceded, one game won'));
+    const told = [...both.html.matchAll(/<button type="button" class="[^"]*" data-act="set-result" data-pod="3" data-round="2" data-player="(\d+)" data-value="([^"]+)">([^<]+)</g)].map((m) => [m[1], m[2], m[3]]);
+    assert.deepEqual(told, [['12', 'concede:0', 'Okafor conceded, no games won'], ['12', 'concede:1', 'Okafor conceded, one game won']]);
+    assert.equal((both.html.match(/data-player=/g) ?? []).length, 2, 'side a keys stay as they were, told from side a');
+    assert.equal(both.html.replace(/<button type="button" class="[^"]*" data-act="set-result" data-pod="3"[^>]*>[^<]*<\/button>/g, ''), host.html, 'the rest of the pad is the same');
   }
+  // What the host console does with a side b key: the teller is side b, so side a wins.
+  assert.deepEqual(readResult(SCORE_KEYS['concede:0'], 'b'), { winner: 'a', games: null, how: 'conceded' });
+  assert.deepEqual(readResult(SCORE_KEYS['concede:1'], 'b'), { winner: 'a', games: { a: 2, b: 1, drawn: 0 }, how: 'conceded' });
 });
 
 test('the ranking editor: buttons named for their Cube, no dragging, and the avoid rules', () => {
@@ -324,6 +387,17 @@ test('the ranking editor: buttons named for their Cube, no dragging, and the avo
   for (const act of [HOST_ACT.hRankIt, HOST_ACT.hRankUp, HOST_ACT.hRankDown, HOST_ACT.hRankRemove, HOST_ACT.hAvoid]) assert.ok(host.html.includes(`data-act="${act}"`), `${act} is on the host editor`);
   assert.ok(!host.html.includes(`data-act="${PLAYER_ACT.rankIt}"`));
   for (const act of [PLAYER_ACT.rankIt, PLAYER_ACT.rankUp, PLAYER_ACT.rankDown, PLAYER_ACT.rankRemove, PLAYER_ACT.avoid]) assert.ok(some.html.includes(`data-act="${act}"`), `${act} is on the player editor`);
+
+  // A page with its own acts can still say "My order", and a page can ask for no pictures.
+  assert.ok(plain(host).includes(POD_LABEL.theirOrder) && plain(some).includes(POD_LABEL.myOrder));
+  const named = rankEditor(cubes, { ranking: [first.id], avoid: [] }, null, { actPrefix: 'demo', heading: POD_LABEL.myOrder });
+  inert(named, 'ranking with its own heading');
+  assert.ok(plain(named).includes(POD_LABEL.myOrder) && !plain(named).includes(POD_LABEL.theirOrder) && named.html.includes('data-act="demo-rank-up"') && !named.html.includes('data-act="rank-up"'));
+  const linked = cubes.map((cube) => ({ ...cube, libraryId: String(LIBRARY.id) }));
+  const lib = new Map([[String(LIBRARY.id), LIBRARY]]);
+  assert.ok(rankEditor(linked, { ranking: [], avoid: [] }, lib, { actPrefix: '' }).html.includes('<img'));
+  const noArt = rankEditor(linked, { ranking: [], avoid: [] }, lib, { actPrefix: '', art: false });
+  assert.ok(!noArt.html.includes('<img') && noArt.html.includes('dr-pod-tile') && plain(noArt).includes('540 cards'), 'no picture, and the detail line stays');
 
   const one = rankEditor(moment('lobby-one-cube').views.player.cubes, { ranking: [], avoid: [] }, null, { actPrefix: '' });
   assert.ok(plain(one).startsWith(POD_LABEL.oneCube) && !one.html.includes('<button'));

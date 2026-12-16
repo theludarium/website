@@ -8,7 +8,7 @@ import type { CubeId, PlayerId } from '../types.ts';
 import type { HostAct } from './acts.ts';
 import type { Changed } from './diff.ts';
 import type { Preview } from './host-engine.ts';
-import type { MineEntry } from './store.ts';
+import type { HostLinkEntry, MineEntry } from './store.ts';
 
 /**
  * How one write ended. The second shape is a refusal from the server. The third never reached a final answer:
@@ -69,6 +69,9 @@ export type PlayerSheet =
   | { kind: 'phone-help' }
   | { kind: 'held'; id: string };
 
+/** The player fields a refusal line can sit under: the door code box, the paste box and the name box. */
+export type PlayerField = 'code' | 'pasted' | 'handle';
+
 /** What the player controller keeps between paints. Fields (`code`, `handle`, `pasted`) are copied in on `input`. */
 export type PlayerUi = {
   tab: 'now' | 'pod' | 'standings' | 'cubes';
@@ -83,6 +86,12 @@ export type PlayerUi = {
   ballot: { flightId: string; ranking: CubeId[]; avoid: CubeId[]; dirty: boolean; savedAt: number | null } | null;
   score: { more: boolean; won: number; lost: number; drawn: number };
   fieldError: string | null;
+  /**
+   * The field `fieldError` is about, set together with it and cleared together with it. Left out or null, the view
+   * falls back to the old rule (the paste box when it holds text and the code box is empty, else the code box on
+   * home and the name box on join).
+   */
+  fieldErrorAt?: PlayerField | null;
   note: string | null;
   clockChangedAt: number | null;
   wake: boolean;
@@ -102,6 +111,13 @@ export type PlayerModel = {
   hostHere: boolean;
   standalone: boolean;
   library: ReadonlyMap<string, PublicCube> | null;
+  /**
+   * True when the phone asks to save data. The controller reads it once at init; views skip pictures when it is
+   * set. Left out reads as false.
+   */
+  saveData?: boolean;
+  /** The page origin, such as 'https://theludarium.com', supplied by the controller at init. Left out reads as unknown. */
+  origin?: string;
 };
 
 /** The sheet open on the host console. */
@@ -120,7 +136,7 @@ export type HostSheet =
   | { kind: 'late'; playerId: PlayerId }
   | { kind: 'held'; id: string };
 
-/** What the host controller keeps between paints. Fields (`addName`, `cubeName`) are copied in on `input`. */
+/** What the host controller keeps between paints. Fields (`addName`, `cubeName`, `pasted`) are copied in on `input`. */
 export type HostUi = {
   tab: 'now' | 'door' | 'players' | 'seats' | 'more';
   podId: string | null;
@@ -135,6 +151,12 @@ export type HostUi = {
   report: string[];
   wake: boolean;
   linkState: 'none' | 'live' | 'dead';
+  /** The paste box on the no-link and dead-link screens (sections 2.3 and 4.10), copied in on `input`. Left out reads as ''. */
+  pasted?: string;
+  /** The refusal line under that paste box, or null. */
+  pasteError?: string | null;
+  /** "Show unranked": the Players tab lists only the players with no ranking. Left out reads as false. */
+  unranked?: boolean;
 };
 
 /** Everything `renderHost` reads. */
@@ -155,6 +177,11 @@ export type HostModel = {
    * other paint.
    */
   hostLink?: string | null;
+  /**
+   * "Your host links on this device" for the no-link screen (section 2.3), newest first, from `store.hostLinks()`.
+   * Slugs and public titles only: no token is ever in this list. Left out reads as none.
+   */
+  hostLinks?: HostLinkEntry[];
 };
 
 /** One Cube picked on the create page: from the Library, or by a typed name. */

@@ -101,6 +101,22 @@ test('site chrome on a drafts page is a fault', () => {
   one(page('<iframe src="/cube-commonwealth/drafts/"></iframe>'), /iframe element/);
 });
 
+test('the built page holds no form: the create form and the host paste box are drawn by the script', () => {
+  // A form with no action would still send to the page's own address, so it is a fault too, on every page.
+  for (const where of [PAGES.home, PAGES.host, PAGES.create, PAGES.gallery]) {
+    one(page('<form><input name="pasted"><button>Open</button></form>'), /form in the built page/, where);
+    one(page('<form data-act="paste-open" novalidate></form>'), /form in the built page/, where);
+    one(page('<form action="/api/drafts" method="post"></form>'), /form with an action/, where);
+  }
+  one(page('<FORM class="dr-h-paste"></FORM>'), /form in the built page/);
+  one(page('<button formaction="/api/drafts">Open</button>'), /formaction= attribute/, PAGES.host);
+  // The pieces a script-drawn form is made of are fine as static markup, and so are words that only say "form".
+  assert.deepEqual(faults(page('<label for="p">Host link</label><input id="p" data-field="pasted"><button type="button" data-act="paste-open">Open</button>'), PAGES.host), []);
+  assert.deepEqual(faults(page('<p class="dr-form-note">The join form opens when a host opens the door.</p><!-- <form></form> -->')), []);
+  // The create page carries the human check's public site key on its root, and nothing else changes.
+  assert.deepEqual(faults(page('<div data-site-key="1x00000000000000000000AA" data-preview="true"></div>'), PAGES.create), []);
+});
+
 test('a data: asset is a fault, in an attribute and in a style', () => {
   one(page('<img alt="" src="data:image/png;base64,AAAA">'), /data: in src/);
   one(page('<img alt="" src="/a.png" srcset="/a.png 1x, data:image/png;base64,AAAA 2x">'), /data: in srcset/);

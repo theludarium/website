@@ -6,13 +6,28 @@
 // Spec: docs/drafts/PAGES.md sections 3.2, 5, 14 and 15.
 import { ordinal } from '../words.ts';
 import { DEMO_CUBES, DEMO_NIGHTS } from './demo-night.ts';
-import type { DemoBallot, DemoSeats } from './demo-night.ts';
+import type { DemoBallot, DemoEdit, DemoSeats } from './demo-night.ts';
 import { html, raw } from './html.ts';
 import type { Safe } from './html.ts';
 import { podTable, rankEditor, seatList } from './render-pod.ts';
 import type { Parts } from './render-player.ts';
 
-/** The demo's own taps. The ranking editor inside it carries the shared ranking acts (`rank-it` and its kin). */
+/**
+ * The prefix on the ranking editor's acts inside the demo: `demo-rank-it` and its kin. No page controller knows
+ * these names, so a demo tap can bubble past the demo and still never be read as a real ranking.
+ */
+export const DEMO_RANK_PREFIX = 'demo';
+
+/** The editor's acts inside the demo, as the edits they make. */
+export const DEMO_EDIT_ACT: Readonly<Record<string, DemoEdit>> = {
+  [`${DEMO_RANK_PREFIX}-rank-it`]: 'rank-it',
+  [`${DEMO_RANK_PREFIX}-rank-up`]: 'rank-up',
+  [`${DEMO_RANK_PREFIX}-rank-down`]: 'rank-down',
+  [`${DEMO_RANK_PREFIX}-rank-remove`]: 'rank-remove',
+  [`${DEMO_RANK_PREFIX}-avoid`]: 'avoid',
+};
+
+/** The demo's own taps. The ranking editor inside it carries the prefixed ranking acts above. */
 export const DEMO_ACT = {
   /** Runs the engine and shows the seats. */
   seat: 'demo-seat',
@@ -29,6 +44,7 @@ export const DEMO_LABEL = {
   facts: '12 players, 3 Cubes, 2 pods of 6. The other 11 have ranked. Your turn.',
   seat: 'Seat everyone',
   seatHint: 'On a real night a host taps this once everyone has ranked.',
+  myOrder: 'My order',
   noneRanked: 'You can skip the ranking and still get a seat.',
   seatsHead: 'Your seat',
   seatWord: 'Seat',
@@ -81,7 +97,7 @@ export function demoEditSaid(before: DemoBallot, after: DemoBallot, cubeId: stri
 /** The ranking step: the real editor on the three invented Cubes, then the one main button. */
 function rankPart(model: DemoModel): Safe {
   const none = model.ballot.ranking.length === 0;
-  return html`<div class="dr-demo__step"><div class="dr-demo__lead"><p class="eyebrow">${L.night} ${model.night + 1} of ${DEMO_NIGHTS}</p><p class="dr-demo__facts">${L.facts}</p></div>${rankEditor(DEMO_CUBES, model.ballot, null, { actPrefix: '' })}<div class="dr-demo__go"><p class="dr-p-actions"><button type="button" class="button" data-act="${DEMO_ACT.seat}">${L.seat}</button></p><p class="dr-hint">${none ? L.noneRanked : L.seatHint}</p></div></div>`;
+  return html`<div class="dr-demo__step"><div class="dr-demo__lead"><p class="eyebrow">${L.night} ${model.night + 1} of ${DEMO_NIGHTS}</p><p class="dr-demo__facts">${L.facts}</p></div>${rankEditor(DEMO_CUBES, model.ballot, null, { actPrefix: DEMO_RANK_PREFIX, heading: L.myOrder })}<div class="dr-demo__go"><p class="dr-p-actions"><button type="button" class="button" data-act="${DEMO_ACT.seat}">${L.seat}</button></p><p class="dr-hint">${none ? L.noneRanked : L.seatHint}</p></div></div>`;
 }
 
 /** The other pods, one plain line each: "Pod 2 drafts Thicket: Okafor, Sorrel and Fen." */
@@ -94,13 +110,21 @@ function otherPods(seats: DemoSeats): Safe[] {
     });
 }
 
+/**
+ * The seat list of the visitor's pod. The visitor's name here is already "You", so the shared view leaves its "You"
+ * chip off: with it the row would read "You You". The row keeps its highlight.
+ */
+function demoSeatList(seats: DemoSeats): Safe {
+  return seatList(seats.pod, seats.names, seats.me, { youChip: false });
+}
+
 /** The seat step: the seat card with the table picture, the engine's reason, and the ways on from here. */
 function seatsPart(model: DemoModel): Safe {
   const seats = model.seats;
   const actions = html`<p class="dr-p-actions"><button type="button" class="button button--ghost" data-act="${DEMO_ACT.change}">${L.change}</button></p><p class="dr-p-quiet"><button type="button" class="dr-quiet" data-act="${DEMO_ACT.deal}">${L.deal}</button></p>`;
   if (seats === null) return html`<div class="dr-demo__step"><p class="dr-demo__failed" tabindex="-1" data-demo-focus>${L.failed}</p>${actions}</div>`;
   const sides = seats.beside.before === seats.beside.after ? `${seats.beside.before} sits across from you.` : `${seats.beside.before} is on one side of you and ${seats.beside.after} on the other.`;
-  return html`<div class="dr-demo__step dr-p-reveal"><section class="dr-demo__seat dr-p-seat" aria-label="${L.seatsHead}"><p class="eyebrow">${L.podWord} ${seats.pod.table}</p><h3 class="dr-p-seat__cube" tabindex="-1" data-demo-focus>${seats.cubeName}</h3><p class="dr-p-seat__num">${L.seatWord} ${seats.seat}</p><div class="dr-demo__table dr-pod-arrive">${podTable(seats.pod, seats.names, { me: seats.me, cubeName: seats.cubeName, size: 'card' })}</div><p class="dr-demo__sides">${sides}</p><div class="dr-p-why"><h4 class="dr-p-why__head">${LOCK}<span>${L.why}</span></h4><p>${seats.reason}</p><p class="dr-hint">${L.whyPrivate}</p></div><details class="dr-demo__list"><summary>${L.seats}</summary>${seatList(seats.pod, seats.names, seats.me)}</details>${otherPods(seats)}</section>${actions}</div>`;
+  return html`<div class="dr-demo__step dr-p-reveal"><section class="dr-demo__seat dr-p-seat" aria-label="${L.seatsHead}"><p class="eyebrow">${L.podWord} ${seats.pod.table}</p><h3 class="dr-p-seat__cube" tabindex="-1" data-demo-focus>${seats.cubeName}</h3><p class="dr-p-seat__num">${L.seatWord} ${seats.seat}</p><div class="dr-demo__table dr-pod-arrive">${podTable(seats.pod, seats.names, { me: seats.me, cubeName: seats.cubeName, size: 'card' })}</div><p class="dr-demo__sides">${sides}</p><div class="dr-p-why"><h4 class="dr-p-why__head">${LOCK}<span>${L.why}</span></h4><p>${seats.reason}</p><p class="dr-hint">${L.whyPrivate}</p></div><details class="dr-demo__list"><summary>${L.seats}</summary>${demoSeatList(seats)}</details>${otherPods(seats)}</section>${actions}</div>`;
 }
 
 /**

@@ -115,6 +115,16 @@
   opacity: 0.45;
 }
 
+/* The table with nobody at it yet: small, with faint chairs, beside the words of a card that waits on a seat. */
+.dr-pod-table--quiet {
+  max-width: 9rem;
+}
+
+.dr-pod-chair--empty .dr-pod-chair__tile {
+  opacity: 0.6;
+  stroke-dasharray: 4 3;
+}
+
 @media (prefers-reduced-motion: no-preference) {
   /* Chairs arrive one after another, the first time a pod is shown: the seat reveal and the home picture. */
   .dr-pod-arrive .dr-pod-chair,

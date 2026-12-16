@@ -43,6 +43,7 @@ export const POD_LABEL = {
   record: 'Record',
   byes: 'Byes',
   missed: 'Missed',
+  joinedLate: 'joined late',
   mwp: 'Match wins',
   omw: 'Opponents, match wins',
   gwp: 'Game wins',
@@ -203,16 +204,35 @@ export function podTable(pod: PodView, names: Names, opts: { me: PlayerId | null
   return html`<svg class="dr-pod-table dr-pod-table--${kind}" viewBox="0 0 ${TABLE.size} ${TABLE.size}" aria-hidden="true" focusable="false"><defs><radialGradient id="${glow}" cx="50%" cy="46%" r="60%"><stop offset="0%" stop-color="#E0A23B" stop-opacity="0.34" /><stop offset="70%" stop-color="#E0A23B" stop-opacity="0" /></radialGradient></defs><circle cx="${TABLE.mid}" cy="${TABLE.mid}" r="${TABLE.felt}" fill="#2F5D50" /><circle cx="${TABLE.mid}" cy="${TABLE.mid}" r="${TABLE.felt}" fill="url(#${glow})" /><circle class="dr-pod-table__rim" cx="${TABLE.mid}" cy="${TABLE.mid}" r="${TABLE.rim}" fill="none" />${lines}${cube}${chairs}</svg>`;
 }
 
+/**
+ * The table with nobody at it yet: the felt and a ring of empty chairs, for a card that waits on a seat. Hidden
+ * from screen readers; the words beside it say everything.
+ */
+export function emptyTable(seats = 6): Safe {
+  const n = Number.isFinite(seats) ? Math.min(TABLE.most, Math.max(2, Math.floor(seats))) : 6;
+  const chairs: Safe[] = [];
+  for (let i = 0; i < n; i += 1) {
+    const turn = ((-90 + (i * 360) / n) * Math.PI) / 180;
+    chairs.push(html`<polygon class="dr-pod-chair__tile" points="${hexPoints(TABLE.mid + TABLE.ring * Math.cos(turn), TABLE.mid + TABLE.ring * Math.sin(turn), TABLE.hex)}" />`);
+  }
+  return html`<svg class="dr-pod-table dr-pod-table--card dr-pod-table--quiet" viewBox="0 0 ${TABLE.size} ${TABLE.size}" aria-hidden="true" focusable="false"><defs><radialGradient id="dr-pod-glow-quiet" cx="50%" cy="46%" r="60%"><stop offset="0%" stop-color="#E0A23B" stop-opacity="0.34" /><stop offset="70%" stop-color="#E0A23B" stop-opacity="0" /></radialGradient></defs><circle cx="${TABLE.mid}" cy="${TABLE.mid}" r="${TABLE.felt}" fill="#2F5D50" /><circle cx="${TABLE.mid}" cy="${TABLE.mid}" r="${TABLE.felt}" fill="url(#dr-pod-glow-quiet)" /><circle class="dr-pod-table__rim" cx="${TABLE.mid}" cy="${TABLE.mid}" r="${TABLE.rim}" fill="none" /><g class="dr-pod-chair dr-pod-chair--empty">${chairs}</g></svg>`;
+}
+
 // ---------- the seat list ----------
 
-/** The seats in order, with the viewer marked. The accessible form of the table picture. */
-export function seatList(pod: PodView, names: Names, me: PlayerId | null): Safe {
+/**
+ * The seats in order, with the viewer marked. The accessible form of the table picture. `youChip: false` leaves the
+ * "You" chip off the viewer's row, for a list whose names already call the viewer "You" (the home demo); the row
+ * keeps its highlight.
+ */
+export function seatList(pod: PodView, names: Names, me: PlayerId | null, opts: { youChip?: boolean } = {}): Safe {
+  const chip = opts.youChip !== false;
   const players = [...pod.state.players].sort((a, b) => a.seat - b.seat);
   const rows = players.map((player) => {
     const out = player.droppedAfter !== null;
     const mark = out ? (player.droppedAfter === 0 ? L.droppedEarly : `${L.dropped} after round ${player.droppedAfter}`) : '';
     const classes = ['dr-pod-seats__row', player.id === me ? 'dr-pod-seats__row--me' : '', out ? 'dr-pod-seats__row--out' : ''].filter((name) => name !== '').join(' ');
-    return html`<li class="${classes}" value="${player.seat}"><span class="dr-pod-seats__num"><span class="visually-hidden">${L.seat} </span>${player.seat}</span><span class="dr-pod-seats__name">${playerName(names, player.id)}</span>${player.id === me ? html`<span class="dr-chip dr-chip--live">${L.you}</span>` : null}${mark === '' ? null : html`<span class="dr-pod-seats__mark">${mark}</span>`}</li>`;
+    return html`<li class="${classes}" value="${player.seat}"><span class="dr-pod-seats__num"><span class="visually-hidden">${L.seat} </span>${player.seat}</span><span class="dr-pod-seats__name">${playerName(names, player.id)}</span>${player.id === me && chip ? html`<span class="dr-chip dr-chip--live">${L.you}</span>` : null}${mark === '' ? null : html`<span class="dr-pod-seats__mark">${mark}</span>`}</li>`;
   });
   return html`<ol class="dr-pod-seats" role="list">${rows}</ol>`;
 }
@@ -253,18 +273,40 @@ export function pairings(pod: PodView, round: Round, names: Names, opts: { me: P
 
 // ---------- standings ----------
 
+/**
+ * The players who came in after play began: every round they missed runs from round 1 with no gap. That is a
+ * player added late, and also one who dropped before round 1 and was brought back later; the pod state does not
+ * tell the two apart, and both sat down late. A gap after a later drop starts past round 1, so it still reads as
+ * missed rounds.
+ */
+export function lateJoiners(pods: readonly PodView[]): Set<PlayerId> {
+  const late = new Set<PlayerId>();
+  for (const pod of pods) {
+    for (const player of pod.state.players) {
+      const missed = [...player.missed].sort((a, b) => a - b);
+      if (missed.length > 0 && missed.every((round, i) => round === i + 1)) late.add(player.id);
+    }
+  }
+  return late;
+}
+
 /** A rate as a percent: 0.6667 reads '66.67%'. */
 const percent = (rate: number): string => `${Math.round((Number.isFinite(rate) ? rate : 0) * 10000) / 100}%`;
 
 /**
  * A real table with a caption. At phone width it shows place, name, points and record, and a row opens for the
- * rest. On a laptop every column shows. The viewer's own row is marked "You".
+ * rest. On a laptop every column shows. The viewer's own row is marked "You". A player in `late` (see
+ * `lateJoiners`) reads "joined late" in place of the count of missed rounds.
  */
-export function standingsTable(rows: readonly StandingRow[], names: Names, opts: { me: PlayerId | null; final: boolean; caption: string }): Safe {
+export function standingsTable(
+  rows: readonly StandingRow[],
+  names: Names,
+  opts: { me: PlayerId | null; final: boolean; caption: string; late?: ReadonlySet<PlayerId> },
+): Safe {
   if (rows.length === 0) return html`<p class="dr-pod-empty">${L.noStandings}</p>`;
   const body = rows.map((row) => {
     const mine = row.player === opts.me;
-    const marks = [row.dropped ? L.dropped : '', row.byes > 0 ? count(row.byes, 'bye', 'byes') : '', row.missed > 0 ? `missed ${count(row.missed, 'round', 'rounds')}` : ''].filter((text) => text !== '');
+    const marks = [row.dropped ? L.dropped : '', row.byes > 0 ? count(row.byes, 'bye', 'byes') : '', row.missed > 0 ? (opts.late?.has(row.player) ? L.joinedLate : `missed ${count(row.missed, 'round', 'rounds')}`) : ''].filter((text) => text !== '');
     const record = `${row.wins}-${row.losses}-${row.draws}`;
     return html`<tr class="${mine ? 'dr-pod-stand__row dr-pod-stand__row--me' : 'dr-pod-stand__row'}"><td class="dr-pod-stand__place">${row.place}</td><th scope="row" class="dr-pod-stand__name"><details class="dr-pod-stand__more"><summary><span class="dr-pod-stand__who">${playerName(names, row.player)}</span>${mine ? html` <span class="dr-chip dr-chip--live">${L.you}</span>` : null}${marks.length === 0 ? null : html` <span class="dr-pod-stand__marks">${marks.join(', ')}</span>`}</summary><dl class="dr-pod-stand__facts"><div><dt>${L.byes}</dt><dd>${row.byes}</dd></div><div><dt>${L.missed}</dt><dd>${row.missed}</dd></div><div><dt>${L.mwp}</dt><dd>${percent(row.mwp)}</dd></div><div><dt>${L.omw}</dt><dd>${percent(row.omw)}</dd></div><div><dt>${L.gwp}</dt><dd>${percent(row.gwp)}</dd></div><div><dt>${L.ogw}</dt><dd>${percent(row.ogw)}</dd></div></dl></details></th><td class="dr-pod-stand__pts">${row.points}</td><td class="dr-pod-stand__rec">${record}</td><td class="dr-pod-stand__wide">${percent(row.omw)}</td><td class="dr-pod-stand__wide">${percent(row.gwp)}</td><td class="dr-pod-stand__wide">${percent(row.ogw)}</td></tr>`;
   });
@@ -352,12 +394,24 @@ export function cubeCard(cube: PublicView['cubes'][number], library: PublicCube 
  * The score buttons. With `{ me, them }` the keys are told from the player's side and carry the player page's
  * `score` act. With `{ a, b }` they name the winner and carry the host's `set-result` act; side a is the first
  * name. Every button holds a `SCORE_KEYS` key in `data-value`.
+ *
+ * A host key is told from side a. A concession by side b cannot be told that way, so those two keys are offered
+ * only with `match`: they then carry `data-pod`, `data-round` and side b's id in `data-player`, which makes side b
+ * the teller, the same way a settle button names its own teller.
  */
-export function scorePad(names: { me: string; them: string } | { a: string; b: string }, opts: { more: boolean; host: boolean }): Safe {
+export function scorePad(
+  names: { me: string; them: string } | { a: string; b: string },
+  opts: { more: boolean; host: boolean; match?: { podId: string; round: number; a: PlayerId; b: PlayerId } },
+): Safe {
   if ('a' in names) {
     const key = (value: string, label: string, wide = false): Safe =>
       html`<button type="button" class="${wide ? 'dr-pod-pad__key dr-pod-pad__key--wide' : 'dr-pod-pad__key'}" data-act="${HOST_ACT.setResult}" data-value="${value}">${label}</button>`;
-    return html`<div class="dr-pod-pad dr-pod-pad--host"><div class="dr-pod-pad__grid">${key('g:2:0', `${names.a} won 2-0`)}${key('g:2:1', `${names.a} won 2-1`)}${key('g:1:2', `${names.b} won 2-1`)}${key('g:0:2', `${names.b} won 2-0`)}</div><div class="dr-pod-pad__row">${key('g:1:1', L.draw11, true)}</div><details class="dr-pod-pad__more"${opts.more ? raw(' open') : null}><summary>${L.more}</summary><div class="dr-pod-pad__extra">${key('draw', L.drawNone, true)}${key('id', L.agreedDrawHost, true)}${key('concede:0', `${names.a} conceded, no games won`, true)}${key('concede:1', `${names.a} conceded, one game won`, true)}${key('both-lose', L.bothLose, true)}</div></details></div>`;
+    const match = opts.match;
+    const bKey = (value: string, label: string): Safe | null =>
+      match === undefined
+        ? null
+        : html`<button type="button" class="dr-pod-pad__key dr-pod-pad__key--wide" data-act="${HOST_ACT.setResult}" data-pod="${match.podId}" data-round="${match.round}" data-player="${match.b}" data-value="${value}">${label}</button>`;
+    return html`<div class="dr-pod-pad dr-pod-pad--host"><div class="dr-pod-pad__grid">${key('g:2:0', `${names.a} won 2-0`)}${key('g:2:1', `${names.a} won 2-1`)}${key('g:1:2', `${names.b} won 2-1`)}${key('g:0:2', `${names.b} won 2-0`)}</div><div class="dr-pod-pad__row">${key('g:1:1', L.draw11, true)}</div><details class="dr-pod-pad__more"${opts.more ? raw(' open') : null}><summary>${L.more}</summary><div class="dr-pod-pad__extra">${key('draw', L.drawNone, true)}${key('id', L.agreedDrawHost, true)}${key('concede:0', `${names.a} conceded, no games won`, true)}${key('concede:1', `${names.a} conceded, one game won`, true)}${bKey('concede:0', `${names.b} conceded, no games won`)}${bKey('concede:1', `${names.b} conceded, one game won`)}${key('both-lose', L.bothLose, true)}</div></details></div>`;
   }
   const key = (value: string, label: string, wide = false, name: string | null = null): Safe =>
     html`<button type="button" class="${wide ? 'dr-pod-pad__key dr-pod-pad__key--wide' : 'dr-pod-pad__key'}" data-act="${PLAYER_ACT.score}" data-value="${value}"${name === null ? null : html` aria-label="${name}"`}>${label}</button>`;
@@ -372,13 +426,15 @@ export function scorePad(names: { me: string; them: string } | { a: string; b: s
 /**
  * Two lists: the order, with Up, Down and Remove on each row, and the Cubes not ranked, with Rank it and an Avoid
  * toggle. No dragging. With `actPrefix: ''` the buttons carry `rank-it` and its kin; with `'h'` they carry
- * `h-rank-it` and its kin. An id the draft no longer offers is left out.
+ * `h-rank-it` and its kin. An id the draft no longer offers is left out. `heading` names the order list; left out
+ * it is "My order" with no prefix and "Their order" with one, so a page with its own prefix (the home demo, say)
+ * can still say "My order". `art: false` draws the tiles and never a Library picture.
  */
 export function rankEditor(
   cubes: PublicView['cubes'],
   ballot: { ranking: readonly CubeId[]; avoid: readonly CubeId[] },
   library: ReadonlyMap<string, PublicCube> | null,
-  opts: { actPrefix: string },
+  opts: { actPrefix: string; heading?: string; art?: boolean },
 ): Safe {
   if (cubes.length === 0) return html`<p class="dr-pod-empty">${L.noCubes}</p>`;
   if (cubes.length === 1) return html`<p class="dr-pod-rank__one">${L.oneCube} <strong>${cubes[0].name}</strong>.</p>`;
@@ -399,10 +455,10 @@ export function rankEditor(
     const marked = marks.includes(cube.id);
     const blocked = !marked && full;
     const detail = cubeDetail(lib(cube));
-    return html`<li class="${marked ? 'dr-pod-rank__row dr-pod-rank__row--rest dr-pod-rank__row--avoid' : 'dr-pod-rank__row dr-pod-rank__row--rest'}"><span class="dr-pod-rank__pic">${cubeThumb(cube, lib(cube), true)}</span><span class="dr-pod-rank__who"><span class="dr-pod-rank__name">${cube.name}</span>${ownerLine(cube.owner) === '' ? null : html`<span class="dr-pod-rank__owner">${ownerLine(cube.owner)}</span>`}${detail === '' ? null : html`<span class="dr-pod-rank__detail">${detail}</span>`}</span><span class="dr-pod-rank__tools"><button type="button" class="button dr-pod-rank__rank" data-act="${act('rank-it')}" data-cube="${cube.id}" aria-label="Rank ${cube.name}">${L.rankIt}</button><button type="button" class="dr-pod-rank__avoid" data-act="${act('avoid')}" data-cube="${cube.id}" aria-pressed="${marked ? 'true' : 'false'}" aria-label="Avoid ${cube.name}"${blocked ? raw(' disabled') : null}>${marked ? L.avoiding : L.avoid}</button></span></li>`;
+    return html`<li class="${marked ? 'dr-pod-rank__row dr-pod-rank__row--rest dr-pod-rank__row--avoid' : 'dr-pod-rank__row dr-pod-rank__row--rest'}"><span class="dr-pod-rank__pic">${cubeThumb(cube, lib(cube), opts.art !== false)}</span><span class="dr-pod-rank__who"><span class="dr-pod-rank__name">${cube.name}</span>${ownerLine(cube.owner) === '' ? null : html`<span class="dr-pod-rank__owner">${ownerLine(cube.owner)}</span>`}${detail === '' ? null : html`<span class="dr-pod-rank__detail">${detail}</span>`}</span><span class="dr-pod-rank__tools"><button type="button" class="button dr-pod-rank__rank" data-act="${act('rank-it')}" data-cube="${cube.id}" aria-label="Rank ${cube.name}">${L.rankIt}</button><button type="button" class="dr-pod-rank__avoid" data-act="${act('avoid')}" data-cube="${cube.id}" aria-pressed="${marked ? 'true' : 'false'}" aria-label="Avoid ${cube.name}"${blocked ? raw(' disabled') : null}>${marked ? L.avoiding : L.avoid}</button></span></li>`;
   });
   const everyMarked = marks.length > 0 && marks.length >= cubes.length;
-  return html`<div class="dr-pod-rank"><section class="dr-pod-rank__mine"><h3 class="dr-pod-rank__head">${opts.actPrefix === '' ? L.myOrder : L.theirOrder}</h3>${mine.length === 0 ? html`<p class="dr-pod-empty">${L.nothingRanked}</p>` : html`<ol class="dr-pod-rank__list" role="list">${mine}</ol>`}</section><section class="dr-pod-rank__rest"><h3 class="dr-pod-rank__head">${L.notRanked}</h3>${others.length === 0 ? html`<p class="dr-pod-empty">${L.allRanked}</p>` : html`<ul class="dr-pod-rank__list" role="list">${others}</ul>`}${full && rest.some((cube) => !marks.includes(cube.id)) ? html`<p class="dr-hint">${L.markLimit}</p>` : null}${everyMarked ? html`<p class="dr-pod-note">${ICON.alert}<span>${L.marksAll}</span></p>` : null}</section></div>`;
+  return html`<div class="dr-pod-rank"><section class="dr-pod-rank__mine"><h3 class="dr-pod-rank__head">${opts.heading ?? (opts.actPrefix === '' ? L.myOrder : L.theirOrder)}</h3>${mine.length === 0 ? html`<p class="dr-pod-empty">${L.nothingRanked}</p>` : html`<ol class="dr-pod-rank__list" role="list">${mine}</ol>`}</section><section class="dr-pod-rank__rest"><h3 class="dr-pod-rank__head">${L.notRanked}</h3>${others.length === 0 ? html`<p class="dr-pod-empty">${L.allRanked}</p>` : html`<ul class="dr-pod-rank__list" role="list">${others}</ul>`}${full && rest.some((cube) => !marks.includes(cube.id)) ? html`<p class="dr-hint">${L.markLimit}</p>` : null}${everyMarked ? html`<p class="dr-pod-note">${ICON.alert}<span>${L.marksAll}</span></p>` : null}</section></div>`;
 }
 
 // ---------- the QR card ----------

@@ -9,6 +9,7 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { PLAYER_ACT, SCORE_KEYS } from '../../../src/lib/drafts/client/acts.ts';
 import { moment, MOMENTS, poison, POISON_MARK, poisonNames } from '../../../src/lib/drafts/client/fixtures.ts';
+import type { PublicCube } from '../../../src/lib/cube-library.ts';
 import { plain } from '../../../src/lib/drafts/client/html.ts';
 import type { Pending, PlayerModel, PlayerPhase, PlayerSheet, PlayerUi, Trouble } from '../../../src/lib/drafts/client/model.ts';
 import { PLAYER_LABEL, renderPlayer, scoreLine } from '../../../src/lib/drafts/client/render-player.ts';
@@ -72,6 +73,8 @@ function modelOf(snapshot: Snapshot | null, over: Over = {}): PlayerModel {
     hostHere: over.hostHere ?? false,
     standalone: over.standalone ?? false,
     library: over.library ?? null,
+    ...(over.saveData === undefined ? {} : { saveData: over.saveData }),
+    ...(over.origin === undefined ? {} : { origin: over.origin }),
   };
 }
 
@@ -295,12 +298,18 @@ test('parts that hold a field do not change when only the snapshot changes', () 
       assert.deepEqual(fields(join), ['join.form']);
     }
     for (const watching of [false, true]) {
-      const parts = renderPlayer(modelOf(snapshot, { ui: { ...typed, watching } }));
+      const model = modelOf(snapshot, { ui: { ...typed, watching } });
+      const parts = renderPlayer(model);
+      if (watching && model.phase.kind === 'watch') {
+        // The watch view has a button back in, and no field at all.
+        assert.deepEqual(fields(parts), []);
+        watches += 1;
+        continue;
+      }
       for (const name of fields(parts)) {
         assert.equal(name, 'home.code', 'the code box is the only field outside home and join');
         doorCode.add(parts[name]?.html ?? '');
-        if (watching) watches += 1;
-        else doors += 1;
+        doors += 1;
       }
     }
   }
@@ -381,7 +390,12 @@ test('the door: a shut door shows the names, an open one the code box', () => {
   assert.equal((shut.main?.html.match(new RegExp(`data-act="${PLAYER_ACT.thatsMe}"`, 'g')) ?? []).length, lobby.players.length);
   assert.equal(shut['home.code'], null);
   const watch = renderPlayer(modelOf(moment('seated').views.stranger, { ui: { watching: true } }));
-  assert.ok(words(watch).includes(L.watching) && words(watch, 'join.head').includes(L.seatsOut) && watch['home.code'] !== null);
+  check(watch, 'watching an open door');
+  assert.ok(words(watch).includes(L.watching) && words(watch, 'join.head').includes(L.seatsOut));
+  // One clear way back in: a button, not a second code box. The door the phone holds does the rest.
+  assert.equal(watch['home.code'], null);
+  assert.match(watch.main?.html ?? '', new RegExp(`<button type="button" class="button" data-act="${PLAYER_ACT.watch}" data-value="off">${L.joinNow}</button>`));
+  assert.ok(!(open.main?.html ?? '').includes('data-value="off"'), 'the door itself only offers to watch');
   const late = renderPlayer(modelOf(moment('seated').views.stranger));
   assert.ok(words(late, 'join.head').includes(L.seatsOut) && words(late, 'join.head').includes('8 players in'), 'the open door says a late join still works');
   // A watcher at a shut door has no code box, so the controller's note shows in the card itself.
@@ -389,6 +403,9 @@ test('the door: a shut door shows the names, an open one the code box', () => {
   const shutWatch = renderPlayer(modelOf({ ...seated, draft: { ...seated.draft, doorOpen: false } }, { ui: { watching: true, note: 'A host took this phone off Juniper.' } }));
   check(shutWatch, 'watching a shut door');
   assert.ok(shutWatch['home.code'] === null && words(shutWatch).includes('A host took this phone off Juniper.') && words(shutWatch).includes(L.doorShut));
+  assert.ok(shutWatch.main?.html.includes(`data-act="${PLAYER_ACT.watch}" data-value="off">${L.pickHead}<`), 'a watcher at a shut door can go back to the names');
+  const closed = renderPlayer(modelOf(moment('closed').views.stranger, { ui: { watching: true } }));
+  assert.ok(!all(closed).includes('data-value="off"'), 'a closed draft offers no way in');
 });
 
 test('the card around the code box never changes with polled data', () => {
@@ -403,7 +420,7 @@ test('the card around the code box never changes with polled data', () => {
       if (snapshot.draft.status !== 'live' || !snapshot.draft.doorOpen) continue;
       for (const players of [snapshot.players, snapshot.players.slice(0, 1)]) {
         const parts = renderPlayer(modelOf({ ...snapshot, players }, { ui: { watching, code: 'k7m' } }));
-        assert.ok(parts['home.code'] !== null, `${m.name}: the code box shows while the door is open`);
+        assert.equal(parts['home.code'] !== null, !watching, `${m.name}: the code box shows at the open door, and the watch view has a button`);
         mains.add(parts.main?.html ?? '');
         heads.add(parts['join.head']?.html ?? '');
         open += 1;
@@ -426,6 +443,77 @@ test('home: a refused link is explained beside the paste box, a refused code bes
   assert.ok(words(typed, 'home.code').includes('No open draft has that code.') && !words(typed, 'home.paste').includes('No open draft'));
   const door = renderPlayer(modelOf(moment('lobby').views.stranger, { ui: { pasted: 'x', fieldError: 'No open draft has that code.' } }));
   assert.ok(words(door, 'home.code').includes('No open draft has that code.'), 'outside home the code box is the only field');
+});
+
+test('a refusal sits under the field the controller names, whatever else is typed', () => {
+  // Both boxes hold text. The old rule would put every line under the code box; the name decides now.
+  const both = { code: 'K7M2Q', pasted: 'https://example.com/x' };
+  const link = renderPlayer(modelOf(null, { slug: null, ui: { ...both, fieldError: 'That is not a draft link from this site.', fieldErrorAt: 'pasted' } }));
+  check(link, 'named paste error');
+  assert.ok(words(link, 'home.paste').includes('That is not a draft link from this site.') && link['home.paste']?.html.includes('aria-invalid="true"'));
+  assert.ok(!words(link, 'home.code').includes('not a draft link') && !link['home.code']?.html.includes('aria-invalid'));
+  const code = renderPlayer(modelOf(null, { slug: null, ui: { code: '', pasted: 'https://example.com/x', fieldError: 'No open draft has that code.', fieldErrorAt: 'code' } }));
+  check(code, 'named code error');
+  assert.ok(words(code, 'home.code').includes('No open draft has that code.') && !words(code, 'home.paste').includes('No open draft'));
+  // A view without the named field still shows the line, under the field it has.
+  const door = renderPlayer(modelOf(moment('lobby').views.stranger, { ui: { fieldError: 'That code is out of date.', fieldErrorAt: 'pasted' } }));
+  assert.ok(words(door, 'home.code').includes('That code is out of date.'));
+  const join = renderPlayer(modelOf(moment('lobby').views.stranger, { door: { code: 'K7M2Q' }, ui: { fieldError: 'Pick another name.', fieldErrorAt: 'handle' } }));
+  check(join, 'named name error');
+  assert.ok(words(join, 'join.form').includes('Pick another name.') && join['join.form']?.html.includes('aria-invalid="true"'));
+  // With no error the name alone draws nothing.
+  const none = renderPlayer(modelOf(null, { slug: null, ui: { fieldError: null, fieldErrorAt: 'pasted' } }));
+  assert.ok(!all(none).includes('aria-invalid'));
+});
+
+test('not set up: the gallery link shows on any host but the site itself', () => {
+  const link = 'href="/cube-commonwealth/drafts/gallery/"';
+  const at = (origin: string | undefined, why: 'not-set-up' | 'gone' | 'unavailable' = 'not-set-up'): Parts => renderPlayer(modelOf(null, { trouble: why, origin }));
+  for (const origin of ['http://localhost:4321', 'https://a-branch.example.pages.dev']) {
+    check(at(origin), `not set up at ${origin}`);
+    assert.ok(at(origin).main?.html.includes(link), `${origin} links the gallery`);
+    assert.ok(words(at(origin)).includes(L.gallery));
+  }
+  for (const origin of ['https://theludarium.com', 'https://www.theludarium.com', undefined]) assert.ok(!at(origin).main?.html.includes(link), `${origin} shows no gallery link`);
+  for (const why of ['gone', 'unavailable'] as const) assert.ok(!at('http://localhost:4321', why).main?.html.includes(link), `${why} never links the gallery`);
+});
+
+test('save-data: Cube pictures are skipped on every screen, and the words stay', () => {
+  const entry: PublicCube = {
+    id: 7,
+    name: 'Lantern',
+    listUrl: 'https://cubecobra.com/cube/list/lantern',
+    owner: 'Fen',
+    location: 'Indianapolis',
+    description: null,
+    note: null,
+    style: 'Powered',
+    cardCount: 540,
+    updatedAt: null,
+    lending: null,
+    format: null,
+    discord: null,
+    imageUrl: 'https://assets.cubecobra.com/art/lantern.jpg',
+    imageArtist: 'Wren Alder',
+  };
+  const library = new Map<string, PublicCube>([['7', entry]]);
+  const withLibrary = (snapshot: Snapshot): Snapshot => ({ ...snapshot, cubes: snapshot.cubes.map((cube) => ({ ...cube, libraryId: '7' })) });
+  // Nothing ranked yet, so every Cube sits in the "Not ranked" list with its picture.
+  const linked = withLibrary(moment('lobby').views.player);
+  for (const tab of ['now', 'cubes'] as const) {
+    const full = renderPlayer(modelOf(linked, { library, ui: { tab } }));
+    const lean = renderPlayer(modelOf(linked, { library, saveData: true, ui: { tab } }));
+    check(lean, `save-data ${tab}`);
+    assert.ok(all(full).includes('<img'), `${tab}: pictures show by default`);
+    assert.ok(!all(lean).includes('<img') && !all(lean).includes('assets.cubecobra.com'), `${tab}: no picture is asked for`);
+    assert.ok(all(lean).includes('dr-pod-tile'), `${tab}: the tiles stand in`);
+    assert.ok(words(lean).includes('540 cards, Powered'), `${tab}: the Library words still show`);
+  }
+  const cubes = renderPlayer(modelOf(linked, { library, saveData: true, ui: { tab: 'cubes' } }));
+  assert.ok(cubes.main?.html.includes('href="https://cubecobra.com/cube/list/lantern"') && !words(cubes).includes('Art by'), 'the list link stays and the art credit goes with the art');
+  const seat = withLibrary(moment('seated').views.player);
+  assert.ok(all(renderPlayer(modelOf(seat, { library }))).includes('<img'));
+  assert.ok(!all(renderPlayer(modelOf(seat, { library, saveData: true }))).includes('<img'), 'the seat card skips its picture too');
 });
 
 test('trouble, opening and the connection banners', () => {
@@ -498,6 +586,11 @@ test('rank: the top line, the editor from the right copy, and the status line', 
 test('waiting for a seat, and the seat reveal with its reason', () => {
   const late = moment('latecomer').views.player;
   assert.ok(words(renderPlayer(modelOf(late))).includes(`${L.waitLate} ${L.waitFit}`));
+  // The waiting card is not words alone: a quiet table with empty chairs sits above them, hidden from readers.
+  const waiting = renderPlayer(modelOf(late));
+  check(waiting, 'waiting for a seat');
+  assert.match(waiting.main?.html ?? '', /<div class="dr-p-wait__art"><svg class="dr-pod-table dr-pod-table--card dr-pod-table--quiet"[^>]* aria-hidden="true"/);
+  assert.ok(!waiting.main?.html.includes('dr-pod-chair__name'), 'nobody is named at the quiet table');
   const entered: Snapshot = { ...late, me: late.me === null ? null : { ...late.me, entries: [{ flightId: late.flights.find((flight) => flight.status === 'running')?.id ?? '1', hasBallot: false, ballot: null, enteredBy: null }] } };
   assert.ok(words(renderPlayer(modelOf(entered))).includes(`${L.waitSeat} ${L.waitFit}`));
 
@@ -664,6 +757,11 @@ test('the confirm sheets: the safe choice has focus first, and each sends its ow
     assert.ok(parts.sheet?.html.includes(`data-act="${PLAYER_ACT.closeSheet}"`) || kind.kind === 'clash' || kind.kind === 'other-player' || kind.kind === 'held', `${kind.kind}: a way out`);
     return parts.sheet?.html ?? '';
   };
+  // The score is not sent by a stray Enter: "Back" holds the focus, and "Send result" takes a tap of its own.
+  const confirm = sheet({ kind: 'confirm-score', key: 'g:2:1' });
+  assert.match(confirm, new RegExp(`data-act="${PLAYER_ACT.closeSheet}" autofocus>${L.back}<`));
+  assert.match(confirm, new RegExp(`data-act="${PLAYER_ACT.sendScore}">${L.send}<`));
+  assert.equal((confirm.match(/ autofocus/g) ?? []).length, 1);
   const release = sheet({ kind: 'release' });
   assert.match(release, new RegExp(`data-act="${PLAYER_ACT.closeSheet}" autofocus`));
   assert.ok(release.includes(`data-act="${PLAYER_ACT.releaseYes}"`) && plain({ html: release }).includes('Juniper stays in the draft and keeps any ranking.'));
@@ -732,6 +830,27 @@ test('the Pod, Standings and Cubes tabs', () => {
   assert.ok(words(renderPlayer(modelOf(moment('finished').views.player, { ui: { tab: 'standings' } }))).includes('standings, final'));
   assert.equal((standings.main?.html.match(/dr-pod-stand__row--me/g) ?? []).length, 1);
 
+  // A player a host fitted in after round 1 reads "joined late"; a gap after coming back still reads as missed.
+  const round2 = moment('drop').views.player;
+  const [lateId, gapId] = round2.pods[0].standings.rows.map((row) => row.player);
+  const marked: Snapshot = {
+    ...round2,
+    pods: round2.pods.map((item, i) =>
+      i !== 0
+        ? item
+        : {
+            ...item,
+            state: { ...item.state, players: item.state.players.map((player) => (player.id === lateId ? { ...player, missed: [1] } : player.id === gapId ? { ...player, missed: [2] } : player)) },
+            standings: { ...item.standings, rows: item.standings.rows.map((row) => (row.player === lateId || row.player === gapId ? { ...row, missed: 1 } : row)) },
+          },
+    ),
+  };
+  const lateTab = renderPlayer(modelOf(marked, { ui: { tab: 'standings' } }));
+  check(lateTab, 'standings with a late joiner');
+  assert.equal((words(lateTab).match(/joined late/g) ?? []).length, 1);
+  assert.equal((words(lateTab).match(/missed 1 round/g) ?? []).length, 1);
+  assert.ok(!words(renderPlayer(modelOf(round2, { ui: { tab: 'standings' } }))).includes('joined late'));
+
   const lobby = moment('lobby').views.player;
   const cubes = renderPlayer(modelOf(lobby, { ui: { tab: 'cubes' } }));
   check(cubes, 'cubes tab');
@@ -764,4 +883,18 @@ test('the labels follow the writing rules', () => {
     assert.ok(!/\bthe host\b/i.test(text), `${key}: "a host", never "the host"`);
     assert.ok(!/\b(flight|ballot)\b/i.test(text), `${key}: a code word`);
   }
+});
+
+test('the wide aside carries the ways a laptop loses with its tab bar', () => {
+  const one = moment('round-1-open').views.player;
+  const three = moment('three-pods').views.player;
+  for (const snapshot of [one, three]) {
+    const main = renderPlayer(modelOf(snapshot)).main?.html ?? '';
+    const aside = /<aside class="dr-p-aside dr-p-aside--wide">[\s\S]*<\/aside>/.exec(main)?.[0] ?? '';
+    if (aside === '') continue;
+    assert.match(aside, /data-act="tab" data-value="cubes"/);
+    assert.equal(/data-act="tab" data-value="pod"/.test(aside), snapshot.pods.length > 1, 'other pods only when there are some');
+  }
+  const shown = /dr-p-aside--wide/.test(renderPlayer(modelOf(one)).main?.html ?? '');
+  assert.ok(shown, 'a round in play draws the aside');
 });

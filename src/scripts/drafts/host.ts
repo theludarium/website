@@ -47,8 +47,8 @@ import { clockPods, closeBlockers, dropAsksWon } from '@/lib/drafts/client/host-
 import { checkText, hostMessageFor } from '@/lib/drafts/client/host-text';
 import type { Conn, HostModel, HostUi, Pending, Settled } from '@/lib/drafts/client/model';
 import { practiceBallot, practiceFill, practiceRound } from '@/lib/drafts/client/practice';
-import { renderHost } from '@/lib/drafts/client/render-host';
-import { hostLink, joinLink, readRoute, routeHash } from '@/lib/drafts/client/route';
+import { HOST_LABEL, renderHost } from '@/lib/drafts/client/render-host';
+import { hostLink, joinLink, readPasted, readRoute, routeHash } from '@/lib/drafts/client/route';
 import type { Route, Secrets } from '@/lib/drafts/client/route';
 import { loadLibrary, openSession } from '@/lib/drafts/client/runner';
 import type { Session } from '@/lib/drafts/client/runner';
@@ -59,11 +59,11 @@ import { pendingOf } from '@/lib/drafts/client/sync';
 import { messageFor, noticeText } from '@/lib/drafts/client/text';
 import { isId } from '@/lib/drafts/codes';
 import { MAX_ROUNDS } from '@/lib/drafts/pod';
-import { DRAFT_LIMITS, DRAFT_MESSAGES } from '@/lib/drafts/shared';
+import { DRAFT_LIMITS, DRAFT_MESSAGES, DRAFTS_ENGINE_VERSION } from '@/lib/drafts/shared';
 import type { HostFlightView, PodView, Snapshot } from '@/lib/drafts/shared';
 import type { CubeId, PlayerId } from '@/lib/drafts/types';
 import { cleanHandle, cleanText, handleKey } from '@/lib/drafts/validate';
-import { alarm, copy, hold, onAct, onField, painter, say, share, sheet, ticker, wake } from '@/scripts/drafts/dom';
+import { alarm, copy, hold, hush, isSheetStep, onAct, onField, painter, say, share, sheet, ticker, wake } from '@/scripts/drafts/dom';
 import { bindPage, browserDeps } from '@/scripts/drafts/net';
 
 // The fragment is read here, once, before any other code of this page runs and before any await (rule R7).
@@ -103,6 +103,9 @@ const SAID = {
   noFill: 'There is nobody to add. Seats are out, or every test name is in.',
   noRound: 'No open match is left for the practice tool at that pod.',
   tooMany: 'Up to 20 players can be removed at once. Unmark a few.',
+  badLink: 'That is not a host link from this site. Paste the whole link, as you saved it.',
+  screenLink: 'That is a big screen link. Paste the host link instead.',
+  playerLink: 'That is a player link. A host link is longer: it holds the key that runs the draft.',
 } as const;
 
 /** The labels of this page's writes, as the status line and the held sheet show them. */
@@ -169,6 +172,9 @@ function freshUi(prefs: Prefs): HostUi {
     report: [],
     wake: false,
     linkState: 'none',
+    pasted: '',
+    pasteError: null,
+    unranked: false,
   };
 }
 
@@ -179,7 +185,7 @@ function start(root: HTMLElement): void {
   const page = new AbortController();
   const lock = wake();
   const top = document.documentElement;
-  const dialog = root.querySelector<HTMLElement>('dialog[data-sheet]');
+  const dialog = root.querySelector<HTMLDialogElement>('dialog[data-sheet]');
 
   let route: Route = { slug: null, view: null, pod: null };
   let session: Session | null = null;
@@ -191,6 +197,10 @@ function start(root: HTMLElement): void {
   /** True from a tap until its write, or its run of writes, has settled. */
   let running = false;
   let sheetShown: string | null = null;
+  /** The tab the last paint drew, so a change of tab, however it came about, starts at the top of the page. */
+  let tabShown: HostUi['tab'] | null = null;
+  /** The alert region holds words for a note or a refusal still on the page. */
+  let loud = false;
   let wantFocus: string | null = null;
   /** The pod card to bring into view after the next paint. */
   let wantPod: string | null = null;
@@ -259,6 +269,8 @@ function start(root: HTMLElement): void {
     // A draft that cannot be shown at all says why in the note, over the way out.
     const trouble = state?.trouble ?? null;
     const note = ui.note ?? (trouble !== null && snap === null ? messageFor({ error: trouble }, Date.now()) : null);
+    // "Your host links on this device" shows only where there is no console. Slugs and titles; never a token.
+    const lost = snap === null || snap.host === null || snap.host === undefined;
     return {
       snapshot: snap,
       ui: { ...ui, note, linkState: trouble === 'gone' ? 'none' : linkState() },
@@ -271,12 +283,17 @@ function start(root: HTMLElement): void {
       lasting: store.lasting,
       library,
       hostLink: token !== null && slug !== null ? hostLink(location.origin, slug, token) : null,
+      hostLinks: lost ? store.hostLinks() : [],
     };
   }
 
   function paint(): void {
     const current = model();
     paints.paint(renderHost(current));
+    // The alert region read the note or the paste refusal out. Once neither is on the page, its words go too.
+    const nowLoud = current.ui.note !== null || (typeof current.ui.pasteError === 'string' && current.ui.pasteError !== '');
+    if (loud && !nowLoud) hush();
+    loud = nowLoud;
     // The title may hold the draft's name, never a key or a token (section 7.3).
     document.title = current.snapshot === null ? `Host | ${DRAFTS_APP.shortName}` : `${current.snapshot.draft.title} | Host | ${DRAFTS_APP.shortName}`;
 
@@ -292,6 +309,12 @@ function start(root: HTMLElement): void {
     if (wantFocus !== null) {
       for (const el of root.querySelectorAll<HTMLElement>('[data-field]')) if (el.dataset.field === wantFocus) el.focus();
       wantFocus = null;
+    }
+    // A new tab starts at its top, whether a tap, the Now card or the Back button brought it. A poll never changes
+    // the tab, so a redraw leaves the page where a thumb left it. A pod asked for by name is scrolled to instead.
+    if (ui.tab !== tabShown) {
+      if (tabShown !== null && wantPod === null) window.scrollTo(0, 0);
+      tabShown = ui.tab;
     }
     if (wantPod !== null) {
       for (const el of root.querySelectorAll<HTMLElement>('[data-pod-card]')) if (el.dataset.podCard === wantPod) el.scrollIntoView({ block: 'start' });
@@ -349,7 +372,12 @@ function start(root: HTMLElement): void {
     if (route.slug === null) return;
     route = { slug: route.slug, view: ui.tab === 'now' ? null : ui.tab, pod: ui.podId };
     const next = `${location.pathname}${routeHash(route)}`;
-    if (`${location.pathname}${location.hash}` !== next) history.pushState(null, '', next);
+    if (`${location.pathname}${location.hash}` !== next) {
+      // With a sheet open, the newest step is the sheet's own. The new view takes that step over, so Back from it
+      // goes to the view before and never lands on a spent sheet step.
+      if (isSheetStep(history.state)) history.replaceState(null, '', next);
+      else history.pushState(null, '', next);
+    }
     top.dataset.drView = 'draft';
   }
 
@@ -479,6 +507,9 @@ function start(root: HTMLElement): void {
     const refusal = refusalOf(settled);
     if (refusal === null) return settled.ok ? '' : settled.message;
     if (refusal.error === 'timer') return SAID.clockFirst;
+    // A stored plan this page's own engine version made, refused as from another version: the site moved on while
+    // this page stayed open. (A plan from a version other than the page's has its own card, with Back to open.)
+    if (refusal.error === 'restage' && openFlight()?.proposal?.engine === DRAFTS_ENGINE_VERSION) return HOST_LABEL.planReload;
     let words = refusal.message;
     if (refusal.from !== undefined) words = hostMessageFor({ error: refusal.error, from: refusal.from, retryAfterMs: refusal.answer?.retryAfterMs }, Date.now());
     const snap = snapshot();
@@ -683,6 +714,36 @@ function start(root: HTMLElement): void {
       ui.picked = [];
       paint();
     });
+  }
+
+  /**
+   * Reads a pasted host link: its token goes into the store under its draft and the console opens (sections 2.3
+   * and 4.10). A join link goes where a join link in the address would. Anything else is refused under the box.
+   */
+  function pasteOpen(): void {
+    const refuse = (words: string): void => {
+      ui.pasteError = words;
+      wantFocus = 'pasted';
+      alarm(words);
+    };
+    const typed = ui.pasted ?? '';
+    if (typed.trim() === '') {
+      wantFocus = 'pasted';
+      return;
+    }
+    const read = readPasted(typed, location.origin);
+    if (read === null || read.page === 'new') return refuse(SAID.badLink);
+    if (read.page === 'screen') return refuse(SAID.screenLink);
+    const { route: next, secrets } = readRoute(read.hash);
+    if (next.slug === null) return refuse(SAID.badLink);
+    // A link with no key in it opens nothing here, unless this device already hosts that draft.
+    if (secrets.hostToken === undefined && secrets.doorKey === undefined && store.hostToken(next.slug) === null) return refuse(SAID.playerLink);
+    ui.pasted = '';
+    ui.pasteError = null;
+    // A step of its own, so Back returns to the screen the link was pasted on. It never holds the token.
+    const clean = `${location.pathname}${routeHash(next)}`;
+    if (`${location.pathname}${location.hash}` !== clean) history.pushState(null, '', clean);
+    land(next, secrets);
   }
 
   // ---------- a ranking entered for a player ----------
@@ -989,18 +1050,23 @@ function start(root: HTMLElement): void {
     });
   }
 
-  function playPractice(pressed: HTMLElement, podId: string | undefined): void {
+  /**
+   * Plays the open matches of a practice round. When the host asks (`leavePhones`), the host's own match and any
+   * match a player with a phone sits in are left for them to send (section 4.8).
+   */
+  function playPractice(pressed: HTMLElement, podId: string | undefined, leavePhones: boolean): void {
     void many(pressed, async (send) => {
       const snap = snapshot();
       const pod = podOf(podId);
       if (snap === null || pod === null) return;
-      // A match that a player with a phone sits in is theirs to send, a host's own match included.
       const withPhone = (snap.host?.players ?? []).filter((player) => player.holds.some((item) => item.releasedAt === null)).map((player) => player.id);
+      const mine = snap.me?.playerId ?? null;
+      const skip = !leavePhones ? [] : mine === null ? withPhone : [...withPhone, mine];
       const latest = pod.state.rounds[pod.state.rounds.length - 1];
       const open = latest === undefined ? 0 : latest.matches.filter((match) => match.b !== null && match.result === null).length;
-      const bodies = practiceRound(snap, pod.id, Math.random, withPhone);
+      const bodies = practiceRound(snap, pod.id, Math.random, skip);
       const left = open - bodies.length;
-      const leftWords = left <= 0 ? '' : ` ${left} ${left === 1 ? 'match is' : 'matches are'} left for players with a phone, or to settle.`;
+      const leftWords = left <= 0 ? '' : ` ${left} ${left === 1 ? 'match is' : 'matches are'} left ${leavePhones ? 'for players with a phone, or to settle' : 'to settle'}.`;
       if (bodies.length === 0) {
         note(`${SAID.noRound}${leftWords}`, true);
         return;
@@ -1053,7 +1119,6 @@ function start(root: HTMLElement): void {
         if (!isTab(data.value)) return;
         ui.tab = data.value;
         pushView();
-        window.scrollTo(0, 0);
         break;
       case A.pod:
         if (!isId(data.pod)) return;
@@ -1075,8 +1140,16 @@ function start(root: HTMLElement): void {
         pushView();
         break;
       case A.showUnranked:
+        leaveSheet();
+        ui.unranked = true;
         ui.tab = 'players';
         pushView();
+        break;
+      case A.showAllPlayers:
+        ui.unranked = false;
+        break;
+      case A.pasteOpen:
+        pasteOpen();
         break;
 
       // ----- phones and names -----
@@ -1348,7 +1421,7 @@ function start(root: HTMLElement): void {
         fillPractice(el);
         return;
       case A.practiceRound:
-        playPractice(el, data.pod);
+        playPractice(el, data.pod, data.value === 'skip');
         return;
       case A.sendNow:
         if (session !== null && data.id !== undefined) session.sendNow(data.id);
@@ -1376,7 +1449,10 @@ function start(root: HTMLElement): void {
     (field, value) => {
       if (field === 'addName') ui.addName = value;
       else if (field === 'cubeName') ui.cubeName = value;
-      else return;
+      else if (field === 'pasted') {
+        ui.pasted = value;
+        ui.pasteError = null;
+      } else return;
       ui.note = null;
       paint();
     },
@@ -1389,7 +1465,7 @@ function start(root: HTMLElement): void {
     (event) => {
       const el = event.target;
       if (event.key !== 'Enter' || event.isComposing || !(el instanceof HTMLInputElement)) return;
-      const name = el.dataset.field === 'addName' ? A.addPlayer : el.dataset.field === 'cubeName' ? A.addCube : null;
+      const name = el.dataset.field === 'addName' ? A.addPlayer : el.dataset.field === 'cubeName' ? A.addCube : el.dataset.field === 'pasted' ? A.pasteOpen : null;
       if (name === null) return;
       event.preventDefault();
       // The typed name, never a Library match: that button carries an id.
@@ -1406,7 +1482,16 @@ function start(root: HTMLElement): void {
     land(again.route, again.secrets);
   };
   window.addEventListener('hashchange', arrive, { signal: page.signal });
-  window.addEventListener('popstate', arrive, { signal: page.signal });
+  window.addEventListener(
+    'popstate',
+    () => {
+      // Back with a sheet open: `sheet` in dom.ts has closed the dialog (its step was the one popped). The sheet
+      // leaves this page's state too, before the paint below, so that paint does not open it again.
+      if (ui.sheet !== null && dialog !== null && !dialog.open) leaveSheet();
+      arrive();
+    },
+    { signal: page.signal },
+  );
   window.addEventListener('offline', () => paint(), { signal: page.signal });
   document.addEventListener(
     'visibilitychange',

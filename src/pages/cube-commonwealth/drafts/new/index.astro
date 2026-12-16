@@ -2,12 +2,25 @@
 // The create page shell (lane C): start a draft. The only drafts page that may load Turnstile, by its own policy
 // in `public/_headers`; the entry adds that script, never this file. Static here: the one h1 and the noscript line.
 // The entry draws the `main` part; the sheet comes from DraftsLayout.
+// The human check's site key and the preview flag go on the root as `data-site-key` and `data-preview`, by the same
+// rule as the other site forms: the live key on the live build, Cloudflare's always-pass test key everywhere else.
+// Both keys are public. The form itself, like every drafts form, is drawn by the entry, never written here.
 // Spec: docs/drafts/PAGES.md sections 2.1, 4.1, 5.6 and 14.
 import DraftsLayout from '@/layouts/DraftsLayout.astro';
+import { TURNSTILE_SITE_KEY } from '@/lib/config';
+import { IS_PREVIEW } from '@/lib/env';
 import '@/styles/drafts/pod.css';
 import '@/styles/drafts/host.css';
+
+const TEST_SITE_KEY = '1x00000000000000000000AA'; // Cloudflare's always-pass test key
+const humanCheck = { siteKey: IS_PREVIEW ? TEST_SITE_KEY : TURNSTILE_SITE_KEY, preview: IS_PREVIEW };
 ---
-<DraftsLayout title="Start a Cube draft" description="Start a Cube Commonwealth draft night: name it, pick the Cubes and get your host link." page="new">
+<DraftsLayout
+  title="Start a Cube draft"
+  description="Start a Cube Commonwealth draft night: name it, pick the Cubes and get your host link."
+  page="new"
+  humanCheck={humanCheck}
+>
   <div class="dr-narrow">
     <h1 class="dr-h1 dr-h1--page">Start a Cube draft</h1>
     <div class="dr-view" data-part="main"></div>

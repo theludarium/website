@@ -1,8 +1,10 @@
 ---
 // The gallery shell (lane C): every screen drawn from recorded snapshots, for review. Unlinked and never indexed.
-// It opens no draft. Static here: the one h1, a `controls` part for the pickers, and one phone-width frame,
+// It opens no draft. Static here: the one h1, a `controls` part for the pickers, one phone-width frame,
 // `[data-gallery-frame]`, that holds every part either render can return, so a painter pointed at the frame can
-// draw the player page or the host console. The sheet part is a plain box here, so a sheet shows beside its screen.
+// draw the player page or the host console, and an `extras` part for the QR check. The sheet part is a plain box
+// here, so a sheet shows beside its screen. On a phone the order is pickers (two in view, the rest folded), then the
+// frame, then the extras, so the first view shows a drawn screen. A laptop puts the pickers beside the frame.
 // Spec: docs/drafts/PAGES.md sections 2.1, 13.5 and 14.
 import DraftsBar from '@/components/drafts/DraftsBar.astro';
 import DraftsLayout from '@/layouts/DraftsLayout.astro';
@@ -34,6 +36,7 @@ import '@/styles/drafts/demo.css';
         <div class="dr-sheet__body" data-part="sheet"></div>
       </div>
     </div>
+    <div class="dr-gallery__extras" data-part="extras"></div>
   </div>
   <noscript><p class="dr-noscript">The gallery needs JavaScript.</p></noscript>
 </DraftsLayout>

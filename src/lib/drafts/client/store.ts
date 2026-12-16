@@ -1,10 +1,12 @@
 // What the Cube drafts pages keep on a device, behind one small interface: host tokens, My drafts, the saved name,
-// the door, unsent writes in two tiers, prefs and the ping that wakes other tabs. Storage and the clock are passed
+// the door, unsent writes in two tiers, prefs, the last setup of the create page and the ping that wakes other tabs. Storage and the clock are passed
 // in, so this runs in Node tests. When a storage is missing or throws, that tier lives in memory for the life of
 // the page. Everything read back is checked before it is used, since any script on the origin can write here.
 // Spec: docs/drafts/PAGES.md sections 2.4, 6.4, 7.1 and 15.
 import { cleanDoorCode, isActionId, isDoorKey, isSlug, isToken } from '../codes.ts';
+import { DRAFT_LIMITS } from '../shared.ts';
 import type { DraftStatus } from '../shared.ts';
+import { cleanText } from '../validate.ts';
 
 export type StorageLike = Pick<Storage, 'getItem' | 'setItem' | 'removeItem'>;
 export type Door = { key: string } | { code: string };
@@ -19,6 +21,12 @@ export type StoredWrite = {
   bornAt: number;
   holdId: string | null;
 };
+/** One host link this device holds, for "Your host links on this device". Never the token. Title and status come from My drafts, or null. */
+export type HostLinkEntry = { slug: string; title: string | null; status: DraftStatus | null; seenAt: number | null };
+/** One Cube pick of a saved setup: from the Library, or by a typed name. The same shape as `NewPick` in model.ts. */
+export type SetupPick = { libraryId: string; name: string; owner: string } | { name: string };
+/** The last setup of the create page: public things only, never the host key. `recent` holds Library picks only. */
+export type Setup = { title: string; minutes: number; picks: SetupPick[]; recent: SetupPick[] };
 export type Prefs = { wake: boolean; startTimer: boolean; draftMinutes: number; installHiddenUntil: number; seatSeen: string[] };
 export type Store = {
   /** False when localStorage is blocked. */
@@ -27,6 +35,8 @@ export type Store = {
   setHostToken(slug: string, token: string): void;
   forgetHost(slug: string): void;
   hostSlugs(): string[];
+  /** Every host link this device holds, with what My drafts knows about each: seen entries newest first, then the rest. */
+  hostLinks(): HostLinkEntry[];
   mine(): MineEntry[];
   remember(entry: MineEntry): void;
   forget(slug: string): void;
@@ -46,6 +56,12 @@ export type Store = {
   setCreating(write: StoredWrite | null): void;
   prefs(): Prefs;
   setPrefs(prefs: Prefs): void;
+  /** The last setup (`ludarium.drafts.setup`), checked, or null for none. */
+  setup(): Setup | null;
+  /** Keeps the setup, checked on the way in. Null, or a value that is no setup, removes the key. */
+  setSetup(setup: Setup | null): void;
+  /** True when "Use my last setup" has something to fill: a saved title or at least one saved Cube pick. */
+  hasSetup(): boolean;
   ping(slug: string): void;
 };
 
@@ -55,6 +71,7 @@ export const KEYS = {
   hosts: 'ludarium.drafts.hosts',
   name: 'ludarium.drafts.name',
   prefs: 'ludarium.drafts.prefs',
+  setup: 'ludarium.drafts.setup',
   creating: 'ludarium.drafts.creating',
   host: (slug: string): string => `ludarium.drafts.host.${slug}`,
   door: (slug: string): string => `ludarium.drafts.door.${slug}`,
@@ -73,6 +90,8 @@ export const KEEP = {
   outbox: 40,
   /** Drafts whose seat reveal has played. */
   seatSeen: 40,
+  /** Library picks kept for "Picked here before". */
+  recent: 12,
 } as const;
 
 /** What prefs read as before anyone changes them. */
@@ -232,6 +251,42 @@ function readPrefs(value: unknown): Prefs {
   };
 }
 
+/** A Library id as the Library route gives it: a short run of letters, digits, hyphens or underscores. */
+const LIBRARY_ID = /^[A-Za-z0-9_-]{1,64}$/;
+/** The longest owner name kept with a pick. */
+const OWNER_MAX = 80;
+
+/** One stored pick, checked; null when any part is off. */
+function readPick(value: unknown): SetupPick | null {
+  if (!isRecord(value)) return null;
+  const name = cleanText(value.name, DRAFT_LIMITS.cubeName);
+  if (name === null || name === '') return null;
+  if (value.libraryId === undefined) return { name };
+  if (typeof value.libraryId !== 'string' || !LIBRARY_ID.test(value.libraryId)) return null;
+  return { libraryId: value.libraryId, name, owner: cleanText(value.owner, OWNER_MAX) ?? '' };
+}
+
+/** A stored setup, checked field by field. A pick that fails is dropped; a title or round length that fails reads as the default. */
+function readSetup(value: unknown): Setup | null {
+  if (!isRecord(value)) return null;
+  const picks: SetupPick[] = [];
+  for (const item of Array.isArray(value.picks) ? value.picks : []) {
+    const pick = readPick(item);
+    if (pick !== null) picks.push(pick);
+  }
+  const recent: SetupPick[] = [];
+  const seen = new Set<string>();
+  for (const item of Array.isArray(value.recent) ? value.recent : []) {
+    const pick = readPick(item);
+    if (pick === null || !('libraryId' in pick) || seen.has(pick.libraryId)) continue;
+    seen.add(pick.libraryId);
+    recent.push(pick);
+  }
+  const range = DRAFT_LIMITS.roundMinutes;
+  const minutes = typeof value.minutes === 'number' && Number.isInteger(value.minutes) && value.minutes >= range.min && value.minutes <= range.max ? value.minutes : range.default;
+  return { title: cleanText(value.title, DRAFT_LIMITS.title) ?? '', minutes, picks: picks.slice(0, DRAFT_LIMITS.cubes), recent: recent.slice(0, KEEP.recent) };
+}
+
 /**
  * Opens the store. `local` is localStorage and `session` is sessionStorage, or null where there is none. `now`
  * gives the time for pruning and the ping. A slug that is not a slug reads as nothing and writes nothing.
@@ -316,6 +371,19 @@ export function openStore(local: StorageLike | null, session: StorageLike | null
 
     hostSlugs() {
       return readHostIndex().filter((slug) => isToken(lastingTier.get(KEYS.host(slug))));
+    },
+
+    hostLinks() {
+      const known = new Map(readMine().map((entry) => [entry.slug, entry]));
+      const links = store.hostSlugs().map((slug): HostLinkEntry => {
+        const entry = known.get(slug);
+        return entry === undefined ? { slug, title: null, status: null, seenAt: null } : { slug, title: entry.title, status: entry.status, seenAt: entry.seenAt };
+      });
+      // Seen entries newest first; a link with no My drafts entry keeps its stored order after them.
+      return links
+        .map((link, at) => ({ link, at }))
+        .sort((a, b) => (b.link.seenAt ?? -Infinity) - (a.link.seenAt ?? -Infinity) || a.at - b.at)
+        .map((item) => item.link);
     },
 
     mine() {
@@ -430,6 +498,21 @@ export function openStore(local: StorageLike | null, session: StorageLike | null
 
     setPrefs(prefs) {
       lastingTier.set(KEYS.prefs, JSON.stringify(readPrefs(prefs)));
+    },
+
+    setup() {
+      return readSetup(readJson(lastingTier, KEYS.setup));
+    },
+
+    setSetup(setup) {
+      const clean = setup === null ? null : readSetup(setup);
+      if (clean === null) lastingTier.remove(KEYS.setup);
+      else lastingTier.set(KEYS.setup, JSON.stringify(clean));
+    },
+
+    hasSetup() {
+      const setup = store.setup();
+      return setup !== null && (setup.title !== '' || setup.picks.length > 0);
     },
 
     ping(slug) {

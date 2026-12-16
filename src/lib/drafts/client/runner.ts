@@ -468,14 +468,15 @@ let library: { at: number; cubes: ReadonlyMap<string, PublicCube> } | null = nul
 
 /**
  * The Cube Library's public list by Library id, kept 10 minutes. A site route, so it never carries the drafts
- * header; a failure answers an empty map and only hides the Library extras.
+ * header; a failure answers the list last kept, or an empty map when there is none, and only hides the Library
+ * extras. `force` skips the kept list and asks again, for a `cube` refusal that says the list here is old.
  */
-export async function loadLibrary(deps: Deps): Promise<ReadonlyMap<string, PublicCube>> {
+export async function loadLibrary(deps: Deps, opts?: { force?: boolean }): Promise<ReadonlyMap<string, PublicCube>> {
   const now = deps.now();
-  if (library !== null && now - library.at < LIBRARY_KEEP_MS) return library.cubes;
+  if (opts?.force !== true && library !== null && now - library.at < LIBRARY_KEEP_MS) return library.cubes;
   const reply = await request(deps, API.cubes, { method: 'GET' }, TIMING.requestMs).done;
   const list = reply.status === 200 && reply.body !== null && typeof reply.body === 'object' ? (reply.body as { cubes?: unknown }).cubes : null;
-  if (!Array.isArray(list)) return new Map();
+  if (!Array.isArray(list)) return library?.cubes ?? new Map();
   const cubes = new Map<string, PublicCube>();
   for (const cube of list as PublicCube[]) {
     if (cube !== null && typeof cube === 'object' && cube.id !== undefined && typeof cube.name === 'string') cubes.set(String(cube.id), cube);

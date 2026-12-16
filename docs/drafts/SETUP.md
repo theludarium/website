@@ -2,7 +2,7 @@
 
 Pieces outside the code. Each step says who does it.
 
-Steps that touch Cloudflare are the owner's, and so is every command marked remote: it reads or changes the live account. Claude runs one only where its step says so, and only after the owner says yes. Secrets and settings are set in the Cloudflare dashboard or through wrangler, never in this repo; the repo keeps only database ids (steps 1 and 12), which are not secrets. Until steps 1 to 6 are done, drafts answer `not-set-up` and change nothing, which is safe while no page uses them.
+Steps that touch Cloudflare are the owner's, and so is every command marked remote: it reads or changes the live account. Claude runs one only where its step says so, and only after the owner says yes. Secrets and settings are set in the Cloudflare dashboard or through wrangler, never in this repo; the repo keeps only database ids (steps 1 and 12), which are not secrets. Until steps 1 to 6 are done, drafts answer `not-set-up` and change nothing, which is safe while no page uses them. Steps 1 to 7 were done on 2026-12-11; each says so below. Steps 8 to 11 stay with the owner, and step 12 is optional.
 
 Run commands from the repo root, with wrangler signed in to the production account (`npx wrangler whoami` says which; it reads the live account, so it is remote too: the owner runs it, or Claude as part of a step the owner said yes to). Dashboard paths list the menus in order; if a label has moved, search the dashboard for the last one. Spec: `docs/drafts/DATA-AND-API.md` section 13 (these steps) and section 9 (what each missing piece does).
 
@@ -36,7 +36,7 @@ Run commands from the repo root, with wrangler signed in to the production accou
 
    Without it every drafts route but the version poll answers `not-set-up`. Done 2026-12-11: the one row reads `environment = production`.
 
-4. **Bind it for Production only** (owner, dashboard). Workers & Pages > theludarium > Settings > Bindings, with Production chosen: Add > D1 database. Variable name `DRAFTS_DB`, database `ludarium-drafts`, then Save. Never under Preview: previews get their own database (step 12) or none. Without the binding every drafts route answers `not-set-up`.
+4. **Bind it for Production only** (owner, dashboard). Workers & Pages > theludarium > Settings > Bindings, with Production chosen: Add > D1 database. Variable name `DRAFTS_DB`, database `ludarium-drafts`, then Save. Never under Preview: previews get their own database (step 12) or none. Without the binding every drafts route answers `not-set-up`. Done 2026-12-11: `DRAFTS_DB` is bound to `ludarium-drafts` for Production only, and Preview has no drafts binding.
 
 5. **Variables and secrets** (owner, dashboard, Production). Workers & Pages > theludarium > Settings > Variables and Secrets, with Production chosen:
 
@@ -48,9 +48,11 @@ Run commands from the repo root, with wrangler signed in to the production accou
 
    **Existing settings reused:** `DB` (Cube Library reads), `TURNSTILE_SECRET_KEY` (every new draft on theludarium.com needs it), `ACCESS_TEAM_DOMAIN` and `ACCESS_AUD` (the owner routes). Check that `WWP_HASH_SALT` is set: open mode needs it, and every mode is better with it.
 
-6. **Redeploy** (owner). Push to `main`, or Retry deployment, so the binding and variables take effect.
+   Done 2026-12-11: `DRAFTS_HOST_KEY` and `WWP_HASH_SALT` are set as secrets for Production. Their values live only in the dashboard.
 
-7. **Check** (owner). Open `https://theludarium.com/api/where-we-play/admin/drafts` and sign in through Access; the Where We Play policy already covers that path. Every entry under `checks` should have `"ok": true`, and one that does not names the missing piece in `says`. Before the first real draft, also run the manual checks at the end of section 12 of `docs/drafts/DATA-AND-API.md`, locally and then on Cloudflare (owner, or Claude with the owner's yes).
+6. **Redeploy** (owner). Push to `main`, or Retry deployment, so the binding and variables take effect. Done 2026-12-11.
+
+7. **Check** (owner). Open `https://theludarium.com/api/where-we-play/admin/drafts` and sign in through Access; the Where We Play policy already covers that path. Every entry under `checks` should have `"ok": true`, and one that does not names the missing piece in `says`. Done 2026-12-11: all 8 checks passed. Still to do: before the first real draft, also run the manual checks at the end of section 12 of `docs/drafts/DATA-AND-API.md`, locally and then on Cloudflare (owner, or Claude with the owner's yes).
 
 8. **Hand out the host key** (owner). Privately, for example in a Discord DM, and only to trusted hosts; never in a channel or in this repo. To rotate it, change the secret and redeploy.
 
@@ -100,6 +102,14 @@ Run commands from the repo root, with wrangler signed in to the production accou
     ```
 
     Then copy `.dev.vars.example` to `.dev.vars` (it holds a local host key) and run `npm run build && npm run dev:functions`: drafts answer at `http://localhost:8788`, which counts as a preview. The owner list of step 7 answers there too, without Access, when the request carries the header `X-Admin-Token` with the `WWP_ADMIN_PREVIEW_TOKEN` value from `.dev.vars`. When the id in `wrangler.toml` changes (step 1), wrangler starts a new, empty local database, so run both commands again.
+
+    Local requests all count as one address, and key mode allows 10 new drafts an hour per address, so a busy hour of local work ends in 429 `slow`. To clear the local limits (local database only; never add `--remote`):
+
+    ```bash
+    npx wrangler d1 execute ludarium-drafts --local --command "DELETE FROM draft_limits"
+    ```
+
+    `scripts/drafts-local-night.mjs` prints the same command when a local limit stops it, and its `--reuse <host link>` carries on with a draft that already exists (`docs/drafts/PAGES.md` section 12.3).
 
 ## Later migrations
 

@@ -348,6 +348,14 @@
   }
 }
 
+/* The tab bar is hidden beside the wide aside, so these are the way to the Cubes and the other pods. */
+.dr-p-aside__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-4);
+  margin: 0;
+}
+
 .dr-p-seat {
   gap: var(--space-3);
 }
@@ -697,4 +705,21 @@
   gap: var(--space-3);
   margin: 0;
   padding-left: 1.4em;
+}
+
+/* ---------- waiting for a seat, and the way back in from watching ---------- */
+
+.dr-p-wait {
+  display: grid;
+  gap: var(--space-4);
+  justify-items: center;
+  text-align: center;
+}
+
+.dr-p-wait__art {
+  width: 100%;
+}
+
+.dr-p-watch__join {
+  margin: 0;
 }

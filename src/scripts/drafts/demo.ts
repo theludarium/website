@@ -1,23 +1,15 @@
 // The home demo's controller (lane I), the one lazy chunk: the player entry loads it by dynamic import on the first
 // tap of "Try it", and nothing else does. It is the only code on the player page that reaches the staging engine.
 // It holds its own small state, runs the engine on the invented night, and sends nothing: no request, no storage.
-// Taps inside the demo stop here, so the page's own controller never reads a demo ranking as a real one.
+// Every act inside the demo has its own name (`demo-...`), so the page's own controller never reads a demo ranking
+// as a real one, and no tap has to be stopped on its way up.
 // Section 15 gives this file no interface; `mountDemo` is the handshake with the player entry.
 // Spec: docs/drafts/PAGES.md sections 3.2, 8.2 and 14.
 import { DEMO_NIGHTS, demoSeats, editDemoBallot } from '@/lib/drafts/client/demo-night';
-import type { DemoBallot, DemoEdit } from '@/lib/drafts/client/demo-night';
-import { DEMO_ACT, demoEditSaid, renderDemo } from '@/lib/drafts/client/render-demo';
+import type { DemoBallot } from '@/lib/drafts/client/demo-night';
+import { DEMO_ACT, DEMO_EDIT_ACT, demoEditSaid, renderDemo } from '@/lib/drafts/client/render-demo';
 import type { DemoModel } from '@/lib/drafts/client/render-demo';
 import { painter, say } from '@/scripts/drafts/dom';
-
-/** The shared ranking acts the editor carries, as the edits they make here. */
-const EDITS: Readonly<Record<string, DemoEdit>> = {
-  'rank-it': 'rank-it',
-  'rank-up': 'rank-up',
-  'rank-down': 'rank-down',
-  'rank-remove': 'rank-remove',
-  avoid: 'avoid',
-};
 
 /** The demo each holder carries, so a second mount takes the first one down and one tap is never read twice. */
 const mounted = new WeakMap<HTMLElement, () => void>();
@@ -59,10 +51,9 @@ export function mountDemo(root: HTMLElement): () => void {
       const el = event.target instanceof Element ? event.target.closest<HTMLElement>('[data-act]') : null;
       if (el === null || !root.contains(el)) return;
       const act = el.dataset.act ?? '';
-      const edit = EDITS[act];
+      const edit = Object.hasOwn(DEMO_EDIT_ACT, act) ? DEMO_EDIT_ACT[act] : undefined;
       if (edit === undefined && act !== DEMO_ACT.seat && act !== DEMO_ACT.change && act !== DEMO_ACT.deal) return;
-      // A demo tap is never a real ranking: it ends here.
-      event.stopPropagation();
+      // A demo tap is never a real ranking: every act in here has a name the page controllers do not know.
       if (el instanceof HTMLButtonElement && el.disabled) return;
       if (edit !== undefined) {
         const cube = el.dataset.cube ?? '';

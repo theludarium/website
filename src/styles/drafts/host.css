@@ -57,6 +57,81 @@
   font-size: var(--text-sm);
 }
 
+/*
+  The bar: the title, then the chips as one group. When both do not fit on one line the group drops to a second
+  line, so the title keeps the whole first line and no chip is cut. A chip may still shrink if the group alone is
+  wider than the bar.
+*/
+.dr-bar__slot:has(> .dr-h-topchips) {
+  flex-wrap: wrap;
+  gap: 0 var(--space-2);
+  padding-block: var(--space-1);
+}
+
+.dr-bar__slot:has(> .dr-h-topchips) > .dr-title {
+  flex: 1 1 auto;
+  max-width: 100%;
+}
+
+.dr-h-topchips {
+  flex: 0 1 auto;
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-width: 0;
+  max-width: 100%;
+  padding-block: 2px;
+}
+
+.dr-bar .dr-h-topchips .dr-chip {
+  flex: 0 1 auto;
+  min-width: 0;
+  max-width: none;
+}
+
+/* ---------- no link: the paste box and this device's host links ---------- */
+
+.dr-h-lost {
+  gap: var(--space-5);
+}
+
+.dr-h-links__list {
+  display: grid;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.dr-h-links__item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  min-height: 52px;
+  padding: var(--space-2) 0;
+  border-bottom: 1px solid var(--color-border);
+  color: var(--color-text);
+  font-weight: 650;
+  text-decoration: none;
+}
+
+li:last-child > .dr-h-links__item {
+  border-bottom: 0;
+}
+
+.dr-h-links__item:hover {
+  color: var(--color-primary);
+}
+
+.dr-h-links__name {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.dr-h-links__item .dr-chip {
+  flex: none;
+}
+
 /* The count on the Now tab and beside the list's heading. */
 .dr-h-badge {
   position: absolute;
@@ -750,6 +825,14 @@
   border-color: var(--color-primary);
   background: var(--color-primary);
   color: var(--color-on-primary);
+}
+
+/* The count inside a filter button: "Everyone 14", "Not ranked 2". */
+.dr-h-seg__n {
+  margin-left: 0.25em;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  opacity: 0.8;
 }
 
 .dr-h-cubes {

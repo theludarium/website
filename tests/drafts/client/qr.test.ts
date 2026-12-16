@@ -7,6 +7,7 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { test } from 'node:test';
+import { html } from '../../../src/lib/drafts/client/html.ts';
 import { QR_MAX_VERSION, qrCapacity, qrErrorBytes, qrFormatBits, qrMatrix, qrPenalty, qrSvg, qrVersionBits } from '../../../src/lib/drafts/client/qr.ts';
 
 type Matrix = { size: number; dark: ArrayLike<number> };
@@ -749,4 +750,14 @@ test('svg: the quiet zone can be set, and the label is escaped', () => {
   assert.equal(odd.match(/</g)?.length, 3, 'only the svg, the path and the closing tag');
   // The text never reaches the markup, only its modules.
   assert.ok(!qrSvg('"><script>', { label: 'QR code' }).html.includes('script'));
+});
+
+test('svg: the answer is a real Safe, so a view can use it as it is', () => {
+  const svg = qrSvg('Cube', { label: 'QR code' });
+  const card = html`<figure>${svg}</figure>`.html;
+  assert.equal(card, `<figure>${svg.html}</figure>`, 'the template does not escape it again');
+  assert.ok(card.startsWith('<figure><svg class="qr" '));
+  assert.equal(String(svg), svg.html);
+  // A plain object with the same shape is still text to the template.
+  assert.ok(!html`${{ html: svg.html }}`.html.includes('<svg'));
 });

@@ -1,7 +1,7 @@
 // The build check for the Cube drafts pages (lane C). It reads the built HTML under dist/cube-commonwealth/drafts/
 // and dist/_headers, and fails the build on anything the strict Content Security Policy would block or that does
 // not belong on these pages: an inline script, an event attribute, an outside script, analytics or a form from the
-// site chrome, a `data:` asset, a broken drafts link, a script over its budget, a stray dynamic import, a page
+// site chrome, any form at all in the static HTML (the script draws the ones these pages have), a `data:` asset, a broken drafts link, a script over its budget, a stray dynamic import, a page
 // that does not end with exactly one policy, or a page that search could index before the owner says so. The dev server applies no policy, so this is where such a fault shows.
 // The functions are pure and tested in tests/drafts/client/pages-check.test.ts and headers.test.ts.
 // Run: node scripts/drafts-pages-check.mjs [dist]
@@ -133,7 +133,10 @@ export function scanPage(html, page, isBuilt) {
       const value = attr(tag, name);
       if (value && /(^|,)\s*data:/i.test(value)) problems.push(`data: in ${name} of ${tag.slice(0, 60)}`);
     }
-    if (/^<form\b/i.test(tag) && attr(tag, 'action')) problems.push(`a form with an action: ${tag.slice(0, 80)}`);
+    // The built pages hold no form at all. The forms these pages do have (start a draft, the paste box on the host
+    // page with no link) are drawn by the page's script and never send themselves: the policy says form-action 'none'.
+    if (/^<form\b/i.test(tag)) problems.push(`${attr(tag, 'action') ? 'a form with an action' : 'a form in the built page'}: ${tag.slice(0, 80)}`);
+    if (attr(tag, 'formaction') !== null) problems.push(`a formaction= attribute in ${tag.slice(0, 80)}`);
     if (/^<(iframe|object|embed|base)\b/i.test(tag)) problems.push(`a ${tag.slice(1).match(/^[a-z]+/i)[0].toLowerCase()} element`);
   }
 

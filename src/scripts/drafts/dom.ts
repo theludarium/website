@@ -311,6 +311,16 @@ export function alarm(text: string): void {
   speak('alert', text);
 }
 
+/**
+ * Empties the alert region once what it said is over (the note it read out was cleared, say), so a screen reader
+ * that walks the page later does not find a stale sentence. A line still waiting to be read is left to be read.
+ */
+export function hush(): void {
+  if (timers.alert !== null) return;
+  const region = document.querySelector<HTMLElement>('[data-live="alert"]');
+  if (region !== null && region.textContent !== '') region.textContent = '';
+}
+
 // ---------- the hold ----------
 
 /**
@@ -341,11 +351,20 @@ export function hold(root: HTMLElement, on: boolean, pressed?: HTMLElement | nul
 
 // ---------- the sheet ----------
 
+/** True for the history step an open sheet adds. */
+export const isSheetStep = (state: unknown): boolean => typeof state === 'object' && state !== null && (state as { drSheet?: unknown }).drSheet === true;
+
 /**
  * The page's one sheet, a native dialog (`dialog[data-sheet]`): focus is trapped, Escape closes it, and focus goes
- * back to what opened it. `onClosed` runs when the person closes it (Escape, or a tap on the dimmed page), so the
- * controller can drop the sheet from its state; it does not run for `close()`. A page with no dialog, such as the
- * gallery, gets a sheet that does nothing.
+ * back to what opened it. `onClosed` runs when the person closes it (Escape, a tap on the dimmed page, or the
+ * phone's Back button), so the controller can drop the sheet from its state; it does not run for `close()`. A page
+ * with no dialog, such as the gallery, gets a sheet that does nothing.
+ *
+ * Back closes the sheet and leaves the page under it alone. An open sheet adds one history step at the same
+ * address, marked in its state; Back pops that step, and the sheet closes. A sheet closed any other way takes its
+ * own step back off, but only while that step is still the current one, so a new address reached with the sheet
+ * open is never undone. The controller's own `popstate` reader sees the same address both times and changes nothing.
+ * Call `sheet` before the controller adds its own `popstate` listener, so this one runs first.
  */
 export function sheet(root: HTMLElement, onClosed?: () => void): { open(): void; close(): void } {
   const dialog = root.querySelector<HTMLDialogElement>('dialog[data-sheet]');
@@ -353,8 +372,39 @@ export function sheet(root: HTMLElement, onClosed?: () => void): { open(): void;
   let opener: Element | null = null;
   let openerKept: Kept | null = null;
   let byPage = false;
+  /** This sheet's history step is on the stack and has not been popped. */
+  let stepped = false;
+  /** The sheet's own step back is on its way; the `popstate` it brings is not the person's. */
+  let popping = false;
+  /** The controller already heard about this close, so the close event must not tell it again. */
+  let told = false;
+
+  window.addEventListener('popstate', () => {
+    if (popping) {
+      popping = false;
+      return;
+    }
+    if (!dialog.open) return;
+    // The person went Back (or anywhere else in history) with the sheet open: the step is spent, the sheet closes.
+    // The controller hears of it now, not with the close event a frame later: its own `popstate` reader runs right
+    // after this one and repaints, and a sheet still in its state would be opened again.
+    stepped = false;
+    dialog.close();
+    if (onClosed !== undefined) {
+      told = true;
+      onClosed();
+    }
+  });
 
   dialog.addEventListener('close', () => {
+    // The close event comes a moment after the close. A sheet opened again in that moment keeps the step.
+    if (stepped && !dialog.open) {
+      stepped = false;
+      if (isSheetStep(history.state)) {
+        popping = true;
+        history.back();
+      }
+    }
     const back = opener;
     const kept = openerKept;
     opener = null;
@@ -364,8 +414,9 @@ export function sheet(root: HTMLElement, onClosed?: () => void): { open(): void;
     // the page body.
     if (back instanceof HTMLElement && back.isConnected) back.focus({ preventScroll: true });
     else if (kept === null || !restore(root, kept)) root.querySelector<HTMLElement>('main[tabindex]')?.focus({ preventScroll: true });
-    if (!byPage && onClosed !== undefined) onClosed();
+    if (!byPage && !told && onClosed !== undefined) onClosed();
     byPage = false;
+    told = false;
   });
   // A tap on the dimmed page lands on the dialog itself, never on its body.
   dialog.addEventListener('click', (event) => {
@@ -381,6 +432,14 @@ export function sheet(root: HTMLElement, onClosed?: () => void): { open(): void;
         dialog.showModal();
       } catch {
         dialog.setAttribute('open', '');
+      }
+      if (stepped) return;
+      try {
+        history.pushState({ drSheet: true }, '');
+        stepped = true;
+      } catch {
+        // A browser that refuses the step (too many in a short time) still shows the sheet.
+        stepped = false;
       }
     },
     close() {

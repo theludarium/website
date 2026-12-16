@@ -2,6 +2,7 @@
 // versions 1 to 10 (up to 213 bytes), all 8 masks scored by the standard penalty rules. Pure: no DOM, no state.
 // Its test compares it bit for bit with a reference encoder and reads every matrix back.
 // Spec: docs/drafts/PAGES.md sections 9 and 15.
+import { html } from './html.ts';
 import type { Safe } from './html.ts';
 
 export type QrMatrix = { size: number; version: number; mask: number; dark: Uint8Array };
@@ -321,12 +322,10 @@ export function qrMatrix(text: string, opts?: { mask?: number }): QrMatrix {
   return best as QrMatrix;
 }
 
-const escapeAttr = (value: string): string =>
-  value.replace(/[&<>"']/g, (c) => (c === '&' ? '&amp;' : c === '<' ? '&lt;' : c === '>' ? '&gt;' : c === '"' ? '&quot;' : '&#39;'));
-
 /**
  * The QR code as an SVG: one path in module units, Walnut modules, and a quiet zone (4 modules unless told
  * otherwise) inside the viewBox. It has no ground of its own: it always sits on a light card, never inverted.
+ * Throws a RangeError for text too long for version 10 and for a quiet zone outside 0 to 16.
  */
 export function qrSvg(text: string, opts: { label: string; quiet?: number }): Safe {
   const quiet = opts.quiet ?? 4;
@@ -343,9 +342,7 @@ export function qrSvg(text: string, opts: { label: string; quiet?: number }): Sa
     }
   }
   const box = size + quiet * 2;
-  return {
-    html:
-      `<svg class="qr" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${box} ${box}" role="img" aria-label="${escapeAttr(opts.label)}" shape-rendering="crispEdges">` +
-      `<path fill="#2B1E16" d="${d}"/></svg>`,
-  };
+  // A real Safe, so a view can drop it into `html` as it is. The template escapes the label; the path is digits and
+  // path letters only.
+  return html`<svg class="qr" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${box} ${box}" role="img" aria-label="${opts.label}" shape-rendering="crispEdges"><path fill="#2B1E16" d="${d}"/></svg>`;
 }

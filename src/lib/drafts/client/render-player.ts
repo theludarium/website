@@ -4,8 +4,8 @@
 //   home.code   the door code box and Go. UI state only, so a poll never replaces the field.
 //   home.paste  the paste-a-link box. UI state only.
 //   home.mine   the Continue card and My drafts.
-//   join.head   the draft title and the player count. Polled. The open door and the watch view reuse it, so the
-//               card around the code box holds only holders and a poll never replaces the field.
+//   join.head   the draft title and the player count. Polled. The open door reuses it, so the card around the
+//               code box holds only holders and a poll never replaces the field. The watch view shows it too.
 //   join.form   the name field and its buttons. UI state only.
 //   now.clock   the clock of the pod on screen. It changes with the time, so it never drags `main` along.
 // A nested part is null when its holder is not on screen. Every string goes through `html`. Rankings, avoid marks
@@ -24,8 +24,8 @@ import { PAGES } from './app.ts';
 import { clockNow } from './clock.ts';
 import { html, raw } from './html.ts';
 import type { Safe } from './html.ts';
-import type { Pending, PlayerModel, PlayerSheet } from './model.ts';
-import { clockFace, cubeCard, ownerLine, pairings, podTable, rankEditor, scorePad, seatList, standingsTable } from './render-pod.ts';
+import type { Pending, PlayerField, PlayerModel, PlayerSheet } from './model.ts';
+import { clockFace, cubeCard, emptyTable, lateJoiners, ownerLine, pairings, podTable, rankEditor, scorePad, seatList, standingsTable } from './render-pod.ts';
 import { routeHash } from './route.ts';
 import { ballotShown, myMatch, mySeat, namesOf, roundFacts, standingsFor } from './select.ts';
 import { myResultText, timeText } from './text.ts';
@@ -41,6 +41,9 @@ export const PLAYER_LABEL = {
   openingLine: 'One moment. Finding the draft.',
   practice: 'Practice',
   you: 'You',
+  asideMore: 'More of this draft',
+  asideCubes: 'The Cubes',
+  asidePods: 'Other pods',
   host: 'Host',
   tabNow: 'Now',
   tabPod: 'Pod',
@@ -149,6 +152,8 @@ export const PLAYER_LABEL = {
   soFar: 'So far',
   noCubes: 'No Cubes yet. A host is adding them.',
   watching: 'You are watching this draft.',
+  joinNow: 'Join this draft',
+  joinNowHint: 'Watching sends nothing. Join to rank the Cubes and get a seat.',
   // Sheets
   wake: 'Keep screen on',
   on: 'On',
@@ -253,6 +258,9 @@ const closeButton = (label: string = L.close, safe = false): Safe =>
 const pendingOf = (model: PlayerModel, kind: string): Pending | null => model.pending.find((write) => write.kind === kind) ?? null;
 const stuck = (write: Pending | null): boolean => write !== null && (write.state === 'waiting' || write.state === 'held');
 
+/** True when the phone asks to save data: Cube pictures are skipped and the hex tiles stand in (section 5.5). */
+const saving = (model: PlayerModel): boolean => model.saveData === true;
+
 function libraryOf(model: PlayerModel, cube: Snapshot['cubes'][number]): PublicCube | null {
   return cube.libraryId === null || model.library === null ? null : (model.library.get(cube.libraryId) ?? null);
 }
@@ -354,20 +362,33 @@ function tabsPart(tabs: readonly Tab[], open: Tab | null): Safe | null {
 function codePart(model: PlayerModel): Safe {
   const typed = model.ui.code;
   const unclean = Array.from(typed.trim()).length >= 5 && cleanDoorCode(typed) === null;
-  const error = (pasteHasError(model) ? null : model.ui.fieldError) ?? (unclean ? L.codeRule : null);
+  const error = (errorAt(model) === 'code' ? model.ui.fieldError : null) ?? (unclean ? L.codeRule : null);
   return html`<div class="dr-field dr-p-code">${note(model.ui.note)}<label class="dr-label" for="dr-p-code">${L.codeLabel}</label><div class="dr-p-code__row"><input id="dr-p-code" class="dr-input dr-input--code" type="text" data-field="code" value="${typed}" maxlength="12" autocapitalize="characters" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="go" aria-describedby="${error === null ? 'dr-p-code-hint' : 'dr-p-code-hint dr-p-code-error'}"${error === null ? null : raw(' aria-invalid="true"')} /><button type="button" class="button" data-act="${PLAYER_ACT.go}">${L.go}</button></div><p class="dr-hint" id="dr-p-code-hint">${L.codeHint}</p>${error === null ? null : html`<p class="dr-error" id="dr-p-code-error">${error}</p>`}</div>`;
 }
 
 /**
- * `ui.fieldError` is one string for every field. On home it belongs to the paste box when that box holds text and
- * the code box is empty, and to the code box otherwise, so a refused link is explained beside the link.
+ * The field `ui.fieldError` sits under, or null with no error. The controller names it in `ui.fieldErrorAt`. A
+ * model without that name falls back to the old rule: on home the paste box when it holds text and the code box is
+ * empty, on the join form the name box, and the code box otherwise. A view that lacks the named field (the paste
+ * box away from home, say) shows the line under the field it does have, so a refusal is never lost.
  */
-function pasteHasError(model: PlayerModel): boolean {
-  return model.phase.kind === 'home' && model.ui.fieldError !== null && model.ui.pasted.trim() !== '' && model.ui.code.trim() === '';
+function errorAt(model: PlayerModel): PlayerField | null {
+  const ui = model.ui;
+  if (ui.fieldError === null) return null;
+  const home = model.phase.kind === 'home';
+  const join = model.phase.kind === 'join';
+  const named = ui.fieldErrorAt ?? null;
+  if (named !== null) {
+    if (join) return 'handle';
+    if (named === 'pasted' && home) return 'pasted';
+    return 'code';
+  }
+  if (join) return 'handle';
+  return home && ui.pasted.trim() !== '' && ui.code.trim() === '' ? 'pasted' : 'code';
 }
 
 function pastePart(model: PlayerModel): Safe {
-  const error = pasteHasError(model) ? model.ui.fieldError : null;
+  const error = errorAt(model) === 'pasted' ? model.ui.fieldError : null;
   return html`<div class="dr-field dr-p-paste__field"><label class="dr-label" for="dr-p-paste">${L.pasteLabel}</label><div class="dr-p-code__row"><input id="dr-p-paste" class="dr-input" type="text" data-field="pasted" value="${model.ui.pasted}" autocapitalize="none" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="go"${error === null ? null : raw(' aria-describedby="dr-p-paste-error" aria-invalid="true"')} /><button type="button" class="button button--ghost" data-act="${PLAYER_ACT.pasteOpen}">${L.open}</button></div>${error === null ? null : html`<p class="dr-error" id="dr-p-paste-error">${error}</p>`}</div>`;
 }
 
@@ -398,9 +419,15 @@ function homeMain(model: PlayerModel): Safe {
 
 // ---------- opening, trouble, join, door ----------
 
+/** The site's own addresses. Anywhere else (a preview, a local run) the not-set-up screen links the gallery. */
+const SITE_ORIGINS: readonly string[] = ['https://theludarium.com', 'https://www.theludarium.com'];
+
 function troubleMain(model: PlayerModel, why: string): Safe {
   const words = why === 'gone' ? L.gone : why === 'not-set-up' ? L.notSetUp : why === 'preview' ? L.preview : L.unavailable;
-  return html`<section class="card dr-narrow dr-p-trouble dr-stack"><p class="dr-p-lead">${words}</p>${why === 'preview' ? html`<p><a href="${PAGES.gallery}">${L.gallery}</a></p>` : null}${why === 'unavailable' ? null : html`<p><a class="button button--ghost" href="${PAGES.home}">${L.home}</a></p>`}</section>`;
+  // Section 6.1: a preview always links the gallery; not-set-up does on any host but the site's own. An origin
+  // the controller did not give counts as the site's own, so the live site never shows the link by mistake.
+  const gallery = why === 'preview' || (why === 'not-set-up' && model.origin !== undefined && !SITE_ORIGINS.includes(model.origin));
+  return html`<section class="card dr-narrow dr-p-trouble dr-stack"><p class="dr-p-lead">${words}</p>${gallery ? html`<p><a href="${PAGES.gallery}">${L.gallery}</a></p>` : null}${why === 'unavailable' ? null : html`<p><a class="button button--ghost" href="${PAGES.home}">${L.home}</a></p>`}</section>`;
 }
 
 function joinHead(model: PlayerModel): Safe {
@@ -461,16 +488,22 @@ function rankMain(cx: Ctx, flightId: string): Safe {
   const shown = ballotShown(me, model.ui.ballot, model.pending);
   const entry = me.entries.find((item) => item.flightId === flightId) ?? null;
   const several = snap.cubes.length > 1;
-  return html`<div class="dr-stack dr-p-rank">${lead}${flight?.status === 'staged' && several ? html`<p class="dr-p-note">${L.staged}</p>` : null}${several && shown.source === 'server' && entry?.enteredBy === 'host' ? html`<p class="dr-p-note">${L.hostFilled}</p>` : null}${shown.hostAlso ? html`<p class="dr-p-note">${L.hostAlso}</p>` : null}${rankEditor(snap.cubes, shown, model.library, { actPrefix: '' })}${several ? html`<p class="dr-hint dr-p-private">${ICON.lock}<span>${L.private}</span></p>` : null}</div>`;
+  return html`<div class="dr-stack dr-p-rank">${lead}${flight?.status === 'staged' && several ? html`<p class="dr-p-note">${L.staged}</p>` : null}${several && shown.source === 'server' && entry?.enteredBy === 'host' ? html`<p class="dr-p-note">${L.hostFilled}</p>` : null}${shown.hostAlso ? html`<p class="dr-p-note">${L.hostAlso}</p>` : null}${rankEditor(snap.cubes, shown, model.library, { actPrefix: '', art: !saving(model) })}${several ? html`<p class="dr-hint dr-p-private">${ICON.lock}<span>${L.private}</span></p>` : null}</div>`;
 }
 
 // ---------- waiting, the seat, rounds ----------
+
+/** How many chairs the quiet table of the waiting card shows: the size of the first pod, else six. */
+function waitSeats(snap: Snapshot): number {
+  const seats = snap.pods[0]?.state.players.length ?? 0;
+  return seats >= 2 ? seats : 6;
+}
 
 function waitMain(cx: Ctx): Safe {
   const running = cx.snap.flights.find((flight) => flight.status === 'running') ?? null;
   const entered = running !== null && (cx.me?.entries.some((entry) => entry.flightId === running.id) ?? false);
   const words = running === null ? L.waitSoon : `${entered ? L.waitSeat : L.waitLate} ${L.waitFit}`;
-  return html`<div class="dr-stack">${cx.me?.contested ? showHostCard(cx) : null}<section class="card dr-narrow dr-p-wait"><p class="dr-p-lead">${words}</p></section></div>`;
+  return html`<div class="dr-stack">${cx.me?.contested ? showHostCard(cx) : null}<section class="card dr-narrow dr-p-wait"><div class="dr-p-wait__art">${emptyTable(waitSeats(cx.snap))}</div><p class="dr-p-lead">${words}</p></section></div>`;
 }
 
 const clockHolder: Safe = raw('<div class="dr-p-clock" data-part="now.clock"></div>');
@@ -498,7 +531,7 @@ function seatMain(cx: Ctx, pod: PodView): Safe {
         : `${nameOf(cx.names, seat.before)} is on one side of you and ${nameOf(cx.names, seat.after)} on the other.`;
   const why = seat !== null && seat.row !== null && seat.facts !== null ? reasonText(seat.row, cx.names, seat.facts).player : '';
   const owner = cube === null || cube.owner.trim() === '' ? '' : `${cubeName} is ${ownerLine(cube.owner)}.`;
-  const card = html`<section class="card dr-p-seat"><p class="eyebrow">Pod ${pod.table}</p><h3 class="dr-p-seat__cube">${cubeName}</h3>${seat === null ? null : html`<p class="dr-p-seat__num">Seat ${seat.seat}</p>`}${cube === null ? null : html`<div class="dr-p-seat__art">${cubeCard(cube, libraryOf(cx.model, cube), { art: true, link: false })}</div>`}${owner === '' ? null : html`<p class="dr-p-seat__owner">${owner}</p>`}${sides === '' ? null : html`<p>${sides}</p>`}${
+  const card = html`<section class="card dr-p-seat"><p class="eyebrow">Pod ${pod.table}</p><h3 class="dr-p-seat__cube">${cubeName}</h3>${seat === null ? null : html`<p class="dr-p-seat__num">Seat ${seat.seat}</p>`}${cube === null ? null : html`<div class="dr-p-seat__art">${cubeCard(cube, libraryOf(cx.model, cube), { art: !saving(cx.model), link: false })}</div>`}${owner === '' ? null : html`<p class="dr-p-seat__owner">${owner}</p>`}${sides === '' ? null : html`<p>${sides}</p>`}${
     why === '' ? null : html`<div class="dr-p-why"><h4 class="dr-p-why__head">${ICON.lock}<span>${L.why}</span></h4><p>${why}</p><p class="dr-hint">${L.whyPrivate}</p></div>`
   }${pod.timer.state === 'idle' ? null : clockHolder}<p class="dr-p-actions"><button type="button" class="button" data-act="${PLAYER_ACT.tab}" data-value="pod">${L.seePod}</button></p></section>`;
   return html`<div class="dr-p-cols dr-p-reveal">${html`<div class="dr-stack">${cx.me?.contested ? showHostCard(cx) : null}${card}</div>`}<aside class="dr-p-aside dr-pod-arrive">${podPicture(cx, pod)}</aside></div>`;
@@ -607,7 +640,16 @@ function betweenLead(cx: Ctx, pod: PodView): Safe {
 function wideAside(cx: Ctx, pod: PodView): Safe {
   const round = pod.state.rounds.length > 0 ? pod.state.rounds[pod.state.rounds.length - 1] : null;
   const standing = standingsFor(cx.snap, pod.id);
-  return html`<aside class="dr-p-aside dr-p-aside--wide">${podPicture(cx, pod)}${round === null ? null : pairings(pod, round, cx.names, { me: cx.me?.playerId ?? null, host: false })}${standingsTable(standing.rows, cx.names, { me: cx.me?.playerId ?? null, final: standing.final, caption: standingsCaption(cx, pod, standing.final) })}</aside>`;
+  return html`<aside class="dr-p-aside dr-p-aside--wide">${podPicture(cx, pod)}${round === null ? null : pairings(pod, round, cx.names, { me: cx.me?.playerId ?? null, host: false })}${standingsTable(standing.rows, cx.names, { me: cx.me?.playerId ?? null, final: standing.final, caption: standingsCaption(cx, pod, standing.final), late: lateJoiners([pod]) })}${asideLinks(cx)}</aside>`;
+}
+
+/**
+ * A laptop hides the tab bar on this view (section 5.6), so the aside carries the ways to what it does not show:
+ * the Cubes, and the other pods when there are any. Each is a plain tab change.
+ */
+function asideLinks(cx: Ctx): Safe {
+  const tab = (value: Tab, label: string): Safe => html`<button type="button" class="dr-quiet" data-act="${PLAYER_ACT.tab}" data-value="${value}">${label}</button>`;
+  return html`<p class="dr-p-aside__links" role="group" aria-label="${L.asideMore}">${tab('cubes', L.asideCubes)}${cx.snap.pods.length > 1 ? tab('pod', L.asidePods) : null}</p>`;
 }
 
 function roundMain(cx: Ctx, pod: PodView, between: boolean): Safe {
@@ -618,14 +660,17 @@ function doneMain(cx: Ctx, pod: PodView): Safe {
   const mine = myRecord(cx, pod);
   const standing = standingsFor(cx.snap, pod.id);
   const lead = mine === null ? L.podDone : `You finished ${nth(mine.place)} of ${mine.of}. ${mine.record}, ${count(mine.points, 'point', 'points')}.`;
-  return html`<div class="dr-stack"><section class="card dr-p-done"><p class="eyebrow">Pod ${pod.table}, ${L.finished.toLowerCase()}</p><p class="dr-p-lead">${lead}</p></section>${standingsTable(standing.rows, cx.names, { me: cx.me?.playerId ?? null, final: true, caption: standingsCaption(cx, pod, true) })}<p><a class="button button--ghost" href="${PAGES.home}">${L.home}</a></p></div>`;
+  return html`<div class="dr-stack"><section class="card dr-p-done"><p class="eyebrow">Pod ${pod.table}, ${L.finished.toLowerCase()}</p><p class="dr-p-lead">${lead}</p></section>${standingsTable(standing.rows, cx.names, { me: cx.me?.playerId ?? null, final: true, caption: standingsCaption(cx, pod, true), late: lateJoiners([pod]) })}<p><a class="button button--ghost" href="${PAGES.home}">${L.home}</a></p></div>`;
 }
 
 function watchMain(cx: Ctx): Safe {
   const open = cx.live && cx.snap.draft.doorOpen;
-  // With the door open this card is the same string whatever a poll brings: the count and the late-join line are in
-  // `join.head`, so the code box is never replaced under the keyboard.
-  return html`<section class="card dr-narrow dr-stack"><p class="dr-p-lead">${L.watching}</p>${open ? raw('<div class="dr-p-joinhead" data-part="join.head"></div><div data-part="home.code"></div>') : html`${note(cx.model.ui.note)}${cx.live ? html`<p class="dr-hint">${L.doorShut}</p>` : null}`}</section>`;
+  // One clear way back in, whatever brought the watcher here. `watch` with `data-value="off"` ends the watching:
+  // a phone that still holds its door (a scanned QR, a typed code) lands on the name form, and any other phone on
+  // the door, where the code box is. At a shut door the same tap leads back to the list of names. The count and
+  // the late-join line sit in `join.head`.
+  const join = html`<p class="dr-p-actions dr-p-watch__join"><button type="button" class="button" data-act="${PLAYER_ACT.watch}" data-value="off">${L.joinNow}</button></p><p class="dr-hint">${L.joinNowHint}</p>`;
+  return html`<section class="card dr-narrow dr-stack dr-p-watch"><p class="dr-p-lead">${L.watching}</p>${note(cx.model.ui.note)}${open ? html`<div class="dr-p-joinhead" data-part="join.head"></div>${join}` : cx.live ? html`<p class="dr-hint">${L.doorShut}</p><p class="dr-p-actions dr-p-watch__join"><button type="button" class="button button--ghost" data-act="${PLAYER_ACT.watch}" data-value="off">${L.pickHead}</button></p>` : null}</section>`;
 }
 
 // ---------- the Pod, Standings and Cubes tabs ----------
@@ -676,12 +721,12 @@ function standingsMain(cx: Ctx): Safe {
   const toggle = several
     ? html`<div class="dr-p-chips" role="group" aria-label="Which standings"><button type="button" class="dr-p-chipbtn" data-act="${PLAYER_ACT.eventStandings}" data-value="off" aria-pressed="${event ? 'false' : 'true'}">${L.thisPod}</button><button type="button" class="dr-p-chipbtn" data-act="${PLAYER_ACT.eventStandings}" data-value="on" aria-pressed="${event ? 'true' : 'false'}">${L.wholeEvent}</button></div>`
     : null;
-  return html`<div class="dr-stack dr-p-standtab">${event ? null : podChips(cx, pod)}${toggle}${standingsTable(standing.rows, cx.names, { me: cx.me?.playerId ?? null, final: standing.final, caption: standingsCaption(cx, event ? null : pod, standing.final) })}</div>`;
+  return html`<div class="dr-stack dr-p-standtab">${event ? null : podChips(cx, pod)}${toggle}${standingsTable(standing.rows, cx.names, { me: cx.me?.playerId ?? null, final: standing.final, caption: standingsCaption(cx, event ? null : pod, standing.final), late: lateJoiners(event ? cx.snap.pods : [pod]) })}</div>`;
 }
 
 function cubesMain(cx: Ctx): Safe {
   if (cx.snap.cubes.length === 0) return html`<p class="dr-pod-empty">${L.noCubes}</p>`;
-  return html`<ul class="dr-p-cubes" role="list">${cx.snap.cubes.map((cube) => html`<li>${cubeCard(cube, libraryOf(cx.model, cube), { art: true, link: true })}</li>`)}</ul>`;
+  return html`<ul class="dr-p-cubes" role="list">${cx.snap.cubes.map((cube) => html`<li>${cubeCard(cube, libraryOf(cx.model, cube), { art: !saving(cx.model), link: true })}</li>`)}</ul>`;
 }
 
 // ---------- the clock part ----------
@@ -749,7 +794,7 @@ function confirmScoreSheet(cx: Ctx | null, key: string): Safe {
   const input: ResultInput | null = Object.hasOwn(SCORE_KEYS, key) && key !== 'both-lose' ? SCORE_KEYS[key] : null;
   const result = mine === null || input === null ? null : readResult(input, mine.side);
   if (mine === null || result === null) return html`${sheetHead(L.scoreGone)}<p class="dr-p-actions">${closeButton(L.close, true)}</p>`;
-  return html`${sheetHead(`${scoreLine(result, mine.side, mine.a, mine.b)}. Send?`)}<p class="dr-p-sub">Round ${mine.round}, match ${mine.table ?? ''}</p><p class="dr-p-actions"><button type="button" class="button" data-act="${PLAYER_ACT.sendScore}">${L.send}</button>${closeButton(L.back)}</p>`;
+  return html`${sheetHead(`${scoreLine(result, mine.side, mine.a, mine.b)}. Send?`)}<p class="dr-p-sub">Round ${mine.round}, match ${mine.table ?? ''}</p><p class="dr-p-actions"><button type="button" class="button" data-act="${PLAYER_ACT.sendScore}">${L.send}</button>${closeButton(L.back, true)}</p>`;
 }
 
 function picker(label: string, id: string, most: number, value: number): Safe {
@@ -926,10 +971,7 @@ export function renderPlayer(model: PlayerModel): Parts {
         break;
       case 'watch':
         parts.main = watchMain(cx);
-        if (cx.live && cx.snap.draft.doorOpen) {
-          parts['join.head'] = joinHead(model);
-          parts['home.code'] = codePart(model);
-        }
+        if (cx.live && cx.snap.draft.doorOpen) parts['join.head'] = joinHead(model);
         break;
       default:
         parts.main = waitMain(cx);
