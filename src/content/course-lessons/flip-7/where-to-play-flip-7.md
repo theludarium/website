@@ -41,7 +41,7 @@ Flip 7 is one of the easiest games to bring to an open game night: one small dec
 
 - **Your local game store.** Many run open game nights. The publisher's [where to buy page](https://theop.games/pages/where-to-buy-our-games) includes a store locator.
 - **Libraries, cafes, and community centers.** Our guide to [finding a board game night near you](/articles/board-game-night-near-me/) covers where to look and what to expect.
-- **Indianapolis.** Our [weekly guide to public game nights in Indianapolis](/articles/indianapolis-game-nights/) lists where to play now. And join the [Indianapolis list](/lounges/indianapolis/) for first word on local learn-to-play nights as The Ludarium grows.
+- **Indianapolis.** Our [weekly guide to public game nights in Indianapolis](/articles/indianapolis-game-nights/) lists where to play now.
 
 ## Run a Flip 7 bracket at home
 

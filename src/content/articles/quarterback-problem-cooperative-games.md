@@ -128,6 +128,6 @@ Pick games with hidden hands or limited talk, let the active player make the fin
 
 ## Play with people who get to play
 
-A cooperative game should feel like four people winning, not one person winning with help. If your group has a quarterback and nobody wants to say so, the newsletter can help: new pieces on games that give every seat a real decision, and first word when The Ludarium's Indianapolis lounge opens. Subscribe at theludarium.com.
+A cooperative game should feel like four people winning, not one person winning with help. If your group has a quarterback and nobody wants to say so, the newsletter can help: new pieces on games that give every seat a real decision. Subscribe at theludarium.com.
 
 The game is the reason. The people are the point.

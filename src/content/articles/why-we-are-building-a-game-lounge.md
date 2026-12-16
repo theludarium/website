@@ -4,7 +4,7 @@ description: "The game lounge business we're building in Indianapolis sells belo
 pubDate: 2026-10-22
 category: Game Culture
 tags: ["game lounge business", "board game lounge", "game store vs game lounge", "membership game lounge", "starting a game lounge", "The Ludarium Indianapolis", "Building The Ludarium"]
-draft: false
+draft: true
 ---
 The Ludarium is a game lounge business, not a game store, and the difference is the whole plan. A store sells boxes and gives the tables away. A lounge sells the tables, the people at them, and the habit of coming back, and it does not sell boxes at all. This is the first in a series of articles where we explain, as plainly as we can, what we are building in Indianapolis and why. We will get some of it wrong. We would rather do that in public.
 

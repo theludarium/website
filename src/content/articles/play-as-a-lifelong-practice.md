@@ -95,4 +95,4 @@ Social, in-person play appears to carry the most benefit because it combines men
 
 ## Never stop playing
 
-That is the short form of what we are building at the Ludarium, starting with a lounge in Indianapolis where the practice has a home. The game is the reason. The people are the point. If you want help keeping the practice going, subscribe to the Ludarium newsletter: new pieces on play and longevity, to subscribers first.
+That is the short form of what The Ludarium is about. The game is the reason. The people are the point. If you want help keeping the practice going, subscribe to the Ludarium newsletter: new pieces on play and longevity, to subscribers first.

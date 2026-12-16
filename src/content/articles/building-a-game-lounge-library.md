@@ -4,7 +4,7 @@ description: "Building a game lounge library: how The Ludarium is choosing its f
 pubDate: 2026-10-22
 category: Game Culture
 tags: ["game lounge library", "board game cafe library", "how many games does a game cafe need", "best games for a game cafe", "curating a game library", "game library list", "Building The Ludarium"]
-draft: false
+draft: true
 ---
 A game lounge library is not a collection. It is a menu. The difference is that a collection grows by what the owner likes, and a menu is designed around who is going to sit down and what they will want in the first five minutes. We are planning The Ludarium's opening library at about 100 games, chosen by job rather than by hype, and this article lays out how we are choosing them. The specific titles will shift before we open. The structure will not.
 

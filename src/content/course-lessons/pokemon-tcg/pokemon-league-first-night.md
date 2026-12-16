@@ -31,7 +31,7 @@ Use the official [Play! Pokémon Event Locator](https://events.pokemon.com/Event
 
 Before you go, check the store's own page or social feed. League times sometimes change around holidays and new set releases.
 
-In Indianapolis, our guide to [family-friendly game cafes](/articles/family-friendly-game-cafes-indianapolis/) covers a Saturday Pokémon League downtown, and our [Indianapolis game store guide](/articles/indianapolis-board-game-stores/) lists stores that run Pokémon events. For first word on local learn-to-play nights as The Ludarium grows, join the [Indianapolis list](/lounges/indianapolis/).
+In Indianapolis, our guide to [family-friendly game cafes](/articles/family-friendly-game-cafes-indianapolis/) covers a Saturday Pokémon League downtown, and our [Indianapolis game store guide](/articles/indianapolis-board-game-stores/) lists stores that run Pokémon events. Our [guide to public game nights in Indianapolis](/articles/indianapolis-game-nights/) lists where to play now.
 
 ## What to bring
 

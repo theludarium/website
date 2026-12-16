@@ -111,7 +111,7 @@ If the monthly night is going well by spring, you may find people asking for mor
 
 Many resolutions are about doing less of something. This one is about doing more of something good with people you like. It puts friends on the calendar in a year when it is easy to let them drift. And unlike a gym membership, the people waiting for you at the table will notice if you skip.
 
-We plan to open a lounge in Indianapolis built around exactly this idea: a place where groups like yours can meet every month. Until then, a dining room table works fine. The game is the reason. The people are the point.
+A dining room table works fine. The game is the reason. The people are the point.
 
 Planning a night with your friends? Our [ladies game night ideas](/articles/ladies-game-night-ideas/) pair 15 games with themes and a sample evening.
 

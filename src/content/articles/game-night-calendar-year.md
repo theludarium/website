@@ -8,7 +8,7 @@ draft: false
 ---
 A game night calendar does for a group what a syllabus does for a class: it tells people what is coming, so they can decide to come. Most game groups program one week at a time, which means every week is a fresh negotiation about what to play and whether to bother. A calendar set once, in January, removes that friction for twelve months.
 
-This is the calendar we plan to run. One featured night per month, matched to the season, with regular nights in between. Each entry has the theme, the games, and the reason it lands in that month and not another. Use it as written or swap months to fit your group.
+This is a calendar any group can run. One featured night per month, matched to the season, with regular nights in between. Each entry has the theme, the games, and the reason it lands in that month and not another. Use it as written or swap months to fit your group.
 
 **The quick answer:** set one featured night per month, matched to the season, with regular nights in between. Run Gateway Night in January, Co-op Night in February, a league from September, Social Deduction in October, Family Table in November, and One Game, All Night in December. Pick all twelve dates once, in December or early January.
 
@@ -125,6 +125,6 @@ Set the featured night for every month once a year, with dates. Regular nights n
 
 ## The calendar, one month at a time
 
-This is the kind of first-year calendar we are planning for The Ludarium's Indianapolis lounge, adjusted for a room that holds more than a living room does. Subscribe to the newsletter for new game-night ideas and first word as the lounge comes together.
+Subscribe to the newsletter for new game-night ideas.
 
 The game is the reason. The people are the point.

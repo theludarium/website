@@ -72,4 +72,4 @@ You only need one opponent, which makes Duel easier to practice than most tourna
 - **BoardGameGeek.** Its forums and local guild listings point to game groups near you.
 - **Run your own bracket.** Duel is short enough for an evening tournament with eight players. Our guide on [how to run a board game tournament](/articles/how-to-run-a-board-game-tournament/) covers brackets and seeding.
 
-If you are near Indianapolis, join the [Indianapolis list](/lounges/indianapolis/) for first word on local learn-to-play nights as The Ludarium grows.
+If you are near Indianapolis, our [guide to public game nights in Indianapolis](/articles/indianapolis-game-nights/) lists where to play now.

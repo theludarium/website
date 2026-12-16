@@ -106,4 +106,4 @@ Long-term studies such as the Lothian Birth Cohort have associated regular non-d
 
 ## Keep the table going
 
-The Ludarium is building a game lounge in Indianapolis for every age, and the afternoon card table is part of the plan. If you want new ideas for keeping the people you love at a table, subscribe to the Ludarium newsletter. New pieces on play and longevity go to subscribers first.
+If you want new ideas for keeping the people you love at a table, subscribe to the Ludarium newsletter. New pieces on play and longevity go to subscribers first.

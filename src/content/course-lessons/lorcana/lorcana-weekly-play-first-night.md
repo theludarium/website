@@ -32,7 +32,7 @@ Before your first night, contact the store and ask two questions:
 
 **Pack Rush** is the friendliest first event. Everyone opens two booster packs and plays with whatever comes out, so nobody has a stronger deck going in. The marketing cards from the packs go into your inkwell as 2 ready ink, you draw 5, and the first to 15 lore wins.
 
-In Indianapolis, our [game nights guide](/articles/indianapolis-game-nights/) lists a weekly Lorcana night downtown, and our [game store guide](/articles/indianapolis-board-game-stores/) shows which stores run card game events. For first word on local learn-to-play nights as The Ludarium grows, join the [Indianapolis list](/lounges/indianapolis/).
+In Indianapolis, our [game nights guide](/articles/indianapolis-game-nights/) lists a weekly Lorcana night downtown, and our [game store guide](/articles/indianapolis-board-game-stores/) shows which stores run card game events.
 
 ## What to bring
 

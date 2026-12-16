@@ -30,7 +30,6 @@ You have more free tables available than you think. Here are the ones that work 
 - **Other people's tables.** Somebody you know owns games. Ask what they have and invite yourself over. Game owners love teaching; it is half the hobby.
 - **Game cafés.** Most charge a small cover or a minimum on drinks and give you access to hundreds of titles. Two hours for the price of a coffee is the cheapest demo in the world.
 - **Public libraries.** Many libraries now lend board games the same way they lend books. Check your branch's catalog. A two-week loan is enough to learn whether a game belongs on your shelf.
-- **The Ludarium Game Lounge, when it opens.** We are building a membership game lounge in Indianapolis for exactly this: show up, sit down, and someone will teach you something. You bring nothing but yourself. [Join the Indianapolis waitlist](/lounges/indianapolis/) to hear first.
 - **Local game stores.** Many run open play nights or keep a demo library. Ask at the counter.
 - **Friends of friends.** When a game owner invites you, say yes, and bring a snack. That is the entry fee.
 

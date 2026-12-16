@@ -109,4 +109,4 @@ Clear the table completely, bring a lamp to it, match chair heights, and put foo
 
 ## Room-tested ideas, one a week
 
-The Ludarium newsletter sends new practical pieces on hosting and playing well, from lighting a table to picking the right lineup. Subscribe and you will also be first to hear when our Indianapolis lounge opens, where we have spent far too long thinking about chairs.
+The Ludarium newsletter sends new practical pieces on hosting and playing well, from lighting a table to picking the right lineup. Subscribe at theludarium.com.

@@ -63,6 +63,6 @@ If your share of the winner's score is climbing, the plan is working, whatever y
 
 ## The people across the table
 
-Tournaments can make a game feel like work. Keep one thing in view. Every heat is three other people who love this game enough to travel for it. Learn their names. Talk through the interesting endings afterward. If you are near Indianapolis, join the [Indianapolis list](/lounges/indianapolis/) for first word on local learn-to-play nights as The Ludarium grows.
+Tournaments can make a game feel like work. Keep one thing in view. Every heat is three other people who love this game enough to travel for it. Learn their names. Talk through the interesting endings afterward. If you are near Indianapolis, our [guide to public game nights in Indianapolis](/articles/indianapolis-game-nights/) lists where to play now.
 
 That is the end of the course. You can play, teach, and run a clean round; price a roll in workers; open phase A, use every building, and run a midgame engine; choose monasteries, herds, and sales; read a random duchy, track the tiles, and win color races; and walk into a tournament knowing how it scores. The game is the reason. The people across the table are the point.

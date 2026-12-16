@@ -94,5 +94,3 @@ If you owe more Heat than your Engine holds, pay all you have and spin out:
 The first car to cross the finish line after the last lap wins. If several cars finish in the same round, the car furthest ahead wins, and the Spot closer to the Race Line breaks a tie. Speed Limits stop counting past the finish line, so move as far as you can. You cannot slipstream across the finish line.
 
 Finished cars go to the Hall of Fame in order, and the race goes on until everyone is home.
-
-Our [Ludarium Library list](/articles/ludarium-library-50-games/) calls Heat "a race that feels like a race." After one lap, you will see why.

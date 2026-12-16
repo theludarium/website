@@ -24,7 +24,7 @@ A plan needs a date. The [tournaments lesson](/academy/ticket-to-ride/ticket-to-
 
 Check the event's current rules page when it is posted. Formats change from year to year.
 
-If you are near Indianapolis, the [Indianapolis list](/lounges/indianapolis/) gets first word on local learn-to-play nights as The Ludarium grows.
+If you are near Indianapolis, our [guide to public game nights in Indianapolis](/articles/indianapolis-game-nights/) lists where to play now.
 
 ## The four parts of every week
 

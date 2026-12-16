@@ -83,6 +83,6 @@ If your weakest category is improving and your timed games finish, the plan is w
 
 A four-hour game is a long time to sit with three strangers. That is part of the reward. Learn their names, help each other track triggers, and talk through the final scores afterward. The players you meet on the way to a tournament are often the best reason to go.
 
-If you are near Indianapolis, join the [Indianapolis list](/lounges/indianapolis/) for first word on local learn-to-play nights as The Ludarium grows.
+If you are near Indianapolis, our [guide to public game nights in Indianapolis](/articles/indianapolis-game-nights/) lists where to play now.
 
 That is the end of the course. You can play, teach, and read every card; open with a hand you can afford; price cards and map spaces; pick a path and time the end; draft, play Prelude, and handle the table; build colonies, work Venus, and read any board; and walk into a tournament knowing its rules. Mars takes a whole table to terraform. The game is the reason. The people around it are the point.

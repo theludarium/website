@@ -111,4 +111,4 @@ When a player who cannot win determines who does, usually by choosing whom to bl
 
 ---
 
-The best game nights are the ones where the last turn still matters. The Ludarium newsletter is new short pieces on what makes games like that work, and on the people who gather around them. Subscribe at theludarium.com, and you will hear first when the Indianapolis lounge opens. The game is the reason. The people are the point.
+The best game nights are the ones where the last turn still matters. The Ludarium newsletter is new short pieces on what makes games like that work, and on the people who gather around them. Subscribe at theludarium.com. The game is the reason. The people are the point.

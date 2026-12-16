@@ -130,4 +130,4 @@ Ask specific questions like "what was the most interesting decision you made" an
 
 ---
 
-If you are testing a game of your own, the newsletter is the easiest way to keep up: new pieces on design, playtesting, and the tables games get played at, plus first notice of open prototype nights when The Ludarium opens in Indianapolis. Subscribe at theludarium.com. The game is the reason. The people are the point.
+If you are testing a game of your own, the newsletter is the easiest way to keep up: new pieces on design, playtesting, and the tables games get played at. Subscribe at theludarium.com. The game is the reason. The people are the point.

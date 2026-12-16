@@ -11,9 +11,8 @@ const PLAY: Link[] = [
   { pin: true, label: 'Everything in Play' },
   { group: 'Play online', label: 'The Game Atlas' },
   { group: 'Play online', label: 'Card Catalogue' },
-  { group: 'Play in person', label: 'The Lounges' },
+  { group: 'Play online', label: 'RPG Demo Library' },
   { pin: true, group: 'Play in person', label: 'Cube Commonwealth' },
-  { group: 'Play in person', label: 'Indianapolis' },
 ];
 
 // Each row as [heading above it, link label].
@@ -30,8 +29,7 @@ test('the other links keep their order, with one heading above each group', () =
   assert.deepEqual(drawn(PLAY).slice(2), [
     ['Play online', 'The Game Atlas'],
     ['', 'Card Catalogue'],
-    ['Play in person', 'The Lounges'],
-    ['', 'Indianapolis'],
+    ['', 'RPG Demo Library'],
   ]);
 });
 

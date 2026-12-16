@@ -78,8 +78,6 @@ If one child in particular struggles with losing, we wrote about [the kid who ha
 
 Economics. A cafe that fills with families from noon to four and empties by six cannot pay downtown rent, and the model that does pay, beer and late nights, is the opposite of a children's room. Most cities end up with stores that tolerate kids and bars that do not.
 
-The Ludarium is building a membership game lounge in Indianapolis with a different shape: quiet daytime hours for families and two-player games, evening tables for public game nights, and a kids' program on weekend afternoons when the lounge is otherwise slow. Membership smooths the revenue so the family hours do not have to pay for themselves. When the doors open, the family afternoon is one of the first things on the calendar.
-
 ## FAQ
 
 ### Is there a kid-friendly board game cafe in Indianapolis?
@@ -102,4 +100,4 @@ Moonshot Games in Noblesville has demos and a game room; Gray Gauntlet Games in 
 
 The family that plays together is building something that outlasts the game. The game is the reason. The people are the point.
 
-For new family game ideas, new kid-friendly places as they open, and first word on family programming when The Ludarium opens in Indianapolis, subscribe to the newsletter. Short emails, written for parents who are tired.
+For new family game ideas and new kid-friendly places as they open, subscribe to the newsletter. Short emails, written for parents who are tired.

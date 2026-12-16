@@ -56,7 +56,7 @@ You do not need a tournament to find good opponents.
 - **BoardGameGeek.** Its forums and local guilds list game groups near you.
 - **Start your own.** Our guide on [how to start a play group](/articles/how-to-start-a-play-group/) walks through it.
 
-If you are near Indianapolis, join the [Indianapolis list](/lounges/indianapolis/) for first word on local learn-to-play nights as The Ludarium grows.
+If you are near Indianapolis, our [guide to public game nights in Indianapolis](/articles/indianapolis-game-nights/) lists where to play now.
 
 ## How to practice like a competitor
 

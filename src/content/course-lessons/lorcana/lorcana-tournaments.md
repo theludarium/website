@@ -61,7 +61,7 @@ Level 4 covered this in detail: the [tournament rules](/academy/lorcana/lorcana-
 
 ## Where to play next
 
-The [Ravensburger Play Hub](https://tcg.ravensburgerplay.com/) lists weekly play, prereleases, and Set Championships near you. In Indianapolis, our guides to [game nights](/articles/indianapolis-game-nights/) and [board game cafes](/articles/board-game-cafes-indianapolis/) show where Lorcana is played each week. For first word on local learn-to-play nights as The Ludarium grows, join the [Indianapolis list](/lounges/indianapolis/).
+The [Ravensburger Play Hub](https://tcg.ravensburgerplay.com/) lists weekly play, prereleases, and Set Championships near you. In Indianapolis, our guides to [game nights](/articles/indianapolis-game-nights/) and [board game cafes](/articles/board-game-cafes-indianapolis/) show where Lorcana is played each week.
 
 ## How far to climb
 

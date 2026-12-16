@@ -62,7 +62,7 @@ A few things help a group session go well:
 
 For a family afternoon, start younger players on the three-a-side warm-up from lesson 2 before the full board.
 
-Looking for people to play with in person? Join the Indianapolis list at [/lounges/indianapolis/](/lounges/indianapolis/) for first word on local learn-to-play nights as The Ludarium grows.
+Looking for people to play with in person? If you are near Indianapolis, our [guide to public game nights in Indianapolis](/articles/indianapolis-game-nights/) lists where to play now.
 
 ## Sources
 

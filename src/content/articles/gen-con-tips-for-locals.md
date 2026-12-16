@@ -75,7 +75,7 @@ That is a full Gen Con for about the price of a tank of gas plus the badge, and 
 
 Because every year the largest tabletop gathering in North America lands in our city, fills it with people who love sitting across a table from each other, and then leaves. Most of the locals who feel the pull that weekend have nowhere to take it on an ordinary Tuesday.
 
-The Ludarium is building a membership game lounge in Indianapolis for exactly that Tuesday. Gen Con is the once-a-year proof that this city wants to play. The lounge is the other fifty-one weeks.
+Gen Con is the once-a-year proof that this city wants to play. Our [guide to public game nights in Indianapolis](/articles/indianapolis-game-nights/) covers that Tuesday.
 
 ## FAQ
 
@@ -99,4 +99,4 @@ Away from the convention center: east toward Mass Ave or north of Washington Str
 
 Gen Con is the week Indianapolis remembers it is a game town. The game is the reason. The people are the point.
 
-For the public game nights that run the other fifty-one weeks, Gen Con-week events as they are announced, and first word on The Ludarium's lounge in Indianapolis, subscribe to the newsletter. Short emails.
+For the public game nights that run the other fifty-one weeks and Gen Con-week events as they are announced, subscribe to the newsletter. Short emails.

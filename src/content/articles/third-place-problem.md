@@ -90,7 +90,7 @@ Yes, and it takes less than people think. The minimum viable third place is a st
 
 A weekly table at a brewery, a library meeting room, or a church hall, announced once and repeated without fail, becomes a third place in about two months. The hard part is not the setup. It is being there on the week nobody else comes, and the week after that, until the regulars form.
 
-The Ludarium is being built on this idea in Indianapolis: a membership lounge where the table is always set and the regulars are the point. The long-term version is coworking for play, a place you belong to rather than a place you visit. The short-term version is simpler. It is the guide on how to [start a game night group](/articles/how-to-start-a-game-night-group/) and a willingness to show up.
+The simplest version is the guide on how to [start a game night group](/articles/how-to-start-a-game-night-group/) and a willingness to show up.
 
 ## Why does this matter for health, not just happiness?
 
@@ -120,7 +120,7 @@ Weekly is the practical threshold. Less than that and you stay a visitor; the re
 
 The third place problem is real, and it is solvable one table at a time. The game is the reason. The people are the point.
 
-If you want help finding or building your own, subscribe to The Ludarium newsletter. Short pieces on play, connection, and the places that make both possible, plus first word as the Indianapolis lounge opens its doors.
+If you want help finding or building your own, subscribe to The Ludarium newsletter. Short pieces on play, connection, and the places that make both possible.
 
 ## Sources
 

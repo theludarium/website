@@ -144,4 +144,4 @@ Most co-ops ship with difficulty settings, usually by adding threat cards or rem
 
 ## One list a week, no losing
 
-The game is the reason. The people are the point. If you want new tested game-night ideas, including which co-op to try next and how to set it up so nobody takes over, subscribe to the Ludarium newsletter. When our Indianapolis lounge opens, subscribers hear first.
+The game is the reason. The people are the point. If you want new tested game-night ideas, including which co-op to try next and how to set it up so nobody takes over, subscribe to the Ludarium newsletter.

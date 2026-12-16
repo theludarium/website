@@ -91,7 +91,7 @@ If you want more of the same, Wingspan's expansions are the easier buy. If you w
 - Your group is at most four and plays regularly enough to learn the card pool.
 - You want the game that makes people stop at the table and ask what it is.
 
-**Buy both if** you host for different moods. They scratch adjacent itches, but a group that owns both plays Wingspan on a weeknight and Everdell on a Saturday. Either is a strong first step past the gateway tier and into [engine building](/articles/engine-building-games/) proper, and both will be on the shelf at the Indianapolis lounge.
+**Buy both if** you host for different moods. They scratch adjacent itches, but a group that owns both plays Wingspan on a weeknight and Everdell on a Saturday. Either is a strong first step past the gateway tier and into [engine building](/articles/engine-building-games/) proper.
 
 ## FAQ
 
@@ -113,7 +113,7 @@ No. Both base games are complete and have months of play in them. Buy an expansi
 
 ## More on play
 
-The game is the reason. The people are the point. Either of these boxes will give you an hour of quiet building across the table from people you like, which is what we are in this for. For new short pieces on games and the people who play them, with updates on the Indianapolis lounge, subscribe to The Ludarium newsletter.
+The game is the reason. The people are the point. Either of these boxes will give you an hour of quiet building across the table from people you like, which is what we are in this for. For new short pieces on games and the people who play them, subscribe to The Ludarium newsletter.
 
 ## Sources
 

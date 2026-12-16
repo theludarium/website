@@ -110,7 +110,7 @@ Not as a first modern board game. Play a few lighter co-ops first, then Jaws of 
 
 ## More campaign-friendly ideas
 
-The game is the reason. The people are the point. Subscribe to the Ludarium newsletter for new articles on co-ops, campaigns, and keeping a group together through both, plus news of the Indianapolis lounge as it takes shape.
+The game is the reason. The people are the point. Subscribe to the Ludarium newsletter for new articles on co-ops, campaigns, and keeping a group together through both.
 
 ## Sources
 

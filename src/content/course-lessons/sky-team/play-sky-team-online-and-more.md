@@ -61,7 +61,7 @@ Sky Team teaches in five minutes and plays in about 20, which makes it a strong 
 - **Start your own.** Our guide on [how to start a play group](/articles/how-to-start-a-play-group/) walks through it.
 - **Date night.** Sky Team is a strong pick for couples; our [Indianapolis board game date night guide](/articles/board-game-date-night-indianapolis/) suggests it for established couples.
 
-If you are near Indianapolis, join the [Indianapolis list](/lounges/indianapolis/) for first word on local learn-to-play nights as The Ludarium grows.
+If you are near Indianapolis, our [guide to public game nights in Indianapolis](/articles/indianapolis-game-nights/) lists where to play now.
 
 ## Bring someone new
 

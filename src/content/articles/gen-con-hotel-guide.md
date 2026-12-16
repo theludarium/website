@@ -110,4 +110,4 @@ Yes, and the person who purchased the badge is the one who can request rooms on 
 
 ## Get the housing-day reminder
 
-The Ludarium newsletter sends a short note the week badges go on sale and again before housing opens, with the checklist above. Subscribe once and stop relying on a forum post to remember the date. We are building a game lounge in Indianapolis, which means we are also quietly hoping the city builds a few more hotels.
+The Ludarium newsletter sends a short note the week badges go on sale and again before housing opens, with the checklist above. Subscribe once and stop relying on a forum post to remember the date.

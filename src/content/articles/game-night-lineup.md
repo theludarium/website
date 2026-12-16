@@ -120,4 +120,4 @@ Something fast and funny with a built-in ending: Cockroach Poker, Skull, Wavelen
 
 ## A lineup idea in your inbox
 
-The Ludarium newsletter sends new practical pieces on hosting and playing well, often with a ready-made three-game lineup for a specific kind of night. Subscribe and you will also be first to hear about open play at our Indianapolis lounge.
+The Ludarium newsletter sends new practical pieces on hosting and playing well, often with a ready-made three-game lineup for a specific kind of night. Subscribe.

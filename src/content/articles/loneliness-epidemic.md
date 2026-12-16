@@ -99,7 +99,7 @@ None of this replaces professional help. If loneliness comes with depression, ho
 
 People have gathered around games for thousands of years. Board games turn up in ancient Egypt and Mesopotamia; cards, dominoes, chess, and mahjong have anchored social life across many cultures. The game was rarely the point. It was the reason to show up.
 
-A weekly game night rebuilds what the loneliness data says we lost: a regular place, the same faces, and something to do together. It is cheap, it works indoors in any season, and it welcomes people of any age. The Ludarium is building toward a [membership game lounge in Indianapolis](/lounges/indianapolis/) for exactly this reason: a third place built around the table.
+A weekly game night rebuilds what the loneliness data says we lost: a regular place, the same faces, and something to do together. It is cheap, it works indoors in any season, and it welcomes people of any age.
 
 ## FAQ
 

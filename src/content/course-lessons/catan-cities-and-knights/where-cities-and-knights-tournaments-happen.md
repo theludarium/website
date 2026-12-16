@@ -25,7 +25,7 @@ Gen Con is a four day gaming convention with thousands of ticketed events, and C
 
 We could not confirm a 2026 Cities & Knights tournament from Catan's pages, and the 2027 catalog is not out yet. Gen Con 2027 runs August 5 to 8. When the catalog opens, search it yourself; the next lesson shows how.
 
-Gen Con is held in Indianapolis, the city where The Ludarium is building its first lounge. If you are local, our [Gen Con tips for locals](/articles/gen-con-tips-for-locals/) will help.
+Gen Con is held in Indianapolis. If you are local, our [Gen Con tips for locals](/articles/gen-con-tips-for-locals/) will help.
 
 ## UK Games Expo
 
@@ -48,7 +48,7 @@ Catan's page on Board Game Arena says Catan and Cities & Knights are both playab
 
 ## Local events
 
-Game stores and clubs run their own Cities & Knights nights and small tournaments. They rarely make the news, so ask at your local store, and look at the event calendars of nearby conventions. Our [board game night near me guide](/articles/board-game-night-near-me/) covers how to find a local scene. In Indianapolis, the [lounge list](/lounges/indianapolis/) gets first word on local learn-to-play nights as The Ludarium grows.
+Game stores and clubs run their own Cities & Knights nights and small tournaments. They rarely make the news, so ask at your local store, and look at the event calendars of nearby conventions. Our [board game night near me guide](/articles/board-game-night-near-me/) covers how to find a local scene. If you are near Indianapolis, our [guide to public game nights in Indianapolis](/articles/indianapolis-game-nights/) lists where to play now.
 
 ## How to find this year's events
 

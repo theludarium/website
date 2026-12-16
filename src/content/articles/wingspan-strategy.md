@@ -115,4 +115,4 @@ A bonus card you can reliably score is worth building toward. One that depends o
 
 ## A guide like this, every week
 
-Wingspan is one of the games we expect to teach most often at the Indianapolis lounge, because it is beautiful, calm, and still has room to get better at. The game is the reason. The people are the point. If you would like the next strategy guide, and new ideas for getting people around a table, [subscribe to the Ludarium newsletter](/newsletter). Emails, nothing else.
+The game is the reason. The people are the point. If you would like the next strategy guide, and new ideas for getting people around a table, [subscribe to the Ludarium newsletter](/newsletter). Emails, nothing else.

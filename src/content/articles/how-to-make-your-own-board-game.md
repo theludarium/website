@@ -133,7 +133,7 @@ Some designers do, through royalties, crowdfunding, or their own small publishin
 
 ## Bring it to a table
 
-A board game is not finished until other people have played it. Start your prototype this weekend, then read [how to playtest a board game](/articles/how-to-playtest-a-board-game/) before your first session. The Ludarium is building toward a [membership game lounge in Indianapolis](/lounges/indianapolis/), imagined as a home for every kind of tabletop group, designers included. Ludarium Letters sends new design guides as they publish; the signup is just below.
+A board game is not finished until other people have played it. Start your prototype this weekend, then read [how to playtest a board game](/articles/how-to-playtest-a-board-game/) before your first session. Ludarium Letters sends new design guides as they publish; the signup is just below.
 
 The game is the reason. The people are the point.
 

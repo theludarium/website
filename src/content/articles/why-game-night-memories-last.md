@@ -102,6 +102,6 @@ Weekly, if you can manage it. Frequency produces more stories and keeps them ali
 
 ## Start collecting
 
-The memory dividend only pays people who show up. The Ludarium is building a lounge in Indianapolis for exactly that: a standing table, people who will be there next week, and the kind of togethering that turns ordinary nights into stories.
+The memory dividend only pays people who show up.
 
-The newsletter is the easiest way to start: new pieces on games, memory, and the people who make both, and first word when the Indianapolis lounge opens. Subscribe at theludarium.com. Never stop playing.
+The newsletter is the easiest way to start: new pieces on games, memory, and the people who make both. Subscribe at theludarium.com. Never stop playing.

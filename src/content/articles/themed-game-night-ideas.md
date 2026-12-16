@@ -144,6 +144,6 @@ Once a month is a good rhythm. Regular nights in between give people their comfo
 
 ## One idea a month, delivered
 
-We publish a seasonal version of this list as a [year of game nights](/articles/game-night-calendar-year/), and when The Ludarium opens in Indianapolis, these themes are the programming calendar. Subscribe to the newsletter and you get new game night ideas, with the games and the setup, before it goes on the site.
+We publish a seasonal version of this list as a [year of game nights](/articles/game-night-calendar-year/), Subscribe to the newsletter and you get new game night ideas, with the games and the setup, before it goes on the site.
 
 The game is the reason. The people are the point.

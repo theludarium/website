@@ -130,4 +130,4 @@ It varies. Some use scheduled events with sign-ups; many run mostly on open gami
 
 ## One convention a month, in your inbox
 
-The Ludarium newsletter tracks these shows through the year, with a short note when registration opens for each. Subscribe and you will never find out about Geekway the week after it sold out. We are building a game lounge in Indianapolis, and we would like it to feel like the best parts of these weekends, open every day.
+The Ludarium newsletter tracks these shows through the year, with a short note when registration opens for each. Subscribe and you will never find out about Geekway the week after it sold out.

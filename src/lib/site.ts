@@ -7,7 +7,7 @@ export const SITE = {
   tagline: 'The game is the reason. The people are the point.',
   shortMtp: 'Never stop playing.',
   description:
-    'The Ludarium is a home for tabletop players: guides, game night ideas, free tools, and a membership game lounge coming to Indianapolis.',
+    'The Ludarium is a home for tabletop players: guides, game night ideas, free tools, and a community that meets to play.',
   locale: 'en_US',
 };
 
@@ -137,9 +137,7 @@ export const MAIN_NAV: NavItem[] = [
       { group: 'Play online', href: '/rpg-demo-library/', label: 'RPG Demo Library', description: 'Try a role-playing game before you buy it.' },
       { group: 'Play online', href: '/game-night-madness/', label: 'Game Night Madness', description: 'Let a bracket pick tonight’s game.' },
       { group: 'Play online', href: '/head-judge-arbiter/', label: 'Head Judge Arbiter', description: 'Settle a Magic rules question mid-game.' },
-      { group: 'Play in person', href: '/lounges/', label: 'The Lounges', description: 'A membership home for players, city by city.' },
       { pin: true, group: 'Play in person', href: '/cube-commonwealth/', label: 'Cube Commonwealth', description: 'Our Magic Cube community: weekly drafts and the CQC.' },
-      { group: 'Play in person', href: '/lounges/indianapolis/', label: 'Indianapolis', description: 'Lounge No. 001. Join the waitlist.' },
     ],
   },
   { href: '/academy/', label: 'Academy' },
@@ -182,8 +180,6 @@ export const FOOTER_NAV: { title: string; links: NavLink[] }[] = [
     title: 'The Ludarium',
     links: [
       { href: '/about/', label: 'About' },
-      { href: '/lounges/', label: 'The lounges' },
-      { href: '/lounges/indianapolis/', label: 'Indianapolis' },
       { href: '/services/', label: 'Services' },
       { href: '/corporate-events/', label: 'For teams' },
       { href: '/press/', label: 'Press' },

@@ -123,4 +123,4 @@ Open-gaming areas and hotel lobbies are usually calmer than the Exhibit Hall. Pl
 
 ## Parents, we send new ideas
 
-The Ludarium newsletter sends more on playing together across ages. Subscribe, and when our Indianapolis lounge opens, bring the kids on a Saturday morning.
+The Ludarium newsletter sends more on playing together across ages. Subscribe.

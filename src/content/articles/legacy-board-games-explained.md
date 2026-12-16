@@ -106,4 +106,4 @@ Some are. My City and Machi Koro Legacy are short, light, and designed with fami
 
 ## Start a campaign, keep the people
 
-The game is the reason. The people are the point. A legacy campaign is one of the best excuses adults have for seeing the same friends twelve times in a year. Subscribe to the Ludarium newsletter for ideas on what to play and how to keep a group together, and watch for campaign tables at our Indianapolis lounge when it opens.
+The game is the reason. The people are the point. A legacy campaign is one of the best excuses adults have for seeing the same friends twelve times in a year. Subscribe to the Ludarium newsletter for ideas on what to play and how to keep a group together.

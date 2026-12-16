@@ -4,7 +4,7 @@ description: "The game lounge membership model, worked out in public. How many m
 pubDate: 2026-10-22
 category: Game Culture
 tags: ["game lounge membership model", "board game cafe revenue", "game lounge business plan", "membership venue economics", "board game lounge profit", "recurring revenue hospitality", "Building The Ludarium"]
-draft: false
+draft: true
 ---
 The game lounge membership model is simple to describe and hard to get right: enough people pay a monthly fee that the room covers its own costs before anyone buys a coffee. This article works through the math as we are using it to plan The Ludarium in Indianapolis. The numbers below are illustrative, not quotes, because we have not signed a lease or set a price. But the shape of the arithmetic is the shape of the business, and we would rather show it than hide it.
 

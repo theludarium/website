@@ -78,7 +78,7 @@ If your margin is shrinking and your final-turn waste is near zero, the plan is 
 
 ## The people across the table
 
-A long tournament game can feel like work. Keep one thing in view. Every game in this plan is with other people who love this zoo as much as you do. Learn their names, talk through the close finishes, and keep in touch. If you are near Indianapolis, join the [Indianapolis list](/lounges/indianapolis/) for first word on local learn-to-play nights as The Ludarium grows.
+A long tournament game can feel like work. Keep one thing in view. Every game in this plan is with other people who love this zoo as much as you do. Learn their names, talk through the close finishes, and keep in touch. If you are near Indianapolis, our [guide to public game nights in Indianapolis](/articles/indianapolis-game-nights/) lists where to play now.
 
 <!-- AT OUR TABLE: one line on the part of this plan Levi would keep if he only had one hour a week. -->
 

@@ -80,7 +80,7 @@ For new zoo maps, [Zoo Map Pack 1](https://www.amazon.com/dp/B0BH8YGPMN?tag=cube
 
 ## Finding local players
 
-Capstone's [store finder](https://capstone-games.com/pages/find-stores-around-the-world) helps you find shops that carry its games, and a store that stocks Ark Nova often knows who plays it. If no group exists, our guide on [how to start a play group](/articles/how-to-start-a-play-group/) walks through building one. If you are near Indianapolis, join the [Indianapolis list](/lounges/indianapolis/) for first word on local learn-to-play nights as The Ludarium grows.
+Capstone's [store finder](https://capstone-games.com/pages/find-stores-around-the-world) helps you find shops that carry its games, and a store that stocks Ark Nova often knows who plays it. If no group exists, our guide on [how to start a play group](/articles/how-to-start-a-play-group/) walks through building one. If you are near Indianapolis, our [guide to public game nights in Indianapolis](/articles/indianapolis-game-nights/) lists where to play now.
 
 ## Practice like a competitor
 

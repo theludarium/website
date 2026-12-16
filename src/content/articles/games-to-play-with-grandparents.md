@@ -106,6 +106,6 @@ Regular game play is linked in several studies with better mood and thinking ski
 
 ## Bring the grandparents
 
-The Ludarium is building a game lounge in Indianapolis, and the table we care most about is the one with three generations around it. Nothing we do matters more than a grandparent who swore they didn't play games asking, on the way out, when the next one is. The game is the reason. The people are the point.
+The table we care most about is the one with three generations around it. Nothing we do matters more than a grandparent who swore they didn't play games asking, on the way out, when the next one is. The game is the reason. The people are the point.
 
 Subscribe to the newsletter at theludarium.com for new pieces like this, on playing with the people you want to keep close. Never stop playing.

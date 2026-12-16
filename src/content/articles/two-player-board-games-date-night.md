@@ -137,4 +137,4 @@ Some can. Azul, [Splendor](https://www.amazon.com/dp/B00IZEUFIA?tag=cubecommonw0
 
 ## One game for two, every week
 
-The Ludarium newsletter sends new short ideas on what to play and who to play it with, including picks for two. When the Indianapolis lounge opens, subscribers will hear first about the quiet corner tables. The game is the reason. The people are the point. Subscribe, and plan the next date night around a box instead of a screen.
+The Ludarium newsletter sends new short ideas on what to play and who to play it with, including picks for two. The game is the reason. The people are the point. Subscribe, and plan the next date night around a box instead of a screen.

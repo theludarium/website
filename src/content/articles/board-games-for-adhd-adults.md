@@ -104,7 +104,7 @@ Choose shorter games, keep the group small, teach by playing rather than lecturi
 
 ## Find your table
 
-The Ludarium is building a place in Indianapolis where a well-run game table is always available, with games chosen to keep everyone in it. New articles on play and health go to subscribers first. Subscribe to the Ludarium newsletter for new pieces on playing for a lifetime.
+New articles on play and health go to subscribers first. Subscribe to the Ludarium newsletter for new pieces on playing for a lifetime.
 
 ## Sources
 

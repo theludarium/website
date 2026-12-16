@@ -73,7 +73,7 @@ Then plan the next one. A second event with the same group shows who improved, a
 
 ## Beyond your table
 
-If you are near Indianapolis, the [Indianapolis list](/lounges/indianapolis/) gets first word on local learn-to-play nights as The Ludarium grows. For official base game events, see [how Catan tournaments work](/academy/catan/how-catan-tournaments-work/).
+If you are near Indianapolis, our [guide to public game nights in Indianapolis](/articles/indianapolis-game-nights/) lists where to play now. For official base game events, see [how Catan tournaments work](/academy/catan/how-catan-tournaments-work/).
 
 That is the end of Beyond the Shore. You can read open sea, time your ships, play every scenario in the box, read a map no one has seen, and now run a fair event for the people you play with. The game is the reason. The people are the point.
 

@@ -75,4 +75,4 @@ At a Commander table, two extra habits make you welcome: do not pick on the newe
 
 <!-- AT OUR TABLE: one line on what Levi says when he sits down at a new Commander table. -->
 
-If you live near Indianapolis, our guide to [where to play Magic in Indianapolis](/articles/where-to-play-magic-indianapolis/) lists stores by area, and the [Indianapolis list](/lounges/indianapolis/) gets first word on local learn-to-play nights as The Ludarium grows.
+If you live near Indianapolis, our guide to [where to play Magic in Indianapolis](/articles/where-to-play-magic-indianapolis/) lists stores by area.

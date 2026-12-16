@@ -99,4 +99,4 @@ Yes, in a late-reveal form. Players explore cooperatively until a "haunt" trigge
 
 ## Trust, tested weekly
 
-The game is the reason. The people are the point. Semi-co-ops put friendship under a little pressure and hand it back stronger, if you run them right. Subscribe to the Ludarium newsletter for new game-night ideas, including which traitor game to try and how to frame it. When our Indianapolis lounge opens, Dead of Winter will be waiting.
+The game is the reason. The people are the point. Semi-co-ops put friendship under a little pressure and hand it back stronger, if you run them right. Subscribe to the Ludarium newsletter for new game-night ideas, including which traitor game to try and how to frame it.

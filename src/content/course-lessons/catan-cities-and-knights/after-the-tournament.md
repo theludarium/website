@@ -64,7 +64,7 @@ You started at Level 0, learning to set up a board with a barbarian track. You l
 
 That is the whole path. Congratulations, Champion.
 
-The game is the reason. The people are the point. The best thing a tournament gives you is not the result. It is a room full of people who love this game as much as you do, and a reason to see them again next year. If you are in Indianapolis, join the [lounge list](/lounges/indianapolis/) for first word on local learn-to-play nights as The Ludarium grows.
+The game is the reason. The people are the point. The best thing a tournament gives you is not the result. It is a room full of people who love this game as much as you do, and a reason to see them again next year. If you are near Indianapolis, our [guide to public game nights in Indianapolis](/articles/indianapolis-game-nights/) lists where to play now.
 
 ## Sources
 

@@ -66,4 +66,4 @@ Shake hands, record the result the way the store asks, and if the game was close
 
 <!-- AT OUR TABLE: one line on a welcoming Indianapolis store for Yu-Gi-Oh! locals, if Levi has been. -->
 
-Looking for a store nearby? Our guides to [Indianapolis board game stores](/articles/indianapolis-board-game-stores/) and [Indianapolis game nights](/articles/indianapolis-game-nights/) are good places to start. And if you are near Indianapolis, join the [Indianapolis list](/lounges/indianapolis/) for first word on local learn-to-play nights as The Ludarium grows.
+Looking for a store nearby? Our guides to [Indianapolis board game stores](/articles/indianapolis-board-game-stores/) and [Indianapolis game nights](/articles/indianapolis-game-nights/) are good places to start.

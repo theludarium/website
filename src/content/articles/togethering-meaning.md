@@ -39,11 +39,11 @@ We tried them. Every one carried the wrong weight.
 
 We needed a word with no baggage, that pointed at the in-person act, that worked for a family, a group of coworkers, two old friends, or four strangers at a public game night. So we made one, or rather, we picked up one that had been lying around unused and gave it a job.
 
-## Why does a game lounge business need a mission word at all?
+## Why does a game business need a mission word at all?
 
 Because without one, the business drifts toward the thing that is easy to measure.
 
-A game lounge can measure table turns, covers, drinks sold, and library size. None of those is the point. We have watched venues optimize for them and become loud, fast, and forgettable. We wrote about that drift in [how a game lounge membership works](/articles/game-lounge-membership/): a cover charge pushes a room toward volume, and volume pushes out the Tuesday table.
+A game business can measure table turns, covers, drinks sold, and library size. None of those is the point. We have watched venues optimize for them and become loud, fast, and forgettable. A cover charge pushes a room toward volume, and volume pushes out the Tuesday table.
 
 Togethering is the thing we cannot put on a dashboard and the thing we exist to produce. Keeping the word in front of us is how we remember that when the spreadsheet says otherwise. If a decision produces more revenue and less togethering, it is the wrong decision, and we want the word on the wall to make that argument when we are tired.
 

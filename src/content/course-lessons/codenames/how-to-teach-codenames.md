@@ -81,6 +81,6 @@ Before the rematch, ask the operatives one question: "What did you think that cl
 
 The rest of this course climbs level by level: the mistakes new tables make, how spymasters build clues, how operatives guess, the kinds of links that land, the race math, the endgame, and the expert clues. Playing with two? The [lesson on versions and editions](/academy/codenames/codenames-variants-and-editions/) introduces [Codenames: Duet](https://www.amazon.com/dp/B0FJMNPGXM?tag=cubecommonw0a-20), and [Duet strategy](/academy/codenames/codenames-duet-strategy/) comes at the top level. Friends far away? The [final lesson](/academy/codenames/codenames-game-nights/) covers free online play. For a harder word game, see [Codenames vs Decrypto](/articles/codenames-vs-decrypto/).
 
-For local play, ask your game store about open game nights. Near Indianapolis? Join the [Indianapolis list](/lounges/indianapolis/) for first word on local learn-to-play nights as The Ludarium grows.
+For local play, ask your game store about open game nights. If you are near Indianapolis, our [guide to public game nights in Indianapolis](/articles/indianapolis-game-nights/) lists where to play now.
 
 The game is the reason. The people across the table are the point.

@@ -93,4 +93,4 @@ Yes, especially Commander. Tell the staff you are new; most stores will seat you
 
 Indianapolis has a Magic table for almost every night of the week, and a Cube community for the nights the stores do not cover. The game is the reason. The people are the point.
 
-For first word on Cube Commonwealth nights and The Ludarium's lounge in Indianapolis, subscribe to the newsletter. Short emails.
+For first word on Cube Commonwealth nights in Indianapolis, subscribe to the newsletter. Short emails.

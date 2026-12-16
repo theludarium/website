@@ -59,7 +59,7 @@ If your aim is competitive play, a store's booster drafts are the place to start
 
 ## In Indianapolis
 
-Our guide to [where to play Magic in Indianapolis](/articles/where-to-play-magic-indianapolis/) lists stores by area and how to find a local Cube. Cube Commonwealth, The Ludarium's Magic Cube community, drafted weekly for about three years and is relaunching as part of The Ludarium. For first word on local learn-to-play nights as The Ludarium grows, join the [Indianapolis list](/lounges/indianapolis/).
+Our guide to [where to play Magic in Indianapolis](/articles/where-to-play-magic-indianapolis/) lists stores by area and how to find a local Cube. Cube Commonwealth, The Ludarium's Magic Cube community, drafted weekly for about three years and is relaunching as part of The Ludarium.
 
 ## Pass it on
 

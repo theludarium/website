@@ -105,4 +105,4 @@ Yes. Any cooperative game can be played solo by controlling multiple characters 
 
 A solo game is a fine way to spend an evening and a better way to prepare for one with other people. The game is the reason. The people are the point.
 
-The Ludarium newsletter sends new game-night ideas, along with solo picks for the weeks in between. Subscribe, and when our Indianapolis lounge opens, bring your solo game and sit near the window.
+The Ludarium newsletter sends new game-night ideas, along with solo picks for the weeks in between. Subscribe.

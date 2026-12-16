@@ -78,6 +78,6 @@ The Night Cage has no tournament scene and no organized play program. Mastery me
 - **Local game stores.** Many run open game nights where you can bring your own game.
 - **Game cafes.** Our guide to [what a board game cafe is](/articles/what-is-a-board-game-cafe/) explains how they work, and [finding a board game night near you](/articles/board-game-night-near-me/) covers where else to look.
 - **Teach it yourself.** The [teach sheet](/academy/the-night-cage/teach-sheet/) fits on one page and covers setup, the turn, and how to win.
-- **Indianapolis.** Our [guide to public game nights in Indianapolis](/articles/indianapolis-game-nights/) lists where to play now. And join the [Indianapolis list](/lounges/indianapolis/) for first word on local learn-to-play nights as The Ludarium grows.
+- **Indianapolis.** Our [guide to public game nights in Indianapolis](/articles/indianapolis-game-nights/) lists where to play now.
 
 For more games in the same spirit, see our list of the [best cooperative board games](/articles/best-cooperative-board-games/).

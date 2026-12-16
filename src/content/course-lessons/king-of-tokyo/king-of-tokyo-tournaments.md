@@ -49,7 +49,7 @@ King of Tokyo is one of the easiest games to bring to an open game night, becaus
 - **BoardGameGeek.** Its forums and local guild pages list groups near you.
 - **Start your own.** Our guide on [how to start a play group](/articles/how-to-start-a-play-group/) walks through it. For a family or kids program, our [kids game afternoon](/articles/kids-game-afternoon-program/) plan puts King of Tokyo in the 10 to 12 age group.
 
-If you are near Indianapolis, join the [Indianapolis list](/lounges/indianapolis/) for first word on local learn-to-play nights as The Ludarium grows.
+If you are near Indianapolis, our [guide to public game nights in Indianapolis](/articles/indianapolis-game-nights/) lists where to play now.
 
 ## How to keep getting better
 

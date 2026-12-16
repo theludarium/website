@@ -4,7 +4,7 @@ description: "Why The Ludarium's long plan is one membership that works in every
 pubDate: 2026-10-22
 category: Game Culture
 tags: ["game lounge franchise", "game lounge expansion", "multi-city membership", "board game cafe chain", "game lounge network", "The Ludarium long plan", "Building The Ludarium"]
-draft: false
+draft: true
 ---
 People ask whether The Ludarium is a game lounge franchise in the making. We are not planning a franchise, but we are planning more than one room. The long plan is a single membership that works in every city we are in, so a member who moves from Indianapolis to Columbus or travels to Chicago for work walks into a Ludarium there and is already home. This article lays out that plan, the order we intend to do it in, and the many ways it could fail. We are a long way from any of it. We think it is worth saying out loud anyway.
 

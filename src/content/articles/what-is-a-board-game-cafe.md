@@ -60,7 +60,7 @@ Prices vary by city and by format, so treat the numbers below as rough ranges at
 | No cover, food and drink minimum | Varies with what you order | Casual weeknights |
 | Membership | A monthly fee for unlimited visits | Regulars who come weekly |
 
-The membership row is where the format is heading, and it is worth a closer look. A [game lounge membership](/articles/game-lounge-membership/) flips the economics: instead of paying for a night, you pay for belonging, and the place becomes yours the way a gym or a coworking space is yours.
+The membership row is where the format is heading, and it is worth a closer look. A game lounge membership flips the economics: instead of paying for a night, you pay for belonging, and the place becomes yours the way a gym or a coworking space is yours.
 
 ## Why are board game cafes everywhere now?
 
@@ -83,8 +83,6 @@ The terms overlap, but they point at different emphases.
 - A **board game cafe** leans on coffee and daytime hours. Families, students, and first dates are the core crowd.
 - A **board game bar** leans on alcohol and evenings. Expect louder rooms, party games, and a later crowd.
 - A **game lounge** usually means a membership model and a quieter, more intentional space, closer to a club or a coworking space than a bar.
-
-The Ludarium is building toward the third model in Indianapolis: a place you belong to, not just a place you visit. Think of it as coworking, except the work is playing together.
 
 ## Is a board game cafe good for a first date or a work outing?
 
@@ -114,4 +112,4 @@ Daytime hours usually are, and many cafes keep a shelf of games for younger play
 
 The board game cafe is a simple idea: a good table, a good library, and someone to teach you. It works because adults need a reason to gather, and the game is a very good reason. The game is the reason. The people are the point.
 
-If you want new game-night ideas, plus updates as The Ludarium's Indianapolis lounge takes shape, subscribe to the newsletter. It is short, and it is free.
+If you want new game-night ideas, subscribe to the newsletter. It is short, and it is free.

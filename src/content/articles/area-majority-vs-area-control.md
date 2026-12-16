@@ -127,4 +127,4 @@ Another name for area majority. It stresses that players are adding influence to
 
 Area majority is a quiet lesson in not needing to own everything. You can share a region, score second, and still win the game, which is a better description of how people actually get along than most war games manage. The game is the reason. The people are the point.
 
-We publish new explainers like this, and subscribers get them first. Subscribe to The Ludarium newsletter for the next one, and if you are in Indianapolis, our membership lounge will have a copy of El Grande on the shelf and a table big enough for Spain.
+We publish new explainers like this, and subscribers get them first. Subscribe to The Ludarium newsletter for the next one.

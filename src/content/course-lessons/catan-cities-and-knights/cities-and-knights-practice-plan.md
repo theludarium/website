@@ -63,7 +63,7 @@ Play one relaxed game, or none. Then go through your notes with the [reviewing y
 
 ## Who to practice with
 
-A steady group beats random games. The base course's lesson on [the long game](/academy/catan/the-long-game/) covers building a training group. If you are in or near Indianapolis, the [Indianapolis lounge list](/lounges/indianapolis/) gets first word on local learn-to-play nights as The Ludarium grows.
+A steady group beats random games. The base course's lesson on [the long game](/academy/catan/the-long-game/) covers building a training group. If you are near Indianapolis, our [guide to public game nights in Indianapolis](/articles/indianapolis-game-nights/) lists where to play now.
 
 ## Sources
 

@@ -78,4 +78,4 @@ Cube Commonwealth, The Ludarium's Magic Cube community in Indianapolis, drafted 
 
 <!-- AT OUR TABLE: one line from Levi on what Cube Commonwealth taught him about why people keep coming back to a Cube. -->
 
-If you are near Indianapolis, join the [Indianapolis list](/lounges/indianapolis/) for first word on local learn-to-play nights as The Ludarium grows.
+If you are near Indianapolis, our [guide to public game nights in Indianapolis](/articles/indianapolis-game-nights/) lists where to play now.

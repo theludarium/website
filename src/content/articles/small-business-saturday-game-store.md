@@ -66,9 +66,9 @@ If you are tracking prices across both, compare against the usual street price, 
 
 ## Why does The Ludarium care about game stores?
 
-The Ludarium does not sell games, and it never plans to. We plan to open a game lounge in Indianapolis: a membership space where people come to play together. A great local game store sells the box. A lounge gives people a reason to keep opening it.
+The Ludarium does not sell games, and it never plans to. A great local game store sells the box. We want to give people a reason to keep opening it.
 
-We see stores as partners, not competitors. When someone falls for a game at a lounge table, the right next step is the store down the road. We explain that choice in [why we won't sell games](/articles/why-game-lounges-dont-sell-games/), and we wrote about what lounges can learn from both models in [what coworking got right that game stores got wrong](/articles/coworking-vs-game-stores/).
+We see stores as partners, not competitors. When someone falls for a game at a friend's table, the right next step is the store down the road.
 
 If you are in Indianapolis, start with our guide to [Indianapolis board game stores](/articles/indianapolis-board-game-stores/).
 
@@ -122,4 +122,4 @@ Most can, through their distributors. Ask early in the holiday season, since pop
 
 ## Stay close to the table
 
-The Ludarium newsletter sends short pieces on games, game stores, and the people who play together. Subscribe to hear when the Indianapolis lounge gets closer, and to get the next guide before the next holiday.
+The Ludarium newsletter sends short pieces on games, game stores, and the people who play together. Subscribe to get the next guide before the next holiday.

@@ -58,7 +58,7 @@ You do not need a tournament to find a good table.
 - **Board game cafes.** Most keep Codenames on the shelf. Our guide on [finding a board game night near you](/articles/board-game-night-near-me/) covers how to look.
 - **Your library or community center.** Many host game meetups, and Codenames is a common pick because it teaches in minutes.
 
-If you are near Indianapolis, join the [Indianapolis list](/lounges/indianapolis/) for first word on local learn-to-play nights as The Ludarium grows.
+If you are near Indianapolis, our [guide to public game nights in Indianapolis](/articles/indianapolis-game-nights/) lists where to play now.
 
 ## Keep teaching
 

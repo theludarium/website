@@ -165,4 +165,4 @@ Wavelength or Just One. Both handle large groups, survive interruptions, and wor
 
 ## More game night ideas
 
-The Ludarium newsletter sends one short piece on what to play and how to play it well, with no filler. If you are in Indianapolis, it is also where you will hear about the lounge first. The game is the reason. The people are the point. Subscribe and bring the skeptic.
+The Ludarium newsletter sends one short piece on what to play and how to play it well, with no filler. The game is the reason. The people are the point. Subscribe and bring the skeptic.
