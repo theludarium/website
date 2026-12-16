@@ -4,10 +4,11 @@
 // Spec: docs/drafts/PAGES.md section 15; phases in section 3.1; sheets in sections 3 and 4.
 import type { PublicCube } from '../../cube-library.ts';
 import type { ErrorAnswer, Snapshot, WriteAnswer } from '../shared.ts';
-import type { CubeId, PlayerId } from '../types.ts';
+import type { CubeId, MoveCheck, PlayerId } from '../types.ts';
 import type { HostAct } from './acts.ts';
 import type { Changed } from './diff.ts';
 import type { Preview } from './host-engine.ts';
+import type { PlanExtras, PlanReview, SeatTools, TableTools } from './host-plan.ts';
 import type { HostLinkEntry, MineEntry } from './store.ts';
 
 /**
@@ -67,10 +68,14 @@ export type PlayerSheet =
   | { kind: 'drop'; askWon: boolean }
   | { kind: 'release' }
   | { kind: 'phone-help' }
-  | { kind: 'held'; id: string };
+  | { kind: 'held'; id: string }
+  /** M2. "Change my name" (section 3.14): one field, `newName`, in the nested part `me.rename`. */
+  | { kind: 'rename' }
+  /** M2. "Leave the draft", before a seat (section 3.15). */
+  | { kind: 'leave' };
 
-/** The player fields a refusal line can sit under: the door code box, the paste box and the name box. */
-export type PlayerField = 'code' | 'pasted' | 'handle';
+/** The player fields a refusal line can sit under: the door code box, the paste box, the name box and the new name box. */
+export type PlayerField = 'code' | 'pasted' | 'handle' | 'newName';
 
 /** What the player controller keeps between paints. Fields (`code`, `handle`, `pasted`) are copied in on `input`. */
 export type PlayerUi = {
@@ -95,6 +100,8 @@ export type PlayerUi = {
   note: string | null;
   clockChangedAt: number | null;
   wake: boolean;
+  /** M2. The new name typed in the rename sheet, copied in on `input` (`data-field="newName"`). Left out reads as ''. */
+  newName?: string;
 };
 
 /** Everything `renderPlayer` reads. `nowMs` is device time plus the offset; views never read the device clock. */
@@ -134,7 +141,28 @@ export type HostSheet =
   | { kind: 'link' }
   | { kind: 'scan' }
   | { kind: 'late'; playerId: PlayerId }
-  | { kind: 'held'; id: string };
+  | { kind: 'held'; id: string }
+  // M2, the seat plan (section 4.5). `table` is a pod's number in the plan.
+  | { kind: 'lineup'; flightId: string }
+  | { kind: 'place'; flightId: string; playerId: PlayerId }
+  | { kind: 'seat'; flightId: string; playerId: PlayerId }
+  | { kind: 'seat-move'; flightId: string; playerId: PlayerId; table: number }
+  | { kind: 'table'; flightId: string; table: number }
+  // M2, pod and player fixes (sections 4.4 and 4.6).
+  | { kind: 'pod-cube'; podId: string }
+  | { kind: 'move'; podId: string; playerId: PlayerId }
+  | { kind: 'repair'; podId: string; round: number }
+  | { kind: 'reseat'; podId: string }
+  | { kind: 'rename'; playerId: PlayerId }
+  // M2, links and settings (sections 4.7 and 4.10).
+  | { kind: 'cohost' }
+  | { kind: 'new-link'; label: string }
+  | { kind: 'revoke'; hostId: string }
+  | { kind: 'settings' }
+  | { kind: 'save-link' };
+
+/** The text fields of the host's M2 sheets and lost screens, by their `data-field` name. The host key is never one of them. */
+export type HostFormField = 'renameHandle' | 'cohostLabel' | 'setTitle' | 'setMinutes' | 'rescueCode' | 'rescueLabel' | 'takeCode';
 
 /** What the host controller keeps between paints. Fields (`addName`, `cubeName`, `pasted`) are copied in on `input`. */
 export type HostUi = {
@@ -157,6 +185,25 @@ export type HostUi = {
   pasteError?: string | null;
   /** "Show unranked": the Players tab lists only the players with no ranking. Left out reads as false. */
   unranked?: boolean;
+  // ---------- M2. Every field below is optional, and left out reads as empty. ----------
+  /**
+   * What is typed in the text fields of a sheet or a lost screen, by `data-field` name (`HostFormField`), copied in
+   * on `input`. Drawn only in the nested parts that read UI state (`sheet.form`, `lost.rescue`, `lost.take`), so a
+   * poll never replaces a field in use. The host key is never here: it is read from its own input at send.
+   */
+  form?: Record<string, string>;
+  /** The refusal line under one of those fields, or null. Cleared when any form field changes. */
+  formError?: { field: string; words: string } | null;
+  /** The lineup sheet's draft: the Cubes that run, in pod order. */
+  lineup?: CubeId[] | null;
+  /** `planKeptKey` of the stale plan the host chose to keep, so its banner stays down until something changes again. */
+  planKept?: string | null;
+  /** The re-pair sheet's draft: matches to open again, late players to pull in, and the pairs made by hand. A null second player is the bye. */
+  repair?: { reopen: PlayerId[]; pullIn: PlayerId[]; hand: boolean; pairs: [PlayerId, PlayerId | null][]; pick: PlayerId | null } | null;
+  /** The seat order sheet's draft: every player of the pod, seat 1 first. */
+  reseat?: PlayerId[] | null;
+  /** True while the take-over form is open on a lost screen. */
+  rescue?: boolean;
 };
 
 /** Everything `renderHost` reads. */
@@ -173,8 +220,8 @@ export type HostModel = {
   library: ReadonlyMap<string, PublicCube> | null;
   /**
    * This device's own host link, for the "Show my host link" sheet (section 4.7). Added by lane F. The controller
-   * sets it only while that sheet is open and leaves it out or null at every other time, so the token is in no
-   * other paint.
+   * sets it only while that sheet (or, in M2, the `save-link` sheet after a rescue) is open and leaves it out or
+   * null at every other time, so the token is in no other paint.
    */
   hostLink?: string | null;
   /**
@@ -182,6 +229,19 @@ export type HostModel = {
    * Slugs and public titles only: no token is ever in this list. Left out reads as none.
    */
   hostLinks?: HostLinkEntry[];
+  // ---------- M2. Each is worked out by the controller with host-plan.ts, and left out or null at every other time. ----------
+  /** The vote chart and the other lineups, while the Seats tab shows an open or staged flight. */
+  extras?: PlanExtras | null;
+  /** The staged plan as fire would read it, while a flight is staged. */
+  review?: PlanReview | null;
+  /** Where one player could move or swap, only while the `seat` sheet is open. */
+  seatTools?: SeatTools | null;
+  /** Who could join one pod of the plan, only while the `table` sheet is open. */
+  tableTools?: TableTools | null;
+  /** What one move would do, only while the `seat-move` sheet is open. */
+  moveCheck?: MoveCheck | null;
+  /** The co-host link just made, set only while the `new-link` sheet is open, so its token is in no other paint. */
+  newLink?: string | null;
 };
 
 /** One Cube picked on the create page: from the Library, or by a typed name. */

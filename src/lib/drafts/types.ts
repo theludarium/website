@@ -853,6 +853,8 @@ export type PotentialAddsFn = (input: StageInput, seating: Seating, table: numbe
 export type DiffSeatingsFn = (before: Seating, after: Seating) => SeatChange[];
 /** [fix.ts] Apply one host edit. */
 export type EditSeatingFn = (seating: Seating, edit: SeatingEdit, cubesOnOffer: readonly CubeId[]) => Seating | EditError;
+/** [fix.ts] The seating less every player it names who is not in the input. Never throws. */
+export type SeatingInFlightFn = (input: StageInput, seating: Seating) => Seating;
 
 /** [words.ts] "first", "second", "third", then "4th", "5th" and on. */
 export type OrdinalFn = (n: number) => string;

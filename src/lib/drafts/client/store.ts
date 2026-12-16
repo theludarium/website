@@ -63,6 +63,13 @@ export type Store = {
   /** True when "Use my last setup" has something to fill: a saved title or at least one saved Cube pick. */
   hasSetup(): boolean;
   ping(slug: string): void;
+  /**
+   * M2. The flagged reports a host marked "Looks right" on this device, for one draft: flag keys (log ids) only,
+   * oldest first. Never a token, a name or a result.
+   */
+  flagsHidden(slug: string): string[];
+  /** Adds one flag key to that list. A key that is not a short id is not kept. */
+  hideFlag(slug: string, key: string): void;
 };
 
 /** Every key this module writes. Per-draft keys end in the slug. */
@@ -78,6 +85,7 @@ export const KEYS = {
   outbox: (slug: string, page: 'player' | 'host'): string => `ludarium.drafts.outbox.${slug}.${page}`,
   pending: (slug: string): string => `ludarium.drafts.pending.${slug}`,
   ping: (slug: string): string => `ludarium.drafts.ping.${slug}`,
+  flags: (slug: string): string => `ludarium.drafts.flags.${slug}`,
 } as const;
 
 /** The limits of what is kept. */
@@ -92,6 +100,8 @@ export const KEEP = {
   seatSeen: 40,
   /** Library picks kept for "Picked here before". */
   recent: 12,
+  /** Flag keys kept for one draft; the oldest fall off. */
+  flags: 60,
 } as const;
 
 /** What prefs read as before anyone changes them. */
@@ -116,6 +126,16 @@ const DAY_MS = 86_400_000;
 const STATUSES: readonly string[] = ['live', 'closed', 'frozen'];
 
 const isRecord = (value: unknown): value is Record<string, unknown> => typeof value === 'object' && value !== null && !Array.isArray(value);
+
+/** A flag key as host-log.ts makes it: a short run of letters, digits and a few marks. Checked on the way in and out. */
+const FLAG_KEY = /^[A-Za-z0-9._:-]{1,64}$/;
+
+/** A stored list of flag keys, checked: each key once, the newest `KEEP.flags`. */
+function readFlags(value: unknown): string[] {
+  if (!Array.isArray(value)) return [];
+  const keys = value.filter((item): item is string => typeof item === 'string' && FLAG_KEY.test(item));
+  return [...new Set(keys)].slice(-KEEP.flags);
+}
 
 /** One storage tier that never throws. */
 type Tier = { readonly real: boolean; get(key: string): string | null; set(key: string, value: string): void; remove(key: string): void };
@@ -322,6 +342,7 @@ export function openStore(local: StorageLike | null, session: StorageLike | null
   function dropHost(slug: string): void {
     lastingTier.remove(KEYS.host(slug));
     lastingTier.remove(KEYS.outbox(slug, 'host'));
+    lastingTier.remove(KEYS.flags(slug));
     const index = readHostIndex().filter((item) => item !== slug);
     if (index.length === 0) lastingTier.remove(KEYS.hosts);
     else lastingTier.set(KEYS.hosts, JSON.stringify(index));
@@ -518,6 +539,16 @@ export function openStore(local: StorageLike | null, session: StorageLike | null
     ping(slug) {
       // Other tabs of this browser hear the storage event and poll at once. The value only has to change.
       if (isSlug(slug)) lastingTier.set(KEYS.ping(slug), String(now()));
+    },
+
+    flagsHidden(slug) {
+      return isSlug(slug) ? readFlags(readJson(lastingTier, KEYS.flags(slug))) : [];
+    },
+
+    hideFlag(slug, key) {
+      if (!isSlug(slug) || typeof key !== 'string' || !FLAG_KEY.test(key)) return;
+      const keys = readFlags(readJson(lastingTier, KEYS.flags(slug))).filter((item) => item !== key);
+      lastingTier.set(KEYS.flags(slug), JSON.stringify([...keys, key].slice(-KEEP.flags)));
     },
   };
   return store;

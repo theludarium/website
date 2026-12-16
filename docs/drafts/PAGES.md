@@ -49,7 +49,7 @@ Targets the build is checked against:
 
 ### 1.3 Words used on every page
 
-A **pod** is the group at one Cube. A **match** is one pair inside a pod, and match numbers order the pairs. The two words are never swapped, so "Pod 2, match 3" cannot send anyone to the wrong place. A player's ranking of the Cubes is "your ranking" on player screens and "ballot" only in code. Two kinds of server words do not follow this yet. The shared messages for a few codes say "flight", "ballots", "Stage" and "table", so `text.ts` and `host-text.ts` hold our own page sentences for every code a person can see (`fired`, `not-entered`, `not-staged`, `stale-proposal`, `in-use`, `blocked`, `restage`, `finished`) and never show those shared sentences. The engine's seat and vote sentences from `words.ts` are shown as they are and call a pod "table 1"; the number is the pod number, so "Pod 1" and "table 1" are the same place. Rewording the engine sentences to say "pod" is a server change that travels with M2 (section 13.3). All page labels and help text are our own words. Examples in this file use invented players (Juniper, Okafor, Marisol, Rook, Sorrel, Kestrel, Fen) and invented Cubes (Lantern, Thicket, Hollow Crown, Saltmarsh).
+A **pod** is the group at one Cube. A **match** is one pair inside a pod, and match numbers order the pairs. The two words are never swapped, so "Pod 2, match 3" cannot send anyone to the wrong place. A player's ranking of the Cubes is "your ranking" on player screens and "ballot" only in code. Since M2 the server's words follow this too: the engine's seat and vote sentences in `words.ts` and the shared messages say pod, ranking and seat plan, and the pages show the engine sentences as they are. `text.ts` and `host-text.ts` still hold our own page sentences for the codes a host reads differently from a player (`fired`, `not-entered`, `not-staged`, `stale-proposal`, `in-use`, `blocked`, `restage`, `finished`, and the host page's own table `HOST_PAGE_MESSAGES`). All page labels and help text are our own words. Examples in this file use invented players (Juniper, Okafor, Marisol, Rook, Sorrel, Kestrel, Fen) and invented Cubes (Lantern, Thicket, Hollow Crown, Saltmarsh).
 
 ## 2. Pages, addresses and the fragment
 
@@ -632,7 +632,7 @@ One card per pod. On a laptop up to four cards sit side by side; on a phone, chi
 | Bring a player back (one button on a dropped player's row) | M1 | `{ action: 'reinstate', podId, playerId }`. The undo for a drop, by a host or by the player. |
 | Take a player out of the pod (before round 1) | M2 | `{ action: 'remove-from-pod', podId, playerId }` |
 | Move to another pod (before any pod pairs) | M2 | `{ action: 'move-to-pod', podId, toPodId, playerId }` |
-| Change this pod's Cube | M2 | Two choices. **Use a Cube not at a pod**: one `{ action: 'set-pod-cube', podId, cubeId }`. **Swap Cubes with pod N** (the usual mistake is two pods picking up each other's Cube; the server refuses a Cube that sits at another pod): with a spare Cube on offer, three `set-pod-cube` writes in turn through the spare, each with the last answer's version, reported per step. With no spare there is no path today, so M2 adds one small server change (section 13.3). |
+| Change this pod's Cube | M2 | Two choices. **Use a Cube not at a pod**: one `{ action: 'set-pod-cube', podId, cubeId }`. **Swap Cubes with pod N** (the usual mistake is two pods picking up each other's Cube; the server refuses a Cube that sits at another pod with 409 `in-use`): one write, `{ action: 'set-pod-cube', podId, cubeId, swapWith }`, where `cubeId` is the Cube at pod `swapWith` now. The two pods trade Cubes in that one write, so a swap needs no spare Cube and cannot stop half way. When another host gave the Cube away first, the sheet opens again on the latest pods with "Another pod has that Cube now. Swap the two pods instead." |
 | Take back round N | M1 | confirm ("Round 3's pairings and results are thrown away."), then `{ action: 'undo-round', podId, round: N }`. The undo for a mistaken Pair round. Live drafts only. |
 | Re-pair open matches | M2 | `{ action: 'repair', podId, round, reopen?, pullIn?, pairs? }` |
 | Rounds to play (before round 1; one stepper on the pod card) | M1 | `{ action: 'set-rounds', podId, rounds }`. Every pod starts at 3 rounds (1 for two players), and a pod of 4 or 5 often wants 2. |
@@ -642,7 +642,7 @@ One card per pod. On a laptop up to four cards sit side by side; on a phone, chi
 Notes:
 
 - The round block shows "3 of 4 in", each match, who sent each result, disputes, and pairing notes.
-- Timer controls are hidden on a finished pod, because the server still accepts them there. M2 adds the server check.
+- Timer controls are hidden on a finished pod. Since M2 the server refuses them there too (409 `finished`), so a tap from an old view changes nothing.
 - On a finished pod the result pad and the other fixes are replaced by **Reopen pod to change a result**. The engine refusal `finished` reads "This pod is finished. Reopen it first." A late correction is three writes: `reopen-pod`, `set-result`, `finish-pod`.
 - The clock controls follow the timer state: idle shows Start, running shows Pause and the minute buttons, paused shows Resume and the minute buttons.
 - Each Fix says what will happen before the confirm, in words taken from the engine rules.
@@ -862,7 +862,9 @@ The tab tier is this spec's own decision, and it has a cost: a device token (or 
 | player `drop` | 10 minutes while the page stays open | after a reload it always asks first, whatever its age: "You asked to drop out earlier and it was not sent. Drop out now?" |
 | `join`, `reattach` | 2 minutes | "Not sent. Try again." |
 | player `release`, `rename`, `leave` | 2 minutes | "Not sent. Try again." Never resent after a reload. |
-| host `timer`, `start-round`, `fire`, `close`, `delete` | 20 seconds | held: "Not sent: Start round 2, 3 min ago" with **Send now** and **Discard**. A clock started ten minutes late is worse than a question. |
+| host `delete` | 20 seconds | dropped, never held (`dropLate`): "Not sure the draft was deleted. Check the connection, then try again." A delete goes only on a fresh confirm. |
+| host `cohost` | 2 minutes | dropped, never held (`dropLate`): the one-time token is gone with the sheet, so a late send would make a link nobody can open. |
+| host `timer`, `start-round`, `fire`, `close` | 20 seconds | held: "Not sent: Start round 2, 3 min ago" with **Send now** and **Discard**. A clock started ten minutes late is worse than a question. |
 | other host actions | 2 minutes | the same held line. A host `set-result` restored from lasting storage after a reload has no mark (`StoredWrite` keeps none), so a 409 `stale` on it always stops and shows what changed; it is never quietly resent. |
 | create | never | "Not sent. Try again." (the human check needs a new token) |
 
@@ -1299,6 +1301,19 @@ Small server changes that travel with M2: refuse timer actions on a finished pod
 
 New files only, each with one owner (for example `render-host-plan.ts`, `render-host-fixes.ts`, `render-host-links.ts`); the M1 owner of `render-host.ts` adds the lines that join them.
 
+**Built 2026-12-15.** What was decided on the way:
+
+- **The Cube swap is `swapWith`** on `set-pod-cube`: one write, both pod stamps compared. `add-cube` after fire stays refused. The write turns on SQLite's deferred foreign key check for its batch. That is proven on the test stand-in only, so `SETUP.md` has one line to try a swap on a practice draft against the real database before the first real night.
+- **The line wording uses `ordinal`** with no count beside it ("other players were ahead of you in line"), since a count goes out of date after a removal or a late seat.
+- **Timer actions on a finished pod are refused** with 409 `finished`.
+- **"Take players who left out of the plan"** is one shared helper, `seatingInFlight` in `fix.ts`, used by fire and by the page's review (`reviewPlan` in `host-plan.ts`).
+- **The server sentences say pod, ranking and seat plan** (`words.ts`, `STAGE_MESSAGES`, `CHECK_MESSAGES`, `EDIT_MESSAGES`, a few `DRAFT_MESSAGES`), with their tests and the error table in `DATA-AND-API.md`. Question 19 is closed.
+- **A refused write is never sent again by the page.** After 409 `stale` the host sees the latest draft and taps again. The one exception is M1's: a pod fix (section 6.5) is checked against the same pod on the latest draft and sent once more.
+- **A re-pair preview is exact only for one new pair.** The server's seed is not in the snapshot, so for more players the sheet says "The pairs follow the Swiss rules. You see them after the tap." Pairs made by hand are always exact.
+- **The host key is read at the tap** from its own input (`data-host-key`, no `data-field`) and is never copied into state, storage, a log or an address. A refusal is drawn in the form's own part, so the typed key is not wiped. After a take-over the new link's token goes into the store like a pasted link, and "Save your host link" opens.
+- **A co-host link's token** lives in one variable only while its one-time sheet is open. With no sure answer no link is shown.
+- **Not done in M2:** a red token for blocking checks (they use the alert tint), and a check of the swap on the real database (the `SETUP.md` line). Section 13.4 is unchanged.
+
 ### 13.4 M3: the room and the record, and install
 
 The big screen with screen links and its typed-code start view; printed sheets; the owner's drafts page; the manifest endpoint, the icon endpoints and `icon.ts`, then install turned on once the owner has chosen the name and icon, with the hint and help; record polish for closed and frozen drafts; an accessibility pass with screen readers; the service worker decision from device checks; Trusted Types if wanted; the Web Analytics rule check. Then, on the owner's word and not before 2027-01-08: `DRAFTS_APP.listed` turns on, the hub card goes on `/cube-commonwealth/` beside Library and Events, the home view joins the sitemap and loses `noindex`, the `/drafts` redirect goes in, and the real-device list is run once more.
@@ -1398,6 +1413,30 @@ The contract between a render module and its controller:
 - A clock is `<time data-clock data-pod="...">`. Only the ticker writes into it.
 - Score buttons carry a key such as `g:2:1`, `draw`, `id`, `concede:1` or `both-lose`. `SCORE_KEYS` in `acts.ts` maps each key to a `ResultInput`, in one place for both pads.
 - Controllers hold no logic worth testing: a tap becomes a body through a builder in `actions.ts`, goes out through the session, and the answer comes back as state. The ranking delay and the choice of which ranking to draw are in `sync.ts` and `select.ts` for that reason.
+
+### 14.1 The M2 files
+
+M2 kept the rule: new files, one owner each, and the M1 owners add the joining lines. `model.ts` and `acts.ts` grew in step 0.
+
+| Lane | File | New or edit | Holds |
+| --- | --- | --- | --- |
+| Step 0 | `model.ts`, `acts.ts`, `actions.ts`, `store.ts`, `host-text.ts`, the page shells | edit | the M2 sheets, form fields and model fields; 60 new host acts and 5 new player acts; the M2 body builders; `flagsHidden` and `hideFlag`; `HOST_PAGE_MESSAGES`; the five new style sheets |
+| Server | `src/server/drafts/pods.ts`, `engine-io.ts`, `src/lib/drafts/words.ts`, `night.ts`, `fix.ts`, `validate.ts`, `shared.ts`, `types.ts` | edit | `swapWith`, the timer refusal on a finished pod, the shared "players who left" helper, the pod, ranking and seat plan wording |
+| Plan | `src/lib/drafts/client/host-plan.ts` | new | `planExtras`, `reviewPlan`, `seatTools`, `tableTools`, `moveCheckFor`, `planKeptKey`, `locksWith`, `locksWithout`, `addEdits`, `planChanges`, `lineupTry`, and `planModel`, the one call that fills the plan fields of the host model for the controller, the gallery and the tests |
+| Plan | `src/lib/drafts/client/render-host-plan.ts`, `src/styles/drafts/host-plan.css` | new | the review card, the vote chart, the lineup, place, seat, seat-move and table sheets, the fire sheet's extras |
+| Fixes | `src/lib/drafts/client/host-fixes.ts` | new | the re-pair draft and its preview, seat order, Cube choices, move targets, what a pod still allows |
+| Fixes | `src/lib/drafts/client/render-host-fixes.ts`, `src/styles/drafts/host-fixes.css` | new | the seat row tools, the Fix menu's tools, the pod-cube, move, re-pair, seat order and rename sheets, the rename form |
+| Links | `src/lib/drafts/client/host-links.ts` | new | link room, who a revoke reaches, the close choices, the settings check, `canDelete`, `rescueRefusal` |
+| Links | `src/lib/drafts/client/render-host-links.ts`, `src/styles/drafts/host-links.css` | new | the links and settings sections, the co-host, new-link, revoke, settings and save-link sheets, the take-over cards and their three parts |
+| Log and player | `src/lib/drafts/client/host-log.ts`, `render-host-log.ts`, `src/styles/drafts/host-log.css` | new | log lines in words, the flag items, the trouble item, the activity section, the fix window card |
+| Log and player | `src/lib/drafts/client/render-player-me.ts`, `src/styles/drafts/player-me.css` | new | Change my name, Leave the draft, the quiet link to the host page |
+| Shared | `src/lib/drafts/client/render-host-kit.ts` | new | the small markup helpers the M2 render files share |
+| Join | `render-host.ts`, `render-player.ts`, `host-now.ts`, `src/scripts/drafts/host.ts`, `player.ts`, `gallery.ts` | edit | the lines that reach each new view; a handler for every new act; the gallery's new sheets and extras |
+| Join | `tests/drafts/client/night.ts`, `fixtures/night.json` | edit | the M2 night: moments `two-hosts`, `plan-edited` and `flagged` |
+| Join | `tests/drafts/client/room.ts` | new | the room both client-flow tests play in (moved out of `client-flow.test.ts`) |
+| Join | `tests/drafts/client/client-flow-m2.test.ts` | new | one night with every M2 host action through the real sessions and routes, with two hosts acting at once for each 409 flow, a link turned off under a co-host, the take-over, and a delete seen from two hosts |
+
+New nested parts: `sheet.form` (the fields of the rename, co-host and settings sheets), `lost.rescue` (the take-over form's code and label fields and every refusal line), `lost.key` (the host key field, one constant string) and `lost.take` (the door code box on the screen with no draft) on the host page; `me.rename` on the player page. Each depends on UI state only. `render-host.ts` fills one only while its holder is drawn.
 
 ## 15. Interfaces
 
@@ -1555,7 +1594,7 @@ export type NewModel = { step: 'form' | 'sending' | 'save-link'; title: string; 
 export type PlayerBody = PlayerAction extends infer A ? (A extends unknown ? Omit<A, 'actionId'> : never) : never;
 export type HostBody = HostAction extends infer A ? (A extends unknown ? Omit<A, 'actionId' | 'seen'> : never) : never;
 export type Ids = { actionId(): string; token(): string };
-export type Policy = { tier: 'lasting' | 'tab' | 'memory'; tryFor: keyof typeof TIMING.tryForMs | 'never'; replaces: boolean; podFix: boolean; adds: boolean; askAfterReload: boolean };
+export type Policy = { tier: 'lasting' | 'tab' | 'memory'; tryFor: keyof typeof TIMING.tryForMs | 'never'; replaces: boolean; podFix: boolean; adds: boolean; askAfterReload: boolean; dropLate: boolean };   // dropLate: dropped when its tries run out, never held (cohost, delete)
 export const POLICY: { readonly player: Readonly<Record<PlayerAction['action'], Policy>>; readonly host: Readonly<Record<HostAction['action'], Policy>> };
 export function sealPlayer(body: PlayerBody, ids: Ids): PlayerAction;
 export function sealHost(body: HostBody, seen: number, ids: Ids): HostAction;
@@ -1736,7 +1775,7 @@ export type HostAct = (typeof HOST_ACT)[keyof typeof HOST_ACT];
 export type NewAct = (typeof NEW_ACT)[keyof typeof NEW_ACT];
 ```
 
-Every act below is M1. An M2 or M3 control adds its own constant when it is built. "Sheet" means the act only opens that sheet; the sheet's own button carries the act that sends.
+Every act in the tables below is M1. The M2 acts are listed after them. An M3 control adds its own constant when it is built. "Sheet" means the act only opens that sheet; the sheet's own button carries the act that sends.
 
 | `PLAYER_ACT` | `data-` arguments | Does |
 | --- | --- | --- |
@@ -1835,9 +1874,61 @@ Every act below is M1. An M2 or M3 control adds its own constant when it is buil
 | `saved` | none | the "I saved it" tick |
 | `openConsole` | none | goes to the host page with `#d=<slug>` |
 
-`HOST_ACT` holds 77 acts, which `app.test.ts` counts. A stored host link in "Your host links on this device" needs no act: it is a plain link to `#d=<slug>`, which the `hashchange` reader routes.
+`HOST_ACT` holds 137 acts (77 from M1 and 60 from M2) and `PLAYER_ACT` holds 43, which `app.test.ts` counts. A stored host link in "Your host links on this device" needs no act: it is a plain link to `#d=<slug>`, which the `hashchange` reader routes.
 
 Fields (`data-field`): player `code`, `handle`, `pasted`; host `addName`, `cubeName`, `pasted`; create `title`, `search`, `typed`, `minutes`, `handle`, `closesAt`. The host key input carries no `data-field`: it is read from the element at send and never copied into state.
+
+### 15.1 The M2 acts and exports
+
+Host acts added in M2, with their arguments. An act marked "sheet" only opens or changes a sheet.
+
+| `HOST_ACT` | `data-` arguments | Does |
+| --- | --- | --- |
+| `lineupOpen`, `lineupToggle` | `data-id` (flight); `data-cube` | sheet: the Cubes that run, in pod order |
+| `lineupSave`, `lineupAuto` | `data-id` (flight) | `flightOverridesBody` with `lineup`, or `lineup: null` |
+| `useLineup` | `data-id` (flight), `data-value` (index in `extras.alternatives`) | `flightOverridesBody`, then `stageBody`; stops at the first refusal and says which step |
+| `placeOpen` | `data-player` | sheet |
+| `placeAt`, `placeClear`, `featureAt`, `featureClear` | `data-player`, `data-cube` | `flightOverridesBody` with `locks` or `featured` |
+| `stage`, `keepPlan` | `data-id` (flight) | `stageBody`; local (keeps the stale plan's banner down) |
+| `seatOpen`, `seatMove`, `tableOpen` | `data-player`; `data-player`, `data-value` (pod number); `data-value` | sheets |
+| `seatMoveYes`, `seatSwap`, `seatUnseat`, `seatRemove` | `data-player`, `data-value` or `data-id` (the other player) | `editSeatingBody` |
+| `seatAdd` | `data-player`, `data-value` (pod number) | `addEdits`, then one or two `editSeatingBody` writes |
+| `tableCube`, `tableAdd`, `tableSwap` | `data-value`, `data-cube`; `data-cube`; `data-value`, `data-id` (the other pod number) | `editSeatingBody` |
+| `tableRemove`, `tableRemoveYes` | `data-value` | confirm, then `editSeatingBody` |
+| `podCubeOpen`, `podCubeSet`, `podCubeSwap` | `data-pod`; `data-pod`, `data-cube`; `data-pod`, `data-id` (the other pod) | sheet; `setPodCubeBody`, with `swapWith` for the swap |
+| `takeOut`, `takeOutYes` | `data-pod`, `data-player` | confirm, then `removeFromPodBody` |
+| `moveOpen`, `moveTo` | `data-pod`, `data-player`; and `data-id` (the pod to move to) | sheet; `moveToPodBody` |
+| `repairOpen`, `repairToggle`, `repairMode`, `repairPick`, `repairBye`, `repairUnpair` | `data-pod`; `data-player`, `data-value` | sheet and its local draft |
+| `repairYes` | `data-pod`, `data-round` | `repairBody`, after `repairPreview` says the draft is ready |
+| `reseatOpen`, `reseatUp`, `reseatDown`, `reseatSave` | `data-pod`; `data-player` | sheet and its local order; `reseatBody` |
+| `renameOpen`, `renameSave` | `data-player` | sheet; `renamePlayerBody` |
+| `cohostOpen`, `cohostMake` | none | sheet; `cohostBody`, then the one-time `new-link` sheet |
+| `copyNewLink`, `shareNewLink` | none | copy or share the new co-host link |
+| `revoke`, `revokeYes` | `data-id` (link id) | sheet; `revokeBody` |
+| `settingsOpen`, `settingsSave` | none | sheet; `settingsChange`, then `settingsBody` |
+| `closeLater` | `data-value` (a choice from `closeChoices`) | `settingsBody` with `closesAt` |
+| `deleteDraft`, `deleteDraftYes` | none | confirm, then `deleteBody`; a 404 `gone` answer means done |
+| `takeOver` | none (reads `takeCode`) | `findDoor`, then the draft's own screen with the take-over form open |
+| `rescueOpen`, `rescue` | none | opens the form; `rescueBody` with the key read from its input, then `rescueDraft` |
+| `flagOk` | `data-id` (the flag key) | `Store.hideFlag` |
+
+Player acts added in M2: `rename` and `leave` (sheets), `renameYes` (`renameBody`), `renameTo` (from the other-player card, `renameBody` with the name that was asked for), `leaveYes` (`leaveBody`).
+
+Fields added in M2: host `renameHandle`, `cohostLabel`, `setTitle`, `setMinutes` (in `sheet.form`), `rescueCode`, `rescueLabel` (in `lost.rescue`), `takeCode` (in `lost.take`); player `newName` (in `me.rename`).
+
+```ts
+// host-plan.ts
+export type PlanModel = { extras: PlanExtras | null; review: PlanReview | null; seatTools: SeatTools | null; tableTools: TableTools | null; moveCheck: MoveCheck | null };
+export function planModel(host: HostView | null | undefined, ui: { tab: string; sheet: HostSheet | null }, last: PlanModel | null): PlanModel;
+
+// render-host.ts joins the M2 render files through these.
+// render-host-plan.ts:  planReviewPart, planOpenExtras, fireSheetExtras, planSheet, planConfirm, placeMenuItems
+// render-host-fixes.ts: seatRowTools, fixTools, fixSheet, fixConfirm, fixForm, renameItem
+// render-host-links.ts: linksSection, settingsSection, linksSheet, linksConfirm, linksForm, rescueCard, rescueFormPart, rescueKeyPart, takeOverCard, takeOverPart
+// render-host-log.ts:   activitySection, fixWindowCard
+// host-log.ts:          flagItems, troubleItem (joined into `attention` in host-now.ts), logLines, flagKey
+// render-player-me.ts:  meExtras, renameSheet, renameForm, leaveSheet, renameToButton, lostHostLink, meRefusal
+```
 
 ## 16. Open questions for the owner
 
@@ -1863,7 +1954,7 @@ Each has a default the build uses until the owner says otherwise.
 | 16 | A "Your seat" card inside the host console, so a host who plays never switches pages. It would post to the player route from the console and hold host controls until a second fetch lands. | Not in M1. The console links to the player page. Revisit after the first real nights. |
 | 17 | A lost main host link after a draft is closed cannot be replaced, since rescue needs a live door. The owner's new-host-link route is outside Stage 2. | Keep it out. The save step, "Show my host link" and, from M2, a spare co-host link cover it. Revisit if it ever bites. |
 | 18 | A small read that lists this device's live drafts, so the installed iPhone app finds tonight's draft with no code | Not in Stage 2. My drafts and the code box cover it. |
-| 19 | Engine sentences say "table 1" where pages say "Pod 1", and a few shared messages say "flight" and "ballots". Reword them on the server? | Yes, with M2. Until then pages use their own sentences for refusals, and seat reasons read "table 1" for pod 1. |
+| 19 | Engine sentences say "table 1" where pages say "Pod 1", and a few shared messages say "flight" and "ballots". Reword them on the server? | Done with M2 (2026-12-15): the engine and shared sentences say pod, ranking and seat plan. |
 | 20 | Draft clock presets | 45, 60, 75 and 90 minutes, the last pick remembered on the host's device. |
 | 21 | Removing a contested phone locks the name until a host unlocks it. Is that the behavior you want on a pilot night? | Keep it. The confirm says so, and Unlock is one tap in the player sheet. |
 

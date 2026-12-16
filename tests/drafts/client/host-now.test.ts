@@ -49,6 +49,9 @@ test('the Now card, moment by moment', () => {
     latecomer: [/^Rook joined on a second phone \(.+\)\.$/, 'Confirm', ['Remove it']],
     'found-plan': [/^A seat plan is stored\. 8 of 12 players got their first choice/, 'Seat everyone', ['Back to open']],
     'found-plan-stale': [/^A seat plan is stored\./, 'Seat everyone', ['Back to open']],
+    'two-hosts': ['4 players in, 0 have ranked.', 'Seat everyone', ['Show who has not ranked']],
+    'plan-edited': [/^A seat plan is stored\./, 'Seat everyone', ['Back to open']],
+    flagged: ['Pod 1 is drafting Thicket.', 'Pair round 1', ['Start the draft clock']],
   };
   assert.deepEqual(Object.keys(want).sort(), MOMENTS.map((m) => m.name).sort(), 'every recorded moment has a row');
   for (const m of MOMENTS) {

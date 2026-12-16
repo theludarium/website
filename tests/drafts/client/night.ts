@@ -46,6 +46,9 @@ export const MOMENT_NAMES = [
   'latecomer',
   'found-plan',
   'found-plan-stale',
+  'two-hosts',
+  'plan-edited',
+  'flagged',
 ] as const;
 
 // ---------- the invented room ----------
@@ -529,6 +532,71 @@ async function plannedNight(t: TestContext, w: World): Promise<RecordedMoment[]>
 }
 
 /**
+ * The M2 night: two hosts, a seat plan changed by hand, and a report hosts should check. A co-host link is made
+ * and a second one is turned off; the Cubes that run are picked, one player is placed and one featured; the plan
+ * is edited; one player was added by name and has no phone, so the result their opponent sends is flagged.
+ */
+async function fixesNight(t: TestContext, w: World): Promise<RecordedMoment[]> {
+  const n = await begin(t, w, 'fixes', 79, { title: 'Two hosts at the table', roundMinutes: 50, cubes: [CUBES.lantern, CUBES.thicket, CUBES.hollowCrown, CUBES.saltmarsh] }, null);
+  const room = HANDLES.slice(0, 11);
+  const me = 'Juniper';
+  const walkIn = 'Garnet';
+
+  moveTo(n, 2 * MINUTE);
+  await joinAll(n, room.slice(0, 4));
+  await hostDo(n, { action: 'cohost', token: token('fixes-cohost-link'), label: 'Okafor at the door' }, 'a co-host link');
+  const spare = await hostDo(n, { action: 'cohost', token: token('fixes-spare-link'), label: 'Spare tablet' }, 'a second co-host link');
+  const spareId = spare.host?.links.find((link) => link.label === 'Spare tablet')?.id;
+  if (!spareId) throw new Error('night: fixes: the new link is not in the answer');
+  moveTo(n, 4 * MINUTE);
+  await hostDo(n, { action: 'revoke', hostId: spareId }, 'turn the spare link off');
+  await hostDo(n, { action: 'settings', roundMinutes: 45 }, 'rounds of 45 minutes');
+  await record(n, 'two-hosts', 'Two hosts: one co-host link is live, one was turned off, and the round length was changed', me);
+
+  moveTo(n, 8 * MINUTE);
+  await joinAll(n, room.slice(4));
+  const added = await hostDo(n, { action: 'add-player', handle: walkIn }, 'a host adds a player by name');
+  const walkInId = added.players.find((player) => player.handle === walkIn)?.id;
+  if (!walkInId) throw new Error('night: fixes: the added player is not in the answer');
+  n.ids.set(walkIn, walkInId);
+  moveTo(n, 12 * MINUTE);
+  await rankAll(n, room, ['Fen']);
+  const [lantern, thicket] = n.latest.cubes.map((cube) => cube.id);
+  if (!lantern || !thicket) throw new Error('night: fixes: the draft has fewer than 2 Cubes');
+  await hostDo(n, { action: 'set-flight', flightId: '1', lineup: [lantern, thicket] }, 'pick the Cubes that run');
+  await hostDo(n, { action: 'set-flight', flightId: '1', locks: [{ playerId: idOf(n, 'Rook'), cubeId: thicket }] }, 'place Rook');
+  await hostDo(n, { action: 'set-flight', flightId: '1', featured: { playerId: idOf(n, 'Marisol'), cubeId: lantern } }, 'feature Marisol');
+  moveTo(n, 15 * MINUTE);
+  const staged = await hostDo(n, { action: 'stage', flightId: '1' }, 'plan seats');
+  const tables = staged.host?.flights[0]?.proposal?.seating.tables ?? [];
+  const fixed = [idOf(n, 'Rook'), idOf(n, 'Marisol')];
+  const a = tables[0]?.seats.find((id) => !fixed.includes(id));
+  const b = tables[1]?.seats.find((id) => !fixed.includes(id));
+  const c = tables[1]?.seats.filter((id) => !fixed.includes(id))[1];
+  if (!a || !b || !c) throw new Error('night: fixes: the plan has no two pods to trade between');
+  moveTo(n, 17 * MINUTE);
+  await hostDo(n, { action: 'edit-seating', flightId: '1', edit: { kind: 'swap', a, b } }, 'two players trade seats');
+  await hostDo(n, { action: 'edit-seating', flightId: '1', edit: { kind: 'unseat', playerId: c } }, 'one player loses their seat');
+  await record(n, 'plan-edited', 'A seat plan changed by hand: Cubes picked, one player placed, one featured, two seats traded and one player with no seat', me);
+
+  moveTo(n, 20 * MINUTE);
+  await hostDo(n, { action: 'edit-seating', flightId: '1', edit: { kind: 'seat', playerId: c, table: 2 } }, 'the player gets a seat again');
+  const fired = await hostDo(n, { action: 'fire', flightId: '1' }, 'seat everyone');
+  const pod = fired.pods.find((one) => one.state.players.some((player) => player.id === walkInId));
+  const other = fired.pods.find((one) => one.id !== pod?.id);
+  if (!pod || !other) throw new Error('night: fixes: wanted two pods, one with the added player');
+  await hostDo(n, { action: 'set-pod-cube', podId: pod.id, cubeId: other.cubeId, swapWith: other.id }, 'the two pods trade Cubes');
+  moveTo(n, 60 * MINUTE);
+  await hostDo(n, { action: 'start-round', podId: pod.id, round: 1, startTimer: true }, 'pair round 1');
+  const rival = opponentOf(n, pod.id, 1, walkInId);
+  if (rival === null) throw new Error('night: fixes: the added player has the round 1 bye, so pick another seed');
+  moveTo(n, 85 * MINUTE);
+  await phoneDo(n, phoneOf(n, rival), { action: 'report', podId: pod.id, round: 1, result: { kind: 'games', won: 2, lost: 0 } }, 'the opponent of a player with no phone reports');
+  await record(n, 'flagged', 'A flagged report: the opponent has no phone in the draft, so hosts are asked to check the result', me);
+  return n.moments;
+}
+
+/**
  * Plays every scripted night and returns its moments, in the order of MOMENT_NAMES. Call it once in a test: it makes
  * that test's one world. Each night gets its own drafts database, so adding a night never moves another night's ids.
  * The output holds no clock reading and no random byte of this run, so two runs are equal.
@@ -542,6 +610,7 @@ export async function recordNights(t: TestContext): Promise<RecordedMoment[]> {
     ...(await threePodNight(t, w)),
     ...(await contestedNight(t, w)),
     ...(await plannedNight(t, w)),
+    ...(await fixesNight(t, w)),
   ];
   const names = moments.map((moment) => moment.name);
   if (names.join() !== MOMENT_NAMES.join()) throw new Error(`night: the moments do not match MOMENT_NAMES: ${names.join(', ')}`);

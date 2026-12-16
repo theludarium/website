@@ -2,6 +2,10 @@
 // escaped HTML out. The outer slots are `top`, `banner`, `strip`, `main`, `side`, `status`, `nav` and `sheet`. Four
 // nested parts sit in holders that `main` places: `door.qr` and `seats.plan` (polled data), and `door.add` and
 // `seats.add` (one field each, drawn from UI state only, so a poll never replaces a field someone is typing in).
+// M2 adds four more, all drawn from UI state only: `sheet.form` (the fields of the rename, co-host and settings
+// sheets, in a holder the sheet places), `lost.rescue` and `lost.key` (the take-over form on a lost screen) and
+// `lost.take` (the door code box of "Take over a draft"). The M2 views live in render-host-plan.ts,
+// render-host-fixes.ts, render-host-links.ts and render-host-log.ts; this file only places them.
 // The Now card and the attention list are drawn twice: in `side`, which a laptop keeps in view beside every tab,
 // and at the top of the Now tab, which a phone shows; the stylesheet shows one of the two.
 // Every string goes through the `html` template. No view writes a `style` or an `on...` attribute, and nothing
@@ -24,7 +28,12 @@ import { hostMessageFor, listText } from './host-text.ts';
 import { html, raw } from './html.ts';
 import type { Safe } from './html.ts';
 import type { HostModel, HostSheet, Pending } from './model.ts';
-import { qrSvg } from './qr.ts';
+import { fixConfirm, fixForm, fixSheet, fixTools, renameItem, seatRowTools } from './render-host-fixes.ts';
+import { linksConfirm, linksForm, linksSection, linksSheet, rescueCard, rescueFormPart, rescueKeyPart, settingsSection, takeOverCard, takeOverPart } from './render-host-links.ts';
+import { activitySection, fixWindowCard } from './render-host-log.ts';
+import { fireSheetExtras, placeMenuItems, planConfirm, planOpenExtras, planReviewPart, planSheet } from './render-host-plan.ts';
+import { ALERT_ICON, actButton, argAttrs, button, closeButton, count, cubeName, note, openFlight, playerName, qrPicture, sheetHead, warn } from './render-host-kit.ts';
+import type { HostCx } from './render-host-kit.ts';
 import type { Parts } from './render-player.ts';
 import { clockFace, cubeDetail, cubeThumb, ownerLine, pairings, podTable, qrCard, rankEditor, scorePad, seatList, standingsTable } from './render-pod.ts';
 import { joinLink, routeHash } from './route.ts';
@@ -32,6 +41,7 @@ import { fixWindowEnds, myMatch, namesOf, waitingPlayers } from './select.ts';
 import { resultText, timeText } from './text.ts';
 
 export type { Parts };
+export { qrPicture };
 
 /** The host console's own labels. */
 export const HOST_LABEL = {
@@ -240,18 +250,7 @@ const L = HOST_LABEL;
 
 type Tab = HostModel['ui']['tab'];
 
-type Cx = {
-  model: HostModel;
-  snap: Snapshot;
-  host: HostView;
-  names: Names;
-  live: boolean;
-  items: AttentionItem[];
-  card: NowCard;
-  pods: PodNow[];
-  me: PlayerId | null;
-  seatsOut: boolean;
-};
+type Cx = HostCx;
 
 // ---------- small tools ----------
 
@@ -261,56 +260,11 @@ const ICON = {
   players: raw('<svg class="dr-icon" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><circle cx="7.2" cy="7" r="2.8" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M2.2 16.5c.6-3 2.6-4.5 5-4.5s4.4 1.5 5 4.5M13.2 4.5a2.7 2.7 0 0 1 0 5.2M14.8 12.3c1.6.5 2.6 1.9 3 4.2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>'),
   seats: raw('<svg class="dr-icon" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><polygon points="16.5,10 13.3,15.6 6.8,15.6 3.5,10 6.8,4.4 13.3,4.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="10" cy="10" r="2.4" fill="currentColor"/></svg>'),
   more: raw('<svg class="dr-icon" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><circle cx="4.5" cy="10" r="1.7" fill="currentColor"/><circle cx="10" cy="10" r="1.7" fill="currentColor"/><circle cx="15.5" cy="10" r="1.7" fill="currentColor"/></svg>'),
-  alert: raw('<svg class="dr-icon" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M10 2.5l8.5 15h-17z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M10 8v4.5M10 15v.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>'),
+  alert: ALERT_ICON,
   check: raw('<svg class="dr-icon" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>'),
 } as const;
 
-const count = (n: number, one: string, many: string): string => `${n} ${n === 1 ? one : many}`;
-const playerName = (names: Names, id: PlayerId): string => names.players.get(id) || 'a removed player';
-const cubeName = (names: Names, id: CubeId): string => names.cubes.get(id) || 'a removed Cube';
 const parse = (iso: string | null | undefined): number => (typeof iso === 'string' ? Date.parse(iso) : Number.NaN);
-
-const ARG_NAMES = ['id', 'pod', 'round', 'player', 'cube', 'value'] as const;
-
-/** The `data-` arguments of one control. */
-function argAttrs(args: Readonly<Record<string, string>>): Safe[] {
-  const out: Safe[] = [];
-  for (const name of ARG_NAMES) {
-    const value = args[name];
-    if (typeof value !== 'string') continue;
-    if (name === 'id') out.push(html` data-id="${value}"`);
-    else if (name === 'pod') out.push(html` data-pod="${value}"`);
-    else if (name === 'round') out.push(html` data-round="${value}"`);
-    else if (name === 'player') out.push(html` data-player="${value}"`);
-    else if (name === 'cube') out.push(html` data-cube="${value}"`);
-    else out.push(html` data-value="${value}"`);
-  }
-  return out;
-}
-
-/** One button for an act. `kind` picks the look: the one Lamplight button, a Felt Green outline, or a text button. */
-function actButton(act: NowAct, kind: 'main' | 'ghost' | 'quiet', focus = false): Safe {
-  const cls = kind === 'main' ? 'button' : kind === 'ghost' ? 'button button--ghost' : 'dr-quiet';
-  return html`<button type="button" class="${cls}" data-act="${act.act}"${argAttrs(act.args)}${focus ? raw(' autofocus') : null}>${act.label}</button>`;
-}
-
-const button = (act: HostAct, label: string, args: Record<string, string> = {}, kind: 'main' | 'ghost' | 'quiet' = 'ghost', focus = false): Safe =>
-  actButton({ act, label, args }, kind, focus);
-
-const closeButton = (label: string = L.close, focus = false): Safe => button(HOST_ACT.closeSheet, label, {}, 'ghost', focus);
-
-const note = (text: string | null): Safe | null => (text === null || text === '' ? null : html`<p class="dr-h-note" role="status">${text}</p>`);
-const warn = (text: string): Safe => html`<p class="dr-h-warn">${ICON.alert}<span>${text}</span></p>`;
-const sheetHead = (text: string): Safe => html`<h3 class="dr-h-sheet__head">${text}</h3>`;
-
-/** A QR code from the encoder's own picture: Walnut modules and a 4-module quiet zone. Null when the text is too long to encode. */
-export function qrPicture(text: string, label: string): Safe | null {
-  try {
-    return qrSvg(text, { label });
-  } catch {
-    return null;
-  }
-}
 
 /** The address a person types, without the scheme: 'theludarium.com/cube-commonwealth/drafts/'. */
 function shortAddress(origin: string): string {
@@ -325,12 +279,6 @@ function libraryOf(cx: Cx, cubeId: CubeId): PublicCube | null {
 
 const podDone = (pod: PodView): boolean => pod.state.finished || pod.status === 'finished';
 
-/** The flight seats are planned in: a stored plan first, then an open one. */
-function openFlight(host: HostView): HostFlightView | null {
-  return host.flights.find((flight) => flight.status === 'staged') ?? host.flights.find((flight) => flight.status === 'open') ?? null;
-}
-
-/** The pod a phone shows on the Pods tab: the picked one, else the first that wants a tap, else the first still going. */
 function shownPod(cx: Cx): PodNow | null {
   const picked = cx.pods.find((now) => now.pod.id === cx.model.ui.podId);
   if (picked !== undefined) return picked;
@@ -522,7 +470,7 @@ function podStateWords(now: PodNow): string {
 }
 
 function nowMain(cx: Cx): Safe {
-  return html`<div class="dr-h-view dr-stack">${note(cx.model.ui.note)}<div class="dr-h-phone dr-stack">${nowPanel(cx)}</div>${overview(cx)}</div>`;
+  return html`<div class="dr-h-view dr-stack">${note(cx.model.ui.note)}<div class="dr-h-phone dr-stack">${nowPanel(cx)}</div>${fixWindowCard(cx)}${overview(cx)}</div>`;
 }
 
 // ---------- Door ----------
@@ -669,12 +617,10 @@ function unrankedLine(cx: Cx, flight: HostFlightView): Safe | null {
 function seatsPlanPart(cx: Cx, flight: HostFlightView): Safe {
   const head = html`${alertLine(cx)}${note(cx.model.ui.note)}`;
   if (flight.status === 'staged') {
-    const proposal = flight.proposal;
-    const tables = proposal?.seating.tables ?? [];
-    const old = proposal !== null && proposal.engine !== DRAFTS_ENGINE_VERSION;
-    return html`<div class="dr-stack">${head}<section class="card dr-stack dr-h-plan"><h3 class="dr-h-head">${L.planHead}</h3>${planNotes(cx, proposal?.staged.totals ?? null, proposal?.staged.notes ?? [])}${flight.stale ? warn(L.planStale) : null}${old ? warn(L.planOld) : null}<p class="dr-h-actions">${
-      old ? null : button(HOST_ACT.fire, L.seatEveryone, { id: flight.id }, 'main')
-    }${button(HOST_ACT.unstage, L.backToOpen, { id: flight.id })}</p></section><div class="dr-h-tables">${tables.map((table) => tableCard(cx, flight.id, table))}</div>${cubesOnOffer(cx)}</div>`;
+    // M2: the review of the stored plan, with its checks, its pods and the tools to change it.
+    if (flight.proposal !== null) return html`<div class="dr-stack">${head}${planReviewPart(cx, flight)}${cubesOnOffer(cx)}</div>`;
+    // A flight marked as planned with no plan stored: the one exit is back to open.
+    return html`<div class="dr-stack">${head}<section class="card dr-stack dr-h-plan"><h3 class="dr-h-head">${L.planHead}</h3><p class="dr-h-actions">${button(HOST_ACT.unstage, L.backToOpen, { id: flight.id })}</p></section>${cubesOnOffer(cx)}</div>`;
   }
   const preview = cx.model.preview;
   const players = flight.entries.length;
@@ -689,7 +635,7 @@ function seatsPlanPart(cx: Cx, flight: HostFlightView): Safe {
     canFire = true;
     body = html`${planNotes(cx, preview.result.totals, preview.result.notes)}<div class="dr-h-tables">${preview.result.seating.tables.map((table) => tableCard(cx, flight.id, table))}</div>`;
   }
-  return html`<div class="dr-stack">${head}<section class="card dr-stack dr-h-plan"><h3 class="dr-h-head">${L.previewHead}</h3>${unrankedLine(cx, flight)}${body}<p class="dr-h-actions"><button type="button" class="button" data-act="${HOST_ACT.fire}" data-id="${flight.id}"${canFire ? null : raw(' aria-disabled="true"')}>${L.seatEveryone}</button></p>${podCountControl(cx, flight)}</section>${cubesOnOffer(cx)}</div>`;
+  return html`<div class="dr-stack">${head}<section class="card dr-stack dr-h-plan"><h3 class="dr-h-head">${L.previewHead}</h3>${unrankedLine(cx, flight)}${body}<p class="dr-h-actions"><button type="button" class="button" data-act="${HOST_ACT.fire}" data-id="${flight.id}"${canFire ? null : raw(' aria-disabled="true"')}>${L.seatEveryone}</button></p>${podCountControl(cx, flight)}${planOpenExtras(cx, flight)}</section>${cubesOnOffer(cx)}</div>`;
 }
 
 /** The add-a-Cube field with matches from the Cube Library. It reads UI state and the Library only, never the snapshot. */
@@ -776,7 +722,7 @@ function podSeats(cx: Cx, now: PodNow): Safe {
       : out
         ? html`<button type="button" class="dr-quiet" data-act="${HOST_ACT.reinstate}" data-pod="${pod.id}" data-player="${player.id}" aria-label="${L.bringBack}: ${name}">${L.bringBack}</button>`
         : html`<button type="button" class="dr-quiet" data-act="${HOST_ACT.dropPlayer}" data-pod="${pod.id}" data-player="${player.id}" aria-label="${L.drop}: ${name}">${L.drop}</button>`;
-    return html`<li class="${out ? 'dr-h-seats__row dr-h-seats__row--out' : 'dr-h-seats__row'}"><span class="dr-h-seats__num">${player.seat}</span><span class="dr-h-seats__name">${name}${out ? html` <span class="dr-h-seats__mark">dropped</span>` : null}</span>${tool}</li>`;
+    return html`<li class="${out ? 'dr-h-seats__row dr-h-seats__row--out' : 'dr-h-seats__row'}"><span class="dr-h-seats__num">${player.seat}</span><span class="dr-h-seats__name">${name}${out ? html` <span class="dr-h-seats__mark">dropped</span>` : null}</span>${seatRowTools(cx, now, player.id)}${tool}</li>`;
   })}</ul>`;
 }
 
@@ -795,6 +741,8 @@ function fixMenu(cx: Cx, now: PodNow): Safe | null {
       tools.push(button(HOST_ACT.practiceRound, L.playRoundSkip, { pod: pod.id, value: 'skip' }));
     }
   }
+  // M2: change the Cube (also in the fix window, and at a finished pod), pair open matches again, the seat order.
+  tools.push(...fixTools(cx, now));
   if (tools.length === 0) return null;
   return html`<details class="dr-h-fix"><summary>${L.fix}</summary><div class="dr-h-fix__tools">${tools}</div></details>`;
 }
@@ -910,7 +858,7 @@ function moreMain(cx: Cx): Safe {
         )}${playing.length === 0 ? null : html`<p class="dr-hint">${L.playRoundHint}</p>`}</section>`
       : null;
   const href = `${PAGES.home}${routeHash({ slug: cx.snap.draft.slug, view: null, pod: null })}`;
-  return html`<div class="dr-h-view dr-stack">${alertLine(cx)}${note(cx.model.ui.note)}${closing}<section class="card dr-stack"><h3 class="dr-h-head">${L.linkHead}</h3><div class="dr-h-menu"><button type="button" class="dr-h-menu__item" data-act="${HOST_ACT.showLink}">${L.showLink}</button><button type="button" class="dr-h-menu__item" data-act="${HOST_ACT.forgetLink}">${L.forgetHere}</button><button type="button" class="dr-h-menu__item" role="switch" aria-checked="${cx.model.ui.wake ? 'true' : 'false'}" data-act="${HOST_ACT.wake}"><span>${L.wake}</span><span class="dr-h-switch__state">${cx.model.ui.wake ? L.on : L.off}</span></button><a class="dr-h-menu__item" href="${href}">${L.playerView}</a></div><p class="dr-hint">${L.forgetHint}</p></section>${practice}</div>`;
+  return html`<div class="dr-h-view dr-stack">${alertLine(cx)}${note(cx.model.ui.note)}${closing}<section class="card dr-stack"><h3 class="dr-h-head">${L.linkHead}</h3><div class="dr-h-menu"><button type="button" class="dr-h-menu__item" data-act="${HOST_ACT.showLink}">${L.showLink}</button><button type="button" class="dr-h-menu__item" data-act="${HOST_ACT.forgetLink}">${L.forgetHere}</button><button type="button" class="dr-h-menu__item" role="switch" aria-checked="${cx.model.ui.wake ? 'true' : 'false'}" data-act="${HOST_ACT.wake}"><span>${L.wake}</span><span class="dr-h-switch__state">${cx.model.ui.wake ? L.on : L.off}</span></button><a class="dr-h-menu__item" href="${href}">${L.playerView}</a></div><p class="dr-hint">${L.forgetHint}</p></section>${linksSection(cx)}${settingsSection(cx)}${practice}${activitySection(cx)}</div>`;
 }
 
 // ---------- no link, a dead link ----------
@@ -942,7 +890,7 @@ function lostMain(model: HostModel): Safe {
   const snap = model.snapshot;
   if (snap === null) {
     if (model.ui.linkState === 'live') return html`<section class="card dr-narrow dr-stack">${note(model.ui.note)}<h3 class="dr-h-big">${L.opening}</h3></section>`;
-    return html`<div class="dr-h-lost dr-stack">${hostLinksList(model, null)}<section class="card dr-narrow dr-stack">${note(model.ui.note)}<h3 class="dr-h-big">${L.noDraftHead}</h3><p>${L.noDraftBody}</p>${pasteBox(model)}<p class="dr-h-actions"><a class="button" href="${PAGES.create}">${L.startDraft}</a><a class="button button--ghost" href="${PAGES.home}">${L.home}</a></p></section></div>`;
+    return html`<div class="dr-h-lost dr-stack">${hostLinksList(model, null)}<section class="card dr-narrow dr-stack">${note(model.ui.note)}<h3 class="dr-h-big">${L.noDraftHead}</h3><p>${L.noDraftBody}</p>${pasteBox(model)}<p class="dr-h-actions"><a class="button" href="${PAGES.create}">${L.startDraft}</a><a class="button button--ghost" href="${PAGES.home}">${L.home}</a></p></section>${takeOverCard(model)}</div>`;
   }
   const href = `${PAGES.home}${routeHash({ slug: snap.draft.slug, view: null, pod: null })}`;
   const frozen = snap.draft.status === 'frozen';
@@ -952,7 +900,11 @@ function lostMain(model: HostModel): Safe {
   const headText = frozen ? L.frozenHead : dead ? L.deadHead : L.noLinkHead;
   const body = frozen ? L.frozenBody : dead ? L.deadBody : L.noLinkBody;
   // A frozen draft takes no host link, so it gets no paste box. Every other lost screen does (section 4.10).
-  return html`<div class="dr-h-lost dr-stack"><section class="card dr-narrow dr-stack">${note(model.ui.note)}<p class="eyebrow">${snap.draft.title}</p><h3 class="dr-h-big">${headText}</h3><p>${body}</p>${frozen ? null : pasteBox(model)}<p class="dr-h-actions"><a class="button" href="${href}">${L.playerView}</a>${
+  // M2: while the draft is live, a take-over with the host key. With its form open the card around it stays the
+  // same on every paint, so the typed key is never drawn over; a note then shows inside the form instead.
+  const rescue = frozen ? null : rescueCard(model, { live: snap.draft.status === 'live' });
+  const said = rescue !== null && model.ui.rescue === true ? null : note(model.ui.note);
+  return html`<div class="dr-h-lost dr-stack"><section class="card dr-narrow dr-stack">${said}<p class="eyebrow">${snap.draft.title}</p><h3 class="dr-h-big">${headText}</h3><p>${body}</p>${frozen ? null : pasteBox(model)}${rescue}<p class="dr-h-actions"><a class="button" href="${href}">${L.playerView}</a>${
     dead && !frozen ? button(HOST_ACT.forgetLink, L.forgetLink) : null
   }${frozen ? null : html`<a class="button button--ghost" href="${PAGES.home}">${L.home}</a>`}</p></section>${frozen ? null : hostLinksList(model, snap.draft.slug)}</div>`;
 }
@@ -1052,11 +1004,14 @@ function playerSheet(cx: Cx, playerId: PlayerId): Safe {
               : null
           }</li>`;
         })}</ul>`;
+  const rename = renameItem(cx, playerId);
   const tools = !cx.live
-    ? null
+    ? rename === null
+      ? null
+      : html`<div class="dr-h-menu">${rename}</div>`
     : html`<div class="dr-h-menu">${canRank ? html`<button type="button" class="dr-h-menu__item" data-act="${HOST_ACT.ballotOpen}" data-player="${playerId}">${entry?.hasBallot ? L.changeRanking : L.enterRanking}</button>` : null}${
         waiting ? html`<button type="button" class="dr-h-menu__item" data-act="${HOST_ACT.late}" data-player="${playerId}">${L.seatLate}</button>` : null
-      }<button type="button" class="dr-h-menu__item" role="switch" aria-checked="${hostPlayer.locked ? 'true' : 'false'}" data-act="${HOST_ACT.lockPlayer}" data-player="${playerId}" data-value="${hostPlayer.locked ? 'off' : 'on'}"><span>${hostPlayer.locked ? L.unlock : L.lock}</span><span class="dr-h-switch__state">${hostPlayer.locked ? L.locked : L.off}</span></button></div><p class="dr-hint">${L.lockHint}</p>`;
+      }${placeMenuItems(cx, playerId)}${rename}<button type="button" class="dr-h-menu__item" role="switch" aria-checked="${hostPlayer.locked ? 'true' : 'false'}" data-act="${HOST_ACT.lockPlayer}" data-player="${playerId}" data-value="${hostPlayer.locked ? 'off' : 'on'}"><span>${hostPlayer.locked ? L.unlock : L.lock}</span><span class="dr-h-switch__state">${hostPlayer.locked ? L.locked : L.off}</span></button></div><p class="dr-hint">${L.lockHint}</p>`;
   return html`${sheetHead(name)}<h4 class="dr-h-sub">${L.phones}</h4>${phoneRows}${tools}<p class="dr-hint">${L.noPhoneHelp}</p><p class="dr-h-actions">${closeButton()}</p>`;
 }
 
@@ -1076,7 +1031,7 @@ function fireSheet(cx: Cx, sheet: Extract<HostSheet, { kind: 'fire' }>): Safe {
   const staged = flight.status === 'staged';
   // A plan another engine version made cannot be seated (409 `restage`): the one exit is back to open.
   if (staged && flight.proposal !== null && flight.proposal.engine !== DRAFTS_ENGINE_VERSION) {
-    return html`${sheetHead(L.planHead)}${warn(L.planOld)}<p class="dr-h-actions">${closeButton(L.cancel, true)}${cx.live ? button(HOST_ACT.unstage, L.backToOpen, { id: flight.id }) : null}</p>`;
+    return html`${sheetHead(L.planHead)}${fireSheetExtras(cx, flight) ?? warn(L.planOld)}<p class="dr-h-actions">${closeButton(L.cancel, true)}${cx.live ? button(HOST_ACT.unstage, L.backToOpen, { id: flight.id }) : null}</p>`;
   }
   const preview = cx.model.preview;
   const tables = staged ? (flight.proposal?.seating.tables ?? []) : preview !== null && preview.ok ? preview.result.seating.tables : [];
@@ -1099,10 +1054,13 @@ function fireSheet(cx: Cx, sheet: Extract<HostSheet, { kind: 'fire' }>): Safe {
   const stuck = sheet.staleCount >= 2;
   const doorFirst = stuck && changed !== null && changed.joined.length > 0 && cx.host.door.open;
   const rankingsOnly = stuck && !doorFirst && changed !== null && changed.reranked.length > 0;
-  const go = staged && flight.stale ? button(HOST_ACT.fireForce, L.startAnyway, { id: flight.id }, 'main') : button(HOST_ACT.fireYes, L.seatEveryone, { id: flight.id }, 'main');
+  // M2: a plan with a block cannot be seated (409 `blocked`), so the sheet lists the blocks and offers no start.
+  const review = staged ? (cx.model.review ?? null) : null;
+  const blocked = review !== null && review.ok && review.check.blocks.length > 0;
+  const go = blocked ? null : staged && flight.stale ? button(HOST_ACT.fireForce, L.startAnyway, { id: flight.id }, 'main') : button(HOST_ACT.fireYes, L.seatEveryone, { id: flight.id }, 'main');
   return html`${sheetHead(`Seat ${count(seats, 'player', 'players')} at ${count(tables.length, 'pod', 'pods')}: ${cubes}.`)}${sinceLine}${staged && flight.stale ? warn(L.planStale) : null}<ul class="dr-h-firelist" role="list">${tables.map(
     (table) => html`<li><strong>Pod ${table.table}</strong> ${cubeName(cx.names, table.cubeId)}, ${count(table.seats.length, 'player', 'players')}</li>`,
-  )}</ul>${lines.length === 0 ? null : html`<ul class="dr-h-notes">${lines.map((text) => html`<li>${text}</li>`)}</ul>`}<p>${L.cannotUndo}</p>${rankingsOnly ? warn(L.rankingsMoving) : null}<p class="dr-h-actions">${closeButton(L.cancel, true)}${go}${
+  )}</ul>${lines.length === 0 ? null : html`<ul class="dr-h-notes">${lines.map((text) => html`<li>${text}</li>`)}</ul>`}<p>${L.cannotUndo}</p>${rankingsOnly ? warn(L.rankingsMoving) : null}${staged ? fireSheetExtras(cx, flight) : null}<p class="dr-h-actions">${closeButton(L.cancel, true)}${go}${
     doorFirst ? button(HOST_ACT.shutAndFire, L.shutFirst, { id: flight.id }) : null
   }${staged ? button(HOST_ACT.unstage, L.backToOpen, { id: flight.id }, 'quiet') : null}</p>`;
 }
@@ -1160,9 +1118,15 @@ function confirmSheet(cx: Cx | null, sheet: Extract<HostSheet, { kind: 'confirm'
       body = L.forgetBody;
       yes = L.forgetYes;
       break;
-    default:
+    default: {
+      // M2: the plan, fix and links lanes each have the words of their own questions.
+      const words = planConfirm(cx, sheet.act, args) ?? fixConfirm(cx, sheet.act, args) ?? linksConfirm(cx, sheet.act, args);
       // Not a question this page asks: nothing to confirm, so only the way out.
-      return html`${sheetHead(head)}<p class="dr-h-actions">${closeButton(L.close, true)}</p>`;
+      if (words === null) return html`${sheetHead(head)}<p class="dr-h-actions">${closeButton(L.close, true)}</p>`;
+      head = words.head;
+      body = words.body;
+      yes = words.yes;
+    }
   }
   return html`${sheetHead(head)}${body === '' ? null : html`<p>${body}</p>`}<p class="dr-h-actions">${closeButton(L.cancel, true)}${button(sheet.act, yes, args, 'ghost')}</p>`;
 }
@@ -1231,6 +1195,9 @@ function sheetPart(model: HostModel, cx: Cx | null): Safe | null {
   if (sheet.kind === 'held') return html`<div class="dr-h-sheet dr-stack">${heldSheet(model, sheet.id)}</div>`;
   if (cx === null) return sheet.kind === 'confirm' && sheet.act === HOST_ACT.forgetLinkYes ? html`<div class="dr-h-sheet dr-stack">${confirmSheet(null, sheet)}</div>` : null;
   const body = ((): Safe => {
+    // M2: the sheets of the plan, the pod fixes and the links are drawn by their own files.
+    const extra = planSheet(cx, sheet) ?? fixSheet(cx, sheet) ?? linksSheet(cx, sheet);
+    if (extra !== null) return extra;
     switch (sheet.kind) {
       case 'fire':
         return fireSheet(cx, sheet);
@@ -1266,6 +1233,11 @@ function sheetPart(model: HostModel, cx: Cx | null): Safe | null {
 
 // ---------- the whole page ----------
 
+/** True when a drawn part places the holder of a nested part. */
+function holds(part: Safe | null, name: string): boolean {
+  return part !== null && part.html.includes(`data-part="${name}"`);
+}
+
 /**
  * Every part of the host console for one model. A part's string depends only on what that part shows, so the
  * painter rewrites a part only when its own content changed. Without the host part of a snapshot (no link, a dead
@@ -1286,10 +1258,19 @@ export function renderHost(model: HostModel): Parts {
     'door.add': null,
     'seats.plan': null,
     'seats.add': null,
+    'sheet.form': null,
+    'lost.rescue': null,
+    'lost.key': null,
+    'lost.take': null,
   };
   if (snap === null || snap.host === null || snap.host === undefined || snap.draft.status === 'frozen') {
-    parts.main = lostMain(model);
+    const lost = lostMain(model);
+    parts.main = lost;
     parts.sheet = sheetPart(model, null);
+    // The take-over forms read UI state only. Each is drawn exactly when the screen holds its holder.
+    if (holds(lost, 'lost.rescue')) parts['lost.rescue'] = rescueFormPart(model);
+    if (holds(lost, 'lost.key')) parts['lost.key'] = rescueKeyPart(model);
+    if (holds(lost, 'lost.take')) parts['lost.take'] = takeOverPart(model);
     return parts;
   }
   const names = namesOf(snap);
@@ -1310,6 +1291,8 @@ export function renderHost(model: HostModel): Parts {
   parts.nav = navPart(model, cx);
   parts.side = html`<div class="dr-h-side dr-stack">${nowPanel(cx)}</div>`;
   parts.sheet = sheetPart(model, cx);
+  // The fields of a sheet are drawn from UI state alone, in the holder the sheet places, so a poll never replaces them.
+  if (parts.sheet !== null && holds(parts.sheet, 'sheet.form')) parts['sheet.form'] = fixForm(model) ?? linksForm(model);
   switch (model.ui.tab) {
     case 'door':
       parts.main = doorMain(cx);

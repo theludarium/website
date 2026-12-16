@@ -21,6 +21,7 @@ import {
   moveOptions,
   potentialAdds,
   potentialSwaps,
+  seatingInFlight,
 } from '../../src/lib/drafts/fix.ts';
 import { carryFor, readNight, stagingTotals } from '../../src/lib/drafts/night.ts';
 import { drawNumber, hash32, seeded } from '../../src/lib/drafts/random.ts';
@@ -52,6 +53,7 @@ import type {
   ReasonText,
   Seating,
   SeatingEdit,
+  SeatingInFlightFn,
   SeatReason,
   SeatRow,
   StageInput,
@@ -285,7 +287,7 @@ const S6_LATE = why('later-choice', 2, 2, [full('A', 1, 'draw', 11, 8)]);
 const S6_STAGED = deepFreeze(staged(S6, S6_SEATS, { a6: S6_LATE, a7: S6_LATE, a8: S6_LATE }));
 /** S6b: S6 after two ballots change. b1: A, avoid B. a6: B > A. */
 const S6B = deepFreeze(withPlayer(withPlayer(S6, 'b1', player('b1', 'A', 'B')), 'a6', player('a6', 'B>A')));
-/** S6 with a walk-up who sent no ballot. */
+/** S6 with a walk-up who sent no ranking. */
 const S6W = deepFreeze<StageInput>({ ...S6, players: [...S6.players, player('w1', null)] });
 
 /** S7: seed 8. Fay featured at C, Gus locked to B. */
@@ -417,6 +419,7 @@ test('fix: exports exactly the names of ENGINE.md section 3, with their signatur
     'moveOptions',
     'potentialAdds',
     'potentialSwaps',
+    'seatingInFlight',
   ]);
   const typed: {
     checkStaging: CheckStagingFn;
@@ -426,40 +429,41 @@ test('fix: exports exactly the names of ENGINE.md section 3, with their signatur
     potentialAdds: PotentialAddsFn;
     diffSeatings: DiffSeatingsFn;
     editSeating: EditSeatingFn;
+    seatingInFlight: SeatingInFlightFn;
   } = fixModule;
-  const fns = [typed.checkStaging, typed.checkMove, typed.moveOptions, typed.potentialSwaps, typed.potentialAdds, typed.diffSeatings, typed.editSeating];
+  const fns = [typed.checkStaging, typed.checkMove, typed.moveOptions, typed.potentialSwaps, typed.potentialAdds, typed.diffSeatings, typed.editSeating, typed.seatingInFlight];
   for (const fn of fns) assert.equal(typeof fn, 'function');
 });
 
 test('EDIT_MESSAGES and CHECK_MESSAGES: the section 3 sentences, one for every code, in the order of the unions', () => {
   assert.deepEqual(Object.keys(EDIT_MESSAGES), EDIT_CODES);
   assert.deepEqual(EDIT_MESSAGES, {
-    'unknown-player': 'That player is not in this seating.',
-    'already-in': 'That player is already in this seating.',
-    'unknown-table': 'There is no table with that number.',
-    'same-table': 'Pick a different table.',
+    'unknown-player': 'That player is not in this seat plan.',
+    'already-in': 'That player is already in this seat plan.',
+    'unknown-table': 'There is no pod with that number.',
+    'same-table': 'Pick a different pod.',
     'same-player': 'Pick two different players.',
     'unknown-cube': 'That Cube is not on offer.',
-    'cube-in-use': 'Another table already has that Cube.',
+    'cube-in-use': 'Another pod already has that Cube.',
   });
   assert.deepEqual(Object.keys(CHECK_MESSAGES), CHECK_CODES);
   assert.deepEqual(CHECK_MESSAGES, {
-    'bad-table': 'Tables must be numbered 1, 2, 3 and on, in order.',
-    'unknown-cube': 'A table has a Cube that is not on offer.',
-    'cube-twice': 'Two tables have the same Cube.',
-    'table-too-small': 'A table has fewer than 2 players.',
-    'unknown-player': 'A player named here is not in this flight.',
+    'bad-table': 'Pods must be numbered 1, 2, 3 and on, in order.',
+    'unknown-cube': 'A pod has a Cube that is not on offer.',
+    'cube-twice': 'Two pods have the same Cube.',
+    'table-too-small': 'A pod has fewer than 2 players.',
+    'unknown-player': 'A player named here is not in this draft.',
     'seated-twice': 'A player appears more than once.',
     unseated: 'Some players have no seat.',
-    'table-small': 'A table has fewer than 6 players.',
-    'table-large': 'A table has more than 10 players.',
-    'lock-broken': 'A locked player is not at their Cube.',
-    'featured-moved': 'The featured player is not at table 1, seat 1.',
-    'more-avoided': 'More players sit at Cubes they avoid than these tables need.',
-    'unknown-table': 'There is no table with that number.',
-    'same-table': 'The player is already at that table.',
+    'table-small': 'A pod has fewer than 6 players.',
+    'table-large': 'A pod has more than 10 players.',
+    'lock-broken': 'A placed player is not at their Cube.',
+    'featured-moved': 'The featured player is not at pod 1, seat 1.',
+    'more-avoided': 'More players sit at Cubes they avoid than these pods need.',
+    'unknown-table': 'There is no pod with that number.',
+    'same-table': 'The player is already at that pod.',
     avoided: 'The player marked that Cube to avoid.',
-    locked: 'The player is locked to another Cube.',
+    locked: 'The player is placed at another Cube.',
     featured: 'The player has the featured seat.',
   });
   // The dash check itself works.
@@ -1638,6 +1642,74 @@ test('editSeating: tables come back numbered 1 to T, the seating given never cha
   }
 });
 
+// ---------- seatingInFlight: players who left, taken out of the plan ----------
+
+test('seatingInFlight: with nobody gone the seating comes back equal, as a copy that shares nothing', () => {
+  const out = seatingInFlight(S6, S6_SEATS);
+  assert.deepEqual(out, S6_SEATS);
+  assert.notEqual(out, S6_SEATS);
+  assert.notEqual(out.tables, S6_SEATS.tables);
+  assert.notEqual(out.tables[0].seats, S6_SEATS.tables[0].seats);
+  assert.notEqual(out.unseated, S6_SEATS.unseated);
+  // A walk-up who joined after the plan is in the input and not in the seating: the helper adds nobody.
+  assert.deepEqual(seatingInFlight({ ...S6, players: [...S6.players, player('w1', null)] }, S6_SEATS), S6_SEATS);
+  // Unseated players who are still in the flight stay unseated.
+  const waiting = deepFreeze(seats(['A: a1 a2 a3', 'B: b1 b2'], ['a4', 'b3']));
+  assert.deepEqual(seatingInFlight(S6, waiting), waiting);
+});
+
+test('seatingInFlight: a seated leaver, an unseated leaver and several at once are taken out; nobody else moves and tables keep their Cubes', () => {
+  const less = (...ids: string[]): StageInput => ({ ...S6, players: S6.players.filter((p) => !ids.includes(p.id)) });
+  // A seated player left: the seats behind them close up, in order.
+  assert.deepEqual(seatingInFlight(less('a3'), S6_SEATS), seats(['A: a2 Pia a1 a9 a5 a4 a10', 'B: a6 b1 b3 a7 a8 b4 b5 b2']));
+  // An unseated player left.
+  const waiting = deepFreeze(seats(['A: a1 a2 a3', 'B: b1 b2'], ['a4', 'b3']));
+  assert.deepEqual(seatingInFlight(less('b3'), waiting), seats(['A: a1 a2 a3', 'B: b1 b2'], ['a4']));
+  // Several at once, seated and not, at both tables.
+  assert.deepEqual(seatingInFlight(less('a1', 'b1', 'a4', 'b2'), waiting), seats(['A: a2 a3', 'B: '], ['b3']));
+  // Everyone left: the tables stay, empty, with their Cubes, so the review can say what blocks the plan.
+  assert.deepEqual(seatingInFlight({ ...S6, players: [] }, waiting), seats(['A: ', 'B: ']));
+  // The same seating as taking each leaver out with the remove-player edit, which is what fire did before this helper.
+  let byEdit: Seating = S6_SEATS;
+  for (const id of ['Pia', 'a10', 'b4']) byEdit = edited(byEdit, { kind: 'remove-player', playerId: id });
+  assert.deepEqual(seatingInFlight(less('Pia', 'a10', 'b4'), S6_SEATS), byEdit);
+  // What fire checks: the plan less the leaver has no unknown-player block.
+  const fired = check(less('a3'), seatingInFlight(less('a3'), S6_SEATS), S6_STAGED);
+  assert.deepEqual(fired.blocks.map((block) => block.code).filter((code) => code === 'unknown-player'), []);
+  assert.equal(fired.rows.some((row) => row.playerId === 'a3'), false);
+});
+
+test('seatingInFlight: never throws and never changes what it is given, whatever ids or shapes come in', () => {
+  const snapshot = JSON.stringify([S6, S6_SEATS]);
+  seatingInFlight(S6, S6_SEATS);
+  assert.equal(JSON.stringify([S6, S6_SEATS]), snapshot);
+  // Ids the input does not know, the same id twice, and an id at two tables: each is taken out wherever it sits.
+  const odd = deepFreeze<Seating>({
+    tables: [
+      { table: 1, cubeId: 'A', seats: ['a1', 'zz', 'zz', 'a2'] },
+      { table: 2, cubeId: 'Q', seats: ['zz', 'b1', ''] },
+    ],
+    unseated: ['yy', 'a3', 'yy'],
+  });
+  const out = seatingInFlight(S6, odd);
+  const left = [...out.tables.flatMap((table) => table.seats), ...out.unseated];
+  assert.deepEqual([...left].sort(byText), ['a1', 'a2', 'a3', 'b1']);
+  assert.deepEqual(out.tables.map((table) => table.cubeId), ['A', 'Q'], 'a Cube not on offer is left for checkStaging to block');
+  // Broken inputs, as a stored value or a page bug might hand over: an answer, never a throw.
+  const broken: unknown[] = [null, undefined, {}, { players: null, cubes: null }, { players: [null, {}], cubes: [null] }, 7, 'x'];
+  const seatings: unknown[] = [null, undefined, {}, { tables: null, unseated: null }, { tables: [null, 'x'], unseated: [] }, { tables: [{ table: 1, cubeId: 'A', seats: null }], unseated: 'x' }, S6_SEATS];
+  for (const input of broken) {
+    for (const seating of seatings) {
+      const answer = seatingInFlight(input as StageInput, seating as Seating);
+      assert.ok(Array.isArray(answer.tables) && Array.isArray(answer.unseated), JSON.stringify([input, seating]));
+    }
+  }
+  for (const seating of seatings) assert.doesNotThrow(() => seatingInFlight(S6, seating as Seating));
+  // A 120-player plan with everyone gone still ends.
+  const crowd = seats([`A: ${Array.from({ length: 60 }, (_, i) => `x${i}`).join(' ')}`, `B: ${Array.from({ length: 60 }, (_, i) => `y${i}`).join(' ')}`]);
+  assert.deepEqual(seatingInFlight(S6, crowd), seats(['A: ', 'B: ']));
+});
+
 test('editSeating: an edit of a kind it does not know is refused, never thrown', () => {
   const strange = { kind: 'paint', table: 1 } as unknown as SeatingEdit;
   assert.deepEqual(editSeating(E1_SEATS, strange, ['A', 'B', 'C']), { error: 'unknown-table' });
@@ -1835,8 +1907,8 @@ test('section 22.4, S6b: two ballots change after the staging', () => {
   // Section 22.3, with the check's facts.
   assert.equal(summaryText(result.totals), '13 of 16 players got their first choice, 2 their second and 1 a Cube they did not rank. 1 sits at a Cube they marked to avoid.');
   assert.deepEqual(wordsFor(S6B, result, 'b1'), {
-    player: 'You are at Bramble, a Cube you marked to avoid. The seating was made before the latest changes.',
-    host: 'b1 is at Bramble, a Cube b1 marked to avoid. The seating was made before the latest changes.',
+    player: 'You are at Bramble, a Cube you marked to avoid. The seat plan was made before the latest changes.',
+    host: 'b1 is at Bramble, a Cube b1 marked to avoid. The seat plan was made before the latest changes.',
   });
 });
 
@@ -1920,7 +1992,7 @@ test('section 22.4, E2: a Cube changed by hand', () => {
   assert.equal(wordsFor(E2, result, 'p1').player, 'You got your second choice, Arcana.');
   // Recomputed, b5 would be forced-avoid again, but the staged claim was made for Bramble and Arcana.
   assert.deepEqual(rowOf(result, 'b5'), seatRow('b5', 2, 6, 'A', 0, true, 1, why('avoided-after-change', 0, 1)));
-  assert.equal(wordsFor(E2, result, 'b5').player, 'You are at Arcana, a Cube you marked to avoid. The seating was made before the latest changes.');
+  assert.equal(wordsFor(E2, result, 'b5').player, 'You are at Arcana, a Cube you marked to avoid. The seat plan was made before the latest changes.');
 });
 
 test("section 22.4, E2: another player's ballot changes, and then a change that cleans away", () => {
@@ -1934,7 +2006,7 @@ test("section 22.4, E2: another player's ballot changes, and then a change that 
   assert.equal(result.lineupBy, 'vote');
   // b5's ballot and Cube are as staged, but the input key differs: b1 and b5 could now trade seats.
   assert.deepEqual(rowOf(result, 'b5'), seatRow('b5', 2, 6, 'A', 0, true, 1, why('avoided-after-change', 0, 1)));
-  assert.equal(wordsFor(E2_CHANGED, result, 'b5').player, 'You are at Arcana, a Cube you marked to avoid. The seating was made before the latest changes.');
+  assert.equal(wordsFor(E2_CHANGED, result, 'b5').player, 'You are at Arcana, a Cube you marked to avoid. The seat plan was made before the latest changes.');
   assert.deepEqual(rowOf(result, 'b1'), seatRow('b1', 1, 9, 'B', 1, false, 0, why('first-choice', 1, 1)));
   assert.deepEqual(rowOf(result, 'p1').reason, E2_P1);
   assert.deepEqual(swaps(E2_CHANGED, r.seating, 'b5'), [{ with: 'b1', table: 1, myRankThere: 1, theirRankHere: 0, myGain: 4, theirGain: -3 }]);

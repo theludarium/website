@@ -80,6 +80,8 @@ test('every player body is accepted by the server reader', () => {
   }
   playerReads(actions.reportBody('5', 2, 'other', { won: 2, lost: 1, drawn: 1 }), 'report from the pickers');
   playerReads(actions.releaseBody(), 'release');
+  playerReads(actions.renameBody('Juniper B'), 'rename');
+  playerReads(actions.leaveBody(), 'leave');
   playerReads(actions.playerDropBody('5', 0), 'drop');
   playerReads(actions.playerDropBody('5', 1), 'drop with a game won');
   for (const token of source.drawn.tokens) assert.ok(isToken(token));
@@ -147,6 +149,102 @@ test('every M1 host body is accepted by the server reader', () => {
   hostReads(actions.finishPodBody('5'), 'finish');
   hostReads(actions.reopenPodBody('5'), 'reopen');
   hostReads(actions.closeBody(), 'close');
+});
+
+test('every M2 host body is accepted by the server reader', () => {
+  const source = ids();
+  hostReads(actions.renamePlayerBody('3', 'Marisol V'), 'rename a player');
+  hostReads(actions.flightOverridesBody('1', { podCount: 2 }), 'overrides: pod count');
+  hostReads(actions.flightOverridesBody('1', { lineup: ['2', '1'] }), 'overrides: the Cubes that run');
+  hostReads(actions.flightOverridesBody('1', { lineup: null }), 'overrides: let the vote choose');
+  hostReads(actions.flightOverridesBody('1', { locks: [{ playerId: '3', cubeId: '2' }] }), 'overrides: place a player');
+  hostReads(actions.flightOverridesBody('1', { locks: [] }), 'overrides: no placed players');
+  hostReads(actions.flightOverridesBody('1', { featured: { playerId: '3', cubeId: '2' } }), 'overrides: feature a player');
+  hostReads(actions.flightOverridesBody('1', { featured: null }), 'overrides: no featured player');
+  hostReads(actions.flightOverridesBody('1', { podCount: null, lineup: ['1'], locks: [{ playerId: '3', cubeId: '1' }], featured: null }), 'overrides: all four');
+  hostReads(actions.stageBody('1'), 'plan seats');
+  hostReads(actions.editSeatingBody('1', { kind: 'seat', playerId: '3', table: 2 }), 'edit: seat');
+  hostReads(actions.editSeatingBody('1', { kind: 'swap', a: '3', b: '4' }), 'edit: swap');
+  hostReads(actions.editSeatingBody('1', { kind: 'unseat', playerId: '3' }), 'edit: unseat');
+  hostReads(actions.editSeatingBody('1', { kind: 'remove-player', playerId: '3' }), 'edit: remove a player');
+  hostReads(actions.editSeatingBody('1', { kind: 'add-player', playerId: '9' }), 'edit: add a player');
+  hostReads(actions.editSeatingBody('1', { kind: 'set-cube', table: 1, cubeId: '2' }), 'edit: set a Cube');
+  hostReads(actions.editSeatingBody('1', { kind: 'add-table', cubeId: '3' }), 'edit: add a pod');
+  hostReads(actions.editSeatingBody('1', { kind: 'remove-table', table: 2 }), 'edit: remove a pod');
+  hostReads(actions.editSeatingBody('1', { kind: 'swap-tables', a: 1, b: 2 }), 'edit: swap two pods');
+  hostReads(actions.removeFromPodBody('5', '3'), 'take a player out of a pod');
+  hostReads(actions.moveToPodBody('5', '6', '3'), 'move to another pod');
+  hostReads(actions.setPodCubeBody('5', '2'), 'change a pod Cube');
+  hostReads(actions.setPodCubeBody('5', '2', '6'), 'swap Cubes with another pod');
+  hostReads(actions.repairBody('5', 2), 'pair again, the engine pairs');
+  hostReads(actions.repairBody('5', 2, { reopen: ['3'], pullIn: ['8'] }), 'pair again with a match reopened and a late player');
+  hostReads(
+    actions.repairBody('5', 2, {
+      reopen: ['3'],
+      pairs: [
+        ['3', '4'],
+        ['8', null],
+      ],
+    }),
+    'pair again by hand, with a bye',
+  );
+  hostReads(actions.reseatBody('5', ['4', '3', '8']), 'seat order');
+  hostReads(actions.cohostBody(source, 'Table judge'), 'a co-host link with a label');
+  hostReads(actions.cohostBody(source), 'a co-host link');
+  hostReads(actions.revokeBody('4'), 'turn a link off');
+  hostReads(actions.settingsBody({ title: 'Thursday Cube night' }), 'settings: title');
+  hostReads(actions.settingsBody({ roundMinutes: 55 }), 'settings: round length');
+  hostReads(actions.settingsBody({ closesAt: '2031-05-02T04:00:00.000Z' }), 'settings: close later');
+  hostReads(actions.settingsBody({ title: 'Cube night', roundMinutes: 45, closesAt: '2031-05-02T04:00:00.000Z' }), 'settings: all three');
+  hostReads(actions.deleteBody(), 'delete');
+  for (const token of source.drawn.tokens) assert.ok(isToken(token));
+});
+
+test('the M2 builders send only what was asked', () => {
+  assert.deepEqual(actions.flightOverridesBody('1', {}), { action: 'set-flight', flightId: '1' }, 'a field left out keeps its value on the server');
+  assert.deepEqual(actions.flightOverridesBody('1', { lineup: null }), { action: 'set-flight', flightId: '1', lineup: null });
+  assert.deepEqual(actions.flightOverridesBody('1', { lineup: ['2', '1', '2'] }), { action: 'set-flight', flightId: '1', lineup: ['2', '1'] }, 'each Cube once, in pod order');
+  assert.deepEqual(
+    actions.flightOverridesBody('1', {
+      locks: [
+        { playerId: '3', cubeId: '1' },
+        { playerId: '4', cubeId: '1' },
+        { playerId: '3', cubeId: '2' },
+      ],
+    }),
+    {
+      action: 'set-flight',
+      flightId: '1',
+      locks: [
+        { playerId: '3', cubeId: '2' },
+        { playerId: '4', cubeId: '1' },
+      ],
+    },
+    'one lock a player, the last one given',
+  );
+  const edit = { kind: 'seat', playerId: '3', table: 2, extra: 'not sent' } as const;
+  assert.deepEqual(actions.editSeatingBody('1', edit), { action: 'edit-seating', flightId: '1', edit: { kind: 'seat', playerId: '3', table: 2 } });
+  assert.equal(actions.moveToPodBody('5', '5', '3'), null, 'a move to the same pod is nothing to send');
+  assert.deepEqual(actions.setPodCubeBody('5', '2'), { action: 'set-pod-cube', podId: '5', cubeId: '2' });
+  assert.deepEqual(actions.setPodCubeBody('5', '2', '6'), { action: 'set-pod-cube', podId: '5', cubeId: '2', swapWith: '6' });
+  assert.deepEqual(actions.setPodCubeBody('5', '2', '5'), { action: 'set-pod-cube', podId: '5', cubeId: '2' }, 'a pod never swaps with itself');
+  assert.deepEqual(actions.repairBody('5', 2, { reopen: [], pullIn: [], pairs: [] }), { action: 'repair', podId: '5', round: 2 }, 'empty lists are left out');
+  assert.deepEqual(actions.repairBody('5', 2, { reopen: ['3', '3'] }), { action: 'repair', podId: '5', round: 2, reopen: ['3'] });
+  assert.deepEqual(actions.reseatBody('5', ['4', '3', '4']), { action: 'reseat', podId: '5', order: ['4', '3'] });
+  assert.equal(actions.settingsBody({}), null, 'nothing set is nothing to send');
+  assert.deepEqual(actions.settingsBody({ roundMinutes: 50 }), { action: 'settings', roundMinutes: 50 });
+});
+
+test('each co-host link draws its own token, and an empty label is left out', () => {
+  const source = ids();
+  const first = actions.cohostBody(source, '  Rook  ');
+  const second = actions.cohostBody(source, '   ');
+  assert.ok(first.action === 'cohost' && second.action === 'cohost');
+  assert.equal(first.label, 'Rook');
+  assert.ok(!('label' in second));
+  assert.notEqual(first.token, second.token);
+  assert.deepEqual(source.drawn.tokens, [first.token, second.token]);
+  assert.equal(source.drawn.actionIds.length, 0, 'the action id comes at the seal');
 });
 
 test('removing players names each once', () => {
@@ -323,6 +421,9 @@ test('the policy rows follow the storage and retry tables of section 6.4', () =>
   assert.deepEqual(PLAYER_ACTIONS.filter((kind) => POLICY.player[kind].replaces), ['ballot']);
   assert.deepEqual(PLAYER_ACTIONS.filter((kind) => POLICY.player[kind].askAfterReload), ['drop']);
   assert.deepEqual(HOST_ACTIONS.filter((kind) => POLICY.host[kind].adds).sort(), ['cohost', 'timer']);
+  // Dropped when their tries run out, never held for a later Send now: a lost one-time token, and a delete.
+  assert.deepEqual(HOST_ACTIONS.filter((kind) => POLICY.host[kind].dropLate).sort(), ['cohost', 'delete']);
+  assert.deepEqual(PLAYER_ACTIONS.filter((kind) => POLICY.player[kind].dropLate), []);
   assert.equal(actions.policyFor('host', 'toString'), null);
   assert.equal(actions.policyFor('player', 'fire'), null);
   assert.equal(actions.policyFor('player', 'report'), POLICY.player.report);
@@ -334,6 +435,12 @@ test('each pod fix names its target, and no other action does', () => {
   assert.deepEqual(actions.fixFor(actions.reinstateBody('5', '3')), { kind: 'player', podId: '5', playerId: '3' });
   assert.deepEqual(actions.fixFor(actions.addLateBody('5', '8')), { kind: 'late', podId: '5', playerId: '8' });
   assert.deepEqual(actions.fixFor({ action: 'set-pod-cube', podId: '5', cubeId: '2' }), { kind: 'pod-cube', podId: '5' });
+  assert.deepEqual(actions.fixFor(actions.setPodCubeBody('5', '2')), { kind: 'pod-cube', podId: '5' });
+  assert.deepEqual(actions.fixFor(actions.setPodCubeBody('5', '2', '6')), { kind: 'pod-cube', podId: '5', withPodId: '6' }, 'a swap is checked against both pods');
+  for (const body of [actions.removeFromPodBody('5', '3'), actions.moveToPodBody('5', '6', '3'), actions.repairBody('5', 2), actions.reseatBody('5', ['3', '4']), actions.stageBody('1')]) {
+    assert.ok(body !== null);
+    assert.equal(actions.fixFor(body), null);
+  }
   assert.equal(actions.fixFor(actions.fireBody('1')), null);
 });
 

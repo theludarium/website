@@ -9,7 +9,7 @@ export type PodFix =
   | { kind: 'match'; podId: string; round: number; playerId: PlayerId }
   | { kind: 'player'; podId: string; playerId: PlayerId }
   | { kind: 'late'; podId: string; playerId: PlayerId }
-  | { kind: 'pod-cube'; podId: string };
+  | { kind: 'pod-cube'; podId: string; withPodId?: string };
 
 // ---------- small readers ----------
 
@@ -42,7 +42,7 @@ function droppedAfter(pod: PodView, playerId: PlayerId | null): number | null {
  * `match` (`set-result`): that player's match in that round, the round's stale flag, and both players' drops.
  * `player` (`drop`, `reinstate`): that player's drop and missed rounds, and the latest round number.
  * `late` (`add-late`): the pod's player ids, the latest round number, and whether the player sits in any pod of
- * the flight. `pod-cube` (`set-pod-cube`): the pod's Cube.
+ * the flight. `pod-cube` (`set-pod-cube`): the pod's Cube, and with `withPodId` (a swap) that pod's Cube too.
  */
 export function podFixMark(snapshot: Snapshot, fix: PodFix): string {
   const pod = podOf(snapshot, fix.podId);
@@ -73,7 +73,8 @@ export function podFixMark(snapshot: Snapshot, fix: PodFix): string {
       return JSON.stringify(['late', pod.state.players.map((player) => player.id), latestRound(pod), seated]);
     }
     case 'pod-cube':
-      return JSON.stringify(['pod-cube', pod.cubeId]);
+      if (fix.withPodId === undefined) return JSON.stringify(['pod-cube', pod.cubeId]);
+      return JSON.stringify(['pod-cube', pod.cubeId, podOf(snapshot, fix.withPodId)?.cubeId ?? 'no-pod']);
     default:
       return JSON.stringify(['unknown']);
   }

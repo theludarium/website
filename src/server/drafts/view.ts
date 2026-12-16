@@ -512,19 +512,22 @@ function hostView(
 }
 
 /**
- * One flight for hosts, overrides as stored. Once closed, as the close leaves it: the overrides, proposal and
- * lineupBy null (locks empty), summary notes empty (totals stay), and no entry with a ballot or enteredBy.
+ * One flight for hosts, overrides as stored, less a lock or featured seat of a player no longer entered (staging
+ * does not read those, and set-flight refuses a new one). Once closed, as the close leaves it: the overrides, proposal
+ * and lineupBy null (locks empty), summary notes empty (totals stay), and no entry with a ballot or enteredBy.
  */
 function hostFlight(row: HostFlightRow, entries: EntryRow[], input: StageInput | null, closed: boolean): HostFlightView {
   const summary = objectOf<StagingSummary>(row.summary);
+  const entered = new Set(entries.map((entry) => String(entry.player_id)));
+  const featured = closed ? null : lockOf(parsed(row.featured));
   return {
     id: String(row.id),
     status: row.status,
     seed: row.seed,
     podCount: closed ? null : row.pod_count,
     lineup: closed ? null : idListOrNull(row.lineup),
-    locks: closed ? [] : locksOf(row.locks),
-    featured: closed ? null : lockOf(parsed(row.featured)),
+    locks: closed ? [] : locksOf(row.locks).filter((lock) => entered.has(lock.playerId)),
+    featured: featured !== null && entered.has(featured.playerId) ? featured : null,
     input,
     proposal: closed ? null : objectOf<StoredProposal>(row.proposal),
     stale: row.proposal_stale === 1,

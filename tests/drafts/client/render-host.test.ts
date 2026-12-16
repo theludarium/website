@@ -10,6 +10,7 @@ import { HOST_ACT, SCORE_KEYS } from '../../../src/lib/drafts/client/acts.ts';
 import { moment, MOMENTS, poison, POISON_MARK, poisonNames } from '../../../src/lib/drafts/client/fixtures.ts';
 import { previewOpen } from '../../../src/lib/drafts/client/host-engine.ts';
 import { attention, closeBlockers, hostNow } from '../../../src/lib/drafts/client/host-now.ts';
+import { planModel } from '../../../src/lib/drafts/client/host-plan.ts';
 import { plain } from '../../../src/lib/drafts/client/html.ts';
 import type { HostModel, HostSheet, HostUi } from '../../../src/lib/drafts/client/model.ts';
 import { HOST_LABEL, keyOf, qrPicture, renderHost } from '../../../src/lib/drafts/client/render-host.ts';
@@ -23,7 +24,20 @@ const L = HOST_LABEL;
 const DASH = new RegExp(`[${String.fromCodePoint(0x2013)}${String.fromCodePoint(0x2014)}]`);
 const TABS = ['now', 'door', 'players', 'seats', 'more'] as const;
 const OUTER = ['top', 'banner', 'strip', 'main', 'side', 'status', 'nav', 'sheet'];
-const NESTED = ['door.qr', 'door.add', 'seats.plan', 'seats.add'];
+const NESTED = ['door.qr', 'door.add', 'seats.plan', 'seats.add', 'sheet.form', 'lost.rescue', 'lost.key', 'lost.take'];
+/** Each text field and the one part that may hold it, so typing is never wiped by a repaint of anything else. */
+const FIELD_HOME: Record<string, string> = {
+  addName: 'door.add|seats.add',
+  cubeName: 'door.add|seats.add',
+  pasted: 'main',
+  renameHandle: 'sheet.form',
+  cohostLabel: 'sheet.form',
+  setTitle: 'sheet.form',
+  setMinutes: 'sheet.form',
+  rescueCode: 'lost.rescue',
+  rescueLabel: 'lost.rescue',
+  takeCode: 'lost.take',
+};
 const ACTS = new Set<string>(Object.values(HOST_ACT));
 const ORIGIN = 'https://theludarium.com';
 const TOKEN = 'Tk'.repeat(21) + 'T';
@@ -44,9 +58,14 @@ function modelOf(snapshot: Snapshot | null, over: Over = {}): HostModel {
   const flight = snapshot?.host?.flights.find((item) => item.status === 'open') ?? null;
   let preview: HostModel['preview'] = null;
   if (flight !== null) preview = previewOpen(flight, null);
+  const shown = ui({ linkState: snapshot?.host ? 'live' : 'dead', ...over.ui });
+  // The plan fields come from the same call the controller makes.
+  const plan = planModel(snapshot?.host ?? null, shown, null);
   return {
+    ...plan,
+    ...over,
     snapshot,
-    ui: ui({ linkState: snapshot?.host ? 'live' : 'dead', ...over.ui }),
+    ui: shown,
     net: over.net ?? { conn: 'ok', lastGoodAt: nowMs - 3000 },
     pending: over.pending ?? [],
     offsetMs: over.offsetMs ?? 0,
@@ -103,10 +122,21 @@ function check(parts: Parts, where: string, hostile = false): void {
     for (const input of text.matchAll(/<input\b((?:"[^"]*"|[^">])*)>/g)) {
       const id = /\sid="([^"]+)"/.exec(input[1]);
       assert.ok(id !== null && text.includes(`<label class="dr-label" for="${id[1]}">`), `${at}: a field with no label`);
-      const field = /\sdata-field="(addName|cubeName|pasted)"/.exec(input[1])?.[1] ?? null;
-      assert.ok(field !== null, `${at}: a field the controller does not know`);
-      // The paste box lives on the screens with no console, which are all of `main`.
-      assert.ok(field === 'pasted' ? name === 'main' : name === 'door.add' || name === 'seats.add', `${at}: a field outside its own part`);
+      const field = /\sdata-field="([^"]*)"/.exec(input[1])?.[1] ?? null;
+      if (field === null) {
+        // Two inputs carry no field name: the host key, which the controller reads only at the tap and never
+        // keeps, and a link shown to be copied, which is read only.
+        const key = /\sdata-host-key/.test(input[1]);
+        assert.ok(key || /\sreadonly/.test(input[1]), `${at}: a field the controller does not know`);
+        if (key) {
+          assert.equal(name, 'lost.key', `${at}: the host key field outside its own part`);
+          assert.ok(!/\svalue=/.test(input[1].replace(/"[^"]*"/g, '""')), `${at}: the host key field is drawn with a value`);
+        }
+      } else {
+        assert.ok(Object.hasOwn(FIELD_HOME, field), `${at}: a field the controller does not know (${field})`);
+        // The paste box lives on the screens with no console, which are all of `main`.
+        assert.ok(FIELD_HOME[field].split('|').includes(name), `${at}: field ${field} outside its own part`);
+      }
       for (const describes of /\saria-describedby="([^"]+)"/.exec(input[1])?.[1].split(' ') ?? []) assert.ok(text.includes(`id="${describes}"`), `${at}: ${describes} is not on the page`);
     }
     for (const image of text.matchAll(/<img\b((?:"[^"]*"|[^">])*)>/g)) assert.ok(/\salt=""/.test(image[1]), `${at}: a picture with no alt`);
@@ -117,7 +147,7 @@ function check(parts: Parts, where: string, hostile = false): void {
       assert.ok(!DASH.test(plain(part)), `${at}: a dash in the text`);
       assert.ok(!/(^|[^\w-])cubes?(?![\w-])/.test(said.replace(/theludarium\.com\/cube-commonwealth\/\S*/g, '')), `${at}: a lowercase Cube word: ${/.{0,30}\bcubes?\b.{0,30}/.exec(said)?.[0]}`);
       assert.ok(!/\b(flight|ballot|stage[ds]?|proposal)\b/i.test(said), `${at}: a code word on the page: ${/.{0,30}\b(flight|ballot|stage[ds]?|proposal)\b.{0,30}/i.exec(said)?.[0]}`);
-      assert.ok(!/\bthe host\b/i.test(said.replace(/The host (gave|featured|placed|moved|seated)[^.]*\./g, '')), `${at}: "the host" in the text`);
+      assert.ok(!/\bthe host\b/i.test(said.replace(/The host (gave|featured|placed|moved|seated)[^.]*\./g, '').replace(/\bthe host (key|link)\b/gi, '')), `${at}: "the host" in the text: ${/.{0,30}\bthe host\b.{0,30}/i.exec(said)?.[0]}`);
     }
   }
   const ids = [...all(parts).matchAll(/\sid="([^"]+)"/g)].map((m) => m[1]).filter((id) => !/^dr-pod-/.test(id));
@@ -127,8 +157,12 @@ function check(parts: Parts, where: string, hostile = false): void {
   for (const name of NESTED) if (parts[name] !== null) assert.ok(holders.has(name), `${where}: nested part ${name} has no holder`);
   for (const name of holders) assert.ok(NESTED.includes(name), `${where}: holder ${name} is not a part the render returns`);
   for (const name of holders) assert.ok(parts[name] !== null, `${where}: holder ${name} is left empty`);
-  assert.ok(!/data-part=/.test(NESTED.map((name) => parts[name]?.html ?? '').join('')), `${where}: a nested part holds another`);
-  assert.ok(!/data-part=/.test(['top', 'banner', 'strip', 'side', 'status', 'nav', 'sheet'].map((name) => parts[name]?.html ?? '').join('')), `${where}: a holder outside main`);
+  // One nested part may hold another: the take-over form holds the host key field, so a refusal redraws the form and leaves the key alone.
+  assert.deepEqual([...NESTED.map((name) => parts[name]?.html ?? '').join('').matchAll(/data-part="([^"]+)"/g)].map((m) => m[1]).filter((name) => name !== 'lost.key'), [], `${where}: a nested part holds another`);
+  assert.ok(!/data-part=/.test(['top', 'banner', 'strip', 'side', 'status', 'nav'].map((name) => parts[name]?.html ?? '').join('')), `${where}: a holder outside main and the sheet`);
+  // The sheet holds one form at most, and nothing else.
+  assert.deepEqual([...(parts.sheet?.html ?? '').matchAll(/data-part="([^"]+)"/g)].map((m) => m[1]).filter((name) => name !== 'sheet.form'), [], `${where}: the sheet holds a part that is not its form`);
+  for (const name of ['lost.rescue', 'lost.key', 'lost.take']) if (parts[name] !== null) assert.ok(/data-part="lost\./.test(parts.main?.html ?? '') || /data-part="lost\.key"/.test(parts['lost.rescue']?.html ?? ''), `${where}: ${name} with no lost screen`);
 }
 
 /** Every sheet this snapshot can open, with ids from the snapshot itself. */
@@ -202,7 +236,10 @@ test('the Now card on the page is the one hostNow worked out, with one Lamplight
       const said = words(parts, name);
       assert.ok(said.includes(card.text), `${m.name} [${name}]: ${card.text}`);
       for (const act of [card.main, ...card.also]) if (act !== null) assert.ok(said.includes(act.label), `${m.name} [${name}]: ${act.label}`);
-      for (const item of items) assert.ok(said.includes(item.text), `${m.name} [${name}]: ${item.text}`);
+      // A pod the card is already about, with the card's own button, is not said a second time in the list.
+      const onCard = (item: (typeof items)[number]): boolean =>
+        (item.kind === 'ready' || item.kind === 'time') && card.pods.length === 1 && card.main !== null && item.acts.length === 1 && item.acts[0].act === card.main.act && item.acts[0].args.pod === card.pods[0];
+      for (const item of items) if (!onCard(item)) assert.ok(said.includes(item.text), `${m.name} [${name}]: ${item.text}`);
       for (const line of card.others) assert.ok(said.includes(line.text), `${m.name} [${name}]: ${line.text}`);
     }
     for (const tab of TABS) {
@@ -292,7 +329,11 @@ test('a snapshot with no host part shows no control and nothing private', () => 
           const at = `${m.name} ${who} ${linkState} ${tab}`;
           check(parts, at);
           assert.deepEqual([parts.nav, parts.side, parts.strip, parts.sheet, parts['door.qr'], parts['seats.plan']], [null, null, null, null, null, null], at);
-          assert.ok(acts(parts).every((act) => act === HOST_ACT.forgetLink || act === HOST_ACT.pasteOpen), `${at}: ${acts(parts).join(' ')}`);
+          // M2: a live draft also offers the take-over with the host key. Closed, the form is not drawn at all.
+          const takeOver: boolean = linkState !== 'live' && snapshot.draft.status === 'live';
+          assert.ok(acts(parts).every((act) => act === HOST_ACT.forgetLink || act === HOST_ACT.pasteOpen || (takeOver && act === HOST_ACT.rescueOpen)), `${at}: ${acts(parts).join(' ')}`);
+          assert.equal(acts(parts).includes(HOST_ACT.rescueOpen), takeOver, `${at}: the take-over offer`);
+          assert.deepEqual([parts['lost.rescue'], parts['lost.key'], parts['lost.take'], parts['sheet.form']], [null, null, null, null], `${at}: no form until it is asked for`);
           assert.ok(!all(parts).includes(TOKEN), `${at}: the host link`);
           // The one field is the paste box, on the screens that say the link is missing or dead.
           const fields = [...all(parts).matchAll(/data-field="([^"]+)"/g)].map((found) => found[1]);
@@ -306,7 +347,9 @@ test('a snapshot with no host part shows no control and nothing private', () => 
   const none = renderHost(modelOf(null, { ui: { linkState: 'none' } }));
   check(none, 'no draft');
   assert.ok(words(none).includes(L.noDraftHead));
-  assert.deepEqual(acts(none), [HOST_ACT.pasteOpen]);
+  // M2: the screen with no draft also takes a door code, to find the draft to take over.
+  assert.deepEqual(acts(none).sort(), [HOST_ACT.pasteOpen, HOST_ACT.takeOver].sort());
+  assert.deepEqual([...all(none).matchAll(/data-field="([^"]+)"/g)].map((found) => found[1]).sort(), ['pasted', 'takeCode']);
   assert.ok(!words(none).includes(L.linksHead), 'no list with no stored link');
   const opening = renderHost(modelOf(null, { ui: { linkState: 'live' } }));
   check(opening, 'opening');
@@ -453,7 +496,9 @@ test('the Seats tab shows what Seat everyone would do, then the pods', () => {
   check(none, 'no preview yet');
   // A stored plan shows its own tables.
   const stored = renderHost(modelOf(moment('found-plan').views.host, { ui: { tab: 'seats' } }));
-  assert.ok((stored['seats.plan']?.html.match(/class="dr-pod-table\b/g) ?? []).length >= 1);
+  // M2: the stored plan is a review, one card a pod, each with its own way in.
+  assert.ok((stored['seats.plan']?.html.match(/dr-h-plan-pod\b/g) ?? []).length >= 1);
+  assert.ok(acts(stored, 'seats.plan').includes(HOST_ACT.tableOpen));
   assert.ok(acts(stored, 'seats.plan').includes(HOST_ACT.unstage));
   // One Cube: no pod count of Cubes to pick from, nobody to chase for a ranking.
   const one = renderHost(modelOf(moment('twelve-one-cube').views.host, { ui: { tab: 'seats' } }));
@@ -796,4 +841,177 @@ test('the practice round tool offers both ways, and the bar keeps its chips in o
   const top = renderHost(modelOf(practice)).top?.html ?? '';
   assert.match(top, /^<h2 class="dr-title">[^<]*<\/h2><span class="dr-h-topchips">(<span class="dr-chip[^"]*">[^<]+<\/span>){3}<\/span>$/);
   assert.equal(HOST_LABEL.planReload.includes('Reload'), true);
+});
+
+// ---------- M2 ----------
+
+/** Every M2 sheet this snapshot can open, with ids from the snapshot itself. */
+function m2SheetsFor(snapshot: Snapshot): HostSheet[] {
+  const host = snapshot.host;
+  if (host === null || host === undefined) return [];
+  const out: HostSheet[] = [{ kind: 'cohost' }, { kind: 'new-link', label: 'Co-host 2' }, { kind: 'settings' }, { kind: 'save-link' }];
+  for (const link of host.links) out.push({ kind: 'revoke', hostId: link.id });
+  for (const player of snapshot.players.slice(0, 2)) out.push({ kind: 'rename', playerId: player.id });
+  const flight = host.flights.find((item) => item.status === 'open' || item.status === 'staged') ?? null;
+  if (flight !== null) {
+    out.push({ kind: 'lineup', flightId: flight.id });
+    for (const player of snapshot.players.slice(0, 2)) out.push({ kind: 'place', flightId: flight.id, playerId: player.id });
+  }
+  const seating = flight !== null && flight.status === 'staged' ? (flight.proposal?.seating ?? null) : null;
+  if (flight !== null && seating !== null) {
+    for (const table of seating.tables) {
+      out.push({ kind: 'table', flightId: flight.id, table: table.table });
+      const seat = table.seats[1] ?? table.seats[0];
+      if (seat === undefined) continue;
+      out.push({ kind: 'seat', flightId: flight.id, playerId: seat });
+      for (const other of seating.tables) if (other.table !== table.table) out.push({ kind: 'seat-move', flightId: flight.id, playerId: seat, table: other.table });
+    }
+    for (const id of seating.unseated) out.push({ kind: 'seat', flightId: flight.id, playerId: id });
+  }
+  for (const pod of snapshot.pods) {
+    const seat = pod.state.players[0]?.id ?? '1';
+    out.push({ kind: 'pod-cube', podId: pod.id }, { kind: 'move', podId: pod.id, playerId: seat }, { kind: 'reseat', podId: pod.id });
+    if (pod.state.rounds.length > 0) out.push({ kind: 'repair', podId: pod.id, round: pod.state.rounds.length });
+  }
+  return out;
+}
+
+/** The UI state a controller holds beside an M2 sheet. */
+function m2Ui(snapshot: Snapshot, sheet: HostSheet): Partial<HostUi> {
+  const pod = 'podId' in sheet ? snapshot.pods.find((item) => item.id === sheet.podId) : undefined;
+  return {
+    tab: 'seats',
+    sheet,
+    form: { renameHandle: snapshot.players[0]?.handle ?? '', cohostLabel: 'Co-host 2', setTitle: snapshot.draft.title, setMinutes: String(snapshot.draft.roundMinutes) },
+    lineup: sheet.kind === 'lineup' ? snapshot.cubes.slice(0, 2).map((cube) => cube.id) : null,
+    repair: sheet.kind === 'repair' ? { reopen: [], pullIn: [], hand: false, pairs: [], pick: null } : null,
+    reseat: sheet.kind === 'reseat' && pod !== undefined ? [...pod.state.players].sort((a, b) => a.seat - b.seat).map((player) => player.id) : null,
+  };
+}
+
+const M2_LINK = hostLink(ORIGIN, 'ABCDEFGHJK', TOKEN);
+const m2Links = (sheet: HostSheet): Over => ({ hostLink: sheet.kind === 'save-link' ? M2_LINK : null, newLink: sheet.kind === 'new-link' ? M2_LINK : null });
+
+test('M2: every new sheet draws on every moment that can open it, with a heading and a way out', () => {
+  const kinds = new Set<string>();
+  for (const m of MOMENTS) {
+    const snapshot = m.views.host;
+    for (const sheet of m2SheetsFor(snapshot)) {
+      const at = `${m.name} sheet ${JSON.stringify(sheet)}`;
+      const parts = renderHost(modelOf(snapshot, { ui: m2Ui(snapshot, sheet), ...m2Links(sheet) }));
+      check(parts, at);
+      assert.ok(parts.sheet !== null, `${at}: draws`);
+      kinds.add(sheet.kind);
+      assert.ok(/<h3\b/.test(parts.sheet.html), `${at}: has a heading`);
+      assert.ok(acts(parts, 'sheet').length > 0, `${at}: has a way out`);
+      // A sheet with fields holds them in its own part, and no other sheet has that part.
+      const form = sheet.kind === 'rename' || sheet.kind === 'cohost' || sheet.kind === 'settings';
+      if (!form) assert.equal(parts['sheet.form'], null, `${at}: no form`);
+      else if (parts['sheet.form'] !== null) assert.ok(/data-field="/.test(parts['sheet.form'].html), `${at}: the form holds its fields`);
+      // The link of a one-time sheet is in that sheet and in no other part.
+      for (const [name, part] of Object.entries(parts)) if (name !== 'sheet') assert.ok(!(part?.html ?? '').includes(TOKEN), `${at}: the link is in [${name}]`);
+      if (sheet.kind !== 'new-link' && sheet.kind !== 'save-link') assert.ok(!all(parts).includes(TOKEN), `${at}: a link in a sheet that shows none`);
+    }
+  }
+  assert.deepEqual([...kinds].sort(), ['cohost', 'lineup', 'move', 'new-link', 'place', 'pod-cube', 'rename', 'repair', 'reseat', 'revoke', 'save-link', 'seat', 'seat-move', 'settings', 'table']);
+});
+
+test('M2: the new sheets and tabs stay inert on poisoned snapshots, and a hostile form stays text', () => {
+  let drawn = 0;
+  for (const m of MOMENTS) {
+    const snapshot = m.views.host;
+    for (const hostile of [poison(snapshot), poisonNames(snapshot)]) {
+      for (const sheet of m2SheetsFor(snapshot)) {
+        const ui = { ...m2Ui(snapshot, sheet), note: POISON_MARK, form: { renameHandle: POISON_MARK, cohostLabel: POISON_MARK, setTitle: POISON_MARK, setMinutes: POISON_MARK }, formError: { field: sheet.kind === 'rename' ? 'renameHandle' : 'form', words: POISON_MARK }, lineup: [POISON_MARK], reseat: [POISON_MARK] };
+        check(renderHost(modelOf(hostile, { ui, hostLink: `${ORIGIN}/${POISON_MARK}`, newLink: `${ORIGIN}/${POISON_MARK}` })), `${m.name} poisoned ${sheet.kind}`, true);
+        drawn += 1;
+      }
+    }
+  }
+  assert.ok(drawn > 300, `${drawn} hostile sheets drawn`);
+  // The lost screens, with everything a person can type turned hostile.
+  for (const m of MOMENTS) {
+    const form = { rescueCode: POISON_MARK, rescueLabel: POISON_MARK, takeCode: POISON_MARK };
+    for (const field of ['rescueCode', 'key', 'form']) {
+      check(renderHost(modelOf(poisonNames(m.views.stranger), { ui: { linkState: 'dead', rescue: true, form, formError: { field, words: POISON_MARK } } })), `${m.name} poisoned take-over ${field}`, true);
+    }
+  }
+  check(renderHost(modelOf(null, { ui: { linkState: 'none', form: { takeCode: POISON_MARK }, formError: { field: 'takeCode', words: POISON_MARK } } })), 'poisoned no draft', true);
+});
+
+test('M2: the take-over form opens on a live draft only, and the key field never changes', () => {
+  const keys = new Set<string>();
+  for (const m of MOMENTS) {
+    const snapshot = m.views.stranger;
+    const live = snapshot.draft.status === 'live';
+    for (const linkState of ['dead', 'none'] as const) {
+      const shut = renderHost(modelOf(snapshot, { ui: { linkState } }));
+      const open = renderHost(modelOf(snapshot, { ui: { linkState, rescue: true, form: { rescueCode: 'K7M2Q' } } }));
+      const refused = renderHost(modelOf(snapshot, { ui: { linkState, rescue: true, form: { rescueCode: 'K7M2Q' }, formError: { field: 'key', words: 'That host key is not right.' } } }));
+      const at = `${m.name} ${linkState}`;
+      check(open, `${at} open`);
+      check(refused, `${at} refused`);
+      assert.equal(open['lost.rescue'] !== null, live, `${at}: the form`);
+      assert.equal(open['lost.key'] !== null, live, `${at}: the key field`);
+      assert.equal(shut['lost.key'], null, `${at}: no key field until the form opens`);
+      if (!live) continue;
+      keys.add(open['lost.key']?.html ?? '');
+      keys.add(refused['lost.key']?.html ?? '');
+      // A refusal is drawn in the form and never in the screen around it, so the typed key is never wiped.
+      assert.equal(refused.main?.html, open.main?.html, `${at}: the screen around the form is one string`);
+      assert.match(words(refused, 'lost.rescue'), /That host key is not right\./);
+      assert.deepEqual(acts(open).filter((act) => act === HOST_ACT.rescue).length, 1, `${at}: one button sends it`);
+    }
+  }
+  assert.equal(keys.size, 1, 'one string for the key field, whatever the draft and whatever was refused');
+  const key = [...keys][0];
+  assert.match(key, /type="password"/);
+  assert.match(key, /data-host-key/);
+  assert.match(key, /autocomplete="current-password"/);
+});
+
+test('M2: a part that holds a field does not change when only the snapshot changes', () => {
+  const before = moment('two-hosts').views.host;
+  const after = structuredClone(before);
+  after.version += 3;
+  after.now = new Date(Date.parse(after.now) + 60_000).toISOString();
+  after.players = after.players.slice(0, 3);
+  const form = { renameHandle: 'Junip', cohostLabel: 'Door', setTitle: 'A new title', setMinutes: '4' };
+  for (const sheet of [{ kind: 'rename', playerId: before.players[0].id }, { kind: 'cohost' }, { kind: 'settings' }] as HostSheet[]) {
+    const draw = (snapshot: Snapshot) => renderHost(modelOf(snapshot, { ui: { tab: 'more', sheet, form } }));
+    const a = draw(before);
+    const b = draw(after);
+    assert.ok(a['sheet.form'] !== null, `${sheet.kind}: the form draws`);
+    assert.equal(b['sheet.form']?.html, a['sheet.form'].html, `${sheet.kind}: the form is one string across a poll`);
+    for (const value of Object.values(form)) if (a['sheet.form'].html.includes(`value="${value}"`)) return;
+  }
+  assert.fail('no form showed what was typed');
+});
+
+test('M2: the More tab holds the links, the settings and the activity list, and a flagged report is on the Now card', () => {
+  const two = moment('two-hosts').views.host;
+  const more = renderHost(modelOf(two, { ui: { tab: 'more' } }));
+  check(more, 'two-hosts more');
+  for (const act of [HOST_ACT.cohostOpen, HOST_ACT.revoke, HOST_ACT.settingsOpen, HOST_ACT.closeLater, HOST_ACT.deleteDraft]) assert.ok(acts(more, 'main').includes(act), `the More tab offers ${act}`);
+  assert.match(words(more), /Okafor at the door/);
+  assert.match(words(more), /Spare tablet/);
+  // A co-host is not offered what only the main host may do.
+  const co = structuredClone(two);
+  assert.ok(co.host);
+  co.host.role = 'cohost';
+  const coMore = renderHost(modelOf(co, { ui: { tab: 'more' } }));
+  for (const act of [HOST_ACT.revoke, HOST_ACT.deleteDraft, HOST_ACT.close]) assert.ok(!acts(coMore).includes(act), `a co-host is not offered ${act}`);
+  const flagged = moment('flagged').views.host;
+  const now = renderHost(modelOf(flagged));
+  check(now, 'flagged now');
+  assert.match(words(now, 'side'), /Check this report/);
+  assert.ok(acts(now, 'side').includes(HOST_ACT.flagOk));
+  const hidden = attention(flagged, namesOf(flagged), Date.parse(flagged.now), []).filter((item) => item.kind === 'flag').map((item) => item.key);
+  assert.equal(hidden.length, 1);
+  assert.ok(!/Check this report/.test(words(renderHost(modelOf(flagged, { ui: { hidden } })), 'side')), '"Looks right" hides it');
+  // The edited plan shows its checks and a way into every seat.
+  const plan = renderHost(modelOf(moment('plan-edited').views.host, { ui: { tab: 'seats' } }));
+  check(plan, 'plan-edited seats');
+  for (const act of [HOST_ACT.seatOpen, HOST_ACT.tableOpen, HOST_ACT.stage, HOST_ACT.fire, HOST_ACT.unstage, HOST_ACT.tableAdd]) assert.ok(acts(plan, 'seats.plan').includes(act), `the plan offers ${act}`);
+  assert.match(words(plan, 'seats.plan'), /No seat yet/);
 });

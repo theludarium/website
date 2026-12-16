@@ -848,6 +848,27 @@ test('a host start-round tries for 20 seconds, then is held: a late clock is wor
   assert.deepEqual(saves(fx), [], 'a host write other than set-result is never stored');
 });
 
+test('a co-host link and a delete are dropped when their tries run out, never held: Send now could not bring the token back, and a delete needs a fresh confirm', () => {
+  for (const kind of ['cohost', 'delete']) {
+    const m = hosting();
+    let fx = queue(m, write('h1', 'host', kind), 2_000);
+    assert.deepEqual(posts(fx), ['h1']);
+    let done: Settled | null = null;
+    let at = 2_000;
+    for (let i = 0; i < 40 && done === null; i += 1) {
+      fx = m.send(answer('write', NET, at, at + 12_000, 'h1'));
+      done = settled(fx, 'h1');
+      if (done !== null) break;
+      at = retryAt(m);
+      assert.deepEqual(posts(m.send({ type: 'timer', at })), ['h1'], kind);
+    }
+    assert.deepEqual(done, { ok: false, status: 0, error: 'discarded', message: 'Not sent. Try again.' }, kind);
+    assert.deepEqual(m.state.outbox, [], kind);
+    assert.deepEqual(pendingOf(m.state), [], `${kind}: nothing is left to send later`);
+    assert.deepEqual(posts(m.send({ type: 'send-now', id: 'h1', at: at + 60_000 })), [], kind);
+  }
+});
+
 // ---------- what each answer does (section 6.5) ----------
 
 test('200: adopt the snapshot and settle; repeated is success; an unchanged version is quiet', () => {

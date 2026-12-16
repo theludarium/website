@@ -629,7 +629,8 @@ test('host: the input leaves out NULL overrides (locks as none) and a lock or fe
   ];
   db.exec(`UPDATE draft_flights SET locks = '${JSON.stringify(locks)}', featured = '{"playerId":"9","cubeId":"3"}'`);
   flight = snapshot(await read(db, hosting(T.host))).host?.flights[0];
-  assert.deepEqual([flight?.locks, flight?.featured], [locks, { playerId: '9', cubeId: '3' }]);
+  // Hosts do not see a lock or featured seat of a player who is not entered: a page would send it back and be refused.
+  assert.deepEqual([flight?.locks, flight?.featured], [[{ playerId: '1', cubeId: '1' }], null]);
   assert.deepEqual(flight?.input, { seed: FLIGHT_SEED, cubes: OPEN_INPUT.cubes, players: OPEN_INPUT.players, locks: [{ playerId: '1', cubeId: '1' }] });
 
   db.exec(`UPDATE draft_flights SET featured = '{"playerId":"4","cubeId":"3"}'`);

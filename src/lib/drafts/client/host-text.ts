@@ -1,7 +1,7 @@
 // The host console's words for refusals (lane F; host pages only): seat planning, seat edits and the seat checks,
 // each in our own page sentences. The engine's own tables say "flight", "table" and "ballot"; the page says "pod",
 // "ranking" and "seat plan" (section 1.3), so every code has a sentence here and the engine's is never shown.
-// Imported only by render-host.ts and the host controller, never by a player bundle (rule R10). The tables are typed
+// Imported only by render-host.ts, the render-host-*.ts files and the host controller, never by a player bundle (rule R10). The tables are typed
 // by the engine's code lists, so a new engine code fails to compile until it has words.
 // Spec: docs/drafts/PAGES.md sections 1.3, 4.5, 4.6 and 15.
 import type { CheckCode, EditErrorCode, Names, PlayerId, StageErrorCode } from '../types.ts';
@@ -68,6 +68,29 @@ export const HOST_POD_MESSAGES: Readonly<Record<string, string>> = {
   'round-open': 'This round still has an open match. Enter every result first.',
   'open-dispute': 'Two scores for one match still differ. Settle that first.',
   'host-only': 'That needs a host link.',
+  // M2: what a re-pair can be refused for.
+  'nothing-to-repair': 'Nothing to pair again. Every player in this round has a match.',
+  'match-has-result': 'That match already has a result. Clear the result first.',
+  'bad-pairs': 'Those pairs must cover each open player exactly once.',
+  'not-paired': 'That player has no match in that round.',
+  'in-round': 'That player already has a match this round.',
+  dropped: 'That player has dropped. Bring them back first.',
+};
+
+/**
+ * M2. The host page's own words for shared refusals a host reads differently from a player, by code. The host
+ * controller's `wordsOf` checks this table before the shared words, and only for a refusal with no `from`.
+ */
+export const HOST_PAGE_MESSAGES: Readonly<Record<string, string>> = {
+  'in-use': 'Another pod has that Cube. Swap the two pods instead.',
+  started: 'A round has been paired, so that can no longer change.',
+  order: 'The seat order changed first. Here is the latest.',
+  'own-link': 'You cannot turn off the link you are using.',
+  links: 'This draft has as many host links as it can hold. Turn one off first.',
+  closes: 'Pick a later time, up to 72 hours after the draft began.',
+  fired: 'Seats are out, so that can no longer change.',
+  'host-key': 'That host key is not right.',
+  door: 'That door code did not match a live draft.',
 };
 
 const EXTRA = { stage: HOST_STAGE_MESSAGES, edit: HOST_EDIT_MESSAGES, pod: HOST_POD_MESSAGES } as const;

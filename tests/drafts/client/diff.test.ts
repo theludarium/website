@@ -159,6 +159,18 @@ test('set-pod-cube: the mark covers only that pod Cube', () => {
   assert.equal(podFixMark(withPod(base, '11', (p) => ((p.state.rounds[1].matches[0].result = win), p)), fix), mark, 'results keep coming in');
 });
 
+test('set-pod-cube with a swap: the mark covers both pods Cubes', () => {
+  const base = playing();
+  const fix: PodFix = { kind: 'pod-cube', podId: '11', withPodId: '12' };
+  const mark = podFixMark(base, fix);
+  assert.notEqual(mark, podFixMark(base, { kind: 'pod-cube', podId: '11' }), 'a swap is not the plain change');
+  assert.notEqual(podFixMark(withPod(base, '11', (p) => ((p.cubeId = '9'), p)), fix), mark, 'this pod changed its Cube');
+  assert.notEqual(podFixMark(withPod(base, '12', (p) => ((p.cubeId = '9'), p)), fix), mark, 'the other pod changed its Cube');
+  assert.equal(podFixMark(withPod(base, '11', (p) => ((p.state.rounds[1].matches[0].result = win), p)), fix), mark, 'results keep coming in');
+  assert.doesNotThrow(() => podFixMark(base, { kind: 'pod-cube', podId: '11', withPodId: 'no-such-pod' }));
+  assert.notEqual(podFixMark(base, { kind: 'pod-cube', podId: '11', withPodId: 'no-such-pod' }), mark);
+});
+
 test('a mark for a pod or a match that is gone is its own text, never an error', () => {
   const base = playing();
   const fixes: PodFix[] = [MATCH_FIX, { kind: 'player', podId: '11', playerId: '3' }, { kind: 'late', podId: '11', playerId: '7' }, { kind: 'pod-cube', podId: '11' }];

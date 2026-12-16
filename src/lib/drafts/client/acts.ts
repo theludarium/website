@@ -1,8 +1,8 @@
 // The names of every tap on the Cube drafts pages, and the score keys. This file is the whole contract between the
 // render modules, which write a name into `data-act`, and the controllers, which act on it. Data only, no markup.
 // A control carries its arguments in `data-id`, `data-cube`, `data-pod`, `data-round`, `data-player` or `data-value`.
-// Each key's value is the key in kebab case. Every act here is M1; a later control adds its own constant when it is
-// built. Owned by the orchestrator after step 0: a new act name goes through it.
+// Each key's value is the key in kebab case. The M1 acts come first in each table and the M2 acts ("hosts can fix
+// anything") follow under their own headings. Owned by the orchestrator after step 0: a new act name goes through it.
 // Spec: docs/drafts/PAGES.md sections 14 and 15 (the three act tables).
 import type { ResultInput } from '../types.ts';
 
@@ -98,6 +98,18 @@ export const PLAYER_ACT = {
   discard: 'discard',
   /** Closes the open sheet. */
   closeSheet: 'close-sheet',
+
+  // ---------- M2: the me sheet (sections 3.14 and 3.15) ----------
+  /** Sheet `rename`. */
+  rename: 'rename',
+  /** Reads `ui.newName`: sends `rename`. */
+  renameYes: 'rename-yes',
+  /** Reads the other-player sheet's wanted name: sends `rename` with it. */
+  renameTo: 'rename-to',
+  /** Sheet `leave`. */
+  leave: 'leave',
+  /** Sends `leave`. */
+  leaveYes: 'leave-yes',
 } as const;
 
 /** Taps on the host console. */
@@ -252,6 +264,134 @@ export const HOST_ACT = {
   discard: 'discard',
   /** Closes the open sheet. */
   closeSheet: 'close-sheet',
+
+  // ---------- M2 plan: the Seats tab, open and staged (section 4.5) ----------
+  /** `data-id` (flight): sheet `lineup`. */
+  lineupOpen: 'lineup-open',
+  /** `data-cube`: local, puts the Cube in or out of `ui.lineup`. */
+  lineupToggle: 'lineup-toggle',
+  /** Reads `ui.lineup` and the open sheet's flight: sends `set-flight` with the lineup. */
+  lineupSave: 'lineup-save',
+  /** `data-id` (flight): sends `set-flight` with a null lineup, so the vote chooses. */
+  lineupAuto: 'lineup-auto',
+  /** `data-id` (flight) and `data-value` (index into `extras.alternatives`): sends `set-flight` with that lineup, then `stage`. */
+  useLineup: 'use-lineup',
+  /** `data-player`: sheet `place`. */
+  placeOpen: 'place-open',
+  /** `data-player` and `data-cube`: sends `set-flight` with that lock added. */
+  placeAt: 'place-at',
+  /** `data-player`: sends `set-flight` with that player's lock gone. */
+  placeClear: 'place-clear',
+  /** `data-player` and `data-cube`: sends `set-flight` with the featured seat. */
+  featureAt: 'feature-at',
+  /** Sends `set-flight` with no featured seat. */
+  featureClear: 'feature-clear',
+  /** `data-id` (flight): sends `stage`. Also 'Plan again'. */
+  stage: 'stage',
+  /** `data-id` (flight): local, sets `ui.planKept`. */
+  keepPlan: 'keep-plan',
+  /** `data-player`: sheet `seat`. */
+  seatOpen: 'seat-open',
+  /** `data-player` and `data-value` (pod number in the plan): sheet `seat-move`. */
+  seatMove: 'seat-move',
+  /** `data-player` and `data-value` (pod number): sends `edit-seating` seat. */
+  seatMoveYes: 'seat-move-yes',
+  /** `data-player` and `data-id` (the other player): sends `edit-seating` swap. */
+  seatSwap: 'seat-swap',
+  /** `data-player`: sends `edit-seating` unseat. */
+  seatUnseat: 'seat-unseat',
+  /** `data-player`: sends `edit-seating` remove-player. */
+  seatRemove: 'seat-remove',
+  /** `data-player` and `data-value` (pod number): sends `edit-seating` add-player when needed, then seat. */
+  seatAdd: 'seat-add',
+  /** `data-value` (pod number in the plan): sheet `table`. */
+  tableOpen: 'table-open',
+  /** `data-value` (pod number) and `data-cube`: sends `edit-seating` set-cube. */
+  tableCube: 'table-cube',
+  /** `data-cube`: sends `edit-seating` add-table. */
+  tableAdd: 'table-add',
+  /** `data-value` (pod number): sheet `confirm`. */
+  tableRemove: 'table-remove',
+  /** `data-value` (pod number): sends `edit-seating` remove-table. */
+  tableRemoveYes: 'table-remove-yes',
+  /** `data-value` (pod number) and `data-id` (the other pod number): sends `edit-seating` swap-tables. */
+  tableSwap: 'table-swap',
+
+  // ---------- M2 fixes: the Pods tab and the Players tab (sections 4.4 and 4.6) ----------
+  /** `data-pod`: sheet `pod-cube`. */
+  podCubeOpen: 'pod-cube-open',
+  /** `data-pod` and `data-cube`: sends `set-pod-cube`. */
+  podCubeSet: 'pod-cube-set',
+  /** `data-pod` and `data-id` (the other pod): sends `set-pod-cube` with `swapWith`. */
+  podCubeSwap: 'pod-cube-swap',
+  /** `data-pod` and `data-player`: sheet `confirm`. */
+  takeOut: 'take-out',
+  /** `data-pod` and `data-player`: sends `remove-from-pod`. */
+  takeOutYes: 'take-out-yes',
+  /** `data-pod` and `data-player`: sheet `move`. */
+  moveOpen: 'move-open',
+  /** `data-pod`, `data-player` and `data-id` (the pod to move to): sends `move-to-pod`. */
+  moveTo: 'move-to',
+  /** `data-pod`: sheet `repair`. */
+  repairOpen: 'repair-open',
+  /** `data-player` and `data-value` (`reopen`, `pull`): local, in `ui.repair`. */
+  repairToggle: 'repair-toggle',
+  /** `data-value` (`auto`, `hand`): local. */
+  repairMode: 'repair-mode',
+  /** `data-player`: local, one half of a pair made by hand. */
+  repairPick: 'repair-pick',
+  /** Local: the picked player gets the bye. */
+  repairBye: 'repair-bye',
+  /** `data-value` (index into `ui.repair.pairs`): local. */
+  repairUnpair: 'repair-unpair',
+  /** Reads `ui.repair` and the open sheet: sends `repair`. */
+  repairYes: 'repair-yes',
+  /** `data-pod`: sheet `reseat`. */
+  reseatOpen: 'reseat-open',
+  /** `data-player`: local, one seat up in `ui.reseat`. */
+  reseatUp: 'reseat-up',
+  /** `data-player`: local, one seat down. */
+  reseatDown: 'reseat-down',
+  /** Reads `ui.reseat` and the open sheet: sends `reseat`. */
+  reseatSave: 'reseat-save',
+  /** `data-player`: sheet `rename`. */
+  renameOpen: 'rename-open',
+  /** Reads `ui.form.renameHandle` and the open sheet: sends `rename-player`. */
+  renameSave: 'rename-save',
+
+  // ---------- M2 links: the More tab and the lost screens (sections 2.3, 4.7 and 4.10) ----------
+  /** Sheet `cohost`. */
+  cohostOpen: 'cohost-open',
+  /** Reads `ui.form.cohostLabel`: sends `cohost`, then sheet `new-link`. */
+  cohostMake: 'cohost-make',
+  /** Copies the new co-host link. */
+  copyNewLink: 'copy-new-link',
+  /** Shares the new co-host link. */
+  shareNewLink: 'share-new-link',
+  /** `data-id` (host link id): sheet `revoke`. */
+  revoke: 'revoke',
+  /** `data-id` (host link id): sends `revoke`. */
+  revokeYes: 'revoke-yes',
+  /** Sheet `settings`. */
+  settingsOpen: 'settings-open',
+  /** Reads `ui.form.setTitle` and `ui.form.setMinutes`: sends `settings`. */
+  settingsSave: 'settings-save',
+  /** `data-value` (a `closeChoices` value): sends `settings` with the close time. */
+  closeLater: 'close-later',
+  /** Sheet `confirm`. */
+  deleteDraft: 'delete-draft',
+  /** Sends `delete`. */
+  deleteDraftYes: 'delete-draft-yes',
+  /** Reads `ui.form.takeCode`: finds the draft behind the door code, then opens the take-over form. */
+  takeOver: 'take-over',
+  /** Opens the take-over form on a lost screen: sets `ui.rescue`. */
+  rescueOpen: 'rescue-open',
+  /** Reads `ui.form.rescueCode`, `ui.form.rescueLabel` and `input[data-host-key]`: sends the rescue. */
+  rescue: 'rescue',
+
+  // ---------- M2 log: the Now tab (section 4.2) ----------
+  /** `data-id` (a `flagKey`): 'Looks right', hides the flag on this device. */
+  flagOk: 'flag-ok',
 } as const;
 
 /** Taps on the create page. */

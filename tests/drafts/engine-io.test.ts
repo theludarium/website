@@ -7,7 +7,7 @@
 // Run: node --test tests/drafts/engine-io.test.ts
 import assert from 'node:assert/strict';
 import { test, type TestContext } from 'node:test';
-import { checkStaging, editSeating } from '../../src/lib/drafts/fix.ts';
+import { checkStaging, editSeating, seatingInFlight } from '../../src/lib/drafts/fix.ts';
 import { carryFor, cubeVotes, inputKey, readNight } from '../../src/lib/drafts/night.ts';
 import { applyPodAction, createPod } from '../../src/lib/drafts/pod.ts';
 import { podSeed, seeded } from '../../src/lib/drafts/random.ts';
@@ -37,6 +37,7 @@ import {
   runningCubes,
   seatAfterFire,
   seatsAfterCubeChange,
+  seatsAfterCubeSwap,
   stagedProposal,
   stageInput,
   stageProposal,
@@ -615,6 +616,12 @@ test('fire: players who left are taken out of the seating, and walk-ups stay uns
   const out = fired(input, stagedFlight(proposal, 1), true);
   assert.equal(out.rows.length, 15);
   assert.equal(out.rows.some((row) => row.playerId === leaver.playerId || row.playerId === '50'), false);
+  // Fire takes leavers out with seatingInFlight, the helper the host's review runs: the tables that fire are that seating's.
+  const kept = seatingInFlight(input, proposal.seating);
+  assert.deepEqual(
+    kept.tables.map((table) => [table.cubeId, [...table.seats].sort()]),
+    out.pods.map((pod) => [pod.cubeId, out.rows.filter((row) => row.table === pod.table).map((row) => row.playerId).sort()]),
+  );
   const atA = out.pods.find((pod) => pod.cubeId === cube('A'));
   assert.ok(atA !== undefined);
   assert.deepEqual(atA.state.players.map((player) => player.seat), [1, 2, 3, 4, 5]);
@@ -846,6 +853,80 @@ test('set-pod-cube: a seat at a Cube its player marked becomes avoids-all-runnin
   const moved = out.rows.find((row) => row.table === 1);
   assert.ok(moved !== undefined);
   assert.deepEqual(updates.get(moved.playerId), { playerId: moved.playerId, rank: 0, avoided: true, carry: 1, reason: reason('host-moved', 0, 1) });
+});
+
+test('set-pod-cube with swapWith: both pods become host-moved at their new Cube, and every other seat keeps its rank, mark and reason', () => {
+  const input = deepFreeze(inputOf(E2));
+  const out = fired(input, OPEN);
+  const forced = out.rows.find((row) => row.reason.code === 'forced-avoid');
+  assert.ok(forced !== undefined);
+  assert.equal(forced.table, 2, 'the forced seat is at Arcana, the pod the swap leaves alone');
+  const night = nightAfterFire(E2.flight, E2.cubes, E2.entries);
+  // A third pod, 103, runs Cinder with one walk-up (90, no entry). Pods 101 (Bramble) and 103 trade Cubes.
+  const pods = deepFreeze([...podRowsOf(out), { id: 103, flight_id: 1, table_number: 3, draft_cube_id: Number(cube('C')), state: '{}' }]);
+  const seats = deepFreeze([...seatRowsOf(out), { flight_id: 1, pod_id: 103, player_id: 90, rank: 0, avoided: 0, carry: 0, reason: JSON.stringify(reason('host-seated', 0, 0)) }]);
+  const updates = updatesOf(seatsAfterCubeSwap(night, pods, seats, '101', '103'), 'swap');
+  assert.equal(updates.size, 17, 'every seat of the flight');
+  // Pod 101 drafts Cinder now: its players ranked only Bramble, which still runs, so each carry rises.
+  for (const row of out.rows.filter((one) => one.table === 1)) {
+    assert.deepEqual(updates.get(row.playerId), { playerId: row.playerId, rank: 0, avoided: false, carry: 1, reason: reason('host-moved', 0, 1) }, row.playerId);
+  }
+  // Pod 103 drafts Bramble now.
+  assert.deepEqual(updates.get('90'), { playerId: '90', rank: 0, avoided: false, carry: 0, reason: reason('host-moved', 0, 0) });
+  // Pod 102 kept Arcana: rank, mark and reason are the stored ones, misses and the place in line included.
+  for (const row of out.rows.filter((one) => one.table === 2)) {
+    const update = updates.get(row.playerId);
+    assert.ok(update !== undefined, row.playerId);
+    assert.deepEqual([update.rank, update.avoided, update.reason], [row.rank, row.avoided, row.reason], row.playerId);
+    assert.equal(update.carry, carryFor(nightPlayer(night, row.playerId), cube('A'), cubes('CAB')), `${row.playerId}: the carry is worked out again from the Cubes that run`);
+  }
+  assert.equal(updates.get(forced.playerId)?.reason.code, 'forced-avoid', 'a swap changes no Cube that runs, so the claim stands');
+  // Named from the other pod, the swap is the same swap.
+  assert.deepEqual(updatesOf(seatsAfterCubeSwap(night, pods, seats, '103', '101'), 'the other way'), updates);
+});
+
+test('set-pod-cube with swapWith: a real swap leaves every carry of the other pods as it was', () => {
+  // Three pods before and after: the Cubes that run are the same set, so no seat outside the two pods changes at all.
+  const out = fired(inputOf(E2), OPEN);
+  const night = nightAfterFire(E2.flight, E2.cubes, E2.entries);
+  const pods = podRowsOf(out);
+  const seats = seatRowsOf(out);
+  const updates = updatesOf(seatsAfterCubeSwap(night, pods, seats, '101', '102'), 'E2');
+  assert.equal(updates.size, 16);
+  for (const row of out.rows) {
+    const update = updates.get(row.playerId);
+    assert.ok(update !== undefined);
+    const at = row.table === 1 ? cube('A') : cube('B');
+    const player = nightPlayer(night, row.playerId);
+    assert.deepEqual(
+      update,
+      { playerId: row.playerId, rank: player.ranking.indexOf(at) + 1, avoided: player.avoid.includes(at), carry: carryFor(player, at, cubes('AB')), reason: update.reason },
+      row.playerId,
+    );
+    assert.deepEqual(update.reason, reason('host-moved', update.rank, player.ranking.length), row.playerId);
+  }
+  // The eleven who marked Arcana: ten now sit at it, and the forced one is off it.
+  assert.equal([...updates.values()].filter((update) => update.avoided).length, 10);
+});
+
+test('set-pod-cube with swapWith: a pod not among the pods, or the pod itself, is gone; a kept seat that does not read throws; swapped seats need not read', () => {
+  const out = fired(inputOf(E2), OPEN);
+  const night = nightAfterFire(E2.flight, E2.cubes, E2.entries);
+  const pods = [...podRowsOf(out), { id: 103, flight_id: 1, table_number: 3, draft_cube_id: Number(cube('C')), state: '{}' }];
+  const seats = seatRowsOf(out);
+  assert.deepEqual(seatsAfterCubeSwap(night, pods, seats, '101', '999'), { error: 'gone' });
+  assert.deepEqual(seatsAfterCubeSwap(night, pods, seats, '999', '101'), { error: 'gone' });
+  assert.deepEqual(seatsAfterCubeSwap(night, pods, seats, '101', '101'), { error: 'gone' });
+  const stray = [...seats, { pod_id: 555, player_id: 90, rank: 0, avoided: 0, reason: null }];
+  assert.equal(updatesOf(seatsAfterCubeSwap(night, pods, stray, '101', '103'), 'stray').has('90'), false, 'a seat at no pod of the flight is skipped');
+  const atA = seats.find((seat) => seat.pod_id === 102);
+  assert.ok(atA !== undefined);
+  for (const broken of [{ reason: null }, { reason: '{' }, { rank: null }]) {
+    const rows: Row[] = seats.map((seat): Row => (seat === atA ? { ...seat, ...broken } : seat));
+    assert.throws(() => seatsAfterCubeSwap(night, pods, rows, '101', '103'), /does not read/, JSON.stringify(broken));
+    // The same seat at a swapped pod is made fresh, so it need not read.
+    assert.equal(updatesOf(seatsAfterCubeSwap(night, pods, rows, '101', '102'), 'fresh').size, 16);
+  }
 });
 
 test('set-pod-cube: the same Cube changes nothing, an unknown pod is gone, and a stored seat that does not read throws', () => {

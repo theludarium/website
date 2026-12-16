@@ -5,7 +5,7 @@
 import { readResult } from '../pod.ts';
 import { DRAFT_LIMITS } from '../shared.ts';
 import type { CreateBody, DoorBody, HostAction, PlayerAction, RescueBody, TimerOp } from '../shared.ts';
-import type { CubeId, MatchResult, PlayerId, ResultInput } from '../types.ts';
+import type { CubeId, Lock, MatchResult, PlayerId, ResultInput, SeatingEdit } from '../types.ts';
 import { SCORE_KEYS } from './acts.ts';
 import type { TIMING } from './app.ts';
 import type { PodFix } from './diff.ts';
@@ -28,12 +28,17 @@ export type Policy = {
   adds: boolean;
   /** After a reload the page always asks before it sends this again. */
   askAfterReload: boolean;
+  /**
+   * When its tries run out the write is dropped, never held for "Send now". For a write that would do harm sent
+   * late by one tap: a co-host link whose one-time token the page has already let go, and a delete.
+   */
+  dropLate: boolean;
 };
 
 // ---------- the policy table ----------
 
 const row = (tier: Policy['tier'], tryFor: Policy['tryFor'], more: Partial<Policy> = {}): Policy =>
-  Object.freeze({ tier, tryFor, replaces: false, podFix: false, adds: false, askAfterReload: false, ...more });
+  Object.freeze({ tier, tryFor, replaces: false, podFix: false, adds: false, askAfterReload: false, dropLate: false, ...more });
 
 /** A host action nobody keeps past the tab: two minutes of tries, then the held line. */
 const HOST_PLAIN = row('memory', 'host');
@@ -60,10 +65,10 @@ export const POLICY: {
   host: Object.freeze({
     settings: HOST_PLAIN,
     door: HOST_PLAIN,
-    cohost: row('memory', 'host', { adds: true }),
+    cohost: row('memory', 'host', { adds: true, dropLate: true }),
     revoke: HOST_PLAIN,
     close: HOST_QUICK,
-    delete: HOST_QUICK,
+    delete: row('memory', 'hostQuick', { dropLate: true }),
     'add-cube': HOST_PLAIN,
     'remove-cube': HOST_PLAIN,
     'add-player': HOST_PLAIN,
@@ -207,6 +212,16 @@ export function playerDropBody(podId: string, won: 0 | 1): PlayerBody {
   return won === 1 ? { action: 'drop', podId, won: 1 } : { action: 'drop', podId };
 }
 
+/** M2. "Change my name". The handle goes as given: the caller cleans it with `cleanHandle` first. */
+export function renameBody(handle: string): PlayerBody {
+  return { action: 'rename', handle };
+}
+
+/** M2. "Leave the draft", before a seat. */
+export function leaveBody(): PlayerBody {
+  return { action: 'leave' };
+}
+
 // ---------- host bodies ----------
 
 export function doorBody(op: 'rotate' | 'shut' | 'open'): HostBody {
@@ -251,7 +266,7 @@ export function removeCubeBody(cubeId: CubeId): HostBody {
   return { action: 'remove-cube', cubeId };
 }
 
-/** The pod count only in M1. Null hands the count back to the engine. */
+/** The pod count only. Null hands the count back to the engine. The other overrides go through `flightOverridesBody`. */
 export function setFlightBody(flightId: string, podCount: number | null): HostBody {
   return { action: 'set-flight', flightId, podCount };
 }
@@ -325,6 +340,132 @@ export function closeBody(): HostBody {
   return { action: 'close' };
 }
 
+// ---------- host bodies, M2 ----------
+
+/** The handle goes as given: the caller cleans it with `cleanHandle` first. Also in the fix window. */
+export function renamePlayerBody(playerId: PlayerId, handle: string): HostBody {
+  return { action: 'rename-player', playerId, handle };
+}
+
+/**
+ * The host overrides of a flight. Only the fields named in `change` are sent, so every other override keeps its
+ * value; null clears one. `locks` is the whole list (an empty list clears them), one lock a player at most.
+ */
+export function flightOverridesBody(
+  flightId: string,
+  change: { podCount?: number | null; lineup?: readonly CubeId[] | null; locks?: readonly Lock[]; featured?: Lock | null },
+): HostBody {
+  const body: Extract<HostBody, { action: 'set-flight' }> = { action: 'set-flight', flightId };
+  if (change.podCount !== undefined) body.podCount = change.podCount;
+  if (change.lineup !== undefined) body.lineup = change.lineup === null ? null : once(change.lineup);
+  if (change.locks !== undefined) {
+    const byPlayer = new Map<PlayerId, Lock>();
+    for (const lock of change.locks) byPlayer.set(lock.playerId, { playerId: lock.playerId, cubeId: lock.cubeId });
+    body.locks = [...byPlayer.values()];
+  }
+  if (change.featured !== undefined) body.featured = change.featured === null ? null : { playerId: change.featured.playerId, cubeId: change.featured.cubeId };
+  return body;
+}
+
+/** Plan seats, or plan them again. */
+export function stageBody(flightId: string): HostBody {
+  return { action: 'stage', flightId };
+}
+
+/** One edit to the stored seat plan, with only the fields that edit has. */
+export function editSeatingBody(flightId: string, edit: SeatingEdit): HostBody {
+  return { action: 'edit-seating', flightId, edit: seatingEdit(edit) };
+}
+
+function seatingEdit(edit: SeatingEdit): SeatingEdit {
+  switch (edit.kind) {
+    case 'add-player':
+    case 'remove-player':
+    case 'unseat':
+      return { kind: edit.kind, playerId: edit.playerId };
+    case 'seat':
+      return { kind: 'seat', playerId: edit.playerId, table: edit.table };
+    case 'swap':
+      return { kind: 'swap', a: edit.a, b: edit.b };
+    case 'set-cube':
+      return { kind: 'set-cube', table: edit.table, cubeId: edit.cubeId };
+    case 'add-table':
+      return { kind: 'add-table', cubeId: edit.cubeId };
+    case 'remove-table':
+      return { kind: 'remove-table', table: edit.table };
+    case 'swap-tables':
+      return { kind: 'swap-tables', a: edit.a, b: edit.b };
+    default:
+      return edit;
+  }
+}
+
+/** Before the pod's round 1. */
+export function removeFromPodBody(podId: string, playerId: PlayerId): HostBody {
+  return { action: 'remove-from-pod', podId, playerId };
+}
+
+/** Before any pod of the flight pairs a round. Null for a move to the pod the player is in. */
+export function moveToPodBody(podId: string, toPodId: string, playerId: PlayerId): HostBody | null {
+  return podId === toPodId ? null : { action: 'move-to-pod', podId, toPodId, playerId };
+}
+
+/**
+ * The Cube this pod ends with. With `swapWith`, that Cube is at the pod named now, and the two pods trade Cubes in
+ * one write. A `swapWith` that names the pod itself is left out. Also in the fix window.
+ */
+export function setPodCubeBody(podId: string, cubeId: CubeId, swapWith?: string): HostBody {
+  return swapWith === undefined || swapWith === podId ? { action: 'set-pod-cube', podId, cubeId } : { action: 'set-pod-cube', podId, cubeId, swapWith };
+}
+
+/**
+ * Pair the open part of the pod's latest round again. An empty list is left out; with no `pairs` the engine pairs.
+ * A null second player of a pair is the bye.
+ */
+export function repairBody(
+  podId: string,
+  round: number,
+  opts: { reopen?: readonly PlayerId[]; pullIn?: readonly PlayerId[]; pairs?: readonly (readonly [PlayerId, PlayerId | null])[] } = {},
+): HostBody {
+  const body: Extract<HostBody, { action: 'repair' }> = { action: 'repair', podId, round };
+  if (opts.reopen !== undefined && opts.reopen.length > 0) body.reopen = once(opts.reopen);
+  if (opts.pullIn !== undefined && opts.pullIn.length > 0) body.pullIn = once(opts.pullIn);
+  if (opts.pairs !== undefined && opts.pairs.length > 0) body.pairs = opts.pairs.map(([a, b]): [PlayerId, PlayerId | null] => [a, b]);
+  return body;
+}
+
+/** Every player of the pod once, in the new seat order. */
+export function reseatBody(podId: string, order: readonly PlayerId[]): HostBody {
+  return { action: 'reseat', podId, order: once(order) };
+}
+
+/**
+ * Draws the new link's token, a new one on every call, so the caller keeps `body.token` in memory to build the link
+ * once the answer is in. A label left empty is left out, so the server names the link.
+ */
+export function cohostBody(ids: Ids, label?: string): HostBody {
+  const token = ids.token();
+  return label === undefined || label.trim() === '' ? { action: 'cohost', token } : { action: 'cohost', token, label: label.trim() };
+}
+
+export function revokeBody(hostId: string): HostBody {
+  return { action: 'revoke', hostId };
+}
+
+/** Only the fields set are sent. Null when nothing is set. */
+export function settingsBody(change: { title?: string; roundMinutes?: number; closesAt?: string }): HostBody | null {
+  const body: Extract<HostBody, { action: 'settings' }> = { action: 'settings' };
+  if (change.title !== undefined) body.title = change.title;
+  if (change.roundMinutes !== undefined) body.roundMinutes = change.roundMinutes;
+  if (change.closesAt !== undefined) body.closesAt = change.closesAt;
+  return Object.keys(body).length === 1 ? null : body;
+}
+
+/** Main host only, before seats are out. */
+export function deleteBody(): HostBody {
+  return { action: 'delete' };
+}
+
 /** The target a pod fix is checked against after a 409 `stale` (section 6.5), or null for any other action. */
 export function fixFor(body: HostBody): PodFix | null {
   switch (body.action) {
@@ -336,7 +477,7 @@ export function fixFor(body: HostBody): PodFix | null {
     case 'add-late':
       return { kind: 'late', podId: body.podId, playerId: body.playerId };
     case 'set-pod-cube':
-      return { kind: 'pod-cube', podId: body.podId };
+      return body.swapWith === undefined ? { kind: 'pod-cube', podId: body.podId } : { kind: 'pod-cube', podId: body.podId, withPodId: body.swapWith };
     default:
       return null;
   }

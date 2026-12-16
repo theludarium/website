@@ -111,6 +111,8 @@ Run commands from the repo root, with wrangler signed in to the production accou
 
     `scripts/drafts-local-night.mjs` prints the same command when a local limit stops it, and its `--reuse <host link>` carries on with a draft that already exists (`docs/drafts/PAGES.md` section 12.3).
 
+14. **Try one Cube swap on a practice draft** (owner, production, once, before the first real night). Start a practice draft with two Cubes and enough practice players for two pods, seat everyone, then on a pod choose the button that changes its Cube, and swap Cubes with the other pod. The two pods should show each other's Cube at once. The swap is one write that leans on SQLite's deferred foreign key check (`PRAGMA defer_foreign_keys`), which the tests prove on a stand-in and on the local database only. If the swap is refused or shows an error, tell Claude before a real night; until it is fixed, a host can swap through a third Cube that is at no pod.
+
 ## Later migrations
 
 - Before applying any migration to real data, note a Time Travel bookmark (owner, remote):

@@ -8,6 +8,7 @@
 //               code box holds only holders and a poll never replaces the field. The watch view shows it too.
 //   join.form   the name field and its buttons. UI state only.
 //   now.clock   the clock of the pod on screen. It changes with the time, so it never drags `main` along.
+//   me.rename   the new name field of the rename sheet (M2). UI state only; its holder sits in `sheet`.
 // A nested part is null when its holder is not on screen. Every string goes through `html`. Rankings, avoid marks
 // and seat reasons are drawn only from `me`, never from the host part of a snapshot.
 // Spec: docs/drafts/PAGES.md sections 3, 5, 11, 14 and 15.
@@ -25,6 +26,7 @@ import { clockNow } from './clock.ts';
 import { html, raw } from './html.ts';
 import type { Safe } from './html.ts';
 import type { Pending, PlayerField, PlayerModel, PlayerSheet } from './model.ts';
+import { leaveSheet, lostHostLink, meExtras, renameForm, renameSheet, renameToButton } from './render-player-me.ts';
 import { clockFace, cubeCard, emptyTable, lateJoiners, ownerLine, pairings, podTable, rankEditor, scorePad, seatList, standingsTable } from './render-pod.ts';
 import { routeHash } from './route.ts';
 import { ballotShown, myMatch, mySeat, namesOf, roundFacts, standingsFor } from './select.ts';
@@ -670,7 +672,7 @@ function watchMain(cx: Ctx): Safe {
   // the door, where the code box is. At a shut door the same tap leads back to the list of names. The count and
   // the late-join line sit in `join.head`.
   const join = html`<p class="dr-p-actions dr-p-watch__join"><button type="button" class="button" data-act="${PLAYER_ACT.watch}" data-value="off">${L.joinNow}</button></p><p class="dr-hint">${L.joinNowHint}</p>`;
-  return html`<section class="card dr-narrow dr-stack dr-p-watch"><p class="dr-p-lead">${L.watching}</p>${note(cx.model.ui.note)}${open ? html`<div class="dr-p-joinhead" data-part="join.head"></div>${join}` : cx.live ? html`<p class="dr-hint">${L.doorShut}</p><p class="dr-p-actions dr-p-watch__join"><button type="button" class="button button--ghost" data-act="${PLAYER_ACT.watch}" data-value="off">${L.pickHead}</button></p>` : null}</section>`;
+  return html`<section class="card dr-narrow dr-stack dr-p-watch"><p class="dr-p-lead">${L.watching}</p>${note(cx.model.ui.note)}${open ? html`<div class="dr-p-joinhead" data-part="join.head"></div>${join}` : cx.live ? html`<p class="dr-hint">${L.doorShut}</p><p class="dr-p-actions dr-p-watch__join"><button type="button" class="button button--ghost" data-act="${PLAYER_ACT.watch}" data-value="off">${L.pickHead}</button></p>` : null}${cx.live ? lostHostLink(cx.snap.draft.slug) : null}</section>`;
 }
 
 // ---------- the Pod, Standings and Cubes tabs ----------
@@ -760,9 +762,9 @@ function meSheet(cx: Ctx | null, model: PlayerModel): Safe {
     !me.contested && others > 0 ? html`<p class="dr-hint">This name is also open on ${count(others, 'other device', 'other devices')}. Not you? Tell a host.</p>` : null
   }<div class="dr-p-menu"><button type="button" class="dr-p-menu__item" role="switch" aria-checked="${model.ui.wake ? 'true' : 'false'}" data-act="${PLAYER_ACT.wake}"><span>${L.wake}</span><span class="dr-p-menu__state">${model.ui.wake ? L.on : L.off}</span></button>${
     canDrop ? html`<button type="button" class="dr-p-menu__item" data-act="${PLAYER_ACT.drop}">${L.dropOut}</button>` : null
-  }${cx.live ? html`<button type="button" class="dr-p-menu__item" data-act="${PLAYER_ACT.release}">${L.notYou}</button>` : null}${
+  }${meExtras({ live: cx.live, contested: me.contested, seated: pod !== null })}${cx.live ? html`<button type="button" class="dr-p-menu__item" data-act="${PLAYER_ACT.release}">${L.notYou}</button>` : null}${
     model.hostHere ? html`<a class="dr-p-menu__item" href="${hostHref}">${L.hostConsole}</a>` : null
-  }<button type="button" class="dr-p-menu__item" data-act="${PLAYER_ACT.phoneHelp}">${L.phoneHelp}</button></div><p class="dr-p-actions">${closeButton()}</p>`;
+  }<button type="button" class="dr-p-menu__item" data-act="${PLAYER_ACT.phoneHelp}">${L.phoneHelp}</button></div>${cx.live ? lostHostLink(cx.snap.draft.slug) : null}<p class="dr-p-actions">${closeButton()}</p>`;
 }
 
 function pickSheet(cx: Ctx | null): Safe {
@@ -779,7 +781,7 @@ function otherPlayerSheet(cx: Ctx | null, sheet: Extract<PlayerSheet, { kind: 'o
   const warning = sheet.wantedId === null ? L.onePlayer : `If you switch, ${held} stays in the draft, but this phone lets go of ${held}. ${held} must pick their name again later.`;
   return html`${sheetHead(`This phone is in as ${held}.`)}<p>${warning}</p><p class="dr-p-actions"><button type="button" class="button" data-act="${PLAYER_ACT.stay}" autofocus>Stay as ${held}</button>${
     sheet.wantedId === null ? null : html`<button type="button" class="button button--ghost" data-act="${PLAYER_ACT.switchPlayer}" data-player="${sheet.wantedId}">Switch to ${sheet.wanted}</button>`
-  }</p><p class="dr-p-quiet"><button type="button" class="dr-quiet" data-act="${PLAYER_ACT.phoneHelp}">${L.phoneHelp}</button></p>`;
+  }${sheet.wantedId === null && cx !== null && cx.live && cx.me !== null && !cx.me.contested ? renameToButton(sheet.wanted) : null}</p><p class="dr-p-quiet"><button type="button" class="dr-quiet" data-act="${PLAYER_ACT.phoneHelp}">${L.phoneHelp}</button></p>`;
 }
 
 /** The viewer's open match, for the score sheets. Null when there is none to report on. */
@@ -869,6 +871,10 @@ function sheetPart(model: PlayerModel, cx: Ctx | null): Safe | null {
         return phoneSheet();
       case 'held':
         return heldSheet(model, sheet.id);
+      case 'rename':
+        return renameSheet({ name: cx?.myName ?? '' });
+      case 'leave':
+        return leaveSheet({ name: cx?.myName ?? '' });
       default:
         return html`<p class="dr-p-actions">${closeButton()}</p>`;
     }
@@ -906,6 +912,8 @@ export function renderPlayer(model: PlayerModel): Parts {
     'join.head': null,
     'join.form': null,
     'now.clock': null,
+    // Drawn from UI state alone, so a poll never replaces the field while the rename sheet is open.
+    'me.rename': model.ui.sheet !== null && model.ui.sheet.kind === 'rename' ? renameForm(model.ui) : null,
   };
 
   if (phase.kind === 'home') {

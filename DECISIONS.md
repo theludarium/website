@@ -904,3 +904,16 @@ Levi asked for this in the Cube as a Service brief, to be done after reviewing t
 - **Levi records the voice-overs and the on-camera video;** Claude writes the scripts and slides.
 - **Starter Cubes:** Claude researches popular public Cubes on CubeCobra; Levi adds the Cubes to showcase later.
 - **Files and checkout are Claude's call:** a PDF guide, editable Word and Excel files, printable PDFs and a Google Sheets tracker, sold as a zip on Lemon Squeezy. The Lemon Squeezy product waits for Levi's OK.
+
+## 2026-12-15: Cube drafts pages, milestone 2 (hosts can fix anything)
+
+Built on the branch `cube/drafts-pages`, still unlinked and `noindex`. The full list is in `docs/drafts/PAGES.md` section 13.3.
+
+- **Two pods trade Cubes in one write.** `set-pod-cube` takes an optional `swapWith: podId`, so the usual mistake (two pods pick up each other's Cube) is fixed with one tap, needs no spare Cube and cannot stop half way. The other choice, letting `add-cube` through after seats are out, was dropped: it would have made a Cube nobody ranked. The write turns on SQLite's deferred foreign key check for its batch. The tests prove that on the stand-in database and the browser pass on the local one, not on the real D1, so `docs/drafts/SETUP.md` step 14 asks for one swap on a practice draft before the first real night.
+- **"Ahead of you in line" has no count.** The seat sentence used to give a count that could go out of date ("16 of 15 in line") after a removal or a late seat. It now says other players were ahead, and where a place is named it uses `ordinal` ("4th").
+- **Server sentences say pod, ranking and seat plan,** not table, ballot and stage, so the pages show the engine's words as they are.
+- **A refused write is never sent again by the page.** With two hosts, the second one sees the latest draft and taps again. Pod fixes keep M1's one checked resend.
+- **The host key never leaves its input.** A take-over reads it at the tap. It is in no state, storage, log or address, and a refusal does not wipe what was typed.
+- **Timer taps on a finished pod are refused** by the server too.
+- **A co-host link and a delete are never held for "Send now".** When their tries run out they are dropped (`dropLate` in the policy table). A link sent late would be live with a token nobody has, and a delete should only go on a fresh confirm.
+- **Hosts do not see a placed or featured seat of a player who left.** The host view leaves it out, and `set-flight` drops such a stored lock when a page sends it back, so one player leaving cannot block placing another.

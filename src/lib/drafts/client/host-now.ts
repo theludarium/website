@@ -12,6 +12,7 @@ import { HOST_ACT } from './acts.ts';
 import type { HostAct } from './acts.ts';
 import { clockNow, clockText } from './clock.ts';
 import type { ClockNow } from './clock.ts';
+import { flagItems, troubleItem } from './host-log.ts';
 import { fixWindowEnds, roundFacts, waitingPlayers } from './select.ts';
 import { timeText } from './text.ts';
 
@@ -257,6 +258,11 @@ export function attention(snapshot: Snapshot, names: Names, nowMs: number, hidde
       items.push({ key: 'paused', kind: 'paused', text: 'Typed codes are paused for the rest of the hour.', acts: [], needsTap: false });
     }
   }
+
+  // M2: reports hosts should check, less the ones marked "Looks right" on this device, then trouble on the site.
+  items.push(...flagItems(snapshot, names, hidden));
+  const trouble = troubleItem(snapshot);
+  if (trouble !== null) items.push(trouble);
 
   const gone = new Set(hidden);
   return items.filter((item) => item.kind !== 'flag' || !gone.has(item.key));

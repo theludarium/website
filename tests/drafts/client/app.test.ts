@@ -85,8 +85,8 @@ test('every act value is its key in kebab case, and no table says one value twic
     for (const [key, value] of Object.entries(acts)) assert.equal(value, kebab(key), `${table}.${key}`);
     assert.equal(new Set(Object.values(acts)).size, Object.keys(acts).length, table);
   }
-  assert.equal(Object.keys(PLAYER_ACT).length, 38);
-  assert.equal(Object.keys(HOST_ACT).length, 77);
+  assert.equal(Object.keys(PLAYER_ACT).length, 43);
+  assert.equal(Object.keys(HOST_ACT).length, 137);
   assert.equal(HOST_ACT.pasteOpen, 'paste-open');
   assert.equal(HOST_ACT.showAllPlayers, 'show-all-players');
   assert.equal(Object.keys(NEW_ACT).length, 14);

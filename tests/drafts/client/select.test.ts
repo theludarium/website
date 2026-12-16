@@ -473,6 +473,9 @@ const RECORDED: Readonly<Record<string, string>> = {
   latecomer: 'wait-seat',
   'found-plan': 'rank',
   'found-plan-stale': 'rank',
+  'two-hosts': 'rank',
+  'plan-edited': 'rank',
+  flagged: 'seat',
 };
 
 const recordedPhase = (shot: Snapshot, more: { door?: boolean; watching?: boolean } = {}) =>

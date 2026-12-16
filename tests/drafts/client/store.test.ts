@@ -196,6 +196,7 @@ test('forgetting a draft takes everything this device holds about it', () => {
   store.setOutbox(SLUG, 'host', [write(ID_2, { route: 'host', kind: 'set-result', holdId: null })]);
   store.setPending(SLUG, write(ID_3, { kind: 'join', body: { action: 'join', key: KEY, handle: 'Juniper', deviceToken: DEVICE, actionId: ID_3 }, holdId: null }));
   store.ping(SLUG);
+  store.hideFlag(SLUG, '41');
   store.forget(SLUG);
   assert.ok(!local.dump().includes(SLUG), local.dump());
   assert.ok(!session.dump().includes(SLUG), session.dump());
@@ -561,4 +562,42 @@ test('host links on this device: slugs and public titles, seen newest first, nev
   assert.ok(!JSON.stringify(store.hostLinks()).includes(TOKEN) && !JSON.stringify(store.hostLinks()).includes(TOKEN_2));
   store.forgetHost(OTHER);
   assert.deepEqual(store.hostLinks().map((link) => link.slug), [SLUG, third]);
+});
+
+test('hidden flags are kept per draft: log ids only, checked, the newest 60, gone with the host link', () => {
+  const { store, local } = world();
+  assert.deepEqual(store.flagsHidden(SLUG), []);
+  store.hideFlag(SLUG, '41');
+  store.hideFlag(SLUG, '57');
+  store.hideFlag(SLUG, '41');
+  store.hideFlag(OTHER, '8');
+  assert.deepEqual(store.flagsHidden(SLUG), ['57', '41'], 'each key once, the last hidden last');
+  assert.deepEqual(store.flagsHidden(OTHER), ['8']);
+  assert.equal(local.getItem(KEYS.flags(SLUG)), JSON.stringify(['57', '41']));
+  assert.equal(KEYS.flags(SLUG), `ludarium.drafts.flags.${SLUG}`);
+  // Only short ids go in: never a token, a sentence or a key from another shape.
+  for (const bad of ['', 'a b', TOKEN + TOKEN, '<b>', 'x'.repeat(65)]) store.hideFlag(SLUG, bad);
+  store.hideFlag('not a slug', '1');
+  assert.deepEqual(store.flagsHidden(SLUG), ['57', '41']);
+  assert.deepEqual(store.flagsHidden('not a slug'), []);
+  // What is read back is checked too.
+  local.setItem(KEYS.flags(SLUG), JSON.stringify(['9', 7, null, 'a b', '9', { id: '3' }, '12']));
+  assert.deepEqual(store.flagsHidden(SLUG), ['9', '12']);
+  local.setItem(KEYS.flags(SLUG), '{not json');
+  assert.deepEqual(store.flagsHidden(SLUG), []);
+  for (let n = 1; n <= KEEP.flags + 5; n += 1) store.hideFlag(SLUG, String(n));
+  assert.equal(store.flagsHidden(SLUG).length, KEEP.flags);
+  assert.equal(store.flagsHidden(SLUG)[0], '6', 'the oldest fall off');
+  assert.equal(store.flagsHidden(SLUG).at(-1), String(KEEP.flags + 5));
+  store.setHostToken(SLUG, TOKEN);
+  store.forgetHost(SLUG);
+  assert.deepEqual(store.flagsHidden(SLUG), [], 'forgetting the host link forgets its hidden flags');
+  assert.equal(local.getItem(KEYS.flags(SLUG)), null);
+  assert.deepEqual(store.flagsHidden(OTHER), ['8'], 'another draft keeps its own');
+});
+
+test('hidden flags live in memory when storage is blocked', () => {
+  const store = openStore(null, null, () => T0);
+  store.hideFlag(SLUG, '41');
+  assert.deepEqual(store.flagsHidden(SLUG), ['41']);
 });

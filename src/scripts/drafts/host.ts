@@ -7,6 +7,11 @@
 // `host-now.ts`, `host-engine.ts`, `sync.ts` and the server. This page never posts to the player route.
 // It imports the shared core for real, so the bundler keeps this entry in its own file and never inlines it into
 // the page, where the Content Security Policy would block it (section 7.2).
+// M2 (section 13.3): the seat plan and its edits, the pod fixes, renames, co-host links, settings, delete, the
+// activity flags and the take-over with the host key. A take-over reads the key from its own input at the tap; the
+// key is never copied into state, storage, a log or an address. A co-host link's token lives in one variable only
+// while its one-time sheet is open. A refused write is never sent again by itself: the latest draft is shown, and
+// the host taps again.
 // Spec: docs/drafts/PAGES.md sections 2, 4, 6, 7, 14 and 15.
 import type { PublicCube } from '@/lib/cube-library';
 import { HOST_ACT, SCORE_KEYS } from '@/lib/drafts/client/acts';
@@ -16,52 +21,72 @@ import {
   addLateBody,
   addPlayerBody,
   closeBody,
+  cohostBody,
   confirmHoldBody,
+  deleteBody,
   doorBody,
   dropBody,
+  editSeatingBody,
   finishPodBody,
   fireBody,
+  flightOverridesBody,
   lockPlayerBody,
+  moveToPodBody,
   reinstateBody,
   removeCubeBody,
+  removeFromPodBody,
   removeHoldBody,
   removePlayersBody,
+  renamePlayerBody,
   reopenPodBody,
+  repairBody,
+  rescueBody,
+  reseatBody,
+  revokeBody,
   setBallotBody,
   setFlightBody,
+  setPodCubeBody,
   setResultBody,
   setRoundsBody,
+  settingsBody,
+  stageBody,
   startRoundBody,
   timerBody,
   undoRoundBody,
   unstageBody,
 } from '@/lib/drafts/client/actions';
 import type { HostBody } from '@/lib/drafts/client/actions';
-import { DRAFTS_APP } from '@/lib/drafts/client/app';
+import { DRAFTS_APP, PAGES } from '@/lib/drafts/client/app';
 import { clockNow } from '@/lib/drafts/client/clock';
 import type { ClockNow } from '@/lib/drafts/client/clock';
 import { changedSince } from '@/lib/drafts/client/diff';
 import { previewOpen } from '@/lib/drafts/client/host-engine';
 import type { Preview } from '@/lib/drafts/client/host-engine';
+import { canTakeOut, emptyRepair, moveInOrder, pairStep, repairPreview, repairRound, reseatDraft, seatOrder, setRepairMode, toggleRepair, trimRepair, unpair } from '@/lib/drafts/client/host-fixes';
+import { closeChoices, defaultCohostLabel, rescueRefusal, settingsChange } from '@/lib/drafts/client/host-links';
 import { clockPods, closeBlockers, dropAsksWon } from '@/lib/drafts/client/host-now';
-import { checkText, hostMessageFor } from '@/lib/drafts/client/host-text';
+import { addEdits, locksWith, locksWithout, planKeptKey, planModel } from '@/lib/drafts/client/host-plan';
+import type { PlanModel } from '@/lib/drafts/client/host-plan';
+import { checkText, HOST_PAGE_MESSAGES, hostMessageFor } from '@/lib/drafts/client/host-text';
 import type { Conn, HostModel, HostUi, Pending, Settled } from '@/lib/drafts/client/model';
 import { practiceBallot, practiceFill, practiceRound } from '@/lib/drafts/client/practice';
 import { HOST_LABEL, renderHost } from '@/lib/drafts/client/render-host';
+import { FIX_LABEL } from '@/lib/drafts/client/render-host-fixes';
+import { LINKS_LABEL } from '@/lib/drafts/client/render-host-links';
 import { hostLink, joinLink, readPasted, readRoute, routeHash } from '@/lib/drafts/client/route';
 import type { Route, Secrets } from '@/lib/drafts/client/route';
-import { loadLibrary, openSession } from '@/lib/drafts/client/runner';
+import { findDoor, loadLibrary, openSession, rescueDraft } from '@/lib/drafts/client/runner';
 import type { Session } from '@/lib/drafts/client/runner';
 import { namesOf } from '@/lib/drafts/client/select';
 import { openStore } from '@/lib/drafts/client/store';
 import type { Prefs, StorageLike } from '@/lib/drafts/client/store';
 import { pendingOf } from '@/lib/drafts/client/sync';
 import { messageFor, noticeText } from '@/lib/drafts/client/text';
-import { isId } from '@/lib/drafts/codes';
+import { cleanDoorCode, isId } from '@/lib/drafts/codes';
 import { MAX_ROUNDS } from '@/lib/drafts/pod';
 import { DRAFT_LIMITS, DRAFT_MESSAGES, DRAFTS_ENGINE_VERSION } from '@/lib/drafts/shared';
 import type { HostFlightView, PodView, Snapshot } from '@/lib/drafts/shared';
-import type { CubeId, PlayerId } from '@/lib/drafts/types';
+import type { CubeId, PlayerId, SeatingEdit } from '@/lib/drafts/types';
 import { cleanHandle, cleanText, handleKey } from '@/lib/drafts/validate';
 import { alarm, copy, hold, hush, isSheetStep, onAct, onField, painter, say, share, sheet, ticker, wake } from '@/scripts/drafts/dom';
 import { bindPage, browserDeps } from '@/scripts/drafts/net';
@@ -79,6 +104,27 @@ const isTab = (value: unknown): value is Tab => TABS.some((tab) => tab === value
 const PRACTICE_PLAYERS = 7;
 /** The draft clock choices, in minutes. */
 const DRAFT_CLOCK_MINUTES: readonly number[] = [45, 60, 75, 90];
+
+/** The text fields of the M2 sheets and lost screens (`HostFormField`), kept in `ui.form`. The host key is never one. */
+const FORM_FIELDS: ReadonlySet<string> = new Set(['renameHandle', 'cohostLabel', 'setTitle', 'setMinutes', 'rescueCode', 'rescueLabel', 'takeCode']);
+/** The form fields that belong to a sheet, cleared when the sheet closes. The lost-screen fields stay. */
+const SHEET_FIELDS: readonly string[] = ['renameHandle', 'cohostLabel', 'setTitle', 'setMinutes'];
+/** The field name of a refusal that belongs to no one field: the form draws it above its fields. */
+const WHOLE_FORM = 'form';
+
+/** Enter in a field is that field's button. */
+const ENTER: Readonly<Record<string, HostAct>> = {
+  addName: A.addPlayer,
+  cubeName: A.addCube,
+  pasted: A.pasteOpen,
+  renameHandle: A.renameSave,
+  cohostLabel: A.cohostMake,
+  setTitle: A.settingsSave,
+  setMinutes: A.settingsSave,
+  takeCode: A.takeOver,
+  rescueCode: A.rescue,
+  rescueLabel: A.rescue,
+};
 
 /** The controller's own sentences. */
 const SAID = {
@@ -106,6 +152,33 @@ const SAID = {
   badLink: 'That is not a host link from this site. Paste the whole link, as you saved it.',
   screenLink: 'That is a big screen link. Paste the host link instead.',
   playerLink: 'That is a player link. A host link is longer: it holds the key that runs the draft.',
+  // M2
+  planMade: 'Seat plan made.',
+  planBack: 'The seat plan was taken back. Plan the seats again.',
+  planMoved: 'Another host changed the seat plan first. Here is the latest. Check it, then tap again.',
+  planGone: 'That is no longer in the seat plan.',
+  addedNotSeated: 'Added to the plan, not seated yet.',
+  lineupSet: 'The Cubes that run are set.',
+  lineupVote: 'The vote picks the Cubes again.',
+  swapInstead: 'Another pod has that Cube now. Swap the two pods instead.',
+  resultFirst: 'A result came in first. Check the list and tap again.',
+  nothingToPair: 'No open match is left to pair again at that pod.',
+  orderSaved: 'Seat order saved.',
+  linkUnsure: 'Not sure the link was made. Check the list before you try again.',
+  linkOff: 'The link is off.',
+  settingsSaved: 'Settings saved.',
+  deleted: 'The draft is deleted.',
+  deleteFired: 'Seats are out, so this draft cannot be deleted. Close it instead.',
+  deleteMoved: 'Something changed while you were deciding. Here is the latest.',
+  needCode: 'Type the door code first. It has 5 symbols.',
+  needKey: 'Type the key the hosts share.',
+  noDoor5: 'No live draft has that door code. Read it again from the big screen or the door sign.',
+  lookupDown: 'Drafts are not working right now. Try again in a moment.',
+  rescueNotSent: 'Not sure it went through. Check the connection, then try again.',
+  deleteUnsure: 'Not sure the draft was deleted. Check the connection, then try again.',
+  changedFirst: 'Another host changed that first. Here is the latest.',
+  podGone: 'That pod is no longer here.',
+  hostAgain: 'This device can host again. Save the new host link.',
 } as const;
 
 /** The labels of this page's writes, as the status line and the held sheet show them. */
@@ -136,6 +209,27 @@ const LABEL = {
   finish: (table: number): string => `Finish pod ${table}`,
   reopen: (table: number): string => `Reopen pod ${table}`,
   close: 'Close the draft',
+  // M2
+  lineup: 'Pick the Cubes that run',
+  lineupAuto: 'Let the vote choose the Cubes',
+  place: (name: string): string => `Place ${name}`,
+  unplace: (name: string): string => `Take the placing of ${name} back`,
+  feature: (name: string): string => `Feature ${name}`,
+  unfeature: 'Stop featuring a player',
+  stage: 'Plan seats',
+  edit: 'Change the seat plan',
+  podCube: (table: number): string => `Change the Cube at pod ${table}`,
+  swapCubes: (a: number, b: number): string => `Swap the Cubes of pods ${a} and ${b}`,
+  takeOut: (name: string, table: number): string => `Take ${name} out of pod ${table}`,
+  move: (name: string, table: number): string => `Move ${name} to pod ${table}`,
+  repair: (table: number, round: number): string => `Pair round ${round} again at pod ${table}`,
+  reseat: (table: number): string => `Seat order at pod ${table}`,
+  rename: (from: string, to: string): string => `Rename ${from} to ${to}`,
+  cohost: 'Make a co-host link',
+  revoke: 'Turn off a host link',
+  settings: 'Change the settings',
+  closeLater: 'Keep the draft open later',
+  delete: 'Delete the draft',
 } as const;
 
 function storageOf(kind: 'localStorage' | 'sessionStorage'): StorageLike | null {
@@ -175,7 +269,19 @@ function freshUi(prefs: Prefs): HostUi {
     pasted: '',
     pasteError: null,
     unranked: false,
+    form: {},
+    formError: null,
+    lineup: null,
+    planKept: null,
+    repair: null,
+    reseat: null,
+    rescue: false,
   };
+}
+
+/** ' Try again in about 5 min.' for a wait the server gave, or '' for none. */
+function waitWords(ms: number | null | undefined): string {
+  return typeof ms === 'number' && Number.isFinite(ms) && ms > 0 ? ` Try again in about ${Math.max(1, Math.ceil(ms / 60_000))} min.` : '';
 }
 
 function start(root: HTMLElement): void {
@@ -211,6 +317,15 @@ function start(root: HTMLElement): void {
   let lastPreview: Preview | null = null;
   let previewFor: Snapshot | null = null;
   let previewNow: Preview | null = null;
+  /** The M2 plan fields of the model, and what they were worked out for, so the engine never runs on a plain repaint. */
+  let planFor: { snap: Snapshot | null; sheet: HostUi['sheet']; tab: HostUi['tab'] } | null = null;
+  let planNow: PlanModel | null = null;
+  /** The token of the co-host link just made. It lives here only while the one-time sheet is open, and nowhere else. */
+  let newLinkToken: string | null = null;
+  /** After a take-over: open "Save your host link" once the console is back. */
+  let wantSaveLink = false;
+  /** A draft was deleted from a confirm sheet: the sheet's own step back is on its way, and the address is cleaned when it lands. */
+  let afterDelete = false;
   /** Held writes a host was already asked about on this visit to the page. */
   const asked = new Set<string>();
 
@@ -228,6 +343,28 @@ function start(root: HTMLElement): void {
   const openFlight = (): HostFlightView | null => {
     const flights = snapshot()?.host?.flights ?? [];
     return flights.find((flight) => flight.status === 'staged') ?? flights.find((flight) => flight.status === 'open') ?? null;
+  };
+  const flightOf = (id: string | undefined): HostFlightView | null => snapshot()?.host?.flights.find((flight) => flight.id === id) ?? null;
+  /** The flight a plan act is about: the one its control names, while seats can still be planned in it. */
+  const planFlight = (id?: string): HostFlightView | null => {
+    const flight = id === undefined ? openFlight() : flightOf(id);
+    return flight !== null && (flight.status === 'open' || flight.status === 'staged') ? flight : null;
+  };
+  const stagedFlight = (): HostFlightView | null => snapshot()?.host?.flights.find((flight) => flight.status === 'staged') ?? null;
+  const cubeNameOf = (id: string | undefined): string => snapshot()?.cubes.find((cube) => cube.id === id)?.name ?? 'a removed Cube';
+  const typed = (field: string): string => {
+    const form = ui.form ?? {};
+    return Object.hasOwn(form, field) && typeof form[field] === 'string' ? form[field] : '';
+  };
+  const setField = (field: string, value: string): void => {
+    ui.form = { ...(ui.form ?? {}), [field]: value };
+  };
+  /** A refusal line under one form field (or above the form, for `WHOLE_FORM`), read out at once. */
+  const refuseField = (field: string, words: string, heard = false): void => {
+    ui.formError = { field, words };
+    ui.note = null;
+    // `heard`: the words were read out already, when the refused write was told.
+    if (!heard) alarm(words);
   };
   /** Pod ids from a comma list in `data-id`, each checked. */
   const idList = (text: string | undefined): string[] => (typeof text === 'string' ? text.split(',').filter((id) => isId(id)) : []);
@@ -257,6 +394,18 @@ function start(root: HTMLElement): void {
     return previewNow;
   }
 
+  /** The M2 plan fields, worked out again only when the snapshot, the tab or the open sheet is a new one. */
+  function planParts(snap: Snapshot | null): PlanModel | null {
+    if (planFor !== null && planFor.snap === snap && planFor.sheet === ui.sheet && planFor.tab === ui.tab) return planNow;
+    planFor = { snap, sheet: ui.sheet, tab: ui.tab };
+    try {
+      planNow = planModel(snap?.host ?? null, ui, planNow);
+    } catch {
+      planNow = null;
+    }
+    return planNow;
+  }
+
   function model(): HostModel {
     const state = session === null ? null : session.get();
     const snap = state?.snapshot ?? null;
@@ -265,15 +414,19 @@ function start(root: HTMLElement): void {
     const conn: Conn = lineConn === 'reconnecting' && navigator.onLine === false ? 'offline' : lineConn;
     const slug = route.slug;
     // This device's own link is in the model only while its sheet is open, so the token is in no other paint.
-    const token = ui.sheet !== null && ui.sheet.kind === 'link' && slug !== null ? store.hostToken(slug) : null;
+    const sheetKind = ui.sheet?.kind ?? null;
+    const token = (sheetKind === 'link' || sheetKind === 'save-link') && slug !== null ? store.hostToken(slug) : null;
     // A draft that cannot be shown at all says why in the note, over the way out.
     const trouble = state?.trouble ?? null;
     const note = ui.note ?? (trouble !== null && snap === null ? messageFor({ error: trouble }, Date.now()) : null);
     // "Your host links on this device" shows only where there is no console. Slugs and titles; never a token.
     const lost = snap === null || snap.host === null || snap.host === undefined;
+    const plan = lost ? null : planParts(snap);
+    // With the take-over form open the screen around it never changes, so a note is drawn inside the form instead.
+    const formError = ui.formError ?? (ui.rescue === true && lost && note !== null ? { field: WHOLE_FORM, words: note } : null);
     return {
       snapshot: snap,
-      ui: { ...ui, note, linkState: trouble === 'gone' ? 'none' : linkState() },
+      ui: { ...ui, note, linkState: trouble === 'gone' ? 'none' : linkState(), formError },
       net: { conn, lastGoodAt: state?.lastGoodAt ?? null },
       pending: state === null ? [] : pendingOf(state),
       offsetMs,
@@ -284,6 +437,13 @@ function start(root: HTMLElement): void {
       library,
       hostLink: token !== null && slug !== null ? hostLink(location.origin, slug, token) : null,
       hostLinks: lost ? store.hostLinks() : [],
+      extras: plan?.extras ?? null,
+      review: plan?.review ?? null,
+      seatTools: plan?.seatTools ?? null,
+      tableTools: plan?.tableTools ?? null,
+      moveCheck: plan?.moveCheck ?? null,
+      // The co-host link is in the model only while its one-time sheet is open, so its token is in no other paint.
+      newLink: sheetKind === 'new-link' && newLinkToken !== null && slug !== null ? hostLink(location.origin, slug, newLinkToken) : null,
     };
   }
 
@@ -291,13 +451,15 @@ function start(root: HTMLElement): void {
     const current = model();
     paints.paint(renderHost(current));
     // The alert region read the note or the paste refusal out. Once neither is on the page, its words go too.
-    const nowLoud = current.ui.note !== null || (typeof current.ui.pasteError === 'string' && current.ui.pasteError !== '');
+    const nowLoud = current.ui.note !== null || (typeof current.ui.pasteError === 'string' && current.ui.pasteError !== '') || (current.ui.formError ?? null) !== null;
     if (loud && !nowLoud) hush();
     loud = nowLoud;
     // The title may hold the draft's name, never a key or a token (section 7.3).
     document.title = current.snapshot === null ? `Host | ${DRAFTS_APP.shortName}` : `${current.snapshot.draft.title} | Host | ${DRAFTS_APP.shortName}`;
 
     const kind = ui.sheet?.kind ?? null;
+    // The co-host link's token does not outlive its sheet, however the sheet went away.
+    if (kind !== 'new-link') newLinkToken = null;
     if (kind === null) sheets.close();
     else {
       sheets.open();
@@ -399,6 +561,8 @@ function start(root: HTMLElement): void {
   function openDraft(slug: string): void {
     const opened = openSession({ slug, page: 'host', store, deps });
     session = opened;
+    // Reports this device marked "Looks right" stay hidden across a reload. Log ids only.
+    ui.hidden = store.flagsHidden(slug);
     opened.on(() => onDraw());
     opened.onSay((text, urgent) => heard(text, urgent));
     opened.start();
@@ -417,6 +581,9 @@ function start(root: HTMLElement): void {
     lastPreview = null;
     previewFor = null;
     previewNow = null;
+    planFor = null;
+    planNow = null;
+    newLinkToken = null;
     asked.clear();
   }
 
@@ -457,6 +624,15 @@ function start(root: HTMLElement): void {
     if ((snap === null || snap.host === null || snap.draft.status === 'frozen') && ui.sheet !== null && ui.sheet.kind !== 'held' && !(ui.sheet.kind === 'confirm' && ui.sheet.act === A.forgetLinkYes)) {
       ui.sheet = null;
     }
+    if (snap !== null && snap.host !== null && snap.host !== undefined) {
+      // The console is here, so no take-over is needed. After one, the new link is shown to be saved.
+      ui.rescue = false;
+      if (wantSaveLink) {
+        wantSaveLink = false;
+        if (ui.sheet === null) ui.sheet = { kind: 'save-link' };
+      }
+      dropSpentSheet(snap);
+    }
     if (snap !== null) {
       // Marks for players who left go with them.
       const here = new Set(snap.players.map((player) => player.id));
@@ -474,6 +650,52 @@ function start(root: HTMLElement): void {
 
     askHeld();
     paint();
+  }
+
+  /** An M2 sheet whose subject is gone closes: a flight seats can no longer be planned in, a pod, a player, a link. */
+  function dropSpentSheet(snap: Snapshot): void {
+    const open = ui.sheet;
+    if (open === null) return;
+    let spent = false;
+    switch (open.kind) {
+      case 'lineup':
+      case 'place': {
+        const flight = snap.host?.flights.find((item) => item.id === open.flightId) ?? null;
+        spent = flight === null || (flight.status !== 'open' && flight.status !== 'staged');
+        break;
+      }
+      // A sheet about the stored plan goes when the plan does: taken back, or seats went out.
+      case 'seat':
+      case 'seat-move':
+      case 'table': {
+        const flight = snap.host?.flights.find((item) => item.id === open.flightId) ?? null;
+        spent = flight === null || flight.status !== 'staged';
+        break;
+      }
+      case 'pod-cube':
+      case 'move':
+      case 'repair':
+      case 'reseat':
+        spent = !snap.pods.some((pod) => pod.id === open.podId);
+        break;
+      case 'rename':
+        spent = !snap.players.some((player) => player.id === open.playerId);
+        break;
+      case 'revoke':
+        spent = !(snap.host?.links ?? []).some((link) => link.id === open.hostId && link.revokedAt === null);
+        break;
+      // A confirm whose Yes could no longer do anything: the player was taken out or moved, or the plan was taken back.
+      case 'confirm':
+        if (open.act === A.takeOutYes) {
+          const pod = snap.pods.find((item) => item.id === open.args.pod) ?? null;
+          spent = pod === null || !canTakeOut(snap, pod) || !seatOrder(pod).includes(open.args.player ?? '');
+        } else if (open.act === A.tableRemoveYes) spent = !(snap.host?.flights ?? []).some((flight) => flight.status === 'staged');
+        if (spent) note(SAID.changedFirst, true);
+        break;
+      default:
+        break;
+    }
+    if (spent) leaveSheet();
   }
 
   /** Once a second: a clock that ran out, or went into its last minute, changes what the Now card says. */
@@ -511,6 +733,9 @@ function start(root: HTMLElement): void {
     // this page stayed open. (A plan from a version other than the page's has its own card, with Back to open.)
     if (refusal.error === 'restage' && openFlight()?.proposal?.engine === DRAFTS_ENGINE_VERSION) return HOST_LABEL.planReload;
     let words = refusal.message;
+    // The host page's own words for a few shared codes. `in-use` is left out: it means one thing for a pod's Cube
+    // and another for a Cube being removed, so the pod-cube handler says its own.
+    if (refusal.from === undefined && refusal.error !== 'in-use' && Object.hasOwn(HOST_PAGE_MESSAGES, refusal.error)) words = HOST_PAGE_MESSAGES[refusal.error];
     if (refusal.from !== undefined) words = hostMessageFor({ error: refusal.error, from: refusal.from, retryAfterMs: refusal.answer?.retryAfterMs }, Date.now());
     const snap = snapshot();
     const blocks = refusal.error === 'blocked' ? (refusal.answer?.blocks ?? []) : [];
@@ -525,7 +750,7 @@ function start(root: HTMLElement): void {
    * Shows how a write ended. A success says `done` and any notices; a refusal goes on the page and to the alert
    * region. A write that is only held says nothing here: the status line and its sheet carry it. True for success.
    */
-  function tell(settled: Settled, done?: string): boolean {
+  function tell(settled: Settled, done?: string, words?: Readonly<Record<string, string>>): boolean {
     if (settled.ok) {
       const snap = snapshot();
       const lines = snap === null ? [] : (settled.answer.notices ?? []).map((notice) => noticeText(notice, namesOf(snap), 'host')).filter((text) => text !== '');
@@ -538,7 +763,8 @@ function start(root: HTMLElement): void {
     if (refusal === null) return false;
     // A dead link: the machine fetched the public view, and the dead-link screen takes over.
     if (refusal.status === 401 && (ui.sheet === null || ui.sheet.kind !== 'held')) ui.sheet = null;
-    note(wordsOf(settled), true);
+    // `words`: the caller's own sentence for a code that means something else on its sheet.
+    note(words !== undefined && refusal.from === undefined && Object.hasOwn(words, refusal.error) ? words[refusal.error] : wordsOf(settled), true);
     return false;
   }
 
@@ -566,7 +792,7 @@ function start(root: HTMLElement): void {
   }
 
   /** One write for one tap. The open sheet closes at the tap unless `keepSheet` is set. Null when nothing was sent. */
-  async function one(body: HostBody | null, label: string, pressed: HTMLElement | null, opts: { keepSheet?: boolean; done?: string } = {}): Promise<Settled | null> {
+  async function one(body: HostBody | null, label: string, pressed: HTMLElement | null, opts: { keepSheet?: boolean; done?: string; words?: Readonly<Record<string, string>> } = {}): Promise<Settled | null> {
     if (body === null) return null;
     const mine = begin(pressed);
     if (mine === null) return null;
@@ -574,7 +800,7 @@ function start(root: HTMLElement): void {
     paint();
     const settled = await mine.host(body, { label });
     if (session !== mine) return null;
-    tell(settled, opts.done);
+    tell(settled, opts.done, opts.words);
     end(mine, pressed);
     paint();
     return settled;
@@ -629,6 +855,17 @@ function start(root: HTMLElement): void {
   function leaveSheet(): void {
     if (ui.sheet !== null && ui.sheet.kind === 'scan' && !ui.wake) void lock.set(false);
     if (ui.sheet !== null && ui.sheet.kind === 'ballot') ui.ballot = null;
+    // The drafts and fields of the M2 sheets go with their sheet. The take-over fields are not a sheet's, so they stay.
+    ui.lineup = null;
+    ui.repair = null;
+    ui.reseat = null;
+    if (ui.form !== undefined && SHEET_FIELDS.some((field) => Object.hasOwn(ui.form ?? {}, field))) {
+      const kept: Record<string, string> = {};
+      for (const [field, value] of Object.entries(ui.form)) if (!SHEET_FIELDS.includes(field)) kept[field] = value;
+      ui.form = kept;
+    }
+    if (ui.rescue !== true) ui.formError = null;
+    newLinkToken = null;
     ui.sheet = null;
   }
 
@@ -644,17 +881,17 @@ function start(root: HTMLElement): void {
     return snap === null || key === null ? null : joinLink(location.origin, snap.draft.slug, key);
   }
 
-  async function copyText(text: string | null): Promise<void> {
+  async function copyText(text: string | null, missing: string = SAID.noDoor): Promise<void> {
     if (text === null) {
-      note(SAID.noDoor, true);
+      note(missing, true);
     } else if (await copy(text)) note(SAID.copied);
     else note(SAID.notCopied, true);
     paint();
   }
 
-  async function shareText(text: string | null, title: string): Promise<void> {
+  async function shareText(text: string | null, title: string, missing: string = SAID.noDoor): Promise<void> {
     if (text !== null && (await share({ title, url: text }))) return;
-    await copyText(text);
+    await copyText(text, missing);
   }
 
   function addPlayer(pressed: HTMLElement): void {
@@ -1085,6 +1322,598 @@ function start(root: HTMLElement): void {
     });
   }
 
+  // ---------- M2: the seat plan ----------
+
+  /** After a write that left the Seats tab's subject: seats went out meanwhile, so the Pods are the place to be. */
+  function toPods(): void {
+    leaveSheet();
+    if (ui.tab !== 'seats') {
+      ui.tab = 'seats';
+      pushView();
+    }
+  }
+
+  /**
+   * One change to the host settings of a flight (the Cubes that run, a placed player, the featured player). The
+   * sheet stays open while it is out. Sent once: on a stale answer the latest shows and the host taps again.
+   */
+  function override(pressed: HTMLElement, flight: HostFlightView | null, change: Parameters<typeof flightOverridesBody>[1], label: string, done: string): void {
+    if (flight === null) {
+      leaveSheet();
+      note(HOST_PAGE_MESSAGES.fired, true);
+      paint();
+      return;
+    }
+    void one(flightOverridesBody(flight.id, change), label, pressed, { keepSheet: true, done }).then((settled) => {
+      if (settled === null) return;
+      const refusal = refusalOf(settled);
+      if (settled.ok || refusal === null) leaveSheet();
+      else if (refusal.error === 'fired') toPods();
+      else if (refusal.error === 'gone' || refusal.error === 'closed') leaveSheet();
+      // `stale`, a planning refusal and anything else: the words are in the sheet, on the latest draft.
+      paint();
+    });
+  }
+
+  function openLineup(flightId: string | undefined): void {
+    const flight = planFlight(flightId);
+    if (flight === null) return;
+    const plan = planParts(snapshot());
+    const running = flight.status === 'staged' ? (plan?.review?.ok === true ? plan.review.seating.tables.map((table) => table.cubeId) : (flight.proposal?.seating.tables.map((table) => table.cubeId) ?? [])) : previewNow !== null && previewNow.ok ? previewNow.result.seating.tables.map((table) => table.cubeId) : [];
+    ui.lineup = flight.lineup !== null && flight.lineup !== undefined && flight.lineup.length > 0 ? [...flight.lineup] : running;
+    ui.sheet = { kind: 'lineup', flightId: flight.id };
+  }
+
+  function toggleLineup(cubeId: string | undefined): void {
+    const open = ui.sheet;
+    const snap = snapshot();
+    if (open === null || open.kind !== 'lineup' || snap === null || !snap.cubes.some((cube) => cube.id === cubeId) || cubeId === undefined) return;
+    const now = (ui.lineup ?? flightOf(open.flightId)?.lineup ?? []).filter((id) => snap.cubes.some((cube) => cube.id === id));
+    const at = now.indexOf(cubeId);
+    ui.lineup = at >= 0 ? now.filter((id) => id !== cubeId) : [...now, cubeId];
+    say(at >= 0 ? `${cubeNameOf(cubeId)} sits out.` : `${cubeNameOf(cubeId)} runs at pod ${ui.lineup.length}.`);
+  }
+
+  /** Plan seats, or plan them again. Sent once; a refusal shows on the Seats tab with the latest draft. */
+  function stage(pressed: HTMLElement, flightId: string | undefined): void {
+    const flight = planFlight(flightId);
+    if (flight === null) return;
+    void one(stageBody(flight.id), LABEL.stage, pressed, { done: SAID.planMade }).then((settled) => {
+      if (settled === null) return;
+      const refusal = refusalOf(settled);
+      if (settled.ok) {
+        ui.planKept = null;
+        if (ui.tab !== 'seats') {
+          ui.tab = 'seats';
+          pushView();
+        }
+      } else if (refusal !== null && refusal.error === 'fired') toPods();
+      paint();
+    });
+  }
+
+  /** "Use the lineup with fewer avoided seats": set the Cubes that run, then plan the seats. It stops at the first refusal and says which step it was. */
+  function useLineup(pressed: HTMLElement, flightId: string | undefined, indexText: string | undefined): void {
+    const flight = planFlight(flightId);
+    const alt = planParts(snapshot())?.extras?.alternatives[Number(indexText)] ?? null;
+    if (flight === null || alt === null || alt === undefined) return;
+    const id = flight.id;
+    const lineup = [...alt.lineup];
+    void many(pressed, async (send) => {
+      const set = await send(flightOverridesBody(id, { lineup }), LABEL.lineup);
+      if (set === null) return;
+      if (!set.ok) {
+        if (refusalOf(set) !== null) note(`The lineup was not changed. ${wordsOf(set)}`, true);
+        return;
+      }
+      const planned = await send(stageBody(id), LABEL.stage);
+      if (planned === null) return;
+      if (!planned.ok) {
+        note(refusalOf(planned) === null ? `${SAID.lineupSet} The seat plan was not sent.` : `${SAID.lineupSet} The seat plan was not made. ${wordsOf(planned)}`, true);
+        return;
+      }
+      ui.planKept = null;
+      note(`${SAID.lineupSet} ${SAID.planMade}`);
+    });
+  }
+
+  /** What a refused seat plan edit does: the sheet is closed already, the review shows the latest, and this says why. */
+  function afterEdit(settled: Settled | null): void {
+    if (settled === null || settled.ok) return;
+    const refusal = refusalOf(settled);
+    if (refusal === null) return;
+    if (refusal.error === 'stale') note(SAID.planMoved, true);
+    else if (refusal.error === 'not-staged') note(SAID.planBack, true);
+    else if (refusal.error === 'fired') toPods();
+    // `restage`: the review card offers Plan again. An edit the engine refuses says so in the page's own words.
+    paint();
+  }
+
+  /** One edit to the stored seat plan. Sent once, with the version on screen. */
+  function editPlan(pressed: HTMLElement, edit: SeatingEdit | null, done: string): void {
+    const flight = stagedFlight();
+    if (flight === null || edit === null) {
+      leaveSheet();
+      note(flight === null ? SAID.planBack : SAID.planGone, true);
+      paint();
+      return;
+    }
+    void one(editSeatingBody(flight.id, edit), LABEL.edit, pressed, { done }).then(afterEdit);
+  }
+
+  /** Seat someone at a pod of the plan. A player who joined after the plan is added to it first, then seated. */
+  function seatAdd(pressed: HTMLElement, playerId: string | undefined, tableText: string | undefined): void {
+    const flight = stagedFlight();
+    const review = planParts(snapshot())?.review ?? null;
+    const table = Number(tableText);
+    if (flight === null || review === null || !isId(playerId) || !Number.isInteger(table)) {
+      leaveSheet();
+      note(flight === null ? SAID.planBack : SAID.planGone, true);
+      paint();
+      return;
+    }
+    const edits = addEdits(review, playerId, table);
+    const name = handleOf(playerId);
+    if (edits.length === 0) {
+      leaveSheet();
+      note(SAID.planGone, true);
+      paint();
+      return;
+    }
+    if (edits.length === 1) {
+      editPlan(pressed, edits[0], `${name} sits at pod ${table}.`);
+      return;
+    }
+    const id = flight.id;
+    void many(pressed, async (send) => {
+      let landed = 0;
+      for (const edit of edits) {
+        const settled = await send(editSeatingBody(id, edit), LABEL.edit);
+        if (settled === null) return;
+        if (!settled.ok) {
+          const why = refusalOf(settled) === null ? 'The rest was not sent.' : wordsOf(settled);
+          if (landed > 0) note(`${SAID.addedNotSeated} ${why}`, true);
+          else if (refusalOf(settled) !== null) {
+            tell(settled);
+            afterEdit(settled);
+          }
+          return;
+        }
+        landed += 1;
+      }
+      note(`${name} sits at pod ${table}.`);
+    });
+  }
+
+  // ---------- M2: pod fixes and renames ----------
+
+  /** Change a pod's Cube: a Cube at no pod, or a trade with another pod in one write. Also in the fix window. */
+  function podCube(pressed: HTMLElement, podId: string | undefined, cubeId: string | undefined, otherId?: string): void {
+    const pod = podOf(podId);
+    const other = otherId === undefined ? null : podOf(otherId);
+    if (pod === null || (otherId !== undefined && other === null)) {
+      leaveSheet();
+      note(SAID.podGone, true);
+      paint();
+      return;
+    }
+    const cube = other === null ? cubeId : other.cubeId;
+    if (!isId(cube)) return;
+    const body = other === null ? setPodCubeBody(pod.id, cube) : setPodCubeBody(pod.id, cube, other.id);
+    const label = other === null ? LABEL.podCube(pod.table) : LABEL.swapCubes(pod.table, other.table);
+    const done = other === null ? `Pod ${pod.table} now has ${cubeNameOf(cube)}.` : `Pods ${pod.table} and ${other.table} traded Cubes.`;
+    void one(body, label, pressed, { done }).then((settled) => {
+      if (settled === null || settled.ok) return;
+      const refusal = refusalOf(settled);
+      if (refusal === null) return;
+      // Another host got there first: the sheet opens again on the latest pods, and nothing is sent by itself.
+      if ((refusal.error === 'in-use' || refusal.error === 'stale') && podOf(pod.id) !== null) {
+        ui.sheet = { kind: 'pod-cube', podId: pod.id };
+        if (refusal.error === 'in-use') note(SAID.swapInstead, true);
+      }
+      paint();
+    });
+  }
+
+  function openRepair(podId: string | undefined): void {
+    const snap = snapshot();
+    const pod = podOf(podId);
+    if (snap === null || pod === null) return;
+    const round = repairRound(snap, pod);
+    if (round === null) {
+      note(SAID.nothingToPair, true);
+      return;
+    }
+    ui.repair = emptyRepair();
+    ui.sheet = { kind: 'repair', podId: pod.id, round };
+  }
+
+  /** A local change in the re-pair sheet. Nothing is sent until Re-pair. */
+  function editRepair(name: HostAct, data: DOMStringMap): void {
+    const open = ui.sheet;
+    if (open === null || open.kind !== 'repair') return;
+    const pod = podOf(open.podId);
+    if (pod === null) return;
+    const draft = ui.repair ?? emptyRepair();
+    if (name === A.repairToggle) {
+      if (isId(data.player) && (data.value === 'reopen' || data.value === 'pull')) ui.repair = toggleRepair(pod, draft, data.player, data.value);
+    } else if (name === A.repairMode) {
+      ui.repair = setRepairMode(draft, data.value === 'hand');
+    } else if (name === A.repairUnpair) {
+      ui.repair = unpair(draft, Number(data.value));
+    } else {
+      const look = repairPreview(pod, draft);
+      if (!look.ok) return;
+      if (name === A.repairBye) ui.repair = pairStep(draft, look.pool, null);
+      else if (isId(data.player)) ui.repair = pairStep(draft, look.pool, data.player);
+    }
+  }
+
+  function sendRepair(pressed: HTMLElement): void {
+    const open = ui.sheet;
+    if (open === null || open.kind !== 'repair') return;
+    const pod = podOf(open.podId);
+    const draft = ui.repair ?? emptyRepair();
+    if (pod === null) return;
+    // The browser's own look at the re-pair: a draft the engine would refuse, or one still short of pairs, is not sent.
+    const look = repairPreview(pod, draft);
+    if (!look.ok || !look.ready) return;
+    const body = repairBody(pod.id, open.round, { reopen: draft.reopen, pullIn: draft.pullIn, pairs: draft.hand ? draft.pairs : undefined });
+    void one(body, LABEL.repair(pod.table, open.round), pressed, { keepSheet: true, done: `Round ${open.round} is paired again at pod ${pod.table}.` }).then((settled) => {
+      if (settled === null) return;
+      const refusal = refusalOf(settled);
+      if (settled.ok || refusal === null) leaveSheet();
+      else if (refusal.error === 'stale' || refusal.error === 'wrong-round') {
+        // A result landed first. Ticks that are no longer open go, and the host looks again before the next tap.
+        const latest = podOf(pod.id);
+        if (latest === null) leaveSheet();
+        else {
+          ui.repair = trimRepair(latest, ui.repair ?? emptyRepair());
+          note(SAID.resultFirst, true);
+        }
+      } else if (refusal.error === 'gone' || refusal.error === 'closed') leaveSheet();
+      // Any other pod refusal is said in the sheet.
+      paint();
+    });
+  }
+
+  function moveSeat(name: HostAct, playerId: string | undefined): void {
+    const open = ui.sheet;
+    if (open === null || open.kind !== 'reseat' || !isId(playerId)) return;
+    const pod = podOf(open.podId);
+    if (pod === null) return;
+    const order = moveInOrder(reseatDraft(pod, ui.reseat), playerId, name === A.reseatUp ? -1 : 1);
+    ui.reseat = order;
+    say(`${handleOf(playerId)} is now seat ${order.indexOf(playerId) + 1} of ${order.length}.`);
+  }
+
+  function saveReseat(pressed: HTMLElement): void {
+    const open = ui.sheet;
+    if (open === null || open.kind !== 'reseat') return;
+    const pod = podOf(open.podId);
+    if (pod === null) return;
+    const order = reseatDraft(pod, ui.reseat);
+    void one(reseatBody(pod.id, order), LABEL.reseat(pod.table), pressed, { keepSheet: true, done: SAID.orderSaved, words: { started: FIX_LABEL.reseatNo } }).then((settled) => {
+      if (settled === null) return;
+      const refusal = refusalOf(settled);
+      const latest = podOf(pod.id);
+      if (settled.ok || refusal === null || latest === null) leaveSheet();
+      else if (refusal.error === 'order' || refusal.error === 'stale') ui.reseat = seatOrder(latest);
+      else leaveSheet();
+      paint();
+    });
+  }
+
+  function openRename(playerId: string | undefined): void {
+    const snap = snapshot();
+    const player = snap?.players.find((item) => item.id === playerId) ?? null;
+    if (player === null) return;
+    setField('renameHandle', player.handle);
+    ui.formError = null;
+    ui.sheet = { kind: 'rename', playerId: player.id };
+    wantFocus = 'renameHandle';
+  }
+
+  /** Rename a player, live and in the fix window. The name is cleaned here first; a refusal about it sits under the field. */
+  function saveRename(pressed: HTMLElement): void {
+    const open = ui.sheet;
+    if (open === null || open.kind !== 'rename') return;
+    const playerId = open.playerId;
+    const before = handleOf(playerId);
+    const handle = cleanHandle(typed('renameHandle'));
+    if (handle === null) {
+      refuseField('renameHandle', DRAFT_MESSAGES.name);
+      wantFocus = 'renameHandle';
+      return;
+    }
+    if (handle === before) {
+      leaveSheet();
+      return;
+    }
+    void one(renamePlayerBody(playerId, handle), LABEL.rename(before, handle), pressed, { keepSheet: true, done: `${before} is now ${handle}.` }).then((settled) => {
+      if (settled === null) return;
+      const refusal = refusalOf(settled);
+      if (settled.ok || refusal === null) leaveSheet();
+      else if (refusal.error === 'name' || refusal.error === 'name-taken') {
+        refuseField('renameHandle', wordsOf(settled), true);
+        wantFocus = 'renameHandle';
+      } else if (refusal.error !== 'stale') leaveSheet();
+      // `stale`: the sheet stays on the latest draft, and the host taps Save again.
+      paint();
+    });
+  }
+
+  // ---------- M2: links, settings, delete ----------
+
+  /**
+   * Makes a co-host link. The token is drawn at the tap and kept in one variable, only while the one-time sheet
+   * shows it. With no sure answer no link is shown, since the page cannot tell whether the server made it.
+   */
+  function makeCohost(pressed: HTMLElement): void {
+    const host = snapshot()?.host ?? null;
+    if (host === null) return;
+    const label = cleanText(typed('cohostLabel'), DRAFT_LIMITS.label);
+    if (label === null) {
+      refuseField('cohostLabel', DRAFT_MESSAGES.label);
+      wantFocus = 'cohostLabel';
+      return;
+    }
+    const named = label === '' ? defaultCohostLabel(host) : label;
+    const body = cohostBody(deps.ids, named);
+    const token = body.action === 'cohost' ? body.token : null;
+    void one(body, LABEL.cohost, pressed, { keepSheet: true }).then((settled) => {
+      if (settled === null) return;
+      const refusal = refusalOf(settled);
+      if (settled.ok && token !== null) {
+        newLinkToken = token;
+        ui.sheet = { kind: 'new-link', label: named };
+        setField('cohostLabel', '');
+        say('The co-host link is ready.');
+      } else if (refusal === null) {
+        leaveSheet();
+        note(SAID.linkUnsure, true);
+      } else if (refusal.error === 'label') {
+        refuseField('cohostLabel', wordsOf(settled), true);
+        wantFocus = 'cohostLabel';
+      } else if (refusal.error === 'links') refuseField(WHOLE_FORM, wordsOf(settled), true);
+      else if (refusal.error !== 'stale') leaveSheet();
+      paint();
+    });
+  }
+
+  function newLink(): string | null {
+    return newLinkToken === null || route.slug === null ? null : hostLink(location.origin, route.slug, newLinkToken);
+  }
+
+  function revokeLink(pressed: HTMLElement, hostId: string | undefined): void {
+    if (!isId(hostId)) return;
+    void one(revokeBody(hostId), LABEL.revoke, pressed, { keepSheet: true, done: SAID.linkOff }).then((settled) => {
+      if (settled === null) return;
+      const refusal = refusalOf(settled);
+      // Done, held or gone: the sheet closes. `own-link`, `host-role` and `stale` are said in the sheet, on the latest list.
+      if (settled.ok || refusal === null || refusal.error === 'gone' || refusal.error === 'closed') leaveSheet();
+      paint();
+    });
+  }
+
+  function openSettings(): void {
+    const snap = snapshot();
+    if (snap === null) return;
+    setField('setTitle', snap.draft.title);
+    setField('setMinutes', String(snap.draft.roundMinutes));
+    ui.formError = null;
+    ui.sheet = { kind: 'settings' };
+    wantFocus = 'setTitle';
+  }
+
+  function saveSettings(pressed: HTMLElement): void {
+    const snap = snapshot();
+    if (snap === null) return;
+    const read = settingsChange(snap, ui.form ?? {});
+    if (!read.ok) {
+      refuseField(read.field, read.words);
+      wantFocus = read.field;
+      return;
+    }
+    const body = settingsBody(read.change);
+    if (body === null) {
+      leaveSheet();
+      return;
+    }
+    void one(body, LABEL.settings, pressed, { keepSheet: true, done: SAID.settingsSaved }).then((settled) => {
+      if (settled === null) return;
+      const refusal = refusalOf(settled);
+      if (settled.ok || refusal === null) leaveSheet();
+      else if (refusal.error === 'title' || refusal.error === 'minutes') {
+        const field = refusal.error === 'title' ? 'setTitle' : 'setMinutes';
+        refuseField(field, wordsOf(settled), true);
+        wantFocus = field;
+      } else if (refusal.error === 'stale') {
+        // Another host changed something first: the fields show the latest values, and the host types again.
+        const latest = snapshot();
+        if (latest !== null) {
+          setField('setTitle', latest.draft.title);
+          setField('setMinutes', String(latest.draft.roundMinutes));
+        }
+      } else leaveSheet();
+      paint();
+    });
+  }
+
+  function closeLater(pressed: HTMLElement, value: string | undefined): void {
+    const snap = snapshot();
+    const choice = snap === null ? null : (closeChoices(snap, nowMs()).find((item) => item.value === value) ?? null);
+    if (choice === null) return;
+    void one(settingsBody({ closesAt: choice.closesAt }), LABEL.closeLater, pressed, { done: 'The draft stays open later.' });
+  }
+
+  /** The address of a deleted draft leaves the current history step. True when there was one to clean. */
+  function cleanAfterDelete(): boolean {
+    if (!afterDelete) return false;
+    afterDelete = false;
+    if (route.slug === null) history.replaceState(null, '', PAGES.host);
+    return true;
+  }
+
+  /** After a delete: this device forgets the draft and its host link, and the page goes back to the host home. */
+  function deleted(slug: string): void {
+    store.forgetHost(slug);
+    store.forget(slug);
+    closeDraft();
+    route = { slug: null, view: null, pod: null };
+    // The confirm sheet's own history step is on top, over the step that holds the draft's address. Replacing the
+    // sheet's step would leave the deleted draft one Back away. So the sheet closes first (it steps back by
+    // itself), and the step under it is the one cleaned, in the `popstate` reader below.
+    if (isSheetStep(history.state) && dialog !== null && dialog.open) {
+      afterDelete = true;
+      window.setTimeout(cleanAfterDelete, 1500);
+    } else history.replaceState(null, '', PAGES.host);
+    top.dataset.drView = 'home';
+    ui = { ...freshUi(prefs), wake: ui.wake };
+    note(SAID.deleted);
+    paint();
+    window.scrollTo(0, 0);
+  }
+
+  function deleteDraft(pressed: HTMLElement): void {
+    const slug = route.slug;
+    const mine = session;
+    if (slug === null || mine === null) return;
+    void one(deleteBody(), LABEL.delete, pressed, { keepSheet: true }).then((settled) => {
+      if (settled === null) return;
+      const refusal = refusalOf(settled);
+      // A 404 `gone` after a delete means done: an earlier try landed, or another host deleted it first.
+      if (settled.ok || (refusal !== null && refusal.status === 404)) {
+        deleted(slug);
+        return;
+      }
+      if (refusal === null) {
+        // Never held for a later "Send now" (the policy drops it): a delete goes only on a fresh confirm.
+        leaveSheet();
+        note(SAID.deleteUnsure, true);
+      } else if (refusal.error === 'fired') {
+        leaveSheet();
+        note(SAID.deleteFired, true);
+      } else if (refusal.error === 'stale') note(SAID.deleteMoved, true);
+      else leaveSheet();
+      paint();
+    });
+  }
+
+  // ---------- M2: a take-over with the host key ----------
+
+  /** "Take over a draft" with no draft in the address: the door code finds the draft, then its own screen asks for the key. */
+  async function takeOver(pressed: HTMLElement): Promise<void> {
+    if (running) return;
+    const code = cleanDoorCode(typed('takeCode'));
+    if (code === null) {
+      refuseField('takeCode', SAID.needCode);
+      wantFocus = 'takeCode';
+      paint();
+      return;
+    }
+    running = true;
+    hold(root, true, pressed);
+    const found = await findDoor(deps, { code });
+    running = false;
+    hold(root, false, pressed);
+    // A shut door still names its draft. A take-over needs the door open, and that screen says so.
+    const slug = found.ok ? found.slug : found.error === 'door-shut' ? (found.snapshot?.draft.slug ?? null) : null;
+    if (typeof slug !== 'string' || slug === '') {
+      let words: string = SAID.lookupDown;
+      if (!found.ok && found.status !== 0) words = found.error === 'door' ? SAID.noDoor5 : messageFor({ error: found.error, retryAfterMs: found.retryAfterMs ?? undefined }, Date.now());
+      refuseField('takeCode', words);
+      wantFocus = 'takeCode';
+      paint();
+      return;
+    }
+    const next: Route = { slug, view: null, pod: null };
+    // A step of its own, so Back returns to the screen the code was typed on. The address holds the slug only.
+    history.pushState(null, '', `${location.pathname}${routeHash(next)}`);
+    land(next, {});
+    // The code typed here fills the take-over form, unless this device can already host that draft.
+    if (route.slug === slug && store.hostToken(slug) === null) {
+      setField('rescueCode', code);
+      ui.rescue = true;
+      wantFocus = 'rescueLabel';
+    }
+    paint();
+  }
+
+  /**
+   * Sends a take-over. The key is read from its input here, at the tap: it is never copied into state, never
+   * stored and never logged. Each tap draws a new action id and a new token, and a refusal is never sent again
+   * by itself.
+   */
+  async function rescue(pressed: HTMLElement): Promise<void> {
+    const slug = route.slug;
+    if (slug === null || running) return;
+    const input = root.querySelector<HTMLInputElement>('input[data-host-key]');
+    const key = input === null ? '' : input.value;
+    const code = cleanDoorCode(typed('rescueCode'));
+    if (code === null) {
+      refuseField('rescueCode', SAID.needCode);
+      wantFocus = 'rescueCode';
+      paint();
+      return;
+    }
+    if (key === '') {
+      refuseField('key', SAID.needKey);
+      paint();
+      input?.focus();
+      return;
+    }
+    const label = cleanText(typed('rescueLabel'), DRAFT_LIMITS.label);
+    if (label === null) {
+      refuseField('rescueLabel', DRAFT_MESSAGES.label);
+      wantFocus = 'rescueLabel';
+      paint();
+      return;
+    }
+    const body = rescueBody(key, code, deps.ids, label);
+    running = true;
+    ui.formError = null;
+    ui.note = null;
+    hold(root, true, pressed);
+    paint();
+    const settled = await rescueDraft(deps, slug, body);
+    running = false;
+    hold(root, false, pressed);
+    if (route.slug !== slug) return;
+    if (settled.ok) {
+      // The new link's token goes into the store under its draft, as a pasted host link would.
+      store.setHostToken(slug, body.token);
+      if (input !== null) input.value = '';
+      ui.rescue = false;
+      ui.form = {};
+      ui.formError = null;
+      wantSaveLink = true;
+      // The session starts over, so it reads the new token.
+      closeDraft();
+      openDraft(slug);
+      say(SAID.hostAgain);
+      paint();
+      return;
+    }
+    const refusal = refusalOf(settled);
+    if (refusal === null) refuseField(WHOLE_FORM, SAID.rescueNotSent);
+    else {
+      const where = rescueRefusal(refusal.error);
+      const wait = refusal.error === 'slow' || refusal.error === 'door-paused' ? waitWords(refusal.answer?.retryAfterMs) : '';
+      refuseField(where.field ?? WHOLE_FORM, wait === '' ? where.words : `${where.words.split('. ')[0].replace(/\.$/, '')}.${wait}`);
+      if (where.field === 'rescueCode') wantFocus = 'rescueCode';
+    }
+    paint();
+    if (refusal !== null && refusal.error === 'host-key') input?.focus();
+  }
+
+  /** "Looks right" on a flagged report: hidden on this device, by its log id, across reloads. */
+  function hideFlag(key: string | undefined): void {
+    if (typeof key !== 'string' || key === '' || route.slug === null) return;
+    store.hideFlag(route.slug, key);
+    ui.hidden = [...new Set([...ui.hidden, ...store.flagsHidden(route.slug), key])];
+  }
+
   // ---------- this device ----------
 
   async function toggleWake(): Promise<void> {
@@ -1434,6 +2263,246 @@ function start(root: HTMLElement): void {
       case A.closeSheet:
         leaveSheet();
         break;
+
+      // ----- M2: the seat plan -----
+      case A.lineupOpen:
+        openLineup(data.id);
+        break;
+      case A.lineupToggle:
+        toggleLineup(data.cube);
+        break;
+      case A.lineupSave: {
+        const lineup = ui.lineup ?? [];
+        if (lineup.length === 0) return;
+        override(el, planFlight(data.id), { lineup }, LABEL.lineup, SAID.lineupSet);
+        return;
+      }
+      case A.lineupAuto:
+        override(el, planFlight(data.id), { lineup: null }, LABEL.lineupAuto, SAID.lineupVote);
+        return;
+      case A.useLineup:
+        useLineup(el, data.id, data.value);
+        return;
+      case A.placeOpen: {
+        const flight = planFlight();
+        if (flight === null || !isId(data.player)) return;
+        ui.sheet = { kind: 'place', flightId: flight.id, playerId: data.player };
+        break;
+      }
+      case A.placeAt: {
+        const flight = planFlight();
+        if (flight === null || !isId(data.player) || !isId(data.cube)) return;
+        override(el, flight, { locks: locksWith(flight, { playerId: data.player, cubeId: data.cube }) }, LABEL.place(handleOf(data.player)), `${handleOf(data.player)} is placed at ${cubeNameOf(data.cube)}.`);
+        return;
+      }
+      case A.placeClear: {
+        const flight = planFlight();
+        if (flight === null || !isId(data.player)) return;
+        override(el, flight, { locks: locksWithout(flight, data.player) }, LABEL.unplace(handleOf(data.player)), `${handleOf(data.player)} is no longer placed.`);
+        return;
+      }
+      case A.featureAt: {
+        const flight = planFlight();
+        if (flight === null || !isId(data.player) || !isId(data.cube)) return;
+        override(el, flight, { featured: { playerId: data.player, cubeId: data.cube } }, LABEL.feature(handleOf(data.player)), `${handleOf(data.player)} is featured at pod 1 with ${cubeNameOf(data.cube)}.`);
+        return;
+      }
+      case A.featureClear:
+        override(el, planFlight(), { featured: null }, LABEL.unfeature, 'Nobody is featured.');
+        return;
+      case A.stage:
+        stage(el, data.id);
+        return;
+      case A.keepPlan: {
+        const flight = planFlight(data.id);
+        if (flight !== null) ui.planKept = planKeptKey(flight);
+        break;
+      }
+      case A.seatOpen: {
+        const flight = stagedFlight();
+        if (flight === null || !isId(data.player)) return;
+        ui.sheet = { kind: 'seat', flightId: flight.id, playerId: data.player };
+        break;
+      }
+      case A.seatMove: {
+        const flight = stagedFlight();
+        const table = Number(data.value);
+        if (flight === null || !isId(data.player) || !Number.isInteger(table) || table < 1) return;
+        ui.sheet = { kind: 'seat-move', flightId: flight.id, playerId: data.player, table };
+        break;
+      }
+      case A.seatMoveYes: {
+        const table = Number(data.value);
+        editPlan(el, isId(data.player) && Number.isInteger(table) && table >= 1 ? { kind: 'seat', playerId: data.player, table } : null, `${handleOf(data.player)} sits at pod ${table}.`);
+        return;
+      }
+      case A.seatSwap:
+        editPlan(el, isId(data.player) && isId(data.id) ? { kind: 'swap', a: data.player, b: data.id } : null, `${handleOf(data.player)} and ${handleOf(data.id)} traded seats.`);
+        return;
+      case A.seatUnseat:
+        editPlan(el, isId(data.player) ? { kind: 'unseat', playerId: data.player } : null, `${handleOf(data.player)} has no seat in the plan now.`);
+        return;
+      case A.seatRemove:
+        editPlan(el, isId(data.player) ? { kind: 'remove-player', playerId: data.player } : null, `${handleOf(data.player)} is out of the seat plan.`);
+        return;
+      case A.seatAdd:
+        seatAdd(el, data.player, data.value);
+        return;
+      case A.tableOpen: {
+        const flight = stagedFlight();
+        const table = Number(data.value);
+        if (flight === null || !Number.isInteger(table) || table < 1) return;
+        ui.sheet = { kind: 'table', flightId: flight.id, table };
+        break;
+      }
+      case A.tableCube: {
+        const table = Number(data.value);
+        editPlan(el, isId(data.cube) && Number.isInteger(table) && table >= 1 ? { kind: 'set-cube', table, cubeId: data.cube } : null, `Pod ${table} now has ${cubeNameOf(data.cube)}.`);
+        return;
+      }
+      case A.tableAdd:
+        editPlan(el, isId(data.cube) ? { kind: 'add-table', cubeId: data.cube } : null, `A pod with ${cubeNameOf(data.cube)} is in the plan.`);
+        return;
+      case A.tableRemove:
+        if (data.value !== undefined) ask(A.tableRemoveYes, { value: data.value });
+        break;
+      case A.tableRemoveYes: {
+        const table = Number(data.value);
+        editPlan(el, Number.isInteger(table) && table >= 1 ? { kind: 'remove-table', table } : null, `Pod ${table} is out of the plan.`);
+        return;
+      }
+      case A.tableSwap: {
+        const a = Number(data.value);
+        const b = Number(data.id);
+        editPlan(el, Number.isInteger(a) && Number.isInteger(b) && a >= 1 && b >= 1 && a !== b ? { kind: 'swap-tables', a, b } : null, `Pods ${a} and ${b} traded numbers.`);
+        return;
+      }
+
+      // ----- M2: pod fixes and renames -----
+      case A.podCubeOpen:
+        if (podOf(data.pod) !== null && isId(data.pod)) ui.sheet = { kind: 'pod-cube', podId: data.pod };
+        break;
+      case A.podCubeSet:
+        podCube(el, data.pod, data.cube);
+        return;
+      case A.podCubeSwap:
+        podCube(el, data.pod, undefined, data.id ?? '');
+        return;
+      case A.takeOut:
+        if (isId(data.pod) && isId(data.player)) ask(A.takeOutYes, { pod: data.pod, player: data.player });
+        break;
+      case A.takeOutYes: {
+        const pod = podOf(data.pod);
+        const snap = snapshot();
+        if (pod === null || snap === null || !isId(data.player) || !canTakeOut(snap, pod) || !seatOrder(pod).includes(data.player)) {
+          leaveSheet();
+          note(pod === null ? SAID.podGone : SAID.changedFirst, true);
+          break;
+        }
+        void one(removeFromPodBody(pod.id, data.player), LABEL.takeOut(handleOf(data.player), pod.table), el, { done: `${handleOf(data.player)} is out of pod ${pod.table} and waits for a seat.` });
+        return;
+      }
+      case A.moveOpen:
+        if (isId(data.pod) && isId(data.player)) ui.sheet = { kind: 'move', podId: data.pod, playerId: data.player };
+        break;
+      case A.moveTo: {
+        const from = podOf(data.pod);
+        const to = podOf(data.id);
+        if (from === null || to === null || !isId(data.player)) {
+          leaveSheet();
+          note(SAID.podGone, true);
+          break;
+        }
+        void one(moveToPodBody(from.id, to.id, data.player), LABEL.move(handleOf(data.player), to.table), el, { done: `${handleOf(data.player)} moved to pod ${to.table}.` });
+        return;
+      }
+      case A.repairOpen:
+        openRepair(data.pod);
+        break;
+      case A.repairToggle:
+      case A.repairMode:
+      case A.repairPick:
+      case A.repairBye:
+      case A.repairUnpair:
+        editRepair(name, data);
+        break;
+      case A.repairYes:
+        sendRepair(el);
+        return;
+      case A.reseatOpen: {
+        const pod = podOf(data.pod);
+        if (pod === null) return;
+        ui.reseat = seatOrder(pod);
+        ui.sheet = { kind: 'reseat', podId: pod.id };
+        break;
+      }
+      case A.reseatUp:
+      case A.reseatDown:
+        moveSeat(name, data.player);
+        break;
+      case A.reseatSave:
+        saveReseat(el);
+        return;
+      case A.renameOpen:
+        openRename(data.player);
+        break;
+      case A.renameSave:
+        saveRename(el);
+        break;
+
+      // ----- M2: links, settings, delete, take-over -----
+      case A.cohostOpen: {
+        const host = snap?.host ?? null;
+        if (host === null) return;
+        setField('cohostLabel', defaultCohostLabel(host));
+        ui.formError = null;
+        ui.sheet = { kind: 'cohost' };
+        break;
+      }
+      case A.cohostMake:
+        makeCohost(el);
+        break;
+      case A.copyNewLink:
+        void copyText(newLink(), LINKS_LABEL.newGone);
+        return;
+      case A.shareNewLink:
+        void shareText(newLink(), 'Co-host link for a Cube draft', LINKS_LABEL.newGone);
+        return;
+      case A.revoke:
+        if (isId(data.id)) ui.sheet = { kind: 'revoke', hostId: data.id };
+        break;
+      case A.revokeYes:
+        revokeLink(el, data.id);
+        return;
+      case A.settingsOpen:
+        openSettings();
+        break;
+      case A.settingsSave:
+        saveSettings(el);
+        break;
+      case A.closeLater:
+        closeLater(el, data.value);
+        return;
+      case A.deleteDraft:
+        ask(A.deleteDraftYes, {});
+        break;
+      case A.deleteDraftYes:
+        deleteDraft(el);
+        return;
+      case A.takeOver:
+        void takeOver(el);
+        return;
+      case A.rescueOpen:
+        ui.rescue = true;
+        ui.formError = null;
+        wantFocus = 'rescueCode';
+        break;
+      case A.rescue:
+        void rescue(el);
+        return;
+      case A.flagOk:
+        hideFlag(data.id);
+        break;
       default:
         return;
     }
@@ -1452,6 +2521,10 @@ function start(root: HTMLElement): void {
       else if (field === 'pasted') {
         ui.pasted = value;
         ui.pasteError = null;
+      } else if (FORM_FIELDS.has(field)) {
+        // The fields of the M2 sheets and the take-over forms. The host key has no field name and never comes here.
+        setField(field, value);
+        ui.formError = null;
       } else return;
       ui.note = null;
       paint();
@@ -1465,7 +2538,8 @@ function start(root: HTMLElement): void {
     (event) => {
       const el = event.target;
       if (event.key !== 'Enter' || event.isComposing || !(el instanceof HTMLInputElement)) return;
-      const name = el.dataset.field === 'addName' ? A.addPlayer : el.dataset.field === 'cubeName' ? A.addCube : el.dataset.field === 'pasted' ? A.pasteOpen : null;
+      const field = el.dataset.field ?? '';
+      const name = Object.hasOwn(ENTER, field) ? ENTER[field] : el.dataset.hostKey !== undefined ? A.rescue : null;
       if (name === null) return;
       event.preventDefault();
       // The typed name, never a Library match: that button carries an id.
@@ -1488,6 +2562,7 @@ function start(root: HTMLElement): void {
       // Back with a sheet open: `sheet` in dom.ts has closed the dialog (its step was the one popped). The sheet
       // leaves this page's state too, before the paint below, so that paint does not open it again.
       if (ui.sheet !== null && dialog !== null && !dialog.open) leaveSheet();
+      if (cleanAfterDelete()) return;
       arrive();
     },
     { signal: page.signal },

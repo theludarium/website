@@ -25,7 +25,7 @@ const L = PLAYER_LABEL;
 const DASH = new RegExp(`[${String.fromCodePoint(0x2013)}${String.fromCodePoint(0x2014)}]`);
 const TABS = ['now', 'pod', 'standings', 'cubes'] as const;
 const OUTER = ['top', 'banner', 'main', 'status', 'tabs', 'sheet'];
-const NESTED = ['home.code', 'home.paste', 'home.mine', 'join.head', 'join.form', 'now.clock'];
+const NESTED = ['home.code', 'home.paste', 'home.mine', 'join.head', 'join.form', 'now.clock', 'me.rename'];
 const ACTS = new Set<string>(Object.values(PLAYER_ACT));
 const TAGS = new Set([
   'svg', 'defs', 'radialGradient', 'stop', 'circle', 'line', 'text', 'g', 'polygon', 'path', 'rect',
@@ -116,7 +116,9 @@ function check(parts: Parts, where: string, hostile = false): void {
     for (const input of text.matchAll(/<input\b((?:"[^"]*"|[^">])*)>/g)) {
       const id = /\sid="([^"]+)"/.exec(input[1]);
       assert.ok(id !== null && text.includes(`<label class="dr-label" for="${id[1]}">`), `${at}: a field with no label`);
-      assert.ok(/\sdata-field="(code|handle|pasted)"/.test(input[1]), `${at}: a field the controller does not know`);
+      assert.ok(/\sdata-field="(code|handle|pasted|newName)"/.test(input[1]), `${at}: a field the controller does not know`);
+      // M2: the new name is typed in its own nested part, so a poll never wipes it.
+      if (/\sdata-field="newName"/.test(input[1])) assert.equal(name, 'me.rename', `${at}: the new name field outside its own part`);
       for (const describes of /\saria-describedby="([^"]+)"/.exec(input[1])?.[1].split(' ') ?? []) assert.ok(text.includes(`id="${describes}"`), `${at}: ${describes} is not on the page`);
     }
     for (const image of text.matchAll(/<img\b((?:"[^"]*"|[^">])*)>/g)) assert.ok(/\salt=""/.test(image[1]), `${at}: a picture with no alt`);
@@ -421,7 +423,8 @@ test('the card around the code box never changes with polled data', () => {
       for (const players of [snapshot.players, snapshot.players.slice(0, 1)]) {
         const parts = renderPlayer(modelOf({ ...snapshot, players }, { ui: { watching, code: 'k7m' } }));
         assert.equal(parts['home.code'] !== null, !watching, `${m.name}: the code box shows at the open door, and the watch view has a button`);
-        mains.add(parts.main?.html ?? '');
+        // M2: the quiet link to the host page names the draft by its slug, which never changes for one draft.
+        mains.add((parts.main?.html ?? '').split(snapshot.draft.slug).join('SLUG'));
         heads.add(parts['join.head']?.html ?? '');
         open += 1;
       }
@@ -897,4 +900,38 @@ test('the wide aside carries the ways a laptop loses with its tab bar', () => {
   }
   const shown = /dr-p-aside--wide/.test(renderPlayer(modelOf(one)).main?.html ?? '');
   assert.ok(shown, 'a round in play draws the aside');
+});
+
+test('M2: change my name and leave are on the Me sheet, each with its own sheet', () => {
+  const live = moment('rankings-in').views.player;
+  const me = renderPlayer(modelOf(live, { ui: { sheet: { kind: 'me' } } }));
+  check(me, 'me');
+  const offered = [...(me.sheet?.html ?? '').matchAll(/data-act="([^"]+)"/g)].map((found) => found[1]);
+  assert.ok(offered.includes(PLAYER_ACT.rename) && offered.includes(PLAYER_ACT.leave), 'the Me sheet offers both before seats');
+  assert.equal(me['me.rename'], null, 'no name field until its sheet opens');
+
+  const rename = renderPlayer(modelOf(live, { ui: { sheet: { kind: 'rename' }, newName: 'Junip', fieldError: 'Someone in this draft already has that name.', fieldErrorAt: 'newName' } }));
+  check(rename, 'rename');
+  assert.match(rename['me.rename']?.html ?? '', /data-field="newName"/);
+  assert.match(rename['me.rename']?.html ?? '', /value="Junip"/);
+  assert.match(plain(rename['me.rename'] ?? { html: '' }), /already has that name/);
+  assert.ok((rename.sheet?.html ?? '').includes(`data-act="${PLAYER_ACT.renameYes}"`));
+  // The field's part is one string across a poll.
+  const later = structuredClone(live);
+  later.version += 2;
+  later.players = later.players.slice(0, 4);
+  assert.equal(renderPlayer(modelOf(later, { ui: { sheet: { kind: 'rename' }, newName: 'Junip' } }))['me.rename']?.html, renderPlayer(modelOf(live, { ui: { sheet: { kind: 'rename' }, newName: 'Junip' } }))['me.rename']?.html);
+
+  const leave = renderPlayer(modelOf(live, { ui: { sheet: { kind: 'leave' } } }));
+  check(leave, 'leave');
+  assert.ok((leave.sheet?.html ?? '').includes(`data-act="${PLAYER_ACT.leaveYes}"`));
+
+  // Seated, a player cannot leave by themselves; closed, nothing changes.
+  const seated = renderPlayer(modelOf(moment('seated').views.player, { ui: { sheet: { kind: 'me' } } })).sheet?.html ?? '';
+  assert.ok(!seated.includes(`data-act="${PLAYER_ACT.leave}"`), 'no Leave once seated');
+  const closed = renderPlayer(modelOf(moment('closed').views.player, { ui: { sheet: { kind: 'me' } } })).sheet?.html ?? '';
+  assert.ok(!closed.includes(`data-act="${PLAYER_ACT.rename}"`) && !closed.includes(`data-act="${PLAYER_ACT.leave}"`), 'neither once closed');
+
+  // Hostile text in the name field and its refusal stays text.
+  check(renderPlayer(modelOf(poisonNames(live), { ui: { sheet: { kind: 'rename' }, newName: POISON_MARK, fieldError: POISON_MARK, fieldErrorAt: 'newName' } })), 'poisoned rename', true);
 });

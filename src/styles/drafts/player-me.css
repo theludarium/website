@@ -1,0 +1,27 @@
+/* Cube drafts, M2: the player's rename and leave sheets and the lost host link. Classes start with .dr-p-me-.
+   Imported by the player page and the gallery. The sheets reuse .dr-p-sheet__head, .dr-p-menu__item,
+   .dr-p-actions, .dr-field and .dr-quiet. Spec: docs/drafts/PAGES.md sections 3.14 and 3.15.
+
+    .dr-p-me-form    the holder of the name field in the rename sheet
+    .dr-p-me-lost    the quiet "Host lost their phone?" line
+*/
+
+.dr-p-me-form {
+  margin: var(--space-4) 0;
+}
+
+.dr-p-me-lost {
+  margin-top: var(--space-2);
+}
+
+/* A link drawn as a quiet button keeps the 44px tap target of .dr-quiet and reads as a link. */
+.dr-p-me-lost a.dr-quiet {
+  font-weight: 500;
+  color: var(--color-text-muted);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.dr-p-me-lost a.dr-quiet:hover {
+  color: var(--color-primary);
+}

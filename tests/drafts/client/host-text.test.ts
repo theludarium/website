@@ -9,6 +9,7 @@ import {
   checkText,
   HOST_CHECK_MESSAGES,
   HOST_EDIT_MESSAGES,
+  HOST_PAGE_MESSAGES,
   HOST_POD_MESSAGES,
   HOST_STAGE_MESSAGES,
   hostMessageFor,
@@ -21,7 +22,7 @@ import { POD_MESSAGES } from '../../../src/lib/drafts/pod.ts';
 import { DRAFT_MESSAGES } from '../../../src/lib/drafts/shared.ts';
 
 const DASH = new RegExp(`[${String.fromCodePoint(0x2013)}${String.fromCodePoint(0x2014)}]`);
-const TABLES = { stage: HOST_STAGE_MESSAGES, edit: HOST_EDIT_MESSAGES, check: HOST_CHECK_MESSAGES, pod: HOST_POD_MESSAGES };
+const TABLES = { stage: HOST_STAGE_MESSAGES, edit: HOST_EDIT_MESSAGES, check: HOST_CHECK_MESSAGES, pod: HOST_POD_MESSAGES, page: HOST_PAGE_MESSAGES };
 
 test('every engine code has a page sentence, and no page sentence is for a code the engine lacks', () => {
   assert.deepEqual(Object.keys(HOST_STAGE_MESSAGES).sort(), Object.keys(STAGE_MESSAGES).sort());
@@ -64,6 +65,21 @@ test('hostMessageFor reads the table that fits where the refusal came from', () 
       assert.equal(said, messageFor({ error: 'no such code', from }, now), `${hostile} from ${from}`);
       assert.match(said, /^That did not work\./);
     }
+  }
+});
+
+test('the host page has its own words for shared refusals, each for a code the server knows', () => {
+  const codes = ['in-use', 'started', 'order', 'own-link', 'links', 'closes', 'fired', 'host-key', 'door'];
+  assert.deepEqual(Object.keys(HOST_PAGE_MESSAGES).sort(), [...codes].sort());
+  for (const code of codes) assert.ok(Object.hasOwn(DRAFT_MESSAGES, code), `${code} is a shared refusal`);
+  assert.equal(Object.getPrototypeOf(HOST_PAGE_MESSAGES), Object.prototype);
+  assert.ok(!Object.hasOwn(HOST_PAGE_MESSAGES, 'toString'), 'read it with Object.hasOwn');
+});
+
+test('a re-pair refusal has host words', () => {
+  for (const code of ['nothing-to-repair', 'match-has-result', 'bad-pairs', 'not-paired', 'in-round', 'dropped']) {
+    assert.ok(Object.hasOwn(HOST_POD_MESSAGES, code), code);
+    assert.equal(hostMessageFor({ error: code, from: 'pod' }, 1_800_000_000_000), HOST_POD_MESSAGES[code]);
   }
 });
 

@@ -8,13 +8,14 @@
 import { cleanDoorCode, isId, isSlug } from '@/lib/drafts/codes';
 import { PLAYER_ACT, SCORE_KEYS } from '@/lib/drafts/client/acts';
 import type { PlayerAct } from '@/lib/drafts/client/acts';
-import { agreeBody, ballotBody, joinBody, playerDropBody, reattachBody, releaseBody, reportBody } from '@/lib/drafts/client/actions';
+import { agreeBody, ballotBody, joinBody, leaveBody, playerDropBody, reattachBody, releaseBody, renameBody, reportBody } from '@/lib/drafts/client/actions';
 import type { PlayerBody } from '@/lib/drafts/client/actions';
 import { DRAFTS_APP, PAGES } from '@/lib/drafts/client/app';
 import { clockNow } from '@/lib/drafts/client/clock';
 import type { ClockNow } from '@/lib/drafts/client/clock';
 import type { Conn, Pending, PlayerField, PlayerModel, PlayerUi, Settled } from '@/lib/drafts/client/model';
 import { PLAYER_LABEL, renderPlayer, scoreLine } from '@/lib/drafts/client/render-player';
+import { meRefusal } from '@/lib/drafts/client/render-player-me';
 import { hostLink, readPasted, readRoute, routeHash } from '@/lib/drafts/client/route';
 import type { Route, Secrets } from '@/lib/drafts/client/route';
 import { findDoor, loadLibrary, openSession, peekVersion } from '@/lib/drafts/client/runner';
@@ -58,6 +59,7 @@ const SAID = {
   joining: 'Lots of people are joining.',
   askHost: 'Ask a host to settle this one.',
   letGo: 'This phone let go of the name.',
+  left: 'You left the draft.',
   sent: 'Sent.',
   saved: 'Saved.',
   timeUp: 'Time.',
@@ -72,6 +74,8 @@ const LABEL = {
   agree: 'Agree with the score on record',
   drop: 'Drop out',
   release: 'Let go of this name',
+  rename: (handle: string): string => `Change my name to ${handle}`,
+  leave: 'Leave the draft',
 } as const;
 
 /** The clock speaks when this much time is left, and at time (section 11.1). */
@@ -113,6 +117,7 @@ function freshUi(): PlayerUi {
     note: null,
     clockChangedAt: null,
     wake: false,
+    newName: '',
   };
 }
 
@@ -863,6 +868,73 @@ function start(root: HTMLElement): void {
     });
   }
 
+  /**
+   * Change my name (section 3.14). The name is cleaned here first; a refusal about the name sits under the field
+   * and the sheet stays. `fromOther` is "Change my name to X" on the other-player sheet, which has no field.
+   */
+  function rename(typed: string, fromOther: boolean): void {
+    if (session === null) return;
+    const handle = cleanHandle(typed);
+    if (handle === null) {
+      if (fromOther) {
+        ui.sheet = null;
+        ui.note = DRAFT_MESSAGES.name;
+        alarm(DRAFT_MESSAGES.name);
+      } else {
+        refuseAt('newName', DRAFT_MESSAGES.name);
+        wantFocus = 'newName';
+        alarm(DRAFT_MESSAGES.name);
+      }
+      return;
+    }
+    void session.player(renameBody(handle), { label: LABEL.rename(handle) }).then((settled) => {
+      const open = ui.sheet !== null && (ui.sheet.kind === 'rename' || ui.sheet.kind === 'other-player');
+      if (settled.ok) {
+        store.saveName(handle);
+        savedName = store.savedName();
+        if (open) ui.sheet = null;
+        ui.newName = '';
+        if (fromOther) {
+          ui.handle = '';
+          dropDoor();
+        }
+        clearRefusal();
+        ui.note = `You are now ${handle}.`;
+        say(ui.note);
+      } else if (settled.status !== 0) {
+        const words = meRefusal('rename', settled.error) ?? settled.message;
+        if (!fromOther && ui.sheet !== null && ui.sheet.kind === 'rename' && (settled.error === 'name' || settled.error === 'name-taken')) {
+          refuseAt('newName', words);
+          wantFocus = 'newName';
+        } else {
+          if (open) ui.sheet = null;
+          ui.note = words;
+        }
+        alarm(words);
+      } else if (open) ui.sheet = null;
+      paint();
+    });
+  }
+
+  /** Leave the draft, before a seat (section 3.15). */
+  function leave(): void {
+    ui.sheet = null;
+    if (session === null) return;
+    void session.player(leaveBody(), { label: LABEL.leave }).then((settled) => {
+      if (settled.ok) {
+        ui.watching = false;
+        ui.ballot = null;
+        ui.note = SAID.left;
+        say(SAID.left);
+      } else if (settled.status !== 0) {
+        const words = meRefusal('leave', settled.error) ?? settled.message;
+        ui.note = words;
+        alarm(words);
+      }
+      paint();
+    });
+  }
+
   async function toggleWake(): Promise<void> {
     const want = !ui.wake;
     // Asked for inside the tap: WebKit gives the lock only then.
@@ -996,6 +1068,24 @@ function start(root: HTMLElement): void {
       case A.releaseYes:
         release();
         break;
+      case A.rename:
+        ui.newName = '';
+        clearRefusal();
+        ui.sheet = { kind: 'rename' };
+        wantFocus = 'newName';
+        break;
+      case A.renameYes:
+        rename(ui.newName ?? '', false);
+        break;
+      case A.renameTo:
+        if (ui.sheet !== null && ui.sheet.kind === 'other-player' && ui.sheet.wantedId === null) rename(ui.sheet.wanted, true);
+        break;
+      case A.leave:
+        ui.sheet = { kind: 'leave' };
+        break;
+      case A.leaveYes:
+        leave();
+        break;
       case A.drop:
         openDrop();
         break;
@@ -1035,6 +1125,7 @@ function start(root: HTMLElement): void {
       if (field === 'code') ui.code = value;
       else if (field === 'handle') ui.handle = value;
       else if (field === 'pasted') ui.pasted = value;
+      else if (field === 'newName') ui.newName = value;
       else return;
       clearRefusal();
       paint();
@@ -1048,7 +1139,7 @@ function start(root: HTMLElement): void {
     (event) => {
       const el = event.target;
       if (event.key !== 'Enter' || event.isComposing || !(el instanceof HTMLInputElement)) return;
-      const name = el.dataset.field === 'code' ? A.go : el.dataset.field === 'handle' ? A.join : el.dataset.field === 'pasted' ? A.pasteOpen : null;
+      const name = el.dataset.field === 'code' ? A.go : el.dataset.field === 'handle' ? A.join : el.dataset.field === 'pasted' ? A.pasteOpen : el.dataset.field === 'newName' ? A.renameYes : null;
       if (name === null) return;
       event.preventDefault();
       let button: HTMLElement | null = null;

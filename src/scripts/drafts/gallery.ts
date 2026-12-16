@@ -11,6 +11,9 @@ import type { HostAct, PlayerAct } from '@/lib/drafts/client/acts';
 import { MOMENTS, moment, poisonNames } from '@/lib/drafts/client/fixtures';
 import type { Moment } from '@/lib/drafts/client/fixtures';
 import { previewOpen } from '@/lib/drafts/client/host-engine';
+import { emptyRepair, repairRound, seatOrder } from '@/lib/drafts/client/host-fixes';
+import { planModel } from '@/lib/drafts/client/host-plan';
+import type { PlanModel } from '@/lib/drafts/client/host-plan';
 import type { Preview } from '@/lib/drafts/client/host-engine';
 import { html, raw } from '@/lib/drafts/client/html';
 import type { Safe } from '@/lib/drafts/client/html';
@@ -19,7 +22,7 @@ import { qrMatrix } from '@/lib/drafts/client/qr';
 import { qrPicture, renderHost } from '@/lib/drafts/client/render-host';
 import { renderPlayer } from '@/lib/drafts/client/render-player';
 import { qrCard } from '@/lib/drafts/client/render-pod';
-import { joinLink } from '@/lib/drafts/client/route';
+import { hostLink, joinLink } from '@/lib/drafts/client/route';
 import { playerPhase } from '@/lib/drafts/client/select';
 import type { HostLinkEntry, MineEntry } from '@/lib/drafts/client/store';
 import type { Snapshot } from '@/lib/drafts/shared';
@@ -73,6 +76,8 @@ const PLAYER_SHEETS: readonly Option[] = [
   { value: 'drop', label: 'Drop out' },
   { value: 'release', label: 'Let go of this name' },
   { value: 'phone-help', label: 'Someone else needs this phone' },
+  { value: 'rename', label: 'Change my name' },
+  { value: 'leave', label: 'Leave the draft' },
   { value: 'held', label: 'A write that was not sent' },
 ];
 
@@ -91,6 +96,22 @@ const HOST_SHEETS: readonly Option[] = [
   { value: 'link', label: 'The host link' },
   { value: 'scan', label: 'Show to scan' },
   { value: 'held', label: 'A write that was not sent' },
+  // M2. The seat plan sheets need a moment with a seat plan; the pod sheets need one with pods.
+  { value: 'lineup', label: 'Pick the Cubes that run' },
+  { value: 'place', label: 'Place or feature a player' },
+  { value: 'seat', label: 'Seat plan: a player' },
+  { value: 'seat-move', label: 'Seat plan: check a move' },
+  { value: 'table', label: 'Seat plan: a pod' },
+  { value: 'pod-cube', label: "Change a pod's Cube" },
+  { value: 'move', label: 'Move a player to another pod' },
+  { value: 'repair', label: 'Pair a round again' },
+  { value: 'reseat', label: 'Seat order' },
+  { value: 'rename', label: 'Rename a player' },
+  { value: 'cohost', label: 'Make a co-host link' },
+  { value: 'new-link', label: 'The new co-host link' },
+  { value: 'revoke', label: 'Turn off a host link' },
+  { value: 'settings', label: 'Settings' },
+  { value: 'save-link', label: 'Save your host link' },
 ];
 
 const LINES: readonly Option[] = [
@@ -120,6 +141,9 @@ const EXTRAS: readonly Option[] = [
   { value: 'unranked', label: 'Host: only the players not ranked (Players tab)' },
   { value: 'no-link', label: 'Host: no host link on this device' },
   { value: 'bad-paste', label: 'Host: a refused pasted link' },
+  { value: 'take-dead', label: 'Host: take over form on a dead link' },
+  { value: 'take-none', label: 'Host: take over a draft (no link)' },
+  { value: 'refused-field', label: 'Host: a refused field in a sheet' },
 ];
 
 const QR_WORDS = {
@@ -142,8 +166,28 @@ const CONTROL_WORDS = {
 /** From this width the pickers sit beside the frame, so they all start open. The same width as base.css uses. */
 const WIDE = '(min-width: 60rem)';
 
+/** A made-up host link token for the link sheets. It opens nothing: no draft was ever made with it. */
+const SAMPLE_TOKEN = 'gallery-sample-link-that-opens-nothing'.padEnd(43, '0');
+
 /** An id for the write the gallery pretends is waiting. It is never sent anywhere. */
 const HELD_ID = 'gallery-held-write';
+
+/** The host acts that only open a sheet, and the sheet each one opens. Every other M2 act would send a write, so it does nothing here. */
+const HOST_OPENS: Readonly<Record<string, string>> = {
+  [HOST_ACT.lineupOpen]: 'lineup',
+  [HOST_ACT.placeOpen]: 'place',
+  [HOST_ACT.seatOpen]: 'seat',
+  [HOST_ACT.seatMove]: 'seat-move',
+  [HOST_ACT.tableOpen]: 'table',
+  [HOST_ACT.podCubeOpen]: 'pod-cube',
+  [HOST_ACT.moveOpen]: 'move',
+  [HOST_ACT.repairOpen]: 'repair',
+  [HOST_ACT.reseatOpen]: 'reseat',
+  [HOST_ACT.renameOpen]: 'rename',
+  [HOST_ACT.cohostOpen]: 'cohost',
+  [HOST_ACT.revoke]: 'revoke',
+  [HOST_ACT.settingsOpen]: 'settings',
+};
 
 const has = (options: readonly Option[], value: string): boolean => options.some((option) => option.value === value);
 
@@ -160,6 +204,8 @@ const state = {
   theme: 'device',
   extra: 'none',
   podId: null as string | null,
+  /** What the last tapped control named (a player, a pod, a pod number, a link), so the sheet it opens is about that. */
+  subject: {} as { player?: string; pod?: string; value?: string; id?: string },
   more: false,
   eventStandings: false,
   /** Whether "More choices" is open. Shut on a phone at first, so the drawn screen is near the top. */
@@ -222,6 +268,10 @@ function playerSheet(snapshot: Snapshot | null): PlayerSheet | null {
       return { kind: 'release' };
     case 'phone-help':
       return { kind: 'phone-help' };
+    case 'rename':
+      return { kind: 'rename' };
+    case 'leave':
+      return { kind: 'leave' };
     case 'held':
       return { kind: 'held', id: HELD_ID };
     default:
@@ -289,7 +339,8 @@ function playerModel(at: Moment): PlayerModel {
     ballot: null,
     score: { more: state.more, won: 2, lost: 0, drawn: 1 },
     fieldError: state.extra === 'refused' ? 'That name is taken at this draft. Pick another.' : null,
-    fieldErrorAt: state.extra === 'refused' ? 'handle' : null,
+    fieldErrorAt: state.extra === 'refused' ? (state.sheet === 'rename' ? 'newName' : 'handle') : null,
+    newName: state.sheet === 'rename' && state.extra === 'refused' ? 'Okafor' : '',
     note: null,
     clockChangedAt: null,
     wake: false,
@@ -320,7 +371,51 @@ function hostSheet(snapshot: Snapshot): HostSheet | null {
   const disputed = round?.matches.find((match) => match.dispute !== null) ?? null;
   const match = round?.matches.find((item) => item.b !== null) ?? null;
   const seated = pod?.state.players[0] ?? null;
+  // M2: what the tapped control named, when this snapshot still has it; else the first one that fits.
+  const subject = state.subject;
+  const plan = snapshot.host?.flights.find((item) => item.status === 'staged')?.proposal?.seating ?? null;
+  const planned = plan?.tables.flatMap((table) => table.seats) ?? [];
+  const inPlan = (subject.player !== undefined && [...planned, ...(plan?.unseated ?? [])].includes(subject.player) ? subject.player : null) ?? planned[1] ?? planned[0] ?? null;
+  const tableNo = Number(subject.value);
+  const table = plan?.tables.find((item) => item.table === tableNo)?.table ?? plan?.tables[0]?.table ?? null;
+  const otherTable = plan?.tables.find((item) => inPlan !== null && !item.seats.includes(inPlan))?.table ?? null;
+  const anyone = snapshot.players.find((item) => item.id === subject.player) ?? player;
+  const fixPod = snapshot.pods.find((item) => item.id === subject.pod) ?? snapshot.pods[0] ?? null;
+  const fixSeat = fixPod?.state.players.find((item) => item.id === subject.player) ?? fixPod?.state.players[0] ?? null;
+  const pairedPod = snapshot.pods.find((item) => item.id === subject.pod && repairRound(snapshot, item) !== null) ?? snapshot.pods.find((item) => repairRound(snapshot, item) !== null) ?? null;
+  const links = snapshot.host?.links ?? [];
+  const link = links.find((item) => item.id === subject.id && item.revokedAt === null) ?? links.find((item) => item.role === 'cohost' && item.revokedAt === null) ?? null;
   switch (state.hostSheet) {
+    case 'lineup':
+      return flight === null ? null : { kind: 'lineup', flightId: flight.id };
+    case 'place':
+      return flight === null || anyone === null ? null : { kind: 'place', flightId: flight.id, playerId: anyone.id };
+    case 'seat':
+      return flight === null || inPlan === null ? null : { kind: 'seat', flightId: flight.id, playerId: inPlan };
+    case 'seat-move':
+      return flight === null || inPlan === null || (Number.isInteger(tableNo) ? table : otherTable) === null ? null : { kind: 'seat-move', flightId: flight.id, playerId: inPlan, table: (Number.isInteger(tableNo) ? table : otherTable) ?? 1 };
+    case 'table':
+      return flight === null || table === null ? null : { kind: 'table', flightId: flight.id, table };
+    case 'pod-cube':
+      return fixPod === null ? null : { kind: 'pod-cube', podId: fixPod.id };
+    case 'move':
+      return fixPod === null || fixSeat === null ? null : { kind: 'move', podId: fixPod.id, playerId: fixSeat.id };
+    case 'repair':
+      return pairedPod === null ? null : { kind: 'repair', podId: pairedPod.id, round: repairRound(snapshot, pairedPod) ?? 1 };
+    case 'reseat':
+      return fixPod === null ? null : { kind: 'reseat', podId: fixPod.id };
+    case 'rename':
+      return anyone === null ? null : { kind: 'rename', playerId: anyone.id };
+    case 'cohost':
+      return { kind: 'cohost' };
+    case 'new-link':
+      return { kind: 'new-link', label: 'Co-host 2' };
+    case 'revoke':
+      return link === null ? null : { kind: 'revoke', hostId: link.id };
+    case 'settings':
+      return { kind: 'settings' };
+    case 'save-link':
+      return { kind: 'save-link' };
     case 'fire':
       return flight === null ? null : { kind: 'fire', flightId: flight.id, changed: null, staleCount: 0 };
     case 'player':
@@ -373,17 +468,48 @@ function hostLinksFor(nowMs: number): HostLinkEntry[] {
   return mineFor(nowMs).map((entry, i) => ({ slug: entry.slug, title: i === 1 ? null : entry.title, status: i === 1 ? null : entry.status, seenAt: i === 1 ? null : entry.seenAt }));
 }
 
+let lastPlan: PlanModel | null = null;
+
+/** What the sheet's fields hold when it opens, as the host controller fills them. */
+function formFor(snapshot: Snapshot, sheet: HostSheet | null, taking: boolean): Record<string, string> {
+  const form: Record<string, string> = {};
+  if (sheet !== null && sheet.kind === 'rename') form.renameHandle = state.extra === 'refused-field' ? (snapshot.players.find((item) => item.id !== sheet.playerId)?.handle ?? '') : (snapshot.players.find((item) => item.id === sheet.playerId)?.handle ?? '');
+  if (sheet !== null && sheet.kind === 'cohost') form.cohostLabel = 'Co-host 2';
+  if (sheet !== null && sheet.kind === 'settings') {
+    form.setTitle = snapshot.draft.title;
+    form.setMinutes = state.extra === 'refused-field' ? '5' : String(snapshot.draft.roundMinutes);
+  }
+  if (taking) form.rescueCode = 'K7M2Q';
+  return form;
+}
+
+/** The refusal line a sheet shows with "Host: a refused field in a sheet". */
+function formErrorFor(sheet: HostSheet | null): { field: string; words: string } | null {
+  if (state.extra === 'take-dead') return { field: 'key', words: 'That host key is not right.' };
+  if (state.extra !== 'refused-field' || sheet === null) return null;
+  if (sheet.kind === 'rename') return { field: 'renameHandle', words: 'Someone in this draft already has that name.' };
+  if (sheet.kind === 'settings') return { field: 'setMinutes', words: 'Rounds can be 10 to 120 minutes long.' };
+  if (sheet.kind === 'cohost') return { field: 'form', words: 'This draft has as many host links as it can hold. Turn one off first.' };
+  return null;
+}
+
 function hostModel(at: Moment): HostModel {
-  const noLink = state.extra === 'no-link' || state.extra === 'bad-paste';
-  const recorded = dressed(at.views.host);
+  const noLink = state.extra === 'no-link' || state.extra === 'bad-paste' || state.extra === 'take-none';
+  // "Take over form on a dead link": the same draft as a device reads it once its link stopped working.
+  const dead = state.extra === 'take-dead';
+  const recorded = dressed(dead ? at.views.stranger : at.views.host);
   const nowMs = timeOf(recorded);
   // With no host link there is no draft to show: the page has only the paste box and the links this device holds.
   const snapshot = noLink ? null : recorded;
   const tab = state.hostTab === 'door' || state.hostTab === 'players' || state.hostTab === 'seats' || state.hostTab === 'more' ? state.hostTab : 'now';
+  const sheet = noLink || dead ? null : hostSheet(recorded);
+  const kind = sheet?.kind ?? null;
+  const pod = sheet !== null && (sheet.kind === 'reseat' || sheet.kind === 'repair') ? (recorded.pods.find((item) => item.id === sheet.podId) ?? null) : null;
+  const staged = recorded.host?.flights.find((item) => item.status === 'staged') ?? null;
   const ui: HostUi = {
     tab,
     podId: state.podId,
-    sheet: noLink ? null : hostSheet(recorded),
+    sheet,
     addName: '',
     cubeName: '',
     picked: [],
@@ -393,11 +519,26 @@ function hostModel(at: Moment): HostModel {
     note: null,
     report: [],
     wake: false,
-    linkState: noLink ? 'none' : recorded.host === null ? 'dead' : 'live',
+    linkState: noLink ? 'none' : recorded.host === null || recorded.host === undefined ? 'dead' : 'live',
     pasted: state.extra === 'bad-paste' ? `${location.origin}${PAGES.home}#d=K7M2QX9BTW` : '',
     pasteError: state.extra === 'bad-paste' ? 'That is a player link. A host link is longer: it holds the key that runs the draft.' : null,
     unranked: state.extra === 'unranked',
+    form: formFor(recorded, sheet, dead),
+    formError: formErrorFor(sheet),
+    lineup: kind === 'lineup' ? (staged?.proposal?.seating.tables.map((table) => table.cubeId) ?? recorded.cubes.slice(0, 2).map((cube) => cube.id)) : null,
+    planKept: null,
+    repair: kind === 'repair' ? emptyRepair() : null,
+    reseat: kind === 'reseat' && pod !== null ? seatOrder(pod) : null,
+    rescue: dead,
   };
+  let plan: PlanModel | null = null;
+  try {
+    plan = noLink ? null : planModel(at.views.host.host ?? null, ui, lastPlan);
+    lastPlan = plan;
+  } catch {
+    plan = null;
+  }
+  const sample = hostLink(location.origin, recorded.draft.slug, SAMPLE_TOKEN);
   return {
     snapshot,
     ui,
@@ -409,7 +550,15 @@ function hostModel(at: Moment): HostModel {
     preview: noLink ? null : previewFor(at.views.host),
     lasting: true,
     library: null,
+    // A made-up link, so the link sheets show their QR and their buttons. It opens nothing.
+    hostLink: kind === 'link' || kind === 'save-link' ? sample : null,
     hostLinks: noLink ? hostLinksFor(nowMs) : [],
+    extras: plan?.extras ?? null,
+    review: plan?.review ?? null,
+    seatTools: plan?.seatTools ?? null,
+    tableTools: plan?.tableTools ?? null,
+    moveCheck: plan?.moveCheck ?? null,
+    newLink: kind === 'new-link' ? sample : null,
   };
 }
 
@@ -546,6 +695,13 @@ function act(name: PlayerAct | HostAct, el: HTMLElement): void {
     state.hostTab = 'players';
     state.hostSheet = 'none';
   } else if (host && name === HOST_ACT.showAllPlayers) state.extra = 'none';
+  else if (host && Object.hasOwn(HOST_OPENS, name)) {
+    // M2: a tap that opens a sheet on the real page opens it here too, about the same player, pod or link.
+    state.subject = { player: data.player, pod: data.pod, value: data.value, id: data.id };
+    state.hostSheet = HOST_OPENS[name];
+  } else if (host && name === HOST_ACT.rescueOpen) state.extra = 'take-dead';
+  else if (!host && name === PLAYER_ACT.rename) state.sheet = 'rename';
+  else if (!host && name === PLAYER_ACT.leave) state.sheet = 'leave';
   else if (!host && name === PLAYER_ACT.me) state.sheet = 'me';
   else if (!host && name === PLAYER_ACT.eventStandings) state.eventStandings = data.value === 'on';
   else if (!host && name === PLAYER_ACT.scoreMore) state.more = !state.more;
@@ -566,6 +722,7 @@ function pick(field: string, value: string): void {
       if (!MOMENTS.some((item) => item.name === value)) return;
       state.moment = value;
       state.podId = null;
+      state.subject = {};
       if (state.viewer === 'contested' && momentNow()?.views.contested === null) state.viewer = 'player';
       break;
     case 'viewer':

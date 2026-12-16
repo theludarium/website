@@ -151,13 +151,28 @@ test('nothing under src/lib/drafts/ imports browser glue or server code', () => 
   }
 });
 
-test('only render-host.ts and host.ts import host-text.ts', () => {
+test('only render-host.ts, the render-host-*.ts files and host.ts import host-text.ts', () => {
   const hostText = `${LIB}client/host-text.ts`;
   const allowed = new Set([`${LIB}client/render-host.ts`, SCRIPTS + 'host.ts']);
+  const hostRender = (path: string): boolean => path.startsWith(`${LIB}client/render-host-`) && path.endsWith('.ts');
   for (const path of [...filesUnder(LIB), ...filesUnder(SCRIPTS)].filter((file) => file.endsWith('.ts'))) {
     const found = importsOf(read(path));
     const hit = [...found.fixed, ...found.lazy].some((target) => resolve(path, target) === hostText);
-    if (hit) assert.ok(allowed.has(path), `${path} imports host-text.ts`);
+    if (hit) assert.ok(allowed.has(path) || hostRender(path), `${path} imports host-text.ts`);
+  }
+});
+
+test('the player entry never reaches a host-*.ts or render-host-*.ts file by static import', () => {
+  // M2 adds host-plan.ts, host-fixes.ts, host-links.ts, host-log.ts and their render files. They run the engine
+  // or hold host words, so the player page (and its M2 file, render-player-me.ts) must not pull one in.
+  const hostFile = /^src\/lib\/drafts\/client\/(host|render-host)-[^/]+\.ts$/;
+  const known = filesUnder(`${LIB}client/`).filter((path) => hostFile.test(path));
+  for (const name of ['host-plan.ts', 'host-fixes.ts', 'host-links.ts', 'host-log.ts', 'render-host-kit.ts', 'host-now.ts', 'host-text.ts', 'host-engine.ts']) {
+    assert.ok(known.includes(`${LIB}client/${name}`), `${name} exists, so this test guards real files`);
+  }
+  for (const entry of LIGHT) {
+    const { files } = reach(entry);
+    for (const path of files.keys()) assert.ok(!hostFile.test(path), `${entry} reaches ${path}: ${(files.get(path) ?? []).join(' > ')}`);
   }
 });
 

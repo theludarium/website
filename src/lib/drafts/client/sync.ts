@@ -309,7 +309,7 @@ function hold(w: Work, write: QueuedWrite, ask: boolean): void {
 /** A write that did not get through: wait and try again, or stop when its window has run out (section 6.4). */
 function retryLater(w: Work, write: QueuedWrite, waitMs: number | null): void {
   if (w.at - write.bornAt >= tryWindow(write.policy)) {
-    if (write.route === 'host' || write.policy.tier === 'lasting') hold(w, write, true);
+    if (!write.policy.dropLate && (write.route === 'host' || write.policy.tier === 'lasting')) hold(w, write, true);
     else settle(w, write, { ok: false, status: 0, error: 'discarded', message: SAY.notSent });
     return;
   }
