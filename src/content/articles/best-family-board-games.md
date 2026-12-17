@@ -3,10 +3,20 @@ title: "Best Family Board Games Kids and Adults Both Enjoy"
 seoTitle: "Best Family Board Games 2026: Picks for Every Age"
 description: "The best family board games of 2026, sorted by age and group: quick games for young kids, co-ops for families that argue, and picks teens and adults both enjoy."
 pubDate: 2026-10-20
-updatedDate: 2026-11-17
+updatedDate: 2026-12-17
 category: Game Night
 tags: ["best family board games", "family board games", "board games for kids and adults", "games like Monopoly but better", "family game night games", "board games for ages 8 and up", "Family and intergenerational play"]
 draft: false
+topPicks:
+  - name: "Ticket to Ride"
+    who: "For families with kids 8 and up. Simple turns, real tension, about an hour."
+    href: "https://www.amazon.com/dp/0975277324?tag=cubecommonw0a-20"
+  - name: "Kingdomino"
+    who: "For a quick game with kids 8 and up. Build a small kingdom of tiles in about 20 minutes."
+    href: "https://www.amazon.com/dp/B01N3A4070?tag=cubecommonw0a-20"
+  - name: "Azul"
+    who: "For families with kids 8 and up who like puzzles. Pretty tiles, simple turns, and more depth than it looks."
+    href: "https://www.amazon.com/dp/B077MZ2MPW?tag=cubecommonw0a-20"
 ---
 The best family board games share three traits Monopoly lacks: they end in under an hour, nobody gets eliminated, and the person who is losing still has something interesting to do on their turn. [Ticket to Ride](https://www.amazon.com/dp/0975277324?tag=cubecommonw0a-20), Sushi Go, [Kingdomino](https://www.amazon.com/dp/B01N3A4070?tag=cubecommonw0a-20), and [Azul](https://www.amazon.com/dp/B077MZ2MPW?tag=cubecommonw0a-20) all pass that test. Monopoly fails all three, which is why so many family game nights end with one kid in tears and one parent quietly bankrupting themselves to make it stop.
 

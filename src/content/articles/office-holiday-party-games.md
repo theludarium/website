@@ -2,9 +2,20 @@
 title: "Work Christmas Party Games Everyone Can Play"
 description: "Work Christmas party games that are office safe and quick to teach: team games for in-person and hybrid holiday parties, what to skip, and how to run them well."
 pubDate: 2026-10-29
+updatedDate: 2026-12-17
 category: Game Night
 tags: ["work christmas party games", "office christmas party games", "company christmas party games", "office holiday party games", "work holiday party games", "games for office Christmas party", "hybrid holiday party ideas", "team games for work party", "Games for the workplace"]
 draft: false
+topPicks:
+  - name: "Codenames"
+    who: "For mixed teams of coworkers, in the room or hybrid. A round takes about 15 minutes."
+    href: "https://www.amazon.com/dp/B014Q1XX9S?tag=cubecommonw0a-20"
+  - name: "Just One"
+    who: "For small teams of 3 to 7. Everyone gives a one-word clue, so nobody is on the spot alone."
+    href: "https://www.amazon.com/dp/B0GWN8YVXS?tag=cubecommonw0a-20"
+  - name: "Herd Mentality"
+    who: "For big rooms of up to 20. Try to give the same answer as everyone else."
+    href: "https://www.amazon.com/dp/B093HBBMPT?tag=cubecommonw0a-20"
 ---
 The best work Christmas party games, like the best games for any office holiday party, are team games that teach in two minutes, work for every coworker, and never put one person on the spot. Word games like Codenames and Just One fit that bill in the room, and many of them have a version that remote coworkers can join too. Skip drinking games, roasts, and anything that asks someone to perform alone.
 
