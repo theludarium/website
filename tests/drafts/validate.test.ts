@@ -93,7 +93,7 @@ const HOST_FULL: Record<HostKind, Body> = {
   'add-late': { podId: '6', playerId: '8', seat: 9 },
   'remove-from-pod': { podId: '6', playerId: '4' },
   'move-to-pod': { podId: '6', toPodId: '7', playerId: '4' },
-  'set-pod-cube': { podId: '6', cubeId: '2' },
+  'set-pod-cube': { podId: '6', cubeId: '2', swapWith: '7' },
   'undo-round': { podId: '6', round: 2 },
   repair: { podId: '6', round: 2, reopen: ['4'], pullIn: ['8'], pairs: [['4', '8'], ['5', null]] },
   'set-rounds': { podId: '6', rounds: 4 },
@@ -188,6 +188,7 @@ const DETAIL_FROM_BODY = [
   'flightId',
   'podId',
   'toPodId',
+  'swapWith',
   'playerId',
   'playerIds',
   'holdId',
@@ -383,6 +384,24 @@ test('readHostAction: every host action shape of section 7 reads back as itself,
       assert.deepEqual(readHostAction(body), body, `${kind} ${JSON.stringify(fields)}`);
     }
   }
+});
+
+test('readHostAction: set-pod-cube takes an optional swapWith, another pod, never its own', () => {
+  const plain = host('set-pod-cube', { podId: '6', cubeId: '2' });
+  assert.deepEqual(readHostAction(plain), plain, 'the body an M1 page sends still reads');
+  assert.equal('swapWith' in (readHostAction(plain) as object), false, 'left out, it is not added');
+  const swap = host('set-pod-cube', { podId: '6', cubeId: '2', swapWith: '7' });
+  assert.deepEqual(readHostAction(swap), swap);
+  assert.deepEqual(readHostAction(host('set-pod-cube', { podId: '6', cubeId: '2', swapWith: '6' })), { error: 'bad' }, 'a pod cannot swap with itself');
+  for (const wrongId of [7, '07', '', null, 'x', ['7'], '-7']) {
+    assert.deepEqual(readHostAction(host('set-pod-cube', { podId: '6', cubeId: '2', swapWith: wrongId })), { error: 'bad' }, JSON.stringify(wrongId));
+  }
+  // The two bodies hash apart, so one action id cannot land as both.
+  assert.notEqual(bodyHash(plain), bodyHash(swap));
+  assert.deepEqual(actionDetail(swap), { podId: '6', cubeId: '2', swapWith: '7' });
+  assert.deepEqual(actionDetail(plain), { podId: '6', cubeId: '2' });
+  // No other action takes the field: it is left out of what is read, as every field a shape does not name.
+  assert.deepEqual(readHostAction(host('move-to-pod', { podId: '6', toPodId: '7', playerId: '4', swapWith: '7' })), host('move-to-pod', { podId: '6', toPodId: '7', playerId: '4' }));
 });
 
 test('readHostAction: a field it cannot do without, left out or of the wrong type, is bad', () => {
@@ -942,6 +961,7 @@ test('actionDetail: keeps only the body fields of section 5, each with its right
     flightId: '1',
     podId: '6',
     toPodId: '7',
+    swapWith: '8',
     playerId: '4',
     playerIds: ['4', '5'],
     holdId: '9',
@@ -991,6 +1011,7 @@ test('actionDetail: keeps only the body fields of section 5, each with its right
     flightId: '1',
     podId: '6',
     toPodId: '7',
+    swapWith: '8',
     playerId: '4',
     playerIds: ['4', '5'],
     holdId: '9',

@@ -1,0 +1,51 @@
+---
+// The gallery shell (lane C): every screen drawn from recorded snapshots, for review. Unlinked and never indexed.
+// It opens no draft. Static here: the one h1, a `controls` part for the pickers, one phone-width frame,
+// `[data-gallery-frame]`, that holds every part either render can return, so a painter pointed at the frame can
+// draw the player page or the host console, and an `extras` part for the QR check. The sheet part is a plain box
+// here, so a sheet shows beside its screen. On a phone the order is pickers (two in view, the rest folded), then the
+// frame, then the extras, so the first view shows a drawn screen. A laptop puts the pickers beside the frame.
+// Spec: docs/drafts/PAGES.md sections 2.1, 13.5 and 14.
+import DraftsBar from '@/components/drafts/DraftsBar.astro';
+import DraftsLayout from '@/layouts/DraftsLayout.astro';
+import '@/styles/drafts/pod.css';
+import '@/styles/drafts/player.css';
+import '@/styles/drafts/host.css';
+import '@/styles/drafts/host-plan.css';
+import '@/styles/drafts/host-fixes.css';
+import '@/styles/drafts/host-links.css';
+import '@/styles/drafts/host-log.css';
+import '@/styles/drafts/player-me.css';
+import '@/styles/drafts/demo.css';
+---
+<DraftsLayout title="Cube drafts gallery" description="Every Cube drafts screen drawn from recorded snapshots, for review before a real night." page="gallery">
+  <h1 class="dr-h1 dr-h1--page">Cube drafts gallery</h1>
+  <div class="dr-gallery">
+    <div class="dr-gallery__controls" data-part="controls"></div>
+    <div class="dr-gallery__stage">
+      <div class="dr-frame" data-gallery-frame>
+        <DraftsBar />
+        <div class="dr-banner" data-part="banner"></div>
+        <div class="dr-strip" data-part="strip"></div>
+        <div class="dr-frame__main">
+          <div class="dr-view" data-part="main"></div>
+          <div class="dr-side" data-part="side"></div>
+        </div>
+        <div class="dr-dock">
+          <div class="dr-status" data-part="status"></div>
+          <div class="dr-tabs" data-part="tabs"></div>
+          <div class="dr-tabs dr-tabs--host" data-part="nav"></div>
+        </div>
+      </div>
+      <div class="dr-frame dr-frame--sheet">
+        <div class="dr-sheet__body" data-part="sheet"></div>
+      </div>
+    </div>
+    <div class="dr-gallery__extras" data-part="extras"></div>
+  </div>
+  <noscript><p class="dr-noscript">The gallery needs JavaScript.</p></noscript>
+</DraftsLayout>
+
+<script>
+  import '@/scripts/drafts/gallery';
+</script>

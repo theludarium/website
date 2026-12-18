@@ -1,0 +1,79 @@
+---
+// The player page shell (lane C): home, join and play, at the shortest address. One file serves every draft,
+// because the draft is named in the fragment.
+// Static here: the one h1, the home hero with its picture, and the noscript line. Everything else is drawn by the
+// entry into the `main` part and the frame's parts in DraftsLayout. `boot.js` hides the hero when the address names
+// a draft, so a scanned link never shows the home view first.
+// The hero picture is the first frame of the demo, drawn at build time by `podTable` on lane I's data. Until both
+// are real it falls back to a plain felt table drawn here, so the page always has a picture and needs no script.
+// Spec: docs/drafts/PAGES.md sections 2.1, 3.2, 5.6 and 14.
+import DraftsLayout from '@/layouts/DraftsLayout.astro';
+import { DRAFTS_APP } from '@/lib/drafts/client/app';
+import { demoHero } from '@/lib/drafts/client/demo-night';
+import { podTable } from '@/lib/drafts/client/render-pod';
+import '@/styles/drafts/pod.css';
+import '@/styles/drafts/player.css';
+import '@/styles/drafts/player-me.css';
+import '@/styles/drafts/demo.css';
+
+let picture: string | null = null;
+try {
+  const hero = demoHero();
+  if (hero) picture = podTable(hero.pod, hero.names, { me: hero.me, cubeName: hero.cubeName, size: 'hero' }).html || null;
+} catch {
+  // The demo data or the table picture is not built yet. The plain table below stands in.
+  picture = null;
+}
+
+// The stand-in: a round felt with eight flat-top hex chairs, clockwise from the top. The last chair is lit.
+const CHAIRS = 8;
+const hex = (cx: number, cy: number, r: number) =>
+  [0, 60, 120, 180, 240, 300]
+    .map((deg) => `${(cx + r * Math.cos((deg * Math.PI) / 180)).toFixed(1)},${(cy + r * Math.sin((deg * Math.PI) / 180)).toFixed(1)}`)
+    .join(' ');
+const chairs = Array.from({ length: CHAIRS }, (_, seat) => {
+  const turn = (seat / CHAIRS) * 2 * Math.PI - Math.PI / 2;
+  return { points: hex(160 + 128 * Math.cos(turn), 160 + 128 * Math.sin(turn), 21), lit: seat === CHAIRS / 2 };
+});
+---
+<DraftsLayout
+  title={DRAFTS_APP.name}
+  description="Join a Cube Commonwealth draft night with the door code, rank the Cubes, find your seat and send your match results."
+  page="player"
+>
+  <div class="dr-home">
+    <section class="dr-hero" data-home>
+      <div class="dr-hero__words">
+        <p class="eyebrow dr-hero__eyebrow">Draft night, sorted</p>
+        <h1 class="dr-h1">Cube Commonwealth drafts</h1>
+        <p class="dr-hero__line">Type the door code, rank the Cubes and find your seat at the table.</p>
+      </div>
+      <div class="dr-hero__art" aria-hidden="true">
+        {
+          picture ? (
+            <Fragment set:html={picture} />
+          ) : (
+            <svg class="dr-hero__table" viewBox="0 0 320 320" focusable="false">
+              <defs>
+                <radialGradient id="dr-hero-glow" cx="50%" cy="46%" r="60%">
+                  <stop offset="0%" stop-color="#E0A23B" stop-opacity="0.34" />
+                  <stop offset="70%" stop-color="#E0A23B" stop-opacity="0" />
+                </radialGradient>
+              </defs>
+              {chairs.map((chair) => <polygon class:list={['dr-hero__chair', chair.lit && 'dr-hero__chair--lit']} points={chair.points} />)}
+              <circle cx="160" cy="160" r="96" fill="#2F5D50" />
+              <circle cx="160" cy="160" r="96" fill="url(#dr-hero-glow)" />
+              <circle class="dr-hero__ring" cx="160" cy="160" r="84" fill="none" />
+            </svg>
+          )
+        }
+      </div>
+    </section>
+    <div class="dr-view" data-part="main"></div>
+    <noscript><p class="dr-noscript">This tool needs JavaScript. A host can add you by name.</p></noscript>
+  </div>
+</DraftsLayout>
+
+<script>
+  import '@/scripts/drafts/player';
+</script>

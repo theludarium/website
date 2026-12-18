@@ -19,6 +19,7 @@ import {
   runningCubes,
   seatAfterFire,
   seatsAfterCubeChange,
+  seatsAfterCubeSwap,
   type ReportFlag,
 } from './engine-io.ts';
 import type { DraftsD1 } from './env.ts';
@@ -174,6 +175,8 @@ function timerAfter(timer: Timer, op: TimerOp, seconds: number, loaded: Loaded):
 function timerDecision(db: DraftsD1, loaded: Loaded, body: HostBody<'timer'>): Decision {
   const pod = firstOf(loaded, 'pod');
   if (pod === undefined) return gone();
+  // A finished pod takes no change but reopen, as in the engine and reseat: its clock stays idle at 0 until then.
+  if (podStatus(readPodState(pod.state)) === 'finished') return { error: 'finished', from: 'pod' };
   const timer = timerOf(pod);
   // Naming the round makes a tap on an old view a refusal: the clock may belong to the next round by now.
   if (body.round !== timer.round) return { error: 'timer' };
@@ -303,7 +306,11 @@ function moveToPod(db: DraftsD1, loaded: Loaded, body: HostBody<'move-to-pod'>):
 const seatList = (updates: readonly { playerId: string; rank: number; avoided: boolean; carry: number; reason: unknown }[]) =>
   JSON.stringify(updates.map((u) => ({ playerId: u.playerId, rank: u.rank, avoided: u.avoided ? 1 : 0, carry: u.carry, reason: JSON.stringify(u.reason) })));
 
-/** set-pod-cube: the pod's Cube; decided live, every seat of the flight, the priorities that change, lineup_by, and every pod stamp of the flight. */
+/**
+ * set-pod-cube: the pod's Cube; decided live, every seat of the flight, the priorities that change, lineup_by, and every
+ * pod stamp of the flight. With `swapWith` the two pods trade Cubes in the one write (swapCubes), so a swap needs no
+ * spare Cube.
+ */
 function setPodCube(db: DraftsD1, loaded: Loaded, body: HostBody<'set-pod-cube'>): Decision {
   const pod = firstOf(loaded, 'pod');
   const flight = firstOf(loaded, 'flight');
@@ -311,25 +318,39 @@ function setPodCube(db: DraftsD1, loaded: Loaded, body: HostBody<'set-pod-cube'>
   if (pod === undefined || flight === undefined || !cubes.some((cube) => String(cube.id) === body.cubeId)) return gone();
   const live = loaded.draft.status === 'live';
   const pods = rowsOf(loaded, 'pods');
+  const podId = String(pod.id);
+  // The pod a swap names must be another pod of this pod's flight: the reader refuses the pod itself, and `pods` holds only this flight's.
+  const other = body.swapWith === undefined ? undefined : pods.find((row) => String(row.id) === body.swapWith);
+  if (body.swapWith !== undefined && (other === undefined || String(other.id) === podId)) return gone();
   // Decided live, the carry and reasons it rewrites depend on every pod of the flight, so one changed after `seen` is
   // stale at once, before any rule, as seen mode answers for the pod's own stamp.
-  if (live && pods.some((other) => Number(other.changed_version) > body.seen)) return { error: 'stale' };
+  if (live && pods.some((row) => Number(row.changed_version) > body.seen)) return { error: 'stale' };
+  // A swap is decided from a view in which the other pod holds cubeId; when it does not, that view is old.
+  if (other !== undefined && String(other.draft_cube_id) !== body.cubeId) return { error: 'stale' };
   if (String(pod.draft_cube_id) === body.cubeId) return { nothing: true };
-  if (pods.some((other) => String(other.draft_cube_id) === body.cubeId)) return { error: 'in-use' };
+  if (other === undefined && pods.some((row) => String(row.draft_cube_id) === body.cubeId)) return { error: 'in-use' };
   const draftId = loaded.draft.id;
-  const podId = String(pod.id);
   const flightId = String(pod.flight_id);
   const at = loaded.now.toISOString();
-  const cubeWrite = db
-    .prepare('UPDATE draft_pods SET draft_cube_id = ?3, updated_at = ?4 WHERE id = ?2 AND draft_id = ?1')
-    .bind(draftId, Number(pod.id), idOf(body.cubeId), at);
-  const checks = [check(lines.cubesExist([body.cubeId]), { error: 'stale' }), check(lines.cubeFreeInFlight(flightId, body.cubeId), { error: 'in-use' })];
+  const cubeWrite = (row: Row, cubeId: string) =>
+    db.prepare('UPDATE draft_pods SET draft_cube_id = ?3, updated_at = ?4 WHERE id = ?2 AND draft_id = ?1').bind(draftId, Number(row.id), idOf(cubeId), at);
+  const cubeWrites = other === undefined ? [cubeWrite(pod, body.cubeId)] : swapCubes(db, draftId, pod, other, cubeWrite);
+  // A swap holds both pods' stamps to the values loaded (its read set), so neither Cube can have moved by the batch:
+  // it needs no in-use line, and the Cube the other pod holds cannot be removed while it is there.
+  const checks =
+    other === undefined
+      ? [check(lines.cubesExist([body.cubeId]), { error: 'stale' }), check(lines.cubeFreeInFlight(flightId, body.cubeId), { error: 'in-use' })]
+      : [check(lines.cubesExist([body.cubeId, String(pod.draft_cube_id)]), { error: 'stale' })];
   const detail = actionDetail(body);
   const row = { flightId, podId };
-  // In the fix window only the Cube changes: the close already cleared private seat fields, priorities and lineup_by.
-  if (!live) return { statements: [cubeWrite], checks, stamps: [{ scope: 'pod', podId }], detail, row };
+  // In the fix window only the Cubes change: the close already cleared private seat fields, priorities and lineup_by.
+  if (!live) {
+    const stamps: Scope[] = other === undefined ? [{ scope: 'pod', podId }] : [{ scope: 'pod', podId }, { scope: 'pod', podId: String(other.id) }];
+    return { statements: cubeWrites, checks, stamps, detail, row };
+  }
   const night = nightAfterFire(flight, cubes, rowsOf(loaded, 'entries'));
-  const updates = seatsAfterCubeChange(night, pods, rowsOf(loaded, 'seats'), podId, body.cubeId);
+  const seatRows = rowsOf(loaded, 'seats');
+  const updates = other === undefined ? seatsAfterCubeChange(night, pods, seatRows, podId, body.cubeId) : seatsAfterCubeSwap(night, pods, seatRows, podId, String(other.id));
   if ('error' in updates) return updates;
   const list = seatList(updates);
   const seats = db
@@ -353,11 +374,26 @@ function setPodCube(db: DraftsD1, loaded: Loaded, body: HostBody<'set-pod-cube'>
   const lineupBy = db.prepare("UPDATE draft_flights SET lineup_by = 'host', updated_at = ?3 WHERE id = ?2 AND draft_id = ?1").bind(draftId, idOf(flightId), at);
   const podStamps = db.prepare(`UPDATE draft_pods SET changed_version = ${NEW_VERSION} WHERE draft_id = ?1 AND flight_id = ?2`).bind(draftId, idOf(flightId));
   return {
-    statements: [cubeWrite, seats, priorities, lineupBy, podStamps],
+    statements: [...cubeWrites, seats, priorities, lineupBy, podStamps],
     checks: [...checks, check(lines.flightPods(flightId, body.seen), { error: 'stale' })],
     detail,
     row,
   };
+}
+
+/**
+ * Two pods of one flight trade Cubes. The index draft_pods_cube allows a Cube at one pod of a flight and is checked
+ * row by row, so no single statement can swap. The first pod steps aside to minus its own id, a value no Cube has, and
+ * no other row holds; foreign keys are deferred to the end of the batch, where every pod names a real Cube again.
+ * The pragma lasts for this batch's transaction only. If any statement fails, the whole batch rolls back.
+ */
+function swapCubes(db: DraftsD1, draftId: number, pod: Row, other: Row, cubeWrite: (row: Row, cubeId: string) => D1Statement): D1Statement[] {
+  return [
+    db.prepare('PRAGMA defer_foreign_keys = ON'),
+    db.prepare('UPDATE draft_pods SET draft_cube_id = -id WHERE id = ?2 AND draft_id = ?1').bind(draftId, Number(pod.id)),
+    cubeWrite(other, String(pod.draft_cube_id)),
+    cubeWrite(pod, String(other.draft_cube_id)),
+  ];
 }
 
 // ---------- finish, reopen, reseat ----------
@@ -512,10 +548,11 @@ export const podHandlers: HostHandlers<PodKind> = {
           load: { pod: podLoad(ctx.db, ctx.slug, body.podId), toPod: podLoad(ctx.db, ctx.slug, body.toPodId), ...flightLoads(ctx, body.podId) },
           decide: (loaded) => moveToPod(ctx.db, loaded, body),
         },
+  // A swap reads both pods, so both stamps are in its read set: neither Cube can move between the load and the batch.
   'set-pod-cube': (body, ctx) => ({
     mode: 'seen',
     fixWindow: true,
-    compare: podStamp(body.podId),
+    compare: body.swapWith === undefined ? podStamp(body.podId) : [...podStamp(body.podId), ...podStamp(body.swapWith)],
     load: {
       pod: podLoad(ctx.db, ctx.slug, body.podId),
       ...flightLoads(ctx, body.podId),

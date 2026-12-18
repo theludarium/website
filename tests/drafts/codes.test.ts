@@ -1,8 +1,10 @@
 // Tests for Cube drafts door codes, door keys, slugs and seeds, and the checks on typed codes, ids, action ids and
 // tokens (src/lib/drafts/codes.ts): only the door alphabet, rejection sampling driven by scripted bytes, typed-code
-// cleaning, base64url keys against Node's encoder, isToken's 20 distinct symbols, and action ids that refuse
-// `system-`. Every random case is seeded and names its seed.
-// Spec: docs/drafts/SPEC.md; DATA-AND-API.md sections 3, 5, 6, 9, 11 and 12 (the codes.test.ts row).
+// cleaning, base64url keys against Node's encoder, isToken's 20 distinct symbols, action ids that refuse
+// `system-`, and the makers pages share (newToken, newActionId) with isSlug. Every random case is seeded and names
+// its seed.
+// Spec: docs/drafts/SPEC.md; DATA-AND-API.md sections 3, 5, 6, 9, 11 and 12 (the codes.test.ts row); PAGES.md
+// sections 13.1 and 15 (newToken, newActionId, isSlug).
 // Run: node --test tests/drafts/codes.test.ts
 import assert from 'node:assert/strict';
 import { Buffer } from 'node:buffer';
@@ -13,11 +15,14 @@ import {
   isActionId,
   isDoorKey,
   isId,
+  isSlug,
   isToken,
+  newActionId,
   newDoorCode,
   newDoorKey,
   newSeed,
   newSlug,
+  newToken,
 } from '../../src/lib/drafts/codes.ts';
 import { seeded } from '../../src/lib/drafts/random.ts';
 import { DOOR_ALPHABET, DOOR_KEY_LENGTH, DOOR_LENGTH, SLUG_LENGTH, TOKEN_PATTERN } from '../../src/lib/drafts/shared.ts';
@@ -54,17 +59,20 @@ function scripted(script: readonly number[]) {
 /** A token of `length` characters cycling through the first `symbols` base64url symbols. */
 const cycled = (symbols: number, length: number) => Array.from({ length }, (_, i) => BASE64URL[i % symbols]).join('');
 
-test('codes: exports exactly the names of DATA-AND-API.md section 11', () => {
+test('codes: exports exactly the names of DATA-AND-API.md section 11 and PAGES.md section 15', () => {
   assert.deepEqual(Object.keys(codes).sort(), [
     'cleanDoorCode',
     'isActionId',
     'isDoorKey',
     'isId',
+    'isSlug',
     'isToken',
+    'newActionId',
     'newDoorCode',
     'newDoorKey',
     'newSeed',
     'newSlug',
+    'newToken',
   ]);
 });
 
@@ -254,4 +262,81 @@ test('isId: decimal text from 1, at most 15 digits', () => {
   for (const id of ['1', '9', '42', '100', '999999999999999']) assert.ok(isId(id), id);
   const refused: unknown[] = ['0', '01', '-1', '+1', '1.5', '1e3', ' 1', '1 ', '1000000000000000', '\u0663', '', 1, null, ['1']];
   for (const id of refused) assert.ok(!isId(id), JSON.stringify(id));
+});
+
+// ---------- the makers pages share ----------
+
+test('newToken: 32 bytes in base64url, 43 characters, as Node encodes them, and every one passes isToken', () => {
+  for (let seed = 1; seed <= 300; seed += 1) {
+    const made = newToken(seededBytes(seed));
+    assert.equal(made, Buffer.from(seededBytes(seed)(new Uint8Array(32))).toString('base64url'), `seed ${seed}`);
+    assert.equal(made.length, 43, `seed ${seed}`);
+    assert.ok(isToken(made), `seed ${seed}`);
+  }
+  assert.notEqual(newToken(seededBytes(1)), newToken(seededBytes(2)));
+});
+
+test('newToken: a draw with fewer than 20 different symbols is thrown away and drawn again', () => {
+  const fair = Array.from({ length: 32 }, (_, i) => i * 7 + 3);
+  const source = scripted([...Array(32).fill(0), ...fair]);
+  assert.equal(newToken(source.random), Buffer.from(fair).toString('base64url'));
+  assert.deepEqual([source.used(), source.calls()], [64, 2]);
+});
+
+test('newActionId: 16 bytes in base64url, 22 characters, as Node encodes them, and every one passes isActionId', () => {
+  for (let seed = 1; seed <= 300; seed += 1) {
+    const id = newActionId(seededBytes(seed));
+    assert.equal(id, Buffer.from(seededBytes(seed)(new Uint8Array(16))).toString('base64url'), `seed ${seed}`);
+    assert.equal(id.length, 22, `seed ${seed}`);
+    assert.ok(isActionId(id), `seed ${seed}`);
+  }
+  const random = seededBytes(9);
+  assert.notEqual(newActionId(random), newActionId(random), 'each call draws new bytes');
+});
+
+test('newActionId: a draw that starts with system- is thrown away and drawn again', () => {
+  const kept = Buffer.from('system-AAAAAAAAAAAAAAA', 'base64url');
+  assert.equal(kept.length, 16);
+  assert.equal(kept.toString('base64url'), 'system-AAAAAAAAAAAAAAA');
+  const fair = Array.from({ length: 16 }, (_, i) => i + 1);
+  const source = scripted([...kept, ...fair]);
+  assert.equal(newActionId(source.random), Buffer.from(fair).toString('base64url'));
+  assert.deepEqual([source.used(), source.calls()], [32, 2]);
+});
+
+test('newToken and newActionId: a broken source stops with an error', () => {
+  const short = () => new Uint8Array(3);
+  assert.throws(() => newToken(short), /random source/);
+  assert.throws(() => newActionId(short), /random source/);
+  let calls = 0;
+  const flat = (bytes: Uint8Array) => {
+    calls += 1;
+    return bytes.fill(0);
+  };
+  assert.throws(() => newToken(flat), /random source/);
+  assert.ok(calls > 1 && calls <= 64, `${calls} calls`);
+});
+
+test('isSlug: exactly 10 symbols of the door alphabet', () => {
+  for (let seed = 1; seed <= 100; seed += 1) assert.ok(isSlug(newSlug(seededBytes(seed))), `seed ${seed}`);
+  assert.ok(isSlug('BCD2345678'));
+  const refused: unknown[] = [
+    'BCD234567',
+    'BCD23456789',
+    'bcd2345678',
+    'BCD234567O',
+    'BCD2345670',
+    'BCD234567A',
+    'BCD234567_',
+    'BCD23 5678',
+    'BCD2345678\n',
+    ' BCD2345678',
+    '../version',
+    '',
+    1234567892,
+    null,
+    undefined,
+    ['BCD2345678'],
+  ];
+  for (const value of refused) assert.ok(!isSlug(value), JSON.stringify(value));
 });

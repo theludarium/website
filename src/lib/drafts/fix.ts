@@ -39,33 +39,33 @@ import type {
 
 /** One plain sentence for each refusal of editSeating, for the host. */
 export const EDIT_MESSAGES = {
-  'unknown-player': 'That player is not in this seating.',
-  'already-in': 'That player is already in this seating.',
-  'unknown-table': 'There is no table with that number.',
-  'same-table': 'Pick a different table.',
+  'unknown-player': 'That player is not in this seat plan.',
+  'already-in': 'That player is already in this seat plan.',
+  'unknown-table': 'There is no pod with that number.',
+  'same-table': 'Pick a different pod.',
   'same-player': 'Pick two different players.',
   'unknown-cube': 'That Cube is not on offer.',
-  'cube-in-use': 'Another table already has that Cube.',
+  'cube-in-use': 'Another pod already has that Cube.',
 } as const satisfies Record<EditErrorCode, string>;
 
 /** One plain sentence for each block and warning the check tools return, for the host. */
 export const CHECK_MESSAGES = {
-  'bad-table': 'Tables must be numbered 1, 2, 3 and on, in order.',
-  'unknown-cube': 'A table has a Cube that is not on offer.',
-  'cube-twice': 'Two tables have the same Cube.',
-  'table-too-small': 'A table has fewer than 2 players.',
-  'unknown-player': 'A player named here is not in this flight.',
+  'bad-table': 'Pods must be numbered 1, 2, 3 and on, in order.',
+  'unknown-cube': 'A pod has a Cube that is not on offer.',
+  'cube-twice': 'Two pods have the same Cube.',
+  'table-too-small': 'A pod has fewer than 2 players.',
+  'unknown-player': 'A player named here is not in this draft.',
   'seated-twice': 'A player appears more than once.',
   unseated: 'Some players have no seat.',
-  'table-small': 'A table has fewer than 6 players.',
-  'table-large': 'A table has more than 10 players.',
-  'lock-broken': 'A locked player is not at their Cube.',
-  'featured-moved': 'The featured player is not at table 1, seat 1.',
-  'more-avoided': 'More players sit at Cubes they avoid than these tables need.',
-  'unknown-table': 'There is no table with that number.',
-  'same-table': 'The player is already at that table.',
+  'table-small': 'A pod has fewer than 6 players.',
+  'table-large': 'A pod has more than 10 players.',
+  'lock-broken': 'A placed player is not at their Cube.',
+  'featured-moved': 'The featured player is not at pod 1, seat 1.',
+  'more-avoided': 'More players sit at Cubes they avoid than these pods need.',
+  'unknown-table': 'There is no pod with that number.',
+  'same-table': 'The player is already at that pod.',
   avoided: 'The player marked that Cube to avoid.',
-  locked: 'The player is locked to another Cube.',
+  locked: 'The player is placed at another Cube.',
   featured: 'The player has the featured seat.',
 } as const satisfies Record<CheckCode, string>;
 
@@ -568,4 +568,30 @@ export function editSeating(seating: Seating, edit: SeatingEdit, cubesOnOffer: r
   }
   // Only an edit of a kind types.ts does not list gets here. It names no table this seating has.
   return refuse('unknown-table');
+}
+
+/**
+ * The seating less every player it names who is not in `input.players`, each taken out as the
+ * `remove-player` edit does: tables keep their Cubes and their order, and nobody else moves (once
+ * anyone is taken out, tables are numbered 1 to T, as every edit leaves them). With nobody gone the
+ * answer is an equal copy. Fire and the host's review both check this seating, so the
+ * page shows what the server will seat. Never throws, and the seating given is never changed.
+ */
+export function seatingInFlight(input: StageInput, seating: Seating): Seating {
+  const inFlight = new Set<PlayerId>();
+  for (const player of Array.isArray(input?.players) ? input.players : []) inFlight.add(player?.id);
+  const cubeIds = (Array.isArray(input?.cubes) ? input.cubes : []).map((cube) => cube?.id);
+  const tables = (Array.isArray(seating?.tables) ? seating.tables : []).filter((table) => typeof table === 'object' && table !== null);
+  let next: Seating = {
+    tables: tables.map((table) => ({ table: table.table, cubeId: table.cubeId, seats: Array.isArray(table.seats) ? [...table.seats] : [] })),
+    unseated: Array.isArray(seating?.unseated) ? [...seating.unseated] : [],
+  };
+  // The ids are read once, before any edit, so the loop ends after one pass over the plan as given.
+  const named = new Set<PlayerId>([...next.tables.flatMap((table) => table.seats), ...next.unseated]);
+  for (const id of named) {
+    if (inFlight.has(id)) continue;
+    const edited = editSeating(next, { kind: 'remove-player', playerId: id }, cubeIds);
+    if (!('error' in edited)) next = edited;
+  }
+  return next;
 }

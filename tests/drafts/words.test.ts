@@ -415,30 +415,30 @@ const one = (n: StageNote): string => noteText(n, FIXTURE_NAMES);
 const all = (notes: StageNote[]): string => notes.map(one).join(' / ');
 
 const FORCED_PLAYER =
-  'No seating of the Cubes that run could keep everyone off Cubes they marked, and other players were ahead of you in line.';
+  'No seat plan for the Cubes that run could keep everyone off Cubes they marked, and other players were ahead of you in line.';
 
 /** Every line of the section 22.3 table: fixture, output, the words made here, and the text there. */
 const TABLE_22_3: [string, string, () => string, string][] = [
   ['S1', 'summary', () => summaryText(S1.totals), '16 of 16 players got their first choice.'],
-  ['S1', 'note', () => one(S1.notes[0]), 'Table sizes moved from the plan so fewer players sit at Cubes they avoid (Arcana and Bramble).'],
+  ['S1', 'note', () => one(S1.notes[0]), 'Pod sizes moved from the plan so fewer players sit at Cubes they avoid (Arcana and Bramble).'],
   [
     'S2',
     'summary',
     () => summaryText(S2.totals),
-    '15 of 16 players got their first choice and 1 a Cube they did not rank. 1 sits at a Cube they marked to avoid, the fewest these tables allow.',
+    '15 of 16 players got their first choice and 1 a Cube they did not rank. 1 sits at a Cube they marked to avoid, the fewest these pods allow.',
   ],
   [
     'S2',
     'notes',
     () => all(S2.notes),
-    'Table sizes moved from the plan so fewer players sit at Cubes they avoid (Arcana and Bramble). / a2 sits at a Cube they marked to avoid. No seating with these Cubes does better. / With Cinder in place of Bramble, 0 players would sit at a Cube they marked to avoid (1 now) and 8 would get their first choice (15 now). You can switch to that lineup.',
+    'Pod sizes moved from the plan so fewer players sit at Cubes they avoid (Arcana and Bramble). / a2 sits at a Cube they marked to avoid. No seat plan with these Cubes does better. / With Cinder in place of Bramble, 0 players would sit at a Cube they marked to avoid (1 now) and 8 would get their first choice (15 now). You can switch to that lineup.',
   ],
   ['S2', 'a2 player', () => say(S2.a2, S2.facts).player, `You are at Bramble, a Cube you marked to avoid. ${FORCED_PLAYER}`],
   [
     'S2',
     'a2 host',
     () => say(S2.a2, S2.facts).host,
-    'a2 is at Bramble, a Cube a2 marked to avoid. No seating of the Cubes that run could keep everyone off Cubes they marked; a2 was 16 of 16 in line.',
+    'a2 is at Bramble, a Cube a2 marked to avoid. No seat plan for the Cubes that run could keep everyone off Cubes they marked; a2 was 16th in line.',
   ],
   ['S2', 'b1 player', () => say(S2.b1, S2.facts).player, 'You got your first choice, Bramble.'],
   ['S2b', 'summary', () => summaryText(S2b.totals), '8 of 16 players got their first choice, 3 their second and 5 a later choice.'],
@@ -458,32 +458,32 @@ const TABLE_22_3: [string, string, () => string, string][] = [
     'S3',
     'summary',
     () => summaryText(S3.totals),
-    '11 of 16 players got their first choice, 2 a Cube they did not rank and 3 ranked nothing. 2 sit at a Cube they marked to avoid, the fewest these tables allow.',
+    '11 of 16 players got their first choice, 2 a Cube they did not rank and 3 ranked nothing. 2 sit at a Cube they marked to avoid, the fewest these pods allow.',
   ],
   [
     'S3',
     'notes',
     () => all(S3.notes),
-    'Xan marked every Cube but one to avoid. / Table sizes moved from the plan so fewer players sit at Cubes they avoid (Arcana and Bramble). / a2 and a3 sit at a Cube they marked to avoid. No seating with these Cubes does better. / With Cinder in place of Bramble, 1 player would sit at a Cube they marked to avoid (2 now) and 8 would get their first choice (11 now). You can switch to that lineup.',
+    'Xan marked every Cube but one to avoid. / Pod sizes moved from the plan so fewer players sit at Cubes they avoid (Arcana and Bramble). / a2 and a3 sit at a Cube they marked to avoid. No seat plan with these Cubes does better. / With Cinder in place of Bramble, 1 player would sit at a Cube they marked to avoid (2 now) and 8 would get their first choice (11 now). You can switch to that lineup.',
   ],
   ['S3', 'a2 player', () => say(S3.a2, S3.facts).player, `You are at Bramble, a Cube you marked to avoid. ${FORCED_PLAYER}`],
   ['S3', 'Xan player', () => say(S3.Xan, S3.facts).player, 'You got your first choice, Bramble.'],
-  ['S3', 'n1 player', () => say(S3.n1, S3.facts).player, 'You sent no ballot, so you took an open seat at Bramble.'],
+  ['S3', 'n1 player', () => say(S3.n1, S3.facts).player, 'You sent no ranking, so you took an open seat at Bramble.'],
   [
     'S3b',
     'summary',
     () => summaryText(S3b.totals),
-    '8 of 16 players got their first choice, 5 a Cube they did not rank and 3 ranked nothing. 1 sits at a Cube they marked to avoid, the fewest these tables allow.',
+    '8 of 16 players got their first choice, 5 a Cube they did not rank and 3 ranked nothing. 1 sits at a Cube they marked to avoid, the fewest these pods allow.',
   ],
   ['S3b', 'Xan player', () => say(S3b.Xan, S3b.facts).player, 'You are at Cinder. You marked every Cube that runs to avoid.'],
   ['S3b', 'Xan host', () => say(S3b.Xan, S3b.facts).host, 'Xan is at Cinder. Xan marked every Cube that runs to avoid.'],
-  ['S4', 'a1 player', () => say(S4.a1, S4.facts).player, 'You got your second choice, Bramble. Arcana tied for a table and lost the tiebreak.'],
-  ['S4', 'a1 host', () => say(S4.a1, S4.facts).host, 'a1 got a second choice, Bramble. Arcana tied for a table and lost the tie on avoid marks.'],
+  ['S4', 'a1 player', () => say(S4.a1, S4.facts).player, 'You got your second choice, Bramble. Arcana tied for a pod and lost the tiebreak.'],
+  ['S4', 'a1 host', () => say(S4.a1, S4.facts).host, 'a1 got a second choice, Bramble. Arcana tied for a pod and lost the tie on avoid marks.'],
   [
     'S5',
     'summary',
     () => summaryText(S5.totals),
-    '7 of 8 players got their first choice and 1 a Cube they did not rank. 1 sits at a Cube they marked to avoid, the fewest these tables allow.',
+    '7 of 8 players got their first choice and 1 a Cube they did not rank. 1 sits at a Cube they marked to avoid, the fewest these pods allow.',
   ],
   [
     'S5',
@@ -491,8 +491,8 @@ const TABLE_22_3: [string, string, () => string, string][] = [
     () => one(S5.notes[2]),
     'With Cinder in place of Arcana, 0 players would sit at a Cube they marked to avoid (1 now) and 1 would get their first choice (7 now). You can switch to that lineup.',
   ],
-  ['S5', 'Xan player', () => say(S5.Xan, S5.facts).player, 'You are at Arcana, a Cube you marked to avoid. Arcana won the vote for the only table.'],
-  ['S5', 'Xan host', () => say(S5.Xan, S5.facts).host, 'Xan is at Arcana, a Cube Xan marked to avoid. Arcana won the vote for the only table.'],
+  ['S5', 'Xan player', () => say(S5.Xan, S5.facts).player, 'You are at Arcana, a Cube you marked to avoid. Arcana won the vote for the only pod.'],
+  ['S5', 'Xan host', () => say(S5.Xan, S5.facts).host, 'Xan is at Arcana, a Cube Xan marked to avoid. Arcana won the vote for the only pod.'],
   [
     'S6',
     'a6 player',
@@ -504,19 +504,19 @@ const TABLE_22_3: [string, string, () => string, string][] = [
     'S7',
     'note',
     () => one(S7.notes[0]),
-    'Featured and locked players fix the Cube at every table (Cinder and Bramble), so the vote did not pick any Cube.',
+    'Featured and placed players fix the Cube at every pod (Cinder and Bramble), so the vote did not pick any Cube.',
   ],
-  ['S7', 'Fay player', () => say(S7.Fay, S7.facts).player, 'The host featured you at table 1 with Cinder.'],
-  ['S7', 'Gus host', () => say(S7.Gus, S7.facts).host, 'Gus is locked to Bramble.'],
+  ['S7', 'Fay player', () => say(S7.Fay, S7.facts).player, 'The host featured you at pod 1 with Cinder.'],
+  ['S7', 'Gus host', () => say(S7.Gus, S7.facts).host, 'Gus is placed at Bramble.'],
   ['S7', 'p5 player', () => say(S7.p5, S7.facts).player, 'You got your second choice, Bramble. The host chose the Cubes, and Arcana is not one of them.'],
   ['S8', 'Bo player', () => say(S8.Bo, S8.facts).player, 'You are at Bramble, a Cube you did not rank. Arcana did not get enough votes to run.'],
-  ['S9', 'count-edge', () => one(S9.notes[0]), 'One player fewer would make 2 tables.'],
+  ['S9', 'count-edge', () => one(S9.notes[0]), 'One player fewer would make 2 pods.'],
   ['S9', 'a1 player', () => say(S9.a1, S9.facts).player, `You are at Cinder, a Cube you marked to avoid. ${FORCED_PLAYER}`],
   [
     'S9',
     'a1 host',
     () => say(S9.a1, S9.facts).host,
-    'a1 is at Cinder, a Cube a1 marked to avoid. No seating of the Cubes that run could keep everyone off Cubes they marked; a1 was 19 of 20 in line.',
+    'a1 is at Cinder, a Cube a1 marked to avoid. No seat plan for the Cubes that run could keep everyone off Cubes they marked; a1 was 19th in line.',
   ],
   [
     'S9',
@@ -542,7 +542,7 @@ const TABLE_22_3: [string, string, () => string, string][] = [
     'S12',
     'summary',
     () => summaryText(S12.totals),
-    '7 of 8 players got their first choice and 1 a Cube they did not rank. 1 sits at a Cube they marked to avoid, the fewest these tables allow.',
+    '7 of 8 players got their first choice and 1 a Cube they did not rank. 1 sits at a Cube they marked to avoid, the fewest these pods allow.',
   ],
   [
     'S12',
@@ -550,18 +550,18 @@ const TABLE_22_3: [string, string, () => string, string][] = [
     () => one(S12.notes[1]),
     'With Thicket in place of Lantern, 0 players would sit at a Cube they marked to avoid (1 now) and 1 would get their first choice (7 now). You can switch to that lineup.',
   ],
-  ['S12', 'Hal player', () => say(S12.Hal, S12.facts).player, 'You are at Lantern, a Cube you marked to avoid. Lantern won the vote for the only table.'],
-  ['S12b', 'Hal player', () => say(S12b.Hal, S12b.facts).player, 'You are at Lantern, a Cube you marked to avoid. The host chose Lantern for the only table.'],
-  ['S12b', 'Hal host', () => say(S12b.Hal, S12b.facts).host, 'Hal is at Lantern, a Cube Hal marked to avoid. The host chose Lantern for the only table.'],
+  ['S12', 'Hal player', () => say(S12.Hal, S12.facts).player, 'You are at Lantern, a Cube you marked to avoid. Lantern won the vote for the only pod.'],
+  ['S12b', 'Hal player', () => say(S12b.Hal, S12b.facts).player, 'You are at Lantern, a Cube you marked to avoid. The host chose Lantern for the only pod.'],
+  ['S12b', 'Hal host', () => say(S12b.Hal, S12b.facts).host, 'Hal is at Lantern, a Cube Hal marked to avoid. The host chose Lantern for the only pod.'],
   ['S13', 'Yan player', () => say(S13.Yan, S13.facts).player, 'You got your second choice, Arcana. Bramble did not get enough votes to run.'],
   ['S14', 'note', () => one(S14.notes[1]), 'A draw settled a tie between Arcana and Bramble. You can pick the lineup by hand.'],
-  ['S14', 'Cal player', () => say(S14.Cal, S14.facts).player, 'You are at Arcana, a Cube you did not rank. Bramble tied for a table and lost the tiebreak.'],
-  ['S14', 'Cal host', () => say(S14.Cal, S14.facts).host, 'Cal is at Arcana, a Cube Cal did not rank. Bramble tied for a table and lost the draw.'],
+  ['S14', 'Cal player', () => say(S14.Cal, S14.facts).player, 'You are at Arcana, a Cube you did not rank. Bramble tied for a pod and lost the tiebreak.'],
+  ['S14', 'Cal host', () => say(S14.Cal, S14.facts).host, 'Cal is at Arcana, a Cube Cal did not rank. Bramble tied for a pod and lost the draw.'],
   [
     'S15',
     'summary',
     () => summaryText(S15.totals),
-    '0 of 6 players got their first choice and 6 ranked nothing. 1 sits at a Cube they marked to avoid, the fewest these tables allow.',
+    '0 of 6 players got their first choice and 6 ranked nothing. 1 sits at a Cube they marked to avoid, the fewest these pods allow.',
   ],
   [
     'S15',
@@ -573,12 +573,12 @@ const TABLE_22_3: [string, string, () => string, string][] = [
     'S16',
     'summary',
     () => summaryText(S16.totals),
-    '3 of 8 players got their first choice, 3 a Cube they did not rank and 2 ranked nothing. 1 sits at a Cube they marked to avoid, the fewest these tables allow.',
+    '3 of 8 players got their first choice, 3 a Cube they did not rank and 2 ranked nothing. 1 sits at a Cube they marked to avoid, the fewest these pods allow.',
   ],
-  ['S16', 'c1 player', () => say(S16.c1, S16.facts).player, 'You are at Arcana, a Cube you marked to avoid. Arcana tied for the only table and won the tiebreak.'],
-  ['S16', 'c1 host', () => say(S16.c1, S16.facts).host, 'c1 is at Arcana, a Cube c1 marked to avoid. Arcana tied for the only table and won the tiebreak.'],
-  ['S16', 'b1 player', () => say(S16.b1, S16.facts).player, 'You are at Arcana, a Cube you did not rank. Bramble tied for a table and lost the tiebreak.'],
-  ['S16', 'b1 host', () => say(S16.b1, S16.facts).host, 'b1 is at Arcana, a Cube b1 did not rank. Bramble tied for a table and lost the draw.'],
+  ['S16', 'c1 player', () => say(S16.c1, S16.facts).player, 'You are at Arcana, a Cube you marked to avoid. Arcana tied for the only pod and won the tiebreak.'],
+  ['S16', 'c1 host', () => say(S16.c1, S16.facts).host, 'c1 is at Arcana, a Cube c1 marked to avoid. Arcana tied for the only pod and won the tiebreak.'],
+  ['S16', 'b1 player', () => say(S16.b1, S16.facts).player, 'You are at Arcana, a Cube you did not rank. Bramble tied for a pod and lost the tiebreak.'],
+  ['S16', 'b1 host', () => say(S16.b1, S16.facts).host, 'b1 is at Arcana, a Cube b1 did not rank. Bramble tied for a pod and lost the draw.'],
   [
     'S17',
     'b8 player',
@@ -591,8 +591,8 @@ const TABLE_22_3: [string, string, () => string, string][] = [
     () => summaryText(S6b.totals),
     '13 of 16 players got their first choice, 2 their second and 1 a Cube they did not rank. 1 sits at a Cube they marked to avoid.',
   ],
-  ['S6b', 'b1 player', () => say(S6b.b1, S6b.facts).player, 'You are at Bramble, a Cube you marked to avoid. The seating was made before the latest changes.'],
-  ['S6b', 'b1 host', () => say(S6b.b1, S6b.facts).host, 'b1 is at Bramble, a Cube b1 marked to avoid. The seating was made before the latest changes.'],
+  ['S6b', 'b1 player', () => say(S6b.b1, S6b.facts).player, 'You are at Bramble, a Cube you marked to avoid. The seat plan was made before the latest changes.'],
+  ['S6b', 'b1 host', () => say(S6b.b1, S6b.facts).host, 'b1 is at Bramble, a Cube b1 marked to avoid. The seat plan was made before the latest changes.'],
 ];
 
 test('words: every line of the ENGINE.md section 22.3 table', () => {
@@ -636,14 +636,40 @@ test('words: the sentences section 22.4 quotes, after a move and after a Cube ch
   const p1 = row('p1', { table: 2, seat: 1, cube: 'A', rank: 2, ranked: 2, carry: 1, code: 'later-choice' });
   const b5 = row('b5', { table: 2, seat: 6, cube: 'A', rank: 0, ranked: 1, carry: 1, code: 'avoided-after-change', avoided: true });
   assert.equal(reasonText(p1, FIXTURE_NAMES, e2).player, 'You got your second choice, Arcana.');
-  assert.equal(reasonText(b5, FIXTURE_NAMES, e2).player, 'You are at Arcana, a Cube you marked to avoid. The seating was made before the latest changes.');
+  assert.equal(reasonText(b5, FIXTURE_NAMES, e2).player, 'You are at Arcana, a Cube you marked to avoid. The seat plan was made before the latest changes.');
 });
 
 // ---------- ordinal, lists and plurals ----------
 
-test('ordinal: first, second, third, then 4th and on', () => {
+test('ordinal: first, second, third, then 4th and on, with 21st, 22nd and 23rd for a place in line', () => {
   assert.deepEqual([1, 2, 3].map(ordinal), ['first', 'second', 'third']);
   for (let n = 4; n <= 20; n += 1) assert.equal(ordinal(n), `${n}th`, String(n));
+  // A place in line reaches 120, the most players a flight holds.
+  assert.deepEqual(
+    [21, 22, 23, 24, 30, 31, 42, 53, 100, 101, 102, 103, 104, 111, 112, 113, 114, 120].map(ordinal),
+    ['21st', '22nd', '23rd', '24th', '30th', '31st', '42nd', '53rd', '100th', '101st', '102nd', '103rd', '104th', '111th', '112th', '113th', '114th', '120th'],
+  );
+  for (let n = 1; n <= 120; n += 1) assert.match(ordinal(n), /^(first|second|third|\d+(st|nd|rd|th))$/, String(n));
+});
+
+test('reasonText: the host reads a forced seat\'s place in line as an ordinal with no count, so it cannot read "16 of 15"', () => {
+  const at = (line: number | null) => reasonText(row('p1', { table: 2, seat: 1, cube: 'B', rank: 0, ranked: 1, avoided: true, carry: 1, code: 'forced-avoid', line: line ?? undefined }), WREN, facts(2, 15, 'vote'));
+  const claim = 'Wren is at Bramble, a Cube Wren marked to avoid. No seat plan for the Cubes that run could keep everyone off Cubes they marked';
+  assert.equal(at(1).host, `${claim}; Wren was first in line.`);
+  // 16th of the 16 who were staged, read after one of them left: the sentence names no count to be wrong.
+  assert.equal(at(16).host, `${claim}; Wren was 16th in line.`);
+  assert.equal(at(21).host, `${claim}; Wren was 21st in line.`);
+  assert.equal(at(120).host, `${claim}; Wren was 120th in line.`);
+  // The facts no longer change the sentence.
+  for (const players of [1, 15, 16, 120]) {
+    const text = reasonText(row('p1', { table: 2, seat: 1, cube: 'B', rank: 0, ranked: 1, avoided: true, carry: 1, code: 'forced-avoid', line: 16 }), WREN, facts(2, players, 'vote'));
+    assert.equal(text.host, at(16).host, `players ${players}`);
+    assert.doesNotMatch(text.host, / of \d+ in line/);
+  }
+  // A stored reason with no place in line says nothing about the line, and never prints "null".
+  assert.equal(at(null).host, `${claim}.`);
+  // The player never reads their place.
+  for (const line of [1, 16, null]) assert.doesNotMatch(at(line).player, /\d|first in line/);
 });
 
 test('reasonText: a later choice reads "an" before 8th and 11th and "a" before every other ordinal (section 10)', () => {
@@ -658,7 +684,7 @@ test('reasonText: a later choice reads "an" before 8th and 11th and "a" before e
   // rank follows it too (stress-fuzz-4, conf-staging-2).
   for (const rank of [13, 18, 80, 81, 88, 89, 100]) {
     const seat = row('p1', { table: 1, seat: 1, cube: 'A', rank, ranked: rank, carry: 1, code: 'later-choice' });
-    assert.equal(reasonText(seat, WREN, facts(2, 16, 'vote')).host, `Wren got a ${rank}th choice, Arcana.`, `rank ${rank}`);
+    assert.equal(reasonText(seat, WREN, facts(2, 16, 'vote')).host, `Wren got a ${ordinal(rank)} choice, Arcana.`, `rank ${rank}`);
   }
 });
 
@@ -673,7 +699,7 @@ test('noteText: lists read "A", "A and B", "A, B and C" and on', () => {
   const cubes = ['Arcana', 'Arcana and Bramble', 'Arcana, Bramble and Cinder'];
   for (let size = 1; size <= 3; size += 1) {
     const text = noteText(note('sizes-moved-for-locks', true, [], ['A', 'B', 'C'].slice(0, size)), names);
-    assert.equal(text, `Table sizes moved from the plan to fit locked players (${cubes[size - 1]}).`, `${size} Cubes`);
+    assert.equal(text, `Pod sizes moved from the plan to fit placed players (${cubes[size - 1]}).`, `${size} Cubes`);
   }
 });
 
@@ -681,7 +707,7 @@ test('words: "sits" for one player and "sit" for more, in the summary and the no
   assert.equal(summaryText(totals(8, 1, { first: 7, unranked: 1 })), '7 of 8 players got their first choice and 1 a Cube they did not rank.');
   assert.equal(
     summaryText(totals(8, 1, { first: 7, unranked: 1, avoided: 1, fewestAvoided: 1 })),
-    '7 of 8 players got their first choice and 1 a Cube they did not rank. 1 sits at a Cube they marked to avoid, the fewest these tables allow.',
+    '7 of 8 players got their first choice and 1 a Cube they did not rank. 1 sits at a Cube they marked to avoid, the fewest these pods allow.',
   );
   assert.equal(
     summaryText(totals(8, 1, { first: 6, unranked: 2, avoided: 2, fewestAvoided: 1 })),
@@ -693,13 +719,13 @@ test('words: "sits" for one player and "sit" for more, in the summary and the no
     '6 of 8 players got their first choice and 2 a Cube they did not rank. 2 sit at a Cube they marked to avoid.',
   );
   const names: Names = { cubes: CUBE_NAMES, players: new Map([['u1', 'Ash'], ['u2', 'Bay']]) };
-  assert.equal(noteText(note('forced-avoid', true, ['u1'], [], [1]), names), 'Ash sits at a Cube they marked to avoid. No seating with these Cubes does better.');
+  assert.equal(noteText(note('forced-avoid', true, ['u1'], [], [1]), names), 'Ash sits at a Cube they marked to avoid. No seat plan with these Cubes does better.');
   assert.equal(
     noteText(note('forced-avoid', true, ['u1', 'u2'], [], [2]), names),
-    'Ash and Bay sit at a Cube they marked to avoid. No seating with these Cubes does better.',
+    'Ash and Bay sit at a Cube they marked to avoid. No seat plan with these Cubes does better.',
   );
-  assert.equal(noteText(note('lock-on-avoided', true, ['u1']), names), 'Ash is locked to a Cube they marked to avoid.');
-  assert.equal(noteText(note('lock-on-avoided', true, ['u1', 'u2']), names), 'Ash and Bay are locked to a Cube they marked to avoid.');
+  assert.equal(noteText(note('lock-on-avoided', true, ['u1']), names), 'Ash is placed at a Cube they marked to avoid.');
+  assert.equal(noteText(note('lock-on-avoided', true, ['u1', 'u2']), names), 'Ash and Bay are placed at a Cube they marked to avoid.');
   // The fewer-avoids note says "player" for one.
   assert.match(noteText(note('fewer-avoids-lineup', true, [], ['C', 'B'], [1, 2, 1, 11, 8]), names), /, 1 player would sit /);
   assert.match(noteText(note('fewer-avoids-lineup', true, [], ['C', 'B'], [1, 3, 2, 11, 8]), names), /, 2 players would sit /);
@@ -739,10 +765,10 @@ test('reasonText: "You ranked only" shows exactly when 0 < ranked < tables', () 
 // ---------- every code ----------
 
 test('reasonText: every reason code has its player and host sentence (two or more tables)', () => {
-  const marked = 'No seating of the Cubes that run could keep everyone off Cubes they marked';
+  const marked = 'No seat plan for the Cubes that run could keep everyone off Cubes they marked';
   const table: Record<ReasonCode, [SeatRow, string, string]> = {
-    featured: [at('featured', { seat: 1 }), 'The host featured you at table 1 with Arcana.', 'Wren is featured at table 1 with Arcana.'],
-    locked: [at('locked'), 'The host placed you at Arcana.', 'Wren is locked to Arcana.'],
+    featured: [at('featured', { seat: 1 }), 'The host featured you at pod 1 with Arcana.', 'Wren is featured at pod 1 with Arcana.'],
+    locked: [at('locked'), 'The host placed you at Arcana.', 'Wren is placed at Arcana.'],
     'first-choice': [at('first-choice', { rank: 1 }), 'You got your first choice, Arcana.', 'Wren got a first choice, Arcana.'],
     'later-choice': [
       at('later-choice', { rank: 2, misses: [full('B', 1, 'earlier-pass', 6, 0)] }),
@@ -755,11 +781,11 @@ test('reasonText: every reason code has its player and host sentence (two or mor
       'Wren is at Arcana, a Cube Wren did not rank. Wren ranked only 1 Cube. Bramble did not get enough votes to run.',
     ],
     'no-ranking': [at('no-ranking', { ranked: 0 }), 'You ranked no Cubes, so you took an open seat at Arcana.', 'Wren ranked no Cubes and took an open seat at Arcana.'],
-    'no-ballot': [at('no-ballot', { ranked: 0 }), 'You sent no ballot, so you took an open seat at Arcana.', 'Wren sent no ballot and took an open seat at Arcana.'],
+    'no-ballot': [at('no-ballot', { ranked: 0 }), 'You sent no ranking, so you took an open seat at Arcana.', 'Wren sent no ranking and took an open seat at Arcana.'],
     'forced-avoid': [
       at('forced-avoid', { avoided: true, line: 3, misses: [full('B', 1, 'draw', 9, 6)] }),
       `You are at Arcana, a Cube you marked to avoid. ${marked}, and other players were ahead of you in line.`,
-      `Wren is at Arcana, a Cube Wren marked to avoid. ${marked}; Wren was 3 of 16 in line.`,
+      `Wren is at Arcana, a Cube Wren marked to avoid. ${marked}; Wren was third in line.`,
     ],
     'avoids-all-running': [
       at('avoids-all-running', { avoided: true, misses: [notRunning('B', 1, 'votes')] }),
@@ -770,8 +796,8 @@ test('reasonText: every reason code has its player and host sentence (two or mor
     'host-seated': [at('host-seated'), 'The host seated you at Arcana.', 'Wren was seated at Arcana by hand.'],
     'avoided-after-change': [
       at('avoided-after-change', { avoided: true }),
-      'You are at Arcana, a Cube you marked to avoid. The seating was made before the latest changes.',
-      'Wren is at Arcana, a Cube Wren marked to avoid. The seating was made before the latest changes.',
+      'You are at Arcana, a Cube you marked to avoid. The seat plan was made before the latest changes.',
+      'Wren is at Arcana, a Cube Wren marked to avoid. The seat plan was made before the latest changes.',
     ],
   };
   assert.equal(Object.keys(table).length, 12);
@@ -785,9 +811,9 @@ test('reasonText: every reason code has its player and host sentence (two or mor
 
 test('reasonText: with one table, a player at a Cube they marked hears how the Cube was chosen, for each lineupBy', () => {
   const why: Record<LineupBy, string> = {
-    vote: 'Arcana won the vote for the only table.',
-    tie: 'Arcana tied for the only table and won the tiebreak.',
-    host: 'The host chose Arcana for the only table.',
+    vote: 'Arcana won the vote for the only pod.',
+    tie: 'Arcana tied for the only pod and won the tiebreak.',
+    host: 'The host chose Arcana for the only pod.',
     'no-ballots': 'Nobody ranked a Cube, so the lineup came from avoid marks and the draw.',
   };
   const seat = at('avoids-all-running', { avoided: true, ranked: 1, misses: [notRunning('B', 1, 'votes')] });
@@ -812,12 +838,12 @@ test('reasonText: with one table, a player at a Cube they marked hears how the C
 test('reasonText: every miss has its sentence, and a tie lost on marks reads to the player like one lost on the draw', () => {
   const misses: [string, Miss, string, string][] = [
     ['not running, votes', notRunning('B', 1, 'votes'), 'Bramble did not get enough votes to run.', 'Bramble did not get enough votes to run.'],
-    ['not running, draw', notRunning('B', 1, 'draw'), 'Bramble tied for a table and lost the tiebreak.', 'Bramble tied for a table and lost the draw.'],
+    ['not running, draw', notRunning('B', 1, 'draw'), 'Bramble tied for a pod and lost the tiebreak.', 'Bramble tied for a pod and lost the draw.'],
     [
       'not running, avoids',
       notRunning('B', 1, 'avoids'),
-      'Bramble tied for a table and lost the tiebreak.',
-      'Bramble tied for a table and lost the tie on avoid marks.',
+      'Bramble tied for a pod and lost the tiebreak.',
+      'Bramble tied for a pod and lost the tie on avoid marks.',
     ],
     [
       'not running, host',
@@ -899,21 +925,21 @@ test('reasonText: misses follow in order, one sentence each', () => {
   });
   assert.deepEqual(reasonText(seat, WREN, facts(3, 24, 'vote')), {
     player:
-      'You got your 4th choice, Arcana. Bramble tied for a table and lost the tiebreak. Cinder filled with players who had priority. The last seats at Drift were held for players who could not sit anywhere else.',
-    host: 'Wren got a 4th choice, Arcana. Bramble tied for a table and lost the draw. Cinder filled with players who had priority. The last seats at Drift were held for players who could not sit anywhere else.',
+      'You got your 4th choice, Arcana. Bramble tied for a pod and lost the tiebreak. Cinder filled with players who had priority. The last seats at Drift were held for players who could not sit anywhere else.',
+    host: 'Wren got a 4th choice, Arcana. Bramble tied for a pod and lost the draw. Cinder filled with players who had priority. The last seats at Drift were held for players who could not sit anywhere else.',
   });
 });
 
 test('noteText: every note code has its sentence', () => {
   const names: Names = { cubes: CUBE_NAMES, players: new Map([['u1', 'Ash'], ['u2', 'Bay'], ['u3', 'Cove']]) };
   const table: Record<StageNoteCode, [StageNote, string]> = {
-    'small-pod': [note('small-pod', false, [], [], [4]), 'Only 4 players, so one small table.'],
-    'pod-large': [note('pod-large', false, [], [], [11]), 'A table has 11 players, more than the usual 10.'],
+    'small-pod': [note('small-pod', false, [], [], [4]), 'Only 4 players, so one small pod.'],
+    'pod-large': [note('pod-large', false, [], [], [11]), 'A pod has 11 players, more than the usual 10.'],
     'too-few-cubes': [
       note('too-few-cubes', false, [], [], [3]),
-      'The room wants 3 tables, but each table needs its own Cube, so the tables are larger.',
+      'The room wants 3 pods, but each pod needs its own Cube, so the pods are larger.',
     ],
-    'count-edge': [note('count-edge', true, [], [], [3, 2, 4]), 'One player fewer would make 2 tables. One more player would make 4 tables.'],
+    'count-edge': [note('count-edge', true, [], [], [3, 2, 4]), 'One player fewer would make 2 pods. One more player would make 4 pods.'],
     'avoids-everything': [note('avoids-everything', true, ['u1']), 'Ash marked every Cube to avoid. Those marks are set aside.'],
     'avoids-all-but-one': [note('avoids-all-but-one', true, ['u1', 'u2']), 'Ash and Bay marked every Cube but one to avoid.'],
     'no-ballots': [note('no-ballots', false), 'Nobody ranked a Cube, so the lineup came from avoid marks and the draw.'],
@@ -923,18 +949,18 @@ test('noteText: every note code has its sentence', () => {
     ],
     'presets-took-lineup': [
       note('presets-took-lineup', false, [], ['C']),
-      'Featured and locked players fix the Cube at every table (Cinder), so the vote did not pick any Cube.',
+      'Featured and placed players fix the Cube at every pod (Cinder), so the vote did not pick any Cube.',
     ],
     'sizes-moved-for-avoids': [
       note('sizes-moved-for-avoids', true, [], ['A', 'B']),
-      'Table sizes moved from the plan so fewer players sit at Cubes they avoid (Arcana and Bramble).',
+      'Pod sizes moved from the plan so fewer players sit at Cubes they avoid (Arcana and Bramble).',
     ],
-    'sizes-moved-for-locks': [note('sizes-moved-for-locks', true, [], ['B']), 'Table sizes moved from the plan to fit locked players (Bramble).'],
+    'sizes-moved-for-locks': [note('sizes-moved-for-locks', true, [], ['B']), 'Pod sizes moved from the plan to fit placed players (Bramble).'],
     'forced-avoid': [
       note('forced-avoid', true, ['u1', 'u2', 'u3'], [], [3]),
-      'Ash, Bay and Cove sit at a Cube they marked to avoid. No seating with these Cubes does better.',
+      'Ash, Bay and Cove sit at a Cube they marked to avoid. No seat plan with these Cubes does better.',
     ],
-    'lock-on-avoided': [note('lock-on-avoided', true, ['u3']), 'Cove is locked to a Cube they marked to avoid.'],
+    'lock-on-avoided': [note('lock-on-avoided', true, ['u3']), 'Cove is placed at a Cube they marked to avoid.'],
     'fewer-avoids-lineup': [
       note('fewer-avoids-lineup', true, [], ['C', 'D', 'A', 'B'], [2, 3, 1, 9, 6]),
       'With Cinder and Drift in place of Arcana and Bramble, 1 player would sit at a Cube they marked to avoid (3 now) and 6 would get their first choice (9 now). You can switch to that lineup.',
@@ -947,8 +973,8 @@ test('noteText: every note code has its sentence', () => {
     assertClean(text, code);
   }
   // count-edge: each sentence only when that count differs from the count now.
-  assert.equal(noteText(note('count-edge', true, [], [], [2, 1, 2]), names), 'One player fewer would make 1 table.');
-  assert.equal(noteText(note('count-edge', true, [], [], [2, 2, 3]), names), 'One more player would make 3 tables.');
+  assert.equal(noteText(note('count-edge', true, [], [], [2, 1, 2]), names), 'One player fewer would make 1 pod.');
+  assert.equal(noteText(note('count-edge', true, [], [], [2, 2, 3]), names), 'One more player would make 3 pods.');
 });
 
 test('pairingNoteText: every pairing note has its sentence', () => {
@@ -993,7 +1019,7 @@ test('words: a missing or empty name falls back to the id', () => {
     );
     assert.equal(
       noteText(note('forced-avoid', true, ['p1', 'u2'], [], [2]), names),
-      'p1 and u2 sit at a Cube they marked to avoid. No seating with these Cubes does better.',
+      'p1 and u2 sit at a Cube they marked to avoid. No seat plan with these Cubes does better.',
       label,
     );
     assert.equal(noteText(note('lineup-by-draw', true, [], ['A', 'B']), names), 'A draw settled a tie between A and B. You can pick the lineup by hand.', label);
@@ -1002,7 +1028,7 @@ test('words: a missing or empty name falls back to the id', () => {
   }
   // A map with some names uses them and falls back only for the others.
   const some: Names = { cubes: new Map([['A', 'Arcana']]), players: new Map([['p1', 'Wren']]) };
-  assert.equal(noteText(note('lock-on-avoided', true, ['p1', 'u2']), some), 'Wren and u2 are locked to a Cube they marked to avoid.');
+  assert.equal(noteText(note('lock-on-avoided', true, ['p1', 'u2']), some), 'Wren and u2 are placed at a Cube they marked to avoid.');
   assert.equal(noteText(note('lineup-by-draw', true, [], ['A', 'Q']), some), 'A draw settled a tie between Arcana and Q. You can pick the lineup by hand.');
 });
 
@@ -1230,7 +1256,7 @@ test('summaryText: on 300 seeded random totals, every player counts once and onl
     }
     assert.ok(tail, `${label}: no sentence for the avoided seats`);
     assert.ok(tail.startsWith(`${t.avoided} ${t.avoided === 1 ? 'sits' : 'sit'} at a Cube they marked to avoid`), label);
-    assert.equal(tail.endsWith(', the fewest these tables allow.'), t.avoided === t.fewestAvoided, label);
+    assert.equal(tail.endsWith(', the fewest these pods allow.'), t.avoided === t.fewestAvoided, label);
   }
 });
 
@@ -1268,7 +1294,7 @@ test('noteText: on 300 seeded random notes, names show in order and verbs agree'
       assert.ok(inOrder(text, cubeNames), label);
     }
     if (code === 'forced-avoid') assert.match(text, playerCount === 1 ? / sits at / : / sit at /, label);
-    if (code === 'lock-on-avoided') assert.match(text, playerCount === 1 ? / is locked / : / are locked /, label);
+    if (code === 'lock-on-avoided') assert.match(text, playerCount === 1 ? / is placed / : / are placed /, label);
     if (code === 'count-edge') {
       assert.equal(text.includes('One player fewer'), counts[1] !== counts[0], label);
       assert.equal(text.includes('One more player'), counts[2] !== counts[0], label);

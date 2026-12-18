@@ -1,0 +1,423 @@
+/*
+  Cube drafts, M2: the seat plan on the Seats tab (plan lane). The vote chart, the other lineups, "Change the plan",
+  the review of a stored seat plan and the sheets for lineup, place, seat, seat-move and pod. Every class starts with
+  .dr-h-plan- and every color and size is a site token. Text always says what a color says. Every tap target is 44px
+  or more. Imported by the host shell and the gallery. Spec: docs/drafts/PAGES.md sections 4.5 and 5.
+*/
+
+.dr-h-plan-extras,
+.dr-h-plan-review {
+  min-width: 0;
+}
+
+.dr-h-plan-votes,
+.dr-h-plan-alts,
+.dr-h-plan-change {
+  display: grid;
+  gap: var(--space-3);
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--color-border);
+}
+
+.dr-h-plan-more > :first-child {
+  padding-top: 0;
+  border-top: 0;
+}
+
+/* ---------- the vote chart ---------- */
+
+.dr-h-plan-chart {
+  display: grid;
+  gap: var(--space-3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.dr-h-plan-chart__row {
+  display: grid;
+  gap: var(--space-1);
+}
+
+.dr-h-plan-chart__top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-1) var(--space-2);
+}
+
+.dr-h-plan-chart__name {
+  font-weight: 650;
+  overflow-wrap: anywhere;
+}
+
+.dr-h-plan-bar {
+  display: block;
+  width: 100%;
+  height: 0.5rem;
+  border-radius: var(--radius-pill);
+  background: var(--color-surface-alt);
+  overflow: hidden;
+}
+
+.dr-h-plan-bar__all {
+  fill: var(--color-stone);
+}
+
+.dr-h-plan-bar__first {
+  fill: var(--color-primary);
+}
+
+.dr-h-plan-chart__facts {
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.dr-h-plan-chart__avoid .dr-icon {
+  width: 1em;
+  height: 1em;
+  vertical-align: -0.12em;
+  color: var(--color-accent);
+}
+
+/* ---------- other lineups ---------- */
+
+.dr-h-plan-alt {
+  display: grid;
+  gap: var(--space-2);
+  padding: var(--space-4);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+}
+
+.dr-h-plan-alt__head {
+  margin: 0;
+  font-size: var(--text-base);
+  line-height: var(--leading-snug);
+}
+
+.dr-h-plan-alt__what,
+.dr-h-plan-alt__price,
+.dr-h-plan-change__line,
+.dr-h-plan-now,
+.dr-h-plan-why,
+.card .dr-h-plan-alt__what,
+.card .dr-h-plan-alt__price,
+.card .dr-h-plan-change__line {
+  margin: 0;
+}
+
+.dr-h-plan-alt__price {
+  font-size: var(--text-sm);
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---------- Change the plan ---------- */
+
+.dr-h-plan-placed {
+  display: grid;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.dr-h-plan-placed__row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  min-height: 44px;
+  border-bottom: 1px solid var(--color-border);
+  font-size: var(--text-sm);
+}
+
+.dr-h-plan-placed__row:last-child {
+  border-bottom: 0;
+}
+
+.dr-h-plan-tap {
+  flex: none;
+  min-width: 44px;
+  min-height: 44px;
+}
+
+/* ---------- the review: blocks, warnings, the stale banner ---------- */
+
+.dr-h-plan-problems {
+  display: grid;
+  gap: var(--space-2);
+  padding: var(--space-3) var(--space-4);
+  border-left: 4px solid var(--color-accent);
+  border-radius: var(--radius-md);
+  background: var(--color-accent-soft);
+  color: var(--color-text);
+  font-size: var(--text-sm);
+  line-height: var(--leading-snug);
+}
+
+/* A block stops Seat everyone. The site has no red token, so it is set apart by a heavy Walnut frame and its head. */
+.dr-h-plan-problems--block {
+  border: 2px solid var(--color-text);
+  border-left-width: 6px;
+  background: var(--color-surface);
+}
+
+.dr-h-plan-problems__head {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: var(--text-sm);
+  font-weight: 700;
+}
+
+.dr-h-plan-problems__head .dr-icon {
+  flex: none;
+  color: var(--color-accent);
+}
+
+.dr-h-plan-problems--block .dr-h-plan-problems__head .dr-icon {
+  color: var(--color-text);
+}
+
+.dr-h-plan-problems__list {
+  display: grid;
+  gap: var(--space-1);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.dr-h-plan-stale {
+  display: grid;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid var(--color-accent);
+  border-radius: var(--radius-md);
+  background: var(--color-accent-soft);
+}
+
+.dr-h-plan-stale__words {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-2);
+  margin: 0;
+  font-size: var(--text-sm);
+  line-height: var(--leading-snug);
+  color: var(--color-text);
+}
+
+.dr-h-plan-stale__words .dr-icon {
+  flex: none;
+  margin-top: 0.1em;
+  color: var(--color-accent);
+}
+
+/* ---------- pod cards and seat rows ---------- */
+
+.dr-h-plan-seats {
+  display: grid;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.dr-h-plan-seat {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  width: 100%;
+  min-height: 48px;
+  padding: var(--space-1) 0;
+  border: 0;
+  border-bottom: 1px solid var(--color-border);
+  background: none;
+  color: var(--color-text);
+  font: inherit;
+  text-align: left;
+}
+
+button.dr-h-plan-seat {
+  cursor: pointer;
+}
+
+button.dr-h-plan-seat:hover .dr-h-plan-seat__name {
+  color: var(--color-primary);
+}
+
+.dr-h-plan-seats > li:last-child > .dr-h-plan-seat {
+  border-bottom: 0;
+}
+
+.dr-h-plan-seat__n {
+  flex: none;
+  min-width: 1.5em;
+  color: var(--color-text-muted);
+  font-size: var(--text-sm);
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+
+.dr-h-plan-seat__name {
+  flex: 1;
+  min-width: 0;
+  font-weight: 650;
+  overflow-wrap: anywhere;
+}
+
+.dr-h-plan-rank {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: 0.3em;
+  padding: 0.15em 0.65em;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-pill);
+  background: var(--color-surface);
+  color: var(--color-text);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+
+.dr-h-plan-rank--first {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+
+.dr-h-plan-rank--none {
+  color: var(--color-text-muted);
+}
+
+.dr-h-plan-rank--avoid {
+  border-color: var(--color-accent);
+  background: var(--color-accent-soft);
+}
+
+.dr-h-plan-rank .dr-icon {
+  width: 1em;
+  height: 1em;
+  color: var(--color-accent);
+}
+
+/* ---------- sheets ---------- */
+
+.dr-h-plan-opt {
+  min-height: 56px;
+}
+
+.dr-h-plan-opt__text {
+  display: grid;
+  gap: 0.1em;
+  min-width: 0;
+}
+
+.dr-h-plan-opt__title {
+  overflow-wrap: anywhere;
+}
+
+.dr-h-plan-opt__detail {
+  font-size: var(--text-sm);
+  font-weight: 500;
+  color: var(--color-text-muted);
+}
+
+.dr-h-plan-pick,
+.dr-h-plan-place,
+.dr-h-plan-facts {
+  display: grid;
+  gap: var(--space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.dr-h-plan-pick__btn {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  width: 100%;
+  min-height: 52px;
+  padding: var(--space-2) var(--space-4);
+  border: 1px solid var(--color-stone);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  color: var(--color-text);
+  font: inherit;
+  font-weight: 650;
+  text-align: left;
+  cursor: pointer;
+}
+
+.dr-h-plan-pick__btn[aria-pressed='true'] {
+  border-color: var(--color-primary);
+  box-shadow: inset 0 0 0 1px var(--color-primary);
+}
+
+.dr-h-plan-pick__name {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.dr-h-plan-pick__state {
+  flex: none;
+  padding: 0.15em 0.75em;
+  border: 1px solid var(--color-stone);
+  border-radius: var(--radius-pill);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  color: var(--color-text-muted);
+}
+
+[aria-pressed='true'] > .dr-h-plan-pick__state {
+  border-color: var(--color-primary);
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+}
+
+.dr-h-plan-place__row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2) var(--space-3);
+  padding-bottom: var(--space-2);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.dr-h-plan-place__row:last-child {
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+
+.dr-h-plan-place__who {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-1) var(--space-2);
+  min-width: 0;
+}
+
+.dr-h-plan-place__name {
+  font-weight: 650;
+  overflow-wrap: anywhere;
+}
+
+.dr-h-plan-place__acts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.dr-h-plan-facts {
+  gap: var(--space-1);
+}
+
+.dr-h-plan-kept {
+  margin: 0;
+}

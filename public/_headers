@@ -20,3 +20,18 @@ https://:version.:project.pages.dev/*
 # out of search results so the landing page is what ranks.
 /downloads/*
   X-Robots-Tag: noindex
+
+# Cube Commonwealth drafts. Every page under this path gets the strict policy.
+/cube-commonwealth/drafts/*
+  Content-Security-Policy: default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' https://assets.cubecobra.com; font-src 'self'; connect-src 'self'; manifest-src 'self'; frame-src 'none'; frame-ancestors 'none'; object-src 'none'; base-uri 'none'; form-action 'none'
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()
+  X-Frame-Options: DENY
+
+# The create page alone may load Turnstile. The "!" line drops the policy above, so one policy is sent, not two.
+/cube-commonwealth/drafts/new/
+  ! Content-Security-Policy
+  Content-Security-Policy: default-src 'none'; script-src 'self' https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline'; img-src 'self' https://assets.cubecobra.com; font-src 'self'; connect-src 'self'; manifest-src 'self'; frame-src https://challenges.cloudflare.com; frame-ancestors 'none'; object-src 'none'; base-uri 'none'; form-action 'none'
+
+# The first-paint file has no hash in its name, so browsers recheck it on every visit.
+/cube-commonwealth/drafts/boot.js
+  Cache-Control: public, max-age=0, must-revalidate

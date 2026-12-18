@@ -1,7 +1,8 @@
 // Snapshots and polls for Cube drafts: the one read batch behind every snapshot, composed field by field into
 // the public part, `me` and `host`, with effective close and freeze and the poll floor; the version answer; and the draft
-// and error rows of the owner list. Standings and the host's staging input come from engine-io.ts.
-// Spec: docs/drafts/DATA-AND-API.md sections 2, 5 (Reads), 6, 7, 8 and 11.
+// and error rows of the owner list. Standings and the host's staging input come from engine-io.ts. A GET from a
+// stranger or a player may take the public part from the snapshot cache (cache.ts), which changes no answer.
+// Spec: docs/drafts/DATA-AND-API.md sections 2, 5 (Reads), 6, 7, 8 and 11; docs/drafts/PAGES.md section 13.1.
 import {
   DRAFT_LIMITS,
   POLL,
@@ -15,6 +16,7 @@ import {
   type MeView,
   type OwnerList,
   type PodStatus,
+  type PublicView,
   type Snapshot,
   type StagingSummary,
   type StoredProposal,
@@ -23,6 +25,7 @@ import {
 } from '../../lib/drafts/shared.ts';
 import type { Ballot, EventStandingsFn, LineupBy, Lock, PodStandingsFn, PodState, SeatReason, StageInput } from '../../lib/drafts/types.ts';
 import { sha256Hex } from '../where-we-play/http.ts';
+import { cacheKey, readPublic, storePublic, type SnapshotCache } from './cache.ts';
 import { eventStandings, podStandings, stageInput } from './engine-io.ts';
 import type { DraftsD1, DraftsEnv } from './env.ts';
 import { markerProblem, markerRefusal, type HostEnvironment } from './http.ts';
@@ -40,6 +43,12 @@ export type Viewer = {
    */
   hostToken: string | null;
 };
+
+/**
+ * The snapshot cache a GET may use (PAGES.md section 13.1): the cache, or undefined where the runtime has none, and
+ * the site's own origin for the keys. Writes pass none, so the answer to a write is always read whole.
+ */
+export type SnapshotCaching = { cache: SnapshotCache | undefined; origin: string };
 
 /** Why no snapshot: the marker (503), no such draft (404), or a host claim that is not a live link of this draft (401). */
 export type SnapshotRefusal = MarkerRefusal | { error: 'gone' | 'host' };
@@ -268,6 +277,12 @@ export async function versionAnswer(db: DraftsD1, env: DraftsEnv, slug: string, 
  * GET /api/drafts/:slug, and the answer to every write: one batch read at one version (section 5, Reads), then
  * composed. The marker is checked first, then the draft, then a host claim. `environment` is the host
  * environment. Standings are engine-io.ts's, from each pod's whole stored state.
+ *
+ * With `caching` and no host claim, a small head batch is read first: the draft row, the marker and the viewer's
+ * private rows, all at one version. The public part for that version and effective status is then looked up in the
+ * cache. A hit answers from the head batch and the stored public part, which is what the whole batch would have
+ * composed at that version. A miss runs the whole batch as before, answers from it alone, and stores its public part.
+ * Host requests never touch the cache, and private parts are never stored.
  */
 export async function readSnapshot(
   db: DraftsD1,
@@ -276,9 +291,37 @@ export async function readSnapshot(
   slug: string,
   viewer: Viewer,
   now: Date,
+  caching?: SnapshotCaching,
 ): Promise<Snapshot | SnapshotRefusal> {
   const device = isTokenText(viewer.deviceToken) ? await sha256Hex(`drafts-device:${slug}:${viewer.deviceToken}`) : null;
   const host = isTokenText(viewer.hostToken) ? await sha256Hex(`drafts-host:${viewer.hostToken}`) : null;
+  const cache = viewer.hostToken === null ? caching?.cache : undefined;
+  if (cache && caching) {
+    const head = await db.batch([
+      db.prepare(SQL.draft).bind(slug),
+      db.prepare(SQL.marker),
+      ...(device ? [SQL.myHold, SQL.myEntries, SQL.mySeats].map((sql) => db.prepare(sql).bind(slug, device)) : []),
+    ]);
+    // The same checks in the same order as below, so a refusal reads the same on either path.
+    const headProblem = markerRefusal(head[1]?.results[0]?.value, environment);
+    if (headProblem) return { error: headProblem };
+    const row = rowsOf<DraftRow>(head[0])[0];
+    if (!row) return { error: 'gone' };
+    const headStatus = effectiveStatus(row.status, row.closes_at, now, row.closed_at);
+    const stored = await readPublic(cache, cacheKey(caching.origin, row.slug, row.version, headStatus), { slug: row.slug, version: row.version });
+    if (stored && stored.draft.status === headStatus) {
+      // The flights the stored public part lists are the flights kept at this status.
+      const keptIds = new Set(stored.flights.map((flight) => Number(flight.id)));
+      return {
+        ...stored,
+        version: row.version,
+        now: now.toISOString(),
+        minPollMs: minPollMs(env, headStatus, row.player_count),
+        me: device && headStatus !== 'frozen' ? meView(head.slice(2, 5), headStatus !== 'live', keptIds) : null,
+        host: null,
+      };
+    }
+  }
   const paused = host ? await limitOf(env, 'door-fail-all', EVERYONE, now) : null;
   const answers = await db.batch([
     db.prepare(SQL.draft).bind(slug),
@@ -311,10 +354,11 @@ export async function readSnapshot(
   // fired go, with their entries, and a running timer stops. On rows the close already wrote, nothing changes.
   const flights = rowsOf<FlightRow>(answers[4]).filter((flight) => !closed || !neverFired(flight.status));
   const kept = new Set(flights.map((flight) => flight.id));
-  const pods = rowsOf<PodRow>(answers[5]).map((pod) => (closed ? stopped(pod, now) : pod));
+  const storedPods = rowsOf<PodRow>(answers[5]);
+  const pods = storedPods.map((pod) => (closed ? stopped(pod, now) : pod));
   const states = pods.map(podStateOf);
   const eventSeed = flights.find((flight) => flight.number === 1)?.seed;
-  return {
+  const view: PublicView = {
     draft: {
       slug: draft.slug,
       title: draft.title,
@@ -348,6 +392,14 @@ export async function readSnapshot(
     })),
     standings: states.length >= 2 && eventSeed !== undefined ? eventStandings(states, eventSeed) : null,
     standingsFinal: pods.every((pod) => pod.status === 'finished') && flights.every((flight) => flight.status === 'finished'),
+  };
+  // A timer that the effective close stops shows the time left at this very moment, so that public part is not the
+  // same a second later and is never stored. Every other public part depends only on the version and the status.
+  if (cache && caching && !(closed && storedPods.some((pod) => pod.timer_state === 'running'))) {
+    await storePublic(cache, cacheKey(caching.origin, draft.slug, draft.version, status), view, draft.version);
+  }
+  return {
+    ...view,
     version: draft.version,
     now: now.toISOString(),
     minPollMs: minPollMs(env, status, draft.player_count),
@@ -460,19 +512,22 @@ function hostView(
 }
 
 /**
- * One flight for hosts, overrides as stored. Once closed, as the close leaves it: the overrides, proposal and
- * lineupBy null (locks empty), summary notes empty (totals stay), and no entry with a ballot or enteredBy.
+ * One flight for hosts, overrides as stored, less a lock or featured seat of a player no longer entered (staging
+ * does not read those, and set-flight refuses a new one). Once closed, as the close leaves it: the overrides, proposal
+ * and lineupBy null (locks empty), summary notes empty (totals stay), and no entry with a ballot or enteredBy.
  */
 function hostFlight(row: HostFlightRow, entries: EntryRow[], input: StageInput | null, closed: boolean): HostFlightView {
   const summary = objectOf<StagingSummary>(row.summary);
+  const entered = new Set(entries.map((entry) => String(entry.player_id)));
+  const featured = closed ? null : lockOf(parsed(row.featured));
   return {
     id: String(row.id),
     status: row.status,
     seed: row.seed,
     podCount: closed ? null : row.pod_count,
     lineup: closed ? null : idListOrNull(row.lineup),
-    locks: closed ? [] : locksOf(row.locks),
-    featured: closed ? null : lockOf(parsed(row.featured)),
+    locks: closed ? [] : locksOf(row.locks).filter((lock) => entered.has(lock.playerId)),
+    featured: featured !== null && entered.has(featured.playerId) ? featured : null,
     input,
     proposal: closed ? null : objectOf<StoredProposal>(row.proposal),
     stale: row.proposal_stale === 1,

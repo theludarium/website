@@ -3,8 +3,11 @@
 // .ts and .sql files, each outside backticks, and every message string), where code names such as `cubeId` and codes
 // such as `cube-twice` are not prose; and every DRAFT_MESSAGES code used by some server file. It reads files and
 // message objects only, never a database, and checks its own scanners on known text first. A hit names its file and
-// line, so the file's owner can fix it.
-// Spec: docs/drafts/DATA-AND-API.md section 12; docs/drafts/SPEC.md section 6.
+// line, so the file's owner can fix it. Stage 2 adds the page folders (scripts, pages, styles, components, the public
+// folder), the layout and the two build scripts: the dash rule reads every file, and the prose rule also reads the
+// comments of .mjs, .js and .css files and the text of .astro files (comments, text between tags, quoted attribute
+// values and the strings of the code parts).
+// Spec: docs/drafts/DATA-AND-API.md section 12; docs/drafts/SPEC.md section 6; docs/drafts/PAGES.md sections 12.1 and 13.1.
 // Run: node --test tests/drafts/house-rules.test.ts
 import assert from 'node:assert/strict';
 import { readdirSync, readFileSync } from 'node:fs';
@@ -18,7 +21,24 @@ import { CLEANUP_NOTES, OWNER_ERRORS } from '../../src/server/drafts/admin.ts';
 const ROOT = new URL('../../', import.meta.url);
 
 /** Every folder the house rules cover. */
-const FOLDERS = ['src/lib/drafts/', 'src/server/drafts/', 'functions/api/drafts/', 'functions/api/where-we-play/admin/drafts/', 'tests/drafts/', 'migrations-drafts/', 'docs/drafts/'];
+const FOLDERS = [
+  'src/lib/drafts/',
+  'src/server/drafts/',
+  'functions/api/drafts/',
+  'functions/api/where-we-play/admin/drafts/',
+  'tests/drafts/',
+  'migrations-drafts/',
+  'docs/drafts/',
+  // The pages (PAGES.md section 12.1).
+  'src/scripts/drafts/',
+  'src/pages/cube-commonwealth/drafts/',
+  'src/styles/drafts/',
+  'src/components/drafts/',
+  'public/cube-commonwealth/drafts/',
+];
+
+/** Drafts files that live in folders shared with the rest of the site: the layout and the two build scripts. */
+const LONE_FILES = ['src/layouts/DraftsLayout.astro', 'scripts/drafts-pages-check.mjs', 'scripts/drafts-local-night.mjs'];
 
 /** The server files, one of which must use each DRAFT_MESSAGES code. */
 const SERVER_FOLDERS = ['src/server/drafts/', 'functions/api/drafts/', 'functions/api/where-we-play/admin/drafts/'];
@@ -55,7 +75,9 @@ function textOf(path: string): string {
   return text;
 }
 
-const ALL_FILES = FOLDERS.flatMap(filesUnder);
+const ALL_FILES = [...FOLDERS.flatMap(filesUnder), ...LONE_FILES];
+/** Script files, whose comments the prose rule reads. Recorded data (.json) is read by the dash rule only. */
+const SCRIPT_ENDINGS = ['.ts', '.mjs', '.js'];
 const withEnding = (ending: string) => ALL_FILES.filter((path) => path.endsWith(ending));
 
 // ---------- the scanners ----------
@@ -254,6 +276,176 @@ function markdownScan(src: string): { prose: Piece[]; unclosed: boolean } {
 
 const markdownProse = (src: string): Piece[] => markdownScan(src).prose;
 
+/** The comments of a style sheet: block comments only. */
+function cssComments(src: string): Piece[] {
+  return [...src.matchAll(/\/\*([\s\S]*?)\*\//g)].map((match) => ({ at: match.index + 2, text: match[1] }));
+}
+
+/** HTML elements that never take a closing tag, so their open tag holds no children. */
+const VOID_TAGS = new Set(['area', 'base', 'br', 'col', 'embed', 'hr', 'img', 'input', 'link', 'meta', 'source', 'track', 'wbr']);
+/** Characters after which a `<` inside an expression starts an element, not a comparison. */
+const ELEMENT_AFTER = new Set([...'(,=:[!&|?{};>']);
+
+/**
+ * The prose of an .astro file. `comments` are the comments of the code fence, of expressions and of scripts, HTML
+ * comments and style comments. `text` is what a visitor can read or hear: the text between tags, quoted attribute
+ * values, and the strings of the code fence and of expressions (each string with its quotes, as tsPieces gives them).
+ * `balanced` is false when the reader did not follow the file to its end with every tag and brace closed.
+ */
+function astroPieces(src: string): { comments: Piece[]; text: Piece[]; balanced: boolean } {
+  const comments: Piece[] = [];
+  const text: Piece[] = [];
+  let balanced = true;
+  /** Reads `code` (which starts at `at` in the file) as TypeScript. */
+  const code = (at: number, source: string) => {
+    const pieces = tsPieces(source);
+    for (const piece of pieces.comments) comments.push({ at: at + piece.at, text: piece.text });
+    for (const piece of pieces.strings) text.push({ at: at + piece.at, text: piece.text });
+    if (!pieces.balanced) balanced = false;
+  };
+  let start = 0;
+  const fence = /^---[ \t]*\r?\n([\s\S]*?)\r?\n---[ \t]*(?:\r?\n|$)/.exec(src);
+  if (fence) {
+    code(src.indexOf('\n') + 1, fence[1]);
+    start = fence[0].length;
+  }
+  /** A quoted run from the quote at `i`: where it ends (after the closing quote). */
+  const quoted = (i: number): number => {
+    const end = src.indexOf(src[i], i + 1);
+    if (end < 0) balanced = false;
+    return end < 0 ? src.length : end + 1;
+  };
+  /** An expression from just after its `{`: strings, comments, nested braces and elements. Answers where it ends, after the `}`. */
+  const expression = (from: number): number => {
+    let i = from;
+    let prev = '{';
+    while (i < src.length) {
+      const c = src[i];
+      if (c === '}') return i + 1;
+      if (c === '{') {
+        i = expression(i + 1);
+        prev = '}';
+      } else if (c === "'" || c === '"') {
+        let j = i + 1;
+        while (j < src.length && src[j] !== c && src[j] !== '\n') j += src[j] === '\\' ? 2 : 1;
+        text.push({ at: i, text: src.slice(i, j + 1) });
+        i = j + 1;
+        prev = c;
+      } else if (c === '`') {
+        // Template text is read as prose up to each substitution, which is read as an expression.
+        let j = i + 1;
+        let run = i;
+        while (j < src.length && src[j] !== '`') {
+          if (src[j] === '\\') j += 2;
+          else if (src[j] === '$' && src[j + 1] === '{') {
+            text.push({ at: run, text: src.slice(run, j + 1) });
+            j = expression(j + 2);
+            run = j - 1;
+          } else j += 1;
+        }
+        if (j >= src.length) balanced = false;
+        text.push({ at: run, text: src.slice(run, j + 1) });
+        i = j + 1;
+        prev = '`';
+      } else if (c === '/' && src[i + 1] === '/') {
+        const end = src.indexOf('\n', i);
+        const stop = end < 0 ? src.length : end;
+        comments.push({ at: i + 2, text: src.slice(i + 2, stop) });
+        i = stop;
+      } else if (c === '/' && src[i + 1] === '*') {
+        const end = src.indexOf('*/', i + 2);
+        comments.push({ at: i + 2, text: src.slice(i + 2, end < 0 ? src.length : end) });
+        i = end < 0 ? src.length : end + 2;
+      } else if (c === '<' && /[A-Za-z>]/.test(src[i + 1] ?? '') && ELEMENT_AFTER.has(prev)) {
+        i = element(i);
+        prev = '>';
+      } else {
+        if (!/\s/.test(c)) prev = NAME.test(c) ? 'a' : c;
+        i += 1;
+      }
+    }
+    balanced = false;
+    return i;
+  };
+  /** A tag from its `<`: quoted attribute values are text, `{}` values are expressions. Answers its name, its end and whether it closed itself. */
+  const tag = (from: number): { name: string; end: number; closed: boolean } => {
+    let i = from + 1;
+    while (i < src.length && /[A-Za-z0-9:._-]/.test(src[i])) i += 1;
+    const name = src.slice(from + 1, i);
+    while (i < src.length) {
+      const c = src[i];
+      if (c === '>') return { name, end: i + 1, closed: false };
+      if (c === '/' && src[i + 1] === '>') return { name, end: i + 2, closed: true };
+      if (c === '"' || c === "'") {
+        const end = quoted(i);
+        text.push({ at: i, text: src.slice(i, end) });
+        i = end;
+      } else if (c === '{') i = expression(i + 1);
+      else i += 1;
+    }
+    balanced = false;
+    return { name, end: i, closed: true };
+  };
+  /** An element from its `<`, children included. Answers where it ends. */
+  const element = (from: number): number => {
+    const open = tag(from);
+    const name = open.name.toLowerCase();
+    if (open.closed || VOID_TAGS.has(name)) return open.end;
+    if (name === 'script' || name === 'style') {
+      const close = src.toLowerCase().indexOf(`</${name}`, open.end);
+      const stop = close < 0 ? src.length : close;
+      if (close < 0) balanced = false;
+      if (name === 'script') code(open.end, src.slice(open.end, stop));
+      else for (const piece of cssComments(src.slice(open.end, stop))) comments.push({ at: open.end + piece.at, text: piece.text });
+      const end = src.indexOf('>', stop);
+      return end < 0 ? src.length : end + 1;
+    }
+    return children(open.end, true);
+  };
+  /** Markup from `from`: text, comments, elements and expressions, up to the closing tag of the element it is inside. */
+  const children = (from: number, inside: boolean): number => {
+    let i = from;
+    let run = from;
+    const flush = (to: number) => {
+      if (src.slice(run, to).trim() !== '') text.push({ at: run, text: src.slice(run, to) });
+    };
+    while (i < src.length) {
+      if (src.startsWith('<!--', i)) {
+        flush(i);
+        const end = src.indexOf('-->', i + 4);
+        comments.push({ at: i + 4, text: src.slice(i + 4, end < 0 ? src.length : end) });
+        if (end < 0) balanced = false;
+        i = end < 0 ? src.length : end + 3;
+        run = i;
+      } else if (src[i] === '<' && src[i + 1] === '/') {
+        flush(i);
+        const end = src.indexOf('>', i);
+        if (end < 0 || !inside) balanced = false;
+        i = end < 0 ? src.length : end + 1;
+        if (inside) return i;
+        run = i;
+      } else if (src[i] === '<' && /[A-Za-z>!]/.test(src[i + 1] ?? '')) {
+        flush(i);
+        // A doctype is a tag with no children.
+        i = src[i + 1] === '!' ? tag(i).end : element(i);
+        run = i;
+      } else if (src[i] === '{') {
+        flush(i);
+        i = expression(i + 1);
+        run = i;
+      } else i += 1;
+    }
+    flush(i);
+    if (inside) balanced = false;
+    return i;
+  };
+  children(start, false);
+  return { comments, text, balanced };
+}
+
+const astroComments = (src: string): Piece[] => astroPieces(src).comments;
+const astroText = (src: string): Piece[] => astroPieces(src).text;
+
 /** The line number of each index of `src`. */
 function lineFinder(src: string): (at: number) => number {
   const starts = [0];
@@ -333,6 +525,67 @@ test('the scanners: comments are read outside strings, template literals and reg
   );
   assert.equal(markdownScan(md).unclosed, false);
   assert.equal(markdownScan('Text.\n\n```ts\nconst a = 1;\n').unclosed, true);
+  assert.deepEqual(
+    cssComments('.dr-cube { color: red; } /* first */ a::before { content: "/* not one */"; }\n/* second\n   line */').map((piece) => piece.text.trim().split('\n')[0]),
+    ['first', 'not one', 'second'],
+    'a marker inside a string is read too, which can only make the rule stricter',
+  );
+});
+
+test('the .astro reader: the code fence, text between tags, quoted attributes, expressions with elements inside, scripts, styles and comments', () => {
+  const astro = [
+    '---',
+    "import Layout from '@/layouts/DraftsLayout.astro';",
+    '// fence comment',
+    "const title = 'Fence string';",
+    'const cubes = [{ name: `Lantern ${1 + 1} template` }];',
+    '---',
+    '<!doctype html>',
+    '<Layout title={title} description="Attribute text" page="player">',
+    '  <!-- markup comment -->',
+    '  <h1 class="dr-title">Heading text</h1>',
+    "  <p>It's a line with an apostrophe, a brace pair {/* expression comment */} and <b>bold text</b>.</p>",
+    '  <img src="/a.png" alt="Alt text">',
+    '  <ul>{cubes.map((cube, i) => i < 2 && <li data-cube={cube.name}>Item text {cube.name}{" joined "}</li>)}</ul>',
+    '  {cubes.length > 0 ? <p>Yes text</p> : <p>No text</p>}',
+    '  <style>.dr-a { color: red; } /* style comment */</style>',
+    '  <script>',
+    "    import '@/scripts/drafts/player.ts'; // script comment",
+    '  </script>',
+    '</Layout>',
+    '',
+  ].join('\n');
+  const read = astroPieces(astro);
+  assert.equal(read.balanced, true);
+  assert.deepEqual(
+    read.comments.map((piece) => piece.text.trim()),
+    ['fence comment', 'markup comment', 'expression comment', 'style comment', 'script comment'],
+  );
+  const texts = read.text.map((piece) => piece.text.trim());
+  for (const want of ["'Fence string'", '`Lantern $', '} template`', '"Attribute text"', 'Heading text', "It's a line with an apostrophe, a brace pair", 'bold text', '"Alt text"', 'Item text', '" joined "', 'Yes text', 'No text']) {
+    assert.ok(texts.includes(want), `${want} is read as text; got ${JSON.stringify(texts)}`);
+  }
+  // Names in code are never text: the expression's own `cube` and `cubes` are not read.
+  assert.deepEqual(
+    read.text.flatMap((piece) => proseCubes(piece.text)),
+    [],
+  );
+  // Every piece sits where it says it does.
+  for (const piece of [...read.comments, ...read.text]) assert.equal(astro.slice(piece.at, piece.at + piece.text.length), piece.text);
+  // A lowercase word is found in each kind of place, with its line.
+  const bad = [
+    '---',
+    "const title = 'one cube';",
+    '// two cubes',
+    '---',
+    '<p title="three cubes">Four cubes {list.map((cube) => <b>five cubes</b>)}</p>',
+    '<!-- six cubes -->',
+    '',
+  ].join('\n');
+  const hits = [...astroPieces(bad).text, ...astroPieces(bad).comments].flatMap((piece) => proseCubes(piece.text).map((at) => lineFinder(bad)(piece.at + at)));
+  assert.deepEqual(hits.sort(), [2, 3, 5, 5, 5, 6]);
+  assert.equal(astroPieces('<p>open').balanced, false, 'a tag left open is caught');
+  assert.equal(astroPieces('<p>{open</p>').balanced, false, 'a brace left open is caught');
 });
 
 // ---------- the rules ----------
@@ -340,6 +593,9 @@ test('the scanners: comments are read outside strings, template literals and reg
 test('the house rules reach every drafts folder', () => {
   for (const folder of FOLDERS) assert.ok(ALL_FILES.some((path) => path.startsWith(folder)), folder);
   assert.ok(withEnding('.md').length >= 3 && withEnding('.sql').length >= 1 && withEnding('.ts').length >= 40, 'Markdown, SQL and TypeScript are all read');
+  assert.ok(withEnding('.astro').length >= 5 && withEnding('.css').length >= 1 && withEnding('.mjs').length >= 2 && withEnding('.js').length >= 1, 'pages, styles and scripts are all read');
+  // A lone file that is missing fails here by name, when its text is read.
+  for (const path of LONE_FILES) assert.ok(textOf(path).length > 0, path);
 });
 
 test('no em or en dash in any file under the drafts folders', () => {
@@ -366,14 +622,34 @@ test('no lowercase Cube as a word in Markdown prose (outside code blocks and bac
   );
 });
 
-test('no lowercase Cube as a word in the comments of .ts files (outside backticks)', () => {
+test('no lowercase Cube as a word in the comments of .ts, .mjs and .js files (outside backticks)', () => {
+  const scripts = SCRIPT_ENDINGS.flatMap(withEnding);
   assert.deepEqual(
-    withEnding('.ts').filter((path) => !tsPieces(textOf(path)).balanced),
+    scripts.filter((path) => !tsPieces(textOf(path)).balanced),
     [],
     'the comment reader follows every file to its end, its braces level',
   );
   assert.deepEqual(
-    withEnding('.ts').flatMap((path) => cubeHits(path, tsComments)),
+    scripts.flatMap((path) => cubeHits(path, tsComments)),
+    [],
+  );
+});
+
+test('no lowercase Cube as a word in the comments of .css files (outside backticks)', () => {
+  assert.deepEqual(
+    withEnding('.css').flatMap((path) => cubeHits(path, cssComments)),
+    [],
+  );
+});
+
+test('no lowercase Cube as a word in the text of .astro files: comments, text between tags, quoted attributes and strings', () => {
+  assert.deepEqual(
+    withEnding('.astro').filter((path) => !astroPieces(textOf(path)).balanced),
+    [],
+    'the reader follows every page to its end, every tag and brace closed',
+  );
+  assert.deepEqual(
+    withEnding('.astro').flatMap((path) => [...cubeHits(path, astroComments), ...cubeHits(path, astroText, false)]),
     [],
   );
 });

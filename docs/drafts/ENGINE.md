@@ -181,57 +181,57 @@ Messages. Each is short and plain. Each module's test scans its own message obje
 
 | Code | Message |
 | --- | --- |
-| `bad-seed` | The flight seed must be a whole number from 0 to 4294967295. |
+| `bad-seed` | The seed must be a whole number from 0 to 4294967295. |
 | `no-cubes` | Offer at least one Cube. |
 | `too-many-cubes` | Offer at most 12 Cubes. |
 | `duplicate-cube` | A Cube is listed twice. |
-| `too-few-players` | A flight needs at least 2 players. |
-| `too-many-players` | A flight holds at most 120 players. |
+| `too-few-players` | A seat plan needs at least 2 players. |
+| `too-many-players` | A seat plan holds at most 120 players. |
 | `duplicate-player` | A player is listed twice. |
-| `unknown-player` | A lock or the featured seat names a player who is not in this flight. |
-| `unknown-cube` | A lock, the featured seat, or the lineup names a Cube that is not on offer. |
-| `lock-conflict` | A player is locked to two different Cubes. |
+| `unknown-player` | A placed or featured player is not in this draft. |
+| `unknown-cube` | A placed player, the featured seat, or the lineup names a Cube that is not on offer. |
+| `lock-conflict` | A player is placed at two different Cubes. |
 | `empty-lineup` | A lineup needs at least one Cube. |
-| `bad-pod-count` | The number of tables must be a whole number of at least 1. |
-| `too-few-cubes` | Each table needs its own Cube. Offer more Cubes or choose fewer tables. |
-| `pods-lineup-mismatch` | The number of tables and the lineup do not match. |
-| `lock-outside-lineup` | A locked player's Cube is not in the lineup. |
-| `locks-need-pods` | The locks name more Cubes than there are tables. |
-| `pods-too-small` | Each table needs at least 2 players. Choose fewer tables. |
-| `locks-overfill` | Too many players are locked to one Cube for these table sizes. |
+| `bad-pod-count` | The number of pods must be a whole number of at least 1. |
+| `too-few-cubes` | Each pod needs its own Cube. Offer more Cubes or choose fewer pods. |
+| `pods-lineup-mismatch` | The number of pods and the lineup do not match. |
+| `lock-outside-lineup` | A placed player's Cube is not in the lineup. |
+| `locks-need-pods` | Placed players name more Cubes than there are pods. |
+| `pods-too-small` | Each pod needs at least 2 players. Choose fewer pods. |
+| `locks-overfill` | Too many players are placed at one Cube for these pod sizes. |
 
 `EDIT_MESSAGES` (fix.ts):
 
 | Code | Message |
 | --- | --- |
-| `unknown-player` | That player is not in this seating. |
-| `already-in` | That player is already in this seating. |
-| `unknown-table` | There is no table with that number. |
-| `same-table` | Pick a different table. |
+| `unknown-player` | That player is not in this seat plan. |
+| `already-in` | That player is already in this seat plan. |
+| `unknown-table` | There is no pod with that number. |
+| `same-table` | Pick a different pod. |
 | `same-player` | Pick two different players. |
 | `unknown-cube` | That Cube is not on offer. |
-| `cube-in-use` | Another table already has that Cube. |
+| `cube-in-use` | Another pod already has that Cube. |
 
 `CHECK_MESSAGES` (fix.ts):
 
 | Code | Message |
 | --- | --- |
-| `bad-table` | Tables must be numbered 1, 2, 3 and on, in order. |
-| `unknown-cube` | A table has a Cube that is not on offer. |
-| `cube-twice` | Two tables have the same Cube. |
-| `table-too-small` | A table has fewer than 2 players. |
-| `unknown-player` | A player named here is not in this flight. |
+| `bad-table` | Pods must be numbered 1, 2, 3 and on, in order. |
+| `unknown-cube` | A pod has a Cube that is not on offer. |
+| `cube-twice` | Two pods have the same Cube. |
+| `table-too-small` | A pod has fewer than 2 players. |
+| `unknown-player` | A player named here is not in this draft. |
 | `seated-twice` | A player appears more than once. |
 | `unseated` | Some players have no seat. |
-| `table-small` | A table has fewer than 6 players. |
-| `table-large` | A table has more than 10 players. |
-| `lock-broken` | A locked player is not at their Cube. |
-| `featured-moved` | The featured player is not at table 1, seat 1. |
-| `more-avoided` | More players sit at Cubes they avoid than these tables need. |
-| `unknown-table` | There is no table with that number. |
-| `same-table` | The player is already at that table. |
+| `table-small` | A pod has fewer than 6 players. |
+| `table-large` | A pod has more than 10 players. |
+| `lock-broken` | A placed player is not at their Cube. |
+| `featured-moved` | The featured player is not at pod 1, seat 1. |
+| `more-avoided` | More players sit at Cubes they avoid than these pods need. |
+| `unknown-table` | There is no pod with that number. |
+| `same-table` | The player is already at that pod. |
 | `avoided` | The player marked that Cube to avoid. |
-| `locked` | The player is locked to another Cube. |
+| `locked` | The player is placed at another Cube. |
 | `featured` | The player has the featured seat. |
 
 ## 4. Pod count and size
@@ -487,33 +487,33 @@ Each has `out`, `in`, and a `price` (first choices, avoided seats, unranked seat
 
 Names and draws are left out: names never decide anything, and draws follow from the seed and the ids. The rest of the `Night` (`n`, `presets`, `lo`, `hi`, `planned`, the reading notes) follows from the parts listed. `JSON.stringify` quotes every id, so two nights that differ in a listed part never share a text (two texts share a 32-bit key about once in 4.3 billion). Inputs that clean to the same night share a key: players in another order, other names, ballot noise (property 5), a lock listed twice. Alternatives on or off give the same key. `inputKey(night)` in `night.ts` is the one place that builds the text and hashes it: `stageFlight` stores the key of the night it read, and `checkStaging` computes the key of the input it is given and compares (section 11); the server stores the key with the staging (DATA-AND-API.md section 6). S8 gives the text `[["A","B"],[["Ada",true,["B","A"],[],false,0],["Bo",true,["A"],[],false,0],["Cy",true,["B"],[],false,0]],[],null,null,1,"one-table",9]` and the key 1837561672. S7 gives `[["A","B","C"],[["Fay",true,["A","B"],[],false,0],["Gus",true,["A"],["B"],false,0],["p1",true,["A","B","C"],[],false,0],["p2",true,["A","B","C"],[],false,0],["p3",true,["A","B","C"],[],false,0],["p4",true,["A","B","C"],[],false,0],["p5",true,["A","B","C"],[],false,0],["p6",true,["A","B","C"],[],false,0],["q1",true,["B","A"],[],false,0],["q2",true,["B","A"],[],false,0],["q3",true,["B","A"],[],false,0],["q4",true,["B","A"],[],false,0],["q5",true,["B","A"],[],false,0],["q6",true,["B","A"],[],false,0]],[["Fay","C"],["Gus","B"]],["Fay","C"],null,2,"aim-eight",8]` and the key 2751887689. Other keys: S2 557112575, S2b 409120872, S3 2245465395, S12b 4119215277; S6 and E2 in section 22.4.
 
-**Words.** `words.ts` turns codes into sentences. Names come from `Names` maps and fall back to the id (an empty name too). A value another engine version stored never throws: an unknown reason code reads "You are at {Cube}." ("{name} is at {Cube}." for the host), a miss of an unknown kind is left out, an unknown `lineupBy` gives no {why}, an unknown bye `why` reads "{player} has the bye.", and `noteText` and `pairingNoteText` give an empty text for a code they do not know. `ordinal(n)`: first, second, third, then `${n}th`. Lists read "A", "A and B", "A, B and C". Player text speaks to the player; host text names the player in the third person.
+**Words.** `words.ts` turns codes into sentences. Names come from `Names` maps and fall back to the id (an empty name too). A value another engine version stored never throws: an unknown reason code reads "You are at {Cube}." ("{name} is at {Cube}." for the host), a miss of an unknown kind is left out, an unknown `lineupBy` gives no {why}, an unknown bye `why` reads "{player} has the bye.", and `noteText` and `pairingNoteText` give an empty text for a code they do not know. `ordinal(n)`: first, second, third, then the number with its ending (4th, 21st, 22nd, 23rd, 111th). The sentences say pod, ranking, placed and seat plan, the words the pages use; codes and field names keep the engine's words (table, ballot, lock, staging). The host's `forced-avoid` sentence gives the place in line alone, as an ordinal, with no count beside it, since a count goes out of date after a removal, a late seat or an edit; `facts.players` is no longer read. Lists read "A", "A and B", "A, B and C". Player text speaks to the player; host text names the player in the third person.
 
 `reasonText(row, names, facts)` takes `facts = { tables, players, lineupBy }`: the tables running, the players seated, and how the Cubes that run were chosen. `StageResult.lineupBy` is `host` when the host set the lineup or the presets filled every table (`count` is null, or its only stage is `preset`), else `no-ballots` when no ballot ranked a Cube on offer (`count.valid` is 0), else `tie` when one table runs and the count's last exclusion has a tie note that holds the running Cube with `by` `draw` or `avoids` (the Cube won an exact tie; an `earlier-count` tie was settled by votes; with one table that tie holds only the last two hopeful Cubes, so its `by` is exactly what set them apart, as for a miss), else `vote`. `checkStaging` passes the staging's value on while the tables hold the staging's Cubes, else `host` (section 11), and the server stores the value of the seating that fired (DATA-AND-API.md section 6). Only the one-table `avoids-all-running` sentence reads it.
 
 | Code | Player text | Host text |
 | --- | --- | --- |
-| `featured` | The host featured you at table 1 with {Cube}. | {name} is featured at table 1 with {Cube}. |
-| `locked` | The host placed you at {Cube}. | {name} is locked to {Cube}. |
+| `featured` | The host featured you at pod 1 with {Cube}. | {name} is featured at pod 1 with {Cube}. |
+| `locked` | The host placed you at {Cube}. | {name} is placed at {Cube}. |
 | `first-choice` | You got your first choice, {Cube}. | {name} got a first choice, {Cube}. |
 | `later-choice` | You got your {ordinal} choice, {Cube}. {misses} | {name} got a {ordinal} choice, {Cube}. {misses} |
 | `unranked` | You are at {Cube}, a Cube you did not rank. [You ranked only {N Cubes}.] {misses} | {name} is at {Cube}, a Cube {name} did not rank. [{name} ranked only {N Cubes}.] {misses} |
 | `no-ranking` | You ranked no Cubes, so you took an open seat at {Cube}. | {name} ranked no Cubes and took an open seat at {Cube}. |
-| `no-ballot` | You sent no ballot, so you took an open seat at {Cube}. | {name} sent no ballot and took an open seat at {Cube}. |
-| `forced-avoid` | You are at {Cube}, a Cube you marked to avoid. No seating of the Cubes that run could keep everyone off Cubes they marked, and other players were ahead of you in line. | {name} is at {Cube}, a Cube {name} marked to avoid. No seating of the Cubes that run could keep everyone off Cubes they marked; {name} was {line} of {players} in line. |
+| `no-ballot` | You sent no ranking, so you took an open seat at {Cube}. | {name} sent no ranking and took an open seat at {Cube}. |
+| `forced-avoid` | You are at {Cube}, a Cube you marked to avoid. No seat plan for the Cubes that run could keep everyone off Cubes they marked, and other players were ahead of you in line. | {name} is at {Cube}, a Cube {name} marked to avoid. No seat plan for the Cubes that run could keep everyone off Cubes they marked; {name} was {ordinal(line)} in line. |
 | `avoids-all-running`, 2 or more tables | You are at {Cube}. You marked every Cube that runs to avoid. | {name} is at {Cube}. {name} marked every Cube that runs to avoid. |
 | `avoids-all-running`, one table | You are at {Cube}, a Cube you marked to avoid. {why} | {name} is at {Cube}, a Cube {name} marked to avoid. {why} |
 | `host-moved` | The host moved you to {Cube}. | {name} was moved to {Cube} by hand. |
 | `host-seated` | The host seated you at {Cube}. | {name} was seated at {Cube} by hand. |
-| `avoided-after-change` | You are at {Cube}, a Cube you marked to avoid. The seating was made before the latest changes. | {name} is at {Cube}, a Cube {name} marked to avoid. The seating was made before the latest changes. |
+| `avoided-after-change` | You are at {Cube}, a Cube you marked to avoid. The seat plan was made before the latest changes. | {name} is at {Cube}, a Cube {name} marked to avoid. The seat plan was made before the latest changes. |
 
-The bracketed sentence appears when `0 < ranked < tables` ("1 Cube", "2 Cubes"). In the host `later-choice` sentence the article is "an" before 8th and 11th ("{name} got an 8th choice, {Cube}."), otherwise "a". With one table, {why} is "{Cube} won the vote for the only table." when `lineupBy` is `vote`, "{Cube} tied for the only table and won the tiebreak." when it is `tie`, "The host chose {Cube} for the only table." when it is `host`, and "Nobody ranked a Cube, so the lineup came from avoid marks and the draw." when it is `no-ballots`. Misses follow in order, one sentence each. A player reads the same sentence for a tie settled by the draw and one settled by avoid marks, so it never tells them that marks settled it; the host reads which. The `avoided-after-change` sentence names no cause, since any change to the input (a ballot, a player joining or leaving, a priority, a Cube on offer, an override) or a table's Cube changed by hand leads to it (section 11).
+The bracketed sentence appears when `0 < ranked < tables` ("1 Cube", "2 Cubes"). In the host `later-choice` sentence the article is "an" before 8th and 11th ("{name} got an 8th choice, {Cube}."), otherwise "a". With one table, {why} is "{Cube} won the vote for the only pod." when `lineupBy` is `vote`, "{Cube} tied for the only pod and won the tiebreak." when it is `tie`, "The host chose {Cube} for the only pod." when it is `host`, and "Nobody ranked a Cube, so the lineup came from avoid marks and the draw." when it is `no-ballots`. Misses follow in order, one sentence each. A player reads the same sentence for a tie settled by the draw and one settled by avoid marks, so it never tells them that marks settled it; the host reads which. The `avoided-after-change` sentence names no cause, since any change to the input (a ballot, a player joining or leaving, a priority, a Cube on offer, an override) or a table's Cube changed by hand leads to it (section 11).
 
 | Miss | Sentence |
 | --- | --- |
 | not running, `votes` | {Cube} did not get enough votes to run. |
-| not running, `draw` | Player: {Cube} tied for a table and lost the tiebreak. Host: {Cube} tied for a table and lost the draw. |
-| not running, `avoids` | Player: {Cube} tied for a table and lost the tiebreak. Host: {Cube} tied for a table and lost the tie on avoid marks. |
+| not running, `draw` | Player: {Cube} tied for a pod and lost the tiebreak. Host: {Cube} tied for a pod and lost the draw. |
+| not running, `avoids` | Player: {Cube} tied for a pod and lost the tiebreak. Host: {Cube} tied for a pod and lost the tie on avoid marks. |
 | not running, `host` | The host chose the Cubes, and {Cube} is not one of them. |
 | `full`, `locks` | {Cube} filled with players the host placed there. |
 | `full`, `earlier-pass` | {Cube} filled with players who ranked it higher. |
@@ -521,25 +521,25 @@ The bracketed sentence appears when `0 < ranked < tables` ("1 Cube", "2 Cubes").
 | `full`, `draw` | {Cube} had {open} open seat(s) for {wanted} players, and the draw went to others. |
 | `held` | The last seats at {Cube} were held for players who could not sit anywhere else. |
 
-`summaryText(totals)`: "{first} of {players} players got their first choice", then as present "{second} their second", "{third} a later choice", "{unranked} a Cube they did not rank", "{noRanking + noBallot} ranked nothing", joined as a list, then a period. If `avoided > 0`: " {avoided} sits (or sit) at a Cube they marked to avoid", plus ", the fewest these tables allow" when `avoided === fewestAvoided`, then a period. (`fewestAvoided` is the fewest for the Cubes at these tables, not over every lineup, so the sentence never claims more. Another lineup may do better; the `fewer-avoids` alternative tells the host when one does.)
+`summaryText(totals)`: "{first} of {players} players got their first choice", then as present "{second} their second", "{third} a later choice", "{unranked} a Cube they did not rank", "{noRanking + noBallot} ranked nothing", joined as a list, then a period. If `avoided > 0`: " {avoided} sits (or sit) at a Cube they marked to avoid", plus ", the fewest these pods allow" when `avoided === fewestAvoided`, then a period. (`fewestAvoided` is the fewest for the Cubes at these tables, not over every lineup, so the sentence never claims more. Another lineup may do better; the `fewer-avoids` alternative tells the host when one does.)
 
 `noteText`:
 
 | Code | Sentence |
 | --- | --- |
-| `small-pod` | Only {n} players, so one small table. |
-| `pod-large` | A table has {size} players, more than the usual 10. |
-| `too-few-cubes` | The room wants {wanted} tables, but each table needs its own Cube, so the tables are larger. |
-| `count-edge` | One player fewer would make {N tables}. One more player would make {N tables}. (Each sentence only when that count differs.) |
+| `small-pod` | Only {n} players, so one small pod. |
+| `pod-large` | A pod has {size} players, more than the usual 10. |
+| `too-few-cubes` | The room wants {wanted} pods, but each pod needs its own Cube, so the pods are larger. |
+| `count-edge` | One player fewer would make {N pods}. One more player would make {N pods}. (Each sentence only when that count differs.) |
 | `avoids-everything` | {players} marked every Cube to avoid. Those marks are set aside. |
 | `avoids-all-but-one` | {players} marked every Cube but one to avoid. |
 | `no-ballots` | Nobody ranked a Cube, so the lineup came from avoid marks and the draw. |
 | `lineup-by-draw` | A draw settled a tie between {Cubes}. You can pick the lineup by hand. |
-| `presets-took-lineup` | Featured and locked players fix the Cube at every table ({Cubes}), so the vote did not pick any Cube. |
-| `sizes-moved-for-avoids` | Table sizes moved from the plan so fewer players sit at Cubes they avoid ({Cubes}). |
-| `sizes-moved-for-locks` | Table sizes moved from the plan to fit locked players ({Cubes}). |
-| `forced-avoid` | {players} sits (or sit) at a Cube they marked to avoid. No seating with these Cubes does better. |
-| `lock-on-avoided` | {players} is (or are) locked to a Cube they marked to avoid. |
+| `presets-took-lineup` | Featured and placed players fix the Cube at every pod ({Cubes}), so the vote did not pick any Cube. |
+| `sizes-moved-for-avoids` | Pod sizes moved from the plan so fewer players sit at Cubes they avoid ({Cubes}). |
+| `sizes-moved-for-locks` | Pod sizes moved from the plan to fit placed players ({Cubes}). |
+| `forced-avoid` | {players} sits (or sit) at a Cube they marked to avoid. No seat plan with these Cubes does better. |
+| `lock-on-avoided` | {players} is (or are) placed at a Cube they marked to avoid. |
 | `fewer-avoids-lineup` | With {added} in place of {dropped}, {avoided with it} player (or players) would sit at a Cube they marked to avoid ({avoided now} now) and {first choices with it} would get their first choice ({first choices now} now). You can switch to that lineup. |
 
 `pairingNoteText`:
@@ -568,7 +568,7 @@ All in `fix.ts`. Each takes the same `StageInput` the staging used (it reads it 
   3. At the same Cube, the reason is worked out again from the input as it is now, by the reason code rules of section 10 (`avoids-all-running` uses the Cubes at the tables). The staged reason is kept, `misses` and `line` included, when that code, the rank, and the Cubes of the misses it would have (every ranked Cube above the seat, best first) all match it, and it still fits the Cubes at the tables: every Cube it misses as `not-running` is at no table, every other Cube it misses is at one, and a `forced-avoid` is kept only while the tables hold the staging's Cubes and the input key of the input as it is now (section 10) equals `staged.inputKey` (its claim was made for those Cubes and that input; another player's ballot, a player joining or leaving, a priority, a Cube on offer or an override can make it false while the player's own reason stays the same). Otherwise the row gets the new code with no misses and `line: null`, and a new `forced-avoid` is written `avoided-after-change`: only a staging can claim that no seating does better.
   4. `rank` and `ranked` are always recomputed.
   So neither a ballot sent after the staging, nor any other change to the input, nor a Cube changed by hand leaves a stale sentence on a seat (S6b and E2 in section 22.4).
-- `fewestAvoided`: with no block and nobody unseated, `fewestAvoided` for these Cubes at the sizes as they stand, keeping only the locks the seating keeps: a locked player who sits at another Cube than their lock (the host moved them, or their lock Cube no longer runs) counts as unlocked in section 7's sum, so their usable set is every Cube on offer but their marks, and a lock Cube they marked no longer puts them in `dirtyLocks`. The seating as it stands is then one of the seatings counted, so `avoided` is never below `fewestAvoided`, and `more-avoided` and the summary's "the fewest these tables allow" compare it with seatings that keep the same locks. Otherwise `null`.
+- `fewestAvoided`: with no block and nobody unseated, `fewestAvoided` for these Cubes at the sizes as they stand, keeping only the locks the seating keeps: a locked player who sits at another Cube than their lock (the host moved them, or their lock Cube no longer runs) counts as unlocked in section 7's sum, so their usable set is every Cube on offer but their marks, and a lock Cube they marked no longer puts them in `dirtyLocks`. The seating as it stands is then one of the seatings counted, so `avoided` is never below `fewestAvoided`, and `more-avoided` and the summary's "the fewest these pods allow" compare it with seatings that keep the same locks. Otherwise `null`.
 - On a staged result, `checkStaging(input, r.seating, r)` has no blocks, returns the same rows and totals, and can warn only `table-large` (a table over 10, which staging notes as `pod-large`) and `table-small` (exactly when more than one table runs and `plan.lo` is under 6, which only a host table count or lineup can cause: section 4, Bounds).
 
 **`checkMove(input, seating, playerId, toTable)`**: blocks `unknown-player` (a player not in the input), `unknown-table`, `same-table` (then `ok` is false, `rankNow`, `rankAfter` and `carryAfter` are 0, `avoidedAfter` is false, `sizesAfter` is the sizes as they stand, and `totalsAfter` is null). Otherwise `ok` is true with warnings in this order: `avoided`, `locked` (locked to another Cube), `featured`, `table-large` (the new table goes over 10), `table-small` (more than one table and the old table drops under 6), `more-avoided` (after the move). The player moves to the end of the new table. `sizesAfter`, `rankAfter`, `avoidedAfter`, `carryAfter`, and `totalsAfter` from `checkStaging` on the moved seating with no staging. An unseated input player (a walk-up) may move to any table: `rankNow` is 0, there is no old table, and `same-table` and `table-small` never apply.
@@ -1070,64 +1070,64 @@ From the fixtures above, with Cube names from the notation, player names equal t
 | Fixture | Output | Text |
 | --- | --- | --- |
 | S1 | summary | 16 of 16 players got their first choice. |
-| S1 | note | Table sizes moved from the plan so fewer players sit at Cubes they avoid (Arcana and Bramble). |
-| S2 | summary | 15 of 16 players got their first choice and 1 a Cube they did not rank. 1 sits at a Cube they marked to avoid, the fewest these tables allow. |
-| S2 | notes | Table sizes moved from the plan so fewer players sit at Cubes they avoid (Arcana and Bramble). / a2 sits at a Cube they marked to avoid. No seating with these Cubes does better. / With Cinder in place of Bramble, 0 players would sit at a Cube they marked to avoid (1 now) and 8 would get their first choice (15 now). You can switch to that lineup. |
-| S2 | a2 player | You are at Bramble, a Cube you marked to avoid. No seating of the Cubes that run could keep everyone off Cubes they marked, and other players were ahead of you in line. |
-| S2 | a2 host | a2 is at Bramble, a Cube a2 marked to avoid. No seating of the Cubes that run could keep everyone off Cubes they marked; a2 was 16 of 16 in line. |
+| S1 | note | Pod sizes moved from the plan so fewer players sit at Cubes they avoid (Arcana and Bramble). |
+| S2 | summary | 15 of 16 players got their first choice and 1 a Cube they did not rank. 1 sits at a Cube they marked to avoid, the fewest these pods allow. |
+| S2 | notes | Pod sizes moved from the plan so fewer players sit at Cubes they avoid (Arcana and Bramble). / a2 sits at a Cube they marked to avoid. No seat plan with these Cubes does better. / With Cinder in place of Bramble, 0 players would sit at a Cube they marked to avoid (1 now) and 8 would get their first choice (15 now). You can switch to that lineup. |
+| S2 | a2 player | You are at Bramble, a Cube you marked to avoid. No seat plan for the Cubes that run could keep everyone off Cubes they marked, and other players were ahead of you in line. |
+| S2 | a2 host | a2 is at Bramble, a Cube a2 marked to avoid. No seat plan for the Cubes that run could keep everyone off Cubes they marked; a2 was 16th in line. |
 | S2 | b1 player | You got your first choice, Bramble. |
 | S2b | summary | 8 of 16 players got their first choice, 3 their second and 5 a later choice. |
 | S2b | b1 player | You got your third choice, Cinder. The host chose the Cubes, and Bramble is not one of them. Arcana filled with players who ranked it higher. |
 | S2b | a10 player | You got your second choice, Cinder. Arcana had 8 open seats for 11 players, and the draw went to others. |
-| S3 | summary | 11 of 16 players got their first choice, 2 a Cube they did not rank and 3 ranked nothing. 2 sit at a Cube they marked to avoid, the fewest these tables allow. |
-| S3 | notes | Xan marked every Cube but one to avoid. / Table sizes moved from the plan so fewer players sit at Cubes they avoid (Arcana and Bramble). / a2 and a3 sit at a Cube they marked to avoid. No seating with these Cubes does better. / With Cinder in place of Bramble, 1 player would sit at a Cube they marked to avoid (2 now) and 8 would get their first choice (11 now). You can switch to that lineup. |
-| S3 | a2 player | You are at Bramble, a Cube you marked to avoid. No seating of the Cubes that run could keep everyone off Cubes they marked, and other players were ahead of you in line. |
+| S3 | summary | 11 of 16 players got their first choice, 2 a Cube they did not rank and 3 ranked nothing. 2 sit at a Cube they marked to avoid, the fewest these pods allow. |
+| S3 | notes | Xan marked every Cube but one to avoid. / Pod sizes moved from the plan so fewer players sit at Cubes they avoid (Arcana and Bramble). / a2 and a3 sit at a Cube they marked to avoid. No seat plan with these Cubes does better. / With Cinder in place of Bramble, 1 player would sit at a Cube they marked to avoid (2 now) and 8 would get their first choice (11 now). You can switch to that lineup. |
+| S3 | a2 player | You are at Bramble, a Cube you marked to avoid. No seat plan for the Cubes that run could keep everyone off Cubes they marked, and other players were ahead of you in line. |
 | S3 | Xan player | You got your first choice, Bramble. |
-| S3 | n1 player | You sent no ballot, so you took an open seat at Bramble. |
-| S3b | summary | 8 of 16 players got their first choice, 5 a Cube they did not rank and 3 ranked nothing. 1 sits at a Cube they marked to avoid, the fewest these tables allow. |
+| S3 | n1 player | You sent no ranking, so you took an open seat at Bramble. |
+| S3b | summary | 8 of 16 players got their first choice, 5 a Cube they did not rank and 3 ranked nothing. 1 sits at a Cube they marked to avoid, the fewest these pods allow. |
 | S3b | Xan player | You are at Cinder. You marked every Cube that runs to avoid. |
 | S3b | Xan host | Xan is at Cinder. Xan marked every Cube that runs to avoid. |
-| S4 | a1 player | You got your second choice, Bramble. Arcana tied for a table and lost the tiebreak. |
-| S4 | a1 host | a1 got a second choice, Bramble. Arcana tied for a table and lost the tie on avoid marks. |
-| S5 | summary | 7 of 8 players got their first choice and 1 a Cube they did not rank. 1 sits at a Cube they marked to avoid, the fewest these tables allow. |
+| S4 | a1 player | You got your second choice, Bramble. Arcana tied for a pod and lost the tiebreak. |
+| S4 | a1 host | a1 got a second choice, Bramble. Arcana tied for a pod and lost the tie on avoid marks. |
+| S5 | summary | 7 of 8 players got their first choice and 1 a Cube they did not rank. 1 sits at a Cube they marked to avoid, the fewest these pods allow. |
 | S5 | note | With Cinder in place of Arcana, 0 players would sit at a Cube they marked to avoid (1 now) and 1 would get their first choice (7 now). You can switch to that lineup. |
-| S5 | Xan player | You are at Arcana, a Cube you marked to avoid. Arcana won the vote for the only table. |
-| S5 | Xan host | Xan is at Arcana, a Cube Xan marked to avoid. Arcana won the vote for the only table. |
+| S5 | Xan player | You are at Arcana, a Cube you marked to avoid. Arcana won the vote for the only pod. |
+| S5 | Xan host | Xan is at Arcana, a Cube Xan marked to avoid. Arcana won the vote for the only pod. |
 | S6 | a6 player | You got your second choice, Bramble. Arcana had 8 open seats for 11 players, and the draw went to others. |
 | S6 | Pia host | Pia got a first choice, Arcana. |
-| S7 | note | Featured and locked players fix the Cube at every table (Cinder and Bramble), so the vote did not pick any Cube. |
-| S7 | Fay player | The host featured you at table 1 with Cinder. |
-| S7 | Gus host | Gus is locked to Bramble. |
+| S7 | note | Featured and placed players fix the Cube at every pod (Cinder and Bramble), so the vote did not pick any Cube. |
+| S7 | Fay player | The host featured you at pod 1 with Cinder. |
+| S7 | Gus host | Gus is placed at Bramble. |
 | S7 | p5 player | You got your second choice, Bramble. The host chose the Cubes, and Arcana is not one of them. |
 | S8 | Bo player | You are at Bramble, a Cube you did not rank. Arcana did not get enough votes to run. |
-| S9 | count-edge | One player fewer would make 2 tables. |
-| S9 | a1 player | You are at Cinder, a Cube you marked to avoid. No seating of the Cubes that run could keep everyone off Cubes they marked, and other players were ahead of you in line. |
-| S9 | a1 host | a1 is at Cinder, a Cube a1 marked to avoid. No seating of the Cubes that run could keep everyone off Cubes they marked; a1 was 19 of 20 in line. |
+| S9 | count-edge | One player fewer would make 2 pods. |
+| S9 | a1 player | You are at Cinder, a Cube you marked to avoid. No seat plan for the Cubes that run could keep everyone off Cubes they marked, and other players were ahead of you in line. |
+| S9 | a1 host | a1 is at Cinder, a Cube a1 marked to avoid. No seat plan for the Cubes that run could keep everyone off Cubes they marked; a1 was 19th in line. |
 | S9 | b6 player | You got your second choice, Cinder. Bramble had 6 open seats for 10 players, and the draw went to others. |
 | S10 | a2 player | You are at Bramble, a Cube you did not rank. You ranked only 1 Cube. Arcana had 6 open seats for 7 players, and the draw went to others. |
 | S10 | a2 host | a2 is at Bramble, a Cube a2 did not rank. a2 ranked only 1 Cube. Arcana had 6 open seats for 7 players, and the draw went to others. |
 | S11 | summary | 0 of 8 players got their first choice and 8 ranked nothing. |
 | S11 | note | Nobody ranked a Cube, so the lineup came from avoid marks and the draw. |
-| S12 | summary | 7 of 8 players got their first choice and 1 a Cube they did not rank. 1 sits at a Cube they marked to avoid, the fewest these tables allow. |
+| S12 | summary | 7 of 8 players got their first choice and 1 a Cube they did not rank. 1 sits at a Cube they marked to avoid, the fewest these pods allow. |
 | S12 | note | With Thicket in place of Lantern, 0 players would sit at a Cube they marked to avoid (1 now) and 1 would get their first choice (7 now). You can switch to that lineup. |
-| S12 | Hal player | You are at Lantern, a Cube you marked to avoid. Lantern won the vote for the only table. |
-| S12b | Hal player | You are at Lantern, a Cube you marked to avoid. The host chose Lantern for the only table. |
-| S12b | Hal host | Hal is at Lantern, a Cube Hal marked to avoid. The host chose Lantern for the only table. |
+| S12 | Hal player | You are at Lantern, a Cube you marked to avoid. Lantern won the vote for the only pod. |
+| S12b | Hal player | You are at Lantern, a Cube you marked to avoid. The host chose Lantern for the only pod. |
+| S12b | Hal host | Hal is at Lantern, a Cube Hal marked to avoid. The host chose Lantern for the only pod. |
 | S13 | Yan player | You got your second choice, Arcana. Bramble did not get enough votes to run. |
 | S14 | note | A draw settled a tie between Arcana and Bramble. You can pick the lineup by hand. |
-| S14 | Cal player | You are at Arcana, a Cube you did not rank. Bramble tied for a table and lost the tiebreak. |
-| S14 | Cal host | Cal is at Arcana, a Cube Cal did not rank. Bramble tied for a table and lost the draw. |
-| S15 | summary | 0 of 6 players got their first choice and 6 ranked nothing. 1 sits at a Cube they marked to avoid, the fewest these tables allow. |
+| S14 | Cal player | You are at Arcana, a Cube you did not rank. Bramble tied for a pod and lost the tiebreak. |
+| S14 | Cal host | Cal is at Arcana, a Cube Cal did not rank. Bramble tied for a pod and lost the draw. |
+| S15 | summary | 0 of 6 players got their first choice and 6 ranked nothing. 1 sits at a Cube they marked to avoid, the fewest these pods allow. |
 | S15 | Ned player | You are at Bramble, a Cube you marked to avoid. Nobody ranked a Cube, so the lineup came from avoid marks and the draw. |
-| S16 | summary | 3 of 8 players got their first choice, 3 a Cube they did not rank and 2 ranked nothing. 1 sits at a Cube they marked to avoid, the fewest these tables allow. |
-| S16 | c1 player | You are at Arcana, a Cube you marked to avoid. Arcana tied for the only table and won the tiebreak. |
-| S16 | c1 host | c1 is at Arcana, a Cube c1 marked to avoid. Arcana tied for the only table and won the tiebreak. |
-| S16 | b1 player | You are at Arcana, a Cube you did not rank. Bramble tied for a table and lost the tiebreak. |
-| S16 | b1 host | b1 is at Arcana, a Cube b1 did not rank. Bramble tied for a table and lost the draw. |
+| S16 | summary | 3 of 8 players got their first choice, 3 a Cube they did not rank and 2 ranked nothing. 1 sits at a Cube they marked to avoid, the fewest these pods allow. |
+| S16 | c1 player | You are at Arcana, a Cube you marked to avoid. Arcana tied for the only pod and won the tiebreak. |
+| S16 | c1 host | c1 is at Arcana, a Cube c1 marked to avoid. Arcana tied for the only pod and won the tiebreak. |
+| S16 | b1 player | You are at Arcana, a Cube you did not rank. Bramble tied for a pod and lost the tiebreak. |
+| S16 | b1 host | b1 is at Arcana, a Cube b1 did not rank. Bramble tied for a pod and lost the draw. |
 | S17 | b8 player | You got your second choice, Bramble. The last seats at Arcana were held for players who could not sit anywhere else. |
 | S6b | summary | 13 of 16 players got their first choice, 2 their second and 1 a Cube they did not rank. 1 sits at a Cube they marked to avoid. |
-| S6b | b1 player | You are at Bramble, a Cube you marked to avoid. The seating was made before the latest changes. |
-| S6b | b1 host | b1 is at Bramble, a Cube b1 marked to avoid. The seating was made before the latest changes. |
+| S6b | b1 player | You are at Bramble, a Cube you marked to avoid. The seat plan was made before the latest changes. |
+| S6b | b1 host | b1 is at Bramble, a Cube b1 marked to avoid. The seat plan was made before the latest changes. |
 
 Pairing notes: `{ bye, Glen, first-round }` reads "Glen has the bye, chosen by the draw."; `{ bye, Dell, lowest }` reads "Dell has the bye as the lowest-ranked player without one."; `{ rematch, Cove, Ash, times 1 }` reads "Cove and Ash meet again."; with `times 2`, "Cove and Ash meet for the third time."
 
@@ -1163,11 +1163,11 @@ On S6:
 **E2. A Cube changed by hand.** Seed 1. Offer A, B, C. b1 to b11: B, avoid A. p1: C > A. a1 to a4: A > B. Staged: the count elects B (11000000 over a quota of 8000000), moves its surplus, excludes C and fills A; sizes 10/6 (`sizes-moved-for-avoids`); table 1 Bramble b4 b8 b11 b7 b9 b2 b10 b3 b1 b6, table 2 Arcana p1 a4 a2 a1 a3 b5; `lineupBy` `vote`. p1: seat 1, rank 2, carry 0, `later-choice`, misses C rank 1 `not-running` by `votes`. b5: seat 6, rank 0, avoided, carry 1, `forced-avoid` line 16, misses B rank 1 `full` by `draw`, wanted 11, open 10. Then `set-cube` table 1 to C, and `checkStaging(input, edited, r)`:
 - No blocks, no warnings. Totals: first 4, second 1, unranked 11; avoided 1, fewest 1. `lineupBy`: `host`, since the tables no longer hold the staging's Cubes.
 - p1: rank 2, carry 1, `later-choice`, no misses. Code and rank match the staged reason, but its miss said Cinder did not run, and Cinder now runs. Player: "You got your second choice, Arcana."
-- b5: rank 0, avoided, carry 1, `avoided-after-change`, no misses, `line` null. Recomputed, b5 would be `forced-avoid` again, but the staged claim was made for Bramble and Arcana. Player: "You are at Arcana, a Cube you marked to avoid. The seating was made before the latest changes."
+- b5: rank 0, avoided, carry 1, `avoided-after-change`, no misses, `line` null. Recomputed, b5 would be `forced-avoid` again, but the staged claim was made for Bramble and Arcana. Player: "You are at Arcana, a Cube you marked to avoid. The seat plan was made before the latest changes."
 
 Then, from E2's staging (`inputKey` 3860172084) with no edit, another player's ballot changes: b1 drops their mark and becomes B with no marks (key 1752311106). `checkStaging(changed input, r.seating, r)`:
 - No blocks. Warnings: `more-avoided` with b5. Totals: first 14, second 1, unranked 1; avoided 1, fewest 0. `lineupBy`: `vote`, since the tables hold the staging's Cubes.
-- b5: rank 0, avoided, carry 1, `avoided-after-change`, no misses, `line` null. b5's ballot and Cube are as staged, and recomputed b5 would be `forced-avoid` with the same rank and misses, but the input key differs. The staged claim is now false: b1 and b5 could trade seats, so a seating with no avoided seat exists (fewest 0). Player: "You are at Arcana, a Cube you marked to avoid. The seating was made before the latest changes."
+- b5: rank 0, avoided, carry 1, `avoided-after-change`, no misses, `line` null. b5's ballot and Cube are as staged, and recomputed b5 would be `forced-avoid` with the same rank and misses, but the input key differs. The staged claim is now false: b1 and b5 could trade seats, so a seating with no avoided seat exists (fewest 0). Player: "You are at Arcana, a Cube you marked to avoid. The seat plan was made before the latest changes."
 - b1: table 1, seat 9, rank 1, carry 0, `first-choice`. p1 keeps the staged reason: `later-choice`, misses C rank 1 `not-running` by `votes`.
 - `potentialSwaps(changed input, r.seating, 'b5')`: one option, b1 at table 1, b5's rank there 1, b1's rank here 0, b5 gains 4, b1 loses 3. On E2's own input it is `[]`.
 - A change to E2's input that cleans away changes nothing: b1's ranking also lists an id not on offer and b1 marks A twice. The key stays 3860172084, and the check returns the staged rows, b5's `forced-avoid` (line 16) included.

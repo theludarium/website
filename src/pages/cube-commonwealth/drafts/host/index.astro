@@ -1,0 +1,25 @@
+---
+// The host console shell (lane C). Static here: the one h1 and the noscript line. The entry draws the `main` part
+// and, beside it on a laptop, the `side` part (the Now card that stays in view). The bar, the banner, the clock
+// strip, the status line, the bottom tabs (`nav`) and the sheet come from DraftsLayout.
+// Spec: docs/drafts/PAGES.md sections 2.1, 4, 5.6 and 14.
+import DraftsLayout from '@/layouts/DraftsLayout.astro';
+import '@/styles/drafts/pod.css';
+import '@/styles/drafts/host.css';
+import '@/styles/drafts/host-plan.css';
+import '@/styles/drafts/host-fixes.css';
+import '@/styles/drafts/host-links.css';
+import '@/styles/drafts/host-log.css';
+---
+<DraftsLayout title="Host a Cube draft" description="The host console for a Cube Commonwealth draft night: the door, the players, the seats and every pod." page="host">
+  <h1 class="dr-h1 dr-h1--page">Host a Cube draft</h1>
+  <div class="dr-cols">
+    <div class="dr-view" data-part="main"></div>
+    <aside class="dr-side" data-part="side" aria-label="What to do now"></aside>
+  </div>
+  <noscript><p class="dr-noscript">The host console needs JavaScript.</p></noscript>
+</DraftsLayout>
+
+<script>
+  import '@/scripts/drafts/host';
+</script>

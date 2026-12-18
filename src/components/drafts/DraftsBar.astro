@@ -1,0 +1,26 @@
+---
+// The slim Walnut bar on top of every drafts page (lane C). Markup only.
+// The hex mark is the way back to the drafts home view, so the installed app always has one. On the home view the
+// bar shows the app name. Inside a draft the render fills the `top` part (the draft title and the chips) and the
+// name gives way to it, by a rule in base.css. With `part` off the bar holds no slot: the gallery page uses that
+// for its own page bar, and puts a second bar with the slot inside its frame.
+// Spec: docs/drafts/PAGES.md sections 5.2 and 14.
+import { MARK_PATH, MARK_VIEWBOX } from '@/lib/brand';
+import { DRAFTS_APP, PAGES } from '@/lib/drafts/client/app';
+
+interface Props {
+  /** False leaves the `top` slot out. */
+  part?: boolean;
+}
+
+const { part = true } = Astro.props;
+---
+<header class="dr-bar">
+  <a class="dr-bar__home" href={PAGES.home} aria-label="Drafts home">
+    <svg class="dr-bar__mark" viewBox={MARK_VIEWBOX} width="28" height="28" aria-hidden="true" focusable="false">
+      <path d={MARK_PATH} fill="currentColor" fill-rule="evenodd"></path>
+    </svg>
+  </a>
+  {part && <div class="dr-bar__slot" data-part="top"></div>}
+  <span class="dr-bar__name">{DRAFTS_APP.name}</span>
+</header>
