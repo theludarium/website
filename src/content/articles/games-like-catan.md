@@ -5,7 +5,18 @@ pubDate: 2026-11-07
 category: Game Shelf
 games: [catan, carcassonne, ticket-to-ride, splendor, cascadia, power-grid, brass-birmingham]
 tags: ["games like catan", "board games like catan", "if you like catan", "catan alternatives", "trading board games", "resource management board games", "what to play after catan"]
+updatedDate: 2026-12-18
 draft: false
+topPicks:
+  - name: "Ticket to Ride"
+    who: "For most Catan tables. Easier to teach, a shared map to fight over, and it plays up to five."
+    href: "https://www.amazon.com/dp/0975277324?tag=cubecommonw0a-20"
+  - name: "Splendor"
+    who: "For players who loved the resource engine. Turn gems into cards that earn more gems, in about 30 minutes."
+    href: "https://www.amazon.com/dp/B00IZEUFIA?tag=cubecommonw0a-20"
+  - name: "Concordia"
+    who: "For groups who have played Catan for years. The game that feels most like a grown-up Catan."
+    href: "https://www.amazon.com/dp/B00HFDSQP6?tag=cubecommonw0a-20"
 ---
 The best games like [Catan](https://www.amazon.com/dp/B0DYK1ZH2D?tag=cubecommonw0a-20) depend on what kept your group at the table. If it was the trading and the table talk, play [Bohnanza](https://www.amazon.com/dp/B000MLZ516?tag=cubecommonw0a-20) or [Sheriff of Nottingham](https://www.amazon.com/dp/B09PSWVJDJ?tag=cubecommonw0a-20). If it was building across a shared map, play [Carcassonne](https://www.amazon.com/dp/B00NX627HW?tag=cubecommonw0a-20), [Ticket to Ride](https://www.amazon.com/dp/0975277324?tag=cubecommonw0a-20), or [Cascadia](https://www.amazon.com/dp/B093H8RGXX?tag=cubecommonw0a-20). If it was turning resources into more resources, play [Splendor](https://www.amazon.com/dp/B00IZEUFIA?tag=cubecommonw0a-20), [Century: Spice Road](https://www.amazon.com/dp/B071DXCT5L?tag=cubecommonw0a-20), or [Stone Age](https://www.amazon.com/dp/B00CF4G7OW?tag=cubecommonw0a-20). And if your group is ready for a longer, deeper evening, [Lords of Waterdeep](https://www.amazon.com/dp/0786959916?tag=cubecommonw0a-20), [Concordia](https://www.amazon.com/dp/B00HFDSQP6?tag=cubecommonw0a-20), [Power Grid](https://www.amazon.com/dp/B07HM7WZT9?tag=cubecommonw0a-20), and [Brass: Birmingham](https://www.amazon.com/dp/1988884047?tag=cubecommonw0a-20) are waiting.
 

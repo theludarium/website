@@ -2,7 +2,7 @@
 title: "Work Christmas Party Games Everyone Can Play"
 description: "Work Christmas party games that are office safe and quick to teach: team games for in-person and hybrid holiday parties, what to skip, and how to run them well."
 pubDate: 2026-10-29
-updatedDate: 2026-12-17
+updatedDate: 2026-12-18
 category: Game Night
 tags: ["work christmas party games", "office christmas party games", "company christmas party games", "office holiday party games", "work holiday party games", "games for office Christmas party", "hybrid holiday party ideas", "team games for work party", "Games for the workplace"]
 draft: false
@@ -21,8 +21,6 @@ The best work Christmas party games, like the best games for any office holiday 
 
 **The quick answer:** for an in-person party, play Codenames, Just One, or [Herd Mentality](https://www.amazon.com/dp/B093HBBMPT?tag=cubecommonw0a-20) in mixed teams. For a hybrid party, play the free online version of Codenames or run a team trivia round where remote and in-office people share a team. Keep it to thirty minutes and make it opt-in.
 
-Prices below are list prices from the publisher's store, checked at the time of writing.
-
 ## What makes a game right for an office party?
 
 An office party is not a party among friends. People are there with their manager, their newest hire, and someone from finance they have never met. A good game respects that.
@@ -36,36 +34,36 @@ An office party is not a party among friends. People are there with their manage
 
 ## Work Christmas party games at a glance
 
-| Game | Players | Time | About | Best for |
-|---|---|---|---|---|
-| Codenames | 2 to 8 or more | 15 min | $25, free online | In person and hybrid |
-| Just One | 3 to 7 | 20 min | $25 | In person, small teams |
-| Herd Mentality | 4 to 20 | 20 min | $25 | In person, big groups |
-| Hues and Cues | 3 to 10 | 30 min | $26 list | In person, quieter rooms |
-| Telestrations (8 Player) | 4 to 8 | 30 min | $32 list | In person, creative teams |
-| Team trivia | Any | 20 to 30 min | Free | Hybrid |
+| Game | Players | Time | Best for |
+|---|---|---|---|
+| Codenames | 2 to 8 or more | 15 min | In person and hybrid (free online version) |
+| Just One | 3 to 7 | 20 min | In person, small teams |
+| Herd Mentality | 4 to 20 | 20 min | In person, big groups |
+| Hues and Cues | 3 to 10 | 30 min | In person, quieter rooms |
+| Telestrations (8 Player) | 4 to 8 | 30 min | In person, creative teams |
+| Team trivia | Any | 20 to 30 min | Hybrid, free to run |
 
 ## The best office Christmas party games for an in-person party
 
 ### Codenames
 
-[Codenames](https://www.amazon.com/dp/B014Q1XX9S?tag=cubecommonw0a-20) is the classic office pick for a reason. Two teams each have a spymaster who gives one-word clues to lead teammates to their words on a grid of 25. It plays 2 to 8 or more, ages 10 and up, in about fifteen minutes, and lists for about $25. It also shows how people think, which is why we wrote a whole piece on [Codenames for team building](/articles/codenames-team-building/). Our free [Codenames course](/academy/codenames/) covers a two-minute teach.
+[Codenames](https://www.amazon.com/dp/B014Q1XX9S?tag=cubecommonw0a-20) is the classic office pick for a reason. Two teams each have a spymaster who gives one-word clues to lead teammates to their words on a grid of 25. It plays 2 to 8 or more, ages 10 and up, in about fifteen minutes. It also shows how people think, which is why we wrote a whole piece on [Codenames for team building](/articles/codenames-team-building/). Our free [Codenames course](/academy/codenames/) covers a two-minute teach.
 
 ### Just One
 
-[Just One](https://www.amazon.com/dp/B0GWN8YVXS?tag=cubecommonw0a-20) is cooperative, so the whole table is on one side. One person guesses a mystery word while everyone else writes a one-word clue. Matching clues cancel out before the guesser sees them. It plays 3 to 7, ages 8 and up, in about twenty minutes, for about $25. For a bigger party, run two or three copies at separate tables.
+[Just One](https://www.amazon.com/dp/B0GWN8YVXS?tag=cubecommonw0a-20) is cooperative, so the whole table is on one side. One person guesses a mystery word while everyone else writes a one-word clue. Matching clues cancel out before the guesser sees them. It plays 3 to 7, ages 8 and up, in about twenty minutes. For a bigger party, run two or three copies at separate tables.
 
 ### Herd Mentality
 
-[Herd Mentality](https://www.amazon.com/dp/B093HBBMPT?tag=cubecommonw0a-20) asks a question, and everyone writes an answer. You score by matching the majority, and the only odd answer gets the pink cow. It plays 4 to 20, ages 10 and up, in about twenty minutes, for about $25. There are no wrong answers, only unpopular ones, so nobody feels tested. Big Potato also sells a Christmas Expansion for about $13. In an office where not everyone celebrates Christmas, the base game keeps it a holiday party for all.
+[Herd Mentality](https://www.amazon.com/dp/B093HBBMPT?tag=cubecommonw0a-20) asks a question, and everyone writes an answer. You score by matching the majority, and the only odd answer gets the pink cow. It plays 4 to 20, ages 10 and up, in about twenty minutes. There are no wrong answers, only unpopular ones, so nobody feels tested. Big Potato also sells a Christmas Expansion. In an office where not everyone celebrates Christmas, the base game keeps it a holiday party for all.
 
 ### Hues and Cues
 
-[Hues and Cues](https://www.amazon.com/dp/B084D2XQ9F?tag=cubecommonw0a-20) is a calm color game. One player gives a short clue for a color on a big board, and everyone places a marker where they think it is. It plays 3 to 10, ages 8 and up, in about thirty minutes, with a list price of about $26. It suits a team that would rather talk than shout.
+[Hues and Cues](https://www.amazon.com/dp/B084D2XQ9F?tag=cubecommonw0a-20) is a calm color game. One player gives a short clue for a color on a big board, and everyone places a marker where they think it is. It plays 3 to 10, ages 8 and up, in about thirty minutes. It suits a team that would rather talk than shout.
 
 ### Telestrations
 
-[Telestrations](https://www.amazon.com/dp/B0F699VTB2?tag=cubecommonw0a-20) is drawing telephone. Everyone sketches a word, passes it, guesses the sketch, and passes again. It plays 4 to 8, ages 10 and up, in about thirty minutes, with a list price of about $32. Drawing skill does not matter. Everyone draws at once, so no one is drawing in front of the room.
+[Telestrations](https://www.amazon.com/dp/B0F699VTB2?tag=cubecommonw0a-20) is drawing telephone. Everyone sketches a word, passes it, guesses the sketch, and passes again. It plays 4 to 8, ages 10 and up, in about thirty minutes. Drawing skill does not matter. Everyone draws at once, so no one is drawing in front of the room.
 
 *If this is useful, the newsletter sends more like it.*
 
