@@ -62,7 +62,7 @@ These are common choices that match the tournament standard above. Check the lis
 
 - **A tournament-size board:** the Tracey Gray Rock board or the Tracey Black board, both listed as meeting NCA standards, or the [Crokinole Canada board](https://www.amazon.com/dp/B0CZ2BJFCV?tag=cubecommonw0a-20).
 - **Replacement discs:** a [26-disc set of 1 1/4 inch maple discs](https://www.amazon.com/dp/B07N44LY2S?tag=cubecommonw0a-20), sized for a 1 3/8 inch hole.
-- **Powder:** [fast speed powdered shuffleboard wax](https://www.amazon.com/dp/B07KRMYMQ2?tag=cubecommonw0a-20) in a small container, or the [CAPO powdered shuffleboard wax](https://www.amazon.com/dp/B08247449Q?tag=cubecommonw0a-20) in a larger one.
+- **Powder:** [fast speed powdered shuffleboard wax](https://www.amazon.com/dp/B07KRMYMQ2?tag=cubecommonw0a-20) in a small container, or the CAPO powdered shuffleboard wax in a larger one.
 
 The Ludarium earns a small commission on qualifying purchases through these links. See our [affiliate disclosure](/affiliate-disclosure/).
 
