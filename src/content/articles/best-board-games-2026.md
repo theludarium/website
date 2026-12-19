@@ -23,6 +23,8 @@ A list of the best board games of 2026 should answer one question: which new rel
 
 **The quick answer:** [Cozy Stickerville](https://www.amazon.com/dp/B0GBCW56V8?tag=cubecommonw0a-20) for families, [Duel of Meloch](https://www.amazon.com/dp/B0H7TF38VP?tag=cubecommonw0a-20) for two players who want strategy, and [The Two Towers Trick-Taking Game](https://www.amazon.com/dp/B0G8K7FTKV?tag=cubecommonw0a-20) for a small group that would rather work together. Three more picks, Wingspan Pocket for a calm half hour, JinxO for a party of adults and Dino Racer for ten loud minutes, are hard to find right now, so they sit lower on the list.
 
+Want a plan for the night you open them? Our free [Game Night Planning Kit](/game-night-kit/) has 15 printable pages to invite people, pick games that fit your table, and keep score.
+
 Buying a gift? Our [holiday board game gift guide](/articles/holiday-board-game-gift-guide-2026/) sorts picks by who you are buying for, and [last-minute board game gifts](/articles/last-minute-board-game-gifts/) sticks to games that are easy to get quickly.
 
 This is a running list. We update it as the year goes on and as more groups report back on the new releases. Before the picks, here is how we judge, so you can argue with us.
