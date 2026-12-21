@@ -1160,11 +1160,11 @@ A new `src/components/drafts/FanContentNotice.astro`, in the footer of every dra
 
 | Page | Script budget, compressed | What is in it |
 | --- | --- | --- |
-| Player | 30 KB | constants and checks, words and `readResult`, sync, player render, the controller |
-| Host | 80 KB | the same core plus the engine (about 16 KB), the QR encoder, host render and controller |
-| Start a draft | 25 KB, plus Turnstile | form, Library picker |
-| Gallery | 110 KB | both renders, the QR encoder and the recorded snapshots; a review tool, never on a player's path |
-| Big screen (M3) | 30 KB | core, pod render, QR |
+| Player | 67 KB | constants and checks, words and `readResult`, sync, player render, the controller |
+| Host | 130 KB | the same core plus the engine (about 16 KB), the QR encoder, host render and controller |
+| Start a draft | 41 KB, plus Turnstile | form, Library picker |
+| Gallery | 158 KB | both renders, the QR encoder and the recorded snapshots; a review tool, never on a player's path |
+| Big screen (M3) | 51 KB | core, pod render, QR |
 | Home demo chunk | 15 KB, on tap only | `stageFlight` and words |
 
 - The player page loads no staging code, no fix tools and no QR. Standings arrive in the snapshot.
@@ -1173,7 +1173,7 @@ A new `src/components/drafts/FanContentNotice.astro`, in the footer of every dra
 - The page draws by parts and only what changed. The clock writes one text node a second.
 - On the host page, `stageFlight` runs only when the flight input changes, and `moveOptions` only for the tapped player.
 - No request blocks the join form.
-- **Measured after the M3 review (2026-12-21), not yet met.** The bundler keeps a whole module in a shared chunk once any page reaches it, so a page pays for code it never runs. Two splits (`pod-read.ts`, `render-bits.ts`) took the pod engine off the player, screen and create pages and the shared views off the create page; `imports.test.ts` holds both. Bundling the five entries alone with the site's bundler (Rolldown, minified, gzipped; a full site build may differ by a few percent) gives: player 60.4 KB (was 66.0), host 117.5 KB, create 36.9 KB (was 50.8), gallery 142.9 KB, screen 45.8 KB (was 51.4). Every page is still over its row above, so the build check fails until the owner either raises the rows (and `BUDGETS` in `scripts/drafts-pages-check.mjs`) or more code is split by page: `actions.ts` and `acts.ts` by page are the next candidates. The rows above are unchanged.
+- **Limits raised 2026-12-21 (the owner's call) to about 10% above the sizes measured after the M3 review; the first limits (30, 80, 25, 110 and 30 KB) were guesses made before the pages existed.** The bundler keeps a whole module in a shared chunk once any page reaches it, so a page pays for code it never runs. Two splits (`pod-read.ts`, `render-bits.ts`) took the pod engine off the player, screen and create pages and the shared views off the create page; `imports.test.ts` holds both. Bundling the five entries alone with the site's bundler (Rolldown, minified, gzipped; a full site build may differ by a few percent) gives: player 60.4 KB (was 66.0), host 117.5 KB, create 36.9 KB (was 50.8), gallery 142.9 KB, screen 45.8 KB (was 51.4). Every page is still over its row above, so the build check fails until the owner either raises the rows (and `BUDGETS` in `scripts/drafts-pages-check.mjs`) or more code is split by page: `actions.ts` and `acts.ts` by page are the next candidates. The rows above are unchanged.
 - Lighthouse 95 or better on the home view. The build check prints each drafts page's script size and fails over budget. A page's size is its entry file plus every chunk that entry reaches by static `import` in `dist/_astro`, each gzipped, because Astro splits shared code into chunks the HTML never names.
 
 ## 12. Testing

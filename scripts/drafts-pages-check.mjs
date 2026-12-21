@@ -30,11 +30,11 @@ export const PLAYER_PAGE = DRAFTS_PATH;
 
 /** Script budgets in gzipped bytes, by page (section 11.2). A page with no row gets the smallest budget. */
 export const BUDGETS = {
-  [DRAFTS_PATH]: 30 * 1024,
-  [`${DRAFTS_PATH}host/`]: 80 * 1024,
-  [CREATE_PAGE]: 25 * 1024,
-  [`${DRAFTS_PATH}gallery/`]: 110 * 1024,
-  [`${DRAFTS_PATH}screen/`]: 30 * 1024,
+  [DRAFTS_PATH]: 67 * 1024,
+  [`${DRAFTS_PATH}host/`]: 130 * 1024,
+  [CREATE_PAGE]: 41 * 1024,
+  [`${DRAFTS_PATH}gallery/`]: 158 * 1024,
+  [`${DRAFTS_PATH}screen/`]: 51 * 1024,
 };
 
 /** The budget for a page. */

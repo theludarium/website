@@ -236,8 +236,8 @@ test('a page over its script budget is a fault', () => {
   const noise = Array.from({ length: 40_000 }, () => (seed = (seed * 1103515245 + 12345) % 2147483648).toString(36)).join('');
   const big = (path: string): string | null => (path === '/_astro/words.js' ? `export const w="${noise}";` : read(path));
   assert.ok(gzipBytes(noise) > budgetFor(PAGES.host));
-  assert.match(scanScripts(PAGES.home, [{ src: '/_astro/player.js', module: true }], big).problems.join(), /over the budget of 30720/);
-  assert.match(scanScripts(PAGES.host, [{ src: '/_astro/host.js', module: true }], big).problems.join(), /over the budget of 81920/);
+  assert.match(scanScripts(PAGES.home, [{ src: '/_astro/player.js', module: true }], big).problems.join(), /over the budget of 68608/);
+  assert.match(scanScripts(PAGES.host, [{ src: '/_astro/host.js', module: true }], big).problems.join(), /over the budget of 133120/);
 });
 
 test('a script file the build does not hold is a fault', () => {
@@ -248,11 +248,11 @@ test('a script file the build does not hold is a fault', () => {
 
 test('every page has a budget, and an unknown page gets the smallest one', () => {
   for (const path of [PAGES.home, PAGES.host, PAGES.create, PAGES.gallery, PAGES.screen]) assert.ok(BUDGETS[path] > 0, path);
-  assert.equal(budgetFor(PAGES.home), 30 * 1024);
-  assert.equal(budgetFor(PAGES.host), 80 * 1024);
-  assert.equal(budgetFor(PAGES.create), 25 * 1024);
-  assert.equal(budgetFor(PAGES.gallery), 110 * 1024);
-  assert.equal(budgetFor('/cube-commonwealth/drafts/later/'), 25 * 1024);
+  assert.equal(budgetFor(PAGES.home), 67 * 1024);
+  assert.equal(budgetFor(PAGES.host), 130 * 1024);
+  assert.equal(budgetFor(PAGES.create), 41 * 1024);
+  assert.equal(budgetFor(PAGES.gallery), 158 * 1024);
+  assert.equal(budgetFor('/cube-commonwealth/drafts/later/'), 41 * 1024);
 });
 
 test('a folder with no build fails the check', () => {
