@@ -1441,7 +1441,7 @@ function start(root: HTMLElement): void {
       const set = await send(flightOverridesBody(id, { lineup }), LABEL.lineup);
       if (set === null) return;
       if (!set.ok) {
-        if (refusalOf(set) !== null) note(`The lineup was not changed. ${wordsOf(set)}`, true);
+        if (refusalOf(set) !== null) note(`The Cube slate was not changed. ${wordsOf(set)}`, true);
         return;
       }
       const planned = await send(stageBody(id), LABEL.stage);

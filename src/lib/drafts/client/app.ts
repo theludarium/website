@@ -3,17 +3,17 @@
 // bundle can hold it. The policy strings are also written in `public/_headers`; a test and the build check compare
 // the two. Spec: docs/drafts/PAGES.md sections 6, 7.2, 8.1 and 15.
 
-/** The three icons drawn in icon.ts. `DRAFTS_APP.icon` picks one. */
-export type IconName = 'cube-tile' | 'lit-chair' | 'mark';
+/** The four icons drawn in icon.ts. `DRAFTS_APP.icon` picks one. */
+export type IconName = 'cube-tile' | 'lit-chair' | 'felt-seat' | 'mark';
 
 /** What the installed app is called and where it lives. The two switches stay off until the owner says so. */
 export const DRAFTS_APP = {
-  /** Owner question 1. */
-  name: 'Cube Commonwealth Drafts',
-  /** Owner question 1. */
-  shortName: 'Cube Drafts',
-  /** Owner question 2: 'cube-tile', 'lit-chair' or 'mark'. */
-  icon: 'cube-tile' as IconName,
+  /** The full name. The owner chose it on 2026-12-21. */
+  name: 'The Ludarium Lineup',
+  /** The Home Screen label. The owner chose it on 2026-12-21. */
+  shortName: 'Lineup',
+  /** The owner chose 'felt-seat' ("On the felt") on 2026-12-21. The others stay drawn: 'cube-tile', 'lit-chair', 'mark'. */
+  icon: 'felt-seat' as IconName,
   /** The manifest's one line about the app. */
   description: 'Join a Cube Commonwealth draft, rank the Cubes, find your seat and send results.',
   /** The splash ground (Parchment) and the bar color (Walnut) of the installed app. */

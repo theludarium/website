@@ -35,13 +35,13 @@ const isBuilt = (path: string): boolean => BUILT.has(path);
 /** A page as the build writes it, with `extra` placed in the body. */
 function page(extra = '', head = ''): string {
   return [
-    '<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Cube Commonwealth Drafts</title>',
+    '<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>The Ludarium Lineup</title>',
     '<meta name="description" content="Join a draft night, rank the Cubes and send results on time.">',
     '<link rel="canonical" href="https://theludarium.com/cube-commonwealth/drafts/">',
     '<link rel="stylesheet" href="/_astro/index.Ab12.css"><style>.dr-app{display:flex}</style>',
     '<script src="/cube-commonwealth/drafts/boot.js"></script>',
     head,
-    '</head><body><div data-drafts-root><a href="/cube-commonwealth/drafts/">Drafts home</a><h1>Cube Commonwealth drafts</h1>',
+    '</head><body><div data-drafts-root><a href="/cube-commonwealth/drafts/">Lineup home</a><h1>The Ludarium Lineup</h1>',
     extra,
     '</div><script type="module" src="/_astro/index.astro_astro_type_script_index_0_lang.Cd34.js"></script></body></html>',
   ].join('\n');

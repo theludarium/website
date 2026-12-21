@@ -680,7 +680,7 @@ function installParts(): Record<string, Safe | null> {
   };
 }
 
-const ICON_NAMES: readonly IconName[] = ['cube-tile', 'lit-chair', 'mark'];
+const ICON_NAMES: readonly IconName[] = ['felt-seat', 'cube-tile', 'lit-chair', 'mark'];
 
 /** All three icon choices as drawn by icon.ts, then the files this build serves for the chosen one. */
 function iconParts(): Record<string, Safe | null> {
@@ -803,7 +803,7 @@ function controls(at: Moment | null): Safe {
 
 /** Below the frame on a phone, beside it on a laptop: what the gallery is, the QR check and the way home. */
 function extras(at: Moment | null): Safe {
-  return html`<div class="dr-stack"><p class="dr-hint">${CONTROL_WORDS.about}</p>${qrPanel(at)}<p class="dr-hint"><a href="${PAGES.home}">Drafts home</a></p></div>`;
+  return html`<div class="dr-stack"><p class="dr-hint">${CONTROL_WORDS.about}</p>${qrPanel(at)}<p class="dr-hint"><a href="${PAGES.home}">${DRAFTS_APP.shortName} home</a></p></div>`;
 }
 
 // ---------- drawing ----------

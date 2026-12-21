@@ -14,7 +14,7 @@ export const INSTALL_LABEL = {
   cardHead: `Keep ${DRAFTS_APP.name} one tap away`,
   cardLine: 'Add it to your Home Screen. It opens like an app, with your drafts on top.',
   sheetHead: `Add ${DRAFTS_APP.name} to your Home Screen`,
-  iconName: `The ${DRAFTS_APP.name} icon`,
+  iconName: `${DRAFTS_APP.name} icon`,
   promptLine: 'It opens like an app, with no address bar. Nothing to sign up for.',
   install: 'Install',
   later: 'Not now',

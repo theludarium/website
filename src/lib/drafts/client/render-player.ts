@@ -22,7 +22,7 @@ import type { MatchResult, Names, PlayerId, ResultInput } from '../types.ts';
 import { cleanHandle } from '../validate.ts';
 import { reasonText } from '../words.ts';
 import { PLAYER_ACT, SCORE_KEYS } from './acts.ts';
-import { PAGES } from './app.ts';
+import { DRAFTS_APP, PAGES } from './app.ts';
 import { clockNow } from './clock.ts';
 import { html, raw } from './html.ts';
 import type { Safe } from './html.ts';
@@ -42,7 +42,7 @@ export type Parts = Readonly<Record<string, Safe | null>>;
 export const PLAYER_LABEL = {
   // The frame
   opening: 'Opening the draft',
-  troubleTitle: 'Cube drafts',
+  troubleTitle: DRAFTS_APP.name,
   openingLine: 'One moment. Finding the draft.',
   practice: 'Practice',
   you: 'You',

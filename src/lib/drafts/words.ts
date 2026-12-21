@@ -27,7 +27,7 @@ const NO_SEATING_DOES_BETTER = 'No seat plan for the Cubes that run could keep e
 /** Why a seat at a marked Cube carries no claim: the input or a table's Cube changed after the staging. */
 const CHANGED = 'The seat plan was made before the latest changes.';
 /** How the lineup was chosen when no ballot ranked a Cube: a one-table seat and the no-ballots note. */
-const NOBODY_RANKED = 'Nobody ranked a Cube, so the lineup came from avoid marks and the draw.';
+const NOBODY_RANKED = 'Nobody ranked a Cube, so the Cubes that run came from avoid marks and the draw.';
 
 /** A Cube's name, or its id when the map has no name for it (an empty name counts as none). */
 const cubeName = (names: Names, id: CubeId): string => names.cubes.get(id) || id;
@@ -241,7 +241,7 @@ export function noteText(note: StageNote, names: Names): string {
     case 'no-ballots':
       return NOBODY_RANKED;
     case 'lineup-by-draw':
-      return `A draw settled a tie between ${cubes}. You can pick the lineup by hand.`;
+      return `A draw settled a tie between ${cubes}. You can pick the Cube slate by hand.`;
     case 'presets-took-lineup':
       return `Featured and placed players fix the Cube at every pod (${cubes}), so the vote did not pick any Cube.`;
     case 'sizes-moved-for-avoids':
@@ -260,7 +260,7 @@ export function noteText(note: StageNote, names: Names): string {
       return (
         `With ${list(named.slice(0, added))} in place of ${list(named.slice(added))}, ` +
         `${howMany(avoidedWith, 'player', 'players')} would sit at a Cube they marked to avoid (${avoidedNow} now) ` +
-        `and ${firstWith} would get their first choice (${firstNow} now). You can switch to that lineup.`
+        `and ${firstWith} would get their first choice (${firstNow} now). You can switch to that slate.`
       );
     }
   }

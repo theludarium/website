@@ -8,7 +8,7 @@ import type { PublicCube } from '../../cube-library.ts';
 import type { PodView, PublicView } from '../shared.ts';
 import type { Names, StandingRow } from '../types.ts';
 import { SCREEN_ACT } from './acts.ts';
-import { SCREEN } from './app.ts';
+import { DRAFTS_APP, SCREEN } from './app.ts';
 import { clockNow } from './clock.ts';
 import { html } from './html.ts';
 import type { Safe } from './html.ts';
@@ -32,7 +32,7 @@ export const SCREEN_LABEL = {
   go: 'Open',
   looking: 'Looking',
   opening: 'Finding the draft.',
-  troubleTitle: 'Cube draft',
+  troubleTitle: DRAFTS_APP.name,
   gone: 'This draft is not here any more. Practice drafts and drafts that never started are cleared away.',
   notSetUp: 'Drafts are not set up on this site yet.',
   preview: 'This preview address cannot use drafts.',

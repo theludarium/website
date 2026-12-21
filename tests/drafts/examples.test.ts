@@ -1037,7 +1037,7 @@ const WORDS: [string, string, string][] = [
   [
     'S2',
     'notes',
-    'Pod sizes moved from the plan so fewer players sit at Cubes they avoid (Arcana and Bramble). / a2 sits at a Cube they marked to avoid. No seat plan with these Cubes does better. / With Cinder in place of Bramble, 0 players would sit at a Cube they marked to avoid (1 now) and 8 would get their first choice (15 now). You can switch to that lineup.',
+    'Pod sizes moved from the plan so fewer players sit at Cubes they avoid (Arcana and Bramble). / a2 sits at a Cube they marked to avoid. No seat plan with these Cubes does better. / With Cinder in place of Bramble, 0 players would sit at a Cube they marked to avoid (1 now) and 8 would get their first choice (15 now). You can switch to that slate.',
   ],
   [
     'S2',
@@ -1065,7 +1065,7 @@ const WORDS: [string, string, string][] = [
   [
     'S3',
     'notes',
-    'Xan marked every Cube but one to avoid. / Pod sizes moved from the plan so fewer players sit at Cubes they avoid (Arcana and Bramble). / a2 and a3 sit at a Cube they marked to avoid. No seat plan with these Cubes does better. / With Cinder in place of Bramble, 1 player would sit at a Cube they marked to avoid (2 now) and 8 would get their first choice (11 now). You can switch to that lineup.',
+    'Xan marked every Cube but one to avoid. / Pod sizes moved from the plan so fewer players sit at Cubes they avoid (Arcana and Bramble). / a2 and a3 sit at a Cube they marked to avoid. No seat plan with these Cubes does better. / With Cinder in place of Bramble, 1 player would sit at a Cube they marked to avoid (2 now) and 8 would get their first choice (11 now). You can switch to that slate.',
   ],
   [
     'S3',
@@ -1091,7 +1091,7 @@ const WORDS: [string, string, string][] = [
   [
     'S5',
     'note',
-    'With Cinder in place of Arcana, 0 players would sit at a Cube they marked to avoid (1 now) and 1 would get their first choice (7 now). You can switch to that lineup.',
+    'With Cinder in place of Arcana, 0 players would sit at a Cube they marked to avoid (1 now) and 1 would get their first choice (7 now). You can switch to that slate.',
   ],
   ['S5', 'Xan player', 'You are at Arcana, a Cube you marked to avoid. Arcana won the vote for the only pod.'],
   ['S5', 'Xan host', 'Xan is at Arcana, a Cube Xan marked to avoid. Arcana won the vote for the only pod.'],
@@ -1125,7 +1125,7 @@ const WORDS: [string, string, string][] = [
     'a2 is at Bramble, a Cube a2 did not rank. a2 ranked only 1 Cube. Arcana had 6 open seats for 7 players, and the draw went to others.',
   ],
   ['S11', 'summary', '0 of 8 players got their first choice and 8 ranked nothing.'],
-  ['S11', 'note', 'Nobody ranked a Cube, so the lineup came from avoid marks and the draw.'],
+  ['S11', 'note', 'Nobody ranked a Cube, so the Cubes that run came from avoid marks and the draw.'],
   [
     'S12',
     'summary',
@@ -1134,13 +1134,13 @@ const WORDS: [string, string, string][] = [
   [
     'S12',
     'note',
-    'With Thicket in place of Lantern, 0 players would sit at a Cube they marked to avoid (1 now) and 1 would get their first choice (7 now). You can switch to that lineup.',
+    'With Thicket in place of Lantern, 0 players would sit at a Cube they marked to avoid (1 now) and 1 would get their first choice (7 now). You can switch to that slate.',
   ],
   ['S12', 'Hal player', 'You are at Lantern, a Cube you marked to avoid. Lantern won the vote for the only pod.'],
   ['S12b', 'Hal player', 'You are at Lantern, a Cube you marked to avoid. The host chose Lantern for the only pod.'],
   ['S12b', 'Hal host', 'Hal is at Lantern, a Cube Hal marked to avoid. The host chose Lantern for the only pod.'],
   ['S13', 'Yan player', 'You got your second choice, Arcana. Bramble did not get enough votes to run.'],
-  ['S14', 'note', 'A draw settled a tie between Arcana and Bramble. You can pick the lineup by hand.'],
+  ['S14', 'note', 'A draw settled a tie between Arcana and Bramble. You can pick the Cube slate by hand.'],
   ['S14', 'Cal player', 'You are at Arcana, a Cube you did not rank. Bramble tied for a pod and lost the tiebreak.'],
   ['S14', 'Cal host', 'Cal is at Arcana, a Cube Cal did not rank. Bramble tied for a pod and lost the draw.'],
   [
@@ -1148,7 +1148,7 @@ const WORDS: [string, string, string][] = [
     'summary',
     '0 of 6 players got their first choice and 6 ranked nothing. 1 sits at a Cube they marked to avoid, the fewest these pods allow.',
   ],
-  ['S15', 'Ned player', 'You are at Bramble, a Cube you marked to avoid. Nobody ranked a Cube, so the lineup came from avoid marks and the draw.'],
+  ['S15', 'Ned player', 'You are at Bramble, a Cube you marked to avoid. Nobody ranked a Cube, so the Cubes that run came from avoid marks and the draw.'],
   [
     'S16',
     'summary',

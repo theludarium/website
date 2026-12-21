@@ -79,7 +79,7 @@ test('the checker passes sound markup and names each kind of fault', () => {
     '<table><caption>Standings</caption><thead><tr><th scope="col">Player</th></tr></thead><tbody><tr><td>Fen</td></tr></tbody></table>',
     '<span role="timer" aria-live="off">49:10</span>',
     '<button type="button" role="switch" aria-checked="false">Keep screen on</button>',
-    '<a href="/cube-commonwealth/drafts/">Drafts home</a>',
+    '<a href="/cube-commonwealth/drafts/">Lineup home</a>',
     '<details><summary data-act="more">More</summary><p>Text with a &gt; sign and a "quote".</p></details>',
     '<div tabindex="-1" data-part="main" title="a > b"></div>',
   ].join('');

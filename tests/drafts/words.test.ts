@@ -431,7 +431,7 @@ const TABLE_22_3: [string, string, () => string, string][] = [
     'S2',
     'notes',
     () => all(S2.notes),
-    'Pod sizes moved from the plan so fewer players sit at Cubes they avoid (Arcana and Bramble). / a2 sits at a Cube they marked to avoid. No seat plan with these Cubes does better. / With Cinder in place of Bramble, 0 players would sit at a Cube they marked to avoid (1 now) and 8 would get their first choice (15 now). You can switch to that lineup.',
+    'Pod sizes moved from the plan so fewer players sit at Cubes they avoid (Arcana and Bramble). / a2 sits at a Cube they marked to avoid. No seat plan with these Cubes does better. / With Cinder in place of Bramble, 0 players would sit at a Cube they marked to avoid (1 now) and 8 would get their first choice (15 now). You can switch to that slate.',
   ],
   ['S2', 'a2 player', () => say(S2.a2, S2.facts).player, `You are at Bramble, a Cube you marked to avoid. ${FORCED_PLAYER}`],
   [
@@ -464,7 +464,7 @@ const TABLE_22_3: [string, string, () => string, string][] = [
     'S3',
     'notes',
     () => all(S3.notes),
-    'Xan marked every Cube but one to avoid. / Pod sizes moved from the plan so fewer players sit at Cubes they avoid (Arcana and Bramble). / a2 and a3 sit at a Cube they marked to avoid. No seat plan with these Cubes does better. / With Cinder in place of Bramble, 1 player would sit at a Cube they marked to avoid (2 now) and 8 would get their first choice (11 now). You can switch to that lineup.',
+    'Xan marked every Cube but one to avoid. / Pod sizes moved from the plan so fewer players sit at Cubes they avoid (Arcana and Bramble). / a2 and a3 sit at a Cube they marked to avoid. No seat plan with these Cubes does better. / With Cinder in place of Bramble, 1 player would sit at a Cube they marked to avoid (2 now) and 8 would get their first choice (11 now). You can switch to that slate.',
   ],
   ['S3', 'a2 player', () => say(S3.a2, S3.facts).player, `You are at Bramble, a Cube you marked to avoid. ${FORCED_PLAYER}`],
   ['S3', 'Xan player', () => say(S3.Xan, S3.facts).player, 'You got your first choice, Bramble.'],
@@ -489,7 +489,7 @@ const TABLE_22_3: [string, string, () => string, string][] = [
     'S5',
     'note',
     () => one(S5.notes[2]),
-    'With Cinder in place of Arcana, 0 players would sit at a Cube they marked to avoid (1 now) and 1 would get their first choice (7 now). You can switch to that lineup.',
+    'With Cinder in place of Arcana, 0 players would sit at a Cube they marked to avoid (1 now) and 1 would get their first choice (7 now). You can switch to that slate.',
   ],
   ['S5', 'Xan player', () => say(S5.Xan, S5.facts).player, 'You are at Arcana, a Cube you marked to avoid. Arcana won the vote for the only pod.'],
   ['S5', 'Xan host', () => say(S5.Xan, S5.facts).host, 'Xan is at Arcana, a Cube Xan marked to avoid. Arcana won the vote for the only pod.'],
@@ -537,7 +537,7 @@ const TABLE_22_3: [string, string, () => string, string][] = [
     'a2 is at Bramble, a Cube a2 did not rank. a2 ranked only 1 Cube. Arcana had 6 open seats for 7 players, and the draw went to others.',
   ],
   ['S11', 'summary', () => summaryText(S11.totals), '0 of 8 players got their first choice and 8 ranked nothing.'],
-  ['S11', 'note', () => one(S11.notes[0]), 'Nobody ranked a Cube, so the lineup came from avoid marks and the draw.'],
+  ['S11', 'note', () => one(S11.notes[0]), 'Nobody ranked a Cube, so the Cubes that run came from avoid marks and the draw.'],
   [
     'S12',
     'summary',
@@ -548,13 +548,13 @@ const TABLE_22_3: [string, string, () => string, string][] = [
     'S12',
     'note',
     () => one(S12.notes[1]),
-    'With Thicket in place of Lantern, 0 players would sit at a Cube they marked to avoid (1 now) and 1 would get their first choice (7 now). You can switch to that lineup.',
+    'With Thicket in place of Lantern, 0 players would sit at a Cube they marked to avoid (1 now) and 1 would get their first choice (7 now). You can switch to that slate.',
   ],
   ['S12', 'Hal player', () => say(S12.Hal, S12.facts).player, 'You are at Lantern, a Cube you marked to avoid. Lantern won the vote for the only pod.'],
   ['S12b', 'Hal player', () => say(S12b.Hal, S12b.facts).player, 'You are at Lantern, a Cube you marked to avoid. The host chose Lantern for the only pod.'],
   ['S12b', 'Hal host', () => say(S12b.Hal, S12b.facts).host, 'Hal is at Lantern, a Cube Hal marked to avoid. The host chose Lantern for the only pod.'],
   ['S13', 'Yan player', () => say(S13.Yan, S13.facts).player, 'You got your second choice, Arcana. Bramble did not get enough votes to run.'],
-  ['S14', 'note', () => one(S14.notes[1]), 'A draw settled a tie between Arcana and Bramble. You can pick the lineup by hand.'],
+  ['S14', 'note', () => one(S14.notes[1]), 'A draw settled a tie between Arcana and Bramble. You can pick the Cube slate by hand.'],
   ['S14', 'Cal player', () => say(S14.Cal, S14.facts).player, 'You are at Arcana, a Cube you did not rank. Bramble tied for a pod and lost the tiebreak.'],
   ['S14', 'Cal host', () => say(S14.Cal, S14.facts).host, 'Cal is at Arcana, a Cube Cal did not rank. Bramble tied for a pod and lost the draw.'],
   [
@@ -567,7 +567,7 @@ const TABLE_22_3: [string, string, () => string, string][] = [
     'S15',
     'Ned player',
     () => say(S15.Ned, S15.facts).player,
-    'You are at Bramble, a Cube you marked to avoid. Nobody ranked a Cube, so the lineup came from avoid marks and the draw.',
+    'You are at Bramble, a Cube you marked to avoid. Nobody ranked a Cube, so the Cubes that run came from avoid marks and the draw.',
   ],
   [
     'S16',
@@ -814,7 +814,7 @@ test('reasonText: with one table, a player at a Cube they marked hears how the C
     vote: 'Arcana won the vote for the only pod.',
     tie: 'Arcana tied for the only pod and won the tiebreak.',
     host: 'The host chose Arcana for the only pod.',
-    'no-ballots': 'Nobody ranked a Cube, so the lineup came from avoid marks and the draw.',
+    'no-ballots': 'Nobody ranked a Cube, so the Cubes that run came from avoid marks and the draw.',
   };
   const seat = at('avoids-all-running', { avoided: true, ranked: 1, misses: [notRunning('B', 1, 'votes')] });
   for (const [lineupBy, sentence] of Object.entries(why)) {
@@ -942,10 +942,10 @@ test('noteText: every note code has its sentence', () => {
     'count-edge': [note('count-edge', true, [], [], [3, 2, 4]), 'One player fewer would make 2 pods. One more player would make 4 pods.'],
     'avoids-everything': [note('avoids-everything', true, ['u1']), 'Ash marked every Cube to avoid. Those marks are set aside.'],
     'avoids-all-but-one': [note('avoids-all-but-one', true, ['u1', 'u2']), 'Ash and Bay marked every Cube but one to avoid.'],
-    'no-ballots': [note('no-ballots', false), 'Nobody ranked a Cube, so the lineup came from avoid marks and the draw.'],
+    'no-ballots': [note('no-ballots', false), 'Nobody ranked a Cube, so the Cubes that run came from avoid marks and the draw.'],
     'lineup-by-draw': [
       note('lineup-by-draw', true, [], ['A', 'B', 'C']),
-      'A draw settled a tie between Arcana, Bramble and Cinder. You can pick the lineup by hand.',
+      'A draw settled a tie between Arcana, Bramble and Cinder. You can pick the Cube slate by hand.',
     ],
     'presets-took-lineup': [
       note('presets-took-lineup', false, [], ['C']),
@@ -963,7 +963,7 @@ test('noteText: every note code has its sentence', () => {
     'lock-on-avoided': [note('lock-on-avoided', true, ['u3']), 'Cove is placed at a Cube they marked to avoid.'],
     'fewer-avoids-lineup': [
       note('fewer-avoids-lineup', true, [], ['C', 'D', 'A', 'B'], [2, 3, 1, 9, 6]),
-      'With Cinder and Drift in place of Arcana and Bramble, 1 player would sit at a Cube they marked to avoid (3 now) and 6 would get their first choice (9 now). You can switch to that lineup.',
+      'With Cinder and Drift in place of Arcana and Bramble, 1 player would sit at a Cube they marked to avoid (3 now) and 6 would get their first choice (9 now). You can switch to that slate.',
     ],
   };
   assert.equal(Object.keys(table).length, 14);
@@ -1022,14 +1022,14 @@ test('words: a missing or empty name falls back to the id', () => {
       'p1 and u2 sit at a Cube they marked to avoid. No seat plan with these Cubes does better.',
       label,
     );
-    assert.equal(noteText(note('lineup-by-draw', true, [], ['A', 'B']), names), 'A draw settled a tie between A and B. You can pick the lineup by hand.', label);
+    assert.equal(noteText(note('lineup-by-draw', true, [], ['A', 'B']), names), 'A draw settled a tie between A and B. You can pick the Cube slate by hand.', label);
     assert.equal(pairingNoteText({ kind: 'rematch', a: 'p1', b: 'u2', times: 1 }, names), 'p1 and u2 meet again.', label);
     assert.equal(pairingNoteText({ kind: 'bye', player: 'u2', why: 'host' }, names), 'The host gave u2 the bye.', label);
   }
   // A map with some names uses them and falls back only for the others.
   const some: Names = { cubes: new Map([['A', 'Arcana']]), players: new Map([['p1', 'Wren']]) };
   assert.equal(noteText(note('lock-on-avoided', true, ['p1', 'u2']), some), 'Wren and u2 are placed at a Cube they marked to avoid.');
-  assert.equal(noteText(note('lineup-by-draw', true, [], ['A', 'Q']), some), 'A draw settled a tie between Arcana and Q. You can pick the lineup by hand.');
+  assert.equal(noteText(note('lineup-by-draw', true, [], ['A', 'Q']), some), 'A draw settled a tie between Arcana and Q. You can pick the Cube slate by hand.');
 });
 
 test('words: a code this version does not know gives a plain true sentence or nothing, and never throws', () => {

@@ -16,7 +16,7 @@ interface Props {
 const { part = true } = Astro.props;
 ---
 <header class="dr-bar">
-  <a class="dr-bar__home" href={PAGES.home} aria-label="Drafts home">
+  <a class="dr-bar__home" href={PAGES.home} aria-label={`${DRAFTS_APP.shortName} home`}>
     <svg class="dr-bar__mark" viewBox={MARK_VIEWBOX} width="28" height="28" aria-hidden="true" focusable="false">
       <path d={MARK_PATH} fill="currentColor" fill-rule="evenodd"></path>
     </svg>

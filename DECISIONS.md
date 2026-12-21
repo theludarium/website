@@ -944,3 +944,5 @@ Built on the branch `cube/drafts-pages`, still unlinked and `noindex`. The full 
 - **No service worker yet.** It waits on checks with real phones.
 - **Open: the script size limits.** The pages are larger than the limits the spec set, so the build check fails until the limits are raised or more code is split.
 - **The script size limits are raised** (Levi, 2026-12-21) to about 10% above what the finished pages measure: player 67 KB, host 130, start a draft 41, gallery 158, big screen 51. The first limits were guesses made before the pages existed. The check still fails a page that grows past its limit.
+- **The app is named The Ludarium Lineup, short name Lineup** (Levi, 2026-12-21). The short name is the Home Screen label. URLs and code names stay as they are.
+- **The app icon is "On the felt"** (Levi, 2026-12-21): The Ludarium mark in Parchment on Felt Green, with one chair lit in Lamplight. It is `felt-seat` in `icon.ts`; the three earlier drawings stay as choices.

@@ -7,10 +7,10 @@ import { MARK_PATH, TILE_PATH } from '../../../src/lib/brand.ts';
 import { DRAFTS_APP } from '../../../src/lib/drafts/client/app.ts';
 import type { IconName } from '../../../src/lib/drafts/client/app.ts';
 import { POISON_MARK } from '../../../src/lib/drafts/client/fixtures.ts';
-import { ICON_COLORS, ICON_FILES, ICON_SAFE_RADIUS, iconPicture, iconReach, iconSvg } from '../../../src/lib/drafts/client/icon.ts';
+import { ICON_COLORS, ICON_FILES, ICON_SAFE_RADIUS, iconGround, iconPicture, iconReach, iconSvg } from '../../../src/lib/drafts/client/icon.ts';
 import type { IconKind } from '../../../src/lib/drafts/client/icon.ts';
 
-const NAMES: IconName[] = ['cube-tile', 'lit-chair', 'mark'];
+const NAMES: IconName[] = ['cube-tile', 'lit-chair', 'felt-seat', 'mark'];
 const KINDS: IconKind[] = ['any', 'maskable', 'apple'];
 const COLORS = new Set<string>(Object.values(ICON_COLORS));
 const TAGS = new Set(['svg', 'rect', 'g', 'path']);
@@ -46,10 +46,12 @@ test('every icon and kind is a whole SVG document of shapes only, in the brand c
   }
 });
 
-test('the ground: rounded on any, a full Walnut square on maskable and apple', () => {
+test('the ground: rounded on any, a full square on maskable and apple; Felt Green for felt-seat, Walnut for the rest', () => {
   for (const name of NAMES) {
-    assert.match(iconSvg(name, 'any'), /^<svg[^>]*><rect width="512" height="512" rx="\d+" fill="#2B1E16"\/>/);
-    for (const kind of ['maskable', 'apple'] as const) assert.match(iconSvg(name, kind), /^<svg[^>]*><rect width="512" height="512" fill="#2B1E16"\/>/, `${name} ${kind}`);
+    const fill = name === 'felt-seat' ? ICON_COLORS.felt : ICON_COLORS.walnut;
+    assert.equal(iconGround(name), fill, name);
+    assert.match(iconSvg(name, 'any'), new RegExp(`^<svg[^>]*><rect width="512" height="512" rx="\\d+" fill="${fill}"/>`));
+    for (const kind of ['maskable', 'apple'] as const) assert.match(iconSvg(name, kind), new RegExp(`^<svg[^>]*><rect width="512" height="512" fill="${fill}"/>`), `${name} ${kind}`);
   }
 });
 
@@ -77,7 +79,7 @@ test('the art is centered, and the maskable art stays inside the safe circle', (
   assert.equal(ICON_SAFE_RADIUS, 0.4);
 });
 
-test('the three choices: a Cube of three faces, the mark with one lit chair, the plain mark', () => {
+test('the four choices: a Cube of three faces, the mark with one lit chair on Walnut and on Felt Green, the plain mark', () => {
   const cube = iconSvg('cube-tile', 'any');
   for (const color of [ICON_COLORS.parchment, ICON_COLORS.stone, ICON_COLORS.felt]) assert.equal(cube.split(`fill="${color}"`).length - 1, 1, `one face in ${color}`);
   assert.ok(cube.includes(TILE_PATH), 'the faces are cut to the tile');
@@ -93,10 +95,16 @@ test('the three choices: a Cube of three faces, the mark with one lit chair, the
   assert.equal(parts.length, 8, 'a tile, one table and six chairs');
   assert.ok(parts.slice(2).some((part) => `${part}Z` === chair), 'the lit shape is one of the six chairs');
 
+  const felt = iconSvg('felt-seat', 'any');
+  assert.ok(felt.includes(`d="${MARK_PATH}" fill="${ICON_COLORS.parchment}" fill-rule="evenodd"`));
+  assert.equal(felt.split(ICON_COLORS.lamplight).length - 1, 1, 'one chair is lit on the felt');
+  assert.ok(!felt.includes(ICON_COLORS.walnut), 'no Walnut on the felt icon');
+  assert.equal(felt.replace(ICON_COLORS.felt, ICON_COLORS.walnut), lit, 'the same art as lit-chair on another ground');
+
   const mark = iconSvg('mark', 'any');
   assert.ok(mark.includes(MARK_PATH));
   assert.ok(!mark.includes(ICON_COLORS.lamplight) && !mark.includes(ICON_COLORS.felt));
-  assert.equal(new Set(NAMES.map((name) => iconSvg(name, 'any'))).size, 3, 'three different drawings');
+  assert.equal(new Set(NAMES.map((name) => iconSvg(name, 'any'))).size, 4, 'four different drawings');
 });
 
 test('the icon files: 192 and 512 any, 512 maskable, and a 180 apple icon outside the manifest', () => {

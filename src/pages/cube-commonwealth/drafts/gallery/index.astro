@@ -8,6 +8,7 @@
 // Spec: docs/drafts/PAGES.md sections 2.1, 13.5 and 14.
 import DraftsBar from '@/components/drafts/DraftsBar.astro';
 import DraftsLayout from '@/layouts/DraftsLayout.astro';
+import { DRAFTS_APP } from '@/lib/drafts/client/app';
 import '@/styles/drafts/pod.css';
 import '@/styles/drafts/player.css';
 import '@/styles/drafts/host.css';
@@ -22,8 +23,8 @@ import '@/styles/drafts/print.css';
 import '@/styles/drafts/install.css';
 import '@/styles/drafts/record.css';
 ---
-<DraftsLayout title="Cube drafts gallery" description="Every Cube drafts screen drawn from recorded snapshots, for review before a real night." page="gallery">
-  <h1 class="dr-h1 dr-h1--page">Cube drafts gallery</h1>
+<DraftsLayout title={`${DRAFTS_APP.shortName} gallery`} description={`Every screen of ${DRAFTS_APP.name} drawn from recorded snapshots, for review before a real night.`} page="gallery">
+  <h1 class="dr-h1 dr-h1--page">{DRAFTS_APP.shortName} gallery</h1>
   <div class="dr-gallery">
     <div class="dr-gallery__controls" data-part="controls"></div>
     <div class="dr-gallery__stage">

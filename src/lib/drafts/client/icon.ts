@@ -74,14 +74,20 @@ function art(name: IconName): Safe {
     return html`<path d="${face(4)}" fill="${c.parchment}"/><path d="${face(2)}" fill="${c.stone}"/><path d="${face(0)}" fill="${c.felt}"/><path d="${SEAMS}" fill="none" stroke="${c.walnut}" stroke-width="1.1"/><path d="${FRAME}" fill="${c.walnut}" fill-rule="evenodd"/>`;
   }
   const mark = html`<path d="${MARK_PATH}" fill="${c.parchment}" fill-rule="evenodd"/>`;
-  return name === 'lit-chair' ? html`<path d="${CHAIR_PATH}" fill="${c.lamplight}"/>${mark}` : mark;
+  return name === 'lit-chair' || name === 'felt-seat' ? html`<path d="${CHAIR_PATH}" fill="${c.lamplight}"/>${mark}` : mark;
+}
+
+/** The color behind the art: Felt Green for 'felt-seat' ("On the felt"), Walnut for the rest. */
+export function iconGround(name: IconName): string {
+  return name === 'felt-seat' ? ICON_COLORS.felt : ICON_COLORS.walnut;
 }
 
 /** The ground and the art, in view box units. */
 function body(name: IconName, kind: IconKind): Safe {
   const scale = round((REACH[kind] * SIZE) / TILE_RADIUS);
   const shift = round(SIZE / 2 - MID * scale);
-  const ground = kind === 'any' ? html`<rect width="${SIZE}" height="${SIZE}" rx="${GROUND_RADIUS}" fill="${ICON_COLORS.walnut}"/>` : html`<rect width="${SIZE}" height="${SIZE}" fill="${ICON_COLORS.walnut}"/>`;
+  const fill = iconGround(name);
+  const ground = kind === 'any' ? html`<rect width="${SIZE}" height="${SIZE}" rx="${GROUND_RADIUS}" fill="${fill}"/>` : html`<rect width="${SIZE}" height="${SIZE}" fill="${fill}"/>`;
   return html`${ground}<g transform="translate(${shift} ${shift}) scale(${scale})">${art(name)}</g>`;
 }
 
@@ -92,7 +98,7 @@ export function iconSvg(name: IconName, kind: IconKind): string {
 
 /** The farthest art point from the center, as a share of the width. */
 export function iconReach(name: IconName, kind: IconKind): number {
-  void name; // All three icons sit inside the same tile.
+  void name; // Every icon sits inside the same tile.
   return (TILE_RADIUS * round((REACH[kind] * SIZE) / TILE_RADIUS)) / SIZE;
 }
 

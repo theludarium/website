@@ -383,7 +383,7 @@ export function hostNow(snapshot: Snapshot, names: Names, items: readonly Attent
       const back: NowAct = { act: HOST_ACT.unstage, label: 'Back to open', args: { id: flight.id } };
       // A plan made by another engine version cannot be seated (409 `restage`), so the one exit leads.
       if (flight.proposal !== null && flight.proposal.engine !== DRAFTS_ENGINE_VERSION) {
-        return { text: 'A seat plan is stored, made by another version of the drafts tool. Go back to open, then seat everyone.', main: back, also: [], pods: [], others: [] };
+        return { text: 'A seat plan is stored, made by another version of the app. Go back to open, then seat everyone.', main: back, also: [], pods: [], others: [] };
       }
       return { text: `A seat plan is stored.${summary}`, main: fire, also: [back], pods: [], others: [] };
     }

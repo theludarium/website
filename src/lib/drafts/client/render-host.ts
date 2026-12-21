@@ -156,7 +156,7 @@ export const HOST_LABEL = {
   backToOpen: 'Back to open',
   planHead: 'A seat plan is stored',
   planStale: 'Players or rankings changed since this plan was made.',
-  planOld: 'This seat plan was made by another version of the drafts tool. Go back to open, then seat everyone from the preview.',
+  planOld: 'This seat plan was made by another version of the app. Go back to open, then seat everyone from the preview.',
   planReload: 'This page is out of date. Reload it, then seat everyone again.',
   podsLabel: 'Pods',
   podsAuto: 'Auto',

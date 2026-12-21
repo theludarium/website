@@ -112,8 +112,8 @@ test('every big screen act is its key behind screen-, and none is a player, host
 });
 
 test('the app facts the manifest reads: a known icon, brand colors, a plain description, no short path yet', () => {
-  assert.ok(['cube-tile', 'lit-chair', 'mark'].includes(DRAFTS_APP.icon));
-  assert.equal(DRAFTS_APP.icon, 'cube-tile');
+  assert.ok(['cube-tile', 'lit-chair', 'felt-seat', 'mark'].includes(DRAFTS_APP.icon));
+  assert.equal(DRAFTS_APP.icon, 'felt-seat');
   assert.equal(DRAFTS_APP.background, '#F6EFE3');
   assert.equal(DRAFTS_APP.theme, '#2B1E16');
   assert.ok(DRAFTS_APP.description.length > 20 && DRAFTS_APP.description.length <= 160);

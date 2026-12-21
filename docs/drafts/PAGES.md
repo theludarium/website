@@ -131,7 +131,7 @@ Host page:
 
 ## 3. The player page
 
-One static `<h1>` ("Cube Commonwealth drafts") stays in the built HTML for `check-seo`. Inside a draft the draft title is the main `<h2>`.
+One static `<h1>` (the app name, "The Ludarium Lineup") stays in the built HTML for `check-seo`. Inside a draft the draft title is the main `<h2>`.
 
 Frame inside a draft: a top bar (back to home, the draft title, a "You: Juniper" chip and, when this device holds a host link for the draft, a "Host" chip that opens the host page in one tap), an optional banner, the main area, a status line, and a bottom tab bar with **Now, Pod, Standings, Cubes**. The tab bar is hidden on the join screen. A Practice chip shows on every screen of a practice draft.
 
@@ -569,7 +569,7 @@ The engine runs in this page only: `stageFlight`, and from M2 the tools in `fix.
 - **Seat everyone** (M1), the one Lamplight button. Its confirm says "Seat 14 players at 2 pods: Lantern and Thicket. Players see their seats at once. This cannot be undone." The confirm always takes the pod count and each Cube from the preview, never from a guess, and repeats the engine's notes (for example the too-few-Cubes note). The engine makes one pod up to 11 players, then the count nearest 8 a pod, held to one Cube a pod, so 12 players with one Cube are one pod and 12 with three Cubes are two pods of 6; fixtures cover both. It sends `{ action: 'fire', flightId }`. Fire works from an open flight, so M1 has no plan step.
 - The Cubes on offer, with **Add a Cube** (`{ action: 'add-cube', libraryId }` or `{ action: 'add-cube', name }`) and **Remove** (`{ action: 'remove-cube', cubeId }`). M1, because the QR goes up before the Cube owners arrive. Both stop once seats are out (409 `fired`).
 - **Pods: Auto, or a number** (`{ action: 'set-flight', flightId, podCount: n or null }`). M1, so a host can ask for one pod of 12. The preview reruns on the answer.
-- The vote chart from `tallies`, and lineup cards from `alternatives` with their price. M2.
+- The vote chart from `tallies`, and Cube slate cards from `alternatives` with their price. A slate is the set of Cubes that run. The code, the wire fields and the codes still call it a `lineup`. M2.
 - **Change the plan** (M2), each change previewed in the browser first:
 
 | Control | Sends |
@@ -577,7 +577,7 @@ The engine runs in this page only: `stageFlight`, and from M2 the tools in `fix.
 | Pick the Cubes that run | `{ action: 'set-flight', flightId, lineup: [cubeId, ...] }`; **Let the vote choose** sends `lineup: null` |
 | Place a player at a Cube | `{ action: 'set-flight', flightId, locks: [...] }` (the whole list each time; `[]` clears) |
 | Feature a player | `{ action: 'set-flight', flightId, featured: { playerId, cubeId } }`, or `featured: null` |
-| Use the lineup with fewer avoided seats | `set-flight` with that lineup, then `stage` |
+| Use the slate with fewer avoided seats | `set-flight` with that slate, then `stage` |
 | Plan seats | `{ action: 'stage', flightId }` |
 
 **A seat plan is stored (staged).** M1 never makes one, but handles one it finds: it shows the plan's summary, **Seat everyone**, **Start anyway** after 409 `stale-proposal`, and **Back to open** (`{ action: 'unstage', flightId }`). The rest is M2:
@@ -1030,7 +1030,7 @@ Served at `/cube-commonwealth/drafts/manifest.webmanifest`. Every owner choice i
 
 Head tags in `DraftsLayout`, only when `DRAFTS_APP.installable` is true: the manifest link, a 180 px opaque `apple-touch-icon`, `apple-mobile-web-app-title`. Always: `viewport-fit=cover` and `theme-color` per scheme.
 
-**The manifest link and the install hint stay off until the owner picks the name and icon** (`DRAFTS_APP.installable = false`). iPhone freezes the name and icon at install, and Chrome asks users to approve later changes, so no install prompt or hint is shown for a placeholder. The manifest endpoint, the icon endpoints and `icon.ts` are built in M3 with the rest of the install work, once the owner has picked; M1 carries only the `DRAFTS_APP` constants. One thing a page cannot stop: iPhone's Add to Home Screen works on any page with no manifest, takes the name from `<title>` and a screenshot for the icon, and gives the app its own storage. So page titles stay short and plain, and the device list has that case (install early, then join by code).
+**The manifest link and the install hint stay off until the owner picks the name and icon** (`DRAFTS_APP.installable = false`; the name was picked on 2026-12-21). iPhone freezes the name and icon at install, and Chrome asks users to approve later changes, so no install prompt or hint is shown for a placeholder. The manifest endpoint, the icon endpoints and `icon.ts` are built in M3 with the rest of the install work, once the owner has picked; M1 carries only the `DRAFTS_APP` constants. One thing a page cannot stop: iPhone's Add to Home Screen works on any page with no manifest, takes the name from `<title>` and a screenshot for the icon, and gives the app its own storage. So page titles stay short and plain, and the device list has that case (install early, then join by code).
 
 ### 8.2 Service worker: none in Stage 2
 
@@ -1139,7 +1139,7 @@ The builder checks each sentence against `DATA-AND-API.md` sections 3, 4 and 9 b
 
 ### 10.5 The Fan Content note
 
-A new `src/components/drafts/FanContentNotice.astro`, in the footer of every drafts page through `DraftsLayout`, on the big screen in a corner, and in the footer of every printed sheet. It uses the policy wording from `src/components/keepers/KeepersNotice.astro` with "Cube Commonwealth drafts" as the subject and without the Scryfall sentence; "Fan Content Policy" links to Wizards' page as that component does. Where Cube pictures show, each keeps its "Art by" line. The app name and icon carry no Wizards marks.
+A new `src/components/drafts/FanContentNotice.astro`, in the footer of every drafts page through `DraftsLayout`, on the big screen in a corner, and in the footer of every printed sheet. It uses the policy wording from `src/components/keepers/KeepersNotice.astro` with the app name, "The Ludarium Lineup", as the subject and without the Scryfall sentence; "Fan Content Policy" links to Wizards' page as that component does. Where Cube pictures show, each keeps its "Art by" line. The app name and icon carry no Wizards marks.
 
 ## 11. Accessibility and performance
 
@@ -1303,7 +1303,7 @@ Known limits of an M1 pilot night, to tell the host: there is no co-host link an
 
 ### 13.3 M2: hosts can fix anything
 
-Every host action in the contract is reachable: rename; lineup, placed and featured players; plan seats, the review with the engine tools, all nine seat edits, the fewer-avoids lineup; take out, move, change a pod's Cube with the swap, re-pair, seat order; co-host links with a QR, turn a link off, rescue (the take-over form on the host page, section 4.7); settings, delete; flags and the activity list; the fix window in full; every 409 flow with two hosts acting at once. For players: change my name, leave. Back closes sheets.
+Every host action in the contract is reachable: rename; slate, placed and featured players; plan seats, the review with the engine tools, all nine seat edits, the fewer-avoids slate; take out, move, change a pod's Cube with the swap, re-pair, seat order; co-host links with a QR, turn a link off, rescue (the take-over form on the host page, section 4.7); settings, delete; flags and the activity list; the fix window in full; every 409 flow with two hosts acting at once. For players: change my name, leave. Back closes sheets.
 
 Small server changes that travel with M2: refuse timer actions on a finished pod; one shared lib helper for "take players who left out of the plan", used by fire and by the page; the "16 of 15 in line" wording (pass the staged player count, or reword with `ordinal`); a Cube swap with no spare Cube (an optional `swapWith: podId` on `set-pod-cube`, or `add-cube` let through after fire for a Cube that only `set-pod-cube` will use; pick one when M2 is planned); and the engine and shared sentences reworded to say pod, ranking and seat plan (`words.ts`, `STAGE_MESSAGES`, `CHECK_MESSAGES`, `EDIT_MESSAGES` and a few `DRAFT_MESSAGES`), with their tests and the error table in `DATA-AND-API.md` (question 19).
 
@@ -1445,7 +1445,7 @@ M2 kept the rule: new files, one owner each, and the M1 owners add the joining l
 | Step 0 | `model.ts`, `acts.ts`, `actions.ts`, `store.ts`, `host-text.ts`, the page shells | edit | the M2 sheets, form fields and model fields; 60 new host acts and 5 new player acts; the M2 body builders; `flagsHidden` and `hideFlag`; `HOST_PAGE_MESSAGES`; the five new style sheets |
 | Server | `src/server/drafts/pods.ts`, `engine-io.ts`, `src/lib/drafts/words.ts`, `night.ts`, `fix.ts`, `validate.ts`, `shared.ts`, `types.ts` | edit | `swapWith`, the timer refusal on a finished pod, the shared "players who left" helper, the pod, ranking and seat plan wording |
 | Plan | `src/lib/drafts/client/host-plan.ts` | new | `planExtras`, `reviewPlan`, `seatTools`, `tableTools`, `moveCheckFor`, `planKeptKey`, `locksWith`, `locksWithout`, `addEdits`, `planChanges`, `lineupTry`, and `planModel`, the one call that fills the plan fields of the host model for the controller, the gallery and the tests |
-| Plan | `src/lib/drafts/client/render-host-plan.ts`, `src/styles/drafts/host-plan.css` | new | the review card, the vote chart, the lineup, place, seat, seat-move and table sheets, the fire sheet's extras |
+| Plan | `src/lib/drafts/client/render-host-plan.ts`, `src/styles/drafts/host-plan.css` | new | the review card, the vote chart, the slate, place, seat, seat-move and table sheets, the fire sheet's extras |
 | Fixes | `src/lib/drafts/client/host-fixes.ts` | new | the re-pair draft and its preview, seat order, Cube choices, move targets, what a pod still allows |
 | Fixes | `src/lib/drafts/client/render-host-fixes.ts`, `src/styles/drafts/host-fixes.css` | new | the seat row tools, the Fix menu's tools, the pod-cube, move, re-pair, seat order and rename sheets, the rename form |
 | Links | `src/lib/drafts/client/host-links.ts` | new | link room, who a revoke reaches, the close choices, the settings check, `canDelete`, `rescueRefusal` |
@@ -1497,9 +1497,9 @@ Frozen in step 0. `PlayerId`, `CubeId`, `Round`, `Match`, `MatchResult`, `Result
 ```ts
 // src/lib/drafts/client/app.ts
 export const DRAFTS_APP = {
-  name: 'Cube Commonwealth Drafts',    // owner question 1
-  shortName: 'Cube Drafts',            // owner question 1
-  icon: 'cube-tile',                   // owner question 2: 'cube-tile' | 'lit-chair' | 'mark'
+  name: 'The Ludarium Lineup',         // the owner chose it on 2026-12-21
+  shortName: 'Lineup',                 // the Home Screen label
+  icon: 'felt-seat',                   // chosen 2026-12-21: 'cube-tile' | 'lit-chair' | 'felt-seat' | 'mark'
   scope: '/cube-commonwealth/drafts/', // owner question 3
   id: '/cube-commonwealth/drafts/',
   startUrl: '/cube-commonwealth/drafts/',
@@ -2008,7 +2008,7 @@ Constants the owner may change, each in one place (`app.ts`): `DRAFTS_APP.name`,
 
 ```ts
 // app.ts
-export type IconName = 'cube-tile' | 'lit-chair' | 'mark';
+export type IconName = 'cube-tile' | 'lit-chair' | 'felt-seat' | 'mark';
 export const INSTALL = { hideDays: 30, homeAtDrafts: 2 } as const;
 export const SCREEN = { doorCheckMs: 60_000, codeDoorCheckMs: 300_000, startCardMs: 60_000, pageMs: 12_000, podsPerPage: 4, chime: true } as const;
 
@@ -2100,8 +2100,8 @@ Each has a default the build uses until the owner says otherwise.
 
 | # | Question | Default |
 | --- | --- | --- |
-| 1 | App name and short name (`DRAFTS_APP.name`, `shortName`) | "Cube Commonwealth Drafts" and "Cube Drafts". Others: "Commonwealth Draft Table" and "Draft Table"; "Cube Night" and "Cube Night". No Wizards marks in any of them. |
-| 2 | The icon (`DRAFTS_APP.icon`) | `cube-tile`: the hex tile seen as a Cube, three faces in Parchment, Stone and Felt Green on a Walnut ground. It is the Ludarium tile and a Cube at once, and it does not look like the Game Night Madness icon. Second choice, `lit-chair`: the hex tile with one of its six chairs lit in Lamplight ("your seat"). Fallback, `mark`: the Ludarium mark in Parchment on Walnut. |
+| 1 | App name and short name (`DRAFTS_APP.name`, `shortName`) | **Answered 2026-12-21 (Levi):** the name is "The Ludarium Lineup" and the short name, the Home Screen label, is "Lineup". No Wizards marks in either. URLs and code names stay as they are. The first default was "Cube Commonwealth Drafts" and "Cube Drafts". |
+| 2 | The icon (`DRAFTS_APP.icon`) | **Answered 2026-12-21 (Levi): `felt-seat`, "On the felt".** The Ludarium mark in Parchment on a Felt Green ground, with one of its six chairs lit in Lamplight ("your seat"). The earlier choices stay drawn. First default was `cube-tile`: the hex tile seen as a Cube, three faces in Parchment, Stone and Felt Green on a Walnut ground. It is the Ludarium tile and a Cube at once, and it does not look like the Game Night Madness icon. Second choice, `lit-chair`: the hex tile with one of its six chairs lit in Lamplight ("your seat"). Fallback, `mark`: the Ludarium mark in Parchment on Walnut. |
 | 3 | App scope (`DRAFTS_APP.scope`) | Drafts only. One Cube Commonwealth app would pull in the calendar and Library pages, which carry GA4, the consent banner and sign-up forms and would first need the slim layout and the strict policy. |
 | 4 | A short typed address, `theludarium.com/drafts` | Yes, in M3. One redirect line; printed under the code on the door sign. The QR keeps the full address. |
 | 5 | A preview database for review (`SETUP.md` step 12) | Yes, once. With it, the phone checks run on a preview before the merge. Without it, review before the merge is the gallery, the demo and local runs, and the phone checks run on a production practice draft after the merge, while the pages are unlinked. |

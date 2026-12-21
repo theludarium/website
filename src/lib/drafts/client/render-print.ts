@@ -7,6 +7,7 @@
 import type { PodView, PublicView } from '../shared.ts';
 import type { Match, Names, PlayerId, Round, StandingRow } from '../types.ts';
 import { HOST_ACT } from './acts.ts';
+import { DRAFTS_APP } from './app.ts';
 import { html, raw } from './html.ts';
 import type { Safe } from './html.ts';
 import { qrSvg } from './qr.ts';
@@ -42,7 +43,7 @@ export const PRINT_LABEL = {
   whyNoPods: 'Nobody has a seat yet.',
   whyNoRound: 'No round has pairings yet.',
   whyNoResults: 'No round has been played yet.',
-  brand: 'Cube Commonwealth drafts',
+  brand: DRAFTS_APP.name,
   joinHead: 'Join the draft',
   codeLabel: 'Door code',
   noQr: 'The QR code could not be drawn. Type the door code.',
@@ -80,7 +81,7 @@ export const PRINT_LABEL = {
   blankSecond: 'Player 2',
   printed: 'Printed',
   version: 'version',
-  fan: 'Cube Commonwealth drafts is unofficial Fan Content permitted under the Fan Content Policy. Not approved or endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC.',
+  fan: `${DRAFTS_APP.name} is unofficial Fan Content permitted under the Fan Content Policy. Not approved or endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC.`,
 } as const satisfies Readonly<Record<string, string>>;
 
 const L = PRINT_LABEL;
