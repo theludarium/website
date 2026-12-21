@@ -15,7 +15,8 @@ import { plain } from '../../../src/lib/drafts/client/html.ts';
 import type { HostModel, HostSheet, HostUi } from '../../../src/lib/drafts/client/model.ts';
 import { HOST_LABEL, keyOf, qrPicture, renderHost } from '../../../src/lib/drafts/client/render-host.ts';
 import type { Parts } from '../../../src/lib/drafts/client/render-host.ts';
-import { hostLink, joinLink } from '../../../src/lib/drafts/client/route.ts';
+import { PRINT_SHEETS, printView } from '../../../src/lib/drafts/client/render-print.ts';
+import { hostLink, joinLink, screenLink } from '../../../src/lib/drafts/client/route.ts';
 import { qrMatrix } from '../../../src/lib/drafts/client/qr.ts';
 import { namesOf } from '../../../src/lib/drafts/client/select.ts';
 import type { Snapshot } from '../../../src/lib/drafts/shared.ts';
@@ -44,7 +45,7 @@ const TOKEN = 'Tk'.repeat(21) + 'T';
 const TAGS = new Set([
   'svg', 'defs', 'radialGradient', 'stop', 'circle', 'line', 'text', 'g', 'polygon', 'path', 'rect',
   'div', 'span', 'p', 'ol', 'ul', 'li', 'button', 'table', 'caption', 'thead', 'tbody', 'tr', 'th', 'td', 'details', 'summary', 'dl', 'dt', 'dd',
-  'time', 'article', 'section', 'aside', 'header', 'figure', 'figcaption', 'h2', 'h3', 'h4', 'img', 'a', 'strong', 'label', 'input',
+  'time', 'article', 'section', 'aside', 'header', 'footer', 'figure', 'figcaption', 'br', 'h2', 'h3', 'h4', 'img', 'a', 'strong', 'label', 'input',
 ]);
 
 function ui(over: Partial<HostUi> = {}): HostUi {
@@ -1014,4 +1015,80 @@ test('M2: the More tab holds the links, the settings and the activity list, and 
   check(plan, 'plan-edited seats');
   for (const act of [HOST_ACT.seatOpen, HOST_ACT.tableOpen, HOST_ACT.stage, HOST_ACT.fire, HOST_ACT.unstage, HOST_ACT.tableAdd]) assert.ok(acts(plan, 'seats.plan').includes(act), `the plan offers ${act}`);
   assert.match(words(plan, 'seats.plan'), /No seat yet/);
+});
+
+// ---------- M3: the print view, and the big screen link ----------
+
+test('M3: the print view takes the main area on every moment, for every sheet, and reads only the public view', () => {
+  for (const m of MOMENTS) {
+    const snapshot = m.views.host;
+    if (snapshot.host === null || snapshot.host === undefined) continue;
+    for (const sheet of PRINT_SHEETS) {
+      const parts = renderHost(modelOf(snapshot, { ui: { tab: 'more', print: { sheet, round: null } } }));
+      check(parts, `${m.name} print ${sheet}`);
+      const main = parts.main?.html ?? '';
+      assert.ok(main.includes('class="dr-h-view dr-stack dr-print-view"'), `${m.name}: the print view is drawn (${sheet})`);
+      assert.ok(acts(parts, 'main').includes(HOST_ACT.printNow) && acts(parts, 'main').includes(HOST_ACT.printBack) && acts(parts, 'main').includes(HOST_ACT.printPick), `${m.name}: Print, Back and the sheet picker`);
+      assert.ok(parts.nav !== null, `${m.name}: the tabs stay, so one tap leaves the print view`);
+      // The same snapshot with everything private taken off draws the same paper: nothing of `host` or `me` is read.
+      const door = snapshot.host.door;
+      const bare = printView({
+        view: { ...snapshot, host: null, me: null } as Snapshot,
+        version: snapshot.version,
+        door: snapshot.draft.status === 'live' && door.key !== null && door.code !== null ? { key: door.key, code: door.code } : null,
+        origin: ORIGIN,
+        nowMs: Date.parse(snapshot.now),
+        pick: { sheet, round: null },
+      });
+      assert.equal(main, bare.html, `${m.name}: paper is drawn from the public view alone (${sheet})`);
+      // The door key is never text, and the code is text on the door sign only.
+      if (door.key !== null) assert.ok(!main.includes(door.key), `${m.name}: the door key is not written on ${sheet}`);
+      if (door.code !== null && sheet !== 'door') assert.ok(!plain(parts.main ?? { html: '' }).includes(door.code), `${m.name}: the door code is on the door sign only (${sheet})`);
+    }
+  }
+  // Without the host part there is no print view at all.
+  const lost = renderHost(modelOf(moment('seated').views.stranger, { ui: { print: { sheet: 'seats', round: null } } }));
+  assert.ok(!(lost.main?.html ?? '').includes('dr-print'));
+});
+
+test('M3: a poisoned snapshot prints as text', () => {
+  for (const name of ['seated', 'round-1-open', 'three-pods-done']) {
+    for (const sheet of PRINT_SHEETS) check(renderHost(modelOf(poisonNames(moment(name).views.host), { ui: { print: { sheet, round: null } } })), `${name} poisoned print ${sheet}`, true);
+  }
+});
+
+test('M3: the Door tab and the More tab hold the room rows, and the screen link is never drawn', () => {
+  const live = moment('round-1-open').views.host;
+  const door = live.host?.door;
+  assert.ok(door !== undefined && door.key !== null && door.code !== null);
+  const doorTab = renderHost(modelOf(live, { ui: { tab: 'door' } }));
+  assert.ok(acts(doorTab, 'door.qr').includes(HOST_ACT.screenLink));
+  assert.match(doorTab['door.qr']?.html ?? '', new RegExp(`data-act="${HOST_ACT.print}"[^>]*data-value="door"|data-value="door"[^>]*data-act="${HOST_ACT.print}"`));
+  const more = renderHost(modelOf(live, { ui: { tab: 'more' } }));
+  assert.ok(acts(more, 'main').includes(HOST_ACT.screenLink) && acts(more, 'main').includes(HOST_ACT.print));
+  // A closed draft still prints its record, and has no screen link to send.
+  const closed = renderHost(modelOf(moment('closed').views.host, { ui: { tab: 'more' } }));
+  assert.ok(acts(closed, 'main').includes(HOST_ACT.print) && !acts(closed).includes(HOST_ACT.screenLink));
+  const closedDoor = renderHost(modelOf(moment('closed').views.host, { ui: { tab: 'door' } }));
+  assert.ok(!acts(closedDoor).includes(HOST_ACT.screenLink) && !acts(closedDoor).includes(HOST_ACT.print));
+  // The Door tab works the door out as the sheet does: a live draft whose door has no key offers no link and no sign.
+  const noKey = { ...live, host: live.host === null ? null : { ...live.host, door: { ...live.host.door, key: null } } };
+  const bare = renderHost(modelOf(noKey, { ui: { tab: 'door' } }));
+  assert.ok(!acts(bare).includes(HOST_ACT.screenLink) && !acts(bare).includes(HOST_ACT.print));
+
+  // The sheet: Copy and Share build the link at the tap. No paint holds the screen link, on any tab.
+  const whole = screenLink(ORIGIN, live.draft.slug, door.key, door.code);
+  for (const tab of TABS) {
+    const parts = renderHost(modelOf(live, { ui: { tab, sheet: { kind: 'screen-link' }, note: 'Copied.' } }));
+    check(parts, `screen-link sheet on ${tab}`);
+    assert.ok(parts.sheet !== null && /<h3\b/.test(parts.sheet.html));
+    assert.ok(acts(parts, 'sheet').includes(HOST_ACT.screenCopy) && acts(parts, 'sheet').includes(HOST_ACT.screenShare) && acts(parts, 'sheet').includes(HOST_ACT.closeSheet));
+    assert.ok(!parts.sheet.html.includes(door.key) && !plain(parts.sheet).includes(door.code), 'no key and no code in the sheet');
+    assert.ok(!all(parts).includes(whole) && !all(parts).includes(`c=${door.code}`), `${tab}: the screen link is in no paint`);
+    assert.match(parts.sheet.html, new RegExp(`<a class="button button--ghost" href="/cube-commonwealth/drafts/screen/#d=${live.draft.slug}" target="_blank" rel="noopener">`));
+    assert.equal((parts.sheet.html.match(/Copied\./g) ?? []).length, 1, 'the note is said once');
+  }
+  // On a closed draft the sheet says there is no link and offers no Copy.
+  const none = renderHost(modelOf(moment('closed').views.host, { ui: { sheet: { kind: 'screen-link' } } }));
+  assert.ok(none.sheet !== null && !acts(none, 'sheet').includes(HOST_ACT.screenCopy));
 });

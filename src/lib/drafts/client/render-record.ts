@@ -24,6 +24,7 @@ export const RECORD_LABEL = {
   tied: 'tied for first',
   noPlay: 'no rounds played',
   noWinner: 'no winner',
+  notFinished: 'not finished',
   night: 'Whole night',
   history: 'Every round',
   round: 'Round',
@@ -37,7 +38,7 @@ export const RECORD_LABEL = {
 
 const L = RECORD_LABEL;
 
-/** `closedAt` and `fixesUntil` are epoch milliseconds. `eventWinner` is a handle, or null with one pod or no final standings. */
+/** `closedAt` and `fixesUntil` are epoch milliseconds. `winners` lists finished pods only. `eventWinner` is a handle, or null with one pod or while the standings are not final. */
 export type RecordFacts = {
   status: 'closed' | 'frozen';
   players: number;
@@ -75,6 +76,9 @@ function leaders(rows: readonly StandingRow[]): StandingRow[] {
   return top.some((row) => row.points > 0) ? top : [];
 }
 
+/** A pod names a winner only once it is finished: a draft closed in the middle of a round has leaders, not winners. */
+const podDone = (pod: PodView): boolean => pod.state?.finished === true || pod.status === 'finished';
+
 const roundsOf = (pod: PodView): number => (Array.isArray(pod.state?.rounds) ? pod.state.rounds.length : 0);
 
 /** The facts of a record, or null while the draft is live. */
@@ -85,13 +89,14 @@ export function recordFacts(view: PublicView, names: Names): RecordFacts | null 
   const closedAt = Number.isFinite(parsed) ? parsed : null;
   const winners: RecordFacts['winners'] = [];
   for (const pod of view.pods) {
-    if (roundsOf(pod) === 0) continue;
+    if (roundsOf(pod) === 0 || !podDone(pod)) continue;
     for (const row of leaders(pod.standings.rows)) {
       winners.push({ podId: pod.id, table: pod.table, cube: names.cubes.get(pod.cubeId) || '', name: playerName(names, row.player) });
     }
   }
   const played = view.pods.some((pod) => roundsOf(pod) > 0);
-  const event = view.standings !== null && played ? leaders(view.standings) : [];
+  // The whole night has a winner only once its standings are final.
+  const event = view.standings !== null && played && view.standingsFinal === true ? leaders(view.standings) : [];
   return {
     status,
     players: view.players.length,
@@ -137,12 +142,13 @@ function mineLine(view: PublicView, me: PlayerId | null): string | null {
   return null;
 }
 
-/** One line per pod: 'Pod 1, Thicket: Fen won'. A pod that never played says so. */
+/** One line per pod: 'Pod 1, Thicket: Fen won'. A pod that never played, or was closed before its last round ended, says so. */
 function winnerLines(view: PublicView, names: Names, facts: RecordFacts): string[] {
   const lines = view.pods.map((pod) => {
     const cube = names.cubes.get(pod.cubeId) || '';
     const where = `Pod ${pod.table}${cube === '' ? '' : `, ${cube}`}`;
     if (roundsOf(pod) === 0) return `${where}: ${L.noPlay}`;
+    if (!podDone(pod)) return `${where}: ${L.notFinished}`;
     const who = facts.winners.filter((winner) => winner.podId === pod.id).map((winner) => winner.name);
     if (who.length === 0) return `${where}: ${L.noWinner}`;
     return `${where}: ${listOf(who)} ${who.length === 1 ? L.won : L.tied}`;

@@ -4,7 +4,8 @@
 // known bad markup. The drafts style sheets are read for a focus ring that is never taken away without another, for
 // controls under 44 px, and for motion outside a reduced-motion guard. The screen reader pass on real devices stays
 // with the owner (docs/drafts/SETUP.md).
-// The join step adds the M3 renders (renderScreen, printView, installSheet, renderOwner) to the list in this file.
+// The M3 renders are in the list too: the big screen, the print view, the install help, the room rows and the
+// owner's drafts page.
 // Spec: docs/drafts/PAGES.md sections 11.1 and 12.1.
 // Run: node --test tests/drafts/client/a11y.test.ts
 import assert from 'node:assert/strict';
@@ -16,16 +17,23 @@ import { previewOpen } from '../../../src/lib/drafts/client/host-engine.ts';
 import { closeBlockers } from '../../../src/lib/drafts/client/host-now.ts';
 import { planModel } from '../../../src/lib/drafts/client/host-plan.ts';
 import type { Safe } from '../../../src/lib/drafts/client/html.ts';
-import type { HostModel, HostSheet, HostUi, NewModel, Pending, PlayerModel, PlayerSheet, PlayerUi } from '../../../src/lib/drafts/client/model.ts';
+import type { InstallHelp } from '../../../src/lib/drafts/client/install.ts';
+import type { HostModel, HostSheet, HostUi, NewModel, Pending, PlayerModel, PlayerSheet, PlayerUi, ScreenModel } from '../../../src/lib/drafts/client/model.ts';
 import { renderHost } from '../../../src/lib/drafts/client/render-host.ts';
+import { doorRoomButtons, roomSection, screenLinkSheet } from '../../../src/lib/drafts/client/render-host-room.ts';
+import { installCard, installLine, installMenuItem, installSheet } from '../../../src/lib/drafts/client/render-install.ts';
 import { renderNew } from '../../../src/lib/drafts/client/render-new.ts';
+import { renderOwner } from '../../../src/lib/drafts/client/render-owner.ts';
+import type { OwnerUi } from '../../../src/lib/drafts/client/render-owner.ts';
 import { renderPlayer } from '../../../src/lib/drafts/client/render-player.ts';
+import { PRINT_SHEETS, printView } from '../../../src/lib/drafts/client/render-print.ts';
 import { recordHead, roundHistory } from '../../../src/lib/drafts/client/render-record.ts';
+import { renderScreen } from '../../../src/lib/drafts/client/render-screen.ts';
 import { hostLink } from '../../../src/lib/drafts/client/route.ts';
 import { namesOf, playerPhase } from '../../../src/lib/drafts/client/select.ts';
 import type { Door } from '../../../src/lib/drafts/client/store.ts';
 import type { PublicCube } from '../../../src/lib/cube-library.ts';
-import type { Snapshot } from '../../../src/lib/drafts/shared.ts';
+import type { OwnerList, Snapshot } from '../../../src/lib/drafts/shared.ts';
 import { a11yFaults, ACT_TAGS, SHELL_IDS } from './a11y.ts';
 
 const ROOT = new URL('../../../', import.meta.url);
@@ -356,7 +364,105 @@ test('the start page: every step and state passes', () => {
 });
 
 // ---------- the M3 renders ----------
-// The join step adds renderScreen, printView, installSheet and renderOwner here, each as one paint per state.
+
+function screenModel(snapshot: Snapshot | null, over: Partial<ScreenModel> = {}): ScreenModel {
+  const nowMs = snapshot === null ? 1_800_000_000_000 : Date.parse(snapshot.now) || 1_800_000_000_000;
+  return { slug: snapshot === null ? null : SLUG, pinned: null, snapshot, trouble: null, ui: { started: true, sound: true, code: '', fieldError: null, busy: false, hold: null, later: false }, net: { conn: 'ok', lastGoodAt: nowMs - 6000 }, offsetMs: 0, nowMs, origin: ORIGIN, door: null, doorState: 'ok', library: null, ...over };
+}
+
+test('M3, the big screen: every moment, door state and start state passes', () => {
+  const faults = collector();
+  const keyed = { key: 'AbCdEfGhIjKlMnOpQrStUv', code: 'K7M2Q' };
+  for (const m of MOMENTS) {
+    for (const [who, snapshot] of [['stranger', m.views.stranger], ['host link in this browser', m.views.host]] as const) {
+      faults.read(paint(renderScreen(screenModel(snapshot))), `${m.name}, screen, ${who}, no door`);
+      faults.read(paint(renderScreen(screenModel(snapshot, { door: keyed }))), `${m.name}, screen, ${who}, key door`);
+      faults.read(paint(renderScreen(screenModel(snapshot, { door: { key: null, code: 'K7M2Q' } }))), `${m.name}, screen, ${who}, typed code`);
+      faults.read(paint(renderScreen(screenModel(snapshot, { door: keyed, doorState: 'changed' }))), `${m.name}, screen, ${who}, changed door`);
+      faults.read(paint(renderScreen(screenModel(snapshot, { door: keyed, ui: { started: false, sound: false, code: 'K7', fieldError: 'No open draft has that code.', busy: false, hold: null, later: false } }))), `${m.name}, screen, ${who}, before Start, a refused code`);
+      faults.read(paint(renderScreen(screenModel(snapshot, { door: keyed, net: { conn: 'offline', lastGoodAt: null }, pinned: snapshot.pods[0]?.id ?? null }))), `${m.name}, screen, ${who}, offline, one pod pinned`);
+    }
+  }
+  faults.read(paint(renderScreen(screenModel(null))), 'screen, start view');
+  faults.read(paint(renderScreen(screenModel(null, { slug: SLUG }))), 'screen, opening');
+  for (const trouble of ['gone', 'not-set-up', 'preview', 'unavailable'] as const) faults.read(paint(renderScreen(screenModel(null, { slug: SLUG, trouble }))), `screen, trouble ${trouble}`);
+  assert.ok(faults.paints() > 250, `${faults.paints()} screen paints read`);
+  assert.deepEqual(faults.list(), []);
+});
+
+test('M3, paper: the print view passes for every sheet on every moment, with and without a door', () => {
+  const faults = collector();
+  for (const m of MOMENTS) {
+    const view = m.views.stranger;
+    const nowMs = Date.parse(view.now) || 1_800_000_000_000;
+    for (const sheet of PRINT_SHEETS) {
+      for (const door of [{ key: 'AbCdEfGhIjKlMnOpQrStUv', code: 'K7M2Q' }, null]) {
+        for (const round of [null, 1]) faults.read(printView({ view, version: view.version, door, origin: ORIGIN, nowMs, pick: { sheet, round } }).html, `${m.name}, print ${sheet}, round ${round}, ${door === null ? 'no door' : 'a door'}`);
+      }
+    }
+  }
+  assert.ok(faults.paints() > 500, `${faults.paints()} print paints read`);
+  assert.deepEqual(faults.list(), []);
+});
+
+test('M3, the print view and the room rows pass inside the host console', () => {
+  const faults = collector();
+  for (const m of MOMENTS) {
+    const snapshot = m.views.host;
+    for (const sheet of PRINT_SHEETS) faults.read(paint(renderHost(hostModel(snapshot, { ui: { print: { sheet, round: null } } }))), `${m.name}, host, print ${sheet}`);
+  }
+  for (const live of [true, false]) {
+    for (const hasDoor of [true, false]) {
+      faults.read(`${doorRoomButtons({ live, hasDoor })?.html ?? ''}${roomSection({ live, hasDoor }).html}`, `room rows, live ${live}, door ${hasDoor}`);
+      faults.read(screenLinkSheet({ slug: SLUG, hasDoor, note: live ? 'Copied.' : null }).html, `screen link sheet, door ${hasDoor}`);
+    }
+  }
+  assert.deepEqual(faults.list(), []);
+});
+
+test('M3, install help: the row, the line, the card and every sheet pass', () => {
+  const faults = collector();
+  const helps: (InstallHelp | null)[] = [{ way: 'prompt' }, { way: 'ios-safari' }, { way: 'ios-other' }, null];
+  for (const help of helps) {
+    const where = `install, ${help?.way ?? 'no help'}`;
+    faults.read(installSheet(help).html, `${where}, sheet`);
+    faults.read(`${installMenuItem(help)?.html ?? ''}${installLine(true)?.html ?? ''}${installCard(true)?.html ?? ''}`, `${where}, rows`);
+    // Inside the page: the Me sheet row, the home card and the Done line, as the player page paints them.
+    for (const m of MOMENTS) {
+      for (const sheet of [{ kind: 'me' }, { kind: 'install' }] as const) faults.read(paint(renderPlayer({ ...playerModel(m.views.player, { ui: { sheet } }), install: help, installNudge: { done: true, home: true } })), `${m.name}, player, ${where}, sheet ${sheet.kind}`);
+    }
+    faults.read(paint(renderPlayer({ ...playerModel(null, { slug: null }), install: help, installNudge: { done: true, home: true } })), `home, ${where}`);
+  }
+  assert.deepEqual(faults.list(), []);
+});
+
+const OWNER_LIST: OwnerList = {
+  checks: [{ ok: true, says: 'The drafts database is bound.' }, { ok: false, says: 'The host key is not set.' }],
+  drafts: [
+    { id: '41', slug: SLUG, title: 'Thursday Cube night', status: 'live', createdHow: 'key', practice: false, players: 12, createdAt: '2026-12-15T19:00:00.000Z', closesAt: '2026-12-16T07:00:00.000Z', closedAt: null },
+    { id: '40', slug: 'not a slug', title: 'Practice', status: 'frozen', createdHow: 'open', practice: true, players: 0, createdAt: 'not a date', closesAt: '2026-11-16T07:00:00.000Z', closedAt: '2026-11-16T05:00:00.000Z' },
+  ],
+  errors: [{ id: '7', route: 'POST /api/drafts/:slug', code: 'thrown', detail: 'Something went wrong.', draftId: '41', at: '2026-12-15T20:00:00.000Z' }, { id: '6', route: 'GET /api/drafts/:slug', code: 'thrown', detail: 'Gone.', draftId: '12', at: '2026-12-01T20:00:00.000Z' }],
+  cleanup: { closed: 1, frozen: 0, deleted: 2 },
+};
+
+test("M3, the owner's drafts page: every state passes", () => {
+  const faults = collector();
+  const nowMs = Date.parse('2026-12-15T21:00:00.000Z');
+  const empty: OwnerList = { checks: [], drafts: [], errors: [], cleanup: { failed: 'Clean-up could not run.' } };
+  const states: [string, OwnerUi][] = [
+    ['loading', { state: 'loading', list: null, message: null, confirmId: null, busy: false }],
+    ['auth', { state: 'auth', list: null, message: 'That token did not work.', confirmId: null, busy: false }],
+    ['failed', { state: 'failed', list: null, message: null, confirmId: null, busy: false }],
+    ['ready', { state: 'ready', list: OWNER_LIST, message: 'Deleted Practice.', confirmId: null, busy: false }],
+    ['ready, empty', { state: 'ready', list: empty, message: null, confirmId: null, busy: false }],
+    ['confirm', { state: 'ready', list: OWNER_LIST, message: null, confirmId: '41', busy: false }],
+    ['deleting', { state: 'ready', list: OWNER_LIST, message: null, confirmId: '41', busy: true }],
+    ['loading again', { state: 'loading', list: OWNER_LIST, message: null, confirmId: null, busy: true }],
+  ];
+  for (const [where, ui] of states) faults.read(paint(renderOwner(ui, nowMs, { timeZone: 'UTC' })), `owner page, ${where}`);
+  assert.deepEqual(faults.list(), []);
+});
 
 test('the record head and the round history pass on every moment', () => {
   const faults = collector();

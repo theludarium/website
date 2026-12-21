@@ -269,6 +269,10 @@ export type ScreenUi = {
   fieldError: string | null;
   /** A door lookup is out. */
   busy: boolean;
+  /** The server time of the "Hold this page" tap, which keeps the page of pods from turning; null while pages turn. */
+  hold: number | null;
+  /** The Start card was put away with "Not now". A quiet Start stays in the foot row. */
+  later: boolean;
 };
 
 /**

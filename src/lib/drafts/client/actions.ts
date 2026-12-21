@@ -2,7 +2,7 @@
 // (and `seen` for hosts) at the tap, and the policy row for each action. A sealed body is frozen and never changes:
 // a resend carries the same id and the same bytes (rule R3). Every body here is fed to the server's own readers in
 // `tests/drafts/client/actions.test.ts`. Spec: docs/drafts/PAGES.md sections 6.4 and 15.
-import { readResult } from '../pod.ts';
+import { readResult } from '../pod-read.ts';
 import { DRAFT_LIMITS } from '../shared.ts';
 import type { CreateBody, DoorBody, HostAction, PlayerAction, RescueBody, TimerOp } from '../shared.ts';
 import type { CubeId, Lock, MatchResult, PlayerId, ResultInput, SeatingEdit } from '../types.ts';

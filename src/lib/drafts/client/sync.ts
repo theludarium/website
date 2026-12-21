@@ -385,7 +385,8 @@ function adopt(w: Work, body: unknown, sentAt: number): boolean {
   if (s.page === 'player' || s.page === 'new') {
     if (next.host !== null) next = { ...next, host: null };
   } else if (s.page === 'screen') {
-    if (next.host !== null) next = { ...next, host: doorOnly(next.host) };
+    // Public data and the door only: the viewer's own part (a player cookie in this browser) is never kept here.
+    if (next.host !== null || next.me !== null) next = { ...next, me: null, host: next.host === null ? null : doorOnly(next.host) };
   } else if (next.host !== null) {
     // A host part counts only while this page holds a live link: after a 401 or a forget it is dropped.
     if (s.hostPart === 'live' || s.hostPart === 'behind') s.hostPart = 'live';

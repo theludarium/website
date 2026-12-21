@@ -2,16 +2,19 @@
 // and dist/_headers, and fails the build on anything the strict Content Security Policy would block or that does
 // not belong on these pages: an inline script, an event attribute, an outside script, analytics or a form from the
 // site chrome, any form at all in the static HTML (the script draws the ones these pages have), a `data:` asset, a broken drafts link, a script over its budget, a stray dynamic import, a page
-// that does not end with exactly one policy, or a page that search could index before the owner says so. The dev server applies no policy, so this is where such a fault shows.
+// that does not end with exactly one policy, a page that search could index before the owner says so, or (M3) a
+// web app manifest or an app icon that is missing, the wrong size or not what DRAFTS_APP says. The dev server applies no policy, so this is where such a fault shows.
 // The functions are pure and tested in tests/drafts/client/pages-check.test.ts and headers.test.ts.
 // Run: node scripts/drafts-pages-check.mjs [dist]
 // After a local build: npx astro build && node scripts/drafts-pages-check.mjs
-// Spec: docs/drafts/PAGES.md sections 7.2, 8.2, 11.2 and 12.2.
+// Spec: docs/drafts/PAGES.md sections 7.2, 8.1, 8.2, 11.2 and 12.2.
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { join, posix } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { gzipSync } from 'node:zlib';
 import { CSP, DRAFTS_APP } from '../src/lib/drafts/client/app.ts';
+import { ICON_FILES } from '../src/lib/drafts/client/icon.ts';
+import { MANIFEST_PATH, manifestFaults } from '../src/lib/drafts/client/manifest.ts';
 
 /** Every drafts page lives under this path. */
 export const DRAFTS_PATH = '/cube-commonwealth/drafts/';
@@ -338,6 +341,78 @@ export function scanHeaders(rules, page, origin = 'https://theludarium.com') {
   return [];
 }
 
+// ---------- the installable app (M3) ----------
+
+/** The eight bytes every PNG file starts with. */
+const PNG_SIGNATURE = [0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a];
+
+/** The width and height a PNG states in its first chunk, or null when the bytes are not a PNG. */
+export function pngSize(bytes) {
+  if (!bytes || bytes.length < 24) return null;
+  for (let i = 0; i < PNG_SIGNATURE.length; i += 1) if (bytes[i] !== PNG_SIGNATURE[i]) return null;
+  // Bytes 12 to 15 name the first chunk, which must be IHDR. Width and height follow, big-endian.
+  if (String.fromCharCode(bytes[12], bytes[13], bytes[14], bytes[15]) !== 'IHDR') return null;
+  const whole = (at) => ((bytes[at] << 24) | (bytes[at + 1] << 16) | (bytes[at + 2] << 8) | bytes[at + 3]) >>> 0;
+  return { width: whole(16), height: whole(20) };
+}
+
+/**
+ * The manifest and the icons, as built. `read` gives a built text file or null; `readBytes` gives a built file's
+ * bytes or null. The manifest must say exactly what DRAFTS_APP and ICON_FILES say, and each icon must be a PNG of
+ * its stated size. They are checked whether or not `installable` is on, so the switch is all that is left to turn.
+ */
+export function scanInstall(read, readBytes) {
+  const found = [];
+  const text = read(MANIFEST_PATH);
+  if (text === null) found.push(`the manifest is not built: ${MANIFEST_PATH}`);
+  else {
+    let manifest = null;
+    try {
+      manifest = JSON.parse(text);
+    } catch {
+      found.push(`the manifest is not JSON: ${MANIFEST_PATH}`);
+    }
+    if (manifest !== null) {
+      for (const fault of manifestFaults(manifest)) found.push(`manifest: ${fault}`);
+      for (const icon of Array.isArray(manifest.icons) ? manifest.icons : []) {
+        const src = typeof icon?.src === 'string' ? icon.src : '';
+        if (!ICON_FILES.some((row) => `${DRAFTS_PATH}${row.file}` === src)) found.push(`manifest: an icon that is not one of the built files: ${src}`);
+      }
+    }
+  }
+  for (const row of ICON_FILES) {
+    const path = `${DRAFTS_PATH}${row.file}`;
+    const bytes = readBytes(path);
+    if (bytes === null) {
+      found.push(`an app icon is not built: ${path}`);
+      continue;
+    }
+    const size = pngSize(bytes);
+    if (size === null) found.push(`an app icon is not a PNG: ${path}`);
+    else if (size.width !== row.size || size.height !== row.size) found.push(`an app icon is ${size.width} by ${size.height}, not ${row.size} by ${row.size}: ${path}`);
+  }
+  return found;
+}
+
+/**
+ * The head tags of one page. While `installable` is off no page links the manifest or the Home Screen icon, so no
+ * browser offers install under a placeholder name. Once it is on, every page links both, from the drafts home path.
+ */
+export function scanInstallLinks(html, installable) {
+  const found = [];
+  const links = tagsOf(html).filter((tag) => /^<link\b/i.test(tag));
+  const manifest = links.filter((tag) => (attr(tag, 'rel') ?? '').toLowerCase() === 'manifest');
+  const apple = links.filter((tag) => (attr(tag, 'rel') ?? '').toLowerCase() === 'apple-touch-icon');
+  if (!installable) {
+    if (manifest.length > 0) found.push('a manifest link while DRAFTS_APP.installable is off');
+    if (apple.length > 0) found.push('an apple-touch-icon link while DRAFTS_APP.installable is off');
+    return found;
+  }
+  if (manifest.length !== 1 || attr(manifest[0], 'href') !== MANIFEST_PATH) found.push(`the page must link the manifest once, at ${MANIFEST_PATH}`);
+  if (apple.length !== 1 || attr(apple[0], 'href') !== `${DRAFTS_PATH}apple-touch-icon.png`) found.push(`the page must link the Home Screen icon once, at ${DRAFTS_PATH}apple-touch-icon.png`);
+  return found;
+}
+
 // ---------- the run ----------
 
 /** Every HTML file under a folder, as paths from that folder. */
@@ -378,8 +453,19 @@ export function checkDist(dist) {
     found.push(...scripts.problems);
     if (rules) found.push(...scanHeaders(rules, page));
     found.push(...scanIndexing(html, page, DRAFTS_APP.listed));
+    found.push(...scanInstallLinks(html, DRAFTS_APP.installable));
     sizes.push(`${page}: ${(scripts.bytes / 1024).toFixed(1)} KB of script gzipped in ${scripts.files.length} files, budget ${(budgetFor(page) / 1024).toFixed(0)} KB`);
     for (const fault of found) problems.push(`${page}: ${fault}`);
+  }
+
+  // M3: the manifest and the icons are checked on any build that holds drafts pages.
+  if (files.length > 0) {
+    const readBytes = (path) => (isFile(join(dist, path)) ? readFileSync(join(dist, path)) : null);
+    for (const fault of scanInstall(read, readBytes)) problems.push(`${DRAFTS_PATH}: ${fault}`);
+    if (rules) {
+      const policies = headersFor(rules, `https://theludarium.com${MANIFEST_PATH}`).get('content-security-policy') ?? [];
+      if (policies.length !== 1) problems.push(`${MANIFEST_PATH}: ${policies.length} policies in _headers, there must be one`);
+    }
   }
 
   if (rules) {

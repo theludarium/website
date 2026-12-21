@@ -27,7 +27,7 @@ import type { Door, MineEntry, Prefs, StorageLike } from '@/lib/drafts/client/st
 import { pendingOf } from '@/lib/drafts/client/sync';
 import { messageFor, noticeText } from '@/lib/drafts/client/text';
 import type { PublicCube } from '@/lib/cube-library';
-import { readResult } from '@/lib/drafts/pod';
+import { readResult } from '@/lib/drafts/pod-read';
 import { DRAFT_LIMITS, DRAFT_MESSAGES } from '@/lib/drafts/shared';
 import type { PodView, Snapshot } from '@/lib/drafts/shared';
 import type { CubeId, MatchResult, PlayerId } from '@/lib/drafts/types';

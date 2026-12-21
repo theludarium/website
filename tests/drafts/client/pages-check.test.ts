@@ -14,6 +14,9 @@ import {
   checkDist,
   dynamicImports,
   gzipBytes,
+  pngSize,
+  scanInstall,
+  scanInstallLinks,
   scanIndexing,
   scanPage,
   scanScripts,
@@ -22,7 +25,9 @@ import {
   scriptGraph,
   staticImports,
 } from '../../../scripts/drafts-pages-check.mjs';
-import { PAGES } from '../../../src/lib/drafts/client/app.ts';
+import { DRAFTS_APP, PAGES } from '../../../src/lib/drafts/client/app.ts';
+import { ICON_FILES } from '../../../src/lib/drafts/client/icon.ts';
+import { draftsManifest, MANIFEST_PATH } from '../../../src/lib/drafts/client/manifest.ts';
 
 const BUILT = new Set<string>([PAGES.home, PAGES.host, PAGES.create, PAGES.gallery, '/cube-commonwealth/drafts/boot.js']);
 const isBuilt = (path: string): boolean => BUILT.has(path);
@@ -255,4 +260,72 @@ test('a folder with no build fails the check', () => {
   assert.ok(result.problems.length >= 2);
   assert.match(result.problems.join(' | '), /no built pages found/);
   assert.match(result.problems.join(' | '), /_headers is missing/);
+});
+
+// ---------- M3: the manifest and the app icons ----------
+
+/** The first 33 bytes of a PNG: the signature and an IHDR chunk that states this size. No picture follows. */
+function pngHead(width: number, height: number): Uint8Array {
+  const bytes = new Uint8Array(33);
+  bytes.set([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a, 0, 0, 0, 13, 0x49, 0x48, 0x44, 0x52]);
+  new DataView(bytes.buffer).setUint32(16, width);
+  new DataView(bytes.buffer).setUint32(20, height);
+  bytes.set([8, 6, 0, 0, 0], 24);
+  return bytes;
+}
+
+test('M3: a PNG states its size in its first chunk, and anything else is not a PNG', () => {
+  assert.deepEqual(pngSize(pngHead(1, 1)), { width: 1, height: 1 });
+  assert.deepEqual(pngSize(pngHead(512, 180)), { width: 512, height: 180 });
+  assert.equal(pngSize(new Uint8Array(40)), null);
+  assert.equal(pngSize(pngHead(1, 1).slice(0, 20)), null);
+  assert.equal(pngSize(new TextEncoder().encode('<svg xmlns="http://www.w3.org/2000/svg"></svg>')), null);
+  const noHeader = pngHead(1, 1);
+  noHeader[12] = 0x49;
+  noHeader[13] = 0x44;
+  noHeader[14] = 0x41;
+  noHeader[15] = 0x54;
+  assert.equal(pngSize(noHeader), null);
+  assert.equal(pngSize(null), null);
+});
+
+test('M3: the built manifest and icons must be what DRAFTS_APP and ICON_FILES say', () => {
+  const icons = new Map<string, Uint8Array>(ICON_FILES.map((row) => [`${PAGES.home}${row.file}`, pngHead(row.size, row.size)]));
+  const good = JSON.stringify(draftsManifest());
+  const run = (manifest: string | null, files: Map<string, Uint8Array> = icons): string[] => scanInstall((path: string) => (path === MANIFEST_PATH ? manifest : null), (path: string) => files.get(path) ?? null);
+
+  assert.deepEqual(run(good), []);
+  assert.match(run(null).join(' | '), /the manifest is not built/);
+  assert.match(run('{ not json').join(' | '), /the manifest is not JSON/);
+  // A changed field, such as a name the owner did not pick.
+  assert.match(run(JSON.stringify({ ...draftsManifest(), name: 'Another name' })).join(' | '), /manifest: /);
+  // A start address with a query string.
+  assert.ok(run(JSON.stringify({ ...draftsManifest(), start_url: `${DRAFTS_APP.startUrl}?source=pwa` })).length > 0);
+  // An icon from somewhere else.
+  const outside = { ...draftsManifest(), icons: draftsManifest().icons.map((icon, i) => (i === 0 ? { ...icon, src: 'https://example.com/icon.png' } : icon)) };
+  assert.match(run(JSON.stringify(outside)).join(' | '), /an icon that is not one of the built files/);
+  // A missing icon, a file that is not a PNG, and a PNG of the wrong size.
+  const first = `${PAGES.home}${ICON_FILES[0].file}`;
+  const without = new Map(icons);
+  without.delete(first);
+  assert.match(run(good, without).join(' | '), /an app icon is not built/);
+  assert.match(run(good, new Map(icons).set(first, new TextEncoder().encode('<svg></svg>'.padEnd(40)))).join(' | '), /an app icon is not a PNG/);
+  assert.match(run(good, new Map(icons).set(first, pngHead(64, 64))).join(' | '), /an app icon is 64 by 64, not 192 by 192/);
+  // The apple icon is checked too, though the manifest does not list it.
+  const apple = ICON_FILES.find((row) => row.purpose === null);
+  assert.ok(apple !== undefined && apple.size === 180);
+  const noApple = new Map(icons);
+  noApple.delete(`${PAGES.home}${apple.file}`);
+  assert.match(run(good, noApple).join(' | '), /apple-touch-icon\.png/);
+});
+
+test('M3: no page links the manifest until the owner turns install on, and then every page links it once', () => {
+  const linked = page('', `<link rel="manifest" href="${MANIFEST_PATH}"><link rel="apple-touch-icon" sizes="180x180" href="${PAGES.home}apple-touch-icon.png">`);
+  assert.deepEqual(scanInstallLinks(page(), false), []);
+  assert.equal(scanInstallLinks(linked, false).length, 2);
+  assert.deepEqual(scanInstallLinks(linked, true), []);
+  assert.equal(scanInstallLinks(page(), true).length, 2);
+  assert.equal(scanInstallLinks(page('', '<link rel="manifest" href="/manifest.webmanifest">'), true).length, 2);
+  // The switch is still off in this build.
+  assert.equal(DRAFTS_APP.installable, false);
 });

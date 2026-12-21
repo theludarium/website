@@ -450,7 +450,10 @@ export const NEW_ACT = {
   openConsole: 'open-console',
 } as const;
 
-/** Taps on the big screen (section 10.1). Each name starts with `screen-`, so none can be read as a player or host act. */
+/**
+ * Taps on the big screen (section 10.1). The host console has three acts that also start with `screen-` (the link
+ * sheet); no value is shared, and each page has its own handler.
+ */
 export const SCREEN_ACT = {
   /** The Start tap: unlocks the chime, asks for the wake lock and for full screen. */
   start: 'screen-start',
@@ -460,6 +463,10 @@ export const SCREEN_ACT = {
   sound: 'screen-sound',
   /** Drops this screen's door and goes back to the start view. */
   forget: 'screen-forget',
+  /** Holds the page of pods on show, or lets the pages turn again. */
+  hold: 'screen-hold',
+  /** "Not now": puts the Start card away without starting. */
+  later: 'screen-later',
 } as const;
 
 export type PlayerAct = (typeof PLAYER_ACT)[keyof typeof PLAYER_ACT];

@@ -15,6 +15,9 @@ import type { ClockNow } from './clock.ts';
 import { html, raw } from './html.ts';
 import type { Safe } from './html.ts';
 import { resultText } from './text.ts';
+import { ownerLine } from './render-bits.ts';
+
+export { ownerLine, qrCard } from './render-bits.ts';
 
 /** The words of the shared views. Each page's own labels live in its render file. */
 export const POD_LABEL = {
@@ -369,12 +372,6 @@ export function cubeDetail(library: PublicCube | null): string {
   return parts.join(', ');
 }
 
-/** "Fen's Cube", or empty with no owner. */
-export function ownerLine(owner: string): string {
-  const name = typeof owner === 'string' ? owner.trim() : '';
-  return name === '' ? '' : `${name}'s Cube`;
-}
-
 /**
  * One Cube: picture or tile, name, owner and one line of detail. The draft's own name and owner are the truth for
  * the night; the Library adds the picture, its credit, the detail and the list link (an `https:` link only).
@@ -463,7 +460,4 @@ export function rankEditor(
 
 // ---------- the QR card ----------
 
-/** Always a light card with dark modules, in both themes, with the typed code beside the QR. */
-export function qrCard(svg: Safe, opts: { code: string | null; caption: string }): Safe {
-  return html`<figure class="dr-pod-qr"><div class="dr-pod-qr__code">${svg}</div>${opts.code === null ? null : html`<p class="dr-code dr-pod-qr__typed">${opts.code}</p>`}<figcaption class="dr-pod-qr__caption">${opts.caption}</figcaption></figure>`;
-}
+// `qrCard` lives in render-bits.ts and is exported again above.

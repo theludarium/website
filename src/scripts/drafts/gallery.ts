@@ -4,10 +4,12 @@
 // draw it. The tab bar, the pod chips and the sheets answer taps, so a reviewer can walk a screen. Nothing else
 // does anything: a tap that would send a write on the real page is ignored here.
 // It also holds the QR check: the QR card for a recorded door, read back by the browser's own reader when it has one.
-// Spec: docs/drafts/PAGES.md sections 9.2, 13.5, 14 and 15.
-import { PAGES } from '@/lib/drafts/client/app';
-import { HOST_ACT, PLAYER_ACT } from '@/lib/drafts/client/acts';
-import type { HostAct, PlayerAct } from '@/lib/drafts/client/acts';
+// M3 adds five more things to look at: the big screen (each door state, rooms of 1 to 9 pods), the printed sheets,
+// the install help, the app icons and the owner's drafts page. Their door, list and errors are invented.
+// Spec: docs/drafts/PAGES.md sections 8, 9.2, 10, 13.5, 14 and 15.
+import { DRAFTS_APP, PAGES } from '@/lib/drafts/client/app';
+import type { IconName } from '@/lib/drafts/client/app';
+import { HOST_ACT, PLAYER_ACT, SCREEN_ACT } from '@/lib/drafts/client/acts';
 import { MOMENTS, moment, poisonNames } from '@/lib/drafts/client/fixtures';
 import type { Moment } from '@/lib/drafts/client/fixtures';
 import { previewOpen } from '@/lib/drafts/client/host-engine';
@@ -17,15 +19,22 @@ import type { PlanModel } from '@/lib/drafts/client/host-plan';
 import type { Preview } from '@/lib/drafts/client/host-engine';
 import { html, raw } from '@/lib/drafts/client/html';
 import type { Safe } from '@/lib/drafts/client/html';
-import type { HostModel, HostSheet, HostUi, Net, Pending, PlayerModel, PlayerPhase, PlayerSheet, PlayerUi } from '@/lib/drafts/client/model';
+import { ICON_FILES, iconPicture } from '@/lib/drafts/client/icon';
+import type { InstallHelp, InstallWay } from '@/lib/drafts/client/install';
+import type { HostModel, HostSheet, HostUi, Net, Pending, PlayerModel, PlayerPhase, PlayerSheet, PlayerUi, ScreenModel } from '@/lib/drafts/client/model';
 import { qrMatrix } from '@/lib/drafts/client/qr';
 import { qrPicture, renderHost } from '@/lib/drafts/client/render-host';
+import { installCard, installLine, installSheet } from '@/lib/drafts/client/render-install';
+import { OWNER_ACT, renderOwner } from '@/lib/drafts/client/render-owner';
 import { renderPlayer } from '@/lib/drafts/client/render-player';
+import { defaultPick, isPrintSheet, printView } from '@/lib/drafts/client/render-print';
+import type { PrintDoor, PrintPick } from '@/lib/drafts/client/render-print';
+import { renderScreen } from '@/lib/drafts/client/render-screen';
 import { qrCard } from '@/lib/drafts/client/render-pod';
 import { hostLink, joinLink } from '@/lib/drafts/client/route';
 import { playerPhase } from '@/lib/drafts/client/select';
 import type { HostLinkEntry, MineEntry } from '@/lib/drafts/client/store';
-import type { Snapshot } from '@/lib/drafts/shared';
+import type { OwnerList, Snapshot } from '@/lib/drafts/shared';
 import { onAct, onField, painter } from '@/scripts/drafts/dom';
 
 type Option = { value: string; label: string };
@@ -35,7 +44,41 @@ const VIEWERS: readonly Option[] = [
   { value: 'stranger', label: 'Player page: someone with only the link' },
   { value: 'contested', label: 'Player page: a phone that waits for a host' },
   { value: 'host', label: 'Host console' },
+  // M3. Each of these draws from the same recorded moments and sends nothing.
+  { value: 'screen', label: 'Big screen' },
+  { value: 'print', label: 'Printed sheets' },
+  { value: 'install', label: 'Install help' },
+  { value: 'icons', label: 'App icons' },
+  { value: 'owner', label: "The owner's drafts page" },
 ];
+
+/** M3: what the big screen knows of the door. The key and the code here are invented and open nothing. */
+const SCREEN_DOORS: readonly Option[] = [
+  { value: 'key', label: 'A screen link: QR joins in one scan' },
+  { value: 'code', label: 'A typed code: QR plus the code' },
+  { value: 'changed', label: 'The host made a new code' },
+  { value: 'none', label: 'No door: the code box' },
+  { value: 'start', label: 'The start view, no draft' },
+  { value: 'not-started', label: 'Before the Start tap' },
+];
+
+/** M3: how many pods the screen shows. The big rooms are built from the recorded pods, shown again with new numbers. */
+const SCREEN_ROOMS: readonly Option[] = [
+  { value: 'recorded', label: 'As recorded' },
+  { value: 'pin', label: 'One pod pinned' },
+  { value: '4', label: '4 pods, a 2 by 2 grid' },
+  { value: '9', label: '9 pods, pages of 4' },
+];
+
+const INSTALL_WAYS: readonly Option[] = [
+  { value: 'prompt', label: 'Android and laptops: an Install button' },
+  { value: 'ios-safari', label: 'iPhone Safari: three steps' },
+  { value: 'ios-other', label: 'Another iPhone browser' },
+  { value: 'none', label: 'No help to give' },
+];
+
+/** A made-up door for the big screen and the door sign. No draft was ever made with it. */
+const SAMPLE_DOOR = { key: 'GalleryDoorKeySample00', code: 'K7M2Q' } as const;
 
 const SCREENS: readonly Option[] = [
   { value: 'snapshot', label: 'What the snapshot gives' },
@@ -79,6 +122,7 @@ const PLAYER_SHEETS: readonly Option[] = [
   { value: 'rename', label: 'Change my name' },
   { value: 'leave', label: 'Leave the draft' },
   { value: 'held', label: 'A write that was not sent' },
+  { value: 'install', label: 'M3: add to Home Screen' },
 ];
 
 const HOST_SHEETS: readonly Option[] = [
@@ -112,6 +156,7 @@ const HOST_SHEETS: readonly Option[] = [
   { value: 'revoke', label: 'Turn off a host link' },
   { value: 'settings', label: 'Settings' },
   { value: 'save-link', label: 'Save your host link' },
+  { value: 'screen-link', label: 'M3: the big screen link' },
 ];
 
 const LINES: readonly Option[] = [
@@ -189,6 +234,11 @@ const HOST_OPENS: Readonly<Record<string, string>> = {
   [HOST_ACT.settingsOpen]: 'settings',
 };
 
+/** M3 viewers have no tab or sheet picker of the player page or the console. */
+const M3_VIEWERS: readonly string[] = ['screen', 'print', 'install', 'icons', 'owner'];
+/** These two need the width of a TV or a sheet of paper, so the frame goes as wide as the stage. */
+const WIDE_VIEWERS: readonly string[] = ['screen', 'print', 'owner'];
+
 const has = (options: readonly Option[], value: string): boolean => options.some((option) => option.value === value);
 
 const state = {
@@ -204,6 +254,16 @@ const state = {
   theme: 'device',
   extra: 'none',
   podId: null as string | null,
+  // M3.
+  door: 'key',
+  room: 'recorded',
+  way: 'prompt',
+  print: null as PrintPick | null,
+  started: true,
+  sound: true,
+  screenHold: null as number | null,
+  screenLater: false,
+  ownerConfirm: false,
   /** What the last tapped control named (a player, a pod, a pod number, a link), so the sheet it opens is about that. */
   subject: {} as { player?: string; pod?: string; value?: string; id?: string },
   more: false,
@@ -274,6 +334,8 @@ function playerSheet(snapshot: Snapshot | null): PlayerSheet | null {
       return { kind: 'leave' };
     case 'held':
       return { kind: 'held', id: HELD_ID };
+    case 'install':
+      return { kind: 'install' };
     default:
       return null;
   }
@@ -357,6 +419,9 @@ function playerModel(at: Moment): PlayerModel {
     mine: state.screen === 'home' ? mineFor(nowMs) : [],
     hostHere: false,
     standalone: false,
+    // M3: the install rows show here whatever `DRAFTS_APP.installable` says, so they can be reviewed before it is on.
+    install: { way: 'ios-safari' },
+    installNudge: { done: true, home: true },
     library: null,
     saveData: state.extra === 'save-data',
     origin: location.origin,
@@ -442,6 +507,8 @@ function hostSheet(snapshot: Snapshot): HostSheet | null {
       return { kind: 'link' };
     case 'scan':
       return { kind: 'scan' };
+    case 'screen-link':
+      return { kind: 'screen-link' };
     case 'held':
       return { kind: 'held', id: HELD_ID };
     default:
@@ -562,6 +629,97 @@ function hostModel(at: Moment): HostModel {
   };
 }
 
+// ---------- M3: the big screen, paper, install, icons, the owner page ----------
+
+/** A room of `count` pods for the screen, made by showing the recorded pods again under new numbers. */
+function roomOf(snapshot: Snapshot, count: number): Snapshot {
+  if (snapshot.pods.length === 0) return snapshot;
+  const pods = Array.from({ length: count }, (_, i) => {
+    const from = snapshot.pods[i % snapshot.pods.length];
+    return { ...from, id: String(900 + i), table: i + 1 };
+  });
+  return { ...snapshot, pods };
+}
+
+function screenModel(at: Moment): ScreenModel {
+  const recorded = dressed(at.views.stranger);
+  const nowMs = timeOf(recorded);
+  const start = state.door === 'start';
+  const rooms = Number(state.room);
+  const snapshot = start ? null : Number.isInteger(rooms) ? roomOf(recorded, rooms) : recorded;
+  const door = state.door === 'none' || start ? null : state.door === 'code' ? { key: null, code: SAMPLE_DOOR.code } : { ...SAMPLE_DOOR };
+  return {
+    slug: start ? null : recorded.draft.slug,
+    pinned: state.room === 'pin' ? (snapshot?.pods[0]?.id ?? null) : null,
+    snapshot,
+    trouble: null,
+    ui: { started: state.started && state.door !== 'not-started', sound: state.sound, code: '', fieldError: null, busy: false, hold: state.screenHold === null ? null : nowMs, later: state.screenLater },
+    net: netFor(nowMs),
+    offsetMs: 0,
+    nowMs,
+    origin: location.origin,
+    door,
+    doorState: state.door === 'changed' ? 'changed' : 'ok',
+    library: null,
+  };
+}
+
+/** The print view as the host console draws it: the public view and an invented door, never the host part. */
+function printParts(at: Moment): Record<string, Safe | null> {
+  const view = dressed(at.views.stranger);
+  const door: PrintDoor = view.draft.status === 'live' ? { ...SAMPLE_DOOR } : null;
+  const pick = state.print ?? defaultPick(view, door);
+  return { main: printView({ view, version: view.version, door, origin: location.origin, nowMs: timeOf(view), pick }) };
+}
+
+function installParts(): Record<string, Safe | null> {
+  const help: InstallHelp | null = state.way === 'none' ? null : { way: state.way as InstallWay };
+  return {
+    main: html`<div class="dr-stack"><p class="dr-hint">The card on the home view, then the one line on the Done screen. The sheet is beside this frame.</p>${installCard(true)}${installLine(true)}</div>`,
+    sheet: html`<div class="dr-p-sheet dr-stack">${installSheet(help)}</div>`,
+  };
+}
+
+const ICON_NAMES: readonly IconName[] = ['cube-tile', 'lit-chair', 'mark'];
+
+/** All three icon choices as drawn by icon.ts, then the files this build serves for the chosen one. */
+function iconParts(): Record<string, Safe | null> {
+  return {
+    main: html`<div class="dr-stack"><section class="card dr-stack"><h2 class="dr-label">The three choices</h2><ul class="dr-g-icons" role="list">${ICON_NAMES.map(
+      (name) => html`<li class="dr-g-icon">${iconPicture(name, `The ${name} icon`)}<span>${name}${name === DRAFTS_APP.icon ? ' (chosen)' : ''}</span></li>`,
+    )}</ul><p class="dr-hint">One word in DRAFTS_APP.icon picks the icon.</p></section><section class="card dr-stack"><h2 class="dr-label">The files of the chosen icon</h2><ul class="dr-g-icons" role="list">${ICON_FILES.map(
+      (row) => html`<li class="dr-g-icon"><img src="${PAGES.home}${row.file}" width="96" height="96" alt="${row.file}" loading="lazy" /><span>${row.file}, ${row.size} px, ${row.kind}</span></li>`,
+    )}</ul><p class="dr-hint">Android crops the maskable file to a circle or a rounded square. iPhone rounds the corners of the apple file.</p></section></div>`,
+  };
+}
+
+/** An invented list for the owner page. No draft, title or error here is real. */
+function ownerList(nowMs: number): OwnerList {
+  const iso = (hoursAgo: number): string => new Date(nowMs - hoursAgo * 3_600_000).toISOString();
+  return {
+    checks: [
+      { ok: true, says: 'The drafts database is bound and its tables are in place.' },
+      { ok: true, says: 'The host key is set.' },
+      { ok: false, says: 'The human check secret is not set, so open creation is off.' },
+    ],
+    drafts: [
+      { id: '41', slug: 'K7M2QX9BTW', title: state.names === 'hostile' ? '<img src=x onerror=alert(1)> night' : 'Thursday Cube night', status: 'live', createdHow: 'key', practice: false, players: 12, createdAt: iso(3), closesAt: iso(-9), closedAt: null },
+      { id: '40', slug: 'B7M2QX9BTW', title: 'Practice run', status: 'closed', createdHow: 'open', practice: true, players: 8, createdAt: iso(50), closesAt: iso(38), closedAt: iso(40) },
+      { id: '39', slug: 'C7M2QX9BTW', title: 'Last month', status: 'frozen', createdHow: 'key', practice: false, players: 16, createdAt: iso(700), closesAt: iso(688), closedAt: iso(690) },
+    ],
+    errors: [
+      { id: '7', route: 'POST /api/drafts/:slug', code: 'thrown', detail: 'An invented error line, to show how one reads.', draftId: '41', at: iso(1) },
+      { id: '6', route: 'GET /api/drafts/:slug', code: 'thrown', detail: 'Another invented line, from a draft that is gone.', draftId: '12', at: iso(30) },
+    ],
+    cleanup: { closed: 1, frozen: 0, deleted: 2 },
+  };
+}
+
+function ownerParts(nowMs: number): Record<string, Safe | null> {
+  const parts = renderOwner({ state: 'ready', list: ownerList(nowMs), message: null, confirmId: state.ownerConfirm ? '41' : null, busy: false }, nowMs);
+  return { main: html`<div class="dr-stack do">${parts.msg}${parts.checks}${parts.cleanup}${parts.drafts}${parts.errors}</div>`, sheet: parts.confirm ?? null };
+}
+
 // ---------- the QR check ----------
 
 type Reader = { detect(source: HTMLCanvasElement): Promise<{ rawValue?: string }[]> };
@@ -637,8 +795,10 @@ function controls(at: Moment | null): Safe {
   return html`<section class="card dr-gallery__card"><div class="dr-gallery__picks">${picker('moment', 'Moment', moments, state.moment)}${picker('viewer', 'Who is looking', viewers, state.viewer)}</div><details class="dr-gallery__more" data-gallery-more${state.choices ? raw(' open') : null}><summary>${CONTROL_WORDS.more}</summary><div class="dr-gallery__picks">${
     host
       ? html`${picker('hostTab', 'Tab', HOST_TABS, state.hostTab)}${picker('hostSheet', 'Sheet', HOST_SHEETS, state.hostSheet)}`
-      : html`${picker('screen', 'Screen', SCREENS, state.screen)}${picker('tab', 'Tab', PLAYER_TABS, state.tab)}${picker('sheet', 'Sheet', PLAYER_SHEETS, state.sheet)}`
-  }${picker('line', 'The line to the server', LINES, state.line)}${picker('names', 'Names', NAMES, state.names)}${picker('theme', 'Theme', THEMES, state.theme)}${picker('extra', 'Extra', EXTRAS, state.extra)}</div></details></section>`;
+      : M3_VIEWERS.includes(state.viewer)
+        ? null
+        : html`${picker('screen', 'Screen', SCREENS, state.screen)}${picker('tab', 'Tab', PLAYER_TABS, state.tab)}${picker('sheet', 'Sheet', PLAYER_SHEETS, state.sheet)}`
+  }${state.viewer === 'screen' ? html`${picker('door', 'Screen: the door', SCREEN_DOORS, state.door)}${picker('room', 'Screen: the room', SCREEN_ROOMS, state.room)}` : null}${state.viewer === 'install' ? picker('way', 'Install: the browser', INSTALL_WAYS, state.way) : null}${picker('line', 'The line to the server', LINES, state.line)}${picker('names', 'Names', NAMES, state.names)}${picker('theme', 'Theme', THEMES, state.theme)}${picker('extra', 'Extra', EXTRAS, state.extra)}</div></details></section>`;
 }
 
 /** Below the frame on a phone, beside it on a laptop: what the gallery is, the QR check and the way home. */
@@ -648,7 +808,26 @@ function extras(at: Moment | null): Safe {
 
 // ---------- drawing ----------
 
-const EMPTY_FRAME: Readonly<Record<string, Safe | null>> = { top: null, banner: null, strip: null, main: null, side: null, status: null, tabs: null, nav: null, sheet: null };
+const EMPTY_FRAME: Readonly<Record<string, Safe | null>> = { top: null, banner: null, strip: null, main: null, side: null, status: null, tabs: null, nav: null, sheet: null, 'screen.door': null, 'screen.code': null, 'screen.fresh': null };
+
+function partsFor(at: Moment): Readonly<Record<string, Safe | null>> {
+  switch (state.viewer) {
+    case 'host':
+      return renderHost(hostModel(at));
+    case 'screen':
+      return renderScreen(screenModel(at));
+    case 'print':
+      return printParts(at);
+    case 'install':
+      return installParts();
+    case 'icons':
+      return iconParts();
+    case 'owner':
+      return ownerParts(timeOf(at.views.stranger));
+    default:
+      return renderPlayer(playerModel(at));
+  }
+}
 
 let paints: { paint(parts: Record<string, Safe | null>): void } | null = null;
 
@@ -660,11 +839,13 @@ function draw(): void {
     parts = { main: html`<section class="card"><p>No moment is recorded yet.</p></section>` };
   } else {
     try {
-      parts = state.viewer === 'host' ? renderHost(hostModel(at)) : renderPlayer(playerModel(at));
+      parts = partsFor(at);
     } catch {
       parts = { main: html`<section class="card"><p>This view could not be drawn from this moment.</p></section>` };
     }
   }
+  // The big screen, a sheet of paper and the owner's tables need more room than a phone.
+  if (stage !== null) stage.toggleAttribute('data-gallery-wide', WIDE_VIEWERS.includes(state.viewer));
   // Every outer slot is named, so what the last view left behind is cleared.
   paints.paint({ ...EMPTY_FRAME, ...parts, controls: controls(at), extras: extras(at) });
 }
@@ -672,14 +853,32 @@ function draw(): void {
 function setTheme(): void {
   const top = document.documentElement;
   if (state.theme === 'light' || state.theme === 'dark') top.dataset.theme = state.theme;
+  // The big screen is always dark on the real page (section 5.8), so it is dark here unless a theme is picked.
+  else if (state.viewer === 'screen') top.dataset.theme = 'dark';
   else delete top.dataset.theme;
 }
 
 /** The taps a reviewer can use to walk a screen. Every other act is ignored: the gallery sends nothing. */
-function act(name: PlayerAct | HostAct, el: HTMLElement): void {
+function act(name: string, el: HTMLElement): void {
   const data = el.dataset;
   const host = state.viewer === 'host';
-  if (name === PLAYER_ACT.tab) {
+  // M3: the print picker, the Start tap and the sound switch answer here. Print itself does nothing in the gallery.
+  if (state.viewer === 'print') {
+    if (name !== HOST_ACT.printPick || !isPrintSheet(data.value)) return;
+    const round = Number(data.round);
+    state.print = { sheet: data.value, round: data.round !== undefined && Number.isInteger(round) && round >= 1 ? round : null };
+  } else if (state.viewer === 'screen') {
+    if (name === SCREEN_ACT.start) {
+      state.started = true;
+      if (state.door === 'not-started') state.door = 'key';
+    } else if (name === SCREEN_ACT.sound) state.sound = !state.sound;
+    else if (name === SCREEN_ACT.hold) state.screenHold = state.screenHold === null ? Date.now() : null;
+    else if (name === SCREEN_ACT.later) state.screenLater = true;
+    else return;
+  } else if (state.viewer === 'owner') {
+    state.ownerConfirm = name === OWNER_ACT.remove;
+  } else if (M3_VIEWERS.includes(state.viewer)) return;
+  else if (name === PLAYER_ACT.tab) {
     const value = data.value ?? '';
     if (host && has(HOST_TABS, value)) state.hostTab = value;
     else if (!host && has(PLAYER_TABS, value)) state.tab = value;
@@ -712,6 +911,11 @@ function act(name: PlayerAct | HostAct, el: HTMLElement): void {
   else if (!host && name === PLAYER_ACT.drop) state.sheet = 'drop';
   else if (!host && name === PLAYER_ACT.phoneHelp) state.sheet = 'phone-help';
   else if (!host && name === PLAYER_ACT.pickName) state.sheet = 'pick-name';
+  else if (host && name === HOST_ACT.screenLink) state.hostSheet = 'screen-link';
+  else if (host && name === HOST_ACT.print) {
+    state.viewer = 'print';
+    state.print = isPrintSheet(data.value) ? { sheet: data.value, round: null } : null;
+  } else if (!host && name === PLAYER_ACT.installOpen) state.sheet = 'install';
   else return;
   draw();
 }
@@ -721,6 +925,7 @@ function pick(field: string, value: string): void {
     case 'moment':
       if (!MOMENTS.some((item) => item.name === value)) return;
       state.moment = value;
+      state.print = null;
       state.podId = null;
       state.subject = {};
       if (state.viewer === 'contested' && momentNow()?.views.contested === null) state.viewer = 'player';
@@ -728,6 +933,22 @@ function pick(field: string, value: string): void {
     case 'viewer':
       if (!has(VIEWERS, value)) return;
       state.viewer = value;
+      state.print = null;
+      state.ownerConfirm = false;
+      setTheme();
+      break;
+    case 'door':
+      if (!has(SCREEN_DOORS, value)) return;
+      state.door = value;
+      state.started = true;
+      break;
+    case 'room':
+      if (!has(SCREEN_ROOMS, value)) return;
+      state.room = value;
+      break;
+    case 'way':
+      if (!has(INSTALL_WAYS, value)) return;
+      state.way = value;
       break;
     case 'screen':
       if (!has(SCREENS, value)) return;
@@ -776,7 +997,7 @@ const stage = document.querySelector<HTMLElement>('.dr-gallery');
 if (stage !== null) {
   const page = new AbortController();
   paints = painter(stage);
-  onAct<PlayerAct | HostAct>(stage, (name, el) => act(name, el), page.signal);
+  onAct<string>(stage, (name, el) => act(name, el), page.signal);
   onField(stage, (field, value) => pick(field, value), page.signal);
   state.choices = typeof window.matchMedia === 'function' && window.matchMedia(WIDE).matches;
   // `toggle` does not bubble, so it is caught on the way down. The next paint then draws the block as it was left.

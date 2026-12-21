@@ -85,7 +85,7 @@ import type { Prefs, StorageLike } from '@/lib/drafts/client/store';
 import { pendingOf } from '@/lib/drafts/client/sync';
 import { messageFor, noticeText } from '@/lib/drafts/client/text';
 import { cleanDoorCode, isId } from '@/lib/drafts/codes';
-import { MAX_ROUNDS } from '@/lib/drafts/pod';
+import { MAX_ROUNDS } from '@/lib/drafts/pod-read';
 import { DRAFT_LIMITS, DRAFT_MESSAGES, DRAFTS_ENGINE_VERSION } from '@/lib/drafts/shared';
 import type { HostFlightView, PodView, Snapshot } from '@/lib/drafts/shared';
 import type { CubeId, PlayerId, SeatingEdit } from '@/lib/drafts/types';
@@ -137,6 +137,7 @@ const SAID = {
   notCopied: 'Could not copy. Press and hold the text to copy it.',
   noDoor: 'The door has no link right now.',
   noScreenLink: 'There is no screen link to send right now.',
+  screenNotCopied: 'Could not copy the screen link. On the screen, open the screen page and type the door code.',
   noWake: 'This device will not keep the screen on.',
   forgot: 'This device forgot the host link.',
   seatsOut: 'Seats are out. Players see them now.',
@@ -917,17 +918,18 @@ function start(root: HTMLElement): void {
     return screenLink(location.origin, snap.draft.slug, door.key, door.code);
   }
 
-  async function copyText(text: string | null, missing: string = SAID.noDoor): Promise<void> {
+  /** `failed` is the line for a refused copy: the default points at text on screen, so a link that is never drawn passes its own. */
+  async function copyText(text: string | null, missing: string = SAID.noDoor, failed: string = SAID.notCopied): Promise<void> {
     if (text === null) {
       note(missing, true);
     } else if (await copy(text)) note(SAID.copied);
-    else note(SAID.notCopied, true);
+    else note(failed, true);
     paint();
   }
 
-  async function shareText(text: string | null, title: string, missing: string = SAID.noDoor): Promise<void> {
+  async function shareText(text: string | null, title: string, missing: string = SAID.noDoor, failed: string = SAID.notCopied): Promise<void> {
     if (text !== null && (await share({ title, url: text }))) return;
-    await copyText(text, missing);
+    await copyText(text, missing, failed);
   }
 
   function addPlayer(pressed: HTMLElement): void {
@@ -2059,10 +2061,10 @@ function start(root: HTMLElement): void {
         break;
       case A.screenCopy:
         // Built at the tap from the door on screen. Never kept in state, never drawn, never logged.
-        void copyText(screenLinkNow(), SAID.noScreenLink);
+        void copyText(screenLinkNow(), SAID.noScreenLink, SAID.screenNotCopied);
         return;
       case A.screenShare:
-        void shareText(screenLinkNow(), snap === null ? 'Cube draft big screen' : `Big screen: ${snap.draft.title}`, SAID.noScreenLink);
+        void shareText(screenLinkNow(), snap === null ? 'Cube draft big screen' : `Big screen: ${snap.draft.title}`, SAID.noScreenLink, SAID.screenNotCopied);
         return;
       case A.print: {
         if (snap === null || snap.host === null || snap.host === undefined) return;

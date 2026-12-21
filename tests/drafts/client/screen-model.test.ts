@@ -8,7 +8,7 @@ import { SCREEN } from '../../../src/lib/drafts/client/app.ts';
 import { moment, MOMENTS } from '../../../src/lib/drafts/client/fixtures.ts';
 import type { ScreenModel, ScreenUi, Trouble } from '../../../src/lib/drafts/client/model.ts';
 import { draftLink, joinLink, readRoute, screenLink } from '../../../src/lib/drafts/client/route.ts';
-import { doorFromSecrets, freshText, screenDoor, screenPage, screenPanels, screenScene, timeUps } from '../../../src/lib/drafts/client/screen-model.ts';
+import { doorFromSecrets, freshText, pastClose, podFinal, screenDoor, screenPage, screenPanels, screenScene, screenTurn, timeUps } from '../../../src/lib/drafts/client/screen-model.ts';
 import type { ScreenPanel } from '../../../src/lib/drafts/client/screen-model.ts';
 import type { ScreenDoor } from '../../../src/lib/drafts/client/store.ts';
 import type { PodView, Snapshot } from '../../../src/lib/drafts/shared.ts';
@@ -17,7 +17,7 @@ const ORIGIN = 'https://theludarium.com';
 const SLUG = 'K7M2QX9BTW';
 const KEY = 'AbCdEfGhIjKlMnOpQrStUv';
 const CODE = 'K7M2Q';
-const UI: ScreenUi = { started: true, sound: true, code: '', fieldError: null, busy: false };
+const UI: ScreenUi = { started: true, sound: true, code: '', fieldError: null, busy: false, hold: null, later: false };
 
 type Over = { slug?: string | null; pinned?: string | null; trouble?: Trouble | null; door?: ScreenDoor | null; doorState?: 'ok' | 'changed'; nowMs?: number };
 
@@ -226,4 +226,70 @@ test('the chime rings once, when a clock seen running reaches time, and never on
   assert.equal(Object.keys(before.states).length, 3);
   assert.equal(timeUps(before.states, three, 0, Math.max(...ends) + 10).ring, true, 'pods that reach time in the same second ring as one');
   assert.deepEqual(timeUps({}, moment('lobby').views.stranger, 0, 0), { states: {}, ring: false });
+});
+
+// ---------- review fixes ----------
+
+/** The finished night with a second flight added in the given state: flight 1's pods are done, nothing of flight 2 has fired. */
+function betweenFlights(status: 'open' | 'staged' | 'running' | 'finished'): Snapshot {
+  const done = moment('three-pods-done').views.stranger;
+  return { ...done, flights: [...done.flights, { id: '2', number: 2, status, entered: 5, ballots: 2 }], standingsFinal: false };
+}
+
+test('between flights the room gets its lobby back: "final" waits until no flight is open or staged', () => {
+  assert.equal(screenScene(modelOf(moment('three-pods-done').views.stranger)), 'final');
+  assert.equal(screenScene(modelOf(betweenFlights('open'))), 'lobby', 'flight 1 done, flight 2 open');
+  assert.equal(screenScene(modelOf(betweenFlights('staged'))), 'lobby', 'flight 1 done, flight 2 planned');
+  assert.equal(screenScene(modelOf(betweenFlights('finished'))), 'final');
+  // A closed draft is over whatever its flights say.
+  const closed: Snapshot = { ...betweenFlights('open'), draft: { ...betweenFlights('open').draft, status: 'closed', doorOpen: false } };
+  assert.equal(screenScene(modelOf(closed)), 'final');
+  // A pod still playing keeps the pods on screen even with another flight open.
+  const playing = moment('three-pods').views.stranger;
+  assert.equal(screenScene(modelOf({ ...playing, flights: [...playing.flights, { id: '2', number: 2, status: 'open', entered: 3, ballots: 0 }] })), 'pods');
+});
+
+test('only a finished pod is final', () => {
+  for (const pod of moment('three-pods-done').views.stranger.pods) assert.equal(podFinal(pod), true);
+  for (const pod of moment('round-1-open').views.stranger.pods) assert.equal(podFinal(pod), false);
+});
+
+test('a pinned screen rings for its own pod only', () => {
+  const view = moment('three-pods').views.stranger;
+  const running = view.pods.filter((pod) => pod.timer.state === 'running');
+  assert.ok(running.length >= 2, 'the fixture has two running clocks');
+  const [mine, other] = running;
+  // Only the other pod's clock runs out.
+  const otherEnds = Date.parse(other.timer.endsAt as string);
+  const late: Snapshot = { ...view, pods: view.pods.map((pod) => (pod.id === mine.id ? { ...pod, timer: { ...pod.timer, endsAt: new Date(otherEnds + 600_000).toISOString() } } : pod)) };
+  const all = timeUps(timeUps({}, late, 0, otherEnds - 1000).states, late, 0, otherEnds + 10);
+  assert.equal(all.ring, true, 'a screen that shows every pod rings');
+  const before = timeUps({}, late, 0, otherEnds - 1000, mine.id);
+  assert.deepEqual(Object.keys(before.states), [mine.id], 'a pinned screen watches its pod only');
+  assert.equal(timeUps(before.states, late, 0, otherEnds + 10, mine.id).ring, false, 'another pod at time is silent here');
+  const own = timeUps({}, late, 0, otherEnds - 1000, other.id);
+  assert.equal(timeUps(own.states, late, 0, otherEnds + 10, other.id).ring, true, 'its own pod rings');
+  const gone = timeUps({}, late, 0, otherEnds - 1000, 'no-such-pod');
+  assert.equal(Object.keys(gone.states).length, late.pods.length, 'a pinned id that is gone watches them all, as the view shows them all');
+});
+
+test('the turn of the pages: the same on every screen, and a held page stays put', () => {
+  const base = 1_800_000_000_000 - (1_800_000_000_000 % SCREEN.pageMs);
+  assert.equal(screenTurn(base + SCREEN.pageMs, null), screenTurn(base, null) + 1);
+  assert.equal(screenTurn(base + SCREEN.pageMs - 1, null), screenTurn(base, null));
+  assert.equal(screenTurn(base + 10 * SCREEN.pageMs, base), screenTurn(base, null), 'held at the tap');
+  assert.equal(screenTurn(Number.NaN, null), 0);
+  assert.equal(screenTurn(0, null), 0);
+});
+
+test('past its closing time a live snapshot has no door: an old tab never reads "new code"', () => {
+  const view = moment('lobby').views.stranger;
+  const closes = Date.parse(view.draft.closesAt);
+  assert.equal(pastClose(view, closes - 1), false);
+  assert.equal(pastClose(view, closes), true);
+  assert.equal(pastClose({ ...view, draft: { ...view.draft, closesAt: 'nonsense' } }, closes), false);
+  const door = { key: KEY, code: CODE };
+  assert.equal(screenDoor(modelOf(view, { door, nowMs: closes - 1 })).state, 'open');
+  assert.deepEqual(screenDoor(modelOf(view, { door, nowMs: closes + 1 })), { state: 'over' });
+  assert.deepEqual(screenDoor(modelOf(view, { door, doorState: 'changed', nowMs: closes + 1 })), { state: 'over' });
 });

@@ -133,6 +133,23 @@ test('the player and screen entries never reach the staging, fix or host-words f
   }
 });
 
+test('the pages that only read a pod never reach the pod engine, and the create page never reaches the shared views', () => {
+  // The bundler keeps a whole module in a shared chunk once any page reaches it, so one import of `readResult` from
+  // pod.ts would put the state machine, the pairing and the standings code on every page (section 11.2).
+  const engine = ['pod.ts', 'pairing.ts', 'standings.ts'].map((name) => LIB + name);
+  for (const path of engine) assert.ok(existsSync(join(ROOT, path)), path);
+  for (const entry of [SCRIPTS + 'player.ts', SCRIPTS + 'screen.ts', SCRIPTS + 'new.ts']) {
+    const { files } = reach(entry);
+    for (const path of engine) assert.ok(!files.has(path), `${entry} reaches ${path}: ${(files.get(path) ?? []).join(' > ')}`);
+    assert.ok(files.has(LIB + 'pod-read.ts'), `${entry} reads results and refusals from pod-read.ts`);
+  }
+  const create = reach(SCRIPTS + 'new.ts').files;
+  for (const path of ['client/render-pod.ts', 'words.ts'].map((name) => LIB + name)) {
+    assert.ok(!create.has(path), `the create page reaches ${path}: ${(create.get(path) ?? []).join(' > ')}`);
+  }
+  assert.ok(reach(SCRIPTS + 'host.ts').files.has(LIB + 'pod.ts'), 'the host page is where the pod engine lives');
+});
+
 test('the host entry is where the heavy files may live', () => {
   // Not a rule, only a guard on this test: once the host page is built its graph holds the engine, and the walker
   // must be able to see that. Until then the stub reaches none of them.

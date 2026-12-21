@@ -105,7 +105,7 @@ test('the M3 acts: install and the record for players, print and the screen link
 
 test('every big screen act is its key behind screen-, and none is a player, host or create act', () => {
   const kebab = (key: string) => key.replace(/[A-Z]/g, (letter) => `-${letter.toLowerCase()}`);
-  assert.deepEqual(Object.keys(SCREEN_ACT), ['start', 'go', 'sound', 'forget']);
+  assert.deepEqual(Object.keys(SCREEN_ACT), ['start', 'go', 'sound', 'forget', 'hold', 'later']);
   for (const [key, value] of Object.entries(SCREEN_ACT)) assert.equal(value, `screen-${kebab(key)}`, key);
   const others = new Set<string>([...Object.values(PLAYER_ACT), ...Object.values(HOST_ACT), ...Object.values(NEW_ACT)]);
   for (const value of Object.values(SCREEN_ACT)) assert.ok(!others.has(value), value);
@@ -124,6 +124,7 @@ test('the app facts the manifest reads: a known icon, brand colors, a plain desc
 
 test('the install hint and big screen settings', () => {
   assert.deepEqual(INSTALL, { hideDays: 30, homeAtDrafts: 2 });
-  assert.deepEqual(SCREEN, { doorCheckMs: 60_000, pageMs: 12_000, podsPerPage: 4, chime: true });
+  assert.deepEqual(SCREEN, { doorCheckMs: 60_000, codeDoorCheckMs: 300_000, startCardMs: 60_000, pageMs: 12_000, podsPerPage: 4, chime: true });
+  assert.ok(SCREEN.codeDoorCheckMs >= SCREEN.doorCheckMs, 'a typed code writes limiter rows, so it is checked no more often than a key');
   assert.ok(SCREEN.doorCheckMs >= TIMING.doorRefreshMs, 'the screen checks its door no more often than a host tab');
 });

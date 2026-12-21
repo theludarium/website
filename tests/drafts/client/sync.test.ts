@@ -449,6 +449,23 @@ test('the screen exception: it sends the header on its snapshot and keeps only t
   assert.deepEqual(gets(screen.send({ type: 'timer', at: 6_000 })), ['version']);
 });
 
+test('the screen never keeps the viewer part: a player cookie in the same browser leaves no ranking in its state', () => {
+  const player = machine('player', { hostToken: false });
+  player.send({ type: 'start', at: 0 });
+  const mine = { playerId: '2', POISON: 'ranking-and-avoid-marks' } as unknown as Snapshot['me'];
+  player.send(answer('snapshot', ok(snap(3, { me: mine })), 0, 1_000));
+  assert.ok(player.state.snapshot?.me !== null, 'the player page keeps it');
+  for (const hostToken of [false, true]) {
+    const screen = machine('screen', { hostToken });
+    screen.send({ type: 'start', at: 0 });
+    screen.send(answer('snapshot', ok(snap(3, { me: mine, host: hostToken ? HOST : null })), 0, 1_000));
+    assert.equal(screen.state.snapshot?.version, 3);
+    assert.equal(screen.state.snapshot?.me, null, 'public data and the door only');
+    assert.ok(!JSON.stringify(screen.state.snapshot).includes('ranking-and-avoid-marks'));
+    assert.deepEqual(screen.state.snapshot?.host?.door ?? null, hostToken ? HOST.door : null);
+  }
+});
+
 test('a player page drops a host part before it reaches state', () => {
   const m = machine('player');
   m.send({ type: 'start', at: 0 });

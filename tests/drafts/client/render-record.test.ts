@@ -253,6 +253,38 @@ test('a draft closed with a pod that never played says so, and names no winner f
   assert.ok(!/<ul\b/.test(bare?.html ?? ''), 'no winners list with no pod');
 });
 
+test('a draft closed in the middle of a round names no winner: pods read "not finished" and the night has none', () => {
+  const live = moment('three-pods').views.player;
+  // Give every played pod a leader with points, as after one reported match, and leave the pods unfinished.
+  const view = close(live);
+  for (const pod of view.pods) {
+    assert.equal(pod.state.finished, false);
+    if (pod.state.rounds.length > 0 && pod.standings.rows.length > 0) {
+      pod.standings.rows = pod.standings.rows.map((row, i) => ({ ...row, place: i + 1, points: i === 0 ? 3 : 0, wins: i === 0 ? 1 : 0 }));
+    }
+  }
+  if (view.standings !== null) view.standings = view.standings.map((row, i) => ({ ...row, place: i + 1, points: i === 0 ? 3 : 0 }));
+  view.standingsFinal = false;
+  const names = namesOf(view);
+  const facts = recordFacts(view, names);
+  assert.ok(facts !== null);
+  assert.deepEqual(facts.winners, [], 'a leader after round 1 of 3 is no winner');
+  assert.equal(facts.eventWinner, null);
+  const card = head(view, null);
+  check(card, 'closed mid round');
+  const said = words(card);
+  assert.ok(!said.includes(` ${L.won}`) && !said.includes(L.tied) && !said.includes(L.night), said);
+  const played = view.pods.filter((pod) => pod.state.rounds.length > 0);
+  assert.ok(played.length > 0);
+  for (const pod of played) assert.ok(said.includes(`Pod ${pod.table}, ${names.cubes.get(pod.cubeId)}: ${L.notFinished}`));
+  // The same tables on a finished night do name them, but the night only once its standings are final.
+  const done = close(moment('three-pods-done').views.player);
+  done.standingsFinal = false;
+  const part = recordFacts(done, namesOf(done));
+  assert.equal(part?.winners.length, 3);
+  assert.equal(part?.eventWinner, null, 'no night winner while the standings are not final');
+});
+
 test('a tie for first names everyone, and a table with no points names nobody', () => {
   const view = close(moment('finished').views.stranger);
   const rows = view.pods[0].standings.rows;

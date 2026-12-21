@@ -38,10 +38,11 @@ export const DRAFTS_APP = {
 export const INSTALL = { hideDays: 30, homeAtDrafts: 2 } as const;
 
 /**
- * The big screen (section 10.1): how often it checks its door, how long a page of pods stays up, how many pods a
+ * The big screen (section 10.1): how often it checks a door with a key and a door with a typed code only (each check of a typed code writes two
+ * limiter rows, so it is asked less often), how long the Start card waits for a tap before it steps aside, how long a page of pods stays up, how many pods a
  * page holds, and whether the chime at time is offered at all (owner question 13).
  */
-export const SCREEN = { doorCheckMs: 60_000, pageMs: 12_000, podsPerPage: 4, chime: true } as const;
+export const SCREEN = { doorCheckMs: 60_000, codeDoorCheckMs: 300_000, startCardMs: 60_000, pageMs: 12_000, podsPerPage: 4, chime: true } as const;
 
 /** The static pages. Every path keeps its trailing slash. */
 export const PAGES = {

@@ -14,7 +14,7 @@ import { plain } from '../../../src/lib/drafts/client/html.ts';
 import type { Safe } from '../../../src/lib/drafts/client/html.ts';
 import type { Conn, ScreenModel, ScreenUi, Trouble } from '../../../src/lib/drafts/client/model.ts';
 import { qrSvg } from '../../../src/lib/drafts/client/qr.ts';
-import { renderScreen, SCREEN_LABEL } from '../../../src/lib/drafts/client/render-screen.ts';
+import { bannerWords, doorWords, renderScreen, SCREEN_LABEL } from '../../../src/lib/drafts/client/render-screen.ts';
 import { draftLink, joinLink, shortAddress } from '../../../src/lib/drafts/client/route.ts';
 import { screenScene } from '../../../src/lib/drafts/client/screen-model.ts';
 import type { ScreenDoor } from '../../../src/lib/drafts/client/store.ts';
@@ -59,7 +59,7 @@ function modelOf(snapshot: Snapshot | null, over: Over = {}): ScreenModel {
     pinned: over.pinned ?? null,
     snapshot,
     trouble: over.trouble ?? null,
-    ui: { started: true, sound: true, code: '', fieldError: null, busy: false, ...over.ui },
+    ui: { started: true, sound: true, code: '', fieldError: null, busy: false, hold: null, later: false, ...over.ui },
     net: { conn: over.conn ?? 'ok', lastGoodAt: over.lastGoodAt === undefined ? nowMs - 6000 : over.lastGoodAt },
     offsetMs: 0,
     nowMs,
@@ -595,4 +595,89 @@ test('the words of the screen keep the house style', () => {
     assert.ok(!/\b(flight|ballot|stage[ds]?)\b/i.test(text), `${key}: a code word`);
     assert.ok(text.trim() === text && text !== '', `${key}: trimmed and not empty`);
   }
+});
+
+// ---------- review fixes ----------
+
+test('between flights: the lobby with the big door and the Cubes, never "Every pod is finished."', () => {
+  const done = moment('three-pods-done').views.stranger;
+  const between: Snapshot = { ...done, flights: [...done.flights, { id: '2', number: 2, status: 'open', entered: 5, ballots: 2 }], standingsFinal: false };
+  const parts = renderScreen(modelOf(between, { door: KEYED }));
+  check(parts, 'between flights');
+  assert.match(parts.main?.html ?? '', /dr-s--lobby/);
+  assert.match(parts.main?.html ?? '', /dr-s-doorwrap--big/);
+  assert.ok(words(parts).includes(L.betweenPods) && !words(parts).includes(L.allDone));
+  assert.ok(words(parts).includes(L.cubes) && words(parts, 'screen.door').includes(L.stepScan), 'the Cubes on offer and the steps to join are back');
+  assert.ok(!/dr-pod-stand--final/.test(parts.main?.html ?? ''));
+  // The first lobby of the night says nothing of finished pods.
+  assert.ok(!words(renderScreen(modelOf(moment('lobby').views.stranger, { door: KEYED }))).includes(L.betweenPods));
+});
+
+test('a table is final only when it is: a draft closed in the middle of a round shows standings so far', () => {
+  const live = moment('three-pods').views.stranger;
+  const closed: Snapshot = { ...live, draft: { ...live.draft, status: 'closed', doorOpen: false }, standingsFinal: false };
+  const base = 1_800_000_000_000 - (1_800_000_000_000 % (SCREEN.pageMs * 2));
+  const event = renderScreen(modelOf(closed, { nowMs: base }));
+  check(event, 'closed early, event page');
+  assert.match(event.main?.html ?? '', /dr-s-panel--event/);
+  assert.ok(words(event).includes(L.eventSoFar) && !/dr-pod-stand--final/.test(event.main?.html ?? ''), 'event standings of an unfinished night are not final');
+  const pods = renderScreen(modelOf(closed, { nowMs: base + SCREEN.pageMs }));
+  check(pods, 'closed early, pod page');
+  assert.ok(!/dr-pod-stand--final/.test(pods.main?.html ?? ''));
+  assert.ok(words(pods).includes('Pod 1, standings so far') && !words(pods).includes('final standings'));
+  // The finished night keeps its final tables.
+  const done = renderScreen(modelOf(moment('three-pods-done').views.stranger, { nowMs: base }));
+  assert.ok(words(done).includes(L.eventStandings) && !words(done).includes(L.eventSoFar));
+  assert.match(done.main?.html ?? '', /dr-pod-stand--final/);
+});
+
+test('pages that turn can be held, and the switch shows only when there is a page to hold', () => {
+  const base = moment('three-pods').views.stranger;
+  const pods: PodView[] = [];
+  for (let i = 0; i < 6; i += 1) pods.push({ ...base.pods[i % base.pods.length], id: `pod${String(i + 1).padStart(13, '0')}`, table: i + 1 });
+  const room: Snapshot = { ...base, pods };
+  const t0 = 1_800_000_000_000 - (1_800_000_000_000 % (SCREEN.pageMs * 2));
+  const turning = renderScreen(modelOf(room, { nowMs: t0 }));
+  check(turning, 'six pods');
+  assert.match(turning.main?.html ?? '', new RegExp(`data-act="${SCREEN_ACT.hold}" aria-pressed="false">${L.hold}<`));
+  assert.ok(words(turning).includes('Page 1 of 2'));
+  assert.ok(words(renderScreen(modelOf(room, { nowMs: t0 + SCREEN.pageMs }))).includes('Page 2 of 2'));
+  const held = renderScreen(modelOf(room, { nowMs: t0 + SCREEN.pageMs, ui: { hold: t0 } }));
+  check(held, 'six pods, held');
+  assert.ok(words(held).includes('Page 1 of 2'), 'the held page stays');
+  assert.match(held.main?.html ?? '', new RegExp(`data-act="${SCREEN_ACT.hold}" aria-pressed="true">${L.held}<`));
+  // The final scene turns between the event and the pods, and holds the same way.
+  const done = moment('three-pods-done').views.stranger;
+  assert.match(renderScreen(modelOf(done, { nowMs: t0 + SCREEN.pageMs, ui: { hold: t0 } })).main?.html ?? '', /dr-s-panel--event/);
+  assert.match(renderScreen(modelOf(done, { nowMs: t0 })).main?.html ?? '', new RegExp(`data-act="${SCREEN_ACT.hold}"`));
+  // One page: nothing to hold.
+  for (const name of ['lobby', 'seated', 'finished']) assert.ok(!(renderScreen(modelOf(moment(name).views.stranger)).main?.html ?? '').includes(SCREEN_ACT.hold), name);
+});
+
+test('the Start card can be put away, and a quiet Start stays in the foot row', () => {
+  const snapshot = moment('round-1-open').views.stranger;
+  const waiting = renderScreen(modelOf(snapshot, { ui: { started: false } }));
+  assert.match(waiting.main?.html ?? '', new RegExp(`data-act="${SCREEN_ACT.later}">${L.later}<`));
+  const later = renderScreen(modelOf(snapshot, { ui: { started: false, later: true } }));
+  check(later, 'not now');
+  assert.ok(!/dr-s-go/.test(later.main?.html ?? ''), 'the card is gone');
+  assert.match(later.main?.html ?? '', new RegExp(`class="dr-quiet dr-s-tool" data-act="${SCREEN_ACT.start}">${L.startQuiet}<`));
+  const started = renderScreen(modelOf(snapshot, { ui: { started: true, later: true } }));
+  assert.ok(!(started.main?.html ?? '').includes(SCREEN_ACT.start));
+});
+
+test('what the screen says aloud: the connection line and the door state, in the words on screen', () => {
+  const snapshot = moment('seated').views.stranger;
+  assert.equal(bannerWords(modelOf(snapshot)), null);
+  assert.equal(bannerWords(modelOf(snapshot, { conn: 'reconnecting' })), L.reconnecting);
+  assert.equal(bannerWords(modelOf(snapshot, { conn: 'offline' })), L.offline);
+  assert.equal(bannerWords(modelOf(snapshot, { conn: 'resting' })), L.resting);
+  assert.equal(bannerWords(modelOf(null, { slug: null, conn: 'offline' })), null, 'the start view has no banner');
+  for (const conn of ['reconnecting', 'offline', 'resting'] as const) {
+    const model = modelOf(snapshot, { conn });
+    assert.equal(words(renderScreen(model), 'banner'), bannerWords(model));
+  }
+  assert.equal(doorWords('shut'), `${L.doorShut}. ${L.doorShutMore}`);
+  assert.equal(doorWords('changed'), L.doorChanged);
+  for (const state of ['open', 'none', 'over'] as const) assert.equal(doorWords(state), null);
 });

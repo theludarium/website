@@ -935,3 +935,92 @@ test('M2: change my name and leave are on the Me sheet, each with its own sheet'
   // Hostile text in the name field and its refusal stays text.
   check(renderPlayer(modelOf(poisonNames(live), { ui: { sheet: { kind: 'rename' }, newName: POISON_MARK, fieldError: POISON_MARK, fieldErrorAt: 'newName' } })), 'poisoned rename', true);
 });
+
+// ---------- M3: install help and the record ----------
+
+test('M3: install help shows in its three places, never on the join or door views, and nowhere while it is off', () => {
+  const help = { way: 'ios-safari' } as const;
+  const on = (model: PlayerModel, nudge = { done: true, home: true }): PlayerModel => ({ ...model, install: help, installNudge: nudge });
+  const opens = (parts: Parts, name?: string): number => ((name === undefined ? all(parts) : (parts[name]?.html ?? '')).match(new RegExp(`data-act="${PLAYER_ACT.installOpen}"`, 'g')) ?? []).length;
+
+  // Off (the model as M1 and M2 built it): no row, no line, no card, on any moment.
+  for (const m of MOMENTS) {
+    for (const sheet of [null, { kind: 'me' }] as const) assert.equal(opens(renderPlayer(modelOf(m.views.player, { ui: { sheet } }))), 0, `${m.name}: nothing while install help is off`);
+  }
+  assert.equal(renderPlayer(modelOf(null, { slug: null }))['home.install'], null);
+
+  // The Me sheet row, whenever there is help (a menu, not a nudge).
+  const me = renderPlayer(on(modelOf(moment('round-1-open').views.player, { ui: { sheet: { kind: 'me' } } }), { done: false, home: false }));
+  check(me, 'me sheet with install');
+  assert.equal(opens(me, 'sheet'), 1);
+
+  // The home card obeys the nudge.
+  const home = renderPlayer(on(modelOf(null, { slug: null })));
+  check(home, 'home with the install card');
+  assert.ok(home['home.install'] !== null && opens(home, 'home.install') === 1 && home['home.install'].html.includes(`data-act="${PLAYER_ACT.installLater}"`));
+  assert.equal(renderPlayer(on(modelOf(null, { slug: null }), { done: true, home: false }))['home.install'], null);
+
+  // The Done line, on the Now tab of a finished pod only.
+  const done = renderPlayer(on(modelOf(moment('finished').views.player)));
+  check(done, 'done with the install line');
+  assert.equal(opens(done, 'main'), 1);
+  assert.equal(opens(renderPlayer(on(modelOf(moment('finished').views.player), { done: false, home: true })), 'main'), 0);
+  assert.equal(opens(renderPlayer(on(modelOf(moment('round-1-open').views.player))), 'main'), 0, 'no nudge in the middle of a round');
+
+  // Never on join, the door, opening or trouble.
+  const stranger = moment('lobby').views.stranger;
+  for (const [where, model] of [
+    ['join', modelOf(stranger, { door: { code: 'K7M2Q' } })],
+    ['door', modelOf(stranger)],
+    ['shut door', modelOf({ ...stranger, draft: { ...stranger.draft, doorOpen: false } })],
+    ['opening', modelOf(null)],
+    ['trouble', modelOf(null, { trouble: 'gone' })],
+  ] as const) {
+    assert.equal(opens(renderPlayer(on(model))), 0, `${where}: no install nudge`);
+  }
+
+  // The sheet, for each way, and with no help.
+  for (const way of ['prompt', 'ios-safari', 'ios-other'] as const) {
+    const parts = renderPlayer({ ...modelOf(moment('lobby').views.player, { ui: { sheet: { kind: 'install' } } }), install: { way } });
+    check(parts, `install sheet ${way}`);
+    assert.ok(parts.sheet !== null && /<h3\b/.test(parts.sheet.html));
+    assert.equal(parts.sheet.html.includes(`data-act="${PLAYER_ACT.install}"`), way === 'prompt', `${way}: only a browser with a prompt gets an Install button`);
+    assert.ok(parts.sheet.html.includes(`data-act="${PLAYER_ACT.installLater}"`));
+  }
+  const none = renderPlayer(modelOf(moment('lobby').views.player, { ui: { sheet: { kind: 'install' } } }));
+  check(none, 'install sheet with no help');
+  assert.ok(none.sheet !== null && none.sheet.html.includes(`data-act="${PLAYER_ACT.closeSheet}"`) && !none.sheet.html.includes(`data-act="${PLAYER_ACT.install}"`));
+});
+
+test('M3: a closed or frozen draft opens with the record head, and lists every round once', () => {
+  for (const name of ['closed', 'frozen']) {
+    for (const viewer of ['player', 'stranger'] as const) {
+      const snapshot = moment(name).views[viewer];
+      for (const tab of ['pod', 'standings'] as const) {
+        const parts = renderPlayer(modelOf(snapshot, { ui: { tab } }));
+        check(parts, `${name} ${viewer} ${tab}`);
+        const main = parts.main?.html ?? '';
+        assert.equal((main.match(/class="card dr-r-head/g) ?? []).length, 1, `${name} ${viewer} ${tab}: one record head`);
+        assert.ok(main.indexOf('dr-r-head') < main.indexOf(tab === 'pod' ? 'dr-p-podtab' : 'dr-p-standtab'), 'the head comes first');
+        assert.equal((main.match(new RegExp(`data-act="${PLAYER_ACT.copyRecord}"`, 'g')) ?? []).length, 1, 'one copy button');
+        assert.ok(words(parts).includes(snapshot.draft.title));
+      }
+      const pod = renderPlayer(modelOf(snapshot, { ui: { tab: 'pod' } })).main?.html ?? '';
+      const rounds = snapshot.pods[0].state.rounds.length;
+      assert.ok(rounds > 1);
+      assert.equal((pod.match(/<section class="dr-r-history[" ]/g) ?? []).length, 1, 'the round history is there');
+      assert.ok(!pod.includes('dr-p-earlier'), 'no folded rounds beside the history');
+      for (let n = 1; n <= rounds; n += 1) assert.equal((plain({ html: pod }).match(new RegExp(`Round ${n}\\b`, 'g')) ?? []).length, 1, `round ${n} is listed once`);
+      // The Cubes tab keeps to the Cubes.
+      assert.ok(!(renderPlayer(modelOf(snapshot, { ui: { tab: 'cubes' } })).main?.html ?? '').includes('dr-r-head'));
+    }
+  }
+  // A live draft has no record head and keeps its earlier rounds folded.
+  const live = renderPlayer(modelOf(moment('round-3-done').views.player, { ui: { tab: 'pod' } })).main?.html ?? '';
+  assert.ok(!live.includes('dr-r-head') && !live.includes('dr-r-history') && live.includes('dr-p-earlier'));
+  // A note (the answer to Copy) shows once, over the head.
+  const noted = renderPlayer(modelOf(moment('closed').views.player, { ui: { tab: 'pod', note: 'Copied.' } }));
+  assert.equal((words(noted).match(/Copied\./g) ?? []).length, 1);
+  // A hostile title and hostile names stay text.
+  check(renderPlayer(modelOf(poisonNames(moment('closed').views.player), { ui: { tab: 'pod' } })), 'closed poisoned pod', true);
+});

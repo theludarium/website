@@ -4,6 +4,12 @@
 // Run: node --test tests/drafts/client/text.test.ts
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
+import { ROOM_LABEL } from '../../../src/lib/drafts/client/render-host-room.ts';
+import { INSTALL_LABEL } from '../../../src/lib/drafts/client/render-install.ts';
+import { OWNER_LABEL } from '../../../src/lib/drafts/client/render-owner.ts';
+import { PRINT_LABEL } from '../../../src/lib/drafts/client/render-print.ts';
+import { RECORD_LABEL } from '../../../src/lib/drafts/client/render-record.ts';
+import { SCREEN_LABEL } from '../../../src/lib/drafts/client/render-screen.ts';
 import { namesOf } from '../../../src/lib/drafts/client/select.ts';
 import { ASK_HOST_MESSAGE, FALLBACK_MESSAGE, messageFor, myResultText, noticeText, PAGE_MESSAGES, PAGE_POD_MESSAGES, resultText, timeText } from '../../../src/lib/drafts/client/text.ts';
 import { POD_MESSAGES, readResult } from '../../../src/lib/drafts/pod.ts';
@@ -256,4 +262,29 @@ test('no sentence holds the working words, a long dash or a lowercase Cube', () 
     assert.ok(!/\s{2,}|^\s|\s$/.test(text), `spacing: "${text}"`);
     assert.ok(!text.includes('undefined') && !text.includes('NaN') && !text.includes('[object'), text);
   }
+});
+
+// ---------- M3: the labels of the room, paper, install, the record and the owner page ----------
+
+test('M3: no label holds a working word, a long dash, a lowercase Cube or "the host"', () => {
+  const tables: Record<string, Readonly<Record<string, string>>> = { SCREEN_LABEL, PRINT_LABEL, ROOM_LABEL, INSTALL_LABEL, OWNER_LABEL, RECORD_LABEL };
+  // The one sentence the spec gives word for word (section 10.1).
+  const SPEC_SENTENCE = 'The host has a new code. Open the new screen link.';
+  let read = 0;
+  for (const [name, table] of Object.entries(tables)) {
+    assert.ok(Object.keys(table).length > 0, `${name} has words`);
+    for (const [key, text] of Object.entries(table)) {
+      const at = `${name}.${key}: "${text}"`;
+      read += 1;
+      assert.ok(typeof text === 'string' && text.trim() !== '', at);
+      assert.ok(!WORKING_WORDS.test(text), at);
+      assert.ok(!DASH.test(text), at);
+      assert.ok(!/\bcubes?\b/.test(text), at);
+      assert.ok(!/\s{2,}|^\s|\s$/.test(text), `spacing, ${at}`);
+      // "The host page", "the host link" and "the host key" name things, not a person.
+      assert.ok(!/\bthe host\b(?! (?:page|console|links?|key)\b)/i.test(text.replace(SPEC_SENTENCE, '')), at);
+    }
+  }
+  assert.ok(read > 100, `the labels are read (${read})`);
+  assert.ok(Object.values(SCREEN_LABEL).includes(SPEC_SENTENCE), 'the spec sentence is on the screen as written');
 });

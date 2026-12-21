@@ -233,7 +233,7 @@ function seatSheets(model: PrintModel): Safe[] {
       page(
         model,
         'find',
-        html`<header class="dr-print-head"><h3 class="dr-print-h">${L.findHead}</h3><p class="dr-print-sub">${L.findSub}</p></header><table class="dr-print-table dr-print-az"><thead><tr><th scope="col">${L.player}</th><th scope="col">${L.pod}</th><th scope="col">${L.seat}</th></tr></thead><tbody>${rows.map(
+        html`<header class="dr-print-head"><h3 class="dr-print-h">${L.findHead}</h3><p class="dr-print-sub">${L.findSub}</p></header><table class="dr-print-table dr-print-az"><caption class="visually-hidden">${L.findHead}</caption><thead><tr><th scope="col">${L.player}</th><th scope="col">${L.pod}</th><th scope="col">${L.seat}</th></tr></thead><tbody>${rows.map(
           (row) => html`<tr><th scope="row">${row.name}</th><td>${L.pod} ${row.pod}</td><td>${row.seat}</td></tr>`,
         )}</tbody></table>`,
       ),
@@ -245,7 +245,7 @@ function seatSheets(model: PrintModel): Safe[] {
       page(
         model,
         'seats',
-        html`${podHead(view, pod, L.seats.toLowerCase())}<table class="dr-print-table dr-print-seats"><thead><tr><th scope="col">${L.seat}</th><th scope="col">${L.player}</th></tr></thead><tbody>${seats.map(
+        html`${podHead(view, pod, L.seats.toLowerCase())}<table class="dr-print-table dr-print-seats"><caption class="visually-hidden">${L.pod} ${pod.table}, ${L.seats.toLowerCase()}</caption><thead><tr><th scope="col">${L.seat}</th><th scope="col">${L.player}</th></tr></thead><tbody>${seats.map(
           (player) => html`<tr><td class="dr-print-num">${player.seat}</td><th scope="row">${playerName(names, player.id)}${player.droppedAfter === null ? null : html` <span class="dr-print-mark">(${L.dropped})</span>`}</th></tr>`,
         )}</tbody></table>`,
       ),
@@ -291,7 +291,7 @@ function pairingSheets(model: PrintModel, number: number | null): Safe[] {
     page(
       model,
       'pairings-az',
-      html`<header class="dr-print-head"><h3 class="dr-print-h">${L.pairings}, ${L.rounds.toLowerCase()} ${number}</h3><p class="dr-print-sub">${L.pairingsAz}</p></header><table class="dr-print-table dr-print-az"><thead><tr><th scope="col">${L.player}</th><th scope="col">${L.pod}</th><th scope="col">${L.match}</th><th scope="col">${L.plays}</th></tr></thead><tbody>${rows.map(
+      html`<header class="dr-print-head"><h3 class="dr-print-h">${L.pairings}, ${L.rounds.toLowerCase()} ${number}</h3><p class="dr-print-sub">${L.pairingsAz}</p></header><table class="dr-print-table dr-print-az"><caption class="visually-hidden">${L.pairings}, ${L.rounds.toLowerCase()} ${number}</caption><thead><tr><th scope="col">${L.player}</th><th scope="col">${L.pod}</th><th scope="col">${L.match}</th><th scope="col">${L.plays}</th></tr></thead><tbody>${rows.map(
         (row) => html`<tr><th scope="row">${row.name}</th><td>${L.pod} ${row.pod}</td><td>${row.match === null ? L.bye : `${L.match} ${row.match}`}</td><td>${row.plays}</td></tr>`,
       )}</tbody></table>`,
     ),
@@ -303,7 +303,7 @@ function pairingSheets(model: PrintModel, number: number | null): Safe[] {
       page(
         model,
         'pairings',
-        html`${podHead(view, pod, `${L.rounds.toLowerCase()} ${number}`)}<table class="dr-print-table dr-print-pairs"><thead><tr><th scope="col">${L.match}</th><th scope="col">${L.player}</th><th scope="col">${L.player}</th><th scope="col">${L.result}</th></tr></thead><tbody>${matches.map((match) =>
+        html`${podHead(view, pod, `${L.rounds.toLowerCase()} ${number}`)}<table class="dr-print-table dr-print-pairs"><caption class="visually-hidden">${L.pod} ${pod.table}, ${L.rounds.toLowerCase()} ${number}</caption><thead><tr><th scope="col">${L.match}</th><th scope="col">${L.player}</th><th scope="col">${L.player}</th><th scope="col">${L.result}</th></tr></thead><tbody>${matches.map((match) =>
           match.b === null
             ? html`<tr><td class="dr-print-num">${L.bye}</td><td>${playerName(names, match.a)}</td><td></td><td>${POD_LABEL.byeCounts}</td></tr>`
             : html`<tr><td class="dr-print-num">${match.table ?? ''}</td><td>${playerName(names, match.a)}</td><td>${playerName(names, match.b)}</td><td>${match.result === null ? null : resultText(match, names)}</td></tr>`,
@@ -356,10 +356,10 @@ function standingSheets(model: PrintModel): Safe[] {
 
 function blankSheets(model: PrintModel): Safe[] {
   const count = (n: number): number[] => Array.from({ length: n }, (_, i) => i + 1);
-  const roster = html`<header class="dr-print-head"><h3 class="dr-print-h">${L.blankRoster}</h3><p class="dr-print-sub">${L.blankRosterHint}</p></header><table class="dr-print-table dr-print-blank"><thead><tr><th scope="col">#</th><th scope="col">${L.blankName}</th><th scope="col">${L.pod}</th><th scope="col">${L.seat}</th></tr></thead><tbody>${count(BLANK.rosterRows).map(
+  const roster = html`<header class="dr-print-head"><h3 class="dr-print-h">${L.blankRoster}</h3><p class="dr-print-sub">${L.blankRosterHint}</p></header><table class="dr-print-table dr-print-blank"><caption class="visually-hidden">${L.blankRoster}</caption><thead><tr><th scope="col">#</th><th scope="col">${L.blankName}</th><th scope="col">${L.pod}</th><th scope="col">${L.seat}</th></tr></thead><tbody>${count(BLANK.rosterRows).map(
     (n) => html`<tr><td class="dr-print-num">${n}</td><td></td><td></td><td></td></tr>`,
   )}</tbody></table>`;
-  const pairs = html`<header class="dr-print-head"><h3 class="dr-print-h">${L.blankPairings}</h3><p class="dr-print-fill">${L.pod} ${line()} ${L.rounds} ${line()}</p></header><table class="dr-print-table dr-print-blank"><thead><tr><th scope="col">${L.match}</th><th scope="col">${L.blankFirst}</th><th scope="col">${L.blankSecond}</th><th scope="col">${L.result}</th></tr></thead><tbody>${count(BLANK.pairingRows).map(
+  const pairs = html`<header class="dr-print-head"><h3 class="dr-print-h">${L.blankPairings}</h3><p class="dr-print-fill">${L.pod} ${line()} ${L.rounds} ${line()}</p></header><table class="dr-print-table dr-print-blank"><caption class="visually-hidden">${L.blankPairings}</caption><thead><tr><th scope="col">${L.match}</th><th scope="col">${L.blankFirst}</th><th scope="col">${L.blankSecond}</th><th scope="col">${L.result}</th></tr></thead><tbody>${count(BLANK.pairingRows).map(
     (n) => html`<tr><td class="dr-print-num">${n}</td><td></td><td></td><td></td></tr>`,
   )}</tbody></table>`;
   const where = html`${L.pod} ${line()} ${L.rounds} ${line()} ${L.match} ${line()}`;

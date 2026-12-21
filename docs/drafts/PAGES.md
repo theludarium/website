@@ -1042,6 +1042,8 @@ To keep a page left open through a deploy safe, the host, create and screen entr
 
 If a device check in M3 shows Android will not offer install with no worker, or an installed iPhone app opens blank with no signal, M3 may add the smallest network-first worker for the page shells only, which never touches `/api/`. That would add `worker-src 'self'` to the policy.
 
+**Decision as M3 was built (2026-12-21): no service worker, waiting on device checks.** M3 ships none, and the policy has no `worker-src`. The two checks that decide it need real phones and an installed app, and install is still off (`DRAFTS_APP.installable` is false until the owner picks the name and icon). They are in `SETUP.md` step 15.7: Chrome on Android offers Install with no worker, and an installed iPhone app with no signal shows something a person can act on. If either fails, the worker above is the fix. Until both are run, nothing registers a worker and the build check would fail a page that tried to load one from outside its own files.
+
 ### 8.3 Install help (M3)
 
 - Never on the join screen. It lives in the Me sheet, on the Done screen, and on the home view for someone with two or more drafts in their list.
@@ -1098,6 +1100,11 @@ The QR is always shown with the 5-symbol code beside it, so a phone that cannot 
 - **Getting the link onto the screen.** A venue TV or a borrowed laptop cannot take a 102-byte link by typing, and a QR does not help a TV. So `/screen/` with no fragment has its own start view: a door code box, "Type the door code from a host." The lookup (`POST /api/drafts/door` with the code) returns the slug. The screen keeps the typed code as its door, shows it large, and draws a QR of the plain draft link (`#d=<slug>`, no key); a phone that scans it lands on "Type the door code to join" with the code on the screen beside it. The full screen link with the key stays the better path where it can be sent (Copy, Share, AirDrop), since its QR joins in one scan.
 - **A host laptop on a projector.** The console must not be shown to the room. The help says: open the screen page in a second window and move that window to the projector.
 - With a slug and no door: the public view with the code box and "Ask a host for the code."
+- **Built (M3): how the door is checked.** The door comes from `snapshot.host.door` first (the same browser holds a host link), then from the screen's own stored door, else there is none. A door with a key is checked every `SCREEN.doorCheckMs` with `findDoor({ key })`, which is never counted. A door with a typed code only is checked the same way with the code, and stops for good at the first 404, since a wrong typed code counts against the venue's address. Only a 404 `door` on a live draft, or a code that now leads to another draft, shows "The host has a new code". A 429, a 409 or a lost line changes nothing, and a closed draft is read from the snapshot, not from the 404. A typed code that leads to another draft opens that draft. A host link in the screen's address is dropped and never stored. The screen keeps its door in the tab tier only, under `ludarium.drafts.screen.<slug>`.
+- **Built (M3): the layout.** One pod is full width, two or three sit in columns, four in a 2 by 2 grid, and more turn in pages of `SCREEN.podsPerPage` every `SCREEN.pageMs`, by the clock, so every screen in a room turns together. The page is always dark. The chime rings once when a pod the screen watched goes from running to time, never on first sight of a pod already at time, and `SCREEN.chime` turns it off for good (question 13).
+- **Built (M3, after review): between flights.** Once every fired pod is finished the screen shows the end only when no flight is open or staged. While one is, the room gets the lobby back (the big door and the Cubes on offer) with one line, "Every pod so far is finished. The door is open for the next draft." A table is marked final only when it is: a pod's table once the pod is finished, the event table once `standingsFinal` is true. A draft closed in the middle of a round reads "standings so far".
+- **Built (M3, after review): what the screen keeps.** The page drops the `me` part of every answer before it reaches state (a host laptop often holds a player cookie), so its memory holds public data and the door only. When the door check says the code changed, the stored door is cleared at once, so a reload shows "Ask a host for the code." and never the old QR. A door with a typed code only is checked every `SCREEN.codeDoorCheckMs` (5 minutes), since each such check writes the limiter row twice. No check runs once `closesAt` has passed, and from then on the screen draws no door, so an old tab on a draft that was never cleaned up does not say "new code".
+- **Built (M3, after review): pages, sound and speech.** The pages turn on the same second on every screen (the page is part of the paint key, in the server's time). "Hold this page" (`SCREEN_ACT.hold`) in the foot row stops the turning, and shows only when there is more than one page. A screen pinned with `p=` rings for its own pod only. The chime rings once any tap has unlocked the sound, so "Chime at time: on" is true whenever it reads so. The Start card has "Not now" (`SCREEN_ACT.later`) and steps aside by itself after `SCREEN.startCardMs` (60 s), so a TV that reloads with nobody near it is not covered; a quiet "Start sound and full screen" stays in the foot row. The connection line, "Door shut" and the new-code line are said once to a screen reader when they change, as is what the sync engine says.
 
 ### 10.2 Printed sheets (M3)
 
@@ -1166,6 +1173,7 @@ A new `src/components/drafts/FanContentNotice.astro`, in the footer of every dra
 - The page draws by parts and only what changed. The clock writes one text node a second.
 - On the host page, `stageFlight` runs only when the flight input changes, and `moveOptions` only for the tapped player.
 - No request blocks the join form.
+- **Measured after the M3 review (2026-12-21), not yet met.** The bundler keeps a whole module in a shared chunk once any page reaches it, so a page pays for code it never runs. Two splits (`pod-read.ts`, `render-bits.ts`) took the pod engine off the player, screen and create pages and the shared views off the create page; `imports.test.ts` holds both. Bundling the five entries alone with the site's bundler (Rolldown, minified, gzipped; a full site build may differ by a few percent) gives: player 60.4 KB (was 66.0), host 117.5 KB, create 36.9 KB (was 50.8), gallery 142.9 KB, screen 45.8 KB (was 51.4). Every page is still over its row above, so the build check fails until the owner either raises the rows (and `BUDGETS` in `scripts/drafts-pages-check.mjs`) or more code is split by page: `actions.ts` and `acts.ts` by page are the next candidates. The rows above are unchanged.
 - Lighthouse 95 or better on the home view. The build check prints each drafts page's script size and fails over budget. A page's size is its entry file plus every chunk that entry reaches by static `import` in `dist/_astro`, each gzipped, because Astro splits shared code into chunks the HTML never names.
 
 ## 12. Testing
@@ -1318,6 +1326,20 @@ New files only, each with one owner (for example `render-host-plan.ts`, `render-
 
 The big screen with screen links and its typed-code start view; printed sheets; the owner's drafts page; the manifest endpoint, the icon endpoints and `icon.ts`, then install turned on once the owner has chosen the name and icon, with the hint and help; record polish for closed and frozen drafts; an accessibility pass with screen readers; the service worker decision from device checks; Trusted Types if wanted; the Web Analytics rule check. Then, on the owner's word and not before 2027-01-08: `DRAFTS_APP.listed` turns on, the hub card goes on `/cube-commonwealth/` beside Library and Events, the home view joins the sitemap and loses `noindex`, the `/drafts` redirect goes in, and the real-device list is run once more.
 
+**Built 2026-12-21, except what needs the owner.** What was decided on the way:
+
+- **Install is built and still off.** The manifest, the four icons, the hint and the help are all in, and `DRAFTS_APP.installable` stays false, because iPhone freezes the name and icon at install and questions 1 and 2 are not answered. Turning it on is one word. The build check fails a page that links the manifest while the switch is off, and fails one that does not once it is on.
+- **Icons are drawn at build** by `@resvg/resvg-js` (already a dev dependency) from an SVG string made by `icon.ts`. All three choices (`cube-tile`, `lit-chair`, `mark`) are drawn, and `DRAFTS_APP.icon` picks one. The shapes come from `src/lib/brand.ts`; there is no text and nothing of Wizards'. The maskable and apple files are full Walnut squares with the art inside the 40 percent safe circle.
+- **The manifest and icons are static files** under the drafts path, so the policy the path already has covers them and no header block was added. `start_url` has no query string. The head tags point at the drafts home path, not at the scope, so a wider scope later does not move them.
+- **Install help is one sheet** opened from three places. The Me sheet row shows whenever the browser can be helped. The Done line and the home card also obey "Not now", which hides them for `INSTALL.hideDays`. Nothing shows on the join or door views, in the installed app, or in a browser with no way to add the page.
+- **The screen link is never drawn.** Copy and Share build it at the tap from the door the console holds. "Open the big screen in a new window" is a plain `#d=<slug>` link; that window picks the door up from the host link in the same browser.
+- **Printing is a view, not a tab:** `v=print`. It is drawn from the public view and the door alone (`publicOnly` in `render-host.ts`), so rankings, reasons, votes and notes cannot reach paper. Every sheet prints all pods with a page break per pod.
+- **The door sign's short address** is `shortAddress(origin)`. `DRAFTS_APP.shortPath` is null, so it is the full drafts path until the owner says yes to `/drafts` (question 4).
+- **Record polish** is: a record head on the Pod and Standings tabs of a closed or frozen draft (title, date, counts, each pod's winner, the night's winner, the viewer's own line, "Hosts can still fix results until" on a closed draft), every round listed in the open on the Pod tab, and "Copy the link to this record" (the plain link).
+- **The accessibility pass is held by a checker,** `a11yFaults` in `tests/drafts/client/a11y.ts`, run over every render on every recorded moment. It found one thing: six printed tables had no caption. They have one now, for screen readers only. The pass with VoiceOver and TalkBack on real phones stays with the owner (`SETUP.md` step 15.8).
+- **No service worker** (section 8.2). **No Trusted Types.** Both wait on device checks.
+- **Not done, by order:** `DRAFTS_APP.listed`, the hub card, `noindex` off, the sitemap, the `/drafts` redirect, and the privacy line (section 10.4 needs the owner's words). The Web Analytics rule is a dashboard check (question 6).
+
 ### 13.5 How the owner reviews before anything is linked
 
 Branch previews have no drafts database, so every drafts route there answers 503 `not-set-up`. Before the review steps there is one early build gate. Right after step 0 and lane C's shells, and before the other lanes build on them, the branch is pushed with the build check in the chain. Cloudflare builds the preview; then `curl -sI` on each drafts page shows one policy (Turnstile only on `/new/`), and view source shows no inline script. The riskiest joins (Astro's script handling against the policy, and real `_headers` behavior) are then proven in the first hour, not the last. From that push on, a failed check fails the branch's deploys, which is intended.
@@ -1437,6 +1459,36 @@ M2 kept the rule: new files, one owner each, and the M1 owners add the joining l
 | Join | `tests/drafts/client/client-flow-m2.test.ts` | new | one night with every M2 host action through the real sessions and routes, with two hosts acting at once for each 409 flow, a link turned off under a co-host, the take-over, and a delete seen from two hosts |
 
 New nested parts: `sheet.form` (the fields of the rename, co-host and settings sheets), `lost.rescue` (the take-over form's code and label fields and every refusal line), `lost.key` (the host key field, one constant string) and `lost.take` (the door code box on the screen with no draft) on the host page; `me.rename` on the player page. Each depends on UI state only. `render-host.ts` fills one only while its holder is drawn.
+
+### 14.2 The M3 files
+
+M3 kept the rule again: new files with one owner each, shared names in a step 0, and a join step for the lines in the M1 and M2 files.
+
+| Lane | File | New or edit | Holds |
+| --- | --- | --- | --- |
+| Step 0 | `app.ts`, `acts.ts`, `store.ts`, `route.ts`, `model.ts`, `src/scripts/drafts/dom.ts` | edit | `IconName`, the new `DRAFTS_APP` fields, `INSTALL`, `SCREEN`; 4 player acts, 7 host acts, `SCREEN_ACT`; `ScreenDoor` and its three store methods; `draftLink`, `shortAddress`; the `install` and `screen-link` sheets, `HostUi.print`, `ScreenModel`; `onAct` for any act table |
+| Server | `tests/drafts/server-screen.test.ts`, `DATA-AND-API.md`, `SETUP.md` | new, edit | no route changed; the test holds what the screen and the owner page lean on |
+| Screen | `src/lib/drafts/client/screen-model.ts` | new | the scene, the panels and their pages, the door to draw, "Updated 6 s ago", when the chime rings |
+| Screen | `src/lib/drafts/client/render-screen.ts`, `src/styles/drafts/screen.css` | new | every scene of the big screen and its three nested parts |
+| Screen | `src/scripts/drafts/screen.ts`, `chime.ts`, `src/pages/cube-commonwealth/drafts/screen/index.astro` | new | the entry (no outbox, no dynamic import), the two-note chime, the shell |
+| Print | `src/lib/drafts/client/render-print.ts`, `src/styles/drafts/print.css` | new | the six sheets, the picker, the paper rules |
+| Print | `src/lib/drafts/client/render-host-room.ts` | new | the Door and More rows, the big screen link sheet |
+| Owner | `src/lib/drafts/client/render-owner.ts`, `src/scripts/drafts-owner.ts`, `src/pages/cube-commonwealth/where-we-play/admin/drafts.astro` | new | the owner's drafts page |
+| Install | `src/lib/drafts/client/icon.ts`, `manifest.ts`, `install.ts`, `render-install.ts`, `src/scripts/drafts/install.ts`, `src/styles/drafts/install.css` | new | the three icons, the manifest and its check, which help a browser gets, the hint and the help, the kept install event |
+| Install | `src/pages/cube-commonwealth/drafts/manifest.webmanifest.ts`, `_icon.ts`, `icon-192.png.ts`, `icon-512.png.ts`, `icon-maskable-512.png.ts`, `apple-touch-icon.png.ts` | new | the build-time endpoints |
+| Record | `src/lib/drafts/client/render-record.ts`, `src/styles/drafts/record.css` | new | the record head, the round history |
+| Record | `tests/drafts/client/a11y.ts`, `a11y.test.ts` | new | the markup checker and the pass over every render |
+| Join | `render-host.ts`, `render-player.ts`, `src/scripts/drafts/host.ts`, `player.ts`, `gallery.ts` | edit | the print view, the room rows and the screen-link sheet; the install rows, the record head and history; a handler for every new act; the gallery's five new viewers |
+| Join | `src/layouts/DraftsLayout.astro`, `public/cube-commonwealth/drafts/boot.js`, the host, player and gallery shells, `src/styles/drafts/base.css` | edit | the dark screen with no flash, the manifest and icon links behind the switch, the new style sheets, the gallery's wide frame |
+| Join | `scripts/drafts-pages-check.mjs`, `astro.config.mjs` | edit | `pngSize`, `scanInstall`, `scanInstallLinks`; the owner page out of the sitemap |
+| Join | `render-print.ts` | edit | captions on six printed tables, found by the checker |
+| Review | `src/lib/drafts/pod-read.ts` | new | `MAX_ROUNDS`, `MAX_POD_PLAYERS`, `POD_MESSAGES` and `readResult`, moved out of `pod.ts` (which exports them again) so the player, screen and create pages carry no pod engine |
+| Review | `src/lib/drafts/client/render-bits.ts` | new | `ownerLine` and `qrCard`, moved out of `render-pod.ts` (which exports them again) so the create page carries no shared views |
+| Review | `screen-model.ts`, `render-screen.ts`, `screen.ts`, `screen.css`, `render-record.ts`, `sync.ts`, `app.ts`, `acts.ts`, `model.ts`, `render-host.ts`, `host.ts`, `gallery.ts` | edit | the review fixes listed in section 10.1 and below |
+
+New nested parts: `screen.door`, `screen.code` and `screen.fresh` on the big screen; `home.install` on the player page. A new shell id must be added to `SHELL_IDS` in `tests/drafts/client/a11y.ts`.
+
+The gallery draws all of it with no database: pick "Big screen" (each door state; rooms of 1, 4 and 9 pods), "Printed sheets", "Install help", "App icons" or "The owner's drafts page" under "Who is looking". Its door, its owner list and its errors are invented.
 
 ## 15. Interfaces
 
@@ -1928,6 +1980,118 @@ export function planModel(host: HostView | null | undefined, ui: { tab: string; 
 // render-host-log.ts:   activitySection, fixWindowCard
 // host-log.ts:          flagItems, troubleItem (joined into `attention` in host-now.ts), logLines, flagKey
 // render-player-me.ts:  meExtras, renameSheet, renameForm, leaveSheet, renameToButton, lostHostLink, meRefusal
+```
+
+### 15.2 The M3 acts and exports
+
+| Act | `data-` arguments | Does |
+| --- | --- | --- |
+| `PLAYER_ACT.installOpen` | none | sheet: the install help |
+| `PLAYER_ACT.install` | none | the browser's own install box, from the kept `beforeinstallprompt` event; the sheet closes either way |
+| `PLAYER_ACT.installLater` | none | `prefs.installHiddenUntil = hideUntil(now)`; closes the sheet |
+| `PLAYER_ACT.copyRecord` | none | copies `draftLink(origin, slug)` |
+| `HOST_ACT.print` | `data-value` (a `PrintSheet`, optional) | opens the print view, `v=print`, on that sheet or on `defaultPick` |
+| `HOST_ACT.printPick` | `data-value` (sheet), `data-round` (optional) | changes the sheet or the round; no `data-round` means the latest round |
+| `HOST_ACT.printNow` | none | `window.print()` |
+| `HOST_ACT.printBack` | none | leaves the print view for the tab under it |
+| `HOST_ACT.screenLink` | none | sheet: the big screen link |
+| `HOST_ACT.screenCopy`, `screenShare` | none | builds `screenLink(origin, slug, key, code)` at the tap and copies or shares it; never drawn, kept or logged |
+| `SCREEN_ACT.start` | none | sound unlock, wake lock, full screen |
+| `SCREEN_ACT.go` | none (reads `code`) | `findDoor({ code })`, then that draft's screen |
+| `SCREEN_ACT.sound` | none | chime on or off |
+| `SCREEN_ACT.forget` | none | drops this screen's door and goes back to the start view |
+| `SCREEN_ACT.hold` | none | holds the page of pods on show, or lets the pages turn again |
+| `SCREEN_ACT.later` | none | "Not now": puts the Start card away; a quiet Start stays in the foot row |
+| `OWNER_ACT.reload`, `remove`, `confirm`, `cancel` | `data-id` (draft id) on `remove` and `confirm` | the owner page: load again, ask, delete, close |
+
+Constants the owner may change, each in one place (`app.ts`): `DRAFTS_APP.name`, `shortName`, `description`, `icon`, `scope`, `shortPath`, `installable`, `listed`; `INSTALL.hideDays`, `INSTALL.homeAtDrafts`; `SCREEN.chime`, `SCREEN.pageMs`, `SCREEN.podsPerPage`, `SCREEN.doorCheckMs`, `SCREEN.codeDoorCheckMs`, `SCREEN.startCardMs`.
+
+```ts
+// app.ts
+export type IconName = 'cube-tile' | 'lit-chair' | 'mark';
+export const INSTALL = { hideDays: 30, homeAtDrafts: 2 } as const;
+export const SCREEN = { doorCheckMs: 60_000, codeDoorCheckMs: 300_000, startCardMs: 60_000, pageMs: 12_000, podsPerPage: 4, chime: true } as const;
+
+// screen-model.ts (added after review)
+export function pastClose(view: PublicView, nowMs: number): boolean;
+export function podFinal(pod: PodView): boolean;
+export function screenTurn(nowMs: number, hold: number | null): number;
+export function timeUps(before, view, offsetMs, deviceNow, pinned?: string | null): { states; ring: boolean };
+
+// render-screen.ts (added after review)
+export function bannerWords(model: ScreenModel): string | null;
+export function doorWords(state: ScreenDoorView['state']): string | null;
+
+// model.ts: ScreenUi gains `hold: number | null` and `later: boolean`.
+
+// store.ts (tab tier only)
+export type ScreenDoor = { key: string | null; code: string };
+// Store: screenDoor(slug): ScreenDoor | null; setScreenDoor(slug, door): void; clearScreenDoor(slug): void;
+
+// route.ts
+export function draftLink(origin: string, slug: string): string;
+export function shortAddress(origin: string): string;
+
+// icon.ts
+export const ICON_FILES: readonly { file: string; size: number; kind: IconKind; purpose: 'any' | 'maskable' | null }[];
+export function iconSvg(name: IconName, kind: IconKind): string;
+export function iconReach(name: IconName, kind: IconKind): number;
+export function iconPicture(name: IconName, label: string): Safe;
+
+// manifest.ts
+export const MANIFEST_PATH = '/cube-commonwealth/drafts/manifest.webmanifest';
+export function draftsManifest(): DraftsManifest;
+export function manifestFaults(manifest: unknown): string[];
+
+// install.ts
+export function installWay(env: InstallEnv): InstallWay | null;   // 'prompt' | 'ios-safari' | 'ios-other'
+export function installHelp(input: { installable: boolean; env: InstallEnv }): InstallHelp | null;
+export function installNudge(input: { help: InstallHelp | null; hiddenUntil: number; nowMs: number; drafts: number }): { done: boolean; home: boolean };
+export function hideUntil(nowMs: number): number;
+
+// render-install.ts: installMenuItem, installLine, installCard, installSheet, INSTALL_LABEL
+// src/scripts/drafts/install.ts
+export function watchInstall(onChange: () => void): InstallWatch;
+
+// screen-model.ts
+export function doorFromSecrets(secrets: Secrets): ScreenDoor | null;
+export function screenScene(model: ScreenModel): ScreenScene;   // 'start' | 'opening' | 'trouble' | 'lobby' | 'pods' | 'final'
+export function screenPanels(view: PublicView, pinned: string | null): ScreenPanel[];
+export function screenPage(panels: readonly ScreenPanel[], nowMs: number): { shown: ScreenPanel[]; page: number; pages: number };
+export function screenDoor(model: ScreenModel): ScreenDoorView;
+export function freshText(lastGoodAt: number | null, nowMs: number): string;
+export function timeUps(before, view: PublicView, offsetMs: number, deviceNow: number): { states; ring: boolean };
+
+// render-screen.ts
+export function renderScreen(model: ScreenModel): Readonly<Record<string, Safe | null>>;   // top, banner, main, status, sheet, screen.door, screen.code, screen.fresh
+// src/scripts/drafts/chime.ts
+export function openChime(): { unlock(): boolean; ring(): void };
+
+// render-print.ts
+export type PrintSheet = 'door' | 'tents' | 'seats' | 'pairings' | 'standings' | 'blanks';
+export type PrintModel = { view: PublicView; version: number; door: PrintDoor; origin: string; nowMs: number; pick: PrintPick };
+export function printChoices(view: PublicView, door: PrintDoor): { sheet: PrintSheet; label: string; ready: boolean; why: string | null; rounds: number[] }[];
+export function defaultPick(view: PublicView, door: PrintDoor): PrintPick;
+export function printSheets(model: PrintModel): Safe;
+export function printView(model: PrintModel): Safe;
+
+// render-host-room.ts: doorRoomButtons, roomSection, screenLinkSheet, ROOM_LABEL
+// render-owner.ts
+export function renderOwner(ui: OwnerUi, nowMs: number, opts?: { timeZone?: string }): Readonly<Record<string, Safe | null>>;   // msg, checks, cleanup, drafts, errors, confirm
+export const OWNER_CONFIRM_TITLE_ID = 'do-confirm-title';
+
+// render-record.ts
+export function recordFacts(view: PublicView, names: Names): RecordFacts | null;
+export function recordHead(view: PublicView, names: Names, opts: { me: PlayerId | null; nowMs: number; timeZone?: string }): Safe | null;
+export function roundHistory(pod: PodView, names: Names, me: PlayerId | null): Safe | null;
+
+// scripts/drafts-pages-check.mjs
+export function pngSize(bytes): { width: number; height: number } | null;
+export function scanInstall(read, readBytes): string[];
+export function scanInstallLinks(html, installable): string[];
+
+// tests/drafts/client/a11y.ts
+export function a11yFaults(markup: string): string[];
 ```
 
 ## 16. Open questions for the owner

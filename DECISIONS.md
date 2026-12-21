@@ -932,3 +932,14 @@ Built on the branch `cube/drafts-pages`, still unlinked and `noindex`. The full 
 - **Everywhere else:** the home page lounge band, the About roadmap, menu and footer links, the article and course waitlist boxes, the Atlas space stops, press facts, and about 280 passing mentions in articles and lessons are gone. The common "join the Indianapolis list" line now points to the Indianapolis game nights guide. Generic mentions of game lounges as a kind of place stay.
 - **Kept but unused:** `src/lib/lounges.ts`, `WaitlistForm.astro`, `LoungeFloorPlan.astro`, and `KIT_WAITLIST_FORMS`. Kit is unchanged: the waitlist form, its tag, and its subscribers are still there.
 
+
+## 2026-12-21: Cube drafts pages, milestone 3 (the room, the record, install)
+
+Built on the branch `cube/drafts-pages`, still unlinked and `noindex`. The full list is in `docs/drafts/PAGES.md`.
+
+- **The big screen takes a typed door code or a screen link, never a host link.** A venue TV then holds no host powers. It shows public data and the door only.
+- **Printed sheets are built in the browser from what is on screen,** so printing works with no signal.
+- **Icons are drawn at build time from one SVG,** with the image tool the site already uses. No new dependency.
+- **Install stays off** (`DRAFTS_APP.installable` is false) until Levi picks the name and icon, because an iPhone keeps both from the moment of install.
+- **No service worker yet.** It waits on checks with real phones.
+- **Open: the script size limits.** The pages are larger than the limits the spec set, so the build check fails until the limits are raised or more code is split.

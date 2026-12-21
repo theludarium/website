@@ -5,7 +5,7 @@
 // The page never swaps "pod" and "match" (section 1.3), and it calls a player's list of Cubes "ranking". A few
 // shared server messages use other words, so `PAGE_MESSAGES` holds our own sentence for each of those codes.
 // Spec: docs/drafts/PAGES.md sections 1.3, 3.9, 3.16 and 15.
-import { POD_MESSAGES } from '../pod.ts';
+import { POD_MESSAGES } from '../pod-read.ts';
 import { DRAFT_MESSAGES } from '../shared.ts';
 import type { Games, Match, Names, PlayerId, PodNotice } from '../types.ts';
 

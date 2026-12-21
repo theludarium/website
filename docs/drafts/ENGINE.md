@@ -78,7 +78,8 @@ Every cross-file type lives in `src/lib/drafts/types.ts`, so each module below c
 | `words.ts` | Sentences from codes | nothing |
 | `pairing.ts` | Round 1 pairing, Swiss pairing | `random.ts` |
 | `standings.ts` | Entries, tiebreakers, pod and event standings | `random.ts` |
-| `pod.ts` | The pod state machine, `POD_MESSAGES` | `pairing.ts`, `standings.ts`, `random.ts` |
+| `pod-read.ts` | `MAX_ROUNDS`, `MAX_POD_PLAYERS`, `POD_MESSAGES`, `readResult`: the small parts the pages that only read a pod import, so their bundles carry no state machine. `pod.ts` exports them again | nothing |
+| `pod.ts` | The pod state machine | `pod-read.ts`, `pairing.ts`, `standings.ts`, `random.ts` |
 
 Exports and exact signatures (types from `types.ts`):
 

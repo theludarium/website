@@ -12,7 +12,7 @@
 // here reads a clock: `model.nowMs` is server time as the page knows it.
 // Spec: docs/drafts/PAGES.md sections 4, 5, 9, 14 and 15.
 import type { PublicCube } from '../../cube-library.ts';
-import { MAX_ROUNDS } from '../pod.ts';
+import { MAX_ROUNDS } from '../pod-read.ts';
 import { DRAFT_LIMITS, DRAFT_MESSAGES, DRAFTS_ENGINE_VERSION } from '../shared.ts';
 import type { HostFlightView, HostView, PodView, PublicView, Snapshot } from '../shared.ts';
 import type { CubeId, Match, MatchResult, Names, PlayerId, ReasonFacts, SeatedTable, SeatRow, StagingTotals } from '../types.ts';
@@ -487,7 +487,7 @@ function doorQrPart(cx: Cx): Safe {
   const joins = `${door.recentJoins} joined in the last ${DRAFT_LIMITS.joinFlood.minutes} minutes. ${DRAFT_LIMITS.joinFlood.joins} is the limit, so open the door early at a big event.`;
   return html`<div class="dr-stack">${head}<section class="card dr-h-door dr-stack"><p class="dr-h-door__state"><span class="${door.open ? 'dr-chip dr-chip--live' : 'dr-chip dr-chip--warn'}">${door.open ? L.doorOpen : L.doorShut}</span></p>${qr}<p class="dr-h-actions">${button(HOST_ACT.scan, L.scan, {}, 'main')}${button(HOST_ACT.copyJoin, L.copyJoin)}${button(HOST_ACT.shareJoin, L.shareJoin)}</p><p class="dr-h-actions">${
     door.open ? button(HOST_ACT.door, L.shut, { value: 'shut' }) : button(HOST_ACT.door, L.open, { value: 'open' })
-  }${button(HOST_ACT.newCode, L.newCode)}</p>${doorRoomButtons({ live: cx.live, hasDoor: true })}<p class="dr-hint">${joins}</p>${door.paused ? warn(L.pausedLine) : null}</section></div>`;
+  }${button(HOST_ACT.newCode, L.newCode)}</p>${doorRoomButtons({ live: cx.live, hasDoor: door.key !== null && door.code !== null })}<p class="dr-hint">${joins}</p>${door.paused ? warn(L.pausedLine) : null}</section></div>`;
 }
 
 /** The add-a-player field. It reads UI state only, so a poll never replaces it. */

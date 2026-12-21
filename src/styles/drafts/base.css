@@ -847,3 +847,61 @@ html {
 .dr-frame--sheet:has(> [data-part]:empty) {
   display: none;
 }
+
+/* M3: the big screen, a sheet of paper and the owner's tables get the width of the stage, not of a phone. */
+.dr-gallery[data-gallery-wide] .dr-frame:not(.dr-frame--sheet) {
+  width: 100%;
+}
+
+.dr-gallery[data-gallery-wide] .dr-frame__main {
+  overflow-x: auto;
+}
+
+@media (min-width: 60rem) {
+  /* The pickers go on top in a row, so the frame has the whole width of the page. */
+  .dr-gallery[data-gallery-wide] {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto;
+  }
+
+  .dr-gallery[data-gallery-wide] .dr-gallery__controls,
+  .dr-gallery[data-gallery-wide] .dr-gallery__stage,
+  .dr-gallery[data-gallery-wide] .dr-gallery__extras {
+    grid-column: 1;
+    grid-row: auto;
+  }
+
+  .dr-gallery[data-gallery-wide] .dr-gallery__picks {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  /* The big screen sizes itself by the window (vw and vh), so its frame is as wide as the window, less a margin. */
+  .dr-gallery[data-gallery-wide] .dr-gallery__stage {
+    width: calc(100vw - 3rem);
+    margin-inline: calc(50% - 50vw + 1.5rem);
+  }
+}
+
+.dr-g-icons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.dr-g-icon {
+  display: grid;
+  gap: var(--space-2);
+  justify-items: center;
+  max-width: 9rem;
+  font-size: var(--text-sm);
+  text-align: center;
+}
+
+.dr-g-icon svg,
+.dr-g-icon img {
+  width: 96px;
+  height: 96px;
+}

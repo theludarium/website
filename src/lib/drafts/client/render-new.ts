@@ -17,7 +17,7 @@ import type { Safe } from './html.ts';
 import type { NewModel, NewPick } from './model.ts';
 import { qrSvg } from './qr.ts';
 import type { Parts } from './render-player.ts';
-import { ownerLine, qrCard } from './render-pod.ts';
+import { ownerLine, qrCard } from './render-bits.ts';
 
 export type { Parts };
 

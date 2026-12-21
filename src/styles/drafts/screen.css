@@ -167,6 +167,11 @@
   color: var(--color-text-muted);
 }
 
+.dr-s-go__later {
+  min-height: 44px;
+  font-weight: 500;
+}
+
 /* ---------- the door ---------- */
 
 .dr-s-doorwrap {

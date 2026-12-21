@@ -15,7 +15,7 @@
 // Spec: docs/drafts/PAGES.md sections 3, 5, 11, 14 and 15.
 import type { PublicCube } from '../../cube-library.ts';
 import { cleanDoorCode } from '../codes.ts';
-import { readResult } from '../pod.ts';
+import { readResult } from '../pod-read.ts';
 import { DRAFT_LIMITS, DRAFT_MESSAGES } from '../shared.ts';
 import type { PodView, Snapshot } from '../shared.ts';
 import type { MatchResult, Names, PlayerId, ResultInput } from '../types.ts';
