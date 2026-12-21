@@ -11,6 +11,8 @@ The best board games for 4 year olds are short, need no reading, and let everyon
 
 **The quick answer:** for a first game, buy **Count Your Chickens!** (cooperative, counting, about 15 minutes). For a second, add **Pengoloo** or **Animal Upon Animal**, which bring in gentle competition with real choices.
 
+Making family game night a habit? Our free [Game Night Planning Kit](/game-night-kit/) has 15 printable pages to plan the night, pick games that fit your table, and keep score.
+
 Below are 11 picks, a short guide to what four-year-olds can and cannot do at a table, a comparison table, and a "which one first" guide. Every game here is rated for age 4 or younger on the box.
 
 ## What can a 4-year-old handle in a board game?
