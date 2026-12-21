@@ -7,7 +7,7 @@ games: []
 tags: ["best board games for 4 year olds", "board games for 4 year olds", "preschool board games", "first board games for toddlers", "cooperative games for preschoolers", "games for 3 and 4 year olds"]
 draft: false
 ---
-The best board games for 4 year olds are short, need no reading, and let everyone finish smiling. Start with a cooperative game, where the whole table wins or loses together: [First Orchard](https://www.amazon.com/dp/B004BW8TYC?tag=cubecommonw0a-20), [Count Your Chickens!](https://www.amazon.com/dp/B004HVKAAS?tag=cubecommonw0a-20), [Feed the Woozle](https://www.amazon.com/dp/B00L3DQ1B0?tag=cubecommonw0a-20), [Busytown: Eye Found It!](https://www.amazon.com/dp/B002V3RCE6?tag=cubecommonw0a-20), or [Hoot Owl Hoot!](https://www.amazon.com/dp/B004HVKAAI?tag=cubecommonw0a-20). Add a race where nobody is ever far behind, like [Snail's Pace Race](https://www.amazon.com/dp/B004KZ8P2Q?tag=cubecommonw0a-20). When your child is ready for a small dose of winning and losing, try [Pengoloo](https://www.amazon.com/dp/B0014BDYDE?tag=cubecommonw0a-20), [Chicken Cha Cha Cha](https://www.amazon.com/dp/B00806PI1W?tag=cubecommonw0a-20), [Spot It! Jr. Animals](https://www.amazon.com/dp/B0075XNGGK?tag=cubecommonw0a-20), [Animal Upon Animal](https://www.amazon.com/dp/B0DD2JZSML?tag=cubecommonw0a-20), and [Robot Turtles](https://www.amazon.com/dp/B00HN2BXUY?tag=cubecommonw0a-20).
+The best board games for 4 year olds are short, need no reading, and let everyone finish smiling. Start with a cooperative game, where the whole table wins or loses together: [First Orchard](https://www.amazon.com/dp/B004BW8TYC?tag=cubecommonw0a-20), [Count Your Chickens!](https://www.amazon.com/dp/B004HVKAAS?tag=cubecommonw0a-20), [Feed the Woozle](https://www.amazon.com/dp/B00L3DQ1B0?tag=cubecommonw0a-20), Busytown: Eye Found It!, or [Hoot Owl Hoot!](https://www.amazon.com/dp/B004HVKAAI?tag=cubecommonw0a-20). Add a race where nobody is ever far behind, like [Snail's Pace Race](https://www.amazon.com/dp/B004KZ8P2Q?tag=cubecommonw0a-20). When your child is ready for a small dose of winning and losing, try [Pengoloo](https://www.amazon.com/dp/B0014BDYDE?tag=cubecommonw0a-20), [Chicken Cha Cha Cha](https://www.amazon.com/dp/B00806PI1W?tag=cubecommonw0a-20), [Spot It! Jr. Animals](https://www.amazon.com/dp/B0DJDJKXCL?tag=cubecommonw0a-20), [Animal Upon Animal](https://www.amazon.com/dp/B0DD2JZSML?tag=cubecommonw0a-20), and [Robot Turtles](https://www.amazon.com/dp/B00HN2BXUY?tag=cubecommonw0a-20).
 
 **The quick answer:** for a first game, buy **Count Your Chickens!** (cooperative, counting, about 15 minutes). For a second, add **Pengoloo** or **Animal Upon Animal**, which bring in gentle competition with real choices.
 
@@ -70,7 +70,7 @@ These five put the whole table on one team against the game. Nobody loses alone,
 
 ### Busytown: Eye Found It!
 
-[Busytown: Eye Found It!](https://www.amazon.com/dp/B002V3RCE6?tag=cubecommonw0a-20), based on Richard Scarry's books, plays 2 to 4 and is rated 3 and up. Players move along a long, busy board together, trying to reach the ferry together. Along the way, search cards send everyone hunting the board for hidden pictures.
+Busytown: Eye Found It!, based on Richard Scarry's books, plays 2 to 4 and is rated 3 and up. Players move along a long, busy board together, trying to reach the ferry together. Along the way, search cards send everyone hunting the board for hidden pictures.
 
 **Why it fits:** it is a picture book you can play. The searching gives a four-year-old something they are often better at than the adults, which is a wonderful feeling at this age. The board is huge, so clear a floor rather than a table.
 
@@ -106,7 +106,7 @@ When a four-year-old starts asking "who won?", these games bring in winning and 
 
 ### Spot It! Jr. Animals
 
-[Spot It! Jr. Animals](https://www.amazon.com/dp/B0075XNGGK?tag=cubecommonw0a-20) is the junior version of the matching game [Spot It!](https://link.amazon/B0dxD5DWE). It plays 2 to 8, rated 4 and up, in about 15 minutes. Any two cards share exactly one animal. Spot it first, say its name, and grab the card.
+[Spot It! Jr. Animals](https://www.amazon.com/dp/B0DJDJKXCL?tag=cubecommonw0a-20) is the junior version of the matching game [Spot It!](https://link.amazon/B0dxD5DWE). It plays 2 to 8, rated 4 and up, in about 15 minutes. Any two cards share exactly one animal. Spot it first, say its name, and grab the card.
 
 **Why it fits:** it is a speed game, but four-year-olds are often faster than adults at spotting pictures. The cards show animals instead of abstract symbols, and there are several mini-games in the box. It travels in a small tin, which makes it the best pick here for restaurants and car trips.
 
