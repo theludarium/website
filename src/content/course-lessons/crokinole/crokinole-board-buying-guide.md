@@ -13,6 +13,8 @@ nextTeaser: "Next, house rules and kids' versions: the common ones by name, so y
 ---
 Welcome to Level 4. [Crokinole](https://www.amazon.com/dp/B0CZ2BJFCV?tag=cubecommonw0a-20) skill is partly a feel for speed, and speed depends on the board, the discs, and the powder. A shot that is perfect on one board flies off another. If you want your practice to carry over to a club or tournament, play on equipment built to the same standard. This lesson explains what that standard is and what to check before you buy. It names no prices, since they change often.
 
+Hosting a crokinole night once the board arrives? Our free [Game Night Planning Kit](/game-night-kit/) has 15 printable pages to invite people, plan the night, and keep score.
+
 ## Board size: tournament or traditional
 
 Board makers sell two broad sizes:
@@ -62,7 +64,7 @@ These are common choices that match the tournament standard above. Check the lis
 
 - **A tournament-size board:** the Tracey Gray Rock board or the Tracey Black board, both listed as meeting NCA standards, or the [Crokinole Canada board](https://www.amazon.com/dp/B0CZ2BJFCV?tag=cubecommonw0a-20).
 - **Replacement discs:** a [26-disc set of 1 1/4 inch maple discs](https://www.amazon.com/dp/B07N44LY2S?tag=cubecommonw0a-20), sized for a 1 3/8 inch hole.
-- **Powder:** [fast speed powdered shuffleboard wax](https://www.amazon.com/dp/B07KRMYMQ2?tag=cubecommonw0a-20) in a small container, or the [CAPO powdered shuffleboard wax](https://www.amazon.com/dp/B08247449Q?tag=cubecommonw0a-20) in a larger one.
+- **Powder:** [fast speed powdered shuffleboard wax](https://www.amazon.com/dp/B07KRMYMQ2?tag=cubecommonw0a-20) in a small container, or the CAPO powdered shuffleboard wax in a larger one.
 
 The Ludarium earns a small commission on qualifying purchases through these links. See our [affiliate disclosure](/affiliate-disclosure/).
 

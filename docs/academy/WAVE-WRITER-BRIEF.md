@@ -37,7 +37,7 @@ Every lesson: 600 to 900 words, one idea, frontmatter with `level`, `oneIdea`, `
 - Banned words: genuinely, honestly, straightforward, delve, elevate, game-changer, unlock, journey, ultimate, must-have, "dive in". (If the game has an official term that hits this list, write around it.)
 - Never say "non-gamers". Do not overpromise.
 - No first-person stories of play ("at our table", "when we played"). Use the AT OUR TABLE placeholder for spots where Levi's own notes would help.
-- No Ludarium events exist yet: no Ludarium game nights, leagues, or an open lounge. For local play, point to the publisher's store locator or organized play, BoardGameGeek forums, online platforms, and `/lounges/indianapolis/` ("first word on local learn-to-play nights as The Ludarium grows").
+- No Ludarium events exist yet: no Ludarium game nights, leagues, or an open lounge. For local play, point to the publisher's store locator or organized play, BoardGameGeek forums, online platforms, and, for readers near Indianapolis, `/articles/indianapolis-game-nights/` ("lists where to play now"). Do not mention the lounge (off the site since 2026-12-15).
 - No prices anywhere.
 
 ## Product links (the Level 4 player counts and expansions lesson, and anywhere a product is named as a purchase)

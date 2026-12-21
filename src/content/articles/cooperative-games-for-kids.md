@@ -2,15 +2,28 @@
 title: "Cooperative Games for Kids: Picks for Siblings Who Fight"
 description: "Cooperative games for kids who fight with each other. Ten games that put siblings on the same team, what changes when they play together, and how to run them."
 pubDate: 2026-10-20
+updatedDate: 2026-12-17
 category: Game Night
 tags: ["cooperative games for kids", "co-op board games for siblings", "sibling rivalry games", "team games for kids", "cooperative board games ages 6 and up", "games that reduce fighting", "Family and intergenerational play"]
 draft: false
+topPicks:
+  - name: "Outfoxed!"
+    who: "For ages 5 and up. Two to four players catch the pie thief together by ruling out suspects."
+    href: "https://www.amazon.com/dp/B00UB7P0XY?tag=cubecommonw0a-20"
+  - name: "My First Castle Panic"
+    who: "For ages 4 and up. Match cards to stop the monsters, with no reading needed."
+    href: "https://www.amazon.com/dp/B07KMLHPMK?tag=cubecommonw0a-20"
+  - name: "Forbidden Island"
+    who: "For ages 8 and up with a little help. The classic first co-op: grab four treasures and escape."
+    href: "https://www.amazon.com/dp/B003D7F4YY?tag=cubecommonw0a-20"
 ---
 Cooperative games for kids work on fighting siblings because they change the question from "who won?" to "did we win?" In Outfoxed!, Forbidden Island, [My First Castle Panic](https://www.amazon.com/dp/B07KMLHPMK?tag=cubecommonw0a-20), and [The Crew](https://www.amazon.com/dp/B084GP7X3P?tag=cubecommonw0a-20), every player is on the same side against the game. A brother who would normally gloat over a sister's loss is instead cheering her draw, because her card is his card too.
 
 That does not end sibling rivalry. Nothing ends sibling rivalry. But it gives two kids who mostly compete a regular, structured reason to collaborate, and the habit shows up outside the game sooner than you would expect.
 
 **The quick answer:** for siblings under eight, start with Outfoxed! and My First Castle Panic. For eight to twelve, play Forbidden Island and then The Crew. To stop one kid taking over, pick games that limit talking and let the player whose turn it is decide.
+
+Planning a family game night? Our free [Game Night Planning Kit](/game-night-kit/) has 15 printable pages to plan the night, pick games that fit your kids, and do it again next month.
 
 ## Why do competitive games make sibling fights worse?
 

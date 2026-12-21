@@ -20,6 +20,8 @@ The best social deduction board game for most groups is [The Resistance: Avalon]
 
 **The quick answer:** for 5 to 10 players, start with Avalon. For a short, low-pressure first taste, play [One Night Ultimate Werewolf](https://www.amazon.com/dp/B00HS7GG5G?tag=cubecommonw0a-20). For 3 or 4 players, try [The Chameleon](https://www.amazon.com/dp/B07MV4NN5Z?tag=cubecommonw0a-20) or [Coup](https://www.amazon.com/dp/B00GDI4HX4?tag=cubecommonw0a-20). For a murder mystery with up to 12, play [Deception: Murder in Hong Kong](https://www.amazon.com/dp/B019FPQZNG?tag=cubecommonw0a-20). Two more picks, Blood on the Clocktower for a whole evening and Two Rooms and a Boom for a crowd of 15 or more, are hard to find right now, so they sit lower on the list.
 
+Hosting a big group? Our free [Game Night Planning Kit](/game-night-kit/) has 15 printable pages to invite people, pick games that fit your table, and keep score.
+
 Below are twelve games, ranked, with verified player counts and play times, a quick pick by group size, and how to run one so the quiet people have as much fun as the loud ones. If you want to know *why* these games turn a polite room into a roaring one, we covered the design and psychology in [why social deduction games work](/articles/why-social-deduction-games-work/).
 
 ## What makes a good social deduction board game?

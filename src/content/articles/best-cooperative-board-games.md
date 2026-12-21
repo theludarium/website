@@ -4,7 +4,18 @@ description: "The best cooperative board games for groups who hate losing to eac
 pubDate: 2026-10-19
 category: What to Play
 tags: ["best cooperative board games", "co-op board games", "cooperative games for adults", "team board games", "best co-op games for families", "cooperative games for game night", "Cooperative and campaign games"]
+updatedDate: 2026-12-18
 draft: false
+topPicks:
+  - name: "Forbidden Island"
+    who: "For families and first co-ops. Grab the treasures before the island sinks, in about 30 minutes."
+    href: "https://www.amazon.com/dp/B003D7F4YY?tag=cubecommonw0a-20"
+  - name: "Pandemic"
+    who: "For adults who want a real challenge. Race to cure four diseases before the world falls apart."
+    href: "https://www.amazon.com/dp/B00A2HD40E?tag=cubecommonw0a-20"
+  - name: "The Crew"
+    who: "For card players who like a puzzle. A trick-taking game played as one team, mission by mission."
+    href: "https://www.amazon.com/dp/B084GP7X3P?tag=cubecommonw0a-20"
 ---
 The best cooperative board games solve a problem that competitive games create. Someone at your table does not like losing, and someone else does not like beating them. A co-op puts everyone on one side, so the game becomes the opponent and the friendships stay out of it.
 

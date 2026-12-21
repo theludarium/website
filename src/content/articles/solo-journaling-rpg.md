@@ -10,6 +10,8 @@ A solo journaling RPG is a roleplaying game you play by yourself, mostly by writ
 
 **The quick answer:** start with Alone Among the Stars if you want something short and gentle, Thousand Year Old Vampire if you want a deep, strange, bittersweet story, and The Wretched if you want tension and horror. You need a notebook, the game, and usually a deck of cards or a few dice. A first session can take half an hour.
 
+Want to try a game tonight before you buy one? Our free [Game Night One-Pagers](/downloads/game-night-one-pagers/) are ten complete tabletop RPGs, each on one printable page.
+
 ## What is a journaling RPG?
 
 A journaling RPG is a game where writing is the main way you play. Instead of rolling to hit a monster, you draw a card or roll a die, read a prompt, and write what happens. Most are played solo, though some have versions for two players.

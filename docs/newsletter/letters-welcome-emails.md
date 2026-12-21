@@ -51,7 +51,7 @@ Kit runs form rules only after the reader confirms, so email 1 lands right after
 >
 > **What you signed up for**
 >
-> This is Ludarium Letters, the General edition: one email a week with the best of what we wrote, one game worth trying, one idea for your next game night, and news on what we are building. We also write three smaller letters, on Cube, on tabletop games, and on the business of the industry. You are not on those unless you ask. More on them in a few days.
+> This is Ludarium Letters, the General edition: one email a week with the best of what we wrote, one game worth trying, one idea for your next game night, and news from The Ludarium. We also write three smaller letters, on Cube, on tabletop games, and on the business of the industry. You are not on those unless you ask. More on them in a few days.
 >
 > **Start here**
 >
@@ -65,10 +65,6 @@ Kit runs form rules only after the reader confirms, so email 1 lands right after
 > - [Game Night Madness](https://theludarium.com/game-night-madness/?utm_source=kit&utm_medium=email&utm_campaign=welcome-general&utm_content=email-1): can't decide what to play? Put your shelf in a bracket and let the table vote.
 > - [The RPG Demo Library](https://theludarium.com/rpg-demo-library/?utm_source=kit&utm_medium=email&utm_campaign=welcome-general&utm_content=email-1): try a tabletop roleplaying game in 20 minutes, free, in your browser.
 > - [The Card Catalogue](https://theludarium.com/card-catalogue/?utm_source=kit&utm_medium=email&utm_campaign=welcome-general&utm_content=email-1): find games by how they feel, and get picks for your whole group.
->
-> **What's coming**
->
-> We're building The Ludarium Game Lounge in Indianapolis: a membership space where game groups of every kind meet, play, and belong. You'll hear about it here first.
 >
 > One favor: reply and tell me what you play, and who you play with. I read every reply, and it shapes what we write next.
 >
@@ -126,7 +122,7 @@ Kit runs form rules only after the reader confirms, so email 1 lands right after
 >
 > **What arrives from now on**
 >
-> Every Friday, one General letter, the same shape each week: one idea about playing together, one game and who it is for, the best of what we published, and the week's highlights from the other letters, in case you missed them. No sales emails in between. When the Indianapolis lounge gets close, you hear it here first.
+> Every Friday, one General letter, the same shape each week: one idea about playing together, one game and who it is for, the best of what we published, and the week's highlights from the other letters, in case you missed them. No sales emails in between.
 >
 > **The other letters**
 >
@@ -454,14 +450,13 @@ Added 2026-12-07 (Levi: a fifth letter "solely focused on Tabletop Game Design",
 >
 > **Who it is for**
 >
-> Publishers, store and cafe owners, designers, creators, investors, and anyone building something in tabletop. We are building something too, a membership game lounge in Indianapolis, and we show our own math as we go.
+> Publishers, store and cafe owners, designers, creators, investors, and anyone building something in tabletop. We show our own math as we go.
 >
 > **Start here**
 >
 > - [How much do board gamers actually spend per year?](https://theludarium.com/articles/how-much-do-gamers-spend/?utm_source=kit&utm_medium=email&utm_campaign=welcome-industry&utm_content=email-1)
 > - [Why board games cost more now](https://theludarium.com/articles/why-board-games-cost-more-now/?utm_source=kit&utm_medium=email&utm_campaign=welcome-industry&utm_content=email-1)
 > - [Kickstarter board game campaigns: a sober look](https://theludarium.com/articles/kickstarter-board-game/?utm_source=kit&utm_medium=email&utm_campaign=welcome-industry&utm_content=email-1)
-> - [Game lounge membership model: how the math works](https://theludarium.com/articles/game-lounge-membership-model/?utm_source=kit&utm_medium=email&utm_campaign=welcome-industry&utm_content=email-1)
 >
 > One favor: reply and tell me what you do in the industry, or what you are building. Publisher, retailer, designer, creator, investor, or just curious. I read every reply, and it decides which numbers we chase first.
 >
@@ -483,9 +478,7 @@ Added 2026-12-07 (Levi: a fifth letter "solely focused on Tabletop Game Design",
 >
 > Most tabletop businesses sell boxes. The ones we study most sell time and a seat.
 >
-> A game store makes money on margin per box, and the margin is thin. A coworking space makes money on membership, which pays whether a member comes once a week or every day, and makes the fifth visit free. We think the second model is the one tabletop has been missing, and we are betting a lounge on it.
->
-> Read: [What coworking got right that game stores got wrong](https://theludarium.com/articles/coworking-vs-game-stores/?utm_source=kit&utm_medium=email&utm_campaign=welcome-industry&utm_content=email-2)
+> A game store makes money on margin per box, and the margin is thin. A coworking space makes money on membership, which pays whether a member comes once a week or every day, and makes the fifth visit free. We think the second model is the one tabletop has been missing.
 >
 > For the view from the floor, twelve owners who run board game cafes on what works and what nearly closed them:
 >
