@@ -575,8 +575,10 @@ export type HostAction = {
       action: 'set-pod-cube';
       /** The pod. */
       podId: string;
-      /** A Cube of this draft at no other pod of this flight. */
+      /** A Cube of this draft at no other pod of this flight. With `swapWith`, the Cube this pod ends with: the other pod's Cube now. */
       cubeId: CubeId;
+      /** The pod that holds cubeId now. It takes this pod's Cube in the same write. */
+      swapWith?: string;
     }
   | {
       /** Take back a pod's latest round with its results. */
@@ -824,9 +826,9 @@ export type HostFlightView = {
   podCount: number | null;
   /** Host override: these Cubes run, one per table in table order, or null. Null once closed. */
   lineup: CubeId[] | null;
-  /** Host override: players locked to a Cube's table; empty when none, and once closed. */
+  /** Host override: players locked to a Cube's table; empty when none, and once closed. A stored lock of a player who is no longer entered is left out. */
   locks: Lock[];
-  /** Host override: table 1, seat 1, at this Cube, or null. Null once closed. */
+  /** Host override: table 1, seat 1, at this Cube, or null. Null once closed, and when its player is no longer entered. */
   featured: Lock | null;
   /** What the engine would stage now, ballots included. Null once fired, and once closed. */
   input: StageInput | null;
@@ -1014,6 +1016,8 @@ export type ActionDetail = {
   podId?: string;
   /** The pod a move went to. */
   toPodId?: string;
+  /** The pod a Cube swap named with `swapWith`. */
+  swapWith?: string;
   /** The player the action named; for a new player, set by the server. */
   playerId?: PlayerId;
   /** The players a removal named. */
@@ -1132,7 +1136,10 @@ export type OwnerDeleteAnswer = {
 /** The codes a drafts route answers with, besides engine codes, which come with `from`. */
 export type DraftErrorCode = keyof typeof DRAFT_MESSAGES;
 
-/** One message per code, for pages to show. Engine refusals use the engine's own messages, found by `from`. */
+/**
+ * One message per code, for pages to show, in the pages' words: pod, ranking, seat plan, clock. Engine refusals use the
+ * engine's own messages, found by `from`.
+ */
 export const DRAFT_MESSAGES = {
   /** A body, header, id, token or shape that cannot be used. */
   bad: 'That request did not make sense.',
@@ -1175,7 +1182,7 @@ export const DRAFT_MESSAGES = {
   /** 6 live co-host links, or 20 links ever. */
   links: 'This draft has all the host links it can hold.',
   /** A handle that breaks the handle rules. */
-  name: 'Pick a name of 2 to 24 letters, numbers, and spaces.',
+  name: "Pick a name of 2 to 24 characters. Use letters, numbers, spaces, and . _ ' - only, and start with a letter or number.",
   /** The handle is taken in this draft; the answer carries that player's id. */
   'name-taken': 'Someone in this draft already has that name.',
   /** The draft has all the players its creation mode allows. */
@@ -1205,7 +1212,7 @@ export const DRAFT_MESSAGES = {
   /** That Library Cube is already in this draft. */
   'cube-twice': 'That Cube is already in this draft.',
   /** The Cube is at a pod, in an override, or in the proposal's seating. */
-  'in-use': 'That Cube is at a table or in a host setting.',
+  'in-use': 'That Cube is at a pod, in a host setting, or in the seat plan.',
   /** A title that is not one line of up to 80 characters. */
   title: 'Keep the title to one line of up to 80 characters.',
   /** A label that is not one line of up to 40 characters. */
@@ -1217,23 +1224,23 @@ export const DRAFT_MESSAGES = {
   /** More than 2 avoid marks on one ballot. */
   'avoid-limit': 'Mark at most 2 Cubes to avoid.',
   /** A ballot after its flight fired, or a delete after any flight fired. */
-  fired: 'This flight has already started.',
+  fired: 'Seats have already gone out.',
   /** The player is not entered in this flight. */
-  'not-entered': 'That player is not in this flight.',
+  'not-entered': 'That player is not in the seating yet.',
   /** The flight is not staged. */
-  'not-staged': 'Stage the seating first.',
+  'not-staged': 'Plan the seats first.',
   /** The input changed since staging, and fire came without force. */
-  'stale-proposal': 'Players or ballots changed since staging. Stage again, or start anyway.',
+  'stale-proposal': 'Players or rankings changed since the seat plan was made. Plan the seats again, or start anyway.',
   /** The seating has problems that stop it from firing; the answer lists them. */
-  blocked: 'Fix the seating problems first.',
+  blocked: 'The seat plan has problems. Fix them first.',
   /** The proposal was staged by another engine version. */
-  restage: 'That seating came from an older version. Stage again.',
+  restage: 'That seat plan came from an older version. Plan the seats again.',
   /** A pod of this flight has paired a round, or the pod has a round or a drop. */
-  started: 'A round has already started in this flight.',
+  started: 'A round has already started.',
   /** A new seat order that does not list every player of the pod once. */
   order: 'List every player in the pod once.',
   /** The timer changed first, or the op does not fit its round or state. */
-  timer: 'The timer changed first. Here is the latest.',
+  timer: 'The clock changed first. Here is the latest.',
 } as const satisfies Record<string, string>;
 
 /** The HTTP status of each code, from the table in section 7. Engine refusals are always 409. */

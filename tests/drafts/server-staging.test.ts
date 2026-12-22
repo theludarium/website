@@ -570,6 +570,27 @@ test('set-flight: a lock or featured player not in the flight, and a Cube not in
   withSnapshot(w, res, 'set-flight on a running flight');
 });
 
+test('set-flight: after a placed player leaves, their stored lock is not shown to hosts and a list that still holds it lands without it', async (t) => {
+  const w = world(t);
+  await plant(w, SMALL);
+  const ann = { playerId: '1', cubeId: '1' };
+  const bob = { playerId: '2', cubeId: '2' };
+  landedOk(await act(w, 'set-flight', { locks: [ann], featured: ann }), 'place and feature the first player');
+  leave(w, 1);
+  assert.equal(flightRow(w).locks, '[{"playerId":"1","cubeId":"1"}]', 'the stored lock outlives the player');
+  // A page that read the old view sends the list back whole, with one more.
+  const res = await act(w, 'set-flight', { locks: [ann, bob] });
+  landedOk(res, 'place another player');
+  assert.equal(flightRow(w).locks, '[{"playerId":"2","cubeId":"2"}]');
+  assert.deepEqual(hostFlight(res)?.locks, [bob]);
+  assert.equal(hostFlight(res)?.featured, null, 'a featured seat of a player who left is not shown');
+  // A lock that was never stored for a player not entered is still refused.
+  refused(await act(w, 'set-flight', { locks: [bob, { playerId: '1', cubeId: '2' }] }), 404, 'gone');
+  // And clearing the one lock left works.
+  landedOk(await act(w, 'set-flight', { locks: [] }), 'clear');
+  assert.equal(flightRow(w).locks, null);
+});
+
 test('set-flight: a remove-cube of a Cube it names, landing between its load and its batch, is 409 stale with nothing written; sent again, 404 gone', async (t) => {
   const w = world(t);
   await plant(w, SMALL);

@@ -373,7 +373,7 @@ const HOST_SHAPES: ShapesBy<HostAction, 'action', 'actionId' | 'seen'> = {
   'add-late': { podId: need(asId), playerId: need(asId), seat: maybe(asPositive) },
   'remove-from-pod': { podId: need(asId), playerId: need(asId) },
   'move-to-pod': { podId: need(asId), toPodId: need(asId), playerId: need(asId) },
-  'set-pod-cube': { podId: need(asId), cubeId: need(asId) },
+  'set-pod-cube': { podId: need(asId), cubeId: need(asId), swapWith: maybe(asId) },
   'undo-round': { podId: need(asId), round: need(asPositive) },
   repair: {
     podId: need(asId),
@@ -431,7 +431,7 @@ export function readPlayerAction(body: unknown, request: { cookie: boolean }): P
 /**
  * A host action, or `bad`. `seen` is a whole number from 1 (the action checks it against the version);
  * `add-cube` carries exactly one of a Library id and a name; `seconds` comes with `extend` only, from -3,600
- * to 3,600 and not 0. `rescue` is not a host action: read it with readRescue.
+ * to 3,600 and not 0; `set-pod-cube` may name another pod in `swapWith`, never its own. `rescue` is not a host action: read it with readRescue.
  */
 export function readHostAction(body: unknown): HostAction | Bad {
   if (!isFields(body)) return bad();
@@ -449,6 +449,8 @@ export function readHostAction(body: unknown): HostAction | Bad {
     const fits = typed.op === 'extend' ? typed.seconds !== undefined && typed.seconds !== 0 : typed.seconds === undefined;
     if (!fits) return bad();
   }
+  // A pod cannot swap Cubes with itself.
+  if (typed.action === 'set-pod-cube' && typed.swapWith === typed.podId) return bad();
   return typed;
 }
 
@@ -574,7 +576,7 @@ async function sha256Hex(text: string): Promise<string> {
 
 // ---------- action detail (section 5) ----------
 
-const DETAIL_IDS = ['flightId', 'podId', 'toPodId', 'playerId', 'holdId', 'hostId', 'cubeId', 'libraryId'] as const;
+const DETAIL_IDS = ['flightId', 'podId', 'toPodId', 'swapWith', 'playerId', 'holdId', 'hostId', 'cubeId', 'libraryId'] as const;
 const DETAIL_NUMBERS = ['round', 'rounds', 'seconds'] as const;
 const DETAIL_FLAGS = ['locked', 'force', 'switch', 'startTimer'] as const;
 const DETAIL_OPS = [...TIMER_OPS, ...DOOR_OPS] as const;

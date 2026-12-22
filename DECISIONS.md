@@ -905,6 +905,19 @@ Levi asked for this in the Cube as a Service brief, to be done after reviewing t
 - **Starter Cubes:** Claude researches popular public Cubes on CubeCobra; Levi adds the Cubes to showcase later.
 - **Files and checkout are Claude's call:** a PDF guide, editable Word and Excel files, printable PDFs and a Google Sheets tracker, sold as a zip on Lemon Squeezy. The Lemon Squeezy product waits for Levi's OK.
 
+## 2026-12-15: Cube drafts pages, milestone 2 (hosts can fix anything)
+
+Built on the branch `cube/drafts-pages`, still unlinked and `noindex`. The full list is in `docs/drafts/PAGES.md` section 13.3.
+
+- **Two pods trade Cubes in one write.** `set-pod-cube` takes an optional `swapWith: podId`, so the usual mistake (two pods pick up each other's Cube) is fixed with one tap, needs no spare Cube and cannot stop half way. The other choice, letting `add-cube` through after seats are out, was dropped: it would have made a Cube nobody ranked. The write turns on SQLite's deferred foreign key check for its batch. The tests prove that on the stand-in database and the browser pass on the local one, not on the real D1, so `docs/drafts/SETUP.md` step 14 asks for one swap on a practice draft before the first real night.
+- **"Ahead of you in line" has no count.** The seat sentence used to give a count that could go out of date ("16 of 15 in line") after a removal or a late seat. It now says other players were ahead, and where a place is named it uses `ordinal` ("4th").
+- **Server sentences say pod, ranking and seat plan,** not table, ballot and stage, so the pages show the engine's words as they are.
+- **A refused write is never sent again by the page.** With two hosts, the second one sees the latest draft and taps again. Pod fixes keep M1's one checked resend.
+- **The host key never leaves its input.** A take-over reads it at the tap. It is in no state, storage, log or address, and a refusal does not wipe what was typed.
+- **Timer taps on a finished pod are refused** by the server too.
+- **A co-host link and a delete are never held for "Send now".** When their tries run out they are dropped (`dropLate` in the policy table). A link sent late would be live with a token nobody has, and a delete should only go on a fresh confirm.
+- **Hosts do not see a placed or featured seat of a player who left.** The host view leaves it out, and `set-flight` drops such a stored lock when a page sends it back, so one player leaving cannot block placing another.
+
 ## 2026-12-15: Commonwealth Match Log on the Books shelf
 
 - **The Match Log gets its own book page,** `/books/commonwealth-match-log/`, like the other two books, and leads the shelf as the newest.
@@ -919,3 +932,22 @@ Levi asked for this in the Cube as a Service brief, to be done after reviewing t
 - **Everywhere else:** the home page lounge band, the About roadmap, menu and footer links, the article and course waitlist boxes, the Atlas space stops, press facts, and about 280 passing mentions in articles and lessons are gone. The common "join the Indianapolis list" line now points to the Indianapolis game nights guide. Generic mentions of game lounges as a kind of place stay.
 - **Kept but unused:** `src/lib/lounges.ts`, `WaitlistForm.astro`, `LoungeFloorPlan.astro`, and `KIT_WAITLIST_FORMS`. Kit is unchanged: the waitlist form, its tag, and its subscribers are still there.
 
+
+## 2026-12-21: Cube drafts pages, milestone 3 (the room, the record, install)
+
+Built on the branch `cube/drafts-pages`, still unlinked and `noindex`. The full list is in `docs/drafts/PAGES.md`.
+
+- **The big screen takes a typed door code or a screen link, never a host link.** A venue TV then holds no host powers. It shows public data and the door only.
+- **Printed sheets are built in the browser from what is on screen,** so printing works with no signal.
+- **Icons are drawn at build time from one SVG,** with the image tool the site already uses. No new dependency.
+- **Install stays off** (`DRAFTS_APP.installable` is false) until Levi picks the name and icon, because an iPhone keeps both from the moment of install.
+- **No service worker yet.** It waits on checks with real phones.
+- **Open: the script size limits.** The pages are larger than the limits the spec set, so the build check fails until the limits are raised or more code is split.
+- **The script size limits are raised** (Levi, 2026-12-21) to about 10% above what the finished pages measure: player 67 KB, host 130, start a draft 41, gallery 158, big screen 51. The first limits were guesses made before the pages existed. The check still fails a page that grows past its limit.
+- **The app is named The Ludarium Lineup, short name Lineup** (Levi, 2026-12-21). The short name is the Home Screen label. URLs and code names stay as they are.
+- **The app icon is "On the felt"** (Levi, 2026-12-21): The Ludarium mark in Parchment on Felt Green, with one chair lit in Lamplight. It is `felt-seat` in `icon.ts`; the three earlier drawings stay as choices.
+- **Install is switched on** (Levi, 2026-12-21), now that the name and icon are chosen. Every Lineup page links the manifest and the Home Screen icon, and players see the "Add to Home Screen" help. The pages stay unlinked and `noindex`; install has not been tried on a real phone yet.
+- **The app lives at /cube-commonwealth/lineup/** (Levi, 2026-12-22). The pages moved from `/cube-commonwealth/drafts/` before they were ever live. The API routes (`/api/drafts`), the owner page (`/cube-commonwealth/where-we-play/admin/drafts/`) and every code name keep "drafts". The old prefix forwards to the new one in `public/_redirects`. The short door-sign address is still an open question.
+- **The Lineup is linked and indexed** (Levi, 2026-12-22: "You can link and index everything for this project"). This replaces the wait to 2027-01-08 for this project. The home view (`/cube-commonwealth/lineup/`) is in the sitemap and the site search, with a card on the Cube Commonwealth page beside the Cube Library and Events, one line on the events calendar, a card on `/play/`, and a link back to the hub in every Lineup page's foot. It is not in the header menu, which holds no other Cube Commonwealth tool. The host console, the start page, the review gallery, the big screen and the owner's drafts page stay `noindex` and out of the sitemap, and the build check enforces it. All of it hangs on `DRAFTS_APP.listed`. The short door-sign address is still an open question, and the privacy page line still waits on the owner's approval.
+- **The privacy page names the Lineup** (Levi approved the wording, 2026-12-22). `/privacy/` has a block "When you use The Ludarium Lineup" with his seven paragraphs, word for word, plus one line naming the Lineup cookie and "Lineup drafts" in what Cloudflare stores. The approved sentences are not reworded without him; `docs/drafts/PAGES.md` section 10.4 keeps a copy.
+- **The Lineup privacy wording was revised to match the code** (Levi approved, 2026-12-22). A claim by claim check found the first wording said more or less than the code in ten places, such as rankings being cleared soon after a clock close and not at it, and the Cube totals staying with no names. The fix was in the words, not the code. A timed clean-up and dropping the totals are possible later.

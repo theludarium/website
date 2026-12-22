@@ -5,6 +5,10 @@
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import NewsletterForm from '@/components/NewsletterForm.astro';
 import { CUBE_DISCORD_URL, CUBE_VALUES, CQC_STAMPS, CQC_CITIES } from '@/lib/cube-commonwealth';
+import { DRAFTS_APP, PAGES } from '@/lib/drafts/client/app';
+
+// The Lineup card shows once the owner lists the app (on since 2026-12-22).
+const lineupListed: boolean = DRAFTS_APP.listed;
 ---
 
 <BaseLayout
@@ -107,6 +111,19 @@ import { CUBE_DISCORD_URL, CUBE_VALUES, CQC_STAMPS, CQC_CITIES } from '@/lib/cub
         </div>
         <a class="button button--ghost" href="/cube-commonwealth/events/">See the calendar</a>
       </article>
+
+      {
+        lineupListed && (
+          <article class="card cc-lineup" aria-labelledby="cc-lineup-title">
+            <div>
+              <p class="eyebrow">{DRAFTS_APP.name}</p>
+              <h3 id="cc-lineup-title">Find your seat on draft night</h3>
+              <p>Type the door code on your phone and rank the Cubes. Then see your seat, your pairings, and the standings. Free, with no account.</p>
+            </div>
+            <a class="button button--ghost" href={PAGES.home}>Open the Lineup</a>
+          </article>
+        )
+      }
 
       <article class="card cc-wwp" aria-labelledby="cc-wwp-title">
         <div class="cc-wwp__intro">
@@ -347,7 +364,8 @@ import { CUBE_DISCORD_URL, CUBE_VALUES, CQC_STAMPS, CQC_CITIES } from '@/lib/cub
 
   /* A row: words on the left, button on the right. The global .card is a column, so say so. */
   .cc-library,
-  .cc-events {
+  .cc-events,
+  .cc-lineup {
     display: flex;
     flex-direction: row;
     flex-wrap: wrap;
@@ -360,25 +378,30 @@ import { CUBE_DISCORD_URL, CUBE_VALUES, CQC_STAMPS, CQC_CITIES } from '@/lib/cub
   .cc-library h3,
   .cc-library p,
   .cc-events h3,
-  .cc-events p {
+  .cc-events p,
+  .cc-lineup h3,
+  .cc-lineup p {
     margin-block: 0 var(--space-2);
   }
 
   .cc-library > div,
-  .cc-events > div {
+  .cc-events > div,
+  .cc-lineup > div {
     flex: 1 1 22rem;
   }
 
-  /* The two cards stack at the same width, so they always match. */
+  /* The three cards stack at the same width, so they always match. */
   @media (max-width: 48rem) {
     .cc-library,
-    .cc-events {
+    .cc-events,
+    .cc-lineup {
       flex-direction: column;
       align-items: flex-start;
     }
 
     .cc-library > div,
-    .cc-events > div {
+    .cc-events > div,
+    .cc-lineup > div {
       flex-basis: auto;
     }
   }

@@ -1,0 +1,616 @@
+/*
+  The big screen of the Cube drafts pages. Markup: src/lib/drafts/client/render-screen.ts. Every class starts with
+  .dr-s-, and the frame rules are held to the screen page by [data-drafts-page='screen'].
+  It is read from across a room: the type scale follows the width of the screen, colors are the role tokens (the
+  layout sets the dark theme: Walnut ground, Parchment text), the felt stays Felt Green and the QR card stays light.
+  Nothing moves and nothing flashes: no animation is added here, and the chairs of the table picture do not arrive
+  one by one, since this view is drawn again every few seconds. No url() and no image files.
+  Layout: 1 pod full width, 2 or 3 pods in columns, 4 in a 2 by 2 grid; more pods come in pages of 4.
+  Spec: docs/drafts/PAGES.md sections 5.4, 5.6, 5.8 and 10.1.
+*/
+
+/* ---------- the frame on this page ---------- */
+
+[data-drafts-page='screen'] {
+  background: var(--color-bg);
+  color: var(--color-text);
+}
+
+[data-drafts-page='screen'] .dr-main {
+  max-width: none;
+  padding: clamp(0.75rem, 1.4vw, 2rem) max(clamp(0.75rem, 1.6vw, 2.5rem), env(safe-area-inset-right)) clamp(0.5rem, 1vw, 1.5rem)
+    max(clamp(0.75rem, 1.6vw, 2.5rem), env(safe-area-inset-left));
+}
+
+[data-drafts-page='screen'] .dr-title {
+  font-size: clamp(1.125rem, 1.6vw, 2.25rem);
+}
+
+/* The connection banner is the one thing that must be seen from the back of the room. */
+.dr-s-banner__line {
+  margin: 0;
+  font-size: clamp(1.0625rem, 1.7vw, 2.25rem);
+  font-weight: 700;
+  text-align: center;
+}
+
+/* Nothing is ever pinned to the bottom of this page. An empty dock takes no room and paints no ground. */
+[data-drafts-page='screen'] .dr-dock {
+  position: static;
+  background: none;
+}
+
+/* The Fan Content note and the legal links: small, in the bottom corner. */
+[data-drafts-page='screen'] .dr-foot {
+  max-width: none;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0 var(--space-5);
+  padding-block: 0 var(--space-2);
+  font-size: 0.75rem;
+}
+
+[data-drafts-page='screen'] .dr-fan {
+  max-width: 40rem;
+  text-align: right;
+}
+
+[data-drafts-page='screen'] .dr-foot__links {
+  margin: 0;
+}
+
+/* ---------- the view: one type scale for the room ---------- */
+
+.dr-s {
+  --text-xs: clamp(0.8125rem, 0.95vw, 1.5rem);
+  --text-sm: clamp(0.9375rem, 1.1vw, 1.75rem);
+  --text-base: clamp(1.0625rem, 1.3vw, 2rem);
+  --text-lg: clamp(1.25rem, 1.65vw, 2.5rem);
+  --text-xl: clamp(1.375rem, 2.1vw, 3.25rem);
+  --text-2xl: clamp(1.625rem, 2.7vw, 4.25rem);
+  --dr-s-gap: clamp(0.75rem, 1.2vw, 2rem);
+  display: grid;
+  gap: var(--dr-s-gap);
+  font-size: var(--text-base);
+  line-height: var(--leading-snug);
+}
+
+/* The chairs sit still: a redraw every few seconds must never replay their arrival. */
+.dr-s .dr-pod-chair {
+  animation: none;
+}
+
+.dr-s-h {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: var(--text-2xl);
+  line-height: var(--leading-tight);
+}
+
+.dr-s-lead {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  line-height: var(--leading-tight);
+}
+
+.dr-s-opening {
+  padding: 20vh 0;
+  text-align: center;
+}
+
+/* The start view and the trouble card are read up close, by the person at the keyboard. */
+.dr-s--start,
+.dr-s--trouble {
+  --text-xs: 0.8125rem;
+  --text-sm: 0.9375rem;
+  --text-base: 1.0625rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.5rem;
+  --text-2xl: 2rem;
+}
+
+.dr-s-startview,
+.dr-s-trouble {
+  width: 100%;
+}
+
+/* ---------- the code box ---------- */
+
+.dr-s-code__row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.dr-s-code .dr-input--code {
+  flex: 1 1 10rem;
+  min-height: 56px;
+}
+
+.dr-s-code .button {
+  min-height: 56px;
+}
+
+/* ---------- the Start tap ---------- */
+
+.dr-s-go {
+  position: fixed;
+  left: 50%;
+  bottom: 8vh;
+  z-index: 30;
+  transform: translateX(-50%);
+  display: grid;
+  justify-items: center;
+  gap: var(--space-3);
+  width: min(92vw, 34rem);
+  padding: var(--space-5);
+  border: 2px solid var(--color-cta);
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-lg);
+  text-align: center;
+}
+
+.dr-s-go__btn {
+  min-width: 12rem;
+  min-height: 64px;
+  font-size: 1.5rem;
+}
+
+.dr-s-go__hint {
+  margin: 0;
+  font-size: 1rem;
+  color: var(--color-text-muted);
+}
+
+.dr-s-go__later {
+  min-height: 44px;
+  font-weight: 500;
+}
+
+/* ---------- the door ---------- */
+
+.dr-s-doorwrap {
+  display: grid;
+  gap: var(--space-4);
+  align-content: start;
+  min-width: 0;
+}
+
+.dr-s-doorcard {
+  display: grid;
+  gap: var(--space-3);
+  justify-items: center;
+  text-align: center;
+}
+
+.dr-s-doorcard .dr-pod-qr {
+  width: 100%;
+}
+
+.dr-s-doorcard .dr-pod-qr__caption {
+  font-size: var(--text-sm);
+  font-weight: 650;
+}
+
+.dr-s-doorcard__addr {
+  margin: 0;
+  font-size: var(--text-sm);
+  overflow-wrap: anywhere;
+}
+
+.dr-s-steps {
+  display: grid;
+  gap: var(--space-2);
+  margin: 0;
+  padding-left: 1.4em;
+  font-size: var(--text-lg);
+  text-align: left;
+}
+
+.dr-s-steps__code {
+  font-family: var(--font-mono);
+  letter-spacing: 0.12em;
+  white-space: nowrap;
+}
+
+.dr-s-doorcard--words {
+  padding: var(--space-5);
+  border: 2px solid var(--color-stone);
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+}
+
+.dr-s-doorcard__big {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  font-weight: 600;
+  line-height: var(--leading-tight);
+}
+
+.dr-s-doorcard__more,
+.dr-s-doorcard__noqr p {
+  margin: 0;
+}
+
+.dr-s-doorcard__noqr {
+  display: grid;
+  gap: var(--space-3);
+  padding: var(--space-5);
+  border-radius: var(--radius-card);
+  background: var(--brand-parchment);
+  color: var(--brand-walnut);
+}
+
+.dr-s-ask {
+  display: grid;
+  gap: var(--space-3);
+  padding: var(--space-4);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+}
+
+.dr-s-ask__lead {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: var(--text-lg);
+  line-height: var(--leading-tight);
+}
+
+/* The typed fields in the ask card keep a size a person at the keyboard can use. */
+.dr-s-ask .dr-s-code {
+  --text-sm: 0.9375rem;
+  font-size: 1.0625rem;
+}
+
+/* The door before seats: the QR is about a third of the height of the screen, with the code large beside it. */
+.dr-s-doorwrap--big .dr-pod-qr__code {
+  width: min(100%, 38vh);
+  min-width: min(100%, 240px);
+}
+
+.dr-s-doorwrap--big .dr-code {
+  font-size: clamp(2.5rem, 5.5vw, 7rem);
+}
+
+/* The door while pods play: a narrow rail at the side, so it never covers a panel. */
+.dr-s-doorwrap--corner .dr-pod-qr {
+  gap: var(--space-2);
+  padding: var(--space-3);
+  border-radius: var(--radius-lg);
+}
+
+.dr-s-doorwrap--corner .dr-pod-qr__code {
+  width: 100%;
+  min-width: 0;
+}
+
+.dr-s-doorwrap--corner .dr-code {
+  font-size: clamp(1.25rem, 1.9vw, 2.75rem);
+  letter-spacing: 0.18em;
+  margin-right: -0.18em;
+}
+
+.dr-s-doorwrap--corner .dr-s-doorcard__addr,
+.dr-s-doorwrap--corner .dr-pod-qr__caption {
+  font-size: var(--text-xs);
+}
+
+.dr-s-doorwrap--corner .dr-s-doorcard--words {
+  padding: var(--space-3);
+}
+
+.dr-s-doorwrap--corner .dr-s-doorcard__big {
+  font-size: var(--text-lg);
+}
+
+/* ---------- the lobby: the door and the Cubes on offer ---------- */
+
+.dr-s-lobby {
+  display: grid;
+  gap: var(--dr-s-gap);
+  align-items: start;
+}
+
+.dr-s-offer {
+  display: grid;
+  gap: var(--space-4);
+  min-width: 0;
+}
+
+.dr-s-cubes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 13em), 1fr));
+  gap: var(--space-4);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.dr-s-cubes > li {
+  min-width: 0;
+  padding: var(--space-4);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+}
+
+.dr-s-cubes .dr-pod-cube--art .dr-pod-thumb {
+  max-height: 22vh;
+  object-fit: cover;
+}
+
+.dr-s-count {
+  margin: 0;
+  font-size: var(--text-xl);
+  font-weight: 650;
+}
+
+/* ---------- pods ---------- */
+
+.dr-s-play {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--dr-s-gap);
+  align-items: start;
+}
+
+.dr-s-pods {
+  --dr-s-clock: min(72vh, 36vw);
+  --dr-s-pic: 70vh;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--dr-s-gap);
+  min-width: 0;
+}
+
+.dr-s-panel {
+  display: grid;
+  gap: var(--space-3);
+  align-content: start;
+  min-width: 0;
+  padding: clamp(0.75rem, 1.2vw, 2rem);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+}
+
+.dr-s-panel__title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  line-height: var(--leading-tight);
+}
+
+.dr-s-panel__cube {
+  color: var(--color-text-muted);
+}
+
+.dr-s-panel__sub {
+  margin: 0;
+  font-size: var(--text-sm);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+
+.dr-s-panel__body {
+  display: grid;
+  gap: var(--dr-s-gap);
+  align-items: start;
+  min-width: 0;
+}
+
+.dr-s-panel__pic,
+.dr-s-panel__list,
+.dr-s-panel__clock {
+  min-width: 0;
+}
+
+.dr-s-panel__list {
+  display: grid;
+  gap: var(--space-4);
+}
+
+.dr-s-panel__pic .dr-pod-table {
+  width: 100%;
+  height: auto;
+  max-height: var(--dr-s-pic);
+}
+
+/* The clock: its digits are about a fifth of the panel's height, and always fit inside the ring. */
+.dr-s .dr-pod-clock--screen {
+  width: var(--dr-s-clock);
+  max-width: 100%;
+}
+
+.dr-s .dr-pod-clock--screen .dr-pod-clock__digits {
+  font-size: calc(var(--dr-s-clock) * 0.2);
+}
+
+.dr-s .dr-pod-clock--screen .dr-pod-clock__label,
+.dr-s .dr-pod-clock--screen .dr-pod-clock__state {
+  font-size: calc(var(--dr-s-clock) * 0.062);
+}
+
+/* The clock over a seat list (draft and build) is the smaller thing in its panel. */
+.dr-s-panel--seats {
+  --dr-s-clock: min(26vh, 16vw);
+}
+
+.dr-s .dr-pod-seats {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 11em), 1fr));
+  gap: var(--space-2) var(--space-4);
+  font-size: var(--text-lg);
+}
+
+/* Matches sit side by side where there is room, so a round fits a screen that cannot scroll. */
+.dr-s .dr-pod-pairs__list {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 13em), 1fr));
+}
+
+.dr-s .dr-pod-pair {
+  padding: var(--space-2) var(--space-4);
+}
+
+.dr-s .dr-pod-pair__who {
+  font-size: var(--text-lg);
+  font-weight: 650;
+}
+
+.dr-s .dr-pod-stand {
+  font-size: var(--text-base);
+}
+
+.dr-s-split {
+  display: grid;
+  gap: var(--dr-s-gap);
+  align-items: start;
+}
+
+.dr-s-pages {
+  margin: 0;
+  font-size: var(--text-sm);
+  font-weight: 650;
+  color: var(--color-text-muted);
+  text-align: center;
+}
+
+.dr-s-final__lead {
+  text-align: center;
+}
+
+/* ---------- the quiet row at the foot ---------- */
+
+.dr-s-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0 var(--space-5);
+  font-size: 0.9375rem;
+}
+
+.dr-s-fresh {
+  margin-right: auto;
+}
+
+.dr-s-fresh__line {
+  margin: 0;
+  font-size: var(--text-sm);
+  font-variant-numeric: tabular-nums;
+  color: var(--color-text-muted);
+}
+
+.dr-s-tool {
+  min-height: 44px;
+  font-weight: 500;
+}
+
+/* ---------- a wide screen: the room layouts ---------- */
+
+@media (min-width: 56rem) {
+  .dr-s-lobby {
+    grid-template-columns: minmax(18rem, 34vw) minmax(0, 1fr);
+  }
+
+  /* The door rail sits beside everything else in the view. */
+  .dr-s-play {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+
+  .dr-s-play > * {
+    grid-column: 1;
+  }
+
+  .dr-s-play > .dr-s-doorwrap {
+    grid-column: 2;
+    grid-row: 1 / span 4;
+    width: clamp(10rem, 13vw, 18rem);
+  }
+
+  .dr-s-split {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  /* 1 pod: full width. Seats beside the table; the clock, the table and the pairings in a row. */
+  .dr-s-pods--n1 .dr-s-panel--seats .dr-s-panel__body {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+
+  .dr-s-pods--n1 .dr-s-panel--round .dr-s-panel__body {
+    grid-template-columns: auto minmax(0, 0.8fr) minmax(0, 1fr);
+    align-items: center;
+  }
+
+  /* 2 pods: two columns. The clock and the table side by side, the pairings under them. */
+  .dr-s-pods--n2 {
+    --dr-s-clock: min(36vh, 19vw);
+    --dr-s-pic: 36vh;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .dr-s-pods--n2 .dr-s-panel--round .dr-s-panel__body {
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: center;
+  }
+
+  .dr-s-pods--n2 .dr-s-panel--round .dr-s-panel__list {
+    grid-column: 1 / -1;
+  }
+
+  /* 3 pods: three columns, each stacked. */
+  .dr-s-pods--n3 {
+    --dr-s-clock: min(32vh, 22vw);
+    --dr-s-pic: 34vh;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  /* 4 pods: a 2 by 2 grid. The clock or the table beside the list. */
+  .dr-s-pods--n4 {
+    --dr-s-clock: min(34vh, 19vw);
+    --dr-s-pic: 32vh;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .dr-s-pods--n4 .dr-s-panel--round .dr-s-panel__body {
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: center;
+  }
+
+  .dr-s-pods--n4 .dr-s-panel--seats .dr-s-panel__body {
+    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1fr);
+  }
+
+  .dr-s-pods--n3 .dr-s-panel--seats,
+  .dr-s-pods--n4 .dr-s-panel--seats {
+    --dr-s-clock: min(18vh, 11vw);
+  }
+
+  /* Narrow panels keep the four columns that matter. A lone pod has room for every column. */
+  .dr-s-pods--n2 .dr-pod-stand .dr-pod-stand__wide,
+  .dr-s-pods--n3 .dr-pod-stand .dr-pod-stand__wide,
+  .dr-s-pods--n4 .dr-pod-stand .dr-pod-stand__wide,
+  .dr-s-split .dr-pod-stand .dr-pod-stand__wide {
+    display: none;
+  }
+}
+
+/* A phone or a small window: one column, and the clock sized by the width alone. */
+@media (max-width: 55.99rem) {
+  .dr-s-pods {
+    --dr-s-clock: min(60vw, 22rem);
+    --dr-s-pic: none;
+  }
+
+  .dr-s-panel--seats {
+    --dr-s-clock: min(50vw, 16rem);
+  }
+}

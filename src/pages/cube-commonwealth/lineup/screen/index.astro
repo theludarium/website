@@ -1,0 +1,18 @@
+---
+// The big screen shell: a room screen for a draft night. Static here: the one h1 and the noscript line. The entry
+// draws the `main` part, which places the nested parts `screen.door`, `screen.code` and `screen.fresh`; the bar's
+// `top` part, the banner and the live regions come from DraftsLayout. The page stays unlinked and not indexed.
+// Spec: docs/drafts/PAGES.md sections 2.1, 5.8, 10.1 and 14.
+import DraftsLayout from '@/layouts/DraftsLayout.astro';
+import '@/styles/drafts/pod.css';
+import '@/styles/drafts/screen.css';
+---
+<DraftsLayout title="Cube draft screen" description="The room screen for a Cube Commonwealth draft night: the door code, seats, pairings, clocks and standings." page="screen">
+  <h1 class="dr-h1 dr-h1--page">Cube draft screen</h1>
+  <div class="dr-view" data-part="main"></div>
+  <noscript><p class="dr-noscript">The room screen needs JavaScript.</p></noscript>
+</DraftsLayout>
+
+<script>
+  import '@/scripts/drafts/screen';
+</script>

@@ -20,7 +20,7 @@ export interface DraftsEnv extends WwpEnv {
   DRAFTS_POLL_MS?: string;
 }
 
-/** What the server reads from the world, injected so tests control it. No cache in Stage 1. */
+/** What the server reads from the world, injected so tests control it. The snapshot cache lives in cache.ts. */
 export type Tools = {
   /** The request's one clock reading. */
   now: Date;

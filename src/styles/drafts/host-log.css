@@ -1,0 +1,88 @@
+/* Cube drafts, M2: the activity list and the fix window card of the host console. Classes start with .dr-h-log.
+   Imported by the host page and the gallery. Spec: docs/drafts/PAGES.md sections 4.7 and 4.9.
+
+    .dr-h-log                 the activity card
+    .dr-h-log__more           its details block; the summary is the tap target
+    .dr-h-log__list, __row    one line per change, newest first
+    .dr-h-log__time, __text   when it landed, and the sentence
+    .dr-h-log__row--flag      a report hosts should check; it also carries a chip in words
+    .dr-h-log-fix             the fix window card of a closed draft
+*/
+
+.dr-h-log__more > summary {
+  display: flex;
+  align-items: center;
+  min-height: 48px;
+  font-size: var(--text-lg);
+  font-weight: 650;
+  line-height: var(--leading-tight);
+  color: var(--color-primary);
+  cursor: pointer;
+}
+
+.dr-h-log__more[open] > summary {
+  margin-bottom: var(--space-2);
+}
+
+.dr-h-log__list {
+  display: grid;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.dr-h-log__row {
+  display: grid;
+  grid-template-columns: 4.75rem minmax(0, 1fr);
+  gap: var(--space-3);
+  align-items: baseline;
+  padding: var(--space-3) 0;
+  border-bottom: 1px solid var(--color-border);
+  line-height: var(--leading-snug);
+}
+
+.dr-h-log__row:last-child {
+  border-bottom: 0;
+}
+
+.dr-h-log__time {
+  font-size: var(--text-sm);
+  font-variant-numeric: tabular-nums;
+  color: var(--color-text-muted);
+  white-space: nowrap;
+}
+
+.dr-h-log__text {
+  overflow-wrap: anywhere;
+}
+
+.dr-h-log__row--flag .dr-h-log__text {
+  font-weight: 650;
+}
+
+.dr-h-log__flag {
+  margin-left: var(--space-1);
+  white-space: nowrap;
+}
+
+.dr-h-log-fix__sub,
+.card .dr-h-log-fix__sub {
+  margin: 0;
+  font-size: var(--text-base);
+  line-height: var(--leading-tight);
+}
+
+.dr-h-log-fix__list {
+  display: grid;
+  gap: var(--space-1);
+  margin: 0;
+  padding-left: 1.25rem;
+  list-style: disc;
+}
+
+@media (max-width: 380px) {
+  .dr-h-log__row {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+  }
+}

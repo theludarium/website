@@ -1046,7 +1046,7 @@ test('count notes: a tie noted avoids can hold Cubes only the draw set apart, an
     );
     const out = drawn[1];
     assert.deepEqual(missesOf(r, id), [notRunning(out, 1, 'draw')], `seed ${seed}`);
-    assert.match(hostText(r, id), new RegExp(`${NAMES[out]} tied for a table and lost the draw\\.$`), `seed ${seed}`);
+    assert.match(hostText(r, id), new RegExp(`${NAMES[out]} tied for a pod and lost the draw\\.$`), `seed ${seed}`);
     assert.equal(r.lineupBy, 'vote', `seed ${seed}`);
   }
 });
@@ -1096,7 +1096,7 @@ test('count notes: a tie noted earlier-count can hold Cubes only the draw set ap
     assert.deepEqual(r.notes, [note('lineup-by-draw', true, [], drawn)], `seed ${seed}`);
     const out = drawn[1];
     assert.deepEqual(missesOf(r, id), [notRunning(out, 1, 'draw')], `seed ${seed}`);
-    assert.match(hostText(r, id), new RegExp(`${NAMES[out]} tied for a table and lost the draw\\.$`), `seed ${seed}`);
+    assert.match(hostText(r, id), new RegExp(`${NAMES[out]} tied for a pod and lost the draw\\.$`), `seed ${seed}`);
     assert.equal(r.lineupBy, 'vote', `seed ${seed}`);
   }
 });
