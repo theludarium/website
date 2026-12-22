@@ -400,7 +400,13 @@ const CASES: Case[] = [
     name: 'open mode set up, with no host key, so rescue is off',
     env: { DRAFTS_CREATE: 'open', TURNSTILE_SECRET_KEY: TURNSTILE, DRAFTS_HOST_KEY: undefined },
     fails: { rescue: 'Rescue is off' },
-    holds: { creation: 'anyone can start a draft of up to 40 players' },
+    holds: { creation: 'anyone can start a draft of up to 40 players, checked by Turnstile; drafts of up to 120 are off until DRAFTS_HOST_KEY is set.' },
+  },
+  {
+    name: 'open mode set up, with the host key for bigger nights',
+    env: { DRAFTS_CREATE: 'open', TURNSTILE_SECRET_KEY: TURNSTILE },
+    fails: {},
+    holds: { creation: 'anyone can start a draft of up to 40 players, checked by Turnstile; a host with DRAFTS_HOST_KEY can start one of up to 120.' },
   },
   {
     name: 'closed mode, with no host key',

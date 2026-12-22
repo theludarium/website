@@ -50,7 +50,7 @@ The owner answered all 13 questions on 2026-12-11. Every default the build follo
 
 Before the first real draft:
 
-1. **Who may start a draft.** Kept: the shared host key plus a human check. Open mode stays off, and `closed` stops every new draft if that is ever needed.
+1. **Who may start a draft.** Changed 2026-12-22 ("open it up"): anyone, after a human check, up to 40 players a draft and at most 3 new drafts an hour from one address. The shared host key is optional and lifts a draft to 120 players. Before that the answer was the host key for every draft. `closed` stops every new draft, and `key` goes back to hosts only.
 2. **The slate rule.** Kept: the vote picks the Cubes at every table count; avoid marks steer seats and break exact ties; the host sees the lowest-avoid slate with its price and can switch in one action. Fewest avoided seats first was turned down. On ENGINE.md's S12 night the vote runs Lantern (7 of 8 first choices, 1 player at a Cube they marked), and a host who thinks that mark matters more can switch to Thicket (1 first choice, nobody at a marked Cube).
 3. **Table sizes.** Kept: up to 11 players make one table, 12 make two tables of 6 when at least two Cubes are on offer, and the host can set the table count. Two tables let a second Cube run; one table of 12 would need a 540-card Cube.
 4. **Avoid marks per ballot.** Kept: at most 2.

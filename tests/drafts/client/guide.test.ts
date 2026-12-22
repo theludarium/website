@@ -11,6 +11,8 @@ import { test } from 'node:test';
 import { DRAFTS_APP, PAGES } from '../../../src/lib/drafts/client/app.ts';
 import { moment, MOMENTS } from '../../../src/lib/drafts/client/fixtures.ts';
 import { GUIDE_SCREEN_NAMES, guideIcon, guideScreens } from '../../../src/lib/drafts/client/guide.ts';
+import { NEW_LABEL } from '../../../src/lib/drafts/client/render-new.ts';
+import { DRAFT_LIMITS, DRAFT_MESSAGES } from '../../../src/lib/drafts/shared.ts';
 import { a11yFaults, SHELL_IDS } from './a11y.ts';
 
 const ROOT = new URL('../../../', import.meta.url);
@@ -273,6 +275,11 @@ test('every button, tab and message the guide names is written that way in the a
   assert.equal((markup.match(/<q\b/g) ?? []).length, sayings.length, 'every q is a sentence of the app');
   const missing = [...new Set([...labels, ...sayings])].filter((words) => !app.includes(words) && !drawn.includes(words));
   assert.deepEqual(missing, [], 'each is in a render, a label table, an engine sentence or a picture');
+  // Starting a draft: the key field's label and the closed card's heading are looked up by name, and they are real.
+  assert.ok(labels.includes(NEW_LABEL.key) && app.includes(`key: '${NEW_LABEL.key}'`), 'the guide names the host key field as the form labels it');
+  assert.ok(sayings.includes(NEW_LABEL.closedHead) && app.includes(`closedHead: '${NEW_LABEL.closedHead}'`), 'the guide quotes the closed card');
+  assert.ok(sayings.includes(DRAFT_MESSAGES['host-key']), 'and the wrong key line');
+  assert.ok(app.includes(`keyOpenHint: '${NEW_LABEL.keyOpenHint}'`), 'the optional hint is a plain line of the app');
   // Nothing is half a label: none is empty, and none holds markup of its own.
   for (const words of [...labels, ...sayings]) assert.ok(words.length >= 2 && !/[<>{}]/.test(words), words);
   // The tabs are named as the app writes them, in order, where the guide lists them.
@@ -316,4 +323,34 @@ test('the guide is linked quietly: the foot of every Lineup page, the home view 
   // Lamplight is on one button only: the way into the app at the top. Every other button is the Felt Green outline.
   assert.equal((markup.match(/class="button"/g) ?? []).length, 1);
   assert.ok((markup.match(/class="button button--ghost"/g) ?? []).length >= 3);
+});
+
+test('the guide is true whoever may start a draft: open to anyone, or only to hosts with the key', () => {
+  const words = wordsOf(markup);
+  // The caps it names are the server's, and the same ones the form's hint names.
+  const { open, key } = DRAFT_LIMITS.players;
+  assert.ok(words.includes(`Anyone can start a draft of up to ${open} players.`));
+  assert.ok(words.includes(`Cube Commonwealth hosts with the host key can run bigger nights, up to ${key} players.`));
+  assert.ok(NEW_LABEL.keyOpenHint.includes(`up to ${open} players`) && NEW_LABEL.keyOpenHint.includes(`up to ${key} players`));
+  assert.ok(new RegExp(`With the key, a draft holds up to ${key}\\.`).test(words));
+  // It still holds if the owner goes back to key mode: the claim is tied to what the form says.
+  assert.ok(words.includes('That holds while the form says the key is optional. When it does not say so, only hosts with the key can start a draft.'));
+  assert.ok(NEW_LABEL.keyOpenHint.startsWith('Optional.'), 'the form does say so, where it is');
+  assert.ok(words.includes('when the form says it is optional, leave it empty'));
+  // No line says a key is always needed to start, and none says how to get one beyond asking the owner.
+  assert.ok(!/Starting a draft takes the key|needs? the host key to start|hands it to hosts in private/i.test(words));
+  assert.ok(!/Have the host key ready\. The owner/.test(words), 'the checklist no longer asks every host for the key');
+  assert.ok(words.includes('Expecting more than 40 players? Have the host key ready. You also need it when the form does not say the key is optional.'));
+  assert.ok(!/does the form ask for the host key/.test(words), 'the form shows the field in every mode, so that is no test of who needs it');
+  assert.equal((words.match(/The owner of the Cube Commonwealth gives it to hosts\./g) ?? []).length, 2);
+  assert.ok(!/(email|message|write to|contact|discord)[^.]{0,60}\bkey\b|\bkey\b[^.]{0,60}(email|message us|write to|contact|discord)/i.test(words), 'no way to ask for the key is given');
+  // Closed is named, with what stays true while it lasts.
+  assert.ok(words.includes('no one can start a draft for the moment. Drafts that are already running keep working.'));
+  // A take-over still needs the key, and a host without one is told what that means.
+  assert.ok(words.includes('It asks for the door code and the host key'));
+  assert.ok(words.includes('take over with the door code and the host key'));
+  assert.ok(words.includes('A take-over needs it, with the host key, if you ever lose your host link.'));
+  assert.ok(words.includes('Started the draft with no host key? Then a host link is the only way back in, so keep yours in two places.'));
+  // The trouble table has the way on for a wrong key that was never needed.
+  assert.ok(words.includes('If the form says the key is optional, you can clear the field and start a draft of up to 40 players.'));
 });

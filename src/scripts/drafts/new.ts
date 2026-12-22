@@ -3,6 +3,9 @@
 // stored; the page holds it only in that field. A create is sent once per tap and never by itself, because the
 // human check needs a new token each time. The pending create sits in tab storage without its two secrets, so a
 // reload asks for the key again and sends the same ids. The host token never enters a URL on this path.
+// The page asks the server once who may start a draft (GET /api/drafts): where anyone may, the key is optional;
+// where no one may, it says so. With no answer it asks for the key, as it did before that read existed. The read
+// is a hint: every create is still judged by the server, and its answer corrects the page.
 // It imports the shared core for real, so the bundler keeps this entry in its own file and never inlines it into
 // the page, where the Content Security Policy would block it (section 7.2).
 // Spec: docs/drafts/PAGES.md sections 4.1, 6.4, 6.5, 7, 14 and 15.
@@ -14,7 +17,7 @@ import { DRAFTS_APP, PAGES } from '@/lib/drafts/client/app';
 import type { NewModel, NewPick, Settled } from '@/lib/drafts/client/model';
 import { NEW_ERROR, NEW_LABEL, renderNew } from '@/lib/drafts/client/render-new';
 import { hostLink, routeHash } from '@/lib/drafts/client/route';
-import { createDraft, loadLibrary } from '@/lib/drafts/client/runner';
+import { createDraft, loadCreateRule, loadLibrary } from '@/lib/drafts/client/runner';
 import { openStore } from '@/lib/drafts/client/store';
 import type { Setup, StorageLike, StoredWrite } from '@/lib/drafts/client/store';
 import { isSlug, isToken } from '@/lib/drafts/codes';
@@ -49,6 +52,8 @@ const TURNSTILE_SOLVE_MS = 30_000;
 const SAID = {
   notSent: 'Not sent. Try again.',
   reloaded: 'The page reloaded before the draft was confirmed. Type the host key and try again.',
+  /** The same line where the key is optional (`model.create` is `open`): the first try may have gone without one. */
+  reloadedOpen: 'The page reloaded before the draft was confirmed. If you typed a host key, type it again. Then try again.',
   stray: 'The first try may have made a stray draft. It will be cleared away on its own. Start over to make a new one.',
   crossSite: 'That did not work. Reload and try again.',
   bug: 'That did not work. Nothing was changed.',
@@ -484,7 +489,15 @@ function start(root: HTMLElement): void {
         alarm(settled.message);
         break;
       case 'host-key':
+        // A create with no key was turned away, so this site needs the key after all: the page stops calling it optional.
+        if (body.hostKey === undefined) model.create = 'key';
         fail(code, settled.message, 'host-key');
+        break;
+      case 'creation-closed':
+        // The form could not make a draft now whatever is typed, so it gives way to the closed card.
+        model.create = 'closed';
+        // Said in the card's own words, so the ear and the eye get one sentence.
+        alarm(L.closedHead);
         break;
       case 'title':
         fail(code, settled.message, 'title');
@@ -517,8 +530,11 @@ function start(root: HTMLElement): void {
         fail(code, again ? SAID.stray : SAID.bug);
         break;
       default:
-        // `verify`, `creation-closed`, `slow` and the rest read by the Start button.
+        // `verify`, `slow` and the rest read by the Start button.
         fail(code, settled.message);
+        // Where the key is optional, a create that carried one and must wait may be waiting on the key alone
+        // (too many wrong tries). One with no key is counted apart, so the key field shows that way on.
+        if (code === 'slow' && body.hostKey !== undefined && model.create === 'open') model.errors = { ...model.errors, [NEW_ERROR.keyWay]: L.keyOpenWrong };
     }
     paint();
   }
@@ -728,6 +744,31 @@ function start(root: HTMLElement): void {
   root.dataset.entry = 'new';
   loadTurnstile();
   paint();
+
+  // Who may start a draft. No answer leaves `model.create` unset, which draws the key as needed. It is applied
+  // once, so the key part changes at most once in the life of the page, and a key already in the field (typed, or
+  // filled by a password manager) is carried across by paint().
+  void loadCreateRule(deps).then((rule) => {
+    if (rule === null || page.signal.aborted || model.create !== undefined) return;
+    model.create = rule.mode;
+    // The reload line was set before the mode was known. Where the key is optional it must not ask for one.
+    if (rule.mode === 'open' && model.errors[NEW_ERROR.retry] === SAID.reloaded) model.errors = { ...model.errors, [NEW_ERROR.retry]: SAID.reloadedOpen };
+    if (model.step !== 'form') return;
+    // The key part is drawn again. A person typing in it keeps the focus, and the caret or selection where it was.
+    const before = keyField();
+    const typing = before !== null && document.activeElement === before;
+    const caret = typing ? { start: before.selectionStart, end: before.selectionEnd, way: before.selectionDirection } : null;
+    if (typing) wantFocus = 'host-key';
+    paint();
+    const field = keyField();
+    if (caret !== null && field !== null && field !== before && caret.start !== null && caret.end !== null) {
+      try {
+        field.setSelectionRange(caret.start, caret.end, caret.way ?? 'none');
+      } catch {
+        // A field that cannot take a selection keeps the caret where the browser put it.
+      }
+    }
+  });
 
   void loadLibrary(deps).then((cubes) => {
     if (cubes.size === 0) {

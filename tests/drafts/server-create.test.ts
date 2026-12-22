@@ -8,7 +8,7 @@ import assert from 'node:assert/strict';
 import { Buffer } from 'node:buffer';
 import { test, type TestContext } from 'node:test';
 import { onRequestPost as playerRoute } from '../../functions/api/drafts/[slug].ts';
-import { onRequestPost } from '../../functions/api/drafts/index.ts';
+import { onRequestGet, onRequestPost } from '../../functions/api/drafts/index.ts';
 import { newDoorCode, newDoorKey, newSeed, newSlug } from '../../src/lib/drafts/codes.ts';
 import {
   DEVICE_COOKIE,
@@ -302,11 +302,12 @@ test('open mode: no key, and Turnstile on every create (fetch mocked), after eve
   assert.deepEqual(verify.checks, [{ url: SITEVERIFY, secret: TURNSTILE_SECRET, response: 'turnstile-pass', remoteip: IP }]);
   assert.deepEqual(w.db.rows('SELECT created_how FROM drafts'), [{ created_how: 'open' }]);
   verify.answer = false;
-  refused(await create(w, body(w, { turnstileToken: 'turnstile-fail' })), 403, 'verify', 'a failed check');
+  refused(await create(w, body(w, { hostKey: undefined, turnstileToken: 'turnstile-fail' })), 403, 'verify', 'a failed check');
   verify.answer = 'throw';
-  refused(await create(w, body(w, { turnstileToken: 'turnstile-pass' })), 403, 'verify', 'siteverify does not answer');
+  refused(await create(w, body(w, { hostKey: '', turnstileToken: 'turnstile-pass' })), 403, 'verify', 'siteverify does not answer');
   assert.equal(count(w, 'drafts'), 1);
   assert.equal(await counted(w, 'create'), 1, 'only the create that landed counts');
+  assert.equal(await counted(w, 'key-fail'), 0, 'no key, so the key count was never touched');
 });
 
 test('open mode fails closed without the Turnstile secret or the salt', async (t) => {
@@ -325,24 +326,25 @@ test('open mode fails closed without the Turnstile secret or the salt', async (t
 test('open mode: 3 creates an hour from one address; the 4th is 429 before the human check', async (t) => {
   const w = world(t, { env: OPEN });
   const verify = turnstile(t);
-  for (let i = 1; i <= PER_HOUR.create.open; i += 1) assert.equal((await create(w, body(w, { turnstileToken: `pass-${i}` }))).status, 200, `create ${i}`);
-  const fourth = await create(w, body(w, { turnstileToken: 'pass-4' }));
+  for (let i = 1; i <= PER_HOUR.create.open; i += 1) assert.equal((await create(w, body(w, { hostKey: undefined, turnstileToken: `pass-${i}` }))).status, 200, `create ${i}`);
+  const fourth = await create(w, body(w, { hostKey: undefined, turnstileToken: 'pass-4' }));
   refused(fourth, 429, 'slow');
   assert.equal(fourth.body.retryAfterMs, 40 * MINUTE);
   assert.equal(verify.checks.length, PER_HOUR.create.open, 'the 4th spent no Turnstile token');
-  assert.equal((await create(w, body(w, { turnstileToken: 'pass-5' }), { 'CF-Connecting-IP': OTHER_IP })).status, 200, 'another address');
+  assert.equal((await create(w, body(w, { hostKey: undefined, turnstileToken: 'pass-5' }), { 'CF-Connecting-IP': OTHER_IP })).status, 200, 'another address');
+  assert.equal(await counted(w, 'key-fail'), 0, 'a create with no key never touches the key count');
 });
 
 test('the create count is checked inside the batch: a create that lands first takes the last place in the hour', async (t) => {
   const w = world(t, { env: OPEN });
   turnstile(t);
-  for (let i = 1; i < PER_HOUR.create.open; i += 1) assert.equal((await create(w, body(w, { turnstileToken: `pass-${i}` }))).status, 200, `create ${i}`);
+  for (let i = 1; i < PER_HOUR.create.open; i += 1) assert.equal((await create(w, body(w, { hostKey: undefined, turnstileToken: `pass-${i}` }))).status, 200, `create ${i}`);
   // The rival lands between this create's read (which saw room) and its batch.
   const raced = withRival(w.db, /LEFT JOIN draft_actions/, async () => {
-    assert.equal((await create(w, body(w, { turnstileToken: 'rival-pass' }))).status, 200, 'the rival lands');
+    assert.equal((await create(w, body(w, { hostKey: undefined, turnstileToken: 'rival-pass' }))).status, 200, 'the rival lands');
   });
   w.env.DRAFTS_DB = raced;
-  const late = await create(w, body(w, { turnstileToken: 'late-pass' }));
+  const late = await create(w, body(w, { hostKey: undefined, turnstileToken: 'late-pass' }));
   assert.equal(raced.rival.ran, 1);
   refused(late, 429, 'slow');
   assert.equal(late.body.retryAfterMs, 40 * MINUTE);
@@ -407,6 +409,299 @@ test('open mode: the join route takes a 40th player; the 41st join is 409 full, 
   refused(await join('Cam'), 409, 'full', 'at load');
   assert.equal(count(w, 'draft_players'), cap);
   assert.equal(w.db.rows('SELECT player_count FROM drafts WHERE id = ?', draftId)[0]?.player_count, cap);
+});
+
+// ---------- open mode with the host key ----------
+
+test('open mode: no key or an empty one makes an open draft and never touches the key count', async (t) => {
+  const w = world(t, { env: OPEN });
+  turnstile(t);
+  for (const hostKey of [undefined, '']) {
+    const res = await create(w, body(w, { hostKey, turnstileToken: `pass-${String(hostKey)}` }));
+    assert.equal(res.status, 200, `host key ${JSON.stringify(hostKey)}: ${JSON.stringify(res.body).slice(0, 200)}`);
+  }
+  assert.deepEqual(w.db.rows('SELECT created_how FROM drafts ORDER BY id'), [{ created_how: 'open' }, { created_how: 'open' }]);
+  assert.equal(await counted(w, 'key-fail'), 0);
+  assert.equal(await counted(w, 'create'), 2);
+  assert.equal(w.db.rows('SELECT * FROM draft_limits').length, 1, 'only the create row exists');
+});
+
+test('open mode: the right key makes a key draft, still passes the human check, and is given back', async (t) => {
+  const w = world(t, { env: OPEN });
+  const verify = turnstile(t);
+  refused(await create(w, body(w)), 403, 'verify', 'the right key does not skip the human check');
+  assert.equal(verify.checks.length, 0, 'no token, no call');
+  const res = await create(w, body(w, { turnstileToken: 'turnstile-pass' }));
+  assert.equal(res.status, 200, JSON.stringify(res.body));
+  assert.deepEqual(verify.checks, [{ url: SITEVERIFY, secret: TURNSTILE_SECRET, response: 'turnstile-pass', remoteip: IP }]);
+  assert.deepEqual(w.db.rows('SELECT created_how FROM drafts'), [{ created_how: 'key' }]);
+  assert.equal(await counted(w, 'key-fail'), 0, 'the right key is given back');
+  assert.equal(await counted(w, 'create'), 1);
+  assert.ok(!JSON.stringify(res.body).includes(HOST_KEY), 'no host key in the answer');
+});
+
+test('open mode: a wrong key is 403 host-key, counted, and never falls back to an open draft; the 21st try is 429', async (t) => {
+  const w = world(t, { env: OPEN });
+  const verify = turnstile(t);
+  const before = tables(w);
+  for (let i = 1; i <= PER_HOUR.keyFail; i += 1) {
+    // A key of the wrong length, one of the right length, one that is only spaces, and the right key with a space.
+    const hostKey = i === 1 ? ' ' : i === 2 ? `${HOST_KEY} ` : i === 3 ? HOST_KEY.slice(1) : `wrong-host-key-${String(i).padStart(15, '0')}`;
+    refused(await create(w, body(w, { hostKey, turnstileToken: `pass-${i}` })), 403, 'host-key', `try ${i}`);
+    assert.equal(await counted(w, 'key-fail'), i, `try ${i} stays counted`);
+  }
+  assert.deepEqual(tables(w), before, 'no draft and nothing else written');
+  assert.equal(await counted(w, 'create'), 0, 'a wrong key never counts as a create');
+  assert.equal(verify.checks.length, 0, 'a wrong key never spends a Turnstile token');
+  const past = await create(w, body(w, { hostKey: 'still-the-wrong-host-key-000', turnstileToken: 'pass-21' }));
+  refused(past, 429, 'slow');
+  assert.equal(past.body.retryAfterMs, 40 * MINUTE, 'until the next hour');
+  refused(await create(w, body(w, { turnstileToken: 'pass-22' })), 429, 'slow', 'even the right key waits out the hour');
+  assert.equal(await counted(w, 'key-fail'), PER_HOUR.keyFail, 'tries past the limit are given back');
+  assert.equal(count(w, 'drafts'), 0);
+  // The lockout is on the key alone: the same address can still start a draft with no key.
+  const keyless = await create(w, body(w, { hostKey: undefined, turnstileToken: 'pass-23' }));
+  assert.equal(keyless.status, 200, JSON.stringify(keyless.body).slice(0, 200));
+  assert.deepEqual(w.db.rows('SELECT created_how FROM drafts'), [{ created_how: 'open' }]);
+  assert.equal((await create(w, body(w, { turnstileToken: 'pass-24' }), { 'CF-Connecting-IP': OTHER_IP })).status, 200, 'another address has its own tries');
+});
+
+test('open mode: a wrong key that is not text is refused as a bad body or a wrong key, never as no key', async (t) => {
+  const w = world(t, { env: OPEN });
+  turnstile(t);
+  for (const hostKey of [0, null, false, [], {}]) {
+    const res = await create(w, { ...body(w, { turnstileToken: 'pass' }), hostKey });
+    assert.ok(res.status === 400 || res.status === 403, `host key ${JSON.stringify(hostKey)} answered ${res.status}`);
+  }
+  assert.equal(count(w, 'drafts'), 0);
+});
+
+test('open mode: the right key has the key limit of 10 creates an hour, on the same row as creates with no key', async (t) => {
+  const w = world(t, { env: OPEN });
+  const verify = turnstile(t);
+  for (let i = 1; i <= PER_HOUR.create.open; i += 1) assert.equal((await create(w, body(w, { hostKey: undefined, turnstileToken: `open-${i}` }))).status, 200, `keyless ${i}`);
+  refused(await create(w, body(w, { hostKey: undefined, turnstileToken: 'open-4' })), 429, 'slow', 'the 4th with no key');
+  for (let i = PER_HOUR.create.open + 1; i <= PER_HOUR.create.key; i += 1) assert.equal((await create(w, body(w, { turnstileToken: `key-${i}` }))).status, 200, `create ${i}, with the key`);
+  const eleventh = await create(w, body(w, { turnstileToken: 'key-11' }));
+  refused(eleventh, 429, 'slow');
+  assert.equal(eleventh.body.retryAfterMs, 40 * MINUTE);
+  refused(await create(w, body(w, { hostKey: undefined, turnstileToken: 'open-5' })), 429, 'slow', 'no key still waits');
+  assert.equal(verify.checks.length, PER_HOUR.create.key, 'a refused create spent no Turnstile token');
+  assert.equal(await counted(w, 'create'), PER_HOUR.create.key);
+  assert.equal(await counted(w, 'key-fail'), 0);
+  assert.equal(count(w, 'drafts'), PER_HOUR.create.key);
+});
+
+test('open mode: after 3 creates with the key, one with no key from that address is 429', async (t) => {
+  const w = world(t, { env: OPEN });
+  turnstile(t);
+  for (let i = 1; i <= PER_HOUR.create.open; i += 1) assert.equal((await create(w, body(w, { turnstileToken: `key-${i}` }))).status, 200, `with the key ${i}`);
+  refused(await create(w, body(w, { hostKey: undefined, turnstileToken: 'open-1' })), 429, 'slow');
+  assert.equal((await create(w, body(w, { turnstileToken: 'key-4' }))).status, 200, 'the key still has room');
+});
+
+test('open mode with no host key set, or a short one: no key starts an open draft, and any key sent is wrong and counted', async (t) => {
+  const w = world(t, { env: OPEN });
+  turnstile(t);
+  const short = 'short-host-key-00000000';
+  assert.equal(short.length, DRAFT_LIMITS.hostKey.min - 1);
+  let tries = 0;
+  for (const secret of [undefined, '', short]) {
+    w.env.DRAFTS_HOST_KEY = secret;
+    for (const hostKey of [short, HOST_KEY, ' ']) {
+      refused(await create(w, body(w, { hostKey, turnstileToken: 'pass' })), 403, 'host-key', `secret ${JSON.stringify(secret)}, sent ${JSON.stringify(hostKey)}`);
+      tries += 1;
+    }
+  }
+  assert.equal(await counted(w, 'key-fail'), tries, 'every one stays counted');
+  assert.equal(count(w, 'drafts'), 0, 'never a key draft, never a fallback');
+  assert.equal(logLines(w.log).length, tries, 'each is a console line for the owner');
+  for (const line of logLines(w.log)) assert.ok(!line.includes(short) && !line.includes(HOST_KEY), 'the line names no key');
+  const res = await create(w, body(w, { hostKey: undefined, turnstileToken: 'pass-open' }));
+  assert.equal(res.status, 200, JSON.stringify(res.body).slice(0, 200));
+  assert.deepEqual(w.db.rows('SELECT created_how FROM drafts'), [{ created_how: 'open' }]);
+});
+
+test('open mode: a draft started with the key holds 120 players, one started with no key holds 40', async (t) => {
+  const w = world(t, { env: OPEN });
+  turnstile(t);
+  const made: Record<'key' | 'open', { slug: string; key: string; id: number }> = { key: { slug: '', key: '', id: 0 }, open: { slug: '', key: '', id: 0 } };
+  for (const how of ['open', 'key'] as const) {
+    const res = await create(w, body(w, { hostKey: how === 'key' ? HOST_KEY : undefined, turnstileToken: `pass-${how}` }));
+    assert.equal(res.status, 200, JSON.stringify(res.body).slice(0, 200));
+    const slug = res.body.draft.slug;
+    const row = w.db.rows('SELECT id, created_how FROM drafts WHERE slug = ?', slug)[0];
+    assert.equal(row?.created_how, how);
+    made[how] = { slug, key: String(res.body.host?.door?.key), id: Number(row?.id) };
+  }
+  const fill = (draftId: number, upTo: number) => {
+    addPlayers(w, draftId, upTo - Number(w.db.rows('SELECT COUNT(*) AS n FROM draft_players WHERE draft_id = ?', draftId)[0]?.n));
+    w.db.raw.prepare('UPDATE drafts SET player_count = (SELECT COUNT(*) FROM draft_players WHERE draft_id = ?1) WHERE id = ?1').run(draftId);
+  };
+  const join = (how: 'key' | 'open', handle: string) => {
+    const { slug, key } = made[how];
+    const sent = { actionId: w.actionId(), action: 'join', key, handle, deviceToken: token(`${handle} phone`) };
+    return read<WriteAnswer>(playerRoute({ request: jsonRequest('POST', `/api/drafts/${slug}`, sent), env: w.env, params: { slug } }));
+  };
+  fill(made.open.id, DRAFT_LIMITS.players.open);
+  fill(made.key.id, DRAFT_LIMITS.players.open);
+  refused(await join('open', 'Ash'), 409, 'full', 'player 41 of a draft with no key');
+  assert.equal((await join('key', 'Bay')).status, 200, 'player 41 of a draft with the key');
+  fill(made.key.id, DRAFT_LIMITS.players.key - 1);
+  assert.equal((await join('key', 'Cam')).status, 200, 'player 120');
+  refused(await join('key', 'Dove'), 409, 'full', 'player 121');
+});
+
+test('open mode: a create sent again must be the same kind of draft, so a 40 player draft is never taken for a 120 player one', async (t) => {
+  const w = world(t, { env: OPEN });
+  const verify = turnstile(t);
+  const keyed = body(w, { turnstileToken: 'pass-keyed' });
+  const keyless = body(w, { hostKey: undefined, turnstileToken: 'pass-keyless' });
+  assert.equal(await bodyHash({ ...keyed }), await bodyHash({ ...keyed, hostKey: undefined }), 'the body hash leaves the key out, so the hash cannot tell them apart');
+  assert.equal((await create(w, keyed)).status, 200);
+  assert.equal((await create(w, keyless)).status, 200);
+  const before = tables(w);
+  const checks = verify.checks.length;
+
+  const again = await create(w, keyed);
+  assert.equal(again.body.repeated, true, 'with the same key: the same draft');
+  refused(await create(w, { ...keyed, hostKey: undefined }), 400, 'bad', 'landed with the key, sent again with none');
+  refused(await create(w, { ...keyed, hostKey: '' }), 400, 'bad', 'landed with the key, sent again with an empty one');
+  assert.equal((await create(w, keyless)).body.repeated, true, 'with no key again: the same draft');
+  refused(await create(w, { ...keyless, hostKey: HOST_KEY }), 400, 'bad', 'landed with no key, sent again with the right one');
+  assert.equal(await counted(w, 'key-fail'), 0);
+  refused(await create(w, { ...keyless, hostKey: 'not-the-host-key-00000000000' }), 403, 'host-key', 'landed with no key, sent again with a wrong one');
+  refused(await create(w, { ...keyed, hostKey: 'not-the-host-key-00000000000' }), 403, 'host-key', 'landed with the key, sent again with a wrong one');
+  assert.equal(await counted(w, 'key-fail'), 2, 'wrong keys stay counted');
+  assert.deepEqual(tables(w), before, 'no second draft, nothing written');
+  assert.equal(verify.checks.length, checks, 'none of these spent a Turnstile token');
+  assert.equal(await counted(w, 'create'), 2);
+});
+
+test('key mode: a create sent again is found whatever kind of draft landed, as before open mode took keys', async (t) => {
+  const w = world(t, { env: OPEN });
+  turnstile(t);
+  const sent = body(w, { hostKey: undefined, turnstileToken: 'pass' });
+  assert.equal((await create(w, sent)).status, 200);
+  Object.assign(w.env, { DRAFTS_CREATE: 'key' });
+  refused(await create(w, sent), 403, 'host-key', 'key mode needs the key');
+  assert.equal((await create(w, { ...sent, hostKey: HOST_KEY })).body.repeated, true);
+});
+
+test('open mode: the other marker, or none, refuses a key before anything is counted', async (t) => {
+  const w = world(t, { env: OPEN });
+  const verify = turnstile(t);
+  for (const marker of [null, 'production'] as const) {
+    const db = draftsDb({ marker });
+    w.env.DRAFTS_DB = db;
+    for (const hostKey of [HOST_KEY, 'not-the-host-key-00000000000', undefined]) {
+      refused(await create(w, body(w, { hostKey, turnstileToken: 'pass' })), 503, marker === null ? 'not-set-up' : 'preview', `marker ${String(marker)}, key ${String(hostKey)}`);
+    }
+    assert.equal(db.rows('SELECT * FROM draft_limits').length, 0, 'nothing counted');
+    assert.equal(db.rows('SELECT * FROM drafts').length, 0);
+  }
+  assert.equal(verify.checks.length, 0);
+});
+
+test('open mode: a wrong host key never reaches the error log or the console', async (t) => {
+  const w = world(t, { env: OPEN });
+  turnstile(t);
+  const wrong = 'a-wrong-host-key-to-look-for-0001';
+  // The Library read throws after the key was refused or passed, so an error is logged with this request's secrets masked.
+  refused(await create(w, body(w, { hostKey: wrong, turnstileToken: 'pass' })), 403, 'host-key');
+  w.env.DB = { prepare: () => { throw new Error(`the site database broke near ${HOST_KEY}`); } } as unknown as DraftsEnv['DB'];
+  refused(await create(w, body(w, { turnstileToken: 'pass' })), 503, 'unavailable');
+  const kept = JSON.stringify(w.db.rows('SELECT * FROM draft_errors')) + logLines(w.log).join('\n');
+  assert.ok(w.db.rows('SELECT * FROM draft_errors').length >= 1, 'the error was logged');
+  assert.ok(!kept.includes(wrong) && !kept.includes(HOST_KEY), 'no key, wrong or right, in what was kept');
+});
+
+// ---------- GET /api/drafts: the mode, for the start page ----------
+
+/** GET /api/drafts through the route. */
+async function rule(env: DraftsEnv, headers: Record<string, string | null> = {}, url = PATH): Promise<Answer<Record<string, unknown>>> {
+  return read<Record<string, unknown>>(onRequestGet({ request: jsonRequest('GET', url, undefined, headers), env, params: {} }));
+}
+
+test('GET /api/drafts answers only the mode and the cap of a draft with no key, in every mode and every setup', async (t) => {
+  const w = world(t);
+  const verify = turnstile(t);
+  const before = w.db.dump();
+  w.db.meter.reset();
+  const cases: [string | undefined, string, number][] = [
+    [undefined, 'key', 0],
+    ['', 'key', 0],
+    ['key', 'key', 0],
+    ['open', 'open', DRAFT_LIMITS.players.open],
+    ['closed', 'closed', 0],
+    // Not a mode: no create would pass, and the setting itself is never sent back.
+    ['Open', 'closed', 0],
+    ['sometimes', 'closed', 0],
+    ['<script>', 'closed', 0],
+  ];
+  // Every setup: nothing set, everything set, and each mode missing what it needs. The answer never follows it.
+  const setups: DraftsEnv[] = [
+    { DRAFTS_HOST_KEY: undefined },
+    { DRAFTS_HOST_KEY: 'short' },
+    { DRAFTS_HOST_KEY: HOST_KEY, TURNSTILE_SECRET_KEY: TURNSTILE_SECRET, WWP_HASH_SALT: 'test-salt-to-look-for' },
+    { DRAFTS_HOST_KEY: HOST_KEY, DRAFTS_DB: undefined, DB: undefined },
+  ];
+  for (const [setting, mode, players] of cases) {
+    const answers = new Set<string>();
+    for (const setup of setups) {
+      const env = { ...w.env, ...setup, DRAFTS_CREATE: setting };
+      for (const url of [PATH, PRODUCTION]) {
+        const res = await rule(env, {}, url);
+        assert.equal(res.status, 200, `DRAFTS_CREATE ${JSON.stringify(setting)}`);
+        assert.deepEqual(res.body, { mode, players }, `DRAFTS_CREATE ${JSON.stringify(setting)}`);
+        assert.deepEqual(Object.keys(res.body).sort(), ['mode', 'players']);
+        assert.equal(res.headers.get('X-Drafts'), '1');
+        assert.equal(res.headers.get('Cache-Control'), 'no-store');
+        assert.equal(res.headers.get('X-Content-Type-Options'), 'nosniff');
+        assert.equal(res.headers.get('Access-Control-Allow-Origin'), null, 'no other site may read it');
+        assert.equal(res.headers.get('Set-Cookie'), null);
+        const text = JSON.stringify(res.body) + JSON.stringify([...res.headers]);
+        for (const secret of [HOST_KEY, TURNSTILE_SECRET, 'test-salt-to-look-for', 'short']) assert.ok(!text.includes(secret), 'no secret in the answer');
+        answers.add(JSON.stringify(res.body));
+      }
+    }
+    assert.equal(answers.size, 1, 'the same answer whatever else is set, so it says nothing about the host key or the human check');
+  }
+  assert.equal(DRAFT_LIMITS.players.open, 40);
+  assert.equal(w.db.meter.queries, 0, 'no database query');
+  assert.deepEqual(w.db.dump(), before, 'nothing written');
+  assert.equal(verify.checks.length, 0);
+  assert.equal(logLines(w.log).length, 0, 'nothing logged');
+});
+
+test('GET /api/drafts reads no cookie, no host link and no other site, and answers each the same', async (t) => {
+  const w = world(t, { env: OPEN });
+  const plain = await rule(w.env);
+  for (const headers of [cookieHeader(token('a phone')), { 'X-Drafts-Host': token('a host link') }, { Origin: 'https://example.com', 'Sec-Fetch-Site': 'cross-site' }]) {
+    const res = await rule(w.env, headers);
+    assert.equal(res.status, 200);
+    assert.deepEqual(res.body, plain.body);
+    assert.equal(res.headers.get('Access-Control-Allow-Origin'), null);
+  }
+  assert.deepEqual(plain.body, { mode: 'open', players: 40 });
+});
+
+test('GET /api/drafts and POST agree: what the read calls open takes no key, key needs one, closed takes none', async (t) => {
+  const w = world(t, { env: OPEN });
+  turnstile(t);
+  const keyless = () => create(w, body(w, { hostKey: undefined, turnstileToken: 'pass' }));
+  assert.equal((await rule(w.env)).body.mode, 'open');
+  assert.equal((await keyless()).status, 200);
+  w.env.DRAFTS_CREATE = 'key';
+  assert.equal((await rule(w.env)).body.mode, 'key');
+  refused(await keyless(), 403, 'host-key');
+  for (const setting of ['closed', 'sometimes']) {
+    w.env.DRAFTS_CREATE = setting;
+    assert.equal((await rule(w.env)).body.mode, 'closed');
+    assert.notEqual((await keyless()).status, 200, `${setting}: no draft`);
+    assert.notEqual((await create(w, body(w, { turnstileToken: 'pass' }))).status, 200, `${setting}: no draft with the key either`);
+  }
+  assert.equal(count(w, 'drafts'), 1);
 });
 
 test('closed mode is 403 creation-closed and touches nothing; an unknown mode is 503 not-set-up', async (t) => {
@@ -789,4 +1084,85 @@ test('a create stays under 10 queries, and no statement binds more than 100 valu
   assert.equal(res.status, 200, JSON.stringify(res.body));
   assert.ok(w.db.meter.queries < 10, `${w.db.meter.queries} queries`);
   assert.ok(w.db.meter.maxValues <= 100, `${w.db.meter.maxValues} values in one statement`);
+});
+
+// ---------- open mode, one night from the read to the last seat ----------
+
+test('open mode end to end: the read, a draft with no key, 40 joins and the 41st refused, the key for 120, a wrong key, and the 4th draft in the hour', async (t) => {
+  const w = world(t, { env: OPEN });
+  const verify = turnstile(t);
+
+  // 1. The start page's read: open, and 40 players without a key. Nothing else, and nothing written.
+  const rule = await read<{ mode: string; players: number }>(onRequestGet({ request: jsonRequest('GET', PATH), env: w.env, params: {} }));
+  assert.equal(rule.status, 200);
+  assert.deepEqual(rule.body, { mode: 'open', players: DRAFT_LIMITS.players.open });
+  assert.equal(DRAFT_LIMITS.players.open, 40);
+  assert.equal(DRAFT_LIMITS.players.key, 120);
+  assert.equal(count(w, 'drafts'), 0);
+
+  // 2. A stranger starts a draft with no key. The human check runs; the key count is never touched.
+  const made = await create(w, body(w, { hostKey: undefined, turnstileToken: 'pass-1' }));
+  assert.equal(made.status, 200, JSON.stringify(made.body).slice(0, 300));
+  assert.equal(verify.checks.length, 1);
+  const slug = made.body.draft.slug;
+  const doorKey = made.body.host?.door?.key;
+  assert.ok(doorKey, 'the host gets the door');
+  assert.deepEqual(w.db.rows('SELECT created_how FROM drafts WHERE slug = ?', slug), [{ created_how: 'open' }]);
+  assert.equal(await counted(w, 'key-fail'), 0);
+
+  // 3. Players join through the join route, each from a phone of their own: 40 get in, the 41st is told it is full.
+  const join = (target: { slug: string; key: string }, handle: string, n: number) => {
+    const sent = { actionId: w.actionId(), action: 'join', key: target.key, handle, deviceToken: token(`${handle} phone`) };
+    const from = { 'CF-Connecting-IP': `203.0.113.${n}` };
+    return read<WriteAnswer>(playerRoute({ request: jsonRequest('POST', `/api/drafts/${target.slug}`, sent, from), env: w.env, params: { slug: target.slug } }));
+  };
+  const open = { slug, key: String(doorKey) };
+  for (let n = 1; n <= DRAFT_LIMITS.players.open; n += 1) {
+    const joined = await join(open, `Guest ${n}`, n);
+    assert.equal(joined.status, 200, `join ${n}: ${JSON.stringify(joined.body).slice(0, 200)}`);
+  }
+  refused(await join(open, 'Guest 41', 41), 409, 'full', 'the 41st player of a draft with no key');
+  assert.equal(Number(w.db.rows('SELECT player_count FROM drafts WHERE slug = ?', slug)[0]?.player_count), 40);
+
+  // 4. A host with the key, on the same open site: a key draft, which takes its 41st player and holds 120.
+  const big = await create(w, body(w, { turnstileToken: 'pass-2' }));
+  assert.equal(big.status, 200, JSON.stringify(big.body).slice(0, 300));
+  const bigRow = w.db.rows('SELECT id, created_how FROM drafts WHERE slug = ?', big.body.draft.slug)[0];
+  assert.equal(bigRow?.created_how, 'key');
+  assert.equal(await counted(w, 'key-fail'), 0, 'the right key is given back');
+  const bigDoor = { slug: big.body.draft.slug, key: String(big.body.host?.door?.key) };
+  const bigId = Number(bigRow?.id);
+  const fill = (upTo: number) => {
+    addPlayers(w, bigId, upTo - Number(w.db.rows('SELECT COUNT(*) AS n FROM draft_players WHERE draft_id = ?', bigId)[0]?.n));
+    w.db.raw.prepare('UPDATE drafts SET player_count = (SELECT COUNT(*) FROM draft_players WHERE draft_id = ?1) WHERE id = ?1').run(bigId);
+  };
+  fill(DRAFT_LIMITS.players.open);
+  assert.equal((await join(bigDoor, 'Big 41', 51)).status, 200, 'player 41 of a draft with the key');
+  fill(DRAFT_LIMITS.players.key - 1);
+  assert.equal((await join(bigDoor, 'Big 120', 52)).status, 200, 'player 120');
+  refused(await join(bigDoor, 'Big 121', 53), 409, 'full', 'player 121');
+
+  // 5. A wrong key: refused, counted, no draft made, no open draft in its place, and no Turnstile token spent.
+  const drafts = count(w, 'drafts');
+  const checks = verify.checks.length;
+  refused(await create(w, body(w, { hostKey: 'not-the-host-key-0000000000000', turnstileToken: 'pass-3' })), 403, 'host-key');
+  assert.equal(await counted(w, 'key-fail'), 1, 'the wrong key stays counted');
+  assert.equal(count(w, 'drafts'), drafts);
+  assert.equal(verify.checks.length, checks);
+
+  // 6. The hour's limit for drafts with no key is 3 from one address. Two are spent (one open, one key), so one
+  // more lands and the next is refused, before the human check.
+  assert.equal(PER_HOUR.create.open, 3);
+  assert.equal(await counted(w, 'create'), 2);
+  assert.equal((await create(w, body(w, { hostKey: undefined, turnstileToken: 'pass-4' }))).status, 200, 'the 3rd create of the hour');
+  const spent = verify.checks.length;
+  const fourth = await create(w, body(w, { hostKey: '', turnstileToken: 'pass-5' }));
+  refused(fourth, 429, 'slow', 'the 4th create with no key');
+  assert.ok(Number(fourth.body.retryAfterMs) > 0);
+  assert.equal(verify.checks.length, spent, 'refused before the human check');
+  assert.equal(count(w, 'drafts'), 3);
+  // Another address is not held back by it, and the read still says the same two things.
+  assert.equal((await create(w, body(w, { hostKey: undefined, turnstileToken: 'pass-6' }), { 'CF-Connecting-IP': OTHER_IP })).status, 200);
+  const after = await read<{ mode: string; players: number }>(onRequestGet({ request: jsonRequest('GET', PATH), env: w.env, params: {} }));
+  assert.deepEqual(after.body, { mode: 'open', players: 40 });
 });

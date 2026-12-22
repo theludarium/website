@@ -8,10 +8,13 @@ WWP_ADMIN_PREVIEW_TOKEN=local-admin
 # Optional: salt for the submission rate limit's hashed IPs.
 WWP_HASH_SALT=
 
-# Cube Commonwealth drafts: the shared host key that starts a draft, 24 characters or more; this local placeholder is never a real key.
+# Cube Commonwealth drafts: the shared host key, 24 characters or more. It starts a draft in key mode, lifts a draft
+# to 120 players in open mode, and takes over a draft in every mode. This local placeholder is never a real key.
 DRAFTS_HOST_KEY=local-host-key-0000000000000000
 
-# Cube Commonwealth drafts: who may start a draft, key (with the host key, the default), open (anyone), or closed (no one).
+# Cube Commonwealth drafts: who may start a draft. key: only with the host key (the default when unset). open: anyone,
+# up to 40 players with no key and up to 120 with it; it needs TURNSTILE_SECRET_KEY and WWP_HASH_SALT. closed: no one.
+# The owner chose open for production on 2026-12-22. Local work stays on key, which needs no Turnstile secret. Restart wrangler after a change.
 DRAFTS_CREATE=key
 
 # Cube Commonwealth drafts, optional: the shortest wait between polls in milliseconds (2000 to 60000, longer for big drafts); empty means 5000.

@@ -44,9 +44,19 @@ Run commands from the repo root, with wrangler signed in to the production accou
 
    | Name | Type | Environment | Value |
    | --- | --- | --- | --- |
-   | `DRAFTS_HOST_KEY` | secret | Production | 32 random characters, for example from `openssl rand -base64 24`; at least 24. Without it no draft can start in key mode, and rescue is off |
-   | `DRAFTS_CREATE` | text | Production | optional: `key`, `open` or `closed`; unset means `key`, which the owner kept (SPEC.md question 1). `closed` stops every new draft |
+   | `DRAFTS_HOST_KEY` | secret | Production | 32 random characters, for example from `openssl rand -base64 24`; at least 24. Without it no draft can start in key mode, rescue (take-over) is off in every mode, and in open mode no draft can pass 40 players |
+   | `DRAFTS_CREATE` | text | Production | Set to `open`, by the owner's decision of 2026-12-22 ("open it up"; before that the owner kept `key`, SPEC.md question 1). One of `key`, `open` or `closed`; unset means `key`. `closed` stops every new draft. See "Who may start a draft" below |
    | `DRAFTS_POLL_MS` | text | Production | optional: the shortest wait between a page's checks of a live draft, in milliseconds, 2000 to 60000 (drafts over 16 players wait longer); unset means 5000 |
+
+   **Who may start a draft.** `DRAFTS_CREATE` picks it:
+
+   | Value | Who can start a draft | Needs |
+   | --- | --- | --- |
+   | `open` (the owner's choice, 2026-12-22) | Anyone, with no key: up to 40 players, 3 new drafts an hour from one address, and the human check (Turnstile) every time. A host who types the host key gets up to 120 players for that draft and 10 new drafts an hour. A wrong key is refused and counted (20 an hour from one address), never treated as no key. | `TURNSTILE_SECRET_KEY` and `WWP_HASH_SALT`, else no draft can start. `DRAFTS_HOST_KEY` for nights over 40 players and for take-over |
+   | `key` (also when unset) | Only a host with the host key: up to 120 players, 10 new drafts an hour. | `DRAFTS_HOST_KEY`, and `TURNSTILE_SECRET_KEY` on theludarium.com |
+   | `closed` | No one. Drafts that are running keep working, and take-over still works with the key. | nothing |
+
+   To switch: change the value here (Settings > Variables and Secrets, Production), Save, then make a new deployment (Deployments > the newest production deployment > Retry deployment, or push to `main`). **A change does nothing until a new deployment is live**: Pages reads variables when it deploys. So `closed` is an off switch that takes the minutes of a deployment, not an instant one. To go back to hosts only, set `key` the same way. The start page asks the server for the mode on each load (`GET /api/drafts`), so it follows the change by itself: with `open` it calls the key optional, with `key` it asks for it, with `closed` it says new drafts are closed. The owner list of step 7 names the mode in its creation check; in open mode it also says whether the host key is set for bigger nights. The first switch to `open` belongs after the code that makes the key optional is deployed: before that, the start page still shows the key field to everyone, though a create with no key already works.
 
    **Existing settings reused:** `DB` (Cube Library reads), `TURNSTILE_SECRET_KEY` (every new draft on theludarium.com needs it), `ACCESS_TEAM_DOMAIN` and `ACCESS_AUD` (the owner routes). Check that `WWP_HASH_SALT` is set: open mode needs it, and every mode is better with it.
 
@@ -141,7 +151,8 @@ Run commands from the repo root, with wrangler signed in to the production accou
 ## Rollback and kill switches
 
 - **Bad code:** Workers & Pages > theludarium > Deployments, pick a good deployment, Rollback.
-- **Stop new drafts:** set `DRAFTS_CREATE` to `closed` and retry the deployment. Running drafts keep working.
+- **Stop new drafts:** set `DRAFTS_CREATE` to `closed` and retry the deployment. Running drafts keep working. It takes effect when the new deployment is live, not before (step 5). The start page then says "New drafts are closed right now".
+- **Back to hosts only:** set `DRAFTS_CREATE` to `key` and retry the deployment. Only hosts with the host key can start drafts again.
 - **Stop everything:** remove the `DRAFTS_DB` binding and redeploy. Every drafts route answers `not-set-up`; the data stays.
 
 ## When drafts stop working

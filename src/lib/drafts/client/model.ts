@@ -3,7 +3,7 @@
 // lane may import it. Owned by the orchestrator after step 0: a new state field goes through it.
 // Spec: docs/drafts/PAGES.md section 15; phases in section 3.1; sheets in sections 3 and 4.
 import type { PublicCube } from '../../cube-library.ts';
-import type { ErrorAnswer, Snapshot, WriteAnswer } from '../shared.ts';
+import type { CreationMode, ErrorAnswer, Snapshot, WriteAnswer } from '../shared.ts';
 import type { CubeId, MoveCheck, PlayerId } from '../types.ts';
 import type { HostAct } from './acts.ts';
 import type { Changed } from './diff.ts';
@@ -320,4 +320,9 @@ export type NewModel = {
   siteKey: string;
   preview: boolean;
   trouble: Trouble | null;
+  /**
+   * Who may start a draft, as GET /api/drafts said: `open` makes the host key optional, `closed` shows no form.
+   * Left out while the answer is not in, or when it never comes: the page then reads `key` and asks for the key.
+   */
+  create?: CreationMode;
 };

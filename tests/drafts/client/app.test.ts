@@ -4,7 +4,7 @@
 // Spec: docs/drafts/PAGES.md sections 6, 7.2, 14 and 15.
 // Run: node --test tests/drafts/client/app.test.ts
 import assert from 'node:assert/strict';
-import { existsSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { test } from 'node:test';
 import { CUBES_API } from '../../../src/lib/cube-library.ts';
 import { HOST_ACT, NEW_ACT, PLAYER_ACT, SCORE_KEYS, SCREEN_ACT } from '../../../src/lib/drafts/client/acts.ts';
@@ -118,7 +118,9 @@ test('the app facts the manifest reads: a known icon, brand colors, a plain desc
   assert.equal(DRAFTS_APP.theme, '#2B1E16');
   assert.ok(DRAFTS_APP.description.length > 20 && DRAFTS_APP.description.length <= 160);
   assert.ok(/Cube/.test(DRAFTS_APP.description) && !/\bcubes?\b/.test(DRAFTS_APP.description));
-  assert.equal(DRAFTS_APP.shortPath, null, 'the short redirect is not part of this milestone');
+  assert.equal(DRAFTS_APP.shortPath, '/lineup', 'the short address the owner chose on 2026-12-22');
+  const redirects = readFileSync(new URL('../../../public/_redirects', import.meta.url), 'utf8').split('\n');
+  for (const from of ['/lineup', '/lineup/']) assert.ok(redirects.includes(`${from} ${PAGES.home} 302`), `public/_redirects forwards ${from} to the Lineup home`);
   assert.ok(!DRAFTS_APP.startUrl.includes('?'), 'no query string on the start address');
 });
 

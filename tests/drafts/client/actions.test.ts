@@ -329,6 +329,22 @@ test('a stored create holds no secret, and a resend keeps the ids with fresh sec
   assert.ok(!isBad(readCreate(JSON.parse(JSON.stringify(again)), NO_COOKIE)));
 });
 
+test('an empty host key field sends no key at all, on a first try and on a resend', () => {
+  // Where anyone may start a draft, this is the whole difference between an open draft and a refused one.
+  const body = actions.createBody(MODEL, '', 'a-human-check-token', ids());
+  assert.ok(!('hostKey' in body), 'no hostKey field');
+  assert.ok(!JSON.stringify(body).includes('hostKey'));
+  assert.equal(body.turnstileToken, 'a-human-check-token');
+  assert.ok(!isBad(readCreate(JSON.parse(JSON.stringify(body)), NO_COOKIE)), 'the server reads a create with no key');
+  const stored = actions.storedCreate(body, 'Start the draft', 1_000);
+  const again = actions.withCreateSecrets(stored, '', 'a-second-check-token');
+  assert.ok(!('hostKey' in again));
+  assert.deepEqual(again, { ...body, turnstileToken: 'a-second-check-token' });
+  // A key typed for the resend goes with it, as typed: nothing is trimmed on the way.
+  assert.equal(actions.withCreateSecrets(stored, ' a-host-key-for-tests ', null).hostKey, ' a-host-key-for-tests ');
+  assert.equal(actions.createBody(MODEL, ' ', null, ids()).hostKey, ' ');
+});
+
 test('a rescue body is accepted by the server reader and draws a new token on every tap', () => {
   const source = ids();
   const first = actions.rescueBody('a-host-key-for-tests', '2b3c4', source, ' Rook ');

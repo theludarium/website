@@ -28,7 +28,7 @@ import {
 } from '../../../src/lib/drafts/client/actions.ts';
 import { API } from '../../../src/lib/drafts/client/app.ts';
 import type { NewModel, Settled } from '../../../src/lib/drafts/client/model.ts';
-import { createDraft, findDoor } from '../../../src/lib/drafts/client/runner.ts';
+import { createDraft, findDoor, loadCreateRule } from '../../../src/lib/drafts/client/runner.ts';
 import type { Session } from '../../../src/lib/drafts/client/runner.ts';
 import { KEYS } from '../../../src/lib/drafts/client/store.ts';
 import { HOST_KEY, LIBRARY, world } from '../helpers.ts';
@@ -407,4 +407,52 @@ test('a pickup night through the real sessions and the real routes', async (t) =
     assert.equal(kept.includes(create.hostToken), device === laptop, `${device.name}: the host token is where it belongs`);
   }
   assert.equal(laptop.local.get(KEYS.host(slug)), create.hostToken);
+});
+
+// ---------- who may start a draft, from the start page ----------
+
+test('the start page in each creation mode, through the real routes: the read, then creates with and without the key', async (t) => {
+  const w = world(t, { env: { DRAFTS_CREATE: 'open', TURNSTILE_SECRET_KEY: 'test-turnstile-secret', WWP_HASH_SALT: 'test-salt' } });
+  const room: Room = { t, w, log: [], inflight: 0, timers: [], sessions: [] };
+  // The human check's own server, which every create in open mode asks.
+  t.mock.method(globalThis, 'fetch', async () => Response.json({ success: true }));
+  const laptop = deviceOf(room, 'laptop');
+  const deps = depsFor(room, laptop, 'new');
+  const model: NewModel = { step: 'form', title: '', picks: [{ name: 'Hollow Crown' }], search: '', typed: '', minutes: 50, practice: false, playing: false, handle: '', closesAt: null, saved: false, errors: {}, link: null, slug: null, library: null, recent: [], siteKey: 'x', preview: true, trouble: null };
+  const how = (slug: string) => w.db.rows('SELECT created_how FROM drafts WHERE slug = ?', slug)[0]?.created_how;
+  const send = (hostKey: string) => createDraft(deps, createBody(model, hostKey, 'a-human-check-token', laptop.ids));
+
+  // ----- open: the page learns it, and an empty key field starts a draft -----
+  const open = await loadCreateRule(deps);
+  assert.deepEqual(open, { mode: 'open', players: 40 });
+  assert.deepEqual(room.log.map((sent) => [sent.method, sent.url, sent.host, sent.body, sent.status]), [['GET', API.drafts, null, null, 200]], 'the read is one GET with no body and no host header');
+  const keyless = await send('');
+  assert.ok(keyless.ok, `no key: ${JSON.stringify(keyless).slice(0, 300)}`);
+  assert.ok(!(room.log.at(-1)?.body ?? '').includes('hostKey'), 'an empty field sends no key');
+  assert.equal(how(keyless.answer.draft.slug), 'open');
+  const keyed = await send(HOST_KEY);
+  assert.ok(keyed.ok, `the key: ${JSON.stringify(keyed).slice(0, 300)}`);
+  assert.equal(how(keyed.answer.draft.slug), 'key');
+  const wrong = await send('not-the-host-key-00000000000');
+  assert.ok(!wrong.ok && wrong.error === 'host-key', 'a wrong key is refused, never an open draft');
+  assert.equal(wrong.status, 403);
+  assert.equal(w.db.rows('SELECT COUNT(*) AS n FROM drafts')[0]?.n, 2);
+
+  // ----- key: the page learns it, and an empty key field is refused -----
+  w.env.DRAFTS_CREATE = 'key';
+  assert.deepEqual(await loadCreateRule(deps), { mode: 'key', players: 0 });
+  const refusedKeyless = await send('');
+  assert.ok(!refusedKeyless.ok && refusedKeyless.error === 'host-key');
+  assert.ok((await send(HOST_KEY)).ok);
+
+  // ----- closed: the page learns it, and nothing starts -----
+  w.env.DRAFTS_CREATE = 'closed';
+  assert.deepEqual(await loadCreateRule(deps), { mode: 'closed', players: 0 });
+  for (const hostKey of ['', HOST_KEY]) {
+    const shut = await send(hostKey);
+    assert.ok(!shut.ok && shut.error === 'creation-closed');
+  }
+  assert.equal(w.db.rows('SELECT COUNT(*) AS n FROM drafts')[0]?.n, 3);
+  // Every read was a GET of the create route with nothing in it, and no create carried a query string.
+  for (const sent of room.log) assert.match(sent.url, /^\/api\/drafts$/);
 });

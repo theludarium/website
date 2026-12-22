@@ -354,6 +354,13 @@ test('the start page: every step and state passes', () => {
     ['save the link', { ...full, step: 'save-link', link: LINK, slug: SLUG }],
     ['save the link, ticked', { ...full, step: 'save-link', link: LINK, slug: SLUG, saved: true }],
     ['save the link, none', { step: 'save-link', link: null }],
+    ['anyone may start a draft', { create: 'open' }],
+    ['anyone may start a draft, filled', { ...full, create: 'open' }],
+    ['anyone may start a draft, wrong key', { ...full, create: 'open', errors: { 'host-key': 'Key words.' } }],
+    ['anyone may start a draft, sending', { ...full, create: 'open', step: 'sending' }],
+    ['only hosts with the key may', { ...full, create: 'key' }],
+    ['no one may start a draft', { create: 'closed' }],
+    ['no one may start a draft, filled', { ...full, create: 'closed' }],
   ];
   for (const [where, state] of states) {
     faults.read(paint(renderNew(newModel(state))), `start page, ${where}`);
