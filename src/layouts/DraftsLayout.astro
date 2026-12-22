@@ -26,6 +26,7 @@ import FanContentNotice from '@/components/drafts/FanContentNotice.astro';
 import { DRAFTS_APP, PAGES } from '@/lib/drafts/client/app';
 import type { PageKind } from '@/lib/drafts/client/app';
 import { MANIFEST_PATH } from '@/lib/drafts/client/manifest';
+import { searchSection } from '@/lib/search';
 
 interface Props {
   /** Short and plain: an iPhone uses it as the app name when someone adds the page to the Home Screen. */
@@ -46,7 +47,12 @@ const image = new URL('/og/default.png', Astro.site ?? Astro.url).href;
 const listed: boolean = DRAFTS_APP.listed;
 const installable: boolean = DRAFTS_APP.installable;
 const noindex = !(listed && page === 'player');
+// Site search (Pagefind) reads the main area of an indexed page, tagged with its section, as BaseLayout does. A page
+// with no body mark is left out of search, so the noindex pages never reach it.
+const section = noindex ? undefined : `section:${searchSection(Astro.url.pathname)}`;
 const app = page !== 'gallery';
+/** The community hub, linked from the foot once the pages are listed. */
+const HUB = '/cube-commonwealth/';
 ---
 <!doctype html>
 <html lang="en" data-theme={page === 'screen' ? 'dark' : undefined}>
@@ -66,6 +72,10 @@ const app = page !== 'gallery';
     <meta property="og:url" content={canonical} />
     <meta property="og:type" content="website" />
     <meta property="og:image" content={image} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={image} />
     {installable && <link rel="manifest" href={MANIFEST_PATH} />}
     {installable && <link rel="apple-touch-icon" sizes="180x180" href={`${PAGES.home}apple-touch-icon.png`} />}
     {installable && <meta name="apple-mobile-web-app-title" content={DRAFTS_APP.shortName} />}
@@ -77,13 +87,14 @@ const app = page !== 'gallery';
       <DraftsBar part={app} />
       {app && <div class="dr-banner" data-part="banner"></div>}
       {page === 'host' && <div class="dr-strip" data-part="strip"></div>}
-      <main id="dr-main" class="dr-main" tabindex="-1">
+      <main id="dr-main" class="dr-main" tabindex="-1" data-pagefind-body={section ? true : undefined} data-pagefind-filter={section} data-pagefind-meta={section}>
         <slot />
       </main>
       <footer class="dr-foot">
         <FanContentNotice />
         <p class="dr-foot__links">
           <a href={PAGES.home}>{DRAFTS_APP.shortName} home</a>
+          {listed && <a href={HUB}>Cube Commonwealth</a>}
           <a href="/privacy/">Privacy</a>
           <a href="/terms/">Terms</a>
         </p>

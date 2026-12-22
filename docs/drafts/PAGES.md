@@ -19,7 +19,7 @@ The design starts from one person at a table with a phone. Five moments must be 
 9. **A strict Content Security Policy** in `public/_headers`, written so a new drafts page is covered by default.
 10. **No service worker in Stage 2.** Install needs none, and a stale cached page on game night is a new way to fail.
 11. **Our own small QR encoder**, proven bit for bit against a reference encoder, with the typed code always beside the QR.
-12. **Nothing is linked or indexed until the owner says so.** The standing pause on new pages runs to 2027-01-08.
+12. **Nothing is linked or indexed until the owner says so.** The owner said so on 2026-12-22: the home view is linked and indexed, and that word replaced the pause on new pages (to 2027-01-08) for this project. The host console, the start page, the gallery, the big screen and the owner's page stay out of search for good.
 
 Targets the build is checked against:
 
@@ -59,7 +59,7 @@ The pages moved from `/cube-commonwealth/drafts/` to `/cube-commonwealth/lineup/
 
 | Path | Source file | For | Search | Milestone |
 | --- | --- | --- | --- | --- |
-| `/cube-commonwealth/lineup/` | `src/pages/cube-commonwealth/lineup/index.astro` | home, join, player, anyone watching | noindex until launch | M1 |
+| `/cube-commonwealth/lineup/` | `src/pages/cube-commonwealth/lineup/index.astro` | home, join, player, anyone watching | indexed and in the sitemap since 2026-12-22 | M1 |
 | `/cube-commonwealth/lineup/host/` | `src/pages/cube-commonwealth/lineup/host/index.astro` | host console; print in M3 | noindex | M1 |
 | `/cube-commonwealth/lineup/new/` | `src/pages/cube-commonwealth/lineup/new/index.astro` | start a draft; the only page with Turnstile | noindex | M1 |
 | `/cube-commonwealth/lineup/gallery/` | `src/pages/cube-commonwealth/lineup/gallery/index.astro` | every screen drawn from recorded snapshots, for review; unlinked | noindex | M1 |
@@ -70,7 +70,7 @@ The pages moved from `/cube-commonwealth/drafts/` to `/cube-commonwealth/lineup/
 | `/cube-commonwealth/where-we-play/admin/drafts/` | `src/pages/cube-commonwealth/where-we-play/admin/drafts.astro` | the owner, behind the existing Access policy | noindex | M3 |
 | `/drafts` | one line in `public/_redirects`, 301 to `/cube-commonwealth/lineup/` | the short typed address on the door sign | not a page | M3, if the owner says yes (question 4) |
 
-Static output cannot build a page per draft, so the slug lives in the fragment and one file serves every draft. Every drafts page goes in `NOT_IN_SITEMAP` in `astro.config.mjs` and carries `noindex` while `DRAFTS_APP.listed` is false. Turning `listed` on later indexes the home page only.
+Static output cannot build a page per draft, so the slug lives in the fragment and one file serves every draft. Every drafts page went in `NOT_IN_SITEMAP` in `astro.config.mjs` and carried `noindex` while `DRAFTS_APP.listed` was false. `listed` is on since 2026-12-22 (the owner's word), and it indexes the home page only: the home view left `NOT_IN_SITEMAP`, lost `noindex` and joined the site search under the Play section (`data-pagefind-body` on the layout's main area, only when the page is indexed). The other four pages keep `noindex`, stay in `NOT_IN_SITEMAP` and carry no search mark: they are tools for hosts, a review gallery and a screen for the room, and none has words a searcher needs. The home view's static HTML holds no draft data. A draft's title and names are drawn by script from the slug in the fragment, which search engines do not send, so no draft and no player name can be indexed.
 
 ### 2.2 The fragment
 
@@ -1328,7 +1328,7 @@ New files only, each with one owner (for example `render-host-plan.ts`, `render-
 
 The big screen with screen links and its typed-code start view; printed sheets; the owner's drafts page; the manifest endpoint, the icon endpoints and `icon.ts`, then install turned on once the owner has chosen the name and icon, with the hint and help; record polish for closed and frozen drafts; an accessibility pass with screen readers; the service worker decision from device checks; Trusted Types if wanted; the Web Analytics rule check. Then, on the owner's word and not before 2027-01-08: `DRAFTS_APP.listed` turns on, the hub card goes on `/cube-commonwealth/` beside Library and Events, the home view joins the sitemap and loses `noindex`, the `/drafts` redirect goes in, and the real-device list is run once more.
 
-**Built 2026-12-21, except what needs the owner.** What was decided on the way:
+**Built 2026-12-21, except what needs the owner. Linked and listed 2026-12-22.** What was decided on the way:
 
 - **Install is built, and on since 2026-12-21** (the owner's word, after the name and icon were chosen). The manifest, the four icons, the hint and the help are all in. `DRAFTS_APP.installable` stayed false until then, because iPhone freezes the name and icon at install and questions 1 and 2 are not answered. Turning it on is one word. The build check fails a page that links the manifest while the switch is off, and fails one that does not once it is on.
 - **Icons are drawn at build** by `@resvg/resvg-js` (already a dev dependency) from an SVG string made by `icon.ts`. All three choices (`cube-tile`, `lit-chair`, `mark`) are drawn, and `DRAFTS_APP.icon` picks one. The shapes come from `src/lib/brand.ts`; there is no text and nothing of Wizards'. The maskable and apple files are full Walnut squares with the art inside the 40 percent safe circle.
@@ -1340,7 +1340,8 @@ The big screen with screen links and its typed-code start view; printed sheets; 
 - **Record polish** is: a record head on the Pod and Standings tabs of a closed or frozen draft (title, date, counts, each pod's winner, the night's winner, the viewer's own line, "Hosts can still fix results until" on a closed draft), every round listed in the open on the Pod tab, and "Copy the link to this record" (the plain link).
 - **The accessibility pass is held by a checker,** `a11yFaults` in `tests/drafts/client/a11y.ts`, run over every render on every recorded moment. It found one thing: six printed tables had no caption. They have one now, for screen readers only. The pass with VoiceOver and TalkBack on real phones stays with the owner (`SETUP.md` step 15.8).
 - **No service worker** (section 8.2). **No Trusted Types.** Both wait on device checks.
-- **Not done, by order:** `DRAFTS_APP.listed`, the hub card, `noindex` off, the sitemap, the `/drafts` redirect, and the privacy line (section 10.4 needs the owner's words). The Web Analytics rule is a dashboard check (question 6).
+- **Linked and listed on 2026-12-22, at the owner's word** ("You can link and index everything for this project"), which also lifted the wait to 2027-01-08 for this project. `DRAFTS_APP.listed` is true. The home view lost `noindex`, joined the sitemap and the site search (Play section), and has a search description of 154 characters. The hub has a Lineup card beside the Library and Events cards, in their pattern (no picture, as they have none). The events calendar has one line under "How it works" that points at the Lineup. `/play/` has one card for it under "Play in person"; the header menu does not, since it holds no other Cube Commonwealth tool. Every Lineup page's foot links back to the hub. Each of these reads `DRAFTS_APP.listed`, so one word turns them all off again. The host console, the start page, the gallery, the big screen and the owner's page keep `noindex` and stay out of the sitemap and the site search; the build check now fails a home view that is hidden or missing from the sitemap, and any other of these pages that is open.
+- **Still not done, by order:** the `/drafts` redirect (question 4 is not answered, so `DRAFTS_APP.shortPath` stays null) and the privacy line (section 10.4 needs the owner's words). The Web Analytics rule is a dashboard check (question 6).
 
 ### 13.5 How the owner reviews before anything is linked
 
@@ -1350,7 +1351,7 @@ Then three review steps, in order:
 
 1. **Every pull request preview: the gallery and the demo.** `/cube-commonwealth/lineup/gallery/` draws every screen from recorded snapshots, in light and dark, at phone width, with no database. The home demo runs the real engine in the browser. Both work on previews today. The real preview address is in the pull request comment; the branch alias is cut at 28 characters.
 2. **Recommended once: a preview database** (`docs/drafts/SETUP.md` step 12): `ludarium-drafts-preview` bound as `DRAFTS_DB` for Preview, with the `preview` marker and its own host key. About ten minutes in the dashboard. Then every preview runs whole practice nights over HTTPS, and its QR points at the preview because links are built from `location.origin`. For Turnstile, leave the secret unset under Preview, or pair the test site key with Cloudflare's test secret.
-3. **The gate: production, unlinked.** After merge the pages are live but unlinked, `noindex` and out of the sitemap. The owner starts a practice draft with the real host key and runs a night alone with the practice tools, then with real phones. This is the M1 acceptance gate (section 13.2). Practice drafts are never counted and are deleted after they freeze.
+3. **The gate: production.** The plan was that after merge the pages are live but unlinked, `noindex` and out of the sitemap; since 2026-12-22 the home view is linked and listed at the owner's word, so this step runs on linked pages. The owner starts a practice draft with the real host key and runs a night alone with the practice tools, then with real phones. This is the M1 acceptance gate (section 13.2). Practice drafts are never counted and are deleted after they freeze.
 
 Gates before the first real night: the privacy line is live; the Web Analytics rule is in place; `curl -sI` on production shows one policy per page; the device list passes; one rehearsal night has run on a practice draft.
 
@@ -1486,6 +1487,8 @@ M3 kept the rule again: new files with one owner each, shared names in a step 0,
 | Join | `render-print.ts` | edit | captions on six printed tables, found by the checker |
 | Review | `src/lib/drafts/pod-read.ts` | new | `MAX_ROUNDS`, `MAX_POD_PLAYERS`, `POD_MESSAGES` and `readResult`, moved out of `pod.ts` (which exports them again) so the player, screen and create pages carry no pod engine |
 | Review | `src/lib/drafts/client/render-bits.ts` | new | `ownerLine` and `qrCard`, moved out of `render-pod.ts` (which exports them again) so the create page carries no shared views |
+| Listed | `app.ts`, `src/layouts/DraftsLayout.astro`, `src/pages/cube-commonwealth/lineup/index.astro`, `astro.config.mjs`, `scripts/drafts-pages-check.mjs` | edit | `listed` on (2026-12-22); the search mark on the main area and the hub link in the foot; the home description; the home view out of `NOT_IN_SITEMAP`; `OWNER_PAGE`, `scanSitemapHome` and the search-mark faults |
+| Listed | `src/pages/cube-commonwealth/index.astro`, `src/pages/cube-commonwealth/events/index.astro`, `src/styles/calendar.css`, `src/pages/play/index.astro` | edit | the hub card, the line under "How it works", the Play card |
 | Review | `screen-model.ts`, `render-screen.ts`, `screen.ts`, `screen.css`, `render-record.ts`, `sync.ts`, `app.ts`, `acts.ts`, `model.ts`, `render-host.ts`, `host.ts`, `gallery.ts` | edit | the review fixes listed in section 10.1 and below |
 
 New nested parts: `screen.door`, `screen.code` and `screen.fresh` on the big screen; `home.install` on the player page. A new shell id must be added to `SHELL_IDS` in `tests/drafts/client/a11y.ts`.
@@ -1506,7 +1509,7 @@ export const DRAFTS_APP = {
   id: '/cube-commonwealth/lineup/',
   startUrl: '/cube-commonwealth/lineup/',
   installable: true,                   // the manifest link and the install hint; on since 2026-12-21
-  listed: false,                       // indexing of the home view, the sitemap and the hub card
+  listed: true,                        // indexing of the home view, the sitemap, site search and the cards that link here; on since 2026-12-22
 } as const;
 export const PAGES = { home: '/cube-commonwealth/lineup/', host: '/cube-commonwealth/lineup/host/', create: '/cube-commonwealth/lineup/new/', screen: '/cube-commonwealth/lineup/screen/', gallery: '/cube-commonwealth/lineup/gallery/' } as const;
 export const API = { drafts: '/api/drafts', cubes: '/api/cubes' } as const;
@@ -2106,16 +2109,16 @@ Each has a default the build uses until the owner says otherwise.
 | 2 | The icon (`DRAFTS_APP.icon`) | **Answered 2026-12-21 (Levi): `felt-seat`, "On the felt".** The Ludarium mark in Parchment on a Felt Green ground, with one of its six chairs lit in Lamplight ("your seat"). The earlier choices stay drawn. First default was `cube-tile`: the hex tile seen as a Cube, three faces in Parchment, Stone and Felt Green on a Walnut ground. It is the Ludarium tile and a Cube at once, and it does not look like the Game Night Madness icon. Second choice, `lit-chair`: the hex tile with one of its six chairs lit in Lamplight ("your seat"). Fallback, `mark`: the Ludarium mark in Parchment on Walnut. |
 | 3 | App scope (`DRAFTS_APP.scope`) | Drafts only. One Cube Commonwealth app would pull in the calendar and Library pages, which carry GA4, the consent banner and sign-up forms and would first need the slim layout and the strict policy. |
 | 4 | A short typed address, `theludarium.com/drafts` | Yes, in M3. One redirect line; printed under the code on the door sign. The QR keeps the full address. |
-| 5 | A preview database for review (`SETUP.md` step 12) | Yes, once. With it, the phone checks run on a preview before the merge. Without it, review before the merge is the gallery, the demo and local runs, and the phone checks run on a production practice draft after the merge, while the pages are unlinked. |
+| 5 | A preview database for review (`SETUP.md` step 12) | Yes, once. With it, the phone checks run on a preview before the merge. Without it, review before the merge is the gallery, the demo and local runs, and the phone checks run on a production practice draft after the merge (the home view is linked and listed since 2026-12-22). |
 | 6 | A Web Analytics rule that leaves out `/cube-commonwealth/lineup/*` | Yes. Otherwise each page load logs a blocked beacon and nothing else breaks. |
-| 7 | When the pages are linked from the site, given the pause on new pages until 2027-01-08 | Build and review now, unlinked and `noindex`. Link after M2 and one rehearsal night at the earliest, on the owner's word, and not before the pause ends. |
-| 8 | Is the home view indexed once linked? | Yes for the home view; never for host, new, screen or gallery. |
+| 7 | When the pages are linked from the site, given the pause on new pages until 2027-01-08 | **Answered 2026-12-22 (Levi):** "You can link and index everything for this project." Linked and listed that day; the pause no longer holds this project. The rehearsal night runs on the live site. The first default was: build and review unlinked and `noindex`, and link after M2 and one rehearsal night at the earliest, on the owner's word, and not before the pause ends. |
+| 8 | Is the home view indexed once linked? | Yes for the home view; never for host, new, screen or gallery. In place since 2026-12-22. |
 | 9 | Which way do seat numbers run at your tables? | The picture draws them clockwise and the page says nothing about passing. |
 | 10 | The privacy block and the Fan Content note as written in sections 10.4 and 10.5 | As written. |
 | 11 | Which results may players send? | Game scores, a draw, "We agreed to a draw" and concede. "Both lose" stays with hosts. |
 | 12 | Cube pictures on drafts pages (they load from Cube Cobra) | Yes, lazy, as the Library and the calendar already do. If no, `img-src` drops that host. |
 | 13 | A chime at time on the big screen | On, after the Start tap. |
-| 14 | Keep the gallery page on production | Yes, unlinked and `noindex`. It is the review and device-check tool. |
+| 14 | Keep the gallery page on production | Yes, unlinked and `noindex`, also now that the home view is listed. It is the review and device-check tool. |
 | 15 | The calendar link (an event that points at its draft). It needs a migration, a create field and a lookup route. | Not in Stage 2. Add it after launch. |
 | 16 | A "Your seat" card inside the host console, so a host who plays never switches pages. It would post to the player route from the console and hold host controls until a second fetch lands. | Not in M1. The console links to the player page. Revisit after the first real nights. |
 | 17 | A lost main host link after a draft is closed cannot be replaced, since rescue needs a live door. The owner's new-host-link route is outside Stage 2. | Keep it out. The save step, "Show my host link" and, from M2, a spare co-host link cover it. Revisit if it ever bites. |

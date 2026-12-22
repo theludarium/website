@@ -13,6 +13,7 @@ import {
   BUDGETS,
   checkDist,
   dynamicImports,
+  OWNER_PAGE,
   gzipBytes,
   pngSize,
   scanInstall,
@@ -21,6 +22,7 @@ import {
   scanPage,
   scanScripts,
   scanSitemap,
+  scanSitemapHome,
   scanStyle,
   scriptGraph,
   staticImports,
@@ -144,26 +146,60 @@ test('a link to a drafts path that was never built is a fault', () => {
   assert.deepEqual(faults(page('<a href="https://example.com/cube-commonwealth/lineup/nope/">Elsewhere</a>')), [], 'another origin is not ours to check');
 });
 
-test('a drafts page stays out of search until the owner lists it, and then only the home view is indexed', () => {
+test('the pages are listed since 2026-12-22, so the build check holds the home view open and the rest shut', () => {
+  assert.equal(DRAFTS_APP.listed, true);
+});
+
+test('only the home view is ever indexed: host, new, screen, gallery and the owner page always say noindex', () => {
   const plain = page();
   const hidden = page('', '<meta name="robots" content="noindex">');
+  const searched = page('<main data-pagefind-body data-pagefind-filter="section:Play"></main>');
+  const both = page('<main data-pagefind-body></main>', '<meta name="robots" content="noindex">');
+  const others = [PAGES.host, PAGES.create, PAGES.gallery, PAGES.screen, OWNER_PAGE];
+  // Unlisted: every page is shut, the home view too.
   assert.equal(scanIndexing(plain, PAGES.home, false).length, 1);
   assert.match(scanIndexing(plain, PAGES.host, false)[0], /noindex/);
-  for (const where of [PAGES.home, PAGES.host, PAGES.create, PAGES.gallery]) assert.deepEqual(scanIndexing(hidden, where, false), [], where);
+  for (const where of [PAGES.home, ...others]) assert.deepEqual(scanIndexing(hidden, where, false), [], where);
   assert.deepEqual(scanIndexing(page('', '<meta content="NOINDEX, nofollow" name="ROBOTS">'), PAGES.host, false), []);
-  assert.deepEqual(scanIndexing(plain, PAGES.home, true), [], 'the home view may be indexed once listed');
-  for (const where of [PAGES.host, PAGES.create, PAGES.gallery]) assert.equal(scanIndexing(plain, where, true).length, 1, where);
+  // Listed: the home view must be open to search engines and to the site search.
+  assert.deepEqual(scanIndexing(searched, PAGES.home, true), [], 'the home view is indexed once listed');
+  assert.deepEqual(scanIndexing(hidden, PAGES.home, true), [
+    'a robots noindex tag; the home view is listed and must be open to search',
+    'no data-pagefind-body mark; the home view is listed and the site search must read it',
+  ]);
+  assert.match(scanIndexing(plain, PAGES.home, true)[0], /data-pagefind-body/);
+  assert.match(scanIndexing(both, PAGES.home, true)[0], /noindex tag; the home view is listed/);
+  // Listed or not, every other page stays shut, and the site search never reads it.
+  for (const listed of [false, true]) {
+    for (const where of others) {
+      assert.deepEqual(scanIndexing(hidden, where, listed), [], where);
+      assert.match(scanIndexing(plain, where, listed)[0], /no robots noindex tag/, where);
+      assert.match(scanIndexing(searched, where, listed).join(' | '), /no robots noindex tag.*site search must not read this page/, where);
+      assert.deepEqual(scanIndexing(both, where, listed), ['a data-pagefind-body mark; the site search must not read this page'], where);
+    }
+  }
   assert.equal(scanIndexing(page('', '<meta name="robots" content="index">'), PAGES.host, false).length, 1);
   assert.equal(scanIndexing(page('<!-- <meta name="robots" content="noindex"> -->'), PAGES.host, false).length, 1, 'a comment is no tag');
   assert.equal(scanIndexing(page('', '<meta name="description" content="noindex">'), PAGES.host, false).length, 1);
 });
 
-test('the sitemap names no drafts page until the owner lists it, and then only the home view', () => {
+test('the sitemap names no drafts page until the owner lists it, and then the home view and only the home view', () => {
   const loc = (path: string): string => `<url><loc>https://theludarium.com${path}</loc></url>`;
   const xml = `<urlset>${loc('/')}${loc('/cube-commonwealth/')}${loc(PAGES.home)}${loc(PAGES.host)}${loc('/cube-commonwealth/lineup-night/')}</urlset>`;
-  assert.deepEqual(scanSitemap(`<urlset>${loc('/')}${loc('/cube-commonwealth/cubes/')}</urlset>`, false), []);
+  const clean = `<urlset>${loc('/')}${loc('/cube-commonwealth/cubes/')}</urlset>`;
+  assert.deepEqual(scanSitemap(clean, false), []);
   assert.deepEqual(scanSitemap(xml, false), [`the sitemap names ${PAGES.home}`, `the sitemap names ${PAGES.host}`]);
   assert.deepEqual(scanSitemap(xml, true), [`the sitemap names ${PAGES.host}`]);
+  for (const where of [PAGES.host, PAGES.create, PAGES.gallery, PAGES.screen, OWNER_PAGE]) {
+    for (const listed of [false, true]) assert.deepEqual(scanSitemap(`<urlset>${loc(PAGES.home)}${loc(where)}</urlset>`, listed).at(-1), `the sitemap names ${where}`, where);
+  }
+  assert.deepEqual(scanSitemap(`<urlset>${loc(PAGES.home)}</urlset>`, true), []);
+  // Once listed, the home view must be in one of the sitemap files.
+  assert.deepEqual(scanSitemapHome([clean], false), []);
+  assert.deepEqual(scanSitemapHome([clean, xml], true), []);
+  assert.deepEqual(scanSitemapHome([clean], true), [`no sitemap names ${PAGES.home}; the home view is listed`]);
+  assert.deepEqual(scanSitemapHome([], true), [`no sitemap names ${PAGES.home}; the home view is listed`]);
+  assert.deepEqual(scanSitemapHome([`<urlset>${loc(PAGES.host)}</urlset>`], true).length, 1);
 });
 
 test('attributes are read in each form', () => {

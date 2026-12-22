@@ -253,7 +253,7 @@ test('every shell stands on the drafts layout, with one h1, a noscript line and 
     assert.match(text, /import DraftsLayout from '@\/layouts\/DraftsLayout\.astro';/, path);
     assert.match(markup, /<DraftsLayout\b/, path);
     assert.equal((markup.match(/<h1[\s>]/g) ?? []).length, 1, `${path} has one h1`);
-    assert.match(markup, /<noscript>/, path);
+    assert.match(markup, /<noscript[\s>]/, path);
     assert.equal(partsIn(path).filter((name) => name === 'main').length, 1, `${path} has one main part`);
     assert.equal(new Set(partsIn(path)).size, partsIn(path).length, `${path} names each part once`);
   }
@@ -324,6 +324,13 @@ test('the layout carries no site chrome, and the head tags the build needs', () 
   assert.match(layout, /<link rel="canonical" href=\{canonical\} \/>/);
   assert.match(layout, /\{noindex && <meta name="robots" content="noindex" \/>\}/);
   assert.match(read(LAYOUT), /const noindex = !\(listed && page === 'player'\);/, 'only the home view is ever indexed');
+  // The site search reads a page only when it is indexed, under the section its path gives, as on the site layout.
+  assert.match(read(LAYOUT), /const section = noindex \? undefined : `section:\$\{searchSection\(Astro\.url\.pathname\)\}`;/);
+  assert.match(layout, /<main id="dr-main"[^>]* data-pagefind-body=\{section \? true : undefined\} data-pagefind-filter=\{section\} data-pagefind-meta=\{section\}>/);
+  assert.equal((layout.match(/data-pagefind-body/g) ?? []).length, 1, 'one search body, on the main area');
+  // The way back to the community hub shows once the pages are listed.
+  assert.match(layout, /\{listed && <a href=\{HUB\}>Cube Commonwealth<\/a>\}/);
+  assert.match(read(LAYOUT), /const HUB = '\/cube-commonwealth\/';/);
   assert.match(layout, /<meta property="og:image" content=\{image\} \/>/);
   assert.match(layout, /viewport-fit=cover/);
   assert.ok(!/user-scalable|maximum-scale/.test(layout), 'people may zoom');
@@ -351,4 +358,46 @@ test('page links in the shells are plain paths with no query string', () => {
       assert.ok(/^(\/[a-z0-9/-]*\/|#[a-z-]+|https:\/\/[^?"]+|\/favicon\.svg)$/.test(href), `${path}: ${href}`);
     }
   }
+});
+
+// ---------- linked and listed (2026-12-22) ----------
+
+test('only the home view left the list of pages kept out of the sitemap', () => {
+  const config = read('astro.config.mjs');
+  const list = config.slice(config.indexOf('const NOT_IN_SITEMAP = ['), config.indexOf('];', config.indexOf('const NOT_IN_SITEMAP = [')));
+  const kept = new Set([...list.matchAll(/'(\/[^']*)'/g)].map((match) => match[1]));
+  assert.ok(kept.size > 20, 'the list was read');
+  assert.ok(!kept.has('/cube-commonwealth/lineup/'), 'the home view is in the sitemap');
+  for (const path of ['host/', 'new/', 'gallery/', 'screen/']) assert.ok(kept.has(`/cube-commonwealth/lineup/${path}`), `${path} stays out of the sitemap`);
+  assert.ok(kept.has('/cube-commonwealth/where-we-play/admin/drafts/'), 'the owner page stays out of the sitemap');
+  assert.match(read('src/pages/cube-commonwealth/where-we-play/admin/drafts.astro'), /<BaseLayout title="Drafts" description="[^"]+" noindex>/);
+});
+
+test('the home shell has a search description of 150 to 160 characters and keeps the demo picture out of the site search', () => {
+  const home = markupOf(SHELLS[0]);
+  const description = home.match(/<DraftsLayout\s+title=\{DRAFTS_APP\.name\}\s+description="([^"]+)"\s+page="player"/)?.[1] ?? '';
+  assert.ok(description.length >= 150 && description.length <= 160, `${description.length} characters`);
+  assert.ok(/Cube/.test(description) && !/\bcubes?\b/.test(description));
+  assert.match(home, /<div class="dr-hero__art" aria-hidden="true" data-pagefind-ignore>/);
+  assert.match(home, /<noscript data-pagefind-ignore>/);
+  // Nothing of a real draft is in the static page: no slug, no fragment, no fetch at build.
+  assert.ok(!/#d=|fetch\(|API\.drafts/.test(read(SHELLS[0])));
+  // No other shell asks for the site search or lifts its own noindex.
+  for (const path of [...SHELLS, LAYOUT, BAR, NOTICE]) assert.ok(!/content="index|data-pagefind-body="?true/.test(markupOf(path)), path);
+});
+
+test('the site links the Lineup from the hub, the events calendar and the Play page, each behind the listed switch', () => {
+  const hub = read('src/pages/cube-commonwealth/index.astro');
+  assert.match(hub, /lineupListed && \(\s*<article class="card cc-lineup" aria-labelledby="cc-lineup-title">/);
+  assert.match(hub, /<a class="button button--ghost" href=\{PAGES\.home\}>Open the Lineup<\/a>/);
+  const card = hub.slice(hub.indexOf('<article class="card cc-lineup"'), hub.indexOf('</article>', hub.indexOf('<article class="card cc-lineup"')));
+  assert.ok(!/<form\b|Newsletter|sponsored|\$\d|lounge/i.test(card), 'no form, price, paid link or lounge on the card');
+  const events = read('src/pages/cube-commonwealth/events/index.astro');
+  assert.match(events, /DRAFTS_APP\.listed && \(\s*<p class="cal-how__next">\s*On draft night, <a href=\{PAGES\.home\}>\{DRAFTS_APP\.name\}<\/a>/);
+  const play = read('src/pages/play/index.astro');
+  assert.match(play, /const EXTRA = listed \? \[\{ group: 'Play in person', href: PAGES\.home, label: DRAFTS_APP\.name, description: DRAFTS_APP\.description \}\] : \[\];/);
+  assert.match(play, /\[PAGES\.home\]: \{\s*blurb: '[^']+',\s*cta: 'Open the Lineup',/);
+  // The menu holds no Cube Commonwealth tool, so it does not hold this one. No short address exists yet.
+  assert.ok(!read('src/lib/site.ts').includes('/cube-commonwealth/lineup/'));
+  assert.ok(!/^\/(lineup|drafts)\/?\s/m.test(read('public/_redirects')), 'no short redirect until the owner answers question 4');
 });

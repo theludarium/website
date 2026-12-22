@@ -32,8 +32,8 @@ test('every page sits inside the app scope and keeps its trailing slash', () => 
   assert.equal(new Set(Object.values(PAGES)).size, Object.keys(PAGES).length);
 });
 
-test('the pages stay unlinked until the owner says so; install is on since the owner chose the name and icon', () => {
-  assert.equal(DRAFTS_APP.listed, false);
+test('the pages are linked and listed since the owner said so on 2026-12-22; install is on since the owner chose the name and icon', () => {
+  assert.equal(DRAFTS_APP.listed, true);
   assert.equal(DRAFTS_APP.installable, true);
 });
 

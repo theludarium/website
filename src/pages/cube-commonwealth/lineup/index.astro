@@ -1,6 +1,9 @@
 ---
 // The player page shell (lane C): home, join and play, at the shortest address. One file serves every draft,
 // because the draft is named in the fragment.
+// Listed since 2026-12-22: this is the one Lineup page search engines and the site search read. Its static HTML
+// holds no draft data: the hero words, a picture of the invented demo table (kept out of the site search), and
+// the noscript line. A draft's title and names are only ever drawn by script, from a slug in the fragment.
 // Static here: the one h1, the home hero with its picture, and the noscript line. Everything else is drawn by the
 // entry into the `main` part and the frame's parts in DraftsLayout. `boot.js` hides the hero when the address names
 // a draft, so a scanned link never shows the home view first.
@@ -40,7 +43,7 @@ const chairs = Array.from({ length: CHAIRS }, (_, seat) => {
 ---
 <DraftsLayout
   title={DRAFTS_APP.name}
-  description="Join a Cube Commonwealth draft night with the door code, rank the Cubes, find your seat and send your match results."
+  description="The Ludarium Lineup is the free draft night app of the Cube Commonwealth. Type the door code, rank the Cubes, find your seat, and send your match results."
   page="player"
 >
   <div class="dr-home">
@@ -50,7 +53,7 @@ const chairs = Array.from({ length: CHAIRS }, (_, seat) => {
         <h1 class="dr-h1">{DRAFTS_APP.name}</h1>
         <p class="dr-hero__line">For Cube Commonwealth draft nights. Type the door code, rank the Cubes and find your seat at the table.</p>
       </div>
-      <div class="dr-hero__art" aria-hidden="true">
+      <div class="dr-hero__art" aria-hidden="true" data-pagefind-ignore>
         {
           picture ? (
             <Fragment set:html={picture} />
@@ -72,7 +75,7 @@ const chairs = Array.from({ length: CHAIRS }, (_, seat) => {
       </div>
     </section>
     <div class="dr-view" data-part="main"></div>
-    <noscript><p class="dr-noscript">This tool needs JavaScript. A host can add you by name.</p></noscript>
+    <noscript data-pagefind-ignore><p class="dr-noscript">This tool needs JavaScript. A host can add you by name.</p></noscript>
   </div>
 </DraftsLayout>
 

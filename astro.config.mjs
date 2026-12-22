@@ -25,8 +25,8 @@ const NOT_IN_SITEMAP = ['/search/', '/cube-design-studio/welcome/', '/cube-desig
   // Cube as a Service: the booking thanks page, the printable calculator sheet, and the two signups' thanks and confirmed pages.
   '/cube-as-a-service/thanks/', '/cube-as-a-service/calculator/sheet/', '/cube-as-a-service/calculator/thanks/', '/cube-as-a-service/calculator/confirmed/',
   '/cube-as-a-service/kit-waitlist/thanks/', '/cube-as-a-service/kit-waitlist/confirmed/',
-  // Cube Commonwealth drafts: unlinked until the owner says so (docs/drafts/PAGES.md section 2.1). The home view comes off this list when DRAFTS_APP.listed turns on.
-  '/cube-commonwealth/lineup/', '/cube-commonwealth/lineup/host/', '/cube-commonwealth/lineup/new/', '/cube-commonwealth/lineup/gallery/', '/cube-commonwealth/lineup/screen/'];
+  // The Ludarium Lineup: the home view (/cube-commonwealth/lineup/) is in the sitemap since DRAFTS_APP.listed turned on, 2026-12-22. The host console, the start page, the review gallery and the big screen never are (docs/drafts/PAGES.md section 2.1).
+  '/cube-commonwealth/lineup/host/', '/cube-commonwealth/lineup/new/', '/cube-commonwealth/lineup/gallery/', '/cube-commonwealth/lineup/screen/'];
 
 // The Guild register stays out of search until it lists someone (see src/pages/academy/guild/register.astro).
 if (JSON.parse(fs.readFileSync('src/data/guild-register.json', 'utf8')).length === 0) NOT_IN_SITEMAP.push('/academy/guild/register/');

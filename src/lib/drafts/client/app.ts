@@ -6,7 +6,7 @@
 /** The four icons drawn in icon.ts. `DRAFTS_APP.icon` picks one. */
 export type IconName = 'cube-tile' | 'lit-chair' | 'felt-seat' | 'mark';
 
-/** What the installed app is called and where it lives. The two switches stay off until the owner says so. */
+/** What the installed app is called and where it lives. Both switches are on, each at the owner's word. */
 export const DRAFTS_APP = {
   /** The full name. The owner chose it on 2026-12-21. */
   name: 'The Ludarium Lineup',
@@ -30,8 +30,11 @@ export const DRAFTS_APP = {
   shortPath: null as string | null,
   /** The manifest link and the install hint. On since 2026-12-21, once the owner chose the name and icon. */
   installable: true,
-  /** Indexing of the home view, the sitemap and the hub card. */
-  listed: false,
+  /**
+   * Indexing of the home view, the sitemap, site search and the cards that link here. On since 2026-12-22, at the
+   * owner's word. Only the home view is ever listed: host, new, screen and gallery stay out of search.
+   */
+  listed: true,
 } as const;
 
 /** The install hint (section 8.3): how long "Not now" hides it, and how many drafts on a device before home shows it. */

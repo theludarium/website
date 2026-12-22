@@ -2,7 +2,8 @@
 // and dist/_headers, and fails the build on anything the strict Content Security Policy would block or that does
 // not belong on these pages: an inline script, an event attribute, an outside script, analytics or a form from the
 // site chrome, any form at all in the static HTML (the script draws the ones these pages have), a `data:` asset, a broken drafts link, a script over its budget, a stray dynamic import, a page
-// that does not end with exactly one policy, a page that search could index before the owner says so, or (M3) a
+// that does not end with exactly one policy, a page that search could index and must not (every one while the owner
+// has not listed them; the host console, the start page, the gallery, the big screen and the owner's page for good), a home view that is listed and still hidden from search or missing from the sitemap, or (M3) a
 // web app manifest or an app icon that is missing, the wrong size or not what DRAFTS_APP says. The dev server applies no policy, so this is where such a fault shows.
 // The functions are pure and tested in tests/drafts/client/pages-check.test.ts and headers.test.ts.
 // Run: node scripts/drafts-pages-check.mjs [dist]
@@ -27,6 +28,9 @@ export const CREATE_PAGE = `${DRAFTS_PATH}new/`;
 
 /** The player page, the only one that may hold a dynamic import (the home demo). */
 export const PLAYER_PAGE = DRAFTS_PATH;
+
+/** The owner's drafts page. It lives outside the drafts path and never reaches search or the sitemap. */
+export const OWNER_PAGE = '/cube-commonwealth/where-we-play/admin/drafts/';
 
 /** Script budgets in gzipped bytes, by page (section 11.2). A page with no row gets the smallest budget. */
 export const BUDGETS = {
@@ -164,27 +168,52 @@ export function scanPage(html, page, isBuilt) {
 
 /**
  * The search faults of one drafts page. Nothing is indexed until the owner turns `listed` on, and then only the
- * home view is (section 2.1). So every other page must carry a robots tag that says noindex.
+ * home view is (section 2.1). So every other page must carry a robots tag that says noindex, and the site search
+ * must not read it. Once listed, the home view must carry neither a noindex tag nor be hidden from the site search.
  */
 export function scanIndexing(html, page, listed) {
-  if (listed && page === PLAYER_PAGE) return [];
-  const robots = tagsOf(html).filter((tag) => /^<meta\b/i.test(tag) && (attr(tag, 'name') ?? '').toLowerCase() === 'robots');
-  return robots.some((tag) => /\bnoindex\b/i.test(attr(tag, 'content') ?? '')) ? [] : ['no robots noindex tag; this page must stay out of search'];
+  const tags = tagsOf(html);
+  const robots = tags.filter((tag) => /^<meta\b/i.test(tag) && (attr(tag, 'name') ?? '').toLowerCase() === 'robots');
+  const hidden = robots.some((tag) => /\bnoindex\b/i.test(attr(tag, 'content') ?? ''));
+  const searched = tags.some((tag) => attr(tag, 'data-pagefind-body') !== null);
+  if (listed && page === PLAYER_PAGE) {
+    const faults = [];
+    if (hidden) faults.push('a robots noindex tag; the home view is listed and must be open to search');
+    if (!searched) faults.push('no data-pagefind-body mark; the home view is listed and the site search must read it');
+    return faults;
+  }
+  const faults = [];
+  if (!hidden) faults.push('no robots noindex tag; this page must stay out of search');
+  if (searched) faults.push('a data-pagefind-body mark; the site search must not read this page');
+  return faults;
 }
 
-/** The drafts paths a sitemap file names that it must not: every one while unlisted, every one but home after. */
-export function scanSitemap(xml, listed) {
-  const found = new Set();
+/** The pathnames a sitemap file names. */
+function sitemapPaths(xml) {
+  const paths = new Set();
   for (const match of xml.matchAll(/<loc>\s*([^<\s]+)\s*<\/loc>/gi)) {
-    let path;
     try {
-      path = new URL(match[1]).pathname;
+      paths.add(new URL(match[1]).pathname);
     } catch {
       continue;
     }
-    if (path.startsWith(DRAFTS_PATH) && !(listed && path === PLAYER_PAGE)) found.add(path);
   }
-  return [...found].map((path) => `the sitemap names ${path}`);
+  return paths;
+}
+
+/**
+ * The paths a sitemap file names that it must not: every drafts page while unlisted, every one but home after, and
+ * the owner's page always.
+ */
+export function scanSitemap(xml, listed) {
+  const found = [...sitemapPaths(xml)].filter((path) => path === OWNER_PAGE || (path.startsWith(DRAFTS_PATH) && !(listed && path === PLAYER_PAGE)));
+  return found.map((path) => `the sitemap names ${path}`);
+}
+
+/** Once listed, some sitemap file must name the home view. Takes the text of every sitemap file of the build. */
+export function scanSitemapHome(xmls, listed) {
+  if (!listed || xmls.some((xml) => sitemapPaths(xml).has(PLAYER_PAGE))) return [];
+  return [`no sitemap names ${PLAYER_PAGE}; the home view is listed`];
 }
 
 /** Faults in one style sheet. The policy allows no `data:` picture or font. */
@@ -472,9 +501,18 @@ export function checkDist(dist) {
     const cache = headersFor(rules, `https://theludarium.com${DRAFTS_PATH}boot.js`).get('cache-control') ?? [];
     if (cache.length !== 1 || !/must-revalidate/.test(cache[0])) problems.push(`${DRAFTS_PATH}boot.js: the must-revalidate cache rule is missing from _headers`);
   }
+  const sitemaps = [];
   for (const name of existsSync(dist) ? readdirSync(dist) : []) {
-    if (/^sitemap.*\.xml$/.test(name)) for (const fault of scanSitemap(readFileSync(join(dist, name), 'utf8'), DRAFTS_APP.listed)) problems.push(`${name}: ${fault}`);
+    if (!/^sitemap.*\.xml$/.test(name)) continue;
+    const xml = readFileSync(join(dist, name), 'utf8');
+    sitemaps.push(xml);
+    for (const fault of scanSitemap(xml, DRAFTS_APP.listed)) problems.push(`${name}: ${fault}`);
   }
+  if (files.length > 0) for (const fault of scanSitemapHome(sitemaps, DRAFTS_APP.listed)) problems.push(fault);
+  // The owner's page is on the site layout, outside the drafts path. It stays out of search whatever `listed` says.
+  const owner = read(join(OWNER_PAGE, 'index.html'));
+  if (owner !== null) for (const fault of scanIndexing(owner, OWNER_PAGE, DRAFTS_APP.listed)) problems.push(`${OWNER_PAGE}: ${fault}`);
+  else if (files.length > 0) problems.push(`${OWNER_PAGE}: the page is missing from the build`);
   // An address under the drafts path that is no page gets the site's 404 page, so that page must exist.
   if (files.length > 0 && !isFile(join(dist, '404.html'))) problems.push('404.html is missing from the build');
   return { problems, sizes };
