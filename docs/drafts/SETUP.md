@@ -1,8 +1,10 @@
-# Cube Commonwealth drafts: setup
+# The Ludarium Lineup: setup
 
-Pieces outside the code. Each step says who does it.
+Setup for The Ludarium Lineup, the Cube Commonwealth drafts app. Pieces outside the code. Each step says who does it.
 
-Steps that touch Cloudflare are the owner's, and so is every command marked remote: it reads or changes the live account. Claude runs one only where its step says so, and only after the owner says yes. Secrets and settings are set in the Cloudflare dashboard or through wrangler, never in this repo; the repo keeps only database ids (steps 1 and 12), which are not secrets. Until steps 1 to 6 are done, drafts answer `not-set-up` and change nothing, which is safe while no page uses them.
+Since 2026-12-22 the pages live at `/cube-commonwealth/lineup/`, at the owner's word. Server routes (`/api/drafts`), the owner page (`/cube-commonwealth/where-we-play/admin/drafts/`), the database and every code name keep "drafts".
+
+Steps that touch Cloudflare are the owner's, and so is every command marked remote: it reads or changes the live account. Claude runs one only where its step says so, and only after the owner says yes. Secrets and settings are set in the Cloudflare dashboard or through wrangler, never in this repo; the repo keeps only database ids (steps 1 and 12), which are not secrets. Until steps 1 to 6 are done, drafts answer `not-set-up` and change nothing, which is safe while no page uses them. Steps 1 to 7 were done on 2026-12-11; each says so below. Steps 8 to 11 stay with the owner, and step 12 is optional.
 
 Run commands from the repo root, with wrangler signed in to the production account (`npx wrangler whoami` says which; it reads the live account, so it is remote too: the owner runs it, or Claude as part of a step the owner said yes to). Dashboard paths list the menus in order; if a label has moved, search the dashboard for the last one. Spec: `docs/drafts/DATA-AND-API.md` section 13 (these steps) and section 9 (what each missing piece does).
 
@@ -36,7 +38,7 @@ Run commands from the repo root, with wrangler signed in to the production accou
 
    Without it every drafts route but the version poll answers `not-set-up`. Done 2026-12-11: the one row reads `environment = production`.
 
-4. **Bind it for Production only** (owner, dashboard). Workers & Pages > theludarium > Settings > Bindings, with Production chosen: Add > D1 database. Variable name `DRAFTS_DB`, database `ludarium-drafts`, then Save. Never under Preview: previews get their own database (step 12) or none. Without the binding every drafts route answers `not-set-up`.
+4. **Bind it for Production only** (owner, dashboard). Workers & Pages > theludarium > Settings > Bindings, with Production chosen: Add > D1 database. Variable name `DRAFTS_DB`, database `ludarium-drafts`, then Save. Never under Preview: previews get their own database (step 12) or none. Without the binding every drafts route answers `not-set-up`. Done 2026-12-11: `DRAFTS_DB` is bound to `ludarium-drafts` for Production only, and Preview has no drafts binding.
 
 5. **Variables and secrets** (owner, dashboard, Production). Workers & Pages > theludarium > Settings > Variables and Secrets, with Production chosen:
 
@@ -48,9 +50,11 @@ Run commands from the repo root, with wrangler signed in to the production accou
 
    **Existing settings reused:** `DB` (Cube Library reads), `TURNSTILE_SECRET_KEY` (every new draft on theludarium.com needs it), `ACCESS_TEAM_DOMAIN` and `ACCESS_AUD` (the owner routes). Check that `WWP_HASH_SALT` is set: open mode needs it, and every mode is better with it.
 
-6. **Redeploy** (owner). Push to `main`, or Retry deployment, so the binding and variables take effect.
+   Done 2026-12-11: `DRAFTS_HOST_KEY` and `WWP_HASH_SALT` are set as secrets for Production. Their values live only in the dashboard.
 
-7. **Check** (owner). Open `https://theludarium.com/api/where-we-play/admin/drafts` and sign in through Access; the Where We Play policy already covers that path. Every entry under `checks` should have `"ok": true`, and one that does not names the missing piece in `says`. Before the first real draft, also run the manual checks at the end of section 12 of `docs/drafts/DATA-AND-API.md`, locally and then on Cloudflare (owner, or Claude with the owner's yes).
+6. **Redeploy** (owner). Push to `main`, or Retry deployment, so the binding and variables take effect. Done 2026-12-11.
+
+7. **Check** (owner). Open `https://theludarium.com/api/where-we-play/admin/drafts` and sign in through Access; the Where We Play policy already covers that path. Every entry under `checks` should have `"ok": true`, and one that does not names the missing piece in `says`. Done 2026-12-11: all 8 checks passed. Still to do: before the first real draft, also run the manual checks at the end of section 12 of `docs/drafts/DATA-AND-API.md`, locally and then on Cloudflare (owner, or Claude with the owner's yes).
 
 8. **Hand out the host key** (owner). Privately, for example in a Discord DM, and only to trusted hosts; never in a channel or in this repo. To rotate it, change the secret and redeploy.
 
@@ -100,6 +104,28 @@ Run commands from the repo root, with wrangler signed in to the production accou
     ```
 
     Then copy `.dev.vars.example` to `.dev.vars` (it holds a local host key) and run `npm run build && npm run dev:functions`: drafts answer at `http://localhost:8788`, which counts as a preview. The owner list of step 7 answers there too, without Access, when the request carries the header `X-Admin-Token` with the `WWP_ADMIN_PREVIEW_TOKEN` value from `.dev.vars`. When the id in `wrangler.toml` changes (step 1), wrangler starts a new, empty local database, so run both commands again.
+
+    Local requests all count as one address, and key mode allows 10 new drafts an hour per address, so a busy hour of local work ends in 429 `slow`. To clear the local limits (local database only; never add `--remote`):
+
+    ```bash
+    npx wrangler d1 execute ludarium-drafts --local --command "DELETE FROM draft_limits"
+    ```
+
+    `scripts/drafts-local-night.mjs` prints the same command when a local limit stops it, and its `--reuse <host link>` carries on with a draft that already exists (`docs/drafts/PAGES.md` section 12.3).
+
+14. **Try one Cube swap on a practice draft** (owner, production, once, before the first real night). Start a practice draft with two Cubes and enough practice players for two pods, seat everyone, then on a pod choose the button that changes its Cube, and swap Cubes with the other pod. The two pods should show each other's Cube at once. The swap is one write that leans on SQLite's deferred foreign key check (`PRAGMA defer_foreign_keys`), which the tests prove on a stand-in and on the local database only. If the swap is refused or shows an error, tell Claude before a real night; until it is fixed, a host can swap through a third Cube that is at no pod.
+
+15. **Milestone 3 checks on real devices** (owner, once, before the pages are linked from anywhere). Milestone 3 needs no new binding, secret, table or dashboard setting: the big screen, the printed sheets and the owner page use the routes that are already live, and the manifest and icons are plain files. Use a practice draft.
+    1. **Owner page.** Open `https://theludarium.com/cube-commonwealth/where-we-play/admin/drafts/` and sign in through Access. It shows the same checks as step 7, the clean-up line, the newest drafts and the newest errors. Delete the practice draft from it at the end and see it leave the list. On a preview or locally the page asks for the preview token (`WWP_ADMIN_PREVIEW_TOKEN`) instead.
+    2. **Big screen.** From the host page's Door tab, copy the big screen link and open it on the venue's TV or projector. Choose Start. Scan the QR code with a phone from 2 m and from 4 m. Leave the screen on for 10 minutes: the "Updated" corner keeps counting and the screen does not sleep.
+    3. **A new code.** On the host page, make a new door code. Within about a minute the screen says the host has a new code. Open the new screen link and see the new code on it. Shut the door and see the screen say so.
+    4. **Same laptop.** On the laptop that holds the host link, open the Door tab, choose "Big screen link", then "Open the big screen in a new window", and drag that window to the projector. Make a new code again: this screen follows it by itself.
+    5. **Time.** Start a round with a 1 minute timer. The screen chimes once at time, and not again on a reload.
+    6. **Print.** From the host page, print the door sign, the seats and one round's pairings on the venue's printer. Each pod starts a new page, and no menu or button is on the paper.
+    7. **Install** (`DRAFTS_APP.installable` is on since 2026-12-21). On an iPhone in Safari: Share, Add to Home Screen, open it from the icon, and the draft is still there. On an iPhone in Chrome: the help says to open the page in Safari. On an Android phone in Chrome: the Install button opens Chrome's own prompt. Then turn the phone to airplane mode and open the installed app, and write down what it shows: that answer decides whether drafts ever need a service worker (`docs/drafts/PAGES.md` section 8.2).
+    8. **Screen readers.** With VoiceOver on the iPhone and TalkBack on the Android phone: join, rank the Cubes, find the seat, send a result. Every button says what it does and the clock is not read out each second.
+
+    If any step fails, tell Claude which one and what the device showed.
 
 ## Later migrations
 

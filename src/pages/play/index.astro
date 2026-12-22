@@ -3,10 +3,13 @@
 // item in the Play menu, in the menu's own groups (Play online, Play in person),
 // read straight from MAIN_NAV in src/lib/site.ts, so a new menu item appears
 // here too. DETAILS adds the longer blurb and buttons; an item without an
-// entry falls back to its menu description.
+// entry falls back to its menu description. EXTRA holds cards that are on this
+// page and not in the menu: The Ludarium Lineup, which the menu leaves to the
+// Cube Commonwealth page as it does the Cube Library and the events calendar.
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import { MARK_PATH, MARK_VIEWBOX } from '@/lib/brand';
 import { MAIN_NAV } from '@/lib/site';
+import { DRAFTS_APP, PAGES } from '@/lib/drafts/client/app';
 
 interface Detail {
   blurb: string;
@@ -43,11 +46,20 @@ const DETAILS: Record<string, Detail> = {
     blurb: 'Our community for Magic: The Gathering Cube players: weekly drafts in Indianapolis, the Cube Quarterly Celebration, guides, and a Discord.',
     cta: 'Meet the Commonwealth',
   },
+  [PAGES.home]: {
+    blurb: 'The free app for Cube Commonwealth draft nights. Type the door code on your phone, rank the Cubes, and find your seat. Then follow your pairings and the standings all night.',
+    cta: 'Open the Lineup',
+    more: { href: '/cube-commonwealth/', label: 'Cube Commonwealth' },
+  },
 };
+
+// Cards on this page that the menu does not hold. The Lineup shows once the owner lists it (on since 2026-12-22).
+const listed: boolean = DRAFTS_APP.listed;
+const EXTRA = listed ? [{ group: 'Play in person', href: PAGES.home, label: DRAFTS_APP.name, description: DRAFTS_APP.description }] : [];
 
 const play = MAIN_NAV.find((item) => item.href === '/play/');
 // Every Play menu item except the link back to this page.
-const items = (play?.children ?? []).filter((c) => c.href !== '/play/');
+const items = [...(play?.children ?? []).filter((c) => c.href !== '/play/'), ...EXTRA];
 const groups = [...new Set(items.map((i) => i.group ?? 'More'))].map((name) => ({
   name,
   id: name.toLowerCase().replace(/[^a-z0-9]+/g, '-'),

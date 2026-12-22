@@ -7,7 +7,7 @@ import type { CubeId, Lock, StageInput } from '../../lib/drafts/types.ts';
 import { actionDetail } from '../../lib/drafts/validate.ts';
 import type { D1Statement } from '../where-we-play/env.ts';
 import { DRAFT_BY_SLUG, check, lines } from './db.ts';
-import { editProposal, fire, overridesRefusal, podStatus, stagedProposal, stageInput, stageProposal, withOverrides, type OverrideChange } from './engine-io.ts';
+import { editProposal, fire, locksOf, overridesRefusal, podStatus, stagedProposal, stageInput, stageProposal, withOverrides, type OverrideChange } from './engine-io.ts';
 import type { DraftsD1 } from './env.ts';
 import type { Decide, Decision, Loaded, WriteAction, WriteContext, WriteRefusal } from './write.ts';
 
@@ -179,7 +179,9 @@ function cubesHeld(input: StageInput): CubeId[] {
 /**
  * set-flight (section 7; section 6, Calls): open or staged, else `fired`. A lock or the featured seat the body sends
  * must name a player entered in this flight, and every Cube the overrides hold after the write must be this draft's
- * (404 `gone`; locks of players who left are not read, as stageInput leaves them out). Then readNight on the input with
+ * (404 `gone`; locks of players who left are not read, as stageInput leaves them out, and a sent lock that is stored
+ * as it is for a player who has since left is dropped, not refused, so a page that sends the list back whole still
+ * lands). Then readNight on the input with
  * the new overrides, refused only for the codes that depend on the overrides alone. Overrides that stay as they are
  * write nothing; otherwise the four columns, the overrides stamp, and the flight stamp, stale when staged, with the
  * Cubes exist line over every Cube the overrides hold after the write (no line when they hold none).
@@ -189,6 +191,11 @@ function decideSetFlight(db: DraftsD1, body: HostBody<'set-flight'>, loaded: Loa
   if (!flight) return { error: 'gone' };
   if (!openOrStaged(flight.status)) return { error: 'fired' };
   const entered = new Set(entries.map((row) => String(row.player_id)));
+  if (body.locks !== undefined) {
+    const stored = new Set(locksOf(flight.locks).map(lockText));
+    const locks = body.locks.filter((lock) => entered.has(lock.playerId) || !stored.has(lockText(lock)));
+    if (locks.length !== body.locks.length) body = { ...body, locks };
+  }
   const sent = [...(body.locks ?? []), ...(body.featured ? [body.featured] : [])];
   if (!sent.every((lock) => entered.has(lock.playerId))) return { error: 'gone' };
   const change: OverrideChange = { podCount: body.podCount, lineup: body.lineup, locks: body.locks, featured: body.featured };

@@ -24,26 +24,26 @@ import type {
 /** What one flight may hold (ENGINE.md section 21). */
 export const STAGE_LIMITS = { minPlayers: 2, maxPlayers: 120, maxCubes: 12, priorityCap: 3 } as const;
 
-/** One plain sentence for each refusal, for the host. */
+/** One plain sentence for each refusal, for the host, in the pages' words: pod, placed, seat plan. Codes keep the engine's words. */
 export const STAGE_MESSAGES = {
-  'bad-seed': 'The flight seed must be a whole number from 0 to 4294967295.',
+  'bad-seed': 'The seed must be a whole number from 0 to 4294967295.',
   'no-cubes': 'Offer at least one Cube.',
   'too-many-cubes': 'Offer at most 12 Cubes.',
   'duplicate-cube': 'A Cube is listed twice.',
-  'too-few-players': 'A flight needs at least 2 players.',
-  'too-many-players': 'A flight holds at most 120 players.',
+  'too-few-players': 'A seat plan needs at least 2 players.',
+  'too-many-players': 'A seat plan holds at most 120 players.',
   'duplicate-player': 'A player is listed twice.',
-  'unknown-player': 'A lock or the featured seat names a player who is not in this flight.',
-  'unknown-cube': 'A lock, the featured seat, or the lineup names a Cube that is not on offer.',
-  'lock-conflict': 'A player is locked to two different Cubes.',
-  'empty-lineup': 'A lineup needs at least one Cube.',
-  'bad-pod-count': 'The number of tables must be a whole number of at least 1.',
-  'too-few-cubes': 'Each table needs its own Cube. Offer more Cubes or choose fewer tables.',
-  'pods-lineup-mismatch': 'The number of tables and the lineup do not match.',
-  'lock-outside-lineup': "A locked player's Cube is not in the lineup.",
-  'locks-need-pods': 'The locks name more Cubes than there are tables.',
-  'pods-too-small': 'Each table needs at least 2 players. Choose fewer tables.',
-  'locks-overfill': 'Too many players are locked to one Cube for these table sizes.',
+  'unknown-player': 'A placed or featured player is not in this draft.',
+  'unknown-cube': 'A placed player, the featured seat, or the Cube slate names a Cube that is not on offer.',
+  'lock-conflict': 'A player is placed at two different Cubes.',
+  'empty-lineup': 'A Cube slate needs at least one Cube.',
+  'bad-pod-count': 'The number of pods must be a whole number of at least 1.',
+  'too-few-cubes': 'Each pod needs its own Cube. Offer more Cubes or choose fewer pods.',
+  'pods-lineup-mismatch': 'The number of pods and the Cube slate do not match.',
+  'lock-outside-lineup': "A placed player's Cube is not in the Cube slate.",
+  'locks-need-pods': 'Placed players name more Cubes than there are pods.',
+  'pods-too-small': 'Each pod needs at least 2 players. Choose fewer pods.',
+  'locks-overfill': 'Too many players are placed at one Cube for these pod sizes.',
 } as const satisfies Record<StageErrorCode, string>;
 
 /** Seeds are unsigned 32-bit whole numbers. */

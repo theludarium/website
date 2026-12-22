@@ -23,11 +23,11 @@ import type {
 // ---------- small pieces ----------
 
 /** The claim of a forced-avoid seat, told the same way to the player and the host. */
-const NO_SEATING_DOES_BETTER = 'No seating of the Cubes that run could keep everyone off Cubes they marked';
+const NO_SEATING_DOES_BETTER = 'No seat plan for the Cubes that run could keep everyone off Cubes they marked';
 /** Why a seat at a marked Cube carries no claim: the input or a table's Cube changed after the staging. */
-const CHANGED = 'The seating was made before the latest changes.';
+const CHANGED = 'The seat plan was made before the latest changes.';
 /** How the lineup was chosen when no ballot ranked a Cube: a one-table seat and the no-ballots note. */
-const NOBODY_RANKED = 'Nobody ranked a Cube, so the lineup came from avoid marks and the draw.';
+const NOBODY_RANKED = 'Nobody ranked a Cube, so the Cubes that run came from avoid marks and the draw.';
 
 /** A Cube's name, or its id when the map has no name for it (an empty name counts as none). */
 const cubeName = (names: Names, id: CubeId): string => names.cubes.get(id) || id;
@@ -47,11 +47,17 @@ function list(items: readonly string[]): string {
 /** Sentences joined with one space, empty ones left out. */
 const sentences = (...parts: string[]): string => parts.filter((part) => part !== '').join(' ');
 
-/** "first", "second", "third", then "4th", "5th" and on. */
+/** "first", "second", "third", then "4th", "5th" and on: "21st", "22nd", "23rd", "111th". A place in line can reach 120. */
 export function ordinal(n: number): string {
   if (n === 1) return 'first';
   if (n === 2) return 'second';
   if (n === 3) return 'third';
+  const tens = Math.abs(n) % 100;
+  const ones = Math.abs(n) % 10;
+  if (tens >= 11 && tens <= 13) return `${n}th`;
+  if (ones === 1) return `${n}st`;
+  if (ones === 2) return `${n}nd`;
+  if (ones === 3) return `${n}rd`;
   return `${n}th`;
 }
 
@@ -68,9 +74,9 @@ function missText(miss: Miss, names: Names, forHost: boolean): string {
       if (miss.by === 'host') return `The host chose the Cubes, and ${cube} is not one of them.`;
       if (miss.by === 'draw' || miss.by === 'avoids') {
         // One player sentence for both ways a tie is settled; only the host reads which it was.
-        if (!forHost) return `${cube} tied for a table and lost the tiebreak.`;
-        if (miss.by === 'draw') return `${cube} tied for a table and lost the draw.`;
-        return `${cube} tied for a table and lost the tie on avoid marks.`;
+        if (!forHost) return `${cube} tied for a pod and lost the tiebreak.`;
+        if (miss.by === 'draw') return `${cube} tied for a pod and lost the draw.`;
+        return `${cube} tied for a pod and lost the tie on avoid marks.`;
       }
       return `${cube} did not get enough votes to run.`;
     case 'full': {
@@ -92,11 +98,11 @@ function missText(miss: Miss, names: Names, forHost: boolean): string {
 function onlyTableWhy(cube: string, lineupBy: LineupBy): string {
   switch (lineupBy) {
     case 'vote':
-      return `${cube} won the vote for the only table.`;
+      return `${cube} won the vote for the only pod.`;
     case 'tie':
-      return `${cube} tied for the only table and won the tiebreak.`;
+      return `${cube} tied for the only pod and won the tiebreak.`;
     case 'host':
-      return `The host chose ${cube} for the only table.`;
+      return `The host chose ${cube} for the only pod.`;
     case 'no-ballots':
       return NOBODY_RANKED;
   }
@@ -105,7 +111,8 @@ function onlyTableWhy(cube: string, lineupBy: LineupBy): string {
 
 /**
  * The sentences for one seat: the player's, in the second person, and the host's, in the third.
- * facts: the tables running, the players seated, and how the Cubes that run were chosen.
+ * facts: the tables running, the players seated, and how the Cubes that run were chosen. The sentences
+ * say pod, ranking and seat plan, the words the pages use; `facts.players` is no longer read.
  */
 export function reasonText(row: SeatRow, names: Names, facts: ReasonFacts): ReasonText {
   const cube = cubeName(names, row.cubeId);
@@ -117,13 +124,13 @@ export function reasonText(row: SeatRow, names: Names, facts: ReasonFacts): Reas
   switch (reason.code) {
     case 'featured':
       return {
-        player: `The host featured you at table 1 with ${cube}.`,
-        host: `${name} is featured at table 1 with ${cube}.`,
+        player: `The host featured you at pod 1 with ${cube}.`,
+        host: `${name} is featured at pod 1 with ${cube}.`,
       };
     case 'locked':
       return {
         player: `The host placed you at ${cube}.`,
-        host: `${name} is locked to ${cube}.`,
+        host: `${name} is placed at ${cube}.`,
       };
     case 'first-choice':
       return {
@@ -153,13 +160,15 @@ export function reasonText(row: SeatRow, names: Names, facts: ReasonFacts): Reas
       };
     case 'no-ballot':
       return {
-        player: `You sent no ballot, so you took an open seat at ${cube}.`,
-        host: `${name} sent no ballot and took an open seat at ${cube}.`,
+        player: `You sent no ranking, so you took an open seat at ${cube}.`,
+        host: `${name} sent no ranking and took an open seat at ${cube}.`,
       };
     case 'forced-avoid':
       return {
         player: `${markedYou} ${NO_SEATING_DOES_BETTER}, and other players were ahead of you in line.`,
-        host: `${markedHost} ${NO_SEATING_DOES_BETTER}; ${name} was ${reason.line} of ${facts.players} in line.`,
+        // The place in line alone, with no count beside it: a count goes out of date after a removal, a late seat
+        // or an edit, and then read "16 of 15". A reason with no place in line says nothing about the line.
+        host: reason.line === null ? `${markedHost} ${NO_SEATING_DOES_BETTER}.` : `${markedHost} ${NO_SEATING_DOES_BETTER}; ${name} was ${ordinal(reason.line)} in line.`,
       };
     case 'avoids-all-running': {
       if (facts.tables === 1) {
@@ -201,7 +210,7 @@ export function summaryText(totals: StagingTotals): string {
   if (nothing > 0) groups.push(`${nothing} ranked nothing`);
   if (totals.avoided <= 0) return `${list(groups)}.`;
   // fewestAvoided is the fewest for the Cubes at these tables, so this claims nothing about other lineups.
-  const fewest = totals.avoided === totals.fewestAvoided ? ', the fewest these tables allow' : '';
+  const fewest = totals.avoided === totals.fewestAvoided ? ', the fewest these pods allow' : '';
   return `${list(groups)}. ${totals.avoided} ${totals.avoided === 1 ? 'sits' : 'sit'} at a Cube they marked to avoid${fewest}.`;
 }
 
@@ -212,17 +221,17 @@ export function noteText(note: StageNote, names: Names): string {
   const one = note.players.length === 1;
   switch (note.code) {
     case 'small-pod':
-      return `Only ${note.counts[0]} players, so one small table.`;
+      return `Only ${note.counts[0]} players, so one small pod.`;
     case 'pod-large':
-      return `A table has ${note.counts[0]} players, more than the usual 10.`;
+      return `A pod has ${note.counts[0]} players, more than the usual 10.`;
     case 'too-few-cubes':
-      return `The room wants ${note.counts[0]} tables, but each table needs its own Cube, so the tables are larger.`;
+      return `The room wants ${note.counts[0]} pods, but each pod needs its own Cube, so the pods are larger.`;
     case 'count-edge': {
       // counts: tables now, with one player fewer, with one more. Each sentence only when that count differs.
       const [now, fewer, more] = note.counts;
       return sentences(
-        fewer === now ? '' : `One player fewer would make ${howMany(fewer, 'table', 'tables')}.`,
-        more === now ? '' : `One more player would make ${howMany(more, 'table', 'tables')}.`,
+        fewer === now ? '' : `One player fewer would make ${howMany(fewer, 'pod', 'pods')}.`,
+        more === now ? '' : `One more player would make ${howMany(more, 'pod', 'pods')}.`,
       );
     }
     case 'avoids-everything':
@@ -232,17 +241,17 @@ export function noteText(note: StageNote, names: Names): string {
     case 'no-ballots':
       return NOBODY_RANKED;
     case 'lineup-by-draw':
-      return `A draw settled a tie between ${cubes}. You can pick the lineup by hand.`;
+      return `A draw settled a tie between ${cubes}. You can pick the Cube slate by hand.`;
     case 'presets-took-lineup':
-      return `Featured and locked players fix the Cube at every table (${cubes}), so the vote did not pick any Cube.`;
+      return `Featured and placed players fix the Cube at every pod (${cubes}), so the vote did not pick any Cube.`;
     case 'sizes-moved-for-avoids':
-      return `Table sizes moved from the plan so fewer players sit at Cubes they avoid (${cubes}).`;
+      return `Pod sizes moved from the plan so fewer players sit at Cubes they avoid (${cubes}).`;
     case 'sizes-moved-for-locks':
-      return `Table sizes moved from the plan to fit locked players (${cubes}).`;
+      return `Pod sizes moved from the plan to fit placed players (${cubes}).`;
     case 'forced-avoid':
-      return `${players} ${one ? 'sits' : 'sit'} at a Cube they marked to avoid. No seating with these Cubes does better.`;
+      return `${players} ${one ? 'sits' : 'sit'} at a Cube they marked to avoid. No seat plan with these Cubes does better.`;
     case 'lock-on-avoided':
-      return `${players} ${one ? 'is' : 'are'} locked to a Cube they marked to avoid.`;
+      return `${players} ${one ? 'is' : 'are'} placed at a Cube they marked to avoid.`;
     case 'fewer-avoids-lineup': {
       // `cubes`: the Cubes it would add, then the ones it would drop. `counts`: how many it adds, avoided
       // seats now and with it, first choices now and with it.
@@ -251,7 +260,7 @@ export function noteText(note: StageNote, names: Names): string {
       return (
         `With ${list(named.slice(0, added))} in place of ${list(named.slice(added))}, ` +
         `${howMany(avoidedWith, 'player', 'players')} would sit at a Cube they marked to avoid (${avoidedNow} now) ` +
-        `and ${firstWith} would get their first choice (${firstNow} now). You can switch to that lineup.`
+        `and ${firstWith} would get their first choice (${firstNow} now). You can switch to that slate.`
       );
     }
   }

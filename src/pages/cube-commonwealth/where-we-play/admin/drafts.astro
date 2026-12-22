@@ -1,0 +1,90 @@
+---
+// The owner's Cube drafts page. It sits under the Where We Play admin path, so the same Cloudflare Access policy
+// protects it. The page holds the heading, the preview token form, the empty holders and the confirm dialog.
+// src/scripts/drafts-owner.ts fills the holders from the admin API through src/lib/drafts/client/render-owner.ts.
+// It is not a drafts page: no drafts policy, no host token, no drafts storage.
+// Spec: docs/drafts/PAGES.md section 10.3.
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { OWNER_ACT, OWNER_CONFIRM_TITLE_ID, OWNER_LABEL } from '@/lib/drafts/client/render-owner';
+---
+
+<BaseLayout title="Drafts" description="Setup checks, clean-up, recent drafts and recent errors for The Ludarium Lineup." noindex>
+  <div class="container do" data-drafts-owner data-pagefind-ignore>
+    <p class="eyebrow do-crumbs">
+      <a href="/cube-commonwealth/where-we-play/admin/">Where We Play admin</a>
+      <a href="/cube-commonwealth/where-we-play/admin/cubes/">Cube queue</a>
+      <a href="/cube-commonwealth/where-we-play/admin/calendar/">Events calendar</a>
+    </p>
+    <div class="do-head">
+      <h1>Drafts</h1>
+      <button class="button button--ghost do-button" type="button" data-act={OWNER_ACT.reload}>{OWNER_LABEL.reload}</button>
+    </div>
+    <div role="status" data-part="msg"></div>
+    <form class="do-auth" data-auth hidden>
+      <p id="do-auth-says">This is a preview, so enter the preview token.</p>
+      <label class="visually-hidden" for="do-auth-token">Preview token</label>
+      <input id="do-auth-token" type="password" name="token" autocomplete="off" placeholder="Preview token" aria-describedby="do-auth-says" required />
+      <button class="button do-button" type="submit">Open</button>
+    </form>
+    <div data-part="checks"></div>
+    <div data-part="cleanup"></div>
+    <div data-part="drafts"></div>
+    <div data-part="errors"></div>
+    <dialog class="do-confirm" data-confirm aria-labelledby={OWNER_CONFIRM_TITLE_ID}>
+      <div data-part="confirm"></div>
+    </dialog>
+    <noscript><p>This page needs JavaScript to load the drafts.</p></noscript>
+  </div>
+</BaseLayout>
+
+<script>
+  import '@/scripts/drafts-owner';
+</script>
+
+<style is:global>
+  .do { padding-block: var(--space-6, 2rem); max-width: 72rem; }
+  .do-crumbs { display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-4); }
+  .do-crumbs a { display: inline-flex; align-items: center; min-height: 44px; }
+  .do-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-3); }
+  .do-head h1 { margin: 0; }
+  .do-button { min-height: 44px; min-width: 44px; }
+  .do-button:disabled { opacity: 0.6; cursor: default; }
+  .do-button--danger { background: var(--color-text); border-color: var(--color-text); color: var(--color-bg); }
+  .do-button--danger:hover { background: var(--color-text); border-color: var(--color-text); color: var(--color-bg); text-decoration: underline; }
+  .do-msg { margin-block: var(--space-4) 0; padding: var(--space-3) var(--space-4); border-radius: var(--radius-md); background: var(--color-accent-soft); font-weight: 600; overflow-wrap: anywhere; }
+  .do-auth { display: flex; flex-wrap: wrap; gap: var(--space-2); align-items: center; margin-block: var(--space-4); }
+  .do-auth[hidden] { display: none; }
+  .do-auth p { flex-basis: 100%; margin: 0; }
+  .do-auth input { min-height: 44px; padding: 0.5em 0.7em; border: 1px solid var(--color-border); border-radius: var(--radius-md); background: var(--color-surface); color: var(--color-text); font: inherit; font-size: max(1rem, 16px); }
+  .do-block { margin-block: var(--space-6, 2rem) 0; }
+  .do-block h2 { margin: 0 0 var(--space-2); font-size: var(--text-xl, 1.5rem); }
+  .do-note { margin: 0 0 var(--space-3); color: var(--color-text-muted); }
+  .do-note--fix { color: var(--color-text); font-weight: 600; }
+  .do-checks { display: grid; gap: var(--space-2); margin: 0; padding: 0; list-style: none; }
+  .do-check { display: grid; grid-template-columns: 7rem 1fr; gap: var(--space-3); align-items: start; padding: var(--space-3) var(--space-4); border: 1px solid var(--color-border); border-radius: var(--radius-md); background: var(--color-surface); }
+  .do-check--fix { border-color: var(--color-accent); border-left-width: 6px; background: var(--color-accent-soft); }
+  .do-check__state { color: var(--color-primary); }
+  .do-check--fix .do-check__state { color: var(--color-accent); }
+  .do-check__says { overflow-wrap: anywhere; }
+  .do-scroll { overflow-x: auto; border: 1px solid var(--color-border); border-radius: var(--radius-md); background: var(--color-surface); }
+  .do-scroll:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 2px; }
+  .do-table { width: 100%; border-collapse: collapse; font-size: var(--text-sm); }
+  .do-table th, .do-table td { padding: var(--space-2) var(--space-3); border-bottom: 1px solid var(--color-border); text-align: left; vertical-align: middle; white-space: nowrap; }
+  .do-table thead th { background: var(--color-surface-alt); font-weight: 650; }
+  .do-table tbody tr:last-child th, .do-table tbody tr:last-child td { border-bottom: 0; }
+  .do-table .do-title { min-width: 12rem; max-width: 20rem; white-space: normal; overflow-wrap: anywhere; font-weight: 650; }
+  .do-table td.do-title { font-weight: 400; }
+  .do-table .do-detail { min-width: 18rem; max-width: 32rem; white-space: normal; overflow-wrap: anywhere; }
+  .do-table .do-num { text-align: right; font-variant-numeric: tabular-nums; }
+  .do-code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+  .do-far { color: var(--color-text-muted); }
+  .do-link { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; font-weight: 650; }
+  .do-confirm { width: min(92vw, 30rem); padding: var(--space-5, 1.5rem); border: 1px solid var(--color-border); border-radius: var(--radius-lg, 1rem); background: var(--color-surface); color: var(--color-text); }
+  .do-confirm::backdrop { background: rgb(28 20 15 / 0.6); }
+  .do-confirm h2 { margin: 0 0 var(--space-3); font-size: var(--text-xl, 1.5rem); }
+  .do-confirm__says { margin: 0 0 var(--space-4); overflow-wrap: anywhere; }
+  .do-actions { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: var(--space-2); }
+  @media (max-width: 30rem) {
+    .do-check { grid-template-columns: 1fr; gap: var(--space-1); }
+  }
+</style>

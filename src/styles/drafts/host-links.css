@@ -1,0 +1,240 @@
+/* Cube drafts, M2: host links, settings and the take-over forms. Classes start with .dr-h-links- (the M1 block
+   .dr-h-links with its __list, __item and __name parts in host.css is the "host links on this device" list and is
+   not styled here). Spec: docs/drafts/PAGES.md sections 2.3, 4.7 and 4.10.
+
+    .dr-h-links-card                    a More tab card of this file
+    .dr-h-links-room                    "2 of 6 co-host links in use, 5 of 20 links made"
+    .dr-h-links-list, -row (--off)      the link list; one link, greyed once turned off
+    .dr-h-links-what, -name, -facts     a link's label and how it was made
+    .dr-h-links-side, -off              the chip and the "Turn off" button of a row
+    .dr-h-links-reach                   the list in the "Turn off this link?" sheet
+    .dr-h-links-set                     title, round length and close time as a list of facts
+    .dr-h-links-later, -delete          the close time buttons; the delete row
+    .dr-h-links-newname                 the label over a new co-host link
+    .dr-h-links-form, -refused          the fields of a sheet or a lost screen; a refusal that fits no field
+    .dr-h-links-rescue, -rescueopen     the open take-over form; its button while shut
+    .dr-h-links-key, -user              the host key field and its read-only account name
+    .dr-h-links-take                    "Take over a draft" on the screen with no draft
+*/
+
+/* ---------- the link list ---------- */
+
+.dr-h-links-room,
+.card .dr-h-links-room {
+  margin: 0;
+  font-size: var(--text-sm);
+  line-height: var(--leading-snug);
+  color: var(--color-text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.dr-h-links-list {
+  display: grid;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.dr-h-links-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-1) var(--space-3);
+  min-height: 52px;
+  padding: var(--space-2) 0;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.dr-h-links-row:last-child {
+  border-bottom: 0;
+}
+
+.dr-h-links-what {
+  display: grid;
+  gap: 2px;
+  flex: 1 1 12rem;
+  min-width: 0;
+}
+
+.dr-h-links-name {
+  font-weight: 650;
+  overflow-wrap: anywhere;
+}
+
+.dr-h-links-facts {
+  font-size: var(--text-sm);
+  line-height: var(--leading-snug);
+  color: var(--color-text-muted);
+}
+
+.dr-h-links-row--off .dr-h-links-name {
+  color: var(--color-text-muted);
+  font-weight: 500;
+  text-decoration: line-through;
+  text-decoration-color: var(--color-stone);
+}
+
+.dr-h-links-side {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.dr-h-links-side:empty {
+  display: none;
+}
+
+/* A full tap target, with room on both sides so a thumb does not hit the row above. */
+.dr-h-links-off {
+  min-width: 44px;
+  min-height: 44px;
+  padding-inline: var(--space-2);
+  font-weight: 650;
+}
+
+.dr-h-links-reach {
+  padding: 0 var(--space-4);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-bg);
+}
+
+/* ---------- settings ---------- */
+
+.dr-h-links-set {
+  display: grid;
+  margin: 0;
+}
+
+.dr-h-links-set > div {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-1) var(--space-4);
+  padding: var(--space-2) 0;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.dr-h-links-set > div:last-child {
+  border-bottom: 0;
+}
+
+.dr-h-links-set dt {
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+}
+
+.dr-h-links-set dd {
+  margin: 0;
+  min-width: 0;
+  font-weight: 650;
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+
+.dr-h-links-later {
+  display: grid;
+  gap: var(--space-2);
+}
+
+.dr-h-links-later > p {
+  margin: 0;
+}
+
+.dr-h-links-later .button {
+  min-height: 44px;
+}
+
+.dr-h-links-delete {
+  display: grid;
+  gap: var(--space-1);
+  padding-top: var(--space-3);
+  border-top: 1px solid var(--color-border);
+}
+
+.dr-h-links-delete > p {
+  margin: 0;
+}
+
+/* ---------- sheets ---------- */
+
+.dr-h-links-newname,
+.dr-h-sheet .dr-h-links-newname {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  line-height: var(--leading-snug);
+  overflow-wrap: anywhere;
+}
+
+.dr-h-links-form {
+  gap: var(--space-4);
+}
+
+.dr-h-links-refused,
+.card .dr-h-links-refused {
+  margin: 0;
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-md);
+  background: var(--color-accent-soft);
+  color: var(--color-text);
+}
+
+/* ---------- the take-over forms ---------- */
+
+.dr-h-links-rescueopen {
+  margin: 0;
+}
+
+.dr-h-links-rescue {
+  padding: var(--space-5);
+  border: 1px solid var(--color-stone);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  text-align: left;
+}
+
+.dr-h-links-rescue > p {
+  margin: 0;
+}
+
+.dr-h-links-rescue .button,
+.dr-h-links-take .button {
+  min-height: 48px;
+}
+
+.dr-h-links-key {
+  gap: var(--space-2);
+}
+
+.dr-h-links-user {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--space-1) var(--space-2);
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+}
+
+.dr-h-links-user .dr-label {
+  font-weight: 500;
+}
+
+.dr-h-links-user .dr-n-user {
+  flex: 1 1 10rem;
+  width: auto;
+  min-width: 0;
+}
+
+@media (max-width: 26rem) {
+  .dr-h-links-rescue {
+    padding: var(--space-4);
+  }
+
+  .dr-h-links-set dd {
+    text-align: left;
+  }
+}

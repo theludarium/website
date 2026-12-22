@@ -1,11 +1,11 @@
 // The engine bridge for Cube drafts: the only server file that builds engine inputs, calls the engine, or decides
 // anything from what it returns. Action modules and view.ts call it; it reads no database and keeps no state.
 // Spec: docs/drafts/DATA-AND-API.md section 6 (and section 3 for report flags).
-import { checkStaging, editSeating } from '../../lib/drafts/fix.ts';
+import { checkStaging, editSeating, seatingInFlight } from '../../lib/drafts/fix.ts';
 import { carryFor, cubeVotes, readNight, STAGE_LIMITS } from '../../lib/drafts/night.ts';
 import { applyPodAction, createPod } from '../../lib/drafts/pod.ts';
 import { drawNumber, podSeed } from '../../lib/drafts/random.ts';
-import { DRAFT_LIMITS, DRAFTS_ENGINE_VERSION } from '../../lib/drafts/shared.ts';
+import { DRAFTS_ENGINE_VERSION } from '../../lib/drafts/shared.ts';
 import { stageFlight } from '../../lib/drafts/stage.ts';
 import type { ErrorAnswer, HostAction, PlayerAction, PodStatus, StagingSummary, StoredProposal, Votes } from '../../lib/drafts/shared.ts';
 import type {
@@ -67,7 +67,7 @@ const lockOf = (value: unknown): Lock | null =>
   isObject(value) && typeof value.playerId === 'string' && typeof value.cubeId === 'string' ? { playerId: value.playerId, cubeId: value.cubeId } : null;
 
 /** Stored locks; anything unreadable reads as none. */
-function locksOf(value: unknown): Lock[] {
+export function locksOf(value: unknown): Lock[] {
   const list = parsed(value);
   return Array.isArray(list) ? list.map(lockOf).filter((lock): lock is Lock => lock !== null) : [];
 }
@@ -246,18 +246,9 @@ function fromOpen(input: StageInput): Seated | Refusal {
   return { rows: staged.rows, tables: staged.seating.tables, totals: staged.totals, notes: staged.notes, lineupBy: staged.lineupBy };
 }
 
-/** The stored seating less players who left, checked against the input now with the staging passed back unchanged. */
+/** The stored seating less players who left (seatingInFlight, which the host's review runs too), checked against the input now with the staging passed back unchanged. */
 function fromProposal(input: StageInput, proposal: StoredProposal): Seated | Refusal {
-  const inFlight = new Set(input.players.map((player) => player.id));
-  const named = new Set([...proposal.seating.tables.flatMap((table) => table.seats), ...proposal.seating.unseated]);
-  const gone = [...named].filter((id) => !inFlight.has(id));
-  const cubeIds = input.cubes.map((cube) => cube.id);
-  let seating = proposal.seating;
-  // A seating names only players of the draft, so at most DRAFT_LIMITS.players.key ids can have left.
-  for (let i = 0; i < gone.length && i < DRAFT_LIMITS.players.key; i += 1) {
-    const next = editSeating(seating, { kind: 'remove-player', playerId: gone[i] }, cubeIds);
-    if (!('error' in next)) seating = next;
-  }
+  const seating = seatingInFlight(input, proposal.seating);
   const check = checkStaging(input, seating, proposal.staged);
   if ('error' in check) return { error: check.error, from: 'stage' };
   if (check.blocks.length > 0) return { error: 'blocked', blocks: check.blocks };
@@ -398,6 +389,42 @@ export function seatsAfterCubeChange(
     if (reason === null || typeof seat.rank !== 'number') throw new Error(`Drafts: the seat of player ${playerId} does not read.`);
     const carry = carryFor(player, at, running);
     return [{ playerId, rank: seat.rank, avoided: isOn(seat.avoided), carry, reason: refitReason(reason, player, oldCube, cubeId, running) }];
+  });
+}
+
+/**
+ * set-pod-cube with `swapWith` while the flight runs: new fields for every seat of the flight after two of its pods
+ * trade Cubes. The seats of both pods become host-moved at their pod's new Cube. Every other seat keeps its rank,
+ * avoided mark and reason, since the Cubes that run are the same set; its carry is worked out again with them. pods:
+ * the flight's pods before the swap. `gone` when either pod is not among them, or both are one pod. A stored seat that
+ * does not read is a server fault and throws.
+ */
+export function seatsAfterCubeSwap(
+  night: Night,
+  pods: readonly PodCubeRow[],
+  seats: readonly SeatInputRow[],
+  podId: string,
+  otherPodId: string,
+): SeatUpdate[] | Refusal {
+  const pod = pods.find((row) => String(row.id) === podId);
+  const other = pods.find((row) => String(row.id) === otherPodId);
+  if (pod === undefined || other === undefined || podId === otherPodId) return { error: 'gone' };
+  const swapped = new Map<string, CubeId>([
+    [podId, String(other.draft_cube_id)],
+    [otherPodId, String(pod.draft_cube_id)],
+  ]);
+  const cubeAt = new Map(pods.map((row): [string, CubeId] => [String(row.id), swapped.get(String(row.id)) ?? String(row.draft_cube_id)]));
+  const running = [...cubeAt.values()];
+  return seats.flatMap((seat): SeatUpdate[] => {
+    const at = cubeAt.get(String(seat.pod_id));
+    if (at === undefined) return [];
+    const playerId = String(seat.player_id);
+    const player = nightPlayer(night, playerId);
+    if (swapped.has(String(seat.pod_id))) return [{ playerId, ...seatAfterFire(player, at, running, 'host-moved') }];
+    const reason = readReason(seat.reason);
+    if (reason === null || typeof seat.rank !== 'number') throw new Error(`Drafts: the seat of player ${playerId} does not read.`);
+    const kept: SeatReason = { code: reason.code, rank: reason.rank, ranked: reason.ranked, misses: reason.misses.map((miss) => ({ ...miss })), line: reason.line };
+    return [{ playerId, rank: seat.rank, avoided: isOn(seat.avoided), carry: carryFor(player, at, running), reason: kept }];
   });
 }
 

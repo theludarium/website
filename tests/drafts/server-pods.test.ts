@@ -467,6 +467,28 @@ test('the timer starts, pauses, extends and resets as the clock moves, stamps no
   assert.equal(podRow(n.w, 1).changed_version, FIRED, 'timer writes never stamp the pod');
 });
 
+test('the timer takes no op on a finished pod, 409 finished from the pod, until the pod is reopened', async (t) => {
+  const n = await night(t);
+  landed(await send(n, { action: 'finish-pod', podId: '1' }), 'finish pod 1');
+  const clock = timerOf(n.w, 1);
+  assert.deepEqual(clock, [0, 'idle', ROUND_MS, 0, null], 'finish left the clock idle with nothing left');
+  const before = n.w.db.dump();
+  for (const body of [{ op: 'start' }, { op: 'pause' }, { op: 'resume' }, { op: 'extend', seconds: 300 }, { op: 'reset' }]) {
+    const sent = await send(n, { action: 'timer', podId: '1', round: 0, ...body });
+    refusedWith(sent, 409, 'finished', `${body.op} on a finished pod`);
+    assert.equal(sent.from, 'pod', 'the page reads the words for a finished pod');
+  }
+  // The finished check comes before the round check, so an old view of the round gets the same answer.
+  refusedWith(await send(n, { action: 'timer', podId: '1', round: 1, op: 'start' }), 409, 'finished', 'a round the clock is not on');
+  assert.deepEqual(n.w.db.dump(), before, 'nothing written');
+  // Another pod of the flight, still playing, keeps its clock.
+  landed(await send(n, { action: 'timer', podId: '2', round: 0, op: 'start' }), 'start at pod 2');
+  landed(await send(n, { action: 'reopen-pod', podId: '1' }), 'reopen pod 1');
+  landed(await send(n, { action: 'timer', podId: '1', round: 0, op: 'reset' }), 'reset after the reopen');
+  landed(await send(n, { action: 'timer', podId: '1', round: 0, op: 'start' }), 'start after the reopen');
+  assert.deepEqual(timerOf(n.w, 1), [0, 'running', ROUND_MS, ROUND_MS, later(ROUND_MS)]);
+});
+
 test("start-round takes the round's length from round_minutes as it is now, and a reset in round 1 leaves the clock idle on round 1", async (t) => {
   const n = await night(t);
   // The pods were fired with 50-minute rounds; a host has changed round_minutes to 30 since.
@@ -760,6 +782,168 @@ test('in the fix window, a rival set-pod-cube putting the same Cube at another p
   assert.equal(raced.rival.ran, 1);
   assert.deepEqual([podRow(n.w, 1).draft_cube_id, podRow(n.w, 2).draft_cube_id, podRow(n.w, 2).changed_version, version(n.w)], [3, 2, FIRED, seen + 1]);
   assert.deepEqual([logLines(n.w.log), n.w.db.rows('SELECT id FROM draft_errors').length], [[], 0], 'an in-use refusal logs nothing');
+});
+
+// ---------- set-pod-cube with swapWith: two pods trade Cubes in one write ----------
+
+const cubesAt = (w: World) => w.db.rows('SELECT id, draft_cube_id FROM draft_pods ORDER BY id').map((row) => row.draft_cube_id);
+
+test('set-pod-cube with swapWith, decided live, trades the two Cubes with no spare: both pods are host-moved, other seats are kept, every pod is stamped', async (t) => {
+  const n = await night(t, THREE);
+  // No spare Cube: Lantern leaves the draft, so every Cube on offer sits at a pod.
+  n.w.db.exec('DELETE FROM draft_cubes WHERE id = 4');
+  const sent = landed(await send(n, { action: 'set-pod-cube', podId: '1', cubeId: '2', swapWith: '2' }), 'pods 1 and 2 trade Cubes');
+  const v = START + 1;
+  assert.equal(version(n.w), v);
+  assert.deepEqual(cubesAt(n.w), [2, 1, 3]);
+  assert.deepEqual(
+    sent.answer?.pods.map((pod) => [pod.id, pod.cubeId]),
+    [
+      ['1', '2'],
+      ['2', '1'],
+      ['3', '3'],
+    ],
+    'the answer shows both new Cubes',
+  );
+  const want: Record<number, { pod: number; rank: number; avoided: number; carry: number; reason: Reason }> = {
+    // Pod 1 drafts Bramble now. Ash ranked it second; Arcana, the first choice, still runs, so the carry rises.
+    1: { pod: 1, rank: 2, avoided: 0, carry: 1, reason: reason('host-moved', 2, 2) },
+    2: { pod: 1, rank: 0, avoided: 0, carry: 1, reason: reason('host-moved', 0, 1) },
+    // Pod 2 drafts Arcana now.
+    3: { pod: 2, rank: 0, avoided: 0, carry: 1, reason: reason('host-moved', 0, 1) },
+    4: { pod: 2, rank: 0, avoided: 0, carry: 1, reason: reason('host-moved', 0, 1) },
+    // Pod 3 kept its Cube, and the Cubes that run are the same three, so its seats read as before.
+    5: { pod: 3, rank: 1, avoided: 0, carry: 0, reason: reason('first-choice', 1, 1) },
+    6: { pod: 3, rank: 1, avoided: 0, carry: 0, reason: reason('first-choice', 1, 1) },
+  };
+  for (const [id, seat] of Object.entries(want)) assert.deepEqual(seatOf(n.w, Number(id)), seat, `the seat of player ${id}`);
+  for (let id = 1; id <= 6; id += 1) {
+    assert.deepEqual(playerOf(n.w, id), { priority: want[id].carry, changed_version: id <= 4 ? v : FIRED }, `player ${id}: only a changed priority is stamped`);
+  }
+  assert.deepEqual(one(n.w, 'SELECT lineup_by, changed_version FROM draft_flights WHERE id = 1'), { lineup_by: 'host', changed_version: FIRED });
+  assert.deepEqual([1, 2, 3].map((id) => podRow(n.w, id).changed_version), [v, v, v], 'every pod of the flight is stamped');
+  const logged = lastAction(n.w);
+  assert.deepEqual([logged.kind, logged.flight_id, logged.pod_id, JSON.parse(String(logged.detail))], ['set-pod-cube', 1, 1, { podId: '1', cubeId: '2', swapWith: '2' }]);
+  assert.deepEqual(n.w.db.rows('PRAGMA foreign_key_check'), [], 'every pod names a real Cube');
+  assert.deepEqual([logLines(n.w.log), n.w.db.rows('SELECT id FROM draft_errors').length], [[], 0]);
+  // Foreign keys are deferred for that batch only: a later write that breaks one still fails.
+  assert.throws(() => n.w.db.exec('UPDATE draft_pods SET draft_cube_id = 99 WHERE id = 3'), /FOREIGN KEY/);
+  // Swapping back from the new view lands too.
+  landed(await send(n, { action: 'set-pod-cube', podId: '2', cubeId: '2', swapWith: '1' }), 'the swap back, named from pod 2');
+  assert.deepEqual(cubesAt(n.w), [1, 2, 3]);
+});
+
+test('set-pod-cube with swapWith in the fix window trades only the two Cubes and stamps only the two pods', async (t) => {
+  const n = await night(t, THREE);
+  landed(await send(n, { action: 'close' }), 'the host closes the draft');
+  const seen = version(n.w);
+  landed(await send(n, { action: 'set-pod-cube', podId: '3', cubeId: '1', swapWith: '1' }), 'pods 3 and 1 trade Cubes after close');
+  assert.deepEqual(one(n.w, 'SELECT status, version FROM drafts WHERE id = 1'), { status: 'closed', version: seen + 1 });
+  assert.deepEqual(cubesAt(n.w), [3, 2, 1]);
+  assert.deepEqual([1, 2, 3].map((id) => podRow(n.w, id).changed_version), [seen + 1, FIRED, seen + 1]);
+  assert.deepEqual(n.w.db.rows('SELECT DISTINCT rank, avoided, carry, reason FROM draft_seats'), [{ rank: null, avoided: null, carry: null, reason: null }]);
+  assert.equal(one(n.w, 'SELECT lineup_by FROM draft_flights WHERE id = 1').lineup_by, null);
+  assert.deepEqual(n.w.db.rows('PRAGMA foreign_key_check'), []);
+});
+
+test('set-pod-cube with swapWith refuses a pod that is not in the flight (gone), a Cube the other pod does not hold (stale), and the pod itself (bad), writing nothing', async (t) => {
+  const n = await night(t, THREE);
+  // A pod of another flight of the same draft, holding Lantern.
+  const [t4, t2] = [ago(4 * HOUR), ago(2 * HOUR)];
+  n.w.db.raw
+    .prepare(
+      `INSERT INTO draft_flights (id, draft_id, number, status, seed, engine, votes, summary, lineup_by, changed_version, proposal_version,
+                                  overrides_version, staged_at, fired_at, created_at, updated_at)
+         VALUES (2, 1, 2, 'running', 77, 1, '{}', '{"totals":{},"notes":[]}', 'vote', ?, ?, 3, ?, ?, ?, ?)`,
+    )
+    .run(FIRED, FIRED, t2, t2, t4, t2);
+  n.w.db.raw
+    .prepare(
+      `INSERT INTO draft_pods (id, draft_id, flight_id, table_number, draft_cube_id, status, state, engine, timer_round, timer_state, length_ms,
+                               remaining_ms, ends_at, changed_version, created_at, updated_at)
+         SELECT 8, 1, 2, 1, 4, 'seated', state, 1, 0, 'idle', length_ms, remaining_ms, NULL, changed_version, created_at, updated_at FROM draft_pods WHERE id = 1`,
+    )
+    .run();
+  const before = n.w.db.dump();
+  refusedWith(await send(n, { action: 'set-pod-cube', podId: '1', cubeId: '4', swapWith: '8' }), 404, 'gone', 'a pod of another flight');
+  refusedWith(await send(n, { action: 'set-pod-cube', podId: '1', cubeId: '2', swapWith: '99' }), 404, 'gone', 'no such pod');
+  refusedWith(await send(n, { action: 'set-pod-cube', podId: '1', cubeId: '99', swapWith: '2' }), 404, 'gone', 'no such Cube');
+  refusedWith(await send(n, { action: 'set-pod-cube', podId: '1', cubeId: '3', swapWith: '2' }), 409, 'stale', 'Cinder is at pod 3, not pod 2');
+  refusedWith(await send(n, { action: 'set-pod-cube', podId: '1', cubeId: '4', swapWith: '2' }), 409, 'stale', 'a spare Cube named with a swap');
+  refusedWith(await send(n, { action: 'set-pod-cube', podId: '1', cubeId: '1', swapWith: '2' }), 409, 'stale', "the pod's own Cube named with a swap");
+  refusedWith(await send(n, { action: 'set-pod-cube', podId: '1', cubeId: '1', swapWith: '1' }), 400, 'bad', 'a pod swapping with itself');
+  refusedWith(await send(n, { action: 'set-pod-cube', podId: '1', cubeId: '2', swapWith: 'two' }), 400, 'bad', 'swapWith that is not an id');
+  // Without swapWith the old rule stands: a Cube at another pod is in use.
+  refusedWith(await send(n, { action: 'set-pod-cube', podId: '1', cubeId: '2' }), 409, 'in-use', 'no swapWith');
+  assert.deepEqual(n.w.db.dump(), before, 'nothing written');
+});
+
+test('two hosts swap the same two pods from one view: the first lands, the second is stale and writes nothing, live and in the fix window', async (t) => {
+  for (const closed of [false, true]) {
+    await t.test(closed ? 'in the fix window' : 'live', async (st) => {
+      const n = await night(st, THREE);
+      if (closed) landed(await send(n, { action: 'close' }), 'the host closes the draft');
+      const seen = version(n.w);
+      landed(await send(n, { action: 'set-pod-cube', podId: '1', cubeId: '2', swapWith: '2' }, { seen }), 'the first host');
+      const before = n.w.db.dump();
+      // The second host tapped the same swap from the other pod's card.
+      const second = await send(n, { action: 'set-pod-cube', podId: '2', cubeId: '1', swapWith: '1' }, { seen });
+      refusedWith(second, 409, 'stale', 'the second host');
+      assert.equal(second.version, seen + 1, 'the 409 brings the view with the first swap in it');
+      assert.deepEqual(n.w.db.dump(), before, 'the second writes nothing, so the Cubes are not swapped back');
+      assert.deepEqual(cubesAt(n.w), [2, 1, 3]);
+    });
+  }
+});
+
+test("a rival swap landing between a swap's load and its batch makes it stale, never a logged conflict, live and in the fix window", async (t) => {
+  for (const closed of [false, true]) {
+    await t.test(closed ? 'in the fix window' : 'live', async (st) => {
+      const n = await night(st, THREE);
+      if (closed) landed(await send(n, { action: 'close' }), 'the host closes the draft');
+      const seen = version(n.w);
+      // The rival trades pod 2's Cube with pod 3 while this write is deciding to trade it with pod 1.
+      const raced = withRival(n.w.db, /SELECT player_id, pod_id, rank, avoided, reason FROM draft_seats/, async () => {
+        landed(await send(n, { action: 'set-pod-cube', podId: '2', cubeId: '3', swapWith: '3' }), 'the rival trades pods 2 and 3');
+      });
+      refusedWith(await send(n, { action: 'set-pod-cube', podId: '1', cubeId: '2', swapWith: '2' }, { db: raced, seen }), 409, 'stale', 'the swap after the rival');
+      assert.equal(raced.rival.ran, 1);
+      assert.deepEqual([cubesAt(n.w), version(n.w)], [[1, 3, 2], seen + 1], 'only the rival landed');
+      assert.deepEqual([logLines(n.w.log), n.w.db.rows('SELECT id FROM draft_errors').length], [[], 0], 'a stale refusal logs nothing');
+      assert.deepEqual(n.w.db.rows('PRAGMA foreign_key_check'), []);
+    });
+  }
+});
+
+test('a swap sent again with the same action id is answered repeated and is not run twice', async (t) => {
+  const n = await night(t, THREE);
+  const body = { actionId: n.w.actionId(), seen: version(n.w), action: 'set-pod-cube', podId: '1', cubeId: '2', swapWith: '2' };
+  const post = () => read<WriteAnswer>(hostRoute({ request: jsonRequest('POST', `/api/drafts/${SLUG}/host`, body, hostHeader(HOST)), env: n.w.env, params: { slug: SLUG } }));
+  const first = await post();
+  assert.deepEqual([first.status, first.body.repeated ?? false], [200, false]);
+  const again = await post();
+  assert.deepEqual([again.status, again.body.repeated, again.body.version], [200, true, START + 1]);
+  assert.deepEqual([cubesAt(n.w), version(n.w), actionCount(n.w)], [[2, 1, 3], START + 1, 1], 'the Cubes were traded once');
+  // The same id with another body is refused, as for every action.
+  const other = await read<WriteAnswer>(
+    hostRoute({ request: jsonRequest('POST', `/api/drafts/${SLUG}/host`, { ...body, swapWith: '3', cubeId: '3' }, hostHeader(HOST)), env: n.w.env, params: { slug: SLUG } }),
+  );
+  assert.deepEqual([other.status, other.body.error], [409, 'id-reused']);
+});
+
+test('a swap on a 120-player flight still takes three queries and one statement for every seat', async (t) => {
+  const n = await night(t, crowd());
+  const seen = version(n.w);
+  n.w.db.meter.reset();
+  landed(await send(n, { action: 'set-pod-cube', podId: '1', cubeId: '2', swapWith: '2' }, { seen }), 'pods 1 and 2 trade Cubes');
+  const { queries, maxValues, sql } = n.w.db.meter;
+  assert.equal(queries, 3, 'the load, the write batch and the snapshot');
+  assert.ok(maxValues <= 100, `at most 100 values, got ${maxValues}`);
+  const runs = (pattern: RegExp) => sql.filter((text) => pattern.test(text)).length;
+  assert.deepEqual([runs(/^\s*PRAGMA defer_foreign_keys = ON$/), runs(/^\s*UPDATE draft_seats\b/), runs(/^\s*UPDATE draft_players\b/)], [1, 1, 1]);
+  // Pods 1 and 2 hold 11 players each; nobody else is host-moved.
+  assert.equal(n.w.db.rows("SELECT player_id FROM draft_seats WHERE json_extract(reason, '$.code') = 'host-moved'").length, 22);
+  assert.deepEqual(n.w.db.rows('SELECT p.id FROM draft_players p JOIN draft_seats s ON s.player_id = p.id WHERE p.priority IS NOT s.carry'), [], 'every priority equals its seat carry');
 });
 
 test('two set-pod-cube actions on different pods of one running flight from one seen: the first lands, the second is stale', async (t) => {

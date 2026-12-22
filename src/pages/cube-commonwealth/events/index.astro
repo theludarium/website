@@ -13,6 +13,7 @@ import { IS_PREVIEW } from '@/lib/env';
 import { CUBES_API } from '@/lib/cube-library';
 import { CUBE_DISCORD_URL } from '@/lib/cube-commonwealth';
 import { CAL_API, CAL_SUGGEST, CAL_TZ } from '@/lib/calendar/shared';
+import { DRAFTS_APP, PAGES } from '@/lib/drafts/client/app';
 import '@/styles/calendar.css';
 import '@/styles/calendar-event.css';
 
@@ -59,6 +60,13 @@ const steps = [
         ))
       }
     </ol>
+    {
+      DRAFTS_APP.listed && (
+        <p class="cal-how__next">
+          On draft night, <a href={PAGES.home}>{DRAFTS_APP.name}</a> shows your seat and your pairings.
+        </p>
+      )
+    }
   </section>
 
   <section class="container cal-signup-wrap" aria-labelledby="cal-signup-title">
