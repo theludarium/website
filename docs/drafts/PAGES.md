@@ -1167,9 +1167,9 @@ US Letter, black on white, a page break per pod, no fills, the draft title, prin
 
 ### 10.4 The privacy page line (live, 2026-12-22)
 
-The block is live in `src/pages/privacy/index.astro`, right after the events calendar block, under the heading "When you use The Ludarium Lineup". The owner approved a first wording on 2026-12-22. A check of every claim against the code found ten places where it said more or less than the code does, and the owner approved this revised wording the same day. Nobody rewords it without the owner:
+The block is live in `src/pages/privacy/index.astro`, right after the events calendar block, under the heading "When you use The Ludarium Lineup". The owner approved a first wording on 2026-12-22. A check of every claim against the code found ten places where it said more or less than the code does, and the owner approved this revised wording the same day. When drafts opened to anyone, the owner approved one more sentence at the end of the first paragraph (2026-12-22). Nobody rewords it without the owner:
 
-> To join a draft you pick a name. That name, your seat, your match results and your place in the standings show to everyone who opens that draft, and they stay on its page once the draft has been played.
+> To join a draft you pick a name. That name, your seat, your match results and your place in the standings show to everyone who opens that draft, and they stay on its page once the draft has been played. Anyone can start a draft, so the host of a draft you join may be someone we do not know. Join drafts run by people you trust.
 >
 > Your ranking of the Cubes, and any Cubes you marked to avoid, go only to the draft's hosts and to a browser signed in as you. Once the draft closes nobody can see them, and they are deleted soon after, along with the note that says why you got your seat. The totals for each Cube stay, with no names on them.
 >
