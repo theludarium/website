@@ -101,7 +101,7 @@ Match the game to the evening, not just the couple.
 - A long rainy Saturday: Targi or Fog of Love, with a second game as a chaser.
 - Traveling: Hive, Lost Cities, or Jaipur all fit in a coat pocket.
 
-Pairs that like cooperative play should also look at our longer guide to [two-player cooperative games](/articles/two-player-cooperative-board-games/), which goes deeper on that side of the shelf.
+Pairs that like cooperative play should also look at our longer guide to [two-player cooperative games](/articles/two-player-cooperative-board-games/), which goes deeper on that side of the shelf. For the broad list across every style, see the [best two-player board games](/articles/best-two-player-board-games/).
 
 ## What should couples avoid for a first game night?
 

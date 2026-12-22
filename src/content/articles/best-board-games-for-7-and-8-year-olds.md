@@ -160,7 +160,7 @@ Not on purpose. Kids this age can usually tell, and they want to win for real. P
 
 ### What should come before and after these games?
 
-Before, see our guides to the [best board games for 4-year-olds](/articles/best-board-games-for-4-year-olds/) and [board games for 5-year-olds](/articles/board-games-for-5-year-olds/). After, the [best board games for 10-year-olds](/articles/best-board-games-for-10-year-olds/) picks up with games like Catan and [Wingspan](https://www.amazon.com/dp/B07YQ641NQ?tag=cubecommonw0a-20). For gift shopping across ages, see our [board game gifts for kids by age](/articles/best-board-game-gifts-for-kids-by-age/).
+Before, see our guides to the [best board games for 4-year-olds](/articles/best-board-games-for-4-year-olds/), [board games for 5-year-olds](/articles/board-games-for-5-year-olds/), and the [best board games for 6-year-olds](/articles/best-board-games-for-6-year-olds/). After, the [best board games for 10-year-olds](/articles/best-board-games-for-10-year-olds/) picks up with games like Catan and [Wingspan](https://www.amazon.com/dp/B07YQ641NQ?tag=cubecommonw0a-20). For gift shopping across ages, see our [board game gifts for kids by age](/articles/best-board-game-gifts-for-kids-by-age/).
 
 ## The age of the real game
 

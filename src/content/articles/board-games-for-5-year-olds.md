@@ -85,7 +85,7 @@ Between five and seven, most children start reading a little, add numbers in the
 - **Catan Junior** (ages 6+). Build pirate lairs and trade with the other players. Keeps the trading and drops the math.
 - **Outfoxed! and Dragomino.** Both keep working at seven. The decisions get sharper as the child does.
 
-When a seven-year-old starts beating you at these on purpose, it is time for the full games. Our list of the [best family board games](/articles/best-family-board-games/) picks up from there.
+For the next year, our [best board games for 6-year-olds](/articles/best-board-games-for-6-year-olds/) adds first strategy and early reading games. When a seven-year-old starts beating you at these on purpose, it is time for the full games. Our list of the [best family board games](/articles/best-family-board-games/) picks up from there.
 
 ## How do you teach a board game to a 5-year-old?
 
