@@ -7,6 +7,9 @@ category: Game Night
 tags: ["new years eve party games", "new years eve games for adults", "nye party ideas", "party games for groups", "new years eve game night", "new years resolution game"]
 games: [codenames, flip-7]
 draft: false
+heroImage: ../../assets/articles/photos/new-years-eve-party-games.jpg
+heroAlt: "A champagne glass and a pair of glasses on a table scattered with gold confetti."
+heroOnPage: false
 ---
 The best New Year's Eve party games are the ones that carry a room from the first knock on the door to the countdown without anyone checking the time. Four hours is a long stretch for one game, so plan the night in acts: easy warm-up games while people arrive, team games once the room fills, and one big final game timed to end at midnight.
 

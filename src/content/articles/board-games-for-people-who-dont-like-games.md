@@ -5,6 +5,9 @@ pubDate: 2026-10-20
 category: Game Night
 tags: ["games for people who don't like games", "board games for new players", "games for reluctant players", "easy party games", "games for people who hate board games", "getting someone to play a game", "Who it's for"]
 draft: false
+heroImage: ../../assets/articles/photos/board-games-for-people-who-dont-like-games.jpg
+heroAlt: "A woman throws her head back laughing with friends at a table."
+heroOnPage: false
 ---
 Choosing games for people who don't like games starts with a question most hosts skip: what exactly do they not like? Almost nobody dislikes the whole category. They dislike one specific thing, usually from a bad experience: a two-hour Monopoly grudge match, a rules lecture, a know-it-all brother-in-law, or a game that made them look dumb in front of people. Find the thing, and there is a game that avoids it.
 

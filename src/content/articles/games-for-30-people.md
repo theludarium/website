@@ -6,6 +6,8 @@ pubDate: 2026-11-01
 category: Game Night
 tags: ["games for large groups", "games for 30 people", "group games for 50 people", "games for big groups of adults", "party games for 20 people", "office party games for large groups"]
 draft: false
+heroImage: ../../assets/articles/photos/games-for-30-people.jpg
+heroAlt: "A large crowd fills an open timber hall."
 ---
 The best games for large groups of 30, 50, or 100 people are not bigger board games. They are formats: one host at the front, the crowd split into teams of six to eight, and a round structure that gives every table something to argue about at once. Team trivia, team betting on number guesses, a projected word grid, and pass-the-paper drawing games all work this way. Pick one or two, give them a host and a clock, and a room of strangers turns into a room of teams.
 

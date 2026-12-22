@@ -7,6 +7,9 @@ category: Game Night
 tags: ["choosing board games for your group", "best board games for my group", "board game player count", "games for casual gamers", "board game session length"]
 offer: game-shelf
 draft: false
+heroImage: ../../assets/articles/photos/match-games-to-your-group.jpg
+heroAlt: "Four people play a tile game at a table."
+heroOnPage: false
 ---
 
 Choosing board games for your group is easy if you are honest about who the group is. It is nearly impossible if you are shopping for the group you wish you had. This article, part of our Running a Play Group series, is about the difference, and about the short test that keeps a game off the Shelf of Shame before you ever pay for it.

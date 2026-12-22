@@ -5,6 +5,8 @@ pubDate: 2026-10-29
 category: Game Night
 tags: ["snow day games", "snow day activities for families", "games to play when the power is out", "indoor games for kids", "family games for a snow day", "games for all ages"]
 draft: false
+heroImage: ../../assets/articles/photos/snow-day-games.jpg
+heroAlt: "A cabin living room with leather sofas and snow outside the windows."
 ---
 The best snow day games are the ones you can start in under a minute, plus one long project that can run in the background all day. Have a few no-prep games for the morning, a jigsaw or long co-op for the afternoon, and a couple of games that work by lantern light in case the power goes out.
 

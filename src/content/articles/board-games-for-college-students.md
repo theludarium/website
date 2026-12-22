@@ -5,6 +5,9 @@ pubDate: 2026-10-22
 category: Game Night
 tags: ["board games for college students", "dorm room games", "cheap board games", "small box games", "games for roommates", "campus board game club", "Who it's for"]
 draft: false
+heroImage: ../../assets/articles/photos/board-games-for-college-students.jpg
+heroAlt: "Students gather around a table to play a board game."
+heroOnPage: false
 ---
 The best board games for college students meet three constraints that most game lists ignore: they fit on a shelf the width of a textbook, they cost less than a week of coffee, and they work on a floor or a bed because there is no table. Everything below passes those tests. Most also handle a flexible player count, since "who's around" is the real number of players in a dorm.
 

@@ -5,6 +5,8 @@ pubDate: 2026-10-19
 category: Game Night
 tags: ["puzzle night", "puzzle night ideas", "jigsaw puzzle party", "escape room board game", "puzzle party for adults", "group puzzle activities", "Game night programming"]
 draft: false
+heroImage: ../../assets/articles/photos/puzzle-night-ideas.jpg
+heroAlt: "A hand places a piece into a colorful jigsaw puzzle."
 ---
 A puzzle night solves the problem that a board game night cannot. Some groups are too mixed to game: a range of ages, a few people who hate competition, someone who will not learn rules, someone who does not want to be put on the spot. A puzzle has no rules to learn and nobody loses. People drift in, sit down, contribute a piece or a clue, and drift out again. The evening holds together without anyone running it.
 

@@ -6,6 +6,9 @@ pubDate: 2026-10-22
 category: Game Night
 tags: ["board games for new parents", "games for tired parents", "quick two player games", "games to play after baby sleeps", "couples games with a newborn", "interruptible board games", "Who it's for"]
 draft: false
+heroImage: ../../assets/articles/photos/board-games-for-new-parents.jpg
+heroAlt: "Two parents sit on a green couch holding a baby and a toddler."
+heroOnPage: false
 ---
 The best board games for new parents are short, quiet, easy to pause, and forgiving of a mind running on four hours of sleep. They also need to deliver something a phone does not: twenty minutes of sitting across from your partner or a friend, doing something together, before someone cries. This list is built for exactly that window.
 

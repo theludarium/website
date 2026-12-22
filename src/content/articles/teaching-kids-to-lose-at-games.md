@@ -5,6 +5,9 @@ pubDate: 2026-10-20
 category: Game Night
 tags: ["teaching kids to lose at games", "sore loser child", "good sportsmanship for kids", "how to handle a child who cries when they lose", "kids board games losing", "gracious winner", "Family and intergenerational play"]
 draft: false
+heroImage: ../../assets/articles/photos/teaching-kids-to-lose-at-games.jpg
+heroAlt: "Boys cheer with their arms raised in a classroom."
+heroOnPage: false
 ---
 Teaching kids to lose at games works best when losing is frequent, small, and followed immediately by another chance. Short games with plenty of luck, played several times in a row, give a child a dozen low-stakes losses a month. That volume of practice, plus a parent who models the behavior out loud, does more than any talk about sportsmanship ever will.
 

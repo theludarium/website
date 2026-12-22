@@ -5,6 +5,9 @@ pubDate: 2026-10-22
 category: Game Night
 tags: ["board game tournament", "tournament bracket", "Swiss tournament format", "round robin tournament", "double elimination bracket", "how to run a tournament", "Game night programming"]
 draft: false
+heroImage: ../../assets/articles/photos/how-to-run-a-board-game-tournament.jpg
+heroAlt: "Players sit at rows of chess boards in a tournament hall."
+heroOnPage: false
 ---
 A board game tournament is the easiest way to turn a casual group into an event. People who skip a normal game night show up for a bracket, because a bracket has stakes, a story, and an ending. The hard part is not the games. It is the format, the timing, and the three rules nobody thinks about until a tie happens at 10:40 p.m.
 

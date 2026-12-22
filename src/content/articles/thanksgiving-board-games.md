@@ -6,6 +6,9 @@ updatedDate: 2026-10-29
 category: Game Night
 tags: ["Thanksgiving board games", "games for Thanksgiving family gathering", "holiday board games for large groups", "games for all ages Thanksgiving", "after dinner games", "family reunion games", "Family and intergenerational play"]
 draft: false
+heroImage: ../../assets/articles/photos/thanksgiving-board-games.jpg
+heroAlt: "A table set for a holiday dinner with tall candles and dried grasses."
+heroOnPage: false
 ---
 The best Thanksgiving board games handle three things most games cannot: a crowd of eight or more, an age range from kindergarten to retirement, and a room full of people who are tired, full, and did not come to learn rules. Codenames, Telestrations, [Just One](https://www.amazon.com/dp/B0GWN8YVXS?tag=cubecommonw0a-20), [Wavelength](https://www.amazon.com/dp/B07T446163?tag=cubecommonw0a-20), and [Rummikub](https://www.amazon.com/dp/B00000IZJB?tag=cubecommonw0a-20) all pass. They teach in two minutes, run with big uneven groups, and let people drift in and out between pie and dishes.
 

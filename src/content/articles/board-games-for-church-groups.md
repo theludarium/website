@@ -5,6 +5,9 @@ pubDate: 2026-10-20
 category: Game Night
 tags: ["board games for church groups", "youth group games", "games for small groups", "church game night", "games for mixed ages", "large group board games", "Who it's for"]
 draft: false
+heroImage: ../../assets/articles/photos/board-games-for-church-groups.jpg
+heroAlt: "A church hall with wooden beams, rows of chairs and a cross on the far wall."
+heroOnPage: false
 ---
 Good board games for church groups solve a specific problem: a room of people who range from twelve to eighty, who mostly know each other a little, and who need something to do together that is not another icebreaker. The games below are sorted by group size and setting, from a small group in a living room to a fellowship hall with forty people and folding tables.
 

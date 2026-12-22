@@ -5,6 +5,8 @@ pubDate: 2026-10-19
 category: Game Night
 tags: ["game night snacks", "board game snacks", "game night food ideas", "snacks for board games", "easy party snacks", "clean finger foods", "Hosting and game-night craft"]
 draft: false
+heroImage: ../../assets/articles/photos/game-night-snacks.jpg
+heroAlt: "Small white bowls of chips, nuts and other snacks on a table."
 ---
 Good game night snacks pass a simple test: can you eat them with one hand, without a napkin, and then pick up a card without leaving a mark? Pretzels pass. Cheese puffs fail. Grapes pass. Buffalo wings fail in every way a food can fail.
 

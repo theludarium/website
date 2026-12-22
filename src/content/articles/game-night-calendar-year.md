@@ -5,6 +5,9 @@ pubDate: 2026-10-22
 category: Game Night
 tags: ["game night calendar", "seasonal game night ideas", "monthly game night themes", "year of game nights", "game night planning", "annual game night schedule", "Game night programming"]
 draft: false
+heroImage: ../../assets/articles/photos/game-night-calendar-year.jpg
+heroAlt: "A desk calendar lies open on a wooden desk beside pens and a vase."
+heroOnPage: false
 ---
 A game night calendar does for a group what a syllabus does for a class: it tells people what is coming, so they can decide to come. Most game groups program one week at a time, which means every week is a fresh negotiation about what to play and whether to bother. A calendar set once, in January, removes that friction for twelve months.
 

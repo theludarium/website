@@ -5,6 +5,8 @@ pubDate: 2026-10-19
 category: Game Night
 tags: ["how to host trivia night", "trivia night questions", "trivia night format", "pub quiz format", "trivia night ideas", "running a trivia night", "Game night programming"]
 draft: false
+heroImage: ../../assets/articles/photos/how-to-host-trivia-night.jpg
+heroAlt: "A hand writes answers on a printed quiz sheet with a pencil."
 ---
 Learning how to host trivia night is mostly learning how to write questions, because the format is simple and the questions are where it goes wrong. A good trivia night has questions that most teams can argue about and some teams can get. A bad one has questions that either everyone knows or nobody does, and by round four the room is on its phones.
 

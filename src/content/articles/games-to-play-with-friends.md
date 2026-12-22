@@ -5,6 +5,9 @@ pubDate: 2026-10-31
 category: Game Night
 tags: ["games to play with friends", "board game night games", "game night games", "fun games to play with friends", "board games for friends", "what to play"]
 draft: false
+heroImage: ../../assets/articles/photos/games-to-play-with-friends.jpg
+heroAlt: "Four friends laugh over a card game at a cafe table."
+heroOnPage: false
 ---
 The best games to play with friends are the ones that fit the night you are actually having: who showed up, how long you have, and whether the group wants to laugh, think, or work together. A great strategy game falls flat at a loud party, and a party game can feel thin when two friends want a real challenge. So this list is sorted by situation, not by rank.
 

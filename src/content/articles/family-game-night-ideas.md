@@ -5,6 +5,9 @@ pubDate: 2026-10-31
 category: Game Night
 tags: ["family game night ideas", "best games for family game night", "family game night", "fun family game night activities", "family game night snacks", "games for mixed ages"]
 draft: false
+heroImage: ../../assets/articles/photos/family-game-night-ideas.jpg
+heroAlt: "A family of four leans in over a game in the living room."
+heroOnPage: false
 ---
 The best family game night ideas change the shape of the night, not just the game in the box. A bracket, a team-up, a pajama picnic on the floor, a "Grandpa teaches his favorite card game" night: each one gives the evening a reason to feel different from last week. Pair a fresh format with a short game that fits your youngest player, add one snack and one small ritual, and family game night stops being a chore someone has to sell.
 

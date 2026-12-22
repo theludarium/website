@@ -7,6 +7,9 @@ category: Game Night
 tags: ["rotating host game night", "game night hosting schedule", "who hosts board game night", "board game group rotation", "shared game shelf"]
 offer: game-shelf
 draft: false
+heroImage: ../../assets/articles/photos/rotating-hosts-rotating-shelves.jpg
+heroAlt: "The front porch of a house with hanging ferns and a red door."
+heroOnPage: false
 ---
 
 A rotating host game night is the single structural decision that keeps a play group from becoming one person's hobby with an audience. When the host rotates, the games rotate, the food rotates, the drive rotates, and the group stops depending on any single living room. This article, part of our Running a Play Group series, gives you the schedule and the rules to make it painless.

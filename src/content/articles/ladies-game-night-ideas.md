@@ -5,6 +5,9 @@ pubDate: 2026-11-01
 category: Game Night
 tags: ["ladies game night", "ladies game night ideas", "girls game night", "game night ideas for women", "games for ladies night", "game night ideas"]
 draft: false
+heroImage: ../../assets/articles/photos/ladies-game-night-ideas.jpg
+heroAlt: "Young women laugh together over a board game."
+heroOnPage: false
 ---
 A great ladies game night is a standing date with your friends where the game gives everyone something to do while you catch up. The best ones mix one quick party game to warm up, one game with a little strategy or teamwork for the middle of the night, and enough breathing room to talk. You do not need a big collection or friends who already play. Three or four good boxes, a snack table, and a date on the calendar will do it.
 

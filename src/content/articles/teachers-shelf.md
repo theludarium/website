@@ -7,6 +7,9 @@ category: Game Night
 tags: ["board games you can teach in five minutes", "easy to teach board games", "how to teach a board game", "quick board games for groups", "gateway board games"]
 offer: game-shelf
 draft: false
+heroImage: ../../assets/articles/photos/teachers-shelf.jpg
+heroAlt: "Two men laugh over a board game at a table."
+heroOnPage: false
 ---
 
 Every play group needs a small set of board games you can teach in five minutes to anyone who walks through the door. We call it the Teacher's Shelf. It is the shelf that rescues a night when the count changes, the main game runs short, or a new person shows up. This article, part of our Running a Play Group series, covers what goes on it, how to teach from it, and why only one person in the group needs to own it.

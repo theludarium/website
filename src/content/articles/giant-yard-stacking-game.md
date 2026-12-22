@@ -7,6 +7,8 @@ category: Game Night
 tags: ["giant yard games", "diy yard games", "giant stacking game", "giant bandu", "lawn games", "outdoor party games", "backyard games diy", "team building games"]
 offer: stacking-set
 draft: false
+heroImage: ../../assets/articles/photos/giant-yard-stacking-game.jpg
+heroAlt: "A tower of large wooden blocks on an outdoor table, with loose blocks beside it."
 ---
 A tabletop stacking game is tense. A giant one is a spectacle. When the pieces are the size of a dinner plate, everyone at the party drifts over to watch, and the crash of a knee-high tower gets a cheer you can hear from the driveway.
 

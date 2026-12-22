@@ -5,6 +5,9 @@ pubDate: 2026-10-19
 category: Game Night
 tags: ["game room setup", "game night lighting", "board game table lighting", "game room seating", "board game room ideas", "game night ambiance", "Hosting and game-night craft"]
 draft: false
+heroImage: ../../assets/articles/photos/game-room-setup.jpg
+heroAlt: "A warm room with a sofa, a round table, an armchair and a floor lamp."
+heroOnPage: false
 ---
 A good game room setup comes down to three things most hosts never think about: whether people can read the cards, whether their backs hurt after an hour, and whether they can hear each other. Fix those and almost any room works. Ignore them and the best game library in the world will not save the night.
 

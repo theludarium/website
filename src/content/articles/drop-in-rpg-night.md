@@ -5,6 +5,8 @@ pubDate: 2026-10-19
 category: Game Night
 tags: ["drop in D&D", "drop-in RPG night", "D&D one-shot for strangers", "open table D&D", "public D&D night", "how to run a one-shot", "Game night programming"]
 draft: false
+heroImage: ../../assets/articles/photos/drop-in-rpg-night.jpg
+heroAlt: "Dark dice rest on illustrated cards beside an open book."
 ---
 Drop in D&D is the format that gets people who have always wanted to try a tabletop RPG to actually try one. No campaign to join, no character to build in advance, no group of friends who have been playing together for six years. You show up, sit down at a table with four strangers and a game master, play for two hours, and leave with a story. If you liked it, you come back next week and sit at a different table.
 

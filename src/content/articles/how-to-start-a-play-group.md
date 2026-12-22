@@ -7,6 +7,9 @@ category: Game Night
 tags: ["how to start a board game play group", "board game group", "start a game night", "find board game players", "game night schedule"]
 offer: game-shelf
 draft: false
+heroImage: ../../assets/articles/photos/how-to-start-a-play-group.jpg
+heroAlt: "A group of young people leans over a game spread out on a table."
+heroOnPage: false
 ---
 
 If you want to know how to start a board game play group, here is the whole recipe: a room, a few games, and people who will show up on the same night twice in a row. Everything else is detail. The detail is where most groups quietly fall apart, though, so this article walks through all of it.
