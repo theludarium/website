@@ -47,7 +47,7 @@ You do not have to use D&D. Several games were built for children and do a bette
 | [No Thank You, Evil!](https://www.amazon.com/dp/B01K1WOE9E?tag=cubecommonw0a-20) | 5 to 9 | Built for kids; simple dice, bright components, a creature called a "snarf" |
 | Hero Kids | 4 to 10 | Very simple, short adventures, one page of rules for players |
 | [Amazing Tales](https://www.amazon.com/dp/9493010015?tag=cubecommonw0a-20) | 4 to 8 | A single die per skill and a story built with the child; parent-and-kid format |
-| [Kids on Bikes](https://www.amazon.com/dp/099767119X?tag=cubecommonw0a-20) | 10+ | Small-town mystery; collaborative town-building that kids love |
+| [Kids on Bikes](https://www.amazon.com/dp/1957311479?tag=cubecommonw0a-20) | 10+ | Small-town mystery; collaborative town-building that kids love |
 | Simplified D&D | 8+ | The real thing, trimmed; good when kids already know the brand |
 | Full D&D (starter set) | 11+ | Standard rules with a patient GM |
 

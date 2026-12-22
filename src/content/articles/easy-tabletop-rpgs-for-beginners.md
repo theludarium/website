@@ -94,7 +94,7 @@ Learn time: an hour for players. Investigative horror in which the characters ar
 | To play tonight with zero setup | Lasers & Feelings, Honey Heist | Almost none |
 | Real tension and scares | Dread | A block tower and a few questions |
 | No one to be in charge | Fiasco | None; the game runs itself |
-| Nostalgia and mystery | [Kids on Bikes](https://www.amazon.com/dp/099767119X?tag=cubecommonw0a-20) | An hour of collaborative town-building |
+| Nostalgia and mystery | [Kids on Bikes](https://www.amazon.com/dp/1957311479?tag=cubecommonw0a-20) | An hour of collaborative town-building |
 | A caper with a crew | [Blades in the Dark](https://www.amazon.com/dp/1613171323?tag=cubecommonw0a-20) | A few hours of reading for the host |
 | Monster hunting with a TV feel | [Monster of the Week](https://www.amazon.com/dp/1613172036?tag=cubecommonw0a-20) | An hour |
 | Classic investigative horror | Call of Cthulhu | A published scenario and a few hours |

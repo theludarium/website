@@ -51,7 +51,7 @@ No. Fantasy is the biggest slice because D&D got there first, but there is a tab
 | Science fiction | [Traveller](https://www.amazon.com/dp/1913076474?tag=cubecommonw0a-20), [Starfinder](https://www.amazon.com/dp/1640786864?tag=cubecommonw0a-20), [Mothership](https://www.amazon.com/dp/B0FNKRNQPR?tag=cubecommonw0a-20) | Spaceships, salvage, things that should not be aboard |
 | Heists and crime | [Blades in the Dark](https://www.amazon.com/dp/1613171323?tag=cubecommonw0a-20) | A crew of scoundrels planning and botching a job |
 | Everyday life and drama | [Fiasco](https://www.amazon.com/dp/1934859397?tag=cubecommonw0a-20), Good Society | Bad decisions, Austen-style romance, no combat at all |
-| Kids and whimsy | [Kids on Bikes](https://www.amazon.com/dp/099767119X?tag=cubecommonw0a-20), [No Thank You Evil](https://www.amazon.com/dp/B01K1WOE9E?tag=cubecommonw0a-20) | Small-town mysteries, Stranger Things in reverse |
+| Kids and whimsy | [Kids on Bikes](https://www.amazon.com/dp/1957311479?tag=cubecommonw0a-20), [No Thank You Evil](https://www.amazon.com/dp/B01K1WOE9E?tag=cubecommonw0a-20) | Small-town mysteries, Stranger Things in reverse |
 
 Some of these are as rules-light as a single page. We ranked the easiest ones in [RPGs that aren't D&D](/articles/easy-tabletop-rpgs-for-beginners/). If dragons leave you cold, that is not a reason to skip the hobby. It is a reason to pick a different book.
 
