@@ -5,6 +5,9 @@ pubDate: 2026-10-20
 category: Togethering
 tags: ["workplace game club", "lunch hour board games", "office game club", "employee resource group games", "workplace social club ideas", "board games at work", "Games for the workplace"]
 draft: false
+heroImage: ../../assets/articles/photos/workplace-game-club.jpg
+heroAlt: "Coworkers eat lunch together at a long table in a bright office."
+heroOnPage: false
 ---
 A workplace game club is the cheapest culture program most companies never run. It costs a shelf of short games and one hour a week. It needs no budget approval beyond a few hundred dollars and no facilitator beyond whoever is willing to send the first calendar invite. And it does what expensive programs struggle to do: it gets people from different teams talking to each other, on purpose, every week.
 

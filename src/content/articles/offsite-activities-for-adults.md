@@ -5,6 +5,9 @@ pubDate: 2026-10-20
 category: Togethering
 tags: ["offsite activities for adults", "corporate offsite ideas", "team offsite activities", "company retreat activities", "team building ideas for adults", "offsite agenda", "Games for the workplace"]
 draft: false
+heroImage: ../../assets/articles/photos/offsite-activities-for-adults.jpg
+heroAlt: "Hikers with backpacks raise their arms together in a forest."
+heroOnPage: false
 ---
 The best offsite activities for adults respect two facts: the people in the room are grown professionals, and they did not ask to be there. Anything that treats them like campers at an orientation will produce polite compliance and private eye-rolling. Anything that gives them a real thing to do together, with a little stakes and a little laughter, will produce the conversations you were hoping for.
 

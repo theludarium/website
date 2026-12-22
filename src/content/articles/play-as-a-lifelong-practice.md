@@ -5,6 +5,8 @@ pubDate: 2026-10-20
 category: Togethering
 tags: ["lifelong play", "play for adults", "benefits of play across the lifespan", "playfulness in adulthood", "how to keep playing as an adult", "play and aging", "Play and longevity"]
 draft: false
+heroImage: ../../assets/articles/photos/play-as-a-lifelong-practice.jpg
+heroAlt: "An adult swings high on a swing above a wide valley."
 ---
 Lifelong play is the idea that play is something you keep doing on purpose, across your whole life, the way you keep sleeping and eating, rather than something children do and adults grow out of. Most adults have absorbed the opposite assumption without ever examining it. Play was for before. Now there is work, and family, and later, maybe, rest.
 

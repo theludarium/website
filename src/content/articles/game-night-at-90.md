@@ -5,6 +5,9 @@ pubDate: 2026-10-20
 category: Togethering
 tags: ["games for 90 year olds", "board games for elderly", "large print card games", "games for seniors with poor eyesight", "easy games for nursing home", "card games for 90 year old", "Play and longevity"]
 draft: false
+heroImage: ../../assets/articles/photos/game-night-at-90.jpg
+heroAlt: "An older woman with white hair smiles warmly."
+heroOnPage: false
 ---
 The best games for 90 year olds are not children's games, and they are not the games a 90-year-old played at 40, played the same way. They are familiar games with the table set up differently: bigger cards, better light, a slower clock, and people who have learned not to rush. Get those right and a game night at 90 looks a lot like a game night at any age. People talk, tease, compete, and stay an hour longer than they meant to.
 

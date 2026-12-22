@@ -5,6 +5,9 @@ pubDate: 2026-10-20
 category: Togethering
 tags: ["psychological safety team activities", "building psychological safety", "team trust exercises", "Amy Edmondson psychological safety", "safe to fail team culture", "team building for trust", "Games for the workplace"]
 draft: false
+heroImage: ../../assets/articles/photos/psychological-safety-team-activities.jpg
+heroAlt: "Many hands stacked together in the middle of a circle."
+heroOnPage: false
 ---
 Most psychological safety team activities try to build trust by talking about trust. That works slowly, if at all. A game table builds it differently: it puts everyone in a situation where mistakes are cheap, visible, and shared, and lets the group discover that nothing bad happens when someone gets it wrong. One hour of that teaches more than a workshop on vulnerability.
 

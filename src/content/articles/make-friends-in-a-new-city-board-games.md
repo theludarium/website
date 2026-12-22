@@ -5,6 +5,9 @@ pubDate: 2026-10-19
 category: Togethering
 tags: ["how to make friends in a new city", "making friends after moving", "board game meetup", "adult friendship", "new in town", "find a game group", "Social benefits of playing in person"]
 draft: false
+heroImage: ../../assets/articles/photos/make-friends-in-a-new-city-board-games.jpg
+heroAlt: "A cyclist rides down a quiet city street."
+heroOnPage: false
 ---
 If you are trying to figure out how to make friends in a new city, the fastest route runs through a table with a board on it. Find the nearest game store or open game night, show up on the same night three weeks in a row, and say yes to whatever is being taught. Within a month you will know a dozen names. Within three, a few of them will be friends.
 

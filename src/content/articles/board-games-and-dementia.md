@@ -5,6 +5,8 @@ pubDate: 2026-10-20
 category: Togethering
 tags: ["board games and dementia", "do board games prevent dementia", "games for brain health", "cognitive decline and games", "mental stimulation and aging", "social activity and dementia risk", "Play and health"]
 draft: false
+heroImage: ../../assets/articles/photos/board-games-and-dementia.jpg
+heroAlt: "An older person's hand fits a piece into a jigsaw puzzle."
 ---
 The short answer is no, nothing has been shown to prevent dementia, and board games are no exception. The longer and more interesting answer is that the research on board games and dementia keeps pointing the same direction: people who play games regularly through middle and later life tend to show slower cognitive decline than people who don't. That is an association, not a cure. But it is a consistent one, and it is worth understanding.
 

@@ -5,6 +5,8 @@ pubDate: 2026-10-31
 category: Togethering
 tags: ["loneliness epidemic", "loneliness statistics", "social isolation", "surgeon general loneliness advisory", "adult friendship", "third places"]
 draft: false
+heroImage: ../../assets/articles/photos/loneliness-epidemic.jpg
+heroAlt: "A person sits alone at a window, in silhouette against a gray sea."
 ---
 The loneliness epidemic is the name for a public health warning: large numbers of people feel lonely or live with few social ties, and that disconnection is linked to real harm to health. In 2023 the U.S. Surgeon General made it official, issuing an advisory that called loneliness and isolation an epidemic. The term is a metaphor, since loneliness is not contagious. But the numbers behind it are serious, and the oldest fix we have is also one of the simplest: seeing the same people, doing the same thing, again and again.
 

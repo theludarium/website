@@ -5,6 +5,8 @@ pubDate: 2026-10-22
 category: Togethering
 tags: ["social prescribing", "what is social prescribing", "social prescribing examples", "link worker", "loneliness and health care", "community activities for health", "Play and health"]
 draft: false
+heroImage: ../../assets/articles/photos/social-prescribing-game-nights.jpg
+heroAlt: "A doctor in a white coat smiles while talking with a patient."
 ---
 In parts of the United Kingdom, a patient who visits a general practitioner feeling low, isolated, or stuck can leave with a referral not to a specialist but to a gardening club, a walking group, or a weekly board game session at the library. The practice is called social prescribing, and it has gone from a fringe idea to a formal part of the National Health Service in about a decade. The United States is starting to catch up.
 

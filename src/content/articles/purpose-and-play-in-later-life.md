@@ -5,6 +5,8 @@ pubDate: 2026-10-20
 category: Togethering
 tags: ["purpose in retirement", "finding purpose after retirement", "sense of purpose and longevity", "meaning in later life", "retirement and mental health", "what to do in retirement", "Play and longevity"]
 draft: false
+heroImage: ../../assets/articles/photos/purpose-and-play-in-later-life.jpg
+heroAlt: "An older man in a cap walks through a garden under a wooden pergola."
 ---
 Purpose in retirement is usually discussed as a problem to solve with a project: a second career, a nonprofit board, a book. Those work for some people. For many, they replace one kind of obligation with another and miss what was actually lost. What most people lose at retirement is not a mission. It is a place to be expected, people who notice when they are gone, and a role that is theirs.
 

@@ -7,6 +7,8 @@ category: Togethering
 tags: ["monthly game night", "new years resolution ideas", "start a game night", "recurring game night", "game night with friends", "resolutions that stick"]
 games: [flip-7, codenames, ticket-to-ride]
 draft: false
+heroImage: ../../assets/articles/photos/start-a-monthly-game-night.jpg
+heroAlt: "A monthly planner lies open with colored pens on top."
 ---
 If your New Year's resolution is to see your friends more, make it a monthly game night. One evening a month, same weekday every time, a few people around a table. It is small enough to keep through a busy year and regular enough to turn a loose circle of friends into a group.
 

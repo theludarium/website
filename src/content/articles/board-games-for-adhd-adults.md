@@ -5,6 +5,8 @@ pubDate: 2026-10-20
 category: Togethering
 tags: ["board games for ADHD adults", "ADHD and board games", "games for adults with ADHD", "ADHD hobbies", "ADHD friendly games", "hyperfocus and games", "Play and health"]
 draft: false
+heroImage: ../../assets/articles/photos/board-games-for-adhd-adults.jpg
+heroAlt: "Two hands bring two puzzle pieces together against the light."
 ---
 Ask a room of adults with ADHD what hobbies have stuck, and board games come up more than you'd expect. Not every game, and not for everyone, but the pattern is consistent enough to be worth explaining. Board games for ADHD adults seem to work for reasons that follow directly from how attention operates when it is hard to steer: structure, novelty, immediate feedback, and other people in the room.
 

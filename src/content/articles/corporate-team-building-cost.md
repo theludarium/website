@@ -5,6 +5,9 @@ pubDate: 2026-10-22
 category: Togethering
 tags: ["corporate team building cost", "team building event pricing", "corporate game night cost", "team building budget per person", "hosted game night price", "offsite activity cost", "Games for the workplace"]
 draft: false
+heroImage: ../../assets/articles/photos/corporate-team-building-cost.jpg
+heroAlt: "A calculator rests on a page of handwritten figures."
+heroOnPage: false
 ---
 Corporate team building cost is one of those numbers that vendors avoid putting on a website, which makes budgeting hard for the HR lead who just needs a figure for the spreadsheet. This article gives you one. More precisely, it gives you several ranges, from a do-it-yourself game night to a fully hosted event, with an explanation of what moves the price.
 

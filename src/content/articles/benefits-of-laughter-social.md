@@ -5,6 +5,9 @@ pubDate: 2026-10-20
 category: Togethering
 tags: ["benefits of laughter social", "laughter and social bonding", "why do we laugh with friends", "laughter and stress", "shared humor", "laughter and endorphins", "Play and health"]
 draft: false
+heroImage: ../../assets/articles/photos/benefits-of-laughter-social.jpg
+heroAlt: "Three friends laugh hard, heads together."
+heroOnPage: false
 ---
 Spend an evening at any game table and you will notice that most of the laughter has nothing to do with jokes. Someone draws the worst possible card. Someone's clue in [Codenames](https://www.amazon.com/dp/B014Q1XX9S?tag=cubecommonw0a-20) leads the whole team to the assassin. Someone confidently places a tile in the wrong spot and refuses to admit it. The social benefits of laughter are mostly about this kind, the shared, spontaneous kind, and the research suggests it does more for a group than almost anything else people do together.
 

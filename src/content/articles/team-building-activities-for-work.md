@@ -5,6 +5,8 @@ pubDate: 2026-10-31
 category: Togethering
 tags: ["team building activities for work", "team building activities", "team bonding activities for work", "team building ideas for work", "5 minute team building activities", "team building activities for small groups", "virtual team building games"]
 draft: false
+heroImage: ../../assets/articles/photos/team-building-activities-for-work.jpg
+heroAlt: "Four coworkers laugh around a laptop in a brick-walled office."
 ---
 The best team building activities for work fit the time you actually have, give everyone a shared task, and end with a few minutes of talking about what happened. A five minute opener, a 30 minute game, and a half-day offsite are different tools. Pick by the clock first, then by group size, then by whether your team is in the room or on a call.
 

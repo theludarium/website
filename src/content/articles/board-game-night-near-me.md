@@ -5,6 +5,8 @@ pubDate: 2026-10-20
 category: Togethering
 tags: ["board game night near me", "public board game night", "open game night", "board game meetup", "where to play board games with strangers", "how to find a board game group", "Game lounges and third places"]
 draft: false
+heroImage: ../../assets/articles/photos/board-game-night-near-me.jpg
+heroAlt: "A cork notice board covered in pinned notes and flyers."
 ---
 If you have typed "board game night near me" into a search bar, you already know the hard part: the results are mostly stores selling games and a few event listings from 2019. Public game nights exist in almost every city, but they live in places search engines index poorly. This article tells you where to look, how to tell a good one from a bad one, and what to do when you walk in alone and do not know anyone.
 

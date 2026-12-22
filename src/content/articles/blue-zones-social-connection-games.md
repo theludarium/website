@@ -5,6 +5,8 @@ pubDate: 2026-10-20
 category: Togethering
 tags: ["Blue Zones social connection", "Blue Zones longevity", "Blue Zones habits", "moai Okinawa", "Sardinia longevity", "social rituals and aging", "Play and health"]
 draft: false
+heroImage: ../../assets/articles/photos/blue-zones-social-connection-games.jpg
+heroAlt: "Older men in caps sit close together around an outdoor table."
 ---
 When people talk about the Blue Zones, they talk about beans, olive oil, and walking up hills. They rarely mention that in Sardinia, the old men meet in the plaza every afternoon to play cards. Blue Zones social connection is the part of the longevity story that gets the least attention and may matter the most, and it often takes the form of a game.
 

@@ -7,6 +7,9 @@ updatedDate: 2026-11-17
 category: Togethering
 tags: ["team building games for work", "team building board games", "board games for team building", "new hire team building", "office board games", "board games for coworkers", "team bonding games", "games for team meetings", "Games for the workplace"]
 draft: false
+heroImage: ../../assets/articles/photos/team-building-board-games.jpg
+heroAlt: "A group shares a round table, seen from above."
+heroOnPage: false
 ---
 The best team building games for work are board games, and they share one trait: nobody at the table remembers that they are supposed to be bonding. They are too busy trying to guess a clue, pass a hand of cards without talking, or keep a city from falling. The teamwork happens anyway. That is the whole trick.
 

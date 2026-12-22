@@ -5,6 +5,9 @@ pubDate: 2026-10-20
 category: Togethering
 tags: ["retirement community activities", "senior living activity ideas", "game night for seniors", "activity director game ideas", "assisted living board games", "resident engagement programs", "Play and longevity"]
 draft: false
+heroImage: ../../assets/articles/photos/game-programs-retirement-communities.jpg
+heroAlt: "Older women knit and chat at a table with a younger helper."
+heroOnPage: false
 ---
 Game programs are the most common retirement community activities on any calendar and, in our experience, the most unevenly run. One community has a Tuesday euchre table that has met for eleven years and would riot if cancelled. The one down the road has "Game Time, 2:00, Activity Room" and three people who wander in for the cookies. The games are the same. The program is not.
 
