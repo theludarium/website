@@ -60,6 +60,7 @@ The pages moved from `/cube-commonwealth/drafts/` to `/cube-commonwealth/lineup/
 | Path | Source file | For | Search | Milestone |
 | --- | --- | --- | --- | --- |
 | `/cube-commonwealth/lineup/` | `src/pages/cube-commonwealth/lineup/index.astro` | home, join, player, anyone watching | indexed and in the sitemap since 2026-12-22 | M1 |
+| `/cube-commonwealth/lineup/guide/` | `src/pages/cube-commonwealth/lineup/guide/index.astro` | the user guide for players and hosts: words and pictures of the real screens, no script of its own (section 2.5) | indexed and in the sitemap since 2026-12-22 | after M3 |
 | `/cube-commonwealth/lineup/host/` | `src/pages/cube-commonwealth/lineup/host/index.astro` | host console; print in M3 | noindex | M1 |
 | `/cube-commonwealth/lineup/new/` | `src/pages/cube-commonwealth/lineup/new/index.astro` | start a draft; the only page with Turnstile | noindex | M1 |
 | `/cube-commonwealth/lineup/gallery/` | `src/pages/cube-commonwealth/lineup/gallery/index.astro` | every screen drawn from recorded snapshots, for review; unlinked | noindex | M1 |
@@ -70,7 +71,7 @@ The pages moved from `/cube-commonwealth/drafts/` to `/cube-commonwealth/lineup/
 | `/cube-commonwealth/where-we-play/admin/drafts/` | `src/pages/cube-commonwealth/where-we-play/admin/drafts.astro` | the owner, behind the existing Access policy | noindex | M3 |
 | `/drafts` | one line in `public/_redirects`, 301 to `/cube-commonwealth/lineup/` | the short typed address on the door sign | not a page | M3, if the owner says yes (question 4) |
 
-Static output cannot build a page per draft, so the slug lives in the fragment and one file serves every draft. Every drafts page went in `NOT_IN_SITEMAP` in `astro.config.mjs` and carried `noindex` while `DRAFTS_APP.listed` was false. `listed` is on since 2026-12-22 (the owner's word), and it indexes the home page only: the home view left `NOT_IN_SITEMAP`, lost `noindex` and joined the site search under the Play section (`data-pagefind-body` on the layout's main area, only when the page is indexed). The other four pages keep `noindex`, stay in `NOT_IN_SITEMAP` and carry no search mark: they are tools for hosts, a review gallery and a screen for the room, and none has words a searcher needs. The home view's static HTML holds no draft data. A draft's title and names are drawn by script from the slug in the fragment, which search engines do not send, so no draft and no player name can be indexed.
+Static output cannot build a page per draft, so the slug lives in the fragment and one file serves every draft. Every drafts page went in `NOT_IN_SITEMAP` in `astro.config.mjs` and carried `noindex` while `DRAFTS_APP.listed` was false. `listed` is on since 2026-12-22 (the owner's word), and it indexes two pages: the home view left `NOT_IN_SITEMAP`, lost `noindex` and joined the site search under the Play section (`data-pagefind-body` on the layout's main area, only when the page is indexed), and the user guide (section 2.5) was added the same day on the same terms. The other four pages keep `noindex`, stay in `NOT_IN_SITEMAP` and carry no search mark: they are tools for hosts, a review gallery and a screen for the room, and none has words a searcher needs. The home view's static HTML holds no draft data. The guide's pictures hold only the invented practice night, and the site search skips them. A draft's title and names are drawn by script from the slug in the fragment, which search engines do not send, so no draft and no player name can be indexed.
 
 ### 2.2 The fragment
 
@@ -130,6 +131,27 @@ Host page:
 - **Cookie only.** A player who lost the address types the door code again. The lookup finds the draft, the snapshot carries `me`, and they are in with no name step.
 - **The installed app.** Its start page is the home view. On iPhone the app has its own storage, so its list starts empty; cookies are copied at install, so a typed code brings the player straight back. In standalone mode the home view shows "Paste a link" open, which takes a join link or a host link from this origin.
 - **Hosts.** Section 4.1 makes saving the host link a real step, because Safari can clear script storage after 7 days without a visit.
+
+### 2.5 The user guide
+
+`/cube-commonwealth/lineup/guide/` is one reading page for people standing in a game store with a phone in hand (the owner asked for it on 2026-12-22). It is the second Lineup page that search engines and the site search read. It sits on `DraftsLayout` as page kind `guide`, so it has the bar, the foot and the strict policy of section 7.2, and it opens inside the installed app.
+
+- **Outline.** A hero with the app icon and three ways on ("Open the Lineup", "I am playing", "I am hosting"); the contents; "Draft night in five steps"; the player guide (join, rank, seat, pairings, results, standings, a second phone, after the night); the host guide in the order of a real night, with a host checklist card; the room (big screen and printed sheets); Add to Home Screen; the trouble messages; privacy in brief, which says only what `/privacy/` says; and a closing line with links back to the app, the hub, the Cube Library and the events calendar.
+- **No script.** The page ships no script of its own: the contents are plain links to section ids. The build check gives it a budget of 2 KB, which holds `boot.js` and nothing else, so a script added later fails the build until someone decides it is worth it.
+- **Real pictures.** `src/lib/drafts/client/guide.ts` draws twelve screens at build time with the same pure renders the pages use (`renderPlayer`, `renderHost`, `renderScreen`, `printSheets`, `installSheet`), from the recorded night in `fixtures.ts`. It sets nested parts into their holders, wraps each paint in a phone frame, and gives every id a prefix per picture. The door shown is the invented one the gallery uses; no host link is ever in a model. No entry script imports the file, so the recorded night reaches no page bundle.
+- **Inert.** Each picture sits in a box marked `inert`, `aria-hidden="true"` and `data-pagefind-ignore`, inside a `figure` whose caption says what it shows. So no control in a picture can be tapped or focused, screen readers hear the caption, and the invented names stay out of the site search.
+- **Phones on a laptop.** The app's style sheets lay a screen out by the width of the window. A picture is a phone whatever the window, so `src/styles/drafts/guide.css` sets the laptop rules back by name under `.dr-gd-phone`. A new laptop rule in a sheet the guide loads may need a line there. The big screen picture carries the dark role colors in both themes, since the real screen is always dark. The values are not copied: `src/styles/tokens.css` names `.dr-gd-tv` beside the dark theme.
+- **Print.** `guide.css` ends with the page's own print rules for US Letter: no bar and no contents, three steps to a row, every box a plain block so nothing overlaps at a page end (a picture prints under its words), paper colors whatever the reader's theme, the bars and tabs of the phone pictures kept, the Fan Content note kept. Previewed as a PDF from Chrome on 2026-12-22. They are held to `[data-drafts-page='guide']`, because `print.css` (loaded for the door sign picture) hides the foot and breaks a page after every sheet.
+- **Section ids.** The page declares its anchors once, in `A`, and sets every id and every in-page link from it. Ids are expressions for that reason, so `SHELL_IDS` (section 11.1) stays the two ids the shells hold.
+
+**Keeping it true.** The guide names buttons, tabs and messages in the app's own words. Each one is marked in the page: `<b class="dr-gd-ui">` for a label and `<q class="dr-gd-say">` for a sentence. `tests/drafts/client/guide.test.ts` looks every marked string up in the source of the renders, the label tables, the engine's sentences and the page scripts, and in the words of the pictures. When a label changes:
+
+1. The pictures change by themselves at the next build.
+2. The test names each marked string that is no longer in the app. Change those words in the guide.
+3. A label that is put together at run time, such as a pod number inside a button, is in no source file. Name it in plain words, without the mark.
+4. Read the sentences around the change. The test checks the quoted words, not the claims beside them.
+
+The same test holds what the page must never carry: a price, a paid feature, an email form, an affiliate link, another app's name, anything about a lounge, the value or shape of the host key, and a dash character.
 
 ## 3. The player page
 

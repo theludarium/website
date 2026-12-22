@@ -122,7 +122,9 @@
   }
 }
 
-:root[data-theme='dark'] {
+/* .dr-gd-tv is the picture of the Lineup big screen in its user guide: dark in both themes, like the screen itself. */
+:root[data-theme='dark'],
+.dr-gd-tv {
   --color-bg: #1c140f;
   --color-surface: #2b1e16;
   --color-surface-alt: #352820;

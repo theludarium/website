@@ -4,14 +4,14 @@
 // Listed since 2026-12-22: this is the one Lineup page search engines and the site search read. Its static HTML
 // holds no draft data: the hero words, a picture of the invented demo table (kept out of the site search), and
 // the noscript line. A draft's title and names are only ever drawn by script, from a slug in the fragment.
-// Static here: the one h1, the home hero with its picture, and the noscript line. Everything else is drawn by the
+// Static here: the one h1, the home hero with its picture and its link to the user guide, and the noscript line. Everything else is drawn by the
 // entry into the `main` part and the frame's parts in DraftsLayout. `boot.js` hides the hero when the address names
 // a draft, so a scanned link never shows the home view first.
 // The hero picture is the first frame of the demo, drawn at build time by `podTable` on lane I's data. Until both
 // are real it falls back to a plain felt table drawn here, so the page always has a picture and needs no script.
 // Spec: docs/drafts/PAGES.md sections 2.1, 3.2, 5.6 and 14.
 import DraftsLayout from '@/layouts/DraftsLayout.astro';
-import { DRAFTS_APP } from '@/lib/drafts/client/app';
+import { DRAFTS_APP, PAGES } from '@/lib/drafts/client/app';
 import { demoHero } from '@/lib/drafts/client/demo-night';
 import { podTable } from '@/lib/drafts/client/render-pod';
 import '@/styles/drafts/pod.css';
@@ -52,6 +52,7 @@ const chairs = Array.from({ length: CHAIRS }, (_, seat) => {
         <p class="eyebrow dr-hero__eyebrow">Draft night, sorted</p>
         <h1 class="dr-h1">{DRAFTS_APP.name}</h1>
         <p class="dr-hero__line">For Cube Commonwealth draft nights. Type the door code, rank the Cubes and find your seat at the table.</p>
+        <p class="dr-hero__line dr-hero__guide"><a class="text-link" href={PAGES.guide}>Read the user guide</a></p>
       </div>
       <div class="dr-hero__art" aria-hidden="true" data-pagefind-ignore>
         {

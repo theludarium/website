@@ -32,7 +32,7 @@ export const DRAFTS_APP = {
   installable: true,
   /**
    * Indexing of the home view, the sitemap, site search and the cards that link here. On since 2026-12-22, at the
-   * owner's word. Only the home view is ever listed: host, new, screen and gallery stay out of search.
+   * owner's word. Only the home view and the user guide are ever listed: host, new, screen and gallery stay out of search.
    */
   listed: true,
 } as const;
@@ -54,6 +54,8 @@ export const PAGES = {
   create: '/cube-commonwealth/lineup/new/',
   screen: '/cube-commonwealth/lineup/screen/',
   gallery: '/cube-commonwealth/lineup/gallery/',
+  /** The user guide: a reading page with pictures of the screens, drawn at build time. It runs no script of its own. */
+  guide: '/cube-commonwealth/lineup/guide/',
 } as const;
 
 /** The routes the pages call. `cubes` is the Cube Library's public list, a site route. */

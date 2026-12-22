@@ -120,7 +120,10 @@ const lineupListed: boolean = DRAFTS_APP.listed;
               <h3 id="cc-lineup-title">Find your seat on draft night</h3>
               <p>Type the door code on your phone and rank the Cubes. Then see your seat, your pairings, and the standings. Free, with no account.</p>
             </div>
-            <a class="button button--ghost" href={PAGES.home}>Open the Lineup</a>
+            <p class="cc-lineup__links">
+              <a class="button button--ghost" href={PAGES.home}>Open the Lineup</a>
+              <a class="cc-lineup__guide" href={PAGES.guide}>User guide</a>
+            </p>
           </article>
         )
       }
@@ -388,6 +391,22 @@ const lineupListed: boolean = DRAFTS_APP.listed;
   .cc-events > div,
   .cc-lineup > div {
     flex: 1 1 22rem;
+  }
+
+  /* The Lineup card has a quiet second link beside its button: the user guide. */
+  .cc-lineup .cc-lineup__links {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-2) var(--space-5);
+    margin: 0;
+  }
+
+  .cc-lineup__guide {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    font-weight: 650;
   }
 
   /* The three cards stack at the same width, so they always match. */

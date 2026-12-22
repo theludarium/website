@@ -29,10 +29,16 @@ export const CREATE_PAGE = `${DRAFTS_PATH}new/`;
 /** The player page, the only one that may hold a dynamic import (the home demo). */
 export const PLAYER_PAGE = DRAFTS_PATH;
 
+/** The user guide, a reading page with no script of its own. */
+export const GUIDE_PAGE = `${DRAFTS_PATH}guide/`;
+
+/** The pages search may read once the owner lists them: the home view and the user guide. Every other page never is. */
+export const INDEXED_PAGES = [PLAYER_PAGE, GUIDE_PAGE];
+
 /** The owner's drafts page. It lives outside the drafts path and never reaches search or the sitemap. */
 export const OWNER_PAGE = '/cube-commonwealth/where-we-play/admin/drafts/';
 
-/** Script budgets in gzipped bytes, by page (section 11.2). A page with no row gets the smallest budget. */
+/** Script budgets in gzipped bytes, by page (section 11.2). A page with no row gets the smallest budget. The user guide has its own, far smaller: `GUIDE_BUDGET`. */
 export const BUDGETS = {
   [DRAFTS_PATH]: 67 * 1024,
   [`${DRAFTS_PATH}host/`]: 130 * 1024,
@@ -41,8 +47,12 @@ export const BUDGETS = {
   [`${DRAFTS_PATH}screen/`]: 51 * 1024,
 };
 
+/** The user guide ships no script of its own. Its budget holds the first-paint file, `boot.js`, and nothing else. */
+export const GUIDE_BUDGET = 2 * 1024;
+
 /** The budget for a page. */
 export function budgetFor(page) {
+  if (page === GUIDE_PAGE) return GUIDE_BUDGET;
   return BUDGETS[page] ?? Math.min(...Object.values(BUDGETS));
 }
 
@@ -168,18 +178,20 @@ export function scanPage(html, page, isBuilt) {
 
 /**
  * The search faults of one drafts page. Nothing is indexed until the owner turns `listed` on, and then only the
- * home view is (section 2.1). So every other page must carry a robots tag that says noindex, and the site search
- * must not read it. Once listed, the home view must carry neither a noindex tag nor be hidden from the site search.
+ * home view and the user guide are (section 2.1). So every other page must carry a robots tag that says noindex, and
+ * the site search must not read it. Once listed, the home view and the guide must carry no noindex tag and must be
+ * open to the site search.
  */
 export function scanIndexing(html, page, listed) {
   const tags = tagsOf(html);
   const robots = tags.filter((tag) => /^<meta\b/i.test(tag) && (attr(tag, 'name') ?? '').toLowerCase() === 'robots');
   const hidden = robots.some((tag) => /\bnoindex\b/i.test(attr(tag, 'content') ?? ''));
   const searched = tags.some((tag) => attr(tag, 'data-pagefind-body') !== null);
-  if (listed && page === PLAYER_PAGE) {
+  if (listed && INDEXED_PAGES.includes(page)) {
+    const what = page === PLAYER_PAGE ? 'the home view' : 'the user guide';
     const faults = [];
-    if (hidden) faults.push('a robots noindex tag; the home view is listed and must be open to search');
-    if (!searched) faults.push('no data-pagefind-body mark; the home view is listed and the site search must read it');
+    if (hidden) faults.push(`a robots noindex tag; ${what} is listed and must be open to search`);
+    if (!searched) faults.push(`no data-pagefind-body mark; ${what} is listed and the site search must read it`);
     return faults;
   }
   const faults = [];
@@ -202,18 +214,19 @@ function sitemapPaths(xml) {
 }
 
 /**
- * The paths a sitemap file names that it must not: every drafts page while unlisted, every one but home after, and
- * the owner's page always.
+ * The paths a sitemap file names that it must not: every drafts page while unlisted, every one but the home view and
+ * the user guide after, and the owner's page always.
  */
 export function scanSitemap(xml, listed) {
-  const found = [...sitemapPaths(xml)].filter((path) => path === OWNER_PAGE || (path.startsWith(DRAFTS_PATH) && !(listed && path === PLAYER_PAGE)));
+  const found = [...sitemapPaths(xml)].filter((path) => path === OWNER_PAGE || (path.startsWith(DRAFTS_PATH) && !(listed && INDEXED_PAGES.includes(path))));
   return found.map((path) => `the sitemap names ${path}`);
 }
 
-/** Once listed, some sitemap file must name the home view. Takes the text of every sitemap file of the build. */
+/** Once listed, some sitemap file must name the home view, and one must name the user guide. Takes the text of every sitemap file of the build. */
 export function scanSitemapHome(xmls, listed) {
-  if (!listed || xmls.some((xml) => sitemapPaths(xml).has(PLAYER_PAGE))) return [];
-  return [`no sitemap names ${PLAYER_PAGE}; the home view is listed`];
+  if (!listed) return [];
+  const named = (page) => xmls.some((xml) => sitemapPaths(xml).has(page));
+  return INDEXED_PAGES.filter((page) => !named(page)).map((page) => `no sitemap names ${page}; ${page === PLAYER_PAGE ? 'the home view' : 'the user guide'} is listed`);
 }
 
 /** Faults in one style sheet. The policy allows no `data:` picture or font. */

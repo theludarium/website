@@ -212,9 +212,12 @@ test('no page shell writes markup with a script or an event attribute', () => {
   }
 });
 
-test('markup set at build time comes only from the table picture on the home shell', () => {
+test('markup set at build time comes only from the table picture on the home shell and the screen pictures of the user guide', () => {
   const users = ASTRO_FILES.filter((path) => /set:html/.test(read(path)));
-  assert.deepEqual(users, ['src/pages/cube-commonwealth/lineup/index.astro']);
+  assert.deepEqual(users.sort(), ['src/pages/cube-commonwealth/lineup/guide/index.astro', 'src/pages/cube-commonwealth/lineup/index.astro']);
+  // Every such use sets a string a pure render made at build time: the table picture, or a picture from guide.ts.
+  const guide = read('src/pages/cube-commonwealth/lineup/guide/index.astro');
+  for (const match of guide.matchAll(/set:html=\{([^}]*)\}/g)) assert.match(match[1], /^(icon|screens\.[a-zA-Z]+|screens\[[a-z.]+\])$/, `the guide sets ${match[1]}`);
 });
 
 test('no console call names a token, a key or a door code', () => {
@@ -323,7 +326,9 @@ test('the layout carries no site chrome, and the head tags the build needs', () 
   assert.match(layout, /<meta name="description" content=\{description\} \/>/);
   assert.match(layout, /<link rel="canonical" href=\{canonical\} \/>/);
   assert.match(layout, /\{noindex && <meta name="robots" content="noindex" \/>\}/);
-  assert.match(read(LAYOUT), /const noindex = !\(listed && page === 'player'\);/, 'only the home view is ever indexed');
+  assert.match(read(LAYOUT), /const noindex = !\(listed && \(page === 'player' \|\| page === 'guide'\)\);/, 'only the home view and the user guide are ever indexed');
+  assert.match(read(LAYOUT), /const app = page !== 'gallery' && page !== 'guide';/, 'the guide is a reading page: no dock, no sheet, no live region');
+  assert.match(layout, /<a href=\{PAGES\.guide\}>User guide<\/a>/, 'every Lineup page links the guide from its foot');
   // The site search reads a page only when it is indexed, under the section its path gives, as on the site layout.
   assert.match(read(LAYOUT), /const section = noindex \? undefined : `section:\$\{searchSection\(Astro\.url\.pathname\)\}`;/);
   assert.match(layout, /<main id="dr-main"[^>]* data-pagefind-body=\{section \? true : undefined\} data-pagefind-filter=\{section\} data-pagefind-meta=\{section\}>/);
@@ -362,12 +367,13 @@ test('page links in the shells are plain paths with no query string', () => {
 
 // ---------- linked and listed (2026-12-22) ----------
 
-test('only the home view left the list of pages kept out of the sitemap', () => {
+test('only the home view and the user guide are left off the list of pages kept out of the sitemap', () => {
   const config = read('astro.config.mjs');
   const list = config.slice(config.indexOf('const NOT_IN_SITEMAP = ['), config.indexOf('];', config.indexOf('const NOT_IN_SITEMAP = [')));
   const kept = new Set([...list.matchAll(/'(\/[^']*)'/g)].map((match) => match[1]));
   assert.ok(kept.size > 20, 'the list was read');
   assert.ok(!kept.has('/cube-commonwealth/lineup/'), 'the home view is in the sitemap');
+  assert.ok(!kept.has('/cube-commonwealth/lineup/guide/'), 'the user guide is in the sitemap');
   for (const path of ['host/', 'new/', 'gallery/', 'screen/']) assert.ok(kept.has(`/cube-commonwealth/lineup/${path}`), `${path} stays out of the sitemap`);
   assert.ok(kept.has('/cube-commonwealth/where-we-play/admin/drafts/'), 'the owner page stays out of the sitemap');
   assert.match(read('src/pages/cube-commonwealth/where-we-play/admin/drafts.astro'), /<BaseLayout title="Drafts" description="[^"]+" noindex>/);

@@ -1,0 +1,851 @@
+/*
+  The Lineup user guide (/cube-commonwealth/lineup/guide/): a reading page with pictures of the real screens.
+  Markup: src/pages/cube-commonwealth/lineup/guide/index.astro. Pictures: src/lib/drafts/client/guide.ts.
+  Every class starts with .dr-gd-. Colors are the role tokens, so light and dark come for free. Lamplight is on the
+  one main button only; section rules and step tiles are Felt Green. Nothing moves. No url() and no image files.
+
+    .dr-gd                 the page: the hero, then the contents beside the sections
+    .dr-gd-hero            the app icon, the heading and the three ways on
+    .dr-gd-toc             the contents: a plain list on a phone, pinned beside the text on a laptop
+    .dr-gd-sec             one section, under a Felt Green rule
+    .dr-gd-steps           draft night in five steps, one card each
+    .dr-gd-hex             the hex tile that numbers a step
+    .dr-gd-part            one part of a section: its heading and its words, with a picture beside when it has one
+    .dr-gd-fig             a picture of a screen with its caption
+    .dr-gd-art             the picture itself: inert, hidden from screen readers and from the site search
+    .dr-gd-phone           a phone frame (on a .dr-frame), cut to one screen's height
+    .dr-gd-sheet           a sheet as it rises over a screen
+    .dr-gd-tv              the big screen, always dark
+    .dr-gd-paper           one printed sheet
+    .dr-gd-check           the host checklist card
+    .dr-gd-ui              a button, tab or heading named as the app writes it
+    .dr-gd-say             a sentence quoted as the app writes it
+    .dr-gd-table           the trouble table
+
+  The pictures are the app's own markup, so the app's style sheets draw them. Those sheets lay a screen out by the
+  width of the window. A picture is a phone whatever the window, so the laptop rules are set back here, by name.
+  Spec: docs/drafts/PAGES.md section 2.5.
+*/
+
+/* ---------- the page ---------- */
+
+.dr-gd {
+  display: grid;
+  gap: var(--space-7);
+}
+
+.dr-gd :where(h2, h3, h4) {
+  scroll-margin-top: calc(48px + var(--space-5));
+}
+
+.dr-gd :where(p, ul, ol) {
+  margin-block: 0;
+}
+
+/* ---------- the hero ---------- */
+
+.dr-gd-hero {
+  display: grid;
+  gap: var(--space-5);
+  justify-items: start;
+  padding-block: var(--space-5) var(--space-2);
+}
+
+.dr-gd-hero__icon {
+  width: 5.5rem;
+  border-radius: 22%;
+  box-shadow: var(--shadow-md);
+  overflow: hidden;
+}
+
+.dr-gd-hero__icon > svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.dr-gd-hero__words {
+  display: grid;
+  gap: var(--space-3);
+  min-width: 0;
+}
+
+.dr-gd-hero__line,
+.dr-gd-hero__note {
+  max-width: 40rem;
+}
+
+.dr-gd-hero .eyebrow {
+  margin: 0;
+}
+
+.dr-gd-h1 {
+  margin: 0;
+  font-size: var(--text-4xl);
+  line-height: var(--leading-tight);
+  text-wrap: balance;
+}
+
+.dr-gd-hero__line {
+  font-size: var(--text-lg);
+  line-height: var(--leading-snug);
+  color: var(--color-text-muted);
+}
+
+.dr-gd-hero__ways {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+
+.dr-gd-hero__note {
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+}
+
+@media (min-width: 48rem) {
+  .dr-gd-hero {
+    grid-template-columns: auto minmax(0, 1fr);
+    column-gap: var(--space-6);
+    align-items: start;
+    padding-block: var(--space-7) var(--space-4);
+  }
+
+  .dr-gd-hero__icon {
+    width: 8rem;
+  }
+}
+
+/* ---------- the contents ---------- */
+
+.dr-gd-body {
+  display: grid;
+  gap: var(--space-7);
+  min-width: 0;
+}
+
+.dr-gd-toc {
+  padding: var(--space-4) var(--space-5);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+}
+
+.dr-gd-toc__title {
+  margin: 0 0 var(--space-1);
+  font-family: var(--font-body);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+
+.dr-gd-toc__list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.dr-gd-toc__list a {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  padding-block: var(--space-2);
+  font-weight: 600;
+  line-height: var(--leading-snug);
+  text-decoration: none;
+}
+
+.dr-gd-toc__list a:hover {
+  text-decoration: underline;
+}
+
+.dr-gd-main {
+  display: grid;
+  gap: var(--space-8);
+  min-width: 0;
+}
+
+@media (min-width: 64rem) {
+  .dr-gd-body {
+    grid-template-columns: 14rem minmax(0, 1fr);
+    column-gap: var(--space-7);
+    align-items: start;
+  }
+
+  .dr-gd-toc {
+    position: sticky;
+    top: calc(48px + var(--space-5));
+    padding: var(--space-4);
+  }
+
+  .dr-gd-toc__list a {
+    font-size: var(--text-sm);
+  }
+}
+
+/* ---------- a section ---------- */
+
+.dr-gd-sec {
+  display: grid;
+  gap: var(--space-6);
+  min-width: 0;
+  padding-top: var(--space-6);
+  border-top: 3px solid var(--color-primary);
+}
+
+.dr-gd-sec__head {
+  display: grid;
+  gap: var(--space-3);
+  max-width: 42rem;
+}
+
+.dr-gd-sec__head h2 {
+  margin: 0;
+  font-size: var(--text-3xl);
+  line-height: var(--leading-tight);
+  text-wrap: balance;
+}
+
+.dr-gd-sec__head p {
+  font-size: var(--text-lg);
+  line-height: var(--leading-snug);
+  color: var(--color-text-muted);
+}
+
+/* ---------- the five steps ---------- */
+
+.dr-gd-steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr));
+  gap: var(--space-5);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.dr-gd-step {
+  display: grid;
+  grid-template-rows: auto 1fr;
+  gap: var(--space-4);
+  min-width: 0;
+  padding: var(--space-5);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+}
+
+.dr-gd-step__words {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: var(--space-2) var(--space-3);
+  align-items: center;
+}
+
+.dr-gd-step__words h3 {
+  margin: 0;
+  font-size: var(--text-xl);
+  line-height: var(--leading-tight);
+}
+
+.dr-gd-step__words p {
+  grid-column: 1 / -1;
+  color: var(--color-text-muted);
+}
+
+.dr-gd-hex {
+  flex: none;
+  width: 2.75rem;
+  height: auto;
+}
+
+.dr-gd-hex path {
+  fill: var(--color-primary);
+}
+
+.dr-gd-hex text {
+  fill: var(--color-on-primary);
+  font-family: var(--font-display);
+  font-size: 26px;
+  font-weight: 700;
+  text-anchor: middle;
+  dominant-baseline: central;
+}
+
+/* ---------- a part of a section ---------- */
+
+.dr-gd-parts {
+  display: grid;
+  gap: var(--space-7);
+}
+
+.dr-gd-part {
+  display: grid;
+  gap: var(--space-5);
+  min-width: 0;
+}
+
+.dr-gd-part__words {
+  display: grid;
+  gap: var(--space-3);
+  align-content: start;
+  max-width: 42rem;
+  min-width: 0;
+  line-height: var(--leading-body);
+}
+
+.dr-gd-part__words h3 {
+  margin: 0;
+  font-size: var(--text-2xl);
+  line-height: var(--leading-tight);
+}
+
+.dr-gd-part__words > h3:not(:first-child) {
+  margin-top: var(--space-4);
+}
+
+.dr-gd-part__words h4 {
+  margin: var(--space-2) 0 0;
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  font-weight: 700;
+}
+
+.dr-gd-part__words :where(ul, ol) {
+  display: grid;
+  gap: var(--space-2);
+  padding-left: 1.25em;
+}
+
+@media (min-width: 52rem) {
+  .dr-gd-part--pic {
+    grid-template-columns: minmax(0, 1fr) auto;
+    column-gap: var(--space-6);
+    align-items: start;
+  }
+}
+
+/* ---------- words the app writes ---------- */
+
+.dr-gd-ui {
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.dr-gd-say {
+  quotes: '\201C' '\201D';
+  font-style: italic;
+}
+
+/* ---------- pictures ---------- */
+
+.dr-gd-fig {
+  display: grid;
+  gap: var(--space-3);
+  justify-items: center;
+  margin: 0;
+  min-width: 0;
+}
+
+.dr-gd-fig figcaption {
+  max-width: 22rem;
+  font-size: var(--text-sm);
+  line-height: var(--leading-snug);
+  color: var(--color-text-muted);
+  text-align: center;
+}
+
+.dr-gd-fig--wide figcaption {
+  max-width: 34rem;
+}
+
+/* A picture is looked at, never used: the page marks it inert, and nothing in it takes a pointer. */
+.dr-gd-art {
+  max-width: 100%;
+  min-width: 0;
+  pointer-events: none;
+  user-select: none;
+  zoom: 0.72;
+}
+
+.dr-gd-art--sheet {
+  zoom: 0.8;
+}
+
+.dr-gd-art--tv {
+  zoom: 0.6;
+  width: 100%;
+}
+
+.dr-gd-art--paper {
+  zoom: 0.36;
+}
+
+@media (min-width: 30rem) {
+  .dr-gd-art--paper {
+    zoom: 0.5;
+  }
+}
+
+.dr-gd-phone {
+  height: 660px;
+  min-height: 0;
+  border-width: 2px;
+  border-color: var(--color-stone);
+  box-shadow: var(--shadow-md);
+}
+
+.dr-gd-phone .dr-frame__main {
+  min-height: 0;
+  overflow: hidden;
+}
+
+.dr-gd-phone .dr-bar,
+.dr-gd-phone .dr-strip,
+.dr-gd-phone .dr-dock {
+  position: static;
+}
+
+.dr-gd-phone .dr-bar {
+  padding-top: 0;
+}
+
+.dr-gd-phone .dr-bar__slot:empty {
+  display: none;
+}
+
+.dr-gd-phone .dr-bar__slot:not(:empty) + .dr-bar__name {
+  display: none;
+}
+
+.dr-gd-sheet {
+  width: 390px;
+  max-width: 100%;
+  padding: var(--space-5);
+  border: 2px solid var(--color-stone);
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-md);
+}
+
+/* A phone is narrow whatever the window: the laptop layouts of the app's sheets are set back. */
+.dr-app .dr-gd-phone .card,
+.dr-app .dr-gd-sheet .card {
+  padding: 1.25rem;
+}
+
+.dr-gd-phone .dr-p-aside--wide,
+.dr-gd-phone .dr-h-side,
+.dr-gd-phone .dr-pod-stand .dr-pod-stand__wide {
+  display: none;
+}
+
+.dr-gd-phone .dr-p-cols,
+.dr-gd-phone .dr-p-podgrid,
+.dr-gd-phone .dr-pod-rank,
+.dr-gd-phone .dr-h-doorview {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.dr-gd-phone .dr-pod-rank__mine {
+  order: 0;
+}
+
+.dr-gd-phone .dr-h-alert,
+.dr-gd-phone .dr-h-chips {
+  display: flex;
+}
+
+.dr-gd-phone .dr-h-phone {
+  display: revert;
+}
+
+/* The big screen is always dark. Its picture takes the dark role colors in both themes from tokens.css, which names
+   this class beside the dark theme, so the values live in one place. */
+.dr-gd-tv {
+  width: 100%;
+  border: 6px solid var(--brand-walnut);
+  border-radius: var(--radius-lg);
+  background: var(--color-bg);
+  color: var(--color-text);
+  box-shadow: var(--shadow-lg);
+  overflow: hidden;
+}
+
+.dr-gd-tv__bar {
+  display: flex;
+  align-items: center;
+  min-height: 2.5rem;
+  padding: var(--space-2) var(--space-4);
+  background: var(--brand-walnut);
+  color: var(--brand-parchment);
+}
+
+.dr-gd-tv__main {
+  padding: var(--space-4);
+}
+
+/* The foot row of the real screen holds its switches. A picture has no use for them. */
+.dr-gd-tv .dr-s-foot,
+.dr-gd-tv .dr-s-tools {
+  display: none;
+}
+
+.dr-gd-paper {
+  width: 8.5in;
+  max-width: none;
+}
+
+.dr-gd-paper .dr-print-sheet {
+  min-height: 11in;
+  box-shadow: var(--shadow-md);
+}
+
+.dr-gd-paper .dr-print-sheet ~ .dr-print-sheet {
+  display: none;
+}
+
+/* ---------- the host checklist ---------- */
+
+.dr-gd-check {
+  display: grid;
+  gap: var(--space-3);
+  max-width: 42rem;
+  padding: var(--space-5);
+  border: 1px solid var(--color-border);
+  border-left: 6px solid var(--color-primary);
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+}
+
+.dr-gd-check h3 {
+  margin: 0;
+  font-size: var(--text-xl);
+}
+
+.dr-gd-check ol {
+  display: grid;
+  gap: var(--space-2);
+  padding-left: 1.5em;
+}
+
+/* ---------- the trouble table ---------- */
+
+.dr-gd-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--text-sm);
+  line-height: var(--leading-snug);
+}
+
+.dr-gd-table caption {
+  padding-bottom: var(--space-2);
+  font-weight: 700;
+  text-align: left;
+}
+
+.dr-gd-table th,
+.dr-gd-table td {
+  padding: var(--space-3) var(--space-3) var(--space-3) 0;
+  border-bottom: 1px solid var(--color-border);
+  text-align: left;
+  vertical-align: top;
+}
+
+.dr-gd-table thead th {
+  font-size: var(--text-xs);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+
+.dr-gd-table tbody th {
+  width: 46%;
+  font-weight: 600;
+}
+
+.dr-gd-tables {
+  display: grid;
+  gap: var(--space-6);
+}
+
+@media (max-width: 34rem) {
+  .dr-gd-table thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+
+  .dr-gd-table tr,
+  .dr-gd-table th,
+  .dr-gd-table td {
+    display: block;
+    width: auto;
+  }
+
+  .dr-gd-table tbody th {
+    width: auto;
+    padding-bottom: 0;
+    border-bottom: 0;
+  }
+
+  .dr-gd-table td {
+    padding-top: var(--space-1);
+  }
+}
+
+/* ---------- privacy and the close ---------- */
+
+.dr-gd-plain {
+  display: grid;
+  gap: var(--space-3);
+  max-width: 42rem;
+  line-height: var(--leading-body);
+}
+
+.dr-gd-plain ul {
+  display: grid;
+  gap: var(--space-2);
+  padding-left: 1.25em;
+}
+
+.dr-gd-close {
+  display: grid;
+  gap: var(--space-4);
+  justify-items: start;
+  padding: var(--space-6);
+  border-radius: var(--radius-card);
+  background: var(--color-surface-alt);
+}
+
+.dr-gd-close__line {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: var(--text-2xl);
+  line-height: var(--leading-tight);
+  text-wrap: balance;
+}
+
+.dr-gd-close__links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2) var(--space-5);
+}
+
+.dr-gd-close__links a:not(.button) {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-weight: 600;
+}
+
+/* ---------- on paper: US Letter, the words and the pictures, no bar and no contents ----------
+   Previewed 2026-12-22 as a PDF from Chrome. */
+
+@media print {
+  /* Paper is white whatever theme the reader uses, so the role colors go back to paper values. The big screen
+     picture keeps its own dark colors: tokens.css sets them on .dr-gd-tv itself. */
+  [data-drafts-page='guide'] {
+    --color-bg: #fff;
+    --color-surface: #fff;
+    --color-surface-alt: #f3f3f3;
+    --color-text: #000;
+    --color-text-muted: #333;
+    --color-border: #000;
+    --color-stone: #666;
+    --color-primary: #2f5d50;
+    --color-on-primary: #fff;
+    --color-accent: #000;
+    --color-accent-soft: #f3f3f3;
+  }
+
+  /* The page's own bar goes. The bars, strips and tabs inside the phone pictures stay: the app's print sheet
+     hides them for a real print job, and a picture of a screen needs them. */
+  [data-drafts-page='guide'] .dr-app > .dr-bar,
+  [data-drafts-page='guide'] .skip-link,
+  [data-drafts-page='guide'] .dr-gd-toc,
+  [data-drafts-page='guide'] .dr-gd-hero__ways,
+  [data-drafts-page='guide'] .dr-foot__links,
+  [data-drafts-page='guide'] .dr-gd-close__links {
+    display: none !important;
+  }
+
+  [data-drafts-page='guide'] .dr-gd-phone .dr-bar {
+    display: flex !important;
+  }
+
+  [data-drafts-page='guide'] .dr-gd-phone .dr-strip,
+  [data-drafts-page='guide'] .dr-gd-phone .dr-dock {
+    display: block !important;
+  }
+
+  /* The Fan Content note prints: this page is Fan Content on paper too. */
+  [data-drafts-page='guide'] .dr-foot {
+    display: block !important;
+    padding: 6mm 0 0;
+  }
+
+  [data-drafts-page='guide'] .dr-main {
+    max-width: none;
+    padding: 0;
+  }
+
+  /* A grid that runs over a page end prints its next row on top of the last one, so on paper every box around
+     the words is a plain block, spaced with margins. A picture then sits under its words, not beside them. */
+  [data-drafts-page='guide'] .dr-gd,
+  [data-drafts-page='guide'] .dr-gd-body,
+  [data-drafts-page='guide'] .dr-gd-main,
+  [data-drafts-page='guide'] .dr-gd-sec,
+  [data-drafts-page='guide'] .dr-gd-sec__head,
+  [data-drafts-page='guide'] .dr-gd-parts,
+  [data-drafts-page='guide'] .dr-gd-part,
+  [data-drafts-page='guide'] .dr-gd-part__words,
+  [data-drafts-page='guide'] .dr-gd-tables,
+  [data-drafts-page='guide'] .dr-gd-plain {
+    display: block;
+  }
+
+  [data-drafts-page='guide'] .dr-gd > * + *,
+  [data-drafts-page='guide'] .dr-gd-main > * + *,
+  [data-drafts-page='guide'] .dr-gd-tables > * + * {
+    margin-top: 8mm;
+  }
+
+  [data-drafts-page='guide'] .dr-gd-parts > * + * {
+    margin-top: 7mm;
+  }
+
+  [data-drafts-page='guide'] .dr-gd-sec > * + *,
+  [data-drafts-page='guide'] .dr-gd-part > * + * {
+    margin-top: 5mm;
+  }
+
+  [data-drafts-page='guide'] .dr-gd-sec__head > * + *,
+  [data-drafts-page='guide'] .dr-gd-part__words > * + *,
+  [data-drafts-page='guide'] .dr-gd-plain > * + * {
+    margin-top: 3mm;
+  }
+
+  [data-drafts-page='guide'] .dr-gd-part__words > h3:not(:first-child) {
+    margin-top: 6mm;
+  }
+
+  [data-drafts-page='guide'] .dr-gd-sec__head {
+    break-inside: avoid;
+    break-after: avoid;
+  }
+
+  /* A table head that repeats on each sheet lands on a row. One head, at the top, is enough. */
+  [data-drafts-page='guide'] .dr-gd-table thead {
+    display: table-row-group;
+  }
+
+  [data-drafts-page='guide'] .dr-gd-hero {
+    grid-template-columns: auto minmax(0, 1fr);
+    column-gap: 8mm;
+    padding-block: 0;
+  }
+
+  [data-drafts-page='guide'] .dr-gd-hero__icon {
+    width: 22mm;
+    box-shadow: none;
+  }
+
+  [data-drafts-page='guide'] .dr-gd-h1 {
+    font-size: 26pt;
+  }
+
+  [data-drafts-page='guide'] .dr-gd-sec {
+    padding-top: 4mm;
+    border-top: 1.5pt solid #000;
+  }
+
+  [data-drafts-page='guide'] .dr-gd-sec__head h2,
+  [data-drafts-page='guide'] .dr-gd-part__words h3,
+  [data-drafts-page='guide'] .dr-gd-part__words h4,
+  [data-drafts-page='guide'] .dr-gd-check h3 {
+    break-after: avoid;
+  }
+
+  /* The five steps sit three to a row. */
+  [data-drafts-page='guide'] .dr-gd-steps {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 4mm;
+  }
+
+  [data-drafts-page='guide'] .dr-gd-step {
+    padding: 3mm;
+    border-color: #000;
+    background: none;
+    break-inside: avoid;
+  }
+
+  [data-drafts-page='guide'] .dr-gd-step__words h3 {
+    font-size: 13pt;
+  }
+
+  [data-drafts-page='guide'] .dr-gd-step__words p,
+  [data-drafts-page='guide'] .dr-gd-step figcaption {
+    font-size: 9pt;
+  }
+
+  [data-drafts-page='guide'] .dr-gd-fig,
+  [data-drafts-page='guide'] .dr-gd-check,
+  [data-drafts-page='guide'] .dr-gd-table tr,
+  [data-drafts-page='guide'] .dr-gd-part__words li {
+    break-inside: avoid;
+  }
+
+  [data-drafts-page='guide'] .dr-gd-art {
+    zoom: 0.42;
+  }
+
+  [data-drafts-page='guide'] .dr-gd-art--sheet {
+    zoom: 0.5;
+  }
+
+  [data-drafts-page='guide'] .dr-gd-art--tv {
+    zoom: 0.6;
+  }
+
+  [data-drafts-page='guide'] .dr-gd-art--paper {
+    zoom: 0.3;
+  }
+
+  [data-drafts-page='guide'] .dr-gd-phone,
+  [data-drafts-page='guide'] .dr-gd-sheet,
+  [data-drafts-page='guide'] .dr-gd-tv,
+  [data-drafts-page='guide'] .dr-gd-paper .dr-print-sheet {
+    box-shadow: none;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+
+  /* The app's own print sheet gives each paper page a sheet of its own at sign size. A picture of one is small. */
+  [data-drafts-page='guide'] .dr-gd-paper .dr-print-sheet {
+    padding: var(--space-5);
+    border: 1px solid #000;
+    break-after: auto;
+    page-break-after: auto;
+  }
+
+  [data-drafts-page='guide'] .dr-gd-check,
+  [data-drafts-page='guide'] .dr-gd-close {
+    border-color: #000;
+    background: none;
+  }
+
+  [data-drafts-page='guide'] .dr-gd-ui {
+    color: #000;
+  }
+
+  [data-drafts-page='guide'] a {
+    color: #000;
+    text-decoration: none;
+  }
+}
