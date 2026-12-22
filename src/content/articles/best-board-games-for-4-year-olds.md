@@ -168,7 +168,7 @@ About 10 to 15 minutes. Short enough to play twice, and short enough to finish b
 
 ### What should a 4-year-old play next?
 
-Most children are ready for the games in our [board games for 5-year-olds](/articles/board-games-for-5-year-olds/) guide within the year. From there, our lists of the [best board games for 7- and 8-year-olds](/articles/best-board-games-for-7-and-8-year-olds/) and the [best board games for 10-year-olds](/articles/best-board-games-for-10-year-olds/) take you all the way up. Shopping for a gift? Our [board game gifts for kids by age](/articles/best-board-game-gifts-for-kids-by-age/) guide has one or two picks per age.
+Most children are ready for the games in our [board games for 5-year-olds](/articles/board-games-for-5-year-olds/) guide within the year. For a younger child or a toddler sibling, start with the [best board games for 3-year-olds](/articles/best-board-games-for-3-year-olds/). From there, our lists of the [best board games for 7- and 8-year-olds](/articles/best-board-games-for-7-and-8-year-olds/) and the [best board games for 10-year-olds](/articles/best-board-games-for-10-year-olds/) take you all the way up. Shopping for a gift? Our [board game gifts for kids by age](/articles/best-board-game-gifts-for-kids-by-age/) guide has one or two picks per age.
 
 ## Small hands, big moments
 
