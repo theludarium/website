@@ -32,9 +32,9 @@ test('every page sits inside the app scope and keeps its trailing slash', () => 
   assert.equal(new Set(Object.values(PAGES)).size, Object.keys(PAGES).length);
 });
 
-test('the pages stay unlinked and not installable until the owner says so', () => {
+test('the pages stay unlinked until the owner says so; install is on since the owner chose the name and icon', () => {
   assert.equal(DRAFTS_APP.listed, false);
-  assert.equal(DRAFTS_APP.installable, false);
+  assert.equal(DRAFTS_APP.installable, true);
 });
 
 test('practice handles pass the handle rules as written and never clash', () => {

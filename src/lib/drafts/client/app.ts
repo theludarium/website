@@ -28,8 +28,8 @@ export const DRAFTS_APP = {
    * Null until the redirect exists; the sign then prints the full path.
    */
   shortPath: null as string | null,
-  /** The manifest link and the install hint. */
-  installable: false,
+  /** The manifest link and the install hint. On since 2026-12-21, once the owner chose the name and icon. */
+  installable: true,
   /** Indexing of the home view, the sitemap and the hub card. */
   listed: false,
 } as const;

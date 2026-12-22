@@ -326,6 +326,6 @@ test('M3: no page links the manifest until the owner turns install on, and then 
   assert.deepEqual(scanInstallLinks(linked, true), []);
   assert.equal(scanInstallLinks(page(), true).length, 2);
   assert.equal(scanInstallLinks(page('', '<link rel="manifest" href="/manifest.webmanifest">'), true).length, 2);
-  // The switch is still off in this build.
-  assert.equal(DRAFTS_APP.installable, false);
+  // The switch is on since 2026-12-21.
+  assert.equal(DRAFTS_APP.installable, true);
 });

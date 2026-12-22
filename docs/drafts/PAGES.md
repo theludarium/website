@@ -1030,7 +1030,7 @@ Served at `/cube-commonwealth/drafts/manifest.webmanifest`. Every owner choice i
 
 Head tags in `DraftsLayout`, only when `DRAFTS_APP.installable` is true: the manifest link, a 180 px opaque `apple-touch-icon`, `apple-mobile-web-app-title`. Always: `viewport-fit=cover` and `theme-color` per scheme.
 
-**The manifest link and the install hint stay off until the owner picks the name and icon** (`DRAFTS_APP.installable = false`; the name was picked on 2026-12-21). iPhone freezes the name and icon at install, and Chrome asks users to approve later changes, so no install prompt or hint is shown for a placeholder. The manifest endpoint, the icon endpoints and `icon.ts` are built in M3 with the rest of the install work, once the owner has picked; M1 carries only the `DRAFTS_APP` constants. One thing a page cannot stop: iPhone's Add to Home Screen works on any page with no manifest, takes the name from `<title>` and a screenshot for the icon, and gives the app its own storage. So page titles stay short and plain, and the device list has that case (install early, then join by code).
+**The manifest link and the install hint are on since 2026-12-21** (`DRAFTS_APP.installable = true`), when the owner picked the name and the icon and said to switch install on. They stayed off until then for this reason: iPhone freezes the name and icon at install, and Chrome asks users to approve later changes, so no install prompt or hint is shown for a placeholder. The manifest endpoint, the icon endpoints and `icon.ts` are built in M3 with the rest of the install work, once the owner has picked; M1 carries only the `DRAFTS_APP` constants. One thing a page cannot stop: iPhone's Add to Home Screen works on any page with no manifest, takes the name from `<title>` and a screenshot for the icon, and gives the app its own storage. So page titles stay short and plain, and the device list has that case (install early, then join by code).
 
 ### 8.2 Service worker: none in Stage 2
 
@@ -1328,7 +1328,7 @@ The big screen with screen links and its typed-code start view; printed sheets; 
 
 **Built 2026-12-21, except what needs the owner.** What was decided on the way:
 
-- **Install is built and still off.** The manifest, the four icons, the hint and the help are all in, and `DRAFTS_APP.installable` stays false, because iPhone freezes the name and icon at install and questions 1 and 2 are not answered. Turning it on is one word. The build check fails a page that links the manifest while the switch is off, and fails one that does not once it is on.
+- **Install is built, and on since 2026-12-21** (the owner's word, after the name and icon were chosen). The manifest, the four icons, the hint and the help are all in. `DRAFTS_APP.installable` stayed false until then, because iPhone freezes the name and icon at install and questions 1 and 2 are not answered. Turning it on is one word. The build check fails a page that links the manifest while the switch is off, and fails one that does not once it is on.
 - **Icons are drawn at build** by `@resvg/resvg-js` (already a dev dependency) from an SVG string made by `icon.ts`. All three choices (`cube-tile`, `lit-chair`, `mark`) are drawn, and `DRAFTS_APP.icon` picks one. The shapes come from `src/lib/brand.ts`; there is no text and nothing of Wizards'. The maskable and apple files are full Walnut squares with the art inside the 40 percent safe circle.
 - **The manifest and icons are static files** under the drafts path, so the policy the path already has covers them and no header block was added. `start_url` has no query string. The head tags point at the drafts home path, not at the scope, so a wider scope later does not move them.
 - **Install help is one sheet** opened from three places. The Me sheet row shows whenever the browser can be helped. The Done line and the home card also obey "Not now", which hides them for `INSTALL.hideDays`. Nothing shows on the join or door views, in the installed app, or in a browser with no way to add the page.
@@ -1503,7 +1503,7 @@ export const DRAFTS_APP = {
   scope: '/cube-commonwealth/drafts/', // owner question 3
   id: '/cube-commonwealth/drafts/',
   startUrl: '/cube-commonwealth/drafts/',
-  installable: false,                  // the manifest link and the install hint
+  installable: true,                   // the manifest link and the install hint; on since 2026-12-21
   listed: false,                       // indexing of the home view, the sitemap and the hub card
 } as const;
 export const PAGES = { home: '/cube-commonwealth/drafts/', host: '/cube-commonwealth/drafts/host/', create: '/cube-commonwealth/drafts/new/', screen: '/cube-commonwealth/drafts/screen/', gallery: '/cube-commonwealth/drafts/gallery/' } as const;
