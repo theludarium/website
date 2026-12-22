@@ -1133,21 +1133,21 @@ US Letter, black on white, a page break per pod, no fills, the draft title, prin
 
 ### 10.4 The privacy page line (live, 2026-12-22)
 
-The block is live in `src/pages/privacy/index.astro`, right after the events calendar block, under the heading "When you use The Ludarium Lineup". The owner approved these words on 2026-12-22. Nobody rewords them without the owner:
+The block is live in `src/pages/privacy/index.astro`, right after the events calendar block, under the heading "When you use The Ludarium Lineup". The owner approved a first wording on 2026-12-22. A check of every claim against the code found ten places where it said more or less than the code does, and the owner approved this revised wording the same day. Nobody rewords it without the owner:
 
-> To join a draft you pick a name. That name, your seat, your match results and your place in the standings show to everyone who opens that draft, and they stay on its page.
+> To join a draft you pick a name. That name, your seat, your match results and your place in the standings show to everyone who opens that draft, and they stay on its page once the draft has been played.
 >
-> Your ranking of the Cubes, and any Cubes you marked to avoid, go only to you and the draft's hosts. They are deleted when the draft closes, along with the note that says why you got your seat.
+> Your ranking of the Cubes, and any Cubes you marked to avoid, go only to the draft's hosts and to a browser signed in as you. Once the draft closes nobody can see them, and they are deleted soon after, along with the note that says why you got your seat. The totals for each Cube stay, with no names on them.
 >
-> To know it is you, the site sets one cookie on your device. It holds a random key, lasts up to 400 days, and only the Lineup pages use it. We store only a scrambled copy. Hosts see the kind of device you joined from, such as iPhone, to tell two phones apart.
+> To know it is you, the site sets one cookie on your device. It holds a random key, lasts up to 400 days, and only the Lineup reads it. We store only a scrambled copy. Hosts see the kind of device you joined from, such as iPhone, and when it joined and last sent something, to tell two phones apart.
 >
-> Your browser also keeps a short list of your drafts, the name you used last, and any ranking or result that has not been sent yet. A host's browser keeps the host link.
+> Your browser also keeps a short list of your drafts, the name you used last, a few settings, and any ranking or result that has not been sent yet. A host's browser keeps the host link and the last setup.
 >
-> To stop floods we count joins and wrong door codes for an hour under a scrambled form of your network address.
+> To stop floods we count joins, new drafts, and wrong door codes and host keys by the hour, under a scrambled form of your network address.
 >
-> We ask for no email, and the Lineup pages run no analytics and no ads. Cube pictures load from Cube Cobra, as in the Cube Library.
+> We ask for no email, and the Lineup pages run no analytics and no ads. A host who starts a draft passes a Cloudflare human check. Players do not. Cube pictures load from Cube Cobra, as in the Cube Library.
 >
-> Hosts can fix results for 7 days after a draft closes. To have a name changed or a draft removed, ask a host or write to us.
+> Hosts can fix results for 7 days after a draft closes. To have a name changed or a draft removed, ask a host in those 7 days, or write to us any time.
 
 The page's cookie paragraph also names the Lineup cookie (`__Host-drafts-device`), the Cloudflare entry under "Who helps us" lists Lineup drafts and the human check on the start page, the Cube Cobra paragraph and entry name the Lineup, and the page's date is December 22, 2026. `tests/drafts/privacy-words.test.ts` holds the block to this copy, word for word. If the code changes what is stored or shown (`DATA-AND-API.md` sections 3, 4 and 9), tell the owner; do not edit the sentences.
 
