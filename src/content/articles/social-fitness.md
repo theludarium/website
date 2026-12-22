@@ -5,6 +5,8 @@ pubDate: 2026-10-22
 category: Togethering
 tags: ["social fitness", "what is social fitness", "Harvard Study of Adult Development", "how to maintain friendships", "social health", "relationship habits", "Play and health"]
 draft: false
+heroImage: ../../assets/articles/photos/social-fitness.jpg
+heroAlt: "Two people jog together through a park."
 ---
 Social fitness is a simple idea with an uncomfortable implication. Relationships, like muscles, weaken when you stop using them, and most adults have been skipping the workout for years. The term comes from Robert Waldinger and Marc Schulz, the director and associate director of the Harvard Study of Adult Development, who used it to describe what more than 85 years of data kept showing: the people who aged best were the ones who kept actively tending their relationships, not the ones who happened to have good ones at 30.
 

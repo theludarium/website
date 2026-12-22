@@ -5,6 +5,9 @@ pubDate: 2026-10-22
 category: Togethering
 tags: ["board game cafe", "board game cafe near me", "how does a board game cafe work", "board game bar", "tabletop cafe", "board game cafe cost", "Game lounges and third places"]
 draft: false
+heroImage: ../../assets/articles/photos/what-is-a-board-game-cafe.jpg
+heroAlt: "Customers and staff at the counter of a bright, busy cafe."
+heroOnPage: false
 ---
 A board game cafe is a cafe or bar with a library of games on the shelves, staff who can teach them, and tables built for playing rather than laptops. You pay a small cover or an hourly rate, order a coffee or a beer, and play as long as you like. Ten years ago most cities had none. Now most mid-size cities have at least one, and the model keeps spreading.
 

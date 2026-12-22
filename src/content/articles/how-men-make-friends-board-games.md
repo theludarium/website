@@ -5,6 +5,9 @@ pubDate: 2026-10-20
 category: Togethering
 tags: ["how to make friends as an adult man", "male friendship", "men and loneliness", "making friends in your 30s", "board games for men", "adult friendships", "Social benefits of playing in person"]
 draft: false
+heroImage: ../../assets/articles/photos/how-men-make-friends-board-games.jpg
+heroAlt: "Two young men sit across a chessboard, mid game."
+heroOnPage: false
 ---
 If you are searching for how to make friends as an adult man, you are not alone, and the problem is not you. Most men do not build friendships by sitting across from someone and talking. They build them by doing something next to someone, repeatedly, until the talking happens on its own. A game table is one of the best places to do that, and this article explains why and how.
 

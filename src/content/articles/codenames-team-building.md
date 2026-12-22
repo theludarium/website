@@ -6,6 +6,8 @@ category: Togethering
 games: [codenames]
 tags: ["Codenames team building", "Codenames at work", "team communication exercise", "Codenames rules", "communication games for teams", "office icebreaker games", "Games for the workplace"]
 draft: false
+heroImage: ../../assets/articles/photos/codenames-team-building.jpg
+heroAlt: "A small group talks around a wooden table in a bright room."
 ---
 [Codenames](https://www.amazon.com/dp/B014Q1XX9S?tag=cubecommonw0a-20) team building works for a simple reason: the game is nothing but communication, stripped of everything else. One person gives a one-word clue. Their teammates interpret it. Either the shared understanding was there or it was not, and everyone finds out in about ten seconds.
 

@@ -5,6 +5,9 @@ pubDate: 2026-10-20
 category: Togethering
 tags: ["board games for team building", "team building games for work", "corporate game night", "team offsite ideas", "leadership development activities", "cooperative games for teams", "Social benefits of playing in person"]
 draft: false
+heroImage: ../../assets/articles/photos/board-games-team-building.jpg
+heroAlt: "Four coworkers smile around a laptop at a shared table."
+heroOnPage: false
 ---
 Board games for team building work because they do the one thing most offsite activities cannot: they put real decisions, real pressure, and real disagreement on a table where everyone can see them. Nobody learns anything about their colleagues from a ropes course. Everyone learns something from watching how the VP of Sales handles a losing position in [Pandemic](https://www.amazon.com/dp/B00A2HD40E?tag=cubecommonw0a-20).
 

@@ -5,6 +5,9 @@ pubDate: 2026-10-20
 category: Togethering
 tags: ["benefits of playing board games with friends", "game night memories", "shared experiences and friendship", "why board games bring people together", "social benefits of board games", "nostalgia and friendship", "Social benefits of playing in person"]
 draft: false
+heroImage: ../../assets/articles/photos/why-game-night-memories-last.jpg
+heroAlt: "Instant photos scattered on a white table."
+heroOnPage: false
 ---
 Ask anyone about the benefits of playing board games with friends and they will mention laughing, relaxing, maybe a sharper mind. All true. But the biggest return is one most people do not notice until years later: the stories. Every group that plays together for long enough builds up a shared stock of moments it retells for decades. The time Dan traded away the win in [Catan](https://www.amazon.com/dp/B0DYK1ZH2D?tag=cubecommonw0a-20). The [Pandemic](https://www.amazon.com/dp/B00A2HD40E?tag=cubecommonw0a-20) game lost on the last card. The [Codenames](https://www.amazon.com/dp/B014Q1XX9S?tag=cubecommonw0a-20) clue that still gets quoted at weddings.
 

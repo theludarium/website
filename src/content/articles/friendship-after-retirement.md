@@ -5,6 +5,8 @@ pubDate: 2026-10-22
 category: Togethering
 tags: ["friendship after retirement", "retired men loneliness", "how to make friends after retirement", "retirement and social isolation", "men's friendships aging", "hobbies for retired men", "Play and health"]
 draft: false
+heroImage: ../../assets/articles/photos/friendship-after-retirement.jpg
+heroAlt: "Four older friends sit side by side on a low wall, seen from behind."
 ---
 For a lot of men, the last day of work is also the last day of their social life, and they don't find out for about a year. Friendship after retirement is not a topic most people plan for. They plan the finances, maybe the travel. They do not plan for the fact that the twelve people they spoke to every day are about to disappear at once, and that nothing will replace them unless they build it.
 

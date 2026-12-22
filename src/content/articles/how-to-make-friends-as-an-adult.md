@@ -5,6 +5,8 @@ pubDate: 2026-10-31
 category: Togethering
 tags: ["how to make friends as an adult", "making friends as an adult", "finding adult friends", "ways to make friends as an adult", "places to make friends as an adult", "adult friendship", "Social benefits of playing in person"]
 draft: false
+heroImage: ../../assets/articles/photos/how-to-make-friends-as-an-adult.jpg
+heroAlt: "Hands and coffee cups crowd a cafe table."
 ---
 Learning how to make friends as an adult feels hard because, for most of your life, you never had to learn it. School and your first jobs did the work for you. They put the same people in the same room, week after week, with something to do together. Take that structure away and friendship stops happening on its own. The fix is to rebuild the structure on purpose, and a weekly game night is one of the simplest ways to do it.
 

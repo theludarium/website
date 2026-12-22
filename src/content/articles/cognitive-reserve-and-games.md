@@ -5,6 +5,8 @@ pubDate: 2026-10-20
 category: Togethering
 tags: ["cognitive reserve", "what is cognitive reserve", "cognitive reserve and dementia", "do board games help the brain", "brain health activities for seniors", "mental stimulation and aging", "Play and longevity"]
 draft: false
+heroImage: ../../assets/articles/photos/cognitive-reserve-and-games.jpg
+heroAlt: "An older man in glasses rests his chin on his hand, deep in thought."
 ---
 Cognitive reserve is the brain's ability to keep working well despite damage or aging, and it is the idea behind nearly every claim that puzzles, games, and learning protect your mind. The concept is real and well studied. What people do with it is often a stretch. This article explains where the idea came from, what the research on games shows, and where the honest line sits between "associated with" and "proven to help."
 

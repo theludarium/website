@@ -5,6 +5,9 @@ pubDate: 2026-10-19
 category: Togethering
 tags: ["how to start a board game group", "standing game night", "weekly game night ideas", "recurring game night", "how to organize game night", "game night rules", "Social benefits of playing in person"]
 draft: false
+heroImage: ../../assets/articles/photos/how-to-start-a-game-night-group.jpg
+heroAlt: "A row of friends sit with their arms around each other, seen from behind."
+heroOnPage: false
 ---
 If you want to know how to start a board game group, the answer is less about games and more about calendars. Pick a night. Make it the same night every time. Play whatever shows up. Groups that last are not built on a great first session. They are built on the twentieth ordinary one.
 

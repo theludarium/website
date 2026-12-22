@@ -5,6 +5,8 @@ pubDate: 2026-10-20
 category: Togethering
 tags: ["leadership assessment games", "Pandemic board game leadership", "identifying leaders on a team", "leadership potential signs", "cooperative games for leadership training", "informal leadership assessment", "Games for the workplace"]
 draft: false
+heroImage: ../../assets/articles/photos/leadership-assessment-games.jpg
+heroAlt: "A hand holds a compass in front of a pine forest."
 ---
 Leadership assessment games work because a cooperative board game creates a small, honest version of a crisis. In [Pandemic](https://www.amazon.com/dp/B00A2HD40E?tag=cubecommonw0a-20), four people share one goal, limited time, and incomplete information. Someone has to propose a plan. Someone has to disagree. Someone has to notice the thing everyone missed. Within forty-five minutes, you will have seen each of those moments, and you will know who did what.
 

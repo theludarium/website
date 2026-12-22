@@ -6,6 +6,8 @@ updatedDate: 2026-12-15
 category: Togethering
 tags: ["board game cafe Indianapolis", "board game cafe Indy", "where to play board games in Indianapolis", "Indianapolis game night", "board game bar Indianapolis", "Indianapolis tabletop", "Game lounges and third places"]
 draft: false
+heroImage: ../../assets/articles/photos/board-game-cafes-indianapolis.jpg
+heroAlt: "The Indianapolis skyline at dusk."
 ---
 If you are looking for a board game cafe in Indianapolis, you have more options than you did five years ago and fewer than you will have in five more. This guide covers how to choose among the places that exist, what to expect when you walk in, and which neighborhoods tend to have the best options.
 

@@ -5,6 +5,9 @@ pubDate: 2026-10-22
 category: Togethering
 tags: ["board game cafe library", "board game cafe game list", "game lounge library", "how many games does a board game cafe need", "curating a game collection", "board game library management", "Game lounges and third places"]
 draft: false
+heroImage: ../../assets/articles/photos/board-game-cafe-library.jpg
+heroAlt: "Warm lit shelves full of books line the walls of a cafe."
+heroOnPage: false
 ---
 A board game cafe library is the shelf customers see first and the thing owners get wrong most often. The instinct is to own everything. The reality is that a few hundred well-chosen games, each one teachable in five minutes by every person on staff, will outperform a wall of three thousand every night of the week. This article is about how to build that shelf, what belongs on it, and how to keep it from quietly falling apart.
 
