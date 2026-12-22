@@ -5,6 +5,8 @@ pubDate: 2026-10-20
 category: Game Night
 tags: ["screen free family activities", "family game night ideas", "how to start family game night", "screen free weekend", "reduce kids screen time", "weekly family game night", "Family and intergenerational play"]
 draft: false
+heroImage: ../../assets/articles/photos/screen-free-family-game-habit.jpg
+heroAlt: "Hands reach across a table during a fast card game."
 ---
 The screen free family activities that last are the ones with a fixed time, a low bar, and a reason to come back. A weekly game hour does all three. Same morning, same table, games that take under thirty minutes, phones in a basket in another room. Families who try it for six weeks tend to keep it, because by week six the kids are asking for it.
 

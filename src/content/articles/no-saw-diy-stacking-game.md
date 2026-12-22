@@ -7,6 +7,8 @@ category: Game Night
 tags: ["no saw diy stacking game", "diy stacking game", "homemade bandu", "wooden stacking game pieces", "craft store wood game", "diy balance game", "make your own stacking game", "diy game with kids"]
 offer: stacking-set
 draft: false
+heroImage: ../../assets/articles/photos/no-saw-diy-stacking-game.jpg
+heroAlt: "A hand adds a small wooden cube to a stack of cubes."
 ---
 You do not need a workshop to make a stacking game. A craft store, a bottle of wood glue, and some sandpaper will get you a full set of awkward wooden pieces in an afternoon. The game is a Bandu-style balance game: players bid beans to make a tricky piece go on someone else's tower, or to avoid placing it on their own. If your tower falls, you are out, and the last tower standing wins. This guide shows you how to build a set with no power tools, using shapes you can buy, a few you can glue together, and an optional hand saw for dowels.
 

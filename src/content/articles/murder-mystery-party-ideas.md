@@ -5,6 +5,8 @@ pubDate: 2026-10-31
 category: Game Night
 tags: ["murder mystery party ideas", "murder mystery game night", "how to host a murder mystery party", "murder mystery dinner party ideas", "deduction board games", "themed game night ideas"]
 draft: false
+heroImage: ../../assets/articles/photos/murder-mystery-party-ideas.jpg
+heroAlt: "A brass magnifying glass lies on a dark wooden desk."
 ---
 The best murder mystery party ideas start with one choice: do you want a scripted evening where everyone plays a character, or a game night where everyone hunts for clues? Boxed and downloadable kits give each guest a role and a script. Deduction board games like Clue, Deception, and [Sherlock Holmes Consulting Detective](https://www.amazon.com/dp/2370990074?tag=cubecommonw0a-20) skip the costumes and go straight to the puzzle. Both make a great night. They just need different hosts.
 

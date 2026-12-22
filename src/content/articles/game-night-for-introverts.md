@@ -5,6 +5,9 @@ pubDate: 2026-10-19
 category: Game Night
 tags: ["game night for introverts", "hosting for introverts", "board games for introverts", "quiet game night", "small game night", "social battery hosting", "Hosting and game-night craft"]
 draft: false
+heroImage: ../../assets/articles/photos/game-night-for-introverts.jpg
+heroAlt: "A quiet room at night with a wood stove, a lamp and a blanket on the sofa."
+heroOnPage: false
 ---
 A game night for introverts is not a quieter version of a regular game night. It is a differently shaped one. Smaller, shorter, more structured, with games that do the social work so the host does not have to. Done right, it is the one kind of hosting many introverts find restorative rather than depleting.
 

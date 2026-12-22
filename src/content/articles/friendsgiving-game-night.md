@@ -5,6 +5,9 @@ pubDate: 2026-10-29
 category: Game Night
 tags: ["Friendsgiving game night", "Friendsgiving games", "games for Friendsgiving", "after dinner games for adults", "party games for friends", "games for 6 to 12 people"]
 draft: false
+heroImage: ../../assets/articles/photos/friendsgiving-game-night.jpg
+heroAlt: "Friends raise their glasses across a long outdoor table full of food."
+heroOnPage: false
 ---
 A Friendsgiving game night works best with three short acts: a quick opener while people are still at the table, one main event once the plates are cleared, and a loud closer before everyone heads home. For six to twelve adults, the safest picks are team and party games that teach in two minutes and do not care if someone gets up for pie.
 

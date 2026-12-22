@@ -5,6 +5,9 @@ pubDate: 2026-10-20
 category: Game Night
 tags: ["board games for social anxiety", "socializing with social anxiety", "games for shy people", "low pressure social activities", "making friends when anxious", "structured social activities", "Who it's for"]
 draft: false
+heroImage: ../../assets/articles/photos/board-games-social-anxiety.jpg
+heroAlt: "A hand sets down a domino on a wooden table."
+heroOnPage: false
 ---
 People who look for board games for social anxiety are usually looking for something more specific than a game. They want a way to be around other people that does not require constant eye contact, improvised small talk, or being the center of attention. A game table happens to provide exactly that. This article explains why, which games tend to be easier starting points, and which to avoid at first.
 

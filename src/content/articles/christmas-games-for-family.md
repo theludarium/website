@@ -5,6 +5,9 @@ pubDate: 2026-10-29
 category: Game Night
 tags: ["Christmas games for family", "family Christmas games", "Christmas board games for all ages", "Christmas Eve games", "games for Christmas day", "Family and intergenerational play"]
 draft: false
+heroImage: ../../assets/articles/photos/christmas-games-for-family.jpg
+heroAlt: "Two people in Santa hats wrap presents beside a Christmas tree."
+heroOnPage: false
 ---
 The best Christmas games for the whole family share three traits: they need little or no reading, they let a five-year-old and an eighty-five-year-old play as equals, and they are over before anyone gets restless. A few pictures, a little luck, and a lot of talking will carry a Christmas table further than any strategy game.
 

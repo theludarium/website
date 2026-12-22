@@ -5,6 +5,8 @@ pubDate: 2026-10-19
 category: Game Night
 tags: ["board game league", "board game league format", "board game league scoring", "how to start a board game league", "game night league", "season-long game night", "Game night programming"]
 draft: false
+heroImage: ../../assets/articles/photos/board-game-league-format.jpg
+heroAlt: "A small gold trophy cup on a black base."
 ---
 A board game league is a game night with memory. Each week's results carry forward into standings, and standings give people a reason to come back on the week they would otherwise skip. Most leagues fail for one of two reasons: the scoring punishes a missed week so hard that one absence ends a player's season, or the format depends on everyone showing up every time.
 

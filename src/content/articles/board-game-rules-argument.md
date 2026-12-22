@@ -5,6 +5,8 @@ pubDate: 2026-10-19
 category: Game Night
 tags: ["board game rules argument", "board game rules dispute", "how to settle rules disagreements", "house rules board games", "board game etiquette", "rules lawyer", "Hosting and game-night craft"]
 draft: false
+heroImage: ../../assets/articles/photos/board-game-rules-argument.jpg
+heroAlt: "A person reads a small printed booklet held open in both hands."
 ---
 A board game rules argument has a predictable shape. Two people are certain. The rulebook is somewhere. The other players are waiting. Five minutes later, someone is annoyed, the game has lost its momentum, and the point in dispute turns out not to matter.
 

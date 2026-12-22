@@ -7,6 +7,8 @@ category: Game Night
 tags: ["keeping a board game group together", "long-term game group", "revive a game night", "game group attendance", "board game group rituals"]
 offer: game-shelf
 draft: false
+heroImage: ../../assets/articles/photos/keeping-a-group-together.jpg
+heroAlt: "Four older men sit together at an outdoor table over a game of dominoes."
 ---
 
 Starting a game group takes a month. Keeping a board game group together takes a decade of small decisions, most of them boring. This is the last article in our Running a Play Group series, and it is about the long part: the rituals that make a night feel like yours, the flexibility that survives kids and moves and new jobs, and the shelf that gives people a reason to keep showing up.

@@ -5,6 +5,9 @@ pubDate: 2026-10-19
 category: Game Night
 tags: ["games to play with grandparents", "board games for seniors and grandchildren", "games for grandparents and kids", "multigenerational games", "card games for older adults", "games for elderly parents", "Family and intergenerational play"]
 draft: false
+heroImage: ../../assets/articles/photos/games-to-play-with-grandparents.jpg
+heroAlt: "An older woman and a young girl sit side by side at a kitchen table."
+heroOnPage: false
 ---
 The best games to play with grandparents who "don't play games" are the ones that look like something they already do. [Rummikub](https://www.amazon.com/dp/B00000IZJB?tag=cubecommonw0a-20) looks like gin rummy with tiles. [Qwirkle](https://www.amazon.com/dp/1933054395?tag=cubecommonw0a-20) looks like dominoes. Codenames looks like a word puzzle. [Ticket to Ride](https://www.amazon.com/dp/0975277324?tag=cubecommonw0a-20) looks like a map. Almost every grandparent who claims not to play games played cards, dominoes, or Scrabble for decades. They do not dislike games. They dislike learning new rules in front of grandchildren.
 

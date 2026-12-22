@@ -5,6 +5,9 @@ pubDate: 2026-10-29
 category: Game Night
 tags: ["Hanukkah game gifts", "Hanukkah gifts for kids", "eight nights of Hanukkah gifts", "family games for Hanukkah", "Hanukkah family game night", "Gift guides"]
 draft: false
+heroImage: ../../assets/articles/photos/eight-nights-eight-games-hanukkah.jpg
+heroAlt: "A lit menorah stands in front of presents wrapped in blue and white paper."
+heroOnPage: false
 ---
 Looking for Hanukkah game gifts that fill all eight nights? Here is a plan: one game per night, starting small and quick and building to a bigger family game on the last night. Each one is a real, in-print game that works across ages, and the whole set costs less than one big electronic gift.
 

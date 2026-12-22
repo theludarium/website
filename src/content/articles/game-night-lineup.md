@@ -5,6 +5,9 @@ pubDate: 2026-10-19
 category: Game Night
 tags: ["game night lineup", "game night order", "what game to play first", "game night schedule", "sequencing board games", "best opener board game", "Hosting and game-night craft"]
 draft: false
+heroImage: ../../assets/articles/photos/game-night-lineup.jpg
+heroAlt: "Colored wooden cubes laid out in rows on a game board."
+heroOnPage: false
 ---
 A good game night lineup has three parts. An opener that gets everyone talking within ten minutes. A main event that fills the middle of the evening. A closer that sends people home laughing. Three games, three jobs, in that order.
 

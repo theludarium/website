@@ -5,6 +5,9 @@ pubDate: 2026-10-29
 category: Game Night
 tags: ["Christmas party games for adults", "holiday party games", "adult Christmas party ideas", "games for a Christmas party", "no equipment party games", "What to play"]
 draft: false
+heroImage: ../../assets/articles/photos/christmas-party-games-for-adults.jpg
+heroAlt: "Friends sit and talk on sofas beside a decorated Christmas tree."
+heroOnPage: false
 ---
 The best Christmas party games for adults teach in two minutes, play in teams, and run in short rounds so people can drift in and out between the cookies and the coats. Pick by the mood of the room. Loud games for a crowd that wants to laugh, clever games for friends who like a puzzle, and cozy games for the end of the night when the fire is low.
 

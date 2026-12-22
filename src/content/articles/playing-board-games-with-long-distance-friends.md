@@ -5,6 +5,9 @@ pubDate: 2026-10-22
 category: Game Night
 tags: ["board games with long distance friends", "online board games with friends", "remote game night", "Board Game Arena", "Tabletop Simulator", "keeping friendships long distance", "Who it's for"]
 draft: false
+heroImage: ../../assets/articles/photos/playing-board-games-with-long-distance-friends.jpg
+heroAlt: "A laptop shows a video call full of faces, with a green mug beside it."
+heroOnPage: false
 ---
 Playing board games with long distance friends is now easy enough that distance is no longer a good reason for a game group to die. The tools are mature, many of them are free, and the games that work remotely are the same ones you already love. What kills a long-distance group is not technology. It is the loss of a standing time, and the slow drift that follows. This article covers both: the tools and games, and the habits that keep the group together.
 
