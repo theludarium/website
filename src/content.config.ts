@@ -34,6 +34,10 @@ const articles = defineCollection({
         tags: z.array(z.string()).default([]),
         heroImage: image().optional(),
         heroAlt: z.string().optional(),
+        // false shows heroImage only on article cards and in social shares, not at
+        // the top of the article. Used on buying lists, where the photo would push
+        // the quick answer and top picks below the fold.
+        heroOnPage: z.boolean().default(true),
         draft: z.boolean().default(false),
         games,
         // Optional newsletter offer (a key of KIT_OFFER_FORMS in src/lib/config.ts):

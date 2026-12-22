@@ -5,6 +5,8 @@ pubDate: 2026-10-21
 category: Magic & Cube
 tags: ["Cube design philosophy", "Cube design goals", "what makes a good Cube", "Cube purpose", "Cube owner decisions", "how to design a Cube", "Cube Commonwealth"]
 draft: false
+heroImage: ../../assets/articles/photos/what-is-your-cube-for.jpg
+heroAlt: "Hands shuffling a deck of cards."
 ---
 Every Cube design philosophy fits in one sentence, and the sentence is an answer to a question: what is this Cube for? Not "what power level" or "which archetypes," those come later. The first question is who sits down to draft it, how often, and what you want them to feel when they shuffle up. Answer that and most card decisions answer themselves. Skip it and you end up with a list of good cards and no idea why Mana Leak beats Counterspell for the slot.
 

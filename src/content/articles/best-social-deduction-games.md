@@ -15,6 +15,9 @@ topPicks:
   - name: "Coup"
     who: "For 2 to 6 players who want fast bluffing in a tiny box."
     href: "https://www.amazon.com/dp/B00GDI4HX4?tag=cubecommonw0a-20"
+heroImage: ../../assets/articles/photos/best-social-deduction-games.jpg
+heroAlt: "A shadowy figure stands against a wall of glowing code, like a hidden traitor waiting to be found."
+heroOnPage: false
 ---
 The best social deduction board game for most groups is [The Resistance: Avalon](https://www.amazon.com/dp/B009SAAV0C?tag=cubecommonw0a-20). It plays 5 to 10 people in about half an hour, nobody gets eliminated, and the rules fit on a napkin. But the right pick depends on how many friends you have in the room and how much lying they can handle. A table of four needs a different game than a party of twenty.
 

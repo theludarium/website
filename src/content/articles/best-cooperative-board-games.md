@@ -16,6 +16,9 @@ topPicks:
   - name: "The Crew"
     who: "For card players who like a puzzle. A trick-taking game played as one team, mission by mission."
     href: "https://www.amazon.com/dp/B084GP7X3P?tag=cubecommonw0a-20"
+heroImage: ../../assets/articles/photos/best-cooperative-board-games.jpg
+heroAlt: "Players lean in together over a long row of cards on a wooden table."
+heroOnPage: false
 ---
 The best cooperative board games solve a problem that competitive games create. Someone at your table does not like losing, and someone else does not like beating them. A co-op puts everyone on one side, so the game becomes the opponent and the friendships stay out of it.
 

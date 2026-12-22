@@ -7,6 +7,8 @@ category: How to Play
 tags: ["how to play uno", "uno rules", "uno card game", "uno stacking rules", "wild draw four rules", "family card games"]
 games: ["uno"]
 draft: false
+heroImage: ../../assets/articles/photos/how-to-play-uno.jpg
+heroAlt: "A messy pile of playing cards."
 ---
 UNO is the card game of matching colors and numbers, shouting one word, and ruining your friends' plans with a Draw Two. Two to ten players race to empty their hands by playing a card that matches the top of the discard pile. Action cards skip people, reverse the direction, and pile extra cards onto whoever is next. It takes two minutes to learn, works for ages seven and up, and is just as loud at a family table as at a party.
 

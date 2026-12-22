@@ -5,6 +5,8 @@ pubDate: 2026-10-31
 category: How to Play
 tags: ["solo rpg", "solo ttrpg", "solo role playing games", "solo dnd", "best solo rpg", "ironsworn"]
 draft: false
+heroImage: ../../assets/articles/photos/solo-rpg.jpg
+heroAlt: "Illustrated cards, a pencil, and dice laid out on a wooden table."
 ---
 A solo RPG is a tabletop roleplaying game you play by yourself. You make a character, describe what they do, and use dice, cards, and random tables to decide what the world does back. Those tools take the place of the game master, so the story can still surprise you. Some solo RPGs are full adventure games with combat and exploration. Others are quiet writing games played with a journal. All of them let you play when nobody else is free.
 

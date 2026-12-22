@@ -5,6 +5,8 @@ pubDate: 2026-10-22
 category: Game Design
 tags: ["kickstarter board game", "crowdfunding a board game", "board game Kickstarter costs", "self-publishing board games", "Gamefound board games", "board game manufacturing cost", "Tabletop game design"]
 draft: false
+heroImage: ../../assets/articles/photos/kickstarter-board-game.jpg
+heroAlt: "Dice, coins, and game pieces spilled across a table."
 ---
 A Kickstarter board game campaign looks like the obvious path for a designer with a finished prototype. Tabletop projects had raised [close to $700 million](https://www.tabletopgaming.co.uk/?p=1536) on the platform by 2019, some campaigns for millions of dollars each, and the stories of first-time designers who did it are everywhere. What is less visible is the designer who funded, spent a year on fulfillment, and finished with a garage full of boxes and a smaller bank account than when they started.
 

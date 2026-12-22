@@ -5,6 +5,8 @@ pubDate: 2026-10-20
 category: Game Design
 tags: ["social deduction games", "hidden role games", "bluffing board games", "how Werewolf works", "The Resistance Avalon", "One Night Ultimate Werewolf", "Tabletop game design"]
 draft: false
+heroImage: ../../assets/articles/photos/why-social-deduction-games-work.jpg
+heroAlt: "Four aces fanned out in a hand of playing cards."
 ---
 Social deduction games work because they move the game off the table and into the faces of the people sitting around it. In Werewolf, [The Resistance: Avalon](https://www.amazon.com/dp/B009SAAV0C?tag=cubecommonw0a-20), or One Night Ultimate Werewolf, the components are almost nothing: a few cards, maybe a token or two. The real board is the room. Everyone has a secret identity, some people are lying, and the only way to win is to read your friends better than they read you.
 

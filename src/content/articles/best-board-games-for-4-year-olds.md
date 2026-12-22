@@ -6,6 +6,9 @@ category: What to Play
 games: []
 tags: ["best board games for 4 year olds", "board games for 4 year olds", "preschool board games", "first board games for toddlers", "cooperative games for preschoolers", "games for 3 and 4 year olds"]
 draft: false
+heroImage: ../../assets/articles/photos/best-board-games-for-4-year-olds.jpg
+heroAlt: "A fairytale castle on a green hill."
+heroOnPage: false
 ---
 The best board games for 4 year olds are short, need no reading, and let everyone finish smiling. Start with a cooperative game, where the whole table wins or loses together: [First Orchard](https://www.amazon.com/dp/B004BW8TYC?tag=cubecommonw0a-20), [Count Your Chickens!](https://www.amazon.com/dp/B004HVKAAS?tag=cubecommonw0a-20), [Feed the Woozle](https://www.amazon.com/dp/B00L3DQ1B0?tag=cubecommonw0a-20), Busytown: Eye Found It!, or [Hoot Owl Hoot!](https://www.amazon.com/dp/B004HVKAAI?tag=cubecommonw0a-20). Add a race where nobody is ever far behind, like [Snail's Pace Race](https://www.amazon.com/dp/B004KZ8P2Q?tag=cubecommonw0a-20). When your child is ready for a small dose of winning and losing, try [Pengoloo](https://www.amazon.com/dp/B0014BDYDE?tag=cubecommonw0a-20), [Chicken Cha Cha Cha](https://www.amazon.com/dp/B00806PI1W?tag=cubecommonw0a-20), [Spot It! Jr. Animals](https://www.amazon.com/dp/B0DJDJKXCL?tag=cubecommonw0a-20), [Animal Upon Animal](https://www.amazon.com/dp/B0DD2JZSML?tag=cubecommonw0a-20), and [Robot Turtles](https://www.amazon.com/dp/B00HN2BXUY?tag=cubecommonw0a-20).
 

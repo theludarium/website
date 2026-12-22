@@ -6,6 +6,8 @@ pubDate: 2026-11-01
 category: Game Culture
 tags: ["spiel essen 2026", "essen 2026 best games", "fairplay scout 2026", "new board games 2026", "board game conventions", "spiel 2026"]
 draft: false
+heroImage: ../../assets/articles/photos/best-games-spiel-essen-2026.jpg
+heroAlt: "Floor-to-ceiling shelves packed with board game boxes at a game cafe."
 ---
 SPIEL Essen 2026 ran from October 22 to 25 in Essen, Germany, and drew a record crowd of about 230,000 people to the world's largest board game fair. The games people lined up for were Queen Alice, Greenwood, -60°, and Kingdom Come: Deliverance, while the Fairplay visitor vote crowned two smaller surprises: Nokosu Dice and Vroom. Below are the 11 new releases worth knowing, who each one suits, and when you can expect them in the US.
 

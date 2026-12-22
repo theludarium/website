@@ -16,6 +16,9 @@ topPicks:
   - name: "Brass: Birmingham"
     who: "For a group that already loves heavy games. Tight money, a shared network, very little luck."
     href: "https://www.amazon.com/dp/1988884047?tag=cubecommonw0a-20"
+heroImage: ../../assets/articles/photos/best-strategy-board-games.jpg
+heroAlt: "A black knight and a white knight face each other on a chessboard."
+heroOnPage: false
 ---
 The best strategy board games depend on how much your table wants to think. For a light game anyone can learn in ten minutes, play [Ticket to Ride](https://www.amazon.com/dp/0975277324?tag=cubecommonw0a-20), [Azul](https://www.amazon.com/dp/B077MZ2MPW?tag=cubecommonw0a-20), [Splendor](https://www.amazon.com/dp/B00IZEUFIA?tag=cubecommonw0a-20), or [Carcassonne](https://www.amazon.com/dp/B00NX627HW?tag=cubecommonw0a-20), and for two players, [7 Wonders Duel](https://www.amazon.com/dp/B014DMSTXK?tag=cubecommonw0a-20). For a group that plays most weeks, the sweet spot is medium weight: [Wingspan](https://www.amazon.com/dp/B07YQ641NQ?tag=cubecommonw0a-20), [The Castles of Burgundy](https://www.amazon.com/dp/B07R5ZH6FQ?tag=cubecommonw0a-20), [Dune: Imperium](https://www.amazon.com/dp/B08JHB9V72?tag=cubecommonw0a-20), [Terraforming Mars](https://www.amazon.com/dp/B01GSYA4K2?tag=cubecommonw0a-20), and [Root](https://www.amazon.com/dp/B07F454YF3?tag=cubecommonw0a-20). And for a long, deep evening, reach for [Brass: Birmingham](https://www.amazon.com/dp/1988884047?tag=cubecommonw0a-20), [Ark Nova](https://www.amazon.com/dp/B09L6FCP9S?tag=cubecommonw0a-20), [Spirit Island](https://www.amazon.com/dp/B01MUHP51S?tag=cubecommonw0a-20), or, if you have a whole day, [Twilight Imperium](https://www.amazon.com/dp/B074YPSTRP?tag=cubecommonw0a-20).
 

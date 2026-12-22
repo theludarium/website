@@ -5,6 +5,9 @@ pubDate: 2026-11-01
 category: Game Shelf
 tags: ["co op card games", "cooperative card games", "best cooperative card games", "co op card games for 2", "cooperative card games for adults", "Cooperative and campaign games"]
 draft: false
+heroImage: ../../assets/articles/photos/best-co-op-card-games.jpg
+heroAlt: "An astronaut stands on the surface of the moon."
+heroOnPage: false
 ---
 The best co op card games put everyone on the same side and then hide information from each other, so the group has to read each other instead of one person running the show. Our top picks are The Crew: Mission Deep Sea for three to five players, Hanabi and The Mind for quick play at almost any table, Codenames: Duet for two, and Marvel Champions for groups who want a deep, ongoing game. All thirteen games below are played with cards, and every one of them is a real cooperative game: you win or lose together.
 

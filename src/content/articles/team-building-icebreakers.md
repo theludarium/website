@@ -17,6 +17,9 @@ topPicks:
   - name: "Telestrations"
     who: "The game behind Telephone Pictures. Write, draw, pass, and laugh at the reveal."
     href: "https://www.amazon.com/dp/B0F699VTB2?tag=cubecommonw0a-20"
+heroImage: ../../assets/articles/photos/team-building-icebreakers.jpg
+heroAlt: "Letter tiles spelling FRIENDS on a wooden table."
+heroOnPage: false
 ---
 The best team building icebreakers are tiny games. A game gives people a job, a goal, and a reason to talk, so nobody has to stand up and share a fun fact while everyone stares. The twelve below take 5 to 15 minutes, need little or no equipment, are safe for any workplace, and never single anyone out.
 

@@ -18,6 +18,9 @@ topPicks:
   - name: "The Two Towers Trick-Taking Game"
     who: "For one to four players who would rather work together. Twenty-minute chapters."
     href: "https://www.amazon.com/dp/B0G8K7FTKV?tag=cubecommonw0a-20"
+heroImage: ../../assets/articles/photos/best-board-games-2026.jpg
+heroAlt: "Several players reach across a crowded board game full of colorful pieces."
+heroOnPage: false
 ---
 A list of the best board games of 2026 should answer one question: which new releases are worth a place on a table that already has [Codenames](https://www.amazon.com/dp/B014Q1XX9S?tag=cubecommonw0a-20), [Wingspan](https://www.amazon.com/dp/B07YQ641NQ?tag=cubecommonw0a-20), and [Ticket to Ride](https://www.amazon.com/dp/0975277324?tag=cubecommonw0a-20) on it? The bar is high. Hundreds of games come out every year, and most of them are fine. A handful change what a game night looks like.
 

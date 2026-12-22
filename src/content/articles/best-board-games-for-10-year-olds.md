@@ -6,6 +6,9 @@ category: What to Play
 games: [catan, splendor, cascadia, takenoko, wingspan, 7-wonders, heat-pedal-to-the-metal, pandemic, forbidden-island, love-letter, hive]
 tags: ["best board games for 10 year olds", "board games for 10 year olds", "board games for 10 to 12 year olds", "strategy board games for kids", "board games for tweens", "family strategy games"]
 draft: false
+heroImage: ../../assets/articles/photos/best-board-games-for-10-year-olds.jpg
+heroAlt: "Meeples and pieces spread across a bright blue game board."
+heroOnPage: false
 ---
 The best board games for 10 year olds are the same games adults play, because at ten most kids are ready for them. For a first big strategy game, get [Catan](https://www.amazon.com/dp/B0DYK1ZH2D?tag=cubecommonw0a-20), [Splendor](https://www.amazon.com/dp/B00IZEUFIA?tag=cubecommonw0a-20), [Cascadia](https://www.amazon.com/dp/B093H8RGXX?tag=cubecommonw0a-20), or [Takenoko](https://www.amazon.com/dp/B0049H9NVW?tag=cubecommonw0a-20). For a kid ready to go deeper, try [Wingspan](https://www.amazon.com/dp/B07YQ641NQ?tag=cubecommonw0a-20), [7 Wonders](https://www.amazon.com/dp/B08F65MX4L?tag=cubecommonw0a-20), or [Heat: Pedal to the Metal](https://www.amazon.com/dp/B0BGXPZG4B?tag=cubecommonw0a-20). For teamwork, play [Forbidden Island](https://www.amazon.com/dp/B003D7F4YY?tag=cubecommonw0a-20) or [Pandemic](https://www.amazon.com/dp/B00A2HD40E?tag=cubecommonw0a-20). And for quick games with big laughs, keep [Love Letter](https://www.amazon.com/dp/B07PHHBWM9?tag=cubecommonw0a-20), [Codenames: Pictures](https://www.amazon.com/dp/B01HT9DERU?tag=cubecommonw0a-20), and [Hive](https://www.amazon.com/dp/B000EN5ZLW?tag=cubecommonw0a-20) close by.
 
