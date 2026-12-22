@@ -7,6 +7,16 @@ category: Game Shelf
 games: [jaipur, lost-cities, star-realms]
 tags: ["best 2 player card games", "two player card games", "card games for couples", "2 player card games for adults", "card games for two", "small box card games", "head to head card games"]
 draft: false
+topPicks:
+  - name: "Jaipur"
+    who: "For most pairs. A quick trading game that teaches in five minutes and plays in about half an hour."
+    href: "https://www.amazon.com/dp/B07SRMXRZB?tag=cubecommonw0a-20"
+  - name: "Lost Cities"
+    who: "For a calm evening. A quiet puzzle with a little risk and almost no conflict."
+    href: "https://www.amazon.com/dp/B00T0GY9CK?tag=cubecommonw0a-20"
+  - name: "Air, Land & Sea"
+    who: "For a short, tense duel. Only 18 cards, lots of bluffing, about 20 minutes."
+    href: "https://www.amazon.com/dp/B08NVB7BS6?tag=cubecommonw0a-20"
 ---
 The best two-player card games fit in a coat pocket and still give you a real duel. For a quick, friendly trading game, start with [Jaipur](https://www.amazon.com/dp/B07SRMXRZB?tag=cubecommonw0a-20) or [Lost Cities](https://www.amazon.com/dp/B00T0GY9CK?tag=cubecommonw0a-20). For a tense battle of nerves over a few cards, play [Schotten Totten](https://www.amazon.com/dp/B01DCGBMPU?tag=cubecommonw0a-20) or [Air, Land & Sea](https://www.amazon.com/dp/B08NVB7BS6?tag=cubecommonw0a-20). For couples who grew up on classic card games, try [The Fox in the Forest](https://www.amazon.com/dp/B06XP7ZDH1?tag=cubecommonw0a-20) or plain old [Cribbage](https://www.amazon.com/dp/B000I5NW66?tag=cubecommonw0a-20). And for a real fight, [Star Realms](https://www.amazon.com/dp/B00HRGMPIU?tag=cubecommonw0a-20), [Radlands](https://www.amazon.com/dp/1988884136?tag=cubecommonw0a-20), [Res Arcana](https://www.amazon.com/dp/B07PFRTSB2?tag=cubecommonw0a-20), and [Arboretum](https://www.amazon.com/dp/B07CRQ8YHX?tag=cubecommonw0a-20) reward a few plays of practice.
 

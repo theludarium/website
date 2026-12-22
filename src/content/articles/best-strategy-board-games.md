@@ -6,6 +6,16 @@ category: Game Shelf
 games: [ticket-to-ride, azul, splendor, carcassonne, 7-wonders-duel, wingspan, castles-of-burgundy, dune-imperium, terraforming-mars, root, brass-birmingham, ark-nova, spirit-island, twilight-imperium-4]
 tags: ["best strategy board games", "strategy board games", "strategy games for adults", "light strategy board games", "heavy strategy board games", "strategy board games for beginners", "deep board games"]
 draft: false
+topPicks:
+  - name: "Splendor"
+    who: "For a new group. Teaches in about ten minutes, plays in 30, and still rewards a good plan."
+    href: "https://www.amazon.com/dp/B00IZEUFIA?tag=cubecommonw0a-20"
+  - name: "Wingspan"
+    who: "For a regular group. A calm engine builder for one to five, with no direct attacks."
+    href: "https://www.amazon.com/dp/B07YQ641NQ?tag=cubecommonw0a-20"
+  - name: "Brass: Birmingham"
+    who: "For a group that already loves heavy games. Tight money, a shared network, very little luck."
+    href: "https://www.amazon.com/dp/1988884047?tag=cubecommonw0a-20"
 ---
 The best strategy board games depend on how much your table wants to think. For a light game anyone can learn in ten minutes, play [Ticket to Ride](https://www.amazon.com/dp/0975277324?tag=cubecommonw0a-20), [Azul](https://www.amazon.com/dp/B077MZ2MPW?tag=cubecommonw0a-20), [Splendor](https://www.amazon.com/dp/B00IZEUFIA?tag=cubecommonw0a-20), or [Carcassonne](https://www.amazon.com/dp/B00NX627HW?tag=cubecommonw0a-20), and for two players, [7 Wonders Duel](https://www.amazon.com/dp/B014DMSTXK?tag=cubecommonw0a-20). For a group that plays most weeks, the sweet spot is medium weight: [Wingspan](https://www.amazon.com/dp/B07YQ641NQ?tag=cubecommonw0a-20), [The Castles of Burgundy](https://www.amazon.com/dp/B07R5ZH6FQ?tag=cubecommonw0a-20), [Dune: Imperium](https://www.amazon.com/dp/B08JHB9V72?tag=cubecommonw0a-20), [Terraforming Mars](https://www.amazon.com/dp/B01GSYA4K2?tag=cubecommonw0a-20), and [Root](https://www.amazon.com/dp/B07F454YF3?tag=cubecommonw0a-20). And for a long, deep evening, reach for [Brass: Birmingham](https://www.amazon.com/dp/1988884047?tag=cubecommonw0a-20), [Ark Nova](https://www.amazon.com/dp/B09L6FCP9S?tag=cubecommonw0a-20), [Spirit Island](https://www.amazon.com/dp/B01MUHP51S?tag=cubecommonw0a-20), or, if you have a whole day, [Twilight Imperium](https://www.amazon.com/dp/B074YPSTRP?tag=cubecommonw0a-20).
 
