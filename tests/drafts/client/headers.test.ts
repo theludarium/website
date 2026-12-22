@@ -15,7 +15,7 @@ const ORIGIN = 'https://theludarium.com';
 const rules = parseHeaders(readFileSync(new URL('public/_headers', ROOT), 'utf8'));
 
 /** Every drafts address a browser can ask for: the built pages, one added later, and a path that is no page. */
-const ADDRESSES = [...Object.values(PAGES), '/cube-commonwealth/drafts/some-later-page/', '/cube-commonwealth/drafts/K7M2Q'];
+const ADDRESSES = [...Object.values(PAGES), '/cube-commonwealth/lineup/some-later-page/', '/cube-commonwealth/lineup/K7M2Q'];
 
 const policiesAt = (path: string): string[] => headersFor(rules, ORIGIN + path).get('content-security-policy') ?? [];
 
@@ -69,7 +69,7 @@ test('the policy locks script to our own files and stops framing and form posts'
     assert.deepEqual(parts.get('connect-src'), ["'self'"]);
     assert.ok(!policy.includes('data:'), 'no data: source anywhere');
   }
-  assert.deepEqual(scanHeaders(parseHeaders('/cube-commonwealth/drafts/*\n  X-Frame-Options: DENY'), PAGES.home).length, 1, 'no policy is a fault');
+  assert.deepEqual(scanHeaders(parseHeaders('/cube-commonwealth/lineup/*\n  X-Frame-Options: DENY'), PAGES.home).length, 1, 'no policy is a fault');
 });
 
 test('without the unset line the create page would get two policies, and the check says so', () => {
@@ -82,7 +82,7 @@ test('without the unset line the create page would get two policies, and the che
 
 test('the create rule comes after the rule for every page', () => {
   const paths = rules.map((rule: { path: string }) => rule.path);
-  const all = paths.indexOf('/cube-commonwealth/drafts/*');
+  const all = paths.indexOf('/cube-commonwealth/lineup/*');
   const create = paths.indexOf(PAGES.create);
   assert.ok(all >= 0 && create > all);
 });
@@ -97,12 +97,12 @@ test('drafts pages also refuse framing and device features', () => {
 });
 
 test('boot.js is rechecked on every visit', () => {
-  const headers = headersFor(rules, `${ORIGIN}/cube-commonwealth/drafts/boot.js`);
+  const headers = headersFor(rules, `${ORIGIN}/cube-commonwealth/lineup/boot.js`);
   assert.deepEqual(headers.get('cache-control'), ['public, max-age=0, must-revalidate']);
 });
 
 test('the drafts rules leave the rest of the site alone', () => {
-  for (const path of ['/', '/cube-commonwealth/', '/cube-commonwealth/cubes/', '/cube-commonwealth/drafts-night/']) {
+  for (const path of ['/', '/cube-commonwealth/', '/cube-commonwealth/cubes/', '/cube-commonwealth/lineup-night/']) {
     assert.equal(headersFor(rules, ORIGIN + path).get('content-security-policy'), undefined, path);
   }
 });

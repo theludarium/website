@@ -268,7 +268,7 @@ const ICON = {
 
 const parse = (iso: string | null | undefined): number => (typeof iso === 'string' ? Date.parse(iso) : Number.NaN);
 
-/** The address a person types, without the scheme: 'theludarium.com/cube-commonwealth/drafts/'. */
+/** The address a person types, without the scheme: 'theludarium.com/cube-commonwealth/lineup/'. */
 function shortAddress(origin: string): string {
   return `${origin.replace(/^[a-z]+:\/\//i, '').replace(/\/+$/, '')}${PAGES.home}`;
 }

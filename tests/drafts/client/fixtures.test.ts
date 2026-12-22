@@ -307,7 +307,7 @@ test('poisonNames poisons what a person typed and keeps the words the pages bran
 test('the local practice night script talks to one local address and nothing else', () => {
   assert.equal(LOCAL_ORIGIN, 'http://localhost:8789');
   assert.ok(isLocal('http://localhost:8789'));
-  assert.ok(isLocal('http://localhost:8789/cube-commonwealth/drafts/host/#d=x'));
+  assert.ok(isLocal('http://localhost:8789/cube-commonwealth/lineup/host/#d=x'));
   const elsewhere = [
     'https://theludarium.com',
     'https://localhost:8789',
@@ -329,12 +329,12 @@ test('the local practice night script talks to one local address and nothing els
   const slug = 'XH54JSQV3X';
   const hostToken = 'abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQ';
   const hash = `#d=${slug}&h=${hostToken}`;
-  assert.deepEqual(readHostLink(`${LOCAL_ORIGIN}/cube-commonwealth/drafts/host/${hash}`), { slug, hostToken });
-  assert.throws(() => readHostLink(`https://theludarium.com/cube-commonwealth/drafts/host/${hash}`), /Any other address is refused/);
-  assert.throws(() => readHostLink(`http://localhost:8789@example.com/cube-commonwealth/drafts/host/${hash}`), /Any other address is refused/);
-  assert.throws(() => readHostLink(`${LOCAL_ORIGIN}/cube-commonwealth/drafts/${hash}`), /whole host link/, 'a player page address is not a host link');
-  assert.throws(() => readHostLink(`${LOCAL_ORIGIN}/cube-commonwealth/drafts/host/#d=${slug}`), /whole host link/, 'no host token');
-  assert.throws(() => readHostLink(`${LOCAL_ORIGIN}/cube-commonwealth/drafts/host/#d=../../x&h=${hostToken}`), /whole host link/, 'a slug that is not a slug');
+  assert.deepEqual(readHostLink(`${LOCAL_ORIGIN}/cube-commonwealth/lineup/host/${hash}`), { slug, hostToken });
+  assert.throws(() => readHostLink(`https://theludarium.com/cube-commonwealth/lineup/host/${hash}`), /Any other address is refused/);
+  assert.throws(() => readHostLink(`http://localhost:8789@example.com/cube-commonwealth/lineup/host/${hash}`), /Any other address is refused/);
+  assert.throws(() => readHostLink(`${LOCAL_ORIGIN}/cube-commonwealth/lineup/${hash}`), /whole host link/, 'a player page address is not a host link');
+  assert.throws(() => readHostLink(`${LOCAL_ORIGIN}/cube-commonwealth/lineup/host/#d=${slug}`), /whole host link/, 'no host token');
+  assert.throws(() => readHostLink(`${LOCAL_ORIGIN}/cube-commonwealth/lineup/host/#d=../../x&h=${hostToken}`), /whole host link/, 'a slug that is not a slug');
 
   assert.deepEqual(readFlags([]), { players: 8, cubes: 3, until: 'round-1', reuse: null, help: false });
   assert.deepEqual(readFlags(['--players', '12', '--cubes', '1', '--until', 'closed']), { players: 12, cubes: 1, until: 'closed', reuse: null, help: false });

@@ -18,7 +18,7 @@ export type DraftsManifest = {
 };
 
 /** Where the built manifest is served. The layout's link points here. */
-export const MANIFEST_PATH = '/cube-commonwealth/drafts/manifest.webmanifest';
+export const MANIFEST_PATH = '/cube-commonwealth/lineup/manifest.webmanifest';
 
 /** A short name longer than this is cut off under the icon on a phone. */
 const SHORT_NAME_MAX = 12;

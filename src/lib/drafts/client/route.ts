@@ -96,22 +96,22 @@ function linkHash(route: Route, secrets: Secrets): string {
 /** The origin with no slash at its end, so every link has exactly one before the path. */
 const base = (origin: string): string => origin.replace(/\/+$/, '');
 
-/** The link in the QR code: `<origin>/cube-commonwealth/drafts/#d=<slug>&k=<key>`. */
+/** The link in the QR code: `<origin>/cube-commonwealth/lineup/#d=<slug>&k=<key>`. */
 export function joinLink(origin: string, slug: string, key: string): string {
   return `${base(origin)}${PAGES.home}${linkHash({ slug, view: null, pod: null }, { doorKey: key })}`;
 }
 
-/** A host link: `<origin>/cube-commonwealth/drafts/host/#d=<slug>&h=<token>`. */
+/** A host link: `<origin>/cube-commonwealth/lineup/host/#d=<slug>&h=<token>`. */
 export function hostLink(origin: string, slug: string, token: string): string {
   return `${base(origin)}${PAGES.host}${linkHash({ slug, view: null, pod: null }, { hostToken: token })}`;
 }
 
-/** The big screen link: `<origin>/cube-commonwealth/drafts/screen/#d=<slug>&k=<key>&c=<code>`. */
+/** The big screen link: `<origin>/cube-commonwealth/lineup/screen/#d=<slug>&k=<key>&c=<code>`. */
 export function screenLink(origin: string, slug: string, key: string, code: string): string {
   return `${base(origin)}${PAGES.screen}${linkHash({ slug, view: null, pod: null }, { doorKey: key, doorCode: code })}`;
 }
 
-/** The plain link to a draft, with no key: `<origin>/cube-commonwealth/drafts/#d=<slug>`. Safe to print and to copy from a record. */
+/** The plain link to a draft, with no key: `<origin>/cube-commonwealth/lineup/#d=<slug>`. Safe to print and to copy from a record. */
 export function draftLink(origin: string, slug: string): string {
   return `${base(origin)}${PAGES.home}${linkHash({ slug, view: null, pod: null }, {})}`;
 }

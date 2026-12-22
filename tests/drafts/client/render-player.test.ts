@@ -188,7 +188,7 @@ test('every recorded moment and viewer draws on every tab, and each phase shows 
       if (tab === 'now' && model.phase.kind !== 'record') assert.match(words(parts) + words(parts, 'join.head') + words(parts, 'join.form'), marker[model.phase.kind], `${view.where}: the ${model.phase.kind} screen`);
       assert.ok(parts.top !== null && parts.top.html.startsWith('<h2 class="dr-title">'), `${view.where}: the draft title is the h2`);
       assert.ok(words(parts, 'top').includes(view.snapshot.draft.title));
-      assert.ok(!/href="[^"]*drafts\/"/.test(parts.top.html), 'no home link in top');
+      assert.ok(!/href="[^"]*lineup\/"/.test(parts.top.html), 'no home link in top');
     }
   }
   for (const kind of ['join', 'door', 'watch', 'rank', 'wait-seat', 'seat', 'round', 'between', 'done', 'record']) assert.ok(seen.has(kind), `a fixture reaches ${kind}`);
@@ -342,7 +342,7 @@ test('home: the code box, My drafts, the demo, the paste box and the hosting lin
   for (const attr of ['autocapitalize="characters"', 'autocomplete="off"', 'autocorrect="off"', 'spellcheck="false"', 'enterkeyhint="go"', 'data-field="code"']) assert.ok(code.includes(attr), attr);
   assert.ok(code.includes(`data-act="${PLAYER_ACT.go}"`));
   const main = parts.main?.html ?? '';
-  assert.ok(main.includes(`data-act="${PLAYER_ACT.tryDemo}"`) && main.includes('data-demo') && main.includes('href="/cube-commonwealth/drafts/new/"'));
+  assert.ok(main.includes(`data-act="${PLAYER_ACT.tryDemo}"`) && main.includes('data-demo') && main.includes('href="/cube-commonwealth/lineup/new/"'));
   assert.ok(/<details class="dr-p-paste">/.test(main), 'the paste box is shut in a browser tab');
   assert.ok(/<details class="dr-p-paste" open>/.test(renderPlayer(modelOf(null, { slug: null, standalone: true })).main?.html ?? ''), 'and open in the installed app');
   const mine = words(parts, 'home.mine');
@@ -470,7 +470,7 @@ test('a refusal sits under the field the controller names, whatever else is type
 });
 
 test('not set up: the gallery link shows on any host but the site itself', () => {
-  const link = 'href="/cube-commonwealth/drafts/gallery/"';
+  const link = 'href="/cube-commonwealth/lineup/gallery/"';
   const at = (origin: string | undefined, why: 'not-set-up' | 'gone' | 'unavailable' = 'not-set-up'): Parts => renderPlayer(modelOf(null, { trouble: why, origin }));
   for (const origin of ['http://localhost:4321', 'https://a-branch.example.pages.dev']) {
     check(at(origin), `not set up at ${origin}`);
@@ -526,9 +526,9 @@ test('trouble, opening and the connection banners', () => {
     assert.ok(words(parts).includes(text));
     assert.equal(parts.tabs, null);
     assert.ok(words(parts, 'top') !== '', `trouble ${why}: the heading in the bar is never empty`);
-    assert.equal(parts.main?.html.includes('href="/cube-commonwealth/drafts/"') ?? false, why !== 'unavailable', `trouble ${why}: a way home, but not while the page is still trying`);
+    assert.equal(parts.main?.html.includes('href="/cube-commonwealth/lineup/"') ?? false, why !== 'unavailable', `trouble ${why}: a way home, but not while the page is still trying`);
   }
-  assert.ok(renderPlayer(modelOf(null, { trouble: 'preview' })).main?.html.includes('href="/cube-commonwealth/drafts/gallery/"'));
+  assert.ok(renderPlayer(modelOf(null, { trouble: 'preview' })).main?.html.includes('href="/cube-commonwealth/lineup/gallery/"'));
   const opening = renderPlayer(modelOf(null));
   check(opening, 'opening');
   assert.ok(words(opening).includes(L.openingLine) && words(opening, 'top').includes(L.opening));
@@ -547,7 +547,7 @@ test('the frame: the You chip, the Host chip and the Practice chip', () => {
   const top = renderPlayer(modelOf(snapshot, { hostHere: true })).top?.html ?? '';
   assert.ok(top.includes(`data-act="${PLAYER_ACT.me}"`) && plain({ html: top }).includes('You: Juniper'));
   assert.equal((top.match(/class="dr-p-tap"/g) ?? []).length, 2, 'both chips sit in a full-size tap target');
-  assert.ok(top.includes(`href="/cube-commonwealth/drafts/host/#d=${snapshot.draft.slug}"`), 'the Host chip opens the host page in one tap');
+  assert.ok(top.includes(`href="/cube-commonwealth/lineup/host/#d=${snapshot.draft.slug}"`), 'the Host chip opens the host page in one tap');
   assert.ok(!(renderPlayer(modelOf(snapshot)).top?.html ?? '').includes('/host/'));
   assert.equal((renderPlayer(modelOf(moment('round-1-open').views.stranger, { ui: { watching: true } })).top?.html ?? '').includes(`data-act="${PLAYER_ACT.me}"`), false);
   const practice = renderPlayer(modelOf({ ...snapshot, draft: { ...snapshot.draft, practice: true } }));
@@ -670,7 +670,7 @@ test('the Now card during rounds: play, sent, sending, bye, dropped and between'
   assert.equal(between['now.clock'], null);
   const finished = renderPlayer(modelOf(moment('finished').views.player));
   assert.match(words(finished), /You finished \d(st|nd|rd|th) of 8\. \d-\d(-\d)?, \d+ points?\./);
-  assert.ok(finished.main?.html.includes('dr-pod-stand--final') && finished.main.html.includes('href="/cube-commonwealth/drafts/"'));
+  assert.ok(finished.main?.html.includes('dr-pod-stand--final') && finished.main.html.includes('href="/cube-commonwealth/lineup/"'));
 });
 
 test('the dispute card: the storer, the disputer, a host-stored result and an earlier round', () => {

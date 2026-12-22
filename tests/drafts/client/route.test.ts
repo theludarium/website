@@ -131,9 +131,9 @@ test('the three links have the shapes and sizes the spec gives', () => {
   const join = joinLink(SITE, SLUG, KEY);
   const host = hostLink(SITE, SLUG, TOKEN);
   const screen = screenLink(SITE, SLUG, KEY, CODE);
-  assert.equal(join, `https://theludarium.com/cube-commonwealth/drafts/#d=${SLUG}&k=${KEY}`);
-  assert.equal(host, `https://theludarium.com/cube-commonwealth/drafts/host/#d=${SLUG}&h=${TOKEN}`);
-  assert.equal(screen, `https://theludarium.com/cube-commonwealth/drafts/screen/#d=${SLUG}&k=${KEY}&c=${CODE}`);
+  assert.equal(join, `https://theludarium.com/cube-commonwealth/lineup/#d=${SLUG}&k=${KEY}`);
+  assert.equal(host, `https://theludarium.com/cube-commonwealth/lineup/host/#d=${SLUG}&h=${TOKEN}`);
+  assert.equal(screen, `https://theludarium.com/cube-commonwealth/lineup/screen/#d=${SLUG}&k=${KEY}&c=${CODE}`);
   assert.deepEqual([join.length, host.length, screen.length], [87, 113, 102]);
   for (const link of [join, host, screen]) {
     const url = new URL(link);
@@ -175,8 +175,8 @@ test('a pasted link that names the wrong page still goes to the right one', () =
 test('a pasted link may come with spaces around it, no scheme, or no trailing slash', () => {
   const want = { page: 'player', hash: `#d=${SLUG}&k=${KEY}` };
   assert.deepEqual(readPasted(`  ${joinLink(SITE, SLUG, KEY)}\n`, SITE), want);
-  assert.deepEqual(readPasted(`theludarium.com/cube-commonwealth/drafts/#d=${SLUG}&k=${KEY}`, SITE), want);
-  assert.deepEqual(readPasted(`${SITE}/cube-commonwealth/drafts#d=${SLUG}&k=${KEY}`, SITE), want);
+  assert.deepEqual(readPasted(`theludarium.com/cube-commonwealth/lineup/#d=${SLUG}&k=${KEY}`, SITE), want);
+  assert.deepEqual(readPasted(`${SITE}/cube-commonwealth/lineup#d=${SLUG}&k=${KEY}`, SITE), want);
   assert.deepEqual(readPasted(`${SITE}${PAGES.home}?x=1#d=${SLUG}&k=${KEY}`, SITE), want, 'a query is dropped, never kept');
   assert.deepEqual(readPasted(joinLink('http://localhost:8789', SLUG, KEY), 'http://localhost:8789'), want);
 });
@@ -215,8 +215,8 @@ test('anything that is not a drafts link with a slug is refused', () => {
     `${SITE}${PAGES.create}#d=${SLUG}`,
     `${SITE}${PAGES.gallery}#d=${SLUG}`,
     `${SITE}/cube-commonwealth/#d=${SLUG}`,
-    `${SITE}/cube-commonwealth/drafts/host/extra/#d=${SLUG}`,
-    `${SITE}/cube-commonwealth/drafts/../drafts/evil/#d=${SLUG}`,
+    `${SITE}/cube-commonwealth/lineup/host/extra/#d=${SLUG}`,
+    `${SITE}/cube-commonwealth/lineup/../lineup/evil/#d=${SLUG}`,
     `${SITE}${PAGES.home} #d=${SLUG}`,
     `${SITE}${PAGES.home}#d=${SLUG}`.padEnd(3_000, 'x'),
   ];
@@ -227,7 +227,7 @@ test('anything that is not a drafts link with a slug is refused', () => {
 
 test('the plain draft link names the draft and holds no secret', () => {
   const link = draftLink(SITE, SLUG);
-  assert.equal(link, `https://theludarium.com/cube-commonwealth/drafts/#d=${SLUG}`);
+  assert.equal(link, `https://theludarium.com/cube-commonwealth/lineup/#d=${SLUG}`);
   assert.equal(draftLink(`${SITE}/`, SLUG), link, 'one slash before the path');
   assert.deepEqual(readRoute(new URL(link).hash), { route: { slug: SLUG, view: null, pod: null }, secrets: {} });
   assert.deepEqual(readPasted(link, SITE), { page: 'player', hash: `#d=${SLUG}` });

@@ -38,7 +38,7 @@ const key = () => pick(URL_SAFE, 22);
 const token = (length = 43) => pick(URL_SAFE, length);
 const code = () => pick(DOOR, 5);
 
-const BASE = '/cube-commonwealth/drafts/';
+const BASE = '/cube-commonwealth/lineup/';
 const join = (origin) => `${origin}${BASE}#d=${slug()}&k=${key()}`;
 const host = (origin, length) => `${origin}${BASE}host/#d=${slug()}&h=${token(length)}`;
 const screen = (origin) => `${origin}${BASE}screen/#d=${slug()}&k=${key()}&c=${code()}`;

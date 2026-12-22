@@ -29,7 +29,7 @@ import { DRAFTS_APP, PAGES } from '../../../src/lib/drafts/client/app.ts';
 import { ICON_FILES } from '../../../src/lib/drafts/client/icon.ts';
 import { draftsManifest, MANIFEST_PATH } from '../../../src/lib/drafts/client/manifest.ts';
 
-const BUILT = new Set<string>([PAGES.home, PAGES.host, PAGES.create, PAGES.gallery, '/cube-commonwealth/drafts/boot.js']);
+const BUILT = new Set<string>([PAGES.home, PAGES.host, PAGES.create, PAGES.gallery, '/cube-commonwealth/lineup/boot.js']);
 const isBuilt = (path: string): boolean => BUILT.has(path);
 
 /** A page as the build writes it, with `extra` placed in the body. */
@@ -37,11 +37,11 @@ function page(extra = '', head = ''): string {
   return [
     '<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>The Ludarium Lineup</title>',
     '<meta name="description" content="Join a draft night, rank the Cubes and send results on time.">',
-    '<link rel="canonical" href="https://theludarium.com/cube-commonwealth/drafts/">',
+    '<link rel="canonical" href="https://theludarium.com/cube-commonwealth/lineup/">',
     '<link rel="stylesheet" href="/_astro/index.Ab12.css"><style>.dr-app{display:flex}</style>',
-    '<script src="/cube-commonwealth/drafts/boot.js"></script>',
+    '<script src="/cube-commonwealth/lineup/boot.js"></script>',
     head,
-    '</head><body><div data-drafts-root><a href="/cube-commonwealth/drafts/">Lineup home</a><h1>The Ludarium Lineup</h1>',
+    '</head><body><div data-drafts-root><a href="/cube-commonwealth/lineup/">Lineup home</a><h1>The Ludarium Lineup</h1>',
     extra,
     '</div><script type="module" src="/_astro/index.astro_astro_type_script_index_0_lang.Cd34.js"></script></body></html>',
   ].join('\n');
@@ -59,7 +59,7 @@ function one(html: string, words: RegExp, where: string = PAGES.home): void {
 
 test('a clean page passes', () => {
   assert.deepEqual(faults(page()), []);
-  assert.deepEqual(faults(page('<a href="/cube-commonwealth/drafts/new/">Host a draft</a> <a href="/privacy/">Privacy</a>')), []);
+  assert.deepEqual(faults(page('<a href="/cube-commonwealth/lineup/new/">Host a draft</a> <a href="/privacy/">Privacy</a>')), []);
 });
 
 test('an inlined module script is a fault', () => {
@@ -103,7 +103,7 @@ test('site chrome on a drafts page is a fault', () => {
   one(page('<div class="consent" data-consent hidden></div>'), /consent markup/);
   one(page('<div class="formkit-form"></div>'), /newsletter form/);
   one(page('<form action="/api/signup" method="post"><button>Send</button></form>'), /form with an action/);
-  one(page('<iframe src="/cube-commonwealth/drafts/"></iframe>'), /iframe element/);
+  one(page('<iframe src="/cube-commonwealth/lineup/"></iframe>'), /iframe element/);
 });
 
 test('the built page holds no form: the create form and the host paste box are drawn by the script', () => {
@@ -138,10 +138,10 @@ test('url(data: in a style sheet is found, in each way it can be written', () =>
 });
 
 test('a link to a drafts path that was never built is a fault', () => {
-  one(page('<a href="/cube-commonwealth/drafts/screen/">Big screen</a>'), /screen\/, which is not a built file/);
-  one(page('<script src="/cube-commonwealth/drafts/missing.js"></script>'), /missing\.js, which is not a built file/);
-  assert.deepEqual(faults(page('<a href="/cube-commonwealth/drafts/host/#d=K7M2QX9BTW">Host</a>')), [], 'a fragment is not part of the path');
-  assert.deepEqual(faults(page('<a href="https://example.com/cube-commonwealth/drafts/nope/">Elsewhere</a>')), [], 'another origin is not ours to check');
+  one(page('<a href="/cube-commonwealth/lineup/screen/">Big screen</a>'), /screen\/, which is not a built file/);
+  one(page('<script src="/cube-commonwealth/lineup/missing.js"></script>'), /missing\.js, which is not a built file/);
+  assert.deepEqual(faults(page('<a href="/cube-commonwealth/lineup/host/#d=K7M2QX9BTW">Host</a>')), [], 'a fragment is not part of the path');
+  assert.deepEqual(faults(page('<a href="https://example.com/cube-commonwealth/lineup/nope/">Elsewhere</a>')), [], 'another origin is not ours to check');
 });
 
 test('a drafts page stays out of search until the owner lists it, and then only the home view is indexed', () => {
@@ -160,7 +160,7 @@ test('a drafts page stays out of search until the owner lists it, and then only 
 
 test('the sitemap names no drafts page until the owner lists it, and then only the home view', () => {
   const loc = (path: string): string => `<url><loc>https://theludarium.com${path}</loc></url>`;
-  const xml = `<urlset>${loc('/')}${loc('/cube-commonwealth/')}${loc(PAGES.home)}${loc(PAGES.host)}${loc('/cube-commonwealth/drafts-night/')}</urlset>`;
+  const xml = `<urlset>${loc('/')}${loc('/cube-commonwealth/')}${loc(PAGES.home)}${loc(PAGES.host)}${loc('/cube-commonwealth/lineup-night/')}</urlset>`;
   assert.deepEqual(scanSitemap(`<urlset>${loc('/')}${loc('/cube-commonwealth/cubes/')}</urlset>`, false), []);
   assert.deepEqual(scanSitemap(xml, false), [`the sitemap names ${PAGES.home}`, `the sitemap names ${PAGES.host}`]);
   assert.deepEqual(scanSitemap(xml, true), [`the sitemap names ${PAGES.host}`]);
@@ -178,7 +178,7 @@ test('attributes are read in each form', () => {
 test('a page names its script files and style sheets', () => {
   const assets = assetsOf(page('', '<script type="application/json" src="/x.json"></script><link rel="preload" href="/f.woff2" as="font">'));
   assert.deepEqual(assets.scripts, [
-    { src: '/cube-commonwealth/drafts/boot.js', module: false },
+    { src: '/cube-commonwealth/lineup/boot.js', module: false },
     { src: '/_astro/index.astro_astro_type_script_index_0_lang.Cd34.js', module: true },
   ]);
   assert.deepEqual(assets.styles, ['/_astro/index.Ab12.css']);
@@ -201,7 +201,7 @@ const FILES: Record<string, string> = {
   '/_astro/words.js': 'export const w="words";',
   '/_astro/qr.js': 'export const q=2;',
   '/_astro/demo.js': 'import{a}from"./core.js";export const demo=3;',
-  '/cube-commonwealth/drafts/boot.js': '(function(){document.documentElement.dataset.drView="home"})();',
+  '/cube-commonwealth/lineup/boot.js': '(function(){document.documentElement.dataset.drView="home"})();',
 };
 const read = (path: string): string | null => FILES[path] ?? null;
 
@@ -212,12 +212,12 @@ test('a page is sized by its entry and every chunk the entry reaches by static i
   assert.deepEqual(graph.missing, []);
 
   const scripts = [
-    { src: '/cube-commonwealth/drafts/boot.js', module: false },
+    { src: '/cube-commonwealth/lineup/boot.js', module: false },
     { src: '/_astro/player.js', module: true },
   ];
   const result = scanScripts(PAGES.home, scripts, read);
   assert.deepEqual(result.problems, []);
-  const counted = ['/cube-commonwealth/drafts/boot.js', '/_astro/player.js', '/_astro/core.js', '/_astro/words.js'];
+  const counted = ['/cube-commonwealth/lineup/boot.js', '/_astro/player.js', '/_astro/core.js', '/_astro/words.js'];
   assert.deepEqual(result.files, counted);
   assert.equal(result.bytes, counted.reduce((sum, path) => sum + gzipBytes(FILES[path]), 0), 'each file once, the lazy chunk left out');
 });
@@ -252,7 +252,7 @@ test('every page has a budget, and an unknown page gets the smallest one', () =>
   assert.equal(budgetFor(PAGES.host), 130 * 1024);
   assert.equal(budgetFor(PAGES.create), 41 * 1024);
   assert.equal(budgetFor(PAGES.gallery), 158 * 1024);
-  assert.equal(budgetFor('/cube-commonwealth/drafts/later/'), 41 * 1024);
+  assert.equal(budgetFor('/cube-commonwealth/lineup/later/'), 41 * 1024);
 });
 
 test('a folder with no build fails the check', () => {

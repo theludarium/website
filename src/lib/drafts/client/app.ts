@@ -20,9 +20,9 @@ export const DRAFTS_APP = {
   background: '#F6EFE3',
   theme: '#2B1E16',
   /** Owner question 3. */
-  scope: '/cube-commonwealth/drafts/',
-  id: '/cube-commonwealth/drafts/',
-  startUrl: '/cube-commonwealth/drafts/',
+  scope: '/cube-commonwealth/lineup/',
+  id: '/cube-commonwealth/lineup/',
+  startUrl: '/cube-commonwealth/lineup/',
   /**
    * Owner question 4: a short path that forwards to the home page, such as '/drafts', for the printed door sign.
    * Null until the redirect exists; the sign then prints the full path.
@@ -46,11 +46,11 @@ export const SCREEN = { doorCheckMs: 60_000, codeDoorCheckMs: 300_000, startCard
 
 /** The static pages. Every path keeps its trailing slash. */
 export const PAGES = {
-  home: '/cube-commonwealth/drafts/',
-  host: '/cube-commonwealth/drafts/host/',
-  create: '/cube-commonwealth/drafts/new/',
-  screen: '/cube-commonwealth/drafts/screen/',
-  gallery: '/cube-commonwealth/drafts/gallery/',
+  home: '/cube-commonwealth/lineup/',
+  host: '/cube-commonwealth/lineup/host/',
+  create: '/cube-commonwealth/lineup/new/',
+  screen: '/cube-commonwealth/lineup/screen/',
+  gallery: '/cube-commonwealth/lineup/gallery/',
 } as const;
 
 /** The routes the pages call. `cubes` is the Cube Library's public list, a site route. */

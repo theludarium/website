@@ -79,7 +79,7 @@ test('the checker passes sound markup and names each kind of fault', () => {
     '<table><caption>Standings</caption><thead><tr><th scope="col">Player</th></tr></thead><tbody><tr><td>Fen</td></tr></tbody></table>',
     '<span role="timer" aria-live="off">49:10</span>',
     '<button type="button" role="switch" aria-checked="false">Keep screen on</button>',
-    '<a href="/cube-commonwealth/drafts/">Lineup home</a>',
+    '<a href="/cube-commonwealth/lineup/">Lineup home</a>',
     '<details><summary data-act="more">More</summary><p>Text with a &gt; sign and a "quote".</p></details>',
     '<div tabindex="-1" data-part="main" title="a > b"></div>',
   ].join('');
@@ -126,7 +126,7 @@ test('the checker passes sound markup and names each kind of fault', () => {
 });
 
 test('the shell ids the checker knows are the ids the page shells hold', () => {
-  const shells = ['src/layouts/DraftsLayout.astro', ...readdirSync(new URL('src/pages/cube-commonwealth/drafts/', ROOT), { recursive: true }).map(String).filter((name) => name.endsWith('.astro')).map((name) => `src/pages/cube-commonwealth/drafts/${name}`)];
+  const shells = ['src/layouts/DraftsLayout.astro', ...readdirSync(new URL('src/pages/cube-commonwealth/lineup/', ROOT), { recursive: true }).map(String).filter((name) => name.endsWith('.astro')).map((name) => `src/pages/cube-commonwealth/lineup/${name}`)];
   const found = new Set<string>();
   for (const file of shells) for (const match of readFileSync(new URL(file, ROOT), 'utf8').matchAll(/\sid="([^"{}]+)"/g)) found.add(match[1]);
   assert.deepEqual([...found].sort(), [...SHELL_IDS].sort());

@@ -425,7 +425,7 @@ test('the Door shows the code, the QR of the join link and the address to type i
   assert.ok(qr.includes(qrPicture(link, 'x')?.html.match(/ d="([^"]+)"/)?.[1] ?? 'no path'), 'the QR encodes the join link');
   assert.ok(!qr.includes(TOKEN));
   for (const act of [HOST_ACT.scan, HOST_ACT.copyJoin, HOST_ACT.shareJoin, HOST_ACT.door, HOST_ACT.newCode]) assert.ok(acts(parts, 'door.qr').includes(act), act);
-  assert.match(words(parts, 'door.qr'), /theludarium\.com\/cube-commonwealth\/drafts\//);
+  assert.match(words(parts, 'door.qr'), /theludarium\.com\/cube-commonwealth\/lineup\//);
   assert.ok(acts(parts, 'door.add').includes(HOST_ACT.addPlayer));
   // Shut: the card says so and offers to open it.
   const shut = structuredClone(snapshot);
@@ -441,9 +441,9 @@ test('the Door shows the code, the QR of the join link and the address to type i
 });
 
 test('qrPicture draws the matrix and nothing else', () => {
-  const picture = qrPicture('https://theludarium.com/cube-commonwealth/drafts/#d=K7M2QX9BTW&c=K7M2Q', 'Join');
+  const picture = qrPicture('https://theludarium.com/cube-commonwealth/lineup/#d=K7M2QX9BTW&c=K7M2Q', 'Join');
   assert.ok(picture !== null);
-  const { size, dark } = qrMatrix('https://theludarium.com/cube-commonwealth/drafts/#d=K7M2QX9BTW&c=K7M2Q');
+  const { size, dark } = qrMatrix('https://theludarium.com/cube-commonwealth/lineup/#d=K7M2QX9BTW&c=K7M2Q');
   assert.match(picture.html, new RegExp(`viewBox="0 0 ${size + 8} ${size + 8}"`));
   assert.match(picture.html, /role="img" aria-label="Join"/);
   const path = / d="([^"]+)"/.exec(picture.html)?.[1] ?? '';
@@ -746,7 +746,7 @@ test('the no-link screens hold a paste box, its refusal, and the host links on t
   assert.ok(words(listed).includes(L.linksHead));
   assert.ok(words(listed).includes('Thursday Cube night') && words(listed).includes(`${L.linkUntitled} HF82CMMWC3`));
   const hrefs = [...(listed.main?.html ?? '').matchAll(/<a class="dr-h-links__item" href="([^"]+)"/g)].map((found) => found[1]);
-  assert.deepEqual(hrefs, links.map((entry) => `/cube-commonwealth/drafts/host/#d=${entry.slug}`), 'each is the bare address of its console, in the order given');
+  assert.deepEqual(hrefs, links.map((entry) => `/cube-commonwealth/lineup/host/#d=${entry.slug}`), 'each is the bare address of its console, in the order given');
   assert.ok(!all(listed).includes(TOKEN) && !/[#&]h=/.test(all(listed)), 'never a token');
 
   // Over a draft with no working link, the draft on screen is left out of the list.
@@ -1085,7 +1085,7 @@ test('M3: the Door tab and the More tab hold the room rows, and the screen link 
     assert.ok(acts(parts, 'sheet').includes(HOST_ACT.screenCopy) && acts(parts, 'sheet').includes(HOST_ACT.screenShare) && acts(parts, 'sheet').includes(HOST_ACT.closeSheet));
     assert.ok(!parts.sheet.html.includes(door.key) && !plain(parts.sheet).includes(door.code), 'no key and no code in the sheet');
     assert.ok(!all(parts).includes(whole) && !all(parts).includes(`c=${door.code}`), `${tab}: the screen link is in no paint`);
-    assert.match(parts.sheet.html, new RegExp(`<a class="button button--ghost" href="/cube-commonwealth/drafts/screen/#d=${live.draft.slug}" target="_blank" rel="noopener">`));
+    assert.match(parts.sheet.html, new RegExp(`<a class="button button--ghost" href="/cube-commonwealth/lineup/screen/#d=${live.draft.slug}" target="_blank" rel="noopener">`));
     assert.equal((parts.sheet.html.match(/Copied\./g) ?? []).length, 1, 'the note is said once');
   }
   // On a closed draft the sheet says there is no link and offers no Copy.

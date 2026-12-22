@@ -233,7 +233,7 @@ const pick = (random: () => number, alphabet: string, length: number): string =>
 
 /** Invented links of the three real shapes. */
 function sampleLinks(random: () => number, origin: string): { join: string; host: string; screen: string } {
-  const base = `${origin}/cube-commonwealth/drafts/`;
+  const base = `${origin}/cube-commonwealth/lineup/`;
   const slug = pick(random, DOOR, 10);
   const key = pick(random, URL_SAFE, 22);
   return {
@@ -376,7 +376,7 @@ test('round trip: every mask at both ends of every version', () => {
 });
 
 test('the masks change the data area only, each by its own rule', () => {
-  const text = 'https://theludarium.com/cube-commonwealth/drafts/#d=K7M2QX9BTW&k=Zr3vQ8sLm1TcA5xWb0NdEg';
+  const text = 'https://theludarium.com/cube-commonwealth/lineup/#d=K7M2QX9BTW&k=Zr3vQ8sLm1TcA5xWb0NdEg';
   const base = qrMatrix(text, { mask: 0 });
   const version = base.version;
   for (let mask = 1; mask < 8; mask += 1) {
@@ -564,7 +564,7 @@ test('Reed-Solomon: any block with its error bytes is zero at every root, for ea
 });
 
 test('the reader has teeth: one flipped data module fails it', () => {
-  const m = qrMatrix('https://theludarium.com/cube-commonwealth/drafts/#d=K7M2QX9BTW&k=Zr3vQ8sLm1TcA5xWb0NdEg');
+  const m = qrMatrix('https://theludarium.com/cube-commonwealth/lineup/#d=K7M2QX9BTW&k=Zr3vQ8sLm1TcA5xWb0NdEg');
   const random = seeded(31);
   for (let n = 0; n < 20; n += 1) {
     let x = 0;
@@ -667,7 +667,7 @@ test('mask choice: the mask picked has the lowest penalty of the 8, the first on
 });
 
 test('the encoder is pure: the same text gives the same matrix', () => {
-  const text = 'https://theludarium.com/cube-commonwealth/drafts/#d=K7M2QX9BTW&k=Zr3vQ8sLm1TcA5xWb0NdEg';
+  const text = 'https://theludarium.com/cube-commonwealth/lineup/#d=K7M2QX9BTW&k=Zr3vQ8sLm1TcA5xWb0NdEg';
   const a = qrMatrix(text);
   const b = qrMatrix(text);
   assert.deepEqual(a, b);
@@ -716,7 +716,7 @@ function paint(d: string, box: number): Uint8Array {
 }
 
 test('svg: one path in module units with a 4 module quiet zone', () => {
-  const text = 'https://theludarium.com/cube-commonwealth/drafts/#d=K7M2QX9BTW&k=Zr3vQ8sLm1TcA5xWb0NdEg';
+  const text = 'https://theludarium.com/cube-commonwealth/lineup/#d=K7M2QX9BTW&k=Zr3vQ8sLm1TcA5xWb0NdEg';
   const svg = qrSvg(text, { label: 'QR code to join Thursday Cube night' }).html;
   const m = qrMatrix(text);
   assert.equal(m.size, 41);

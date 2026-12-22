@@ -1,4 +1,4 @@
-// The build check for the Cube drafts pages (lane C). It reads the built HTML under dist/cube-commonwealth/drafts/
+// The build check for the Cube drafts pages (lane C). It reads the built HTML under dist/cube-commonwealth/lineup/
 // and dist/_headers, and fails the build on anything the strict Content Security Policy would block or that does
 // not belong on these pages: an inline script, an event attribute, an outside script, analytics or a form from the
 // site chrome, any form at all in the static HTML (the script draws the ones these pages have), a `data:` asset, a broken drafts link, a script over its budget, a stray dynamic import, a page
@@ -17,7 +17,7 @@ import { ICON_FILES } from '../src/lib/drafts/client/icon.ts';
 import { MANIFEST_PATH, manifestFaults } from '../src/lib/drafts/client/manifest.ts';
 
 /** Every drafts page lives under this path. */
-export const DRAFTS_PATH = '/cube-commonwealth/drafts/';
+export const DRAFTS_PATH = '/cube-commonwealth/lineup/';
 
 /** The one outside script, allowed on the create page only. */
 export const TURNSTILE_SCRIPT = 'https://challenges.cloudflare.com/turnstile/v0/api.js';
@@ -106,7 +106,7 @@ const CHROME = [
 ];
 
 /**
- * Every fault in one built drafts page. `page` is its path, such as `/cube-commonwealth/drafts/new/`. `isBuilt` says
+ * Every fault in one built drafts page. `page` is its path, such as `/cube-commonwealth/lineup/new/`. `isBuilt` says
  * whether a root path is a file in the build. Script sizes and style sheet files are checked apart, since they need
  * the files.
  */

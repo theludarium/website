@@ -13,7 +13,7 @@ import { fileURLToPath } from 'node:url';
 /** The one address this script will talk to: wrangler in front of astro dev. */
 export const LOCAL_ORIGIN = 'http://localhost:8789';
 
-const PAGES = { home: '/cube-commonwealth/drafts/', host: '/cube-commonwealth/drafts/host/' };
+const PAGES = { home: '/cube-commonwealth/lineup/', host: '/cube-commonwealth/lineup/host/' };
 const API = '/api/drafts';
 const COOKIE = '__Host-drafts-device';
 const HOST_HEADER = 'X-Drafts-Host';

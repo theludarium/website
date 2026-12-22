@@ -1,6 +1,6 @@
 # Cube Commonwealth drafts: the pages (Stage 2)
 
-Stage 1 shipped the engine, the database and the routes, and no page. The owner said on 2026-12-11: "Start building Stage 2", meaning the pages. This file is the build spec for them: an installable web app at `theludarium.com/cube-commonwealth/drafts/` where a player scans a QR code, picks a name, ranks the Cubes, finds a seat, sends match results and reads the round clock, and where a host runs the whole night from a phone or a laptop. It names every file the pages add, who owns each file in the first milestone, and the interfaces between them, so several builders can work side by side. The contract is still the code: where this file disagrees with `src/lib/drafts/shared.ts`, `types.ts`, the routes or `DATA-AND-API.md`, the code wins and this file gets fixed.
+Stage 1 shipped the engine, the database and the routes, and no page. The owner said on 2026-12-11: "Start building Stage 2", meaning the pages. This file is the build spec for them: an installable web app at `theludarium.com/cube-commonwealth/lineup/` where a player scans a QR code, picks a name, ranks the Cubes, finds a seat, sends match results and reads the round clock, and where a host runs the whole night from a phone or a laptop. It names every file the pages add, who owns each file in the first milestone, and the interfaces between them, so several builders can work side by side. The contract is still the code: where this file disagrees with `src/lib/drafts/shared.ts`, `types.ts`, the routes or `DATA-AND-API.md`, the code wins and this file gets fixed.
 
 ## 1. The shape of Stage 2
 
@@ -55,18 +55,20 @@ A **pod** is the group at one Cube. A **match** is one pair inside a pod, and ma
 
 ### 2.1 Static pages
 
+The pages moved from `/cube-commonwealth/drafts/` to `/cube-commonwealth/lineup/` on 2026-12-22, at the owner's word, before they were ever live. Server routes (`/api/drafts`), the owner page and every code name keep "drafts". The old prefix forwards to the new one in `public/_redirects`.
+
 | Path | Source file | For | Search | Milestone |
 | --- | --- | --- | --- | --- |
-| `/cube-commonwealth/drafts/` | `src/pages/cube-commonwealth/drafts/index.astro` | home, join, player, anyone watching | noindex until launch | M1 |
-| `/cube-commonwealth/drafts/host/` | `src/pages/cube-commonwealth/drafts/host/index.astro` | host console; print in M3 | noindex | M1 |
-| `/cube-commonwealth/drafts/new/` | `src/pages/cube-commonwealth/drafts/new/index.astro` | start a draft; the only page with Turnstile | noindex | M1 |
-| `/cube-commonwealth/drafts/gallery/` | `src/pages/cube-commonwealth/drafts/gallery/index.astro` | every screen drawn from recorded snapshots, for review; unlinked | noindex | M1 |
-| `/cube-commonwealth/drafts/screen/` | `src/pages/cube-commonwealth/drafts/screen/index.astro` | big screen | noindex | M3 |
-| `/cube-commonwealth/drafts/manifest.webmanifest` | `src/pages/cube-commonwealth/drafts/manifest.webmanifest.ts` | install | not a page | M3 |
-| `/cube-commonwealth/drafts/icon-192.png`, `icon-512.png`, `icon-maskable-512.png`, `apple-touch-icon.png` | one endpoint file each, drawn with `@resvg/resvg-js` | install | not pages | M3 |
-| `/cube-commonwealth/drafts/boot.js` | `public/cube-commonwealth/drafts/boot.js` | theme and first paint, a same-origin file | not a page | M1 |
+| `/cube-commonwealth/lineup/` | `src/pages/cube-commonwealth/lineup/index.astro` | home, join, player, anyone watching | noindex until launch | M1 |
+| `/cube-commonwealth/lineup/host/` | `src/pages/cube-commonwealth/lineup/host/index.astro` | host console; print in M3 | noindex | M1 |
+| `/cube-commonwealth/lineup/new/` | `src/pages/cube-commonwealth/lineup/new/index.astro` | start a draft; the only page with Turnstile | noindex | M1 |
+| `/cube-commonwealth/lineup/gallery/` | `src/pages/cube-commonwealth/lineup/gallery/index.astro` | every screen drawn from recorded snapshots, for review; unlinked | noindex | M1 |
+| `/cube-commonwealth/lineup/screen/` | `src/pages/cube-commonwealth/lineup/screen/index.astro` | big screen | noindex | M3 |
+| `/cube-commonwealth/lineup/manifest.webmanifest` | `src/pages/cube-commonwealth/lineup/manifest.webmanifest.ts` | install | not a page | M3 |
+| `/cube-commonwealth/lineup/icon-192.png`, `icon-512.png`, `icon-maskable-512.png`, `apple-touch-icon.png` | one endpoint file each, drawn with `@resvg/resvg-js` | install | not pages | M3 |
+| `/cube-commonwealth/lineup/boot.js` | `public/cube-commonwealth/lineup/boot.js` | theme and first paint, a same-origin file | not a page | M1 |
 | `/cube-commonwealth/where-we-play/admin/drafts/` | `src/pages/cube-commonwealth/where-we-play/admin/drafts.astro` | the owner, behind the existing Access policy | noindex | M3 |
-| `/drafts` | one line in `public/_redirects`, 301 to `/cube-commonwealth/drafts/` | the short typed address on the door sign | not a page | M3, if the owner says yes (question 4) |
+| `/drafts` | one line in `public/_redirects`, 301 to `/cube-commonwealth/lineup/` | the short typed address on the door sign | not a page | M3, if the owner says yes (question 4) |
 
 Static output cannot build a page per draft, so the slug lives in the fragment and one file serves every draft. Every drafts page goes in `NOT_IN_SITEMAP` in `astro.config.mjs` and carries `noindex` while `DRAFTS_APP.listed` is false. Turning `listed` on later indexes the home page only.
 
@@ -86,7 +88,7 @@ Static output cannot build a page per draft, so the slug lives in the fragment a
 Rules:
 
 - The page module reads `location.hash` once, before any await and before any other code runs.
-- `k`, `c` and `h` leave the address bar at once through `history.replaceState`. The bar then shows `theludarium.com/cube-commonwealth/drafts/#d=K7M2QX9BTW`, or `.../drafts/host/#d=K7M2QX9BTW` for a host.
+- `k`, `c` and `h` leave the address bar at once through `history.replaceState`. The bar then shows `theludarium.com/cube-commonwealth/lineup/#d=K7M2QX9BTW`, or `.../lineup/host/#d=K7M2QX9BTW` for a host.
 - `v` and `p` are added with `history.pushState` when the person changes tabs, so the phone's Back button steps through tabs. Example: `#d=K7M2QX9BTW&v=standings`.
 - `hashchange` and `popstate` run the same reader again, so a link pasted into an open tab, or a second QR scan that reuses the tab, works. A new `d` stops the old session and starts a new one.
 - Links are built from `location.origin`, so a preview's QR opens the preview. Every page link keeps its trailing slash.
@@ -96,9 +98,9 @@ Link shapes, built by pure functions in `route.ts`:
 
 | Link | Shape | Bytes on production |
 | --- | --- | --- |
-| Join | `.../cube-commonwealth/drafts/#d=<slug>&k=<key>` | 87 |
-| Host | `.../cube-commonwealth/drafts/host/#d=<slug>&h=<token>` | 113 |
-| Screen (M3) | `.../cube-commonwealth/drafts/screen/#d=<slug>&k=<key>&c=<code>` | 102 |
+| Join | `.../cube-commonwealth/lineup/#d=<slug>&k=<key>` | 87 |
+| Host | `.../cube-commonwealth/lineup/host/#d=<slug>&h=<token>` | 113 |
+| Screen (M3) | `.../cube-commonwealth/lineup/screen/#d=<slug>&k=<key>&c=<code>` | 102 |
 
 ### 2.3 How the fragment routes a viewer
 
@@ -168,7 +170,7 @@ In order:
 3. The Continue card and **My drafts**, when the list is not empty.
 4. **Try it.** The demo: rank three invented Cubes (Lantern, Thicket, Hollow Crown) and watch where "You" sit among 11 invented players, with the real reason sentence. It runs the Stage 1 engine in the browser and makes no request. Its code is the one lazy chunk on this page (section 8.2).
 5. Three short lines: no account, a name is all it takes; your ranking stays between you and the hosts; works in any browser.
-6. **Hosting?** A quiet link to `/cube-commonwealth/drafts/new/`.
+6. **Hosting?** A quiet link to `/cube-commonwealth/lineup/new/`.
 7. "Paste a link" (open by default in standalone mode). It refuses links from another origin with a plain line.
 8. The Fan Content note, privacy and terms.
 
@@ -404,7 +406,7 @@ Opened from the "You: Juniper" chip.
 | Keep screen on | M1 | no request |
 | Host console (when this device holds a host link for the draft) | M1 | no request; a link to the host page, the same as the "Host" chip in the top bar |
 | Someone else needs this phone | M1 | no request; opens the help of section 3.17 |
-| Host lost their phone? | M2 | no request; a link to `/cube-commonwealth/drafts/host/#d=<slug>`, shown to everyone because it holds no secret (section 4.7, rescue) |
+| Host lost their phone? | M2 | no request; a link to `/cube-commonwealth/lineup/host/#d=<slug>`, shown to everyone because it holds no secret (section 4.7, rescue) |
 | Add to Home Screen | M3 | no request |
 
 ### 3.15 Watching without joining
@@ -426,7 +428,7 @@ Anyone with `#d=<slug>` sees the public parts: pods, pairings, results, clocks, 
 | Offline | the fetch fails and `navigator.onLine` is false | "You are offline." | try again on the `online` event |
 | Removed by a host | `me` turns null while the draft is live, and this phone sent no `release` or `leave` | When the old player id is still in `players`: "A host took this phone off Juniper. Ask a host, or pick your name again." When the id is gone: "A host took Juniper out of the draft." Nothing is said at freeze, or after this phone's own release or leave. Unsent player writes are dropped (section 6.4). | normal |
 | Old page | a `proposal.engine` that differs from the page's `DRAFTS_ENGINE_VERSION` (host only) | "This page is out of date. Reload." Local seating tools stop; server actions still work. A 409 `restage` alone is not this state (section 4.5, Fire answers). | normal |
-| Not a page | any address under `/cube-commonwealth/drafts/` that is not a built page, such as a door code typed after the address | The site's own 404 page, which is built on `BaseLayout`, so the strict policy blocks its scripts and it looks plain. A known limit in M1. The build check asserts that no link on a drafts page points at a missing drafts path. | none |
+| Not a page | any address under `/cube-commonwealth/lineup/` that is not a built page, such as a door code typed after the address | The site's own 404 page, which is built on `BaseLayout`, so the strict policy blocks its scripts and it looks plain. A known limit in M1. The build check asserts that no link on a drafts page points at a missing drafts path. | none |
 | Blocked storage | `localStorage` throws | players: nothing, the page falls back to memory. Hosts: "This browser will forget your host link when the tab closes. Copy it now." | normal |
 
 ### 3.17 Two players, one phone
@@ -443,7 +445,7 @@ One browser holds one player per draft: the cookie names the device, and a devic
 
 ## 4. The host console
 
-The host console is `/cube-commonwealth/drafts/host/`. It sends `X-Drafts-Host` on the snapshot GET and on every host POST except rescue. It never posts to the player route, so an answer with `host: null` can never replace a host snapshot. A host who also plays sees "You are playing as Juniper" with their current match line ("You play Okafor, match 3") and a link to the player page, on the Now tab on a phone and in the right column on a laptop, and the console marks their seat and match. They rank and send normal reports from the player page. They may also enter their own match from the console with `set-result`; the sheet says it will read "Entered by a host".
+The host console is `/cube-commonwealth/lineup/host/`. It sends `X-Drafts-Host` on the snapshot GET and on every host POST except rescue. It never posts to the player route, so an answer with `host: null` can never replace a host snapshot. A host who also plays sees "You are playing as Juniper" with their current match line ("You play Okafor, match 3") and a link to the player page, on the Now tab on a phone and in the right column on a laptop, and the console marks their seat and match. They rank and send normal reports from the player page. They may also enter their own match from the console with `set-result`; the sheet says it will read "Entered by a host".
 
 Frame: a top bar (draft title, a status chip, "Main host" or "Co-host", a Practice chip), the main area, and five tabs: **Now, Door, Players, Seats** (which becomes **Pods** once seats are out) and **More**. On a phone the tabs are a bottom bar. On a laptop from 960 px, Now and the attention list sit in a right column and stay visible beside the other tabs. During rounds a slim strip stays on top: "Pod 1, round 2, 31:42, 3 of 4 in". With several pods it shows the pod picked in `ui.podId`, or "4 pods, 2 playing, 2 ready" when none is picked.
 
@@ -451,7 +453,7 @@ Where a function is named in this section with fewer arguments than in section 1
 
 Every host body carries `actionId` and `seen`. One host write is out at a time, and every other control is held until it settles (section 6.4).
 
-### 4.1 Start a draft (`/cube-commonwealth/drafts/new/`)
+### 4.1 Start a draft (`/cube-commonwealth/lineup/new/`)
 
 | Field | Rule |
 | --- | --- |
@@ -476,7 +478,7 @@ After 200:
 
 1. Store `hostToken` under the slug.
 2. Show **Save your host link**, once and plainly: the link, Copy, Share, and "Show as a QR code" for a second device. The words: "This link is the only way to run this draft. Anyone who has it can run it. Save it somewhere safe. Safari may forget it after a week without a visit."
-3. A tick box "I saved it" turns on **Open the host console**, which goes to `/cube-commonwealth/drafts/host/#d=<slug>`. The token never enters a URL on this path.
+3. A tick box "I saved it" turns on **Open the host console**, which goes to `/cube-commonwealth/lineup/host/#d=<slug>`. The token never enters a URL on this path.
 
 Retry rule: a resend uses the same `actionId`, `hostToken` and body, with the key still in the field and a fresh Turnstile token (the widget is reset). `withCreateSecrets(stored, hostKey, turnstileToken)` in `actions.ts` puts the two secrets back on the stored body, so the ids are never drawn twice. The page says "Not sent. Try again." and never resends by itself, because the human check needs a new token. The pending create, without the key and the Turnstile token, sits in tab storage (section 6.4), so a reload asks for the key again and resends the same id. After 15 minutes the same token is refused, so the page says the first try may have made a stray draft, which will be cleared away, and starts over with new ids. When Turnstile never loads or gives up, the page sends with no token and lets the server decide, as the calendar does.
 
@@ -962,24 +964,24 @@ Set in `public/_headers`. The first rule covers every drafts page, including pag
 
 ```
 # Cube Commonwealth drafts. Every page under this path gets the strict policy.
-/cube-commonwealth/drafts/*
+/cube-commonwealth/lineup/*
   Content-Security-Policy: default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' https://assets.cubecobra.com; font-src 'self'; connect-src 'self'; manifest-src 'self'; frame-src 'none'; frame-ancestors 'none'; object-src 'none'; base-uri 'none'; form-action 'none'
   Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()
   X-Frame-Options: DENY
 
 # The create page alone may load Turnstile. The "!" line drops the policy above, so one policy is sent, not two.
-/cube-commonwealth/drafts/new/
+/cube-commonwealth/lineup/new/
   ! Content-Security-Policy
   Content-Security-Policy: default-src 'none'; script-src 'self' https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline'; img-src 'self' https://assets.cubecobra.com; font-src 'self'; connect-src 'self'; manifest-src 'self'; frame-src https://challenges.cloudflare.com; frame-ancestors 'none'; object-src 'none'; base-uri 'none'; form-action 'none'
 
 # The first-paint file has no hash in its name, so browsers recheck it on every visit.
-/cube-commonwealth/drafts/boot.js
+/cube-commonwealth/lineup/boot.js
   Cache-Control: public, max-age=0, must-revalidate
 ```
 
 Why this shape:
 
-- In the installed wrangler's rule code a splat compiles to `.*`, so `/cube-commonwealth/drafts/*` matches `/cube-commonwealth/drafts/` itself. On the built site at port 8788, `/downloads/` carries the `/downloads/*` rule's header, which confirms it locally.
+- In the installed wrangler's rule code a splat compiles to `.*`, so `/cube-commonwealth/lineup/*` matches `/cube-commonwealth/lineup/` itself. On the built site at port 8788, `/downloads/` carries the `/downloads/*` rule's header, which confirms it locally.
 - For each matching rule, in file order, unset headers are deleted first and set headers are then set, or appended when an earlier matching rule set the same name. So the create page ends with exactly one policy. Without the "!" line it would get two, and both would be enforced, which would block Turnstile.
 - One exact rule per page (the other option) fails open when someone adds a page and forgets its rule.
 - `style-src 'unsafe-inline'` stays because Astro inlines small style sheets. Script is the threat to a host token, and script is locked to our own files.
@@ -991,9 +993,9 @@ Why this shape:
 - Fallback if production ever behaves differently from the wrangler code: one exact rule per page with the same two strings. Only the rule file and one test change.
 - Trusted Types (`require-trusted-types-for 'script'`) is an M3 hardening option on the pages without Turnstile, not M1.
 
-Pages must have no inline script at all. `BaseLayout` cannot be used: a built page on it carries inline module scripts and inline classic ones (the theme bootstrap, the consent script) plus `/ott.js`. `DraftsLayout.astro` stands alone and does not wrap `BaseLayout`, so a later change to the site chrome cannot break drafts pages. Each drafts page has one processed `<script>` that imports its entry module. Astro 7.4 inlines a processed script when its built chunk imports no other chunk, has no dynamic import and is under 4,096 bytes (`shouldInlineScriptChunk` in Astro's build plugins); imports in the source do not count, since the bundler can merge them into one chunk. An inlined script would be blocked by `script-src 'self'`. So every drafts entry, the step 0 stubs included, must import the shared core chunk that at least two entries use (true for player, host, new and gallery), and the build check (section 12.2, any `<script>` without `src`) is the guard. If an entry is ever inlined anyway, the fix is `vite.build.assetsInlineLimit` as a function that returns false for the drafts entry file names and undefined otherwise. `boot.js` is loaded with `<script is:inline src="/cube-commonwealth/drafts/boot.js">`, which despite the directive's name is an outside-file tag that Astro leaves alone.
+Pages must have no inline script at all. `BaseLayout` cannot be used: a built page on it carries inline module scripts and inline classic ones (the theme bootstrap, the consent script) plus `/ott.js`. `DraftsLayout.astro` stands alone and does not wrap `BaseLayout`, so a later change to the site chrome cannot break drafts pages. Each drafts page has one processed `<script>` that imports its entry module. Astro 7.4 inlines a processed script when its built chunk imports no other chunk, has no dynamic import and is under 4,096 bytes (`shouldInlineScriptChunk` in Astro's build plugins); imports in the source do not count, since the bundler can merge them into one chunk. An inlined script would be blocked by `script-src 'self'`. So every drafts entry, the step 0 stubs included, must import the shared core chunk that at least two entries use (true for player, host, new and gallery), and the build check (section 12.2, any `<script>` without `src`) is the guard. If an entry is ever inlined anyway, the fix is `vite.build.assetsInlineLimit` as a function that returns false for the drafts entry file names and undefined otherwise. `boot.js` is loaded with `<script is:inline src="/cube-commonwealth/lineup/boot.js">`, which despite the directive's name is an outside-file tag that Astro leaves alone.
 
-Cloudflare Web Analytics injects its beacon into production HTML. The policy blocks it, which is right, but each page load then logs a console error. The owner should add a Web Analytics rule that leaves out `/cube-commonwealth/drafts/*` (question 6). Do not use `no-transform` for this.
+Cloudflare Web Analytics injects its beacon into production HTML. The policy blocks it, which is right, but each page load then logs a console error. The owner should add a Web Analytics rule that leaves out `/cube-commonwealth/lineup/*` (question 6). Do not use `no-transform` for this.
 
 ### 7.3 Other duties
 
@@ -1012,15 +1014,15 @@ Cloudflare Web Analytics injects its beacon into production HTML. The policy blo
 
 ### 8.1 The manifest
 
-Served at `/cube-commonwealth/drafts/manifest.webmanifest`. Every owner choice is one constant in `src/lib/drafts/client/app.ts` (`DRAFTS_APP`, section 15).
+Served at `/cube-commonwealth/lineup/manifest.webmanifest`. Every owner choice is one constant in `src/lib/drafts/client/app.ts` (`DRAFTS_APP`, section 15).
 
 | Field | Value |
 | --- | --- |
-| `id` | `/cube-commonwealth/drafts/` (set once, never changed) |
+| `id` | `/cube-commonwealth/lineup/` (set once, never changed) |
 | `name` | `DRAFTS_APP.name` |
 | `short_name` | `DRAFTS_APP.shortName` (12 characters or fewer) |
 | `description` | "Join a Cube Commonwealth draft, rank the Cubes, find your seat and send results." |
-| `start_url` | `/cube-commonwealth/drafts/` |
+| `start_url` | `/cube-commonwealth/lineup/` |
 | `scope` | `DRAFTS_APP.scope` |
 | `display` | `standalone` |
 | `background_color` | `#F6EFE3` |
@@ -1088,7 +1090,7 @@ The QR is always shown with the 5-symbol code beside it, so a phone that cannot 
 
 ### 10.1 Big screen (M3)
 
-`/cube-commonwealth/drafts/screen/#d=<slug>`. Public data only: never rankings, avoid marks, seat reasons, vote totals or host notes.
+`/cube-commonwealth/lineup/screen/#d=<slug>`. Public data only: never rankings, avoid marks, seat reasons, vote totals or host notes.
 
 - One **Start** tap turns on sound, asks for the wake lock, and goes full screen where the browser allows.
 - It follows the night by itself: the door and the Cubes on offer before seats; each pod's seats while drafting; pairings and a large clock per pod during rounds; standings at the end. Each pod panel follows its own pod.
@@ -1180,7 +1182,7 @@ A new `src/components/drafts/FanContentNotice.astro`, in the footer of every dra
 
 ### 12.1 Node tests (`node --test`, Node built-ins only)
 
-New tests live in `tests/drafts/client/`. `tests/drafts/house-rules.test.ts` gets the new folders added to `FOLDERS` (`src/scripts/drafts/`, `src/pages/cube-commonwealth/drafts/`, `src/styles/drafts/`, `src/components/drafts/`, `public/cube-commonwealth/drafts/`) plus the layout file and the two new scripts, so the dash and capital C rules cover Stage 2. That test asserts each folder holds a file, so the edit lands after step 0 has made the folders, never before. The capital C scanner reads Markdown and TypeScript today; lane S extends it to the text of `.astro` files under the new folders.
+New tests live in `tests/drafts/client/`. `tests/drafts/house-rules.test.ts` gets the new folders added to `FOLDERS` (`src/scripts/drafts/`, `src/pages/cube-commonwealth/lineup/`, `src/styles/drafts/`, `src/components/drafts/`, `public/cube-commonwealth/lineup/`) plus the layout file and the two new scripts, so the dash and capital C rules cover Stage 2. That test asserts each folder holds a file, so the edit lands after step 0 has made the folders, never before. The capital C scanner reads Markdown and TypeScript today; lane S extends it to the text of `.astro` files under the new folders.
 
 | File | Asserts |
 | --- | --- |
@@ -1213,7 +1215,7 @@ New tests live in `tests/drafts/client/`. `tests/drafts/house-rules.test.ts` get
 
 ### 12.2 The build check
 
-`scripts/drafts-pages-check.mjs` runs at the end of `npm run build`, after `check-seo.mjs`, and also alone: `node scripts/drafts-pages-check.mjs [dist]`. In a worktree `npm run build` first tries to fetch the vendor apps and an early failure in that chain would skip the check, so the local command is `npx astro build && node scripts/drafts-pages-check.mjs`. Its pure functions are tested in Node. For every HTML file under `dist/cube-commonwealth/drafts/` it fails on:
+`scripts/drafts-pages-check.mjs` runs at the end of `npm run build`, after `check-seo.mjs`, and also alone: `node scripts/drafts-pages-check.mjs [dist]`. In a worktree `npm run build` first tries to fetch the vendor apps and an early failure in that chain would skip the check, so the local command is `npx astro build && node scripts/drafts-pages-check.mjs`. Its pure functions are tested in Node. For every HTML file under `dist/cube-commonwealth/lineup/` it fails on:
 
 - any `<script>` without `src`, other than a JSON data block
 - any `on...=` attribute or `javascript:` URL
@@ -1221,7 +1223,7 @@ New tests live in `tests/drafts/client/`. `tests/drafts/house-rules.test.ts` get
 - any GA4 id, `gtag`, `/ott.js`, consent markup or newsletter form
 - a script total over the budgets in section 11.2, counted as that section says
 - `data:` in any `src`, `href` or `srcset`, and `url(data:` in any style sheet or inline `<style>` the page loads
-- a link to a path under `/cube-commonwealth/drafts/` that is not a built file
+- a link to a path under `/cube-commonwealth/lineup/` that is not a built file
 - a dynamic import in any entry but the player's, or more than one there
 
 It also reads `dist/_headers`, simulates the matching (splat, exact, detach) and fails unless each drafts page ends with exactly one policy equal to the expected text.
@@ -1346,7 +1348,7 @@ Branch previews have no drafts database, so every drafts route there answers 503
 
 Then three review steps, in order:
 
-1. **Every pull request preview: the gallery and the demo.** `/cube-commonwealth/drafts/gallery/` draws every screen from recorded snapshots, in light and dark, at phone width, with no database. The home demo runs the real engine in the browser. Both work on previews today. The real preview address is in the pull request comment; the branch alias is cut at 28 characters.
+1. **Every pull request preview: the gallery and the demo.** `/cube-commonwealth/lineup/gallery/` draws every screen from recorded snapshots, in light and dark, at phone width, with no database. The home demo runs the real engine in the browser. Both work on previews today. The real preview address is in the pull request comment; the branch alias is cut at 28 characters.
 2. **Recommended once: a preview database** (`docs/drafts/SETUP.md` step 12): `ludarium-drafts-preview` bound as `DRAFTS_DB` for Preview, with the `preview` marker and its own host key. About ten minutes in the dashboard. Then every preview runs whole practice nights over HTTPS, and its QR points at the preview because links are built from `location.origin`. For Turnstile, leave the secret unset under Preview, or pair the test site key with Cloudflare's test secret.
 3. **The gate: production, unlinked.** After merge the pages are live but unlinked, `noindex` and out of the sitemap. The owner starts a practice draft with the real host key and runs a night alone with the practice tools, then with real phones. This is the M1 acceptance gate (section 13.2). Practice drafts are never counted and are deleted after they freeze.
 
@@ -1384,9 +1386,9 @@ Folders: `src/lib/drafts/client/` holds pure code, tested in Node, with relative
 | C Shell | `src/layouts/DraftsLayout.astro` | new | props `title`, `description`, `page`, and the optional `humanCheck` (`{ siteKey, preview }`, which the create shell fills; it becomes `data-site-key` and `data-preview` on the root element); head tags for `check-seo` (title, description, canonical, the default `og:image`, robots), theme metas, the bar, one `<h1>`, the notice, legal links; no Header, Footer, ConsentBanner, `/ott.js`, form or inline script |
 | C | `src/components/drafts/DraftsBar.astro`, `src/components/drafts/FanContentNotice.astro` | new | markup only |
 | C | `src/styles/drafts/base.css` | new | `.dr-` layout, chips, sheets, tabs, banners, fields, the status line |
-| C | `public/cube-commonwealth/drafts/boot.js` | new | theme and first-paint classes; no imports, under 1 KB |
+| C | `public/cube-commonwealth/lineup/boot.js` | new | theme and first-paint classes; no imports, under 1 KB |
 | C | `public/_headers` | edit | the three rules in section 7.2 |
-| C | `src/pages/cube-commonwealth/drafts/index.astro`, `host/index.astro`, `new/index.astro`, `gallery/index.astro` | new | the shells: one static h1, the root element with `data-part` slots, a noscript line, the style imports, one script that imports its entry. The gallery shell brings its own frame parts plus `controls` (the pickers) and `extras` (the intro line, the QR check and the home link, below the frame); its "Extra" picker draws the screens no snapshot carries: a save-data phone, a refused field, the unranked filter, and the no-link host screen. The home shell also holds the static hero, with the picture from `podTable` run at build time on lane I's `demo-night.ts` data. |
+| C | `src/pages/cube-commonwealth/lineup/index.astro`, `host/index.astro`, `new/index.astro`, `gallery/index.astro` | new | the shells: one static h1, the root element with `data-part` slots, a noscript line, the style imports, one script that imports its entry. The gallery shell brings its own frame parts plus `controls` (the pickers) and `extras` (the intro line, the QR check and the home link, below the frame); its "Extra" picker draws the screens no snapshot carries: a save-data phone, a refused field, the unranked filter, and the no-link host screen. The home shell also holds the static hero, with the picture from `podTable` run at build time on lane I's `demo-night.ts` data. |
 | C | `astro.config.mjs` | edit | `NOT_IN_SITEMAP` |
 | C | `scripts/drafts-pages-check.mjs`, `package.json` | new, edit | the build check and its place in the chain |
 | C | `tests/drafts/client/headers.test.ts`, `pages-check.test.ts`, `imports.test.ts`, `sources.test.ts` | new | |
@@ -1470,16 +1472,16 @@ M3 kept the rule again: new files with one owner each, shared names in a step 0,
 | Server | `tests/drafts/server-screen.test.ts`, `DATA-AND-API.md`, `SETUP.md` | new, edit | no route changed; the test holds what the screen and the owner page lean on |
 | Screen | `src/lib/drafts/client/screen-model.ts` | new | the scene, the panels and their pages, the door to draw, "Updated 6 s ago", when the chime rings |
 | Screen | `src/lib/drafts/client/render-screen.ts`, `src/styles/drafts/screen.css` | new | every scene of the big screen and its three nested parts |
-| Screen | `src/scripts/drafts/screen.ts`, `chime.ts`, `src/pages/cube-commonwealth/drafts/screen/index.astro` | new | the entry (no outbox, no dynamic import), the two-note chime, the shell |
+| Screen | `src/scripts/drafts/screen.ts`, `chime.ts`, `src/pages/cube-commonwealth/lineup/screen/index.astro` | new | the entry (no outbox, no dynamic import), the two-note chime, the shell |
 | Print | `src/lib/drafts/client/render-print.ts`, `src/styles/drafts/print.css` | new | the six sheets, the picker, the paper rules |
 | Print | `src/lib/drafts/client/render-host-room.ts` | new | the Door and More rows, the big screen link sheet |
 | Owner | `src/lib/drafts/client/render-owner.ts`, `src/scripts/drafts-owner.ts`, `src/pages/cube-commonwealth/where-we-play/admin/drafts.astro` | new | the owner's drafts page |
 | Install | `src/lib/drafts/client/icon.ts`, `manifest.ts`, `install.ts`, `render-install.ts`, `src/scripts/drafts/install.ts`, `src/styles/drafts/install.css` | new | the three icons, the manifest and its check, which help a browser gets, the hint and the help, the kept install event |
-| Install | `src/pages/cube-commonwealth/drafts/manifest.webmanifest.ts`, `_icon.ts`, `icon-192.png.ts`, `icon-512.png.ts`, `icon-maskable-512.png.ts`, `apple-touch-icon.png.ts` | new | the build-time endpoints |
+| Install | `src/pages/cube-commonwealth/lineup/manifest.webmanifest.ts`, `_icon.ts`, `icon-192.png.ts`, `icon-512.png.ts`, `icon-maskable-512.png.ts`, `apple-touch-icon.png.ts` | new | the build-time endpoints |
 | Record | `src/lib/drafts/client/render-record.ts`, `src/styles/drafts/record.css` | new | the record head, the round history |
 | Record | `tests/drafts/client/a11y.ts`, `a11y.test.ts` | new | the markup checker and the pass over every render |
 | Join | `render-host.ts`, `render-player.ts`, `src/scripts/drafts/host.ts`, `player.ts`, `gallery.ts` | edit | the print view, the room rows and the screen-link sheet; the install rows, the record head and history; a handler for every new act; the gallery's five new viewers |
-| Join | `src/layouts/DraftsLayout.astro`, `public/cube-commonwealth/drafts/boot.js`, the host, player and gallery shells, `src/styles/drafts/base.css` | edit | the dark screen with no flash, the manifest and icon links behind the switch, the new style sheets, the gallery's wide frame |
+| Join | `src/layouts/DraftsLayout.astro`, `public/cube-commonwealth/lineup/boot.js`, the host, player and gallery shells, `src/styles/drafts/base.css` | edit | the dark screen with no flash, the manifest and icon links behind the switch, the new style sheets, the gallery's wide frame |
 | Join | `scripts/drafts-pages-check.mjs`, `astro.config.mjs` | edit | `pngSize`, `scanInstall`, `scanInstallLinks`; the owner page out of the sitemap |
 | Join | `render-print.ts` | edit | captions on six printed tables, found by the checker |
 | Review | `src/lib/drafts/pod-read.ts` | new | `MAX_ROUNDS`, `MAX_POD_PLAYERS`, `POD_MESSAGES` and `readResult`, moved out of `pod.ts` (which exports them again) so the player, screen and create pages carry no pod engine |
@@ -1500,13 +1502,13 @@ export const DRAFTS_APP = {
   name: 'The Ludarium Lineup',         // the owner chose it on 2026-12-21
   shortName: 'Lineup',                 // the Home Screen label
   icon: 'felt-seat',                   // chosen 2026-12-21: 'cube-tile' | 'lit-chair' | 'felt-seat' | 'mark'
-  scope: '/cube-commonwealth/drafts/', // owner question 3
-  id: '/cube-commonwealth/drafts/',
-  startUrl: '/cube-commonwealth/drafts/',
+  scope: '/cube-commonwealth/lineup/', // owner question 3
+  id: '/cube-commonwealth/lineup/',
+  startUrl: '/cube-commonwealth/lineup/',
   installable: true,                   // the manifest link and the install hint; on since 2026-12-21
   listed: false,                       // indexing of the home view, the sitemap and the hub card
 } as const;
-export const PAGES = { home: '/cube-commonwealth/drafts/', host: '/cube-commonwealth/drafts/host/', create: '/cube-commonwealth/drafts/new/', screen: '/cube-commonwealth/drafts/screen/', gallery: '/cube-commonwealth/drafts/gallery/' } as const;
+export const PAGES = { home: '/cube-commonwealth/lineup/', host: '/cube-commonwealth/lineup/host/', create: '/cube-commonwealth/lineup/new/', screen: '/cube-commonwealth/lineup/screen/', gallery: '/cube-commonwealth/lineup/gallery/' } as const;
 export const API = { drafts: '/api/drafts', cubes: '/api/cubes' } as const;
 export const TIMING = {
   pollTimeoutMs: 8_000, requestMs: 12_000, restMs: 60_000, doorRefreshMs: 60_000,
@@ -2039,7 +2041,7 @@ export function iconReach(name: IconName, kind: IconKind): number;
 export function iconPicture(name: IconName, label: string): Safe;
 
 // manifest.ts
-export const MANIFEST_PATH = '/cube-commonwealth/drafts/manifest.webmanifest';
+export const MANIFEST_PATH = '/cube-commonwealth/lineup/manifest.webmanifest';
 export function draftsManifest(): DraftsManifest;
 export function manifestFaults(manifest: unknown): string[];
 
@@ -2100,12 +2102,12 @@ Each has a default the build uses until the owner says otherwise.
 
 | # | Question | Default |
 | --- | --- | --- |
-| 1 | App name and short name (`DRAFTS_APP.name`, `shortName`) | **Answered 2026-12-21 (Levi):** the name is "The Ludarium Lineup" and the short name, the Home Screen label, is "Lineup". No Wizards marks in either. URLs and code names stay as they are. The first default was "Cube Commonwealth Drafts" and "Cube Drafts". |
+| 1 | App name and short name (`DRAFTS_APP.name`, `shortName`) | **Answered 2026-12-21 (Levi):** the name is "The Ludarium Lineup" and the short name, the Home Screen label, is "Lineup". No Wizards marks in either. Code names stay as they are; the page address moved to `/cube-commonwealth/lineup/` on 2026-12-22 (section 2.1). The first default was "Cube Commonwealth Drafts" and "Cube Drafts". |
 | 2 | The icon (`DRAFTS_APP.icon`) | **Answered 2026-12-21 (Levi): `felt-seat`, "On the felt".** The Ludarium mark in Parchment on a Felt Green ground, with one of its six chairs lit in Lamplight ("your seat"). The earlier choices stay drawn. First default was `cube-tile`: the hex tile seen as a Cube, three faces in Parchment, Stone and Felt Green on a Walnut ground. It is the Ludarium tile and a Cube at once, and it does not look like the Game Night Madness icon. Second choice, `lit-chair`: the hex tile with one of its six chairs lit in Lamplight ("your seat"). Fallback, `mark`: the Ludarium mark in Parchment on Walnut. |
 | 3 | App scope (`DRAFTS_APP.scope`) | Drafts only. One Cube Commonwealth app would pull in the calendar and Library pages, which carry GA4, the consent banner and sign-up forms and would first need the slim layout and the strict policy. |
 | 4 | A short typed address, `theludarium.com/drafts` | Yes, in M3. One redirect line; printed under the code on the door sign. The QR keeps the full address. |
 | 5 | A preview database for review (`SETUP.md` step 12) | Yes, once. With it, the phone checks run on a preview before the merge. Without it, review before the merge is the gallery, the demo and local runs, and the phone checks run on a production practice draft after the merge, while the pages are unlinked. |
-| 6 | A Web Analytics rule that leaves out `/cube-commonwealth/drafts/*` | Yes. Otherwise each page load logs a blocked beacon and nothing else breaks. |
+| 6 | A Web Analytics rule that leaves out `/cube-commonwealth/lineup/*` | Yes. Otherwise each page load logs a blocked beacon and nothing else breaks. |
 | 7 | When the pages are linked from the site, given the pause on new pages until 2027-01-08 | Build and review now, unlinked and `noindex`. Link after M2 and one rehearsal night at the earliest, on the owner's word, and not before the pause ends. |
 | 8 | Is the home view indexed once linked? | Yes for the home view; never for host, new, screen or gallery. |
 | 9 | Which way do seat numbers run at your tables? | The picture draws them clockwise and the page says nothing about passing. |

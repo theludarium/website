@@ -31,10 +31,10 @@ const FOLDERS = [
   'docs/drafts/',
   // The pages (PAGES.md section 12.1).
   'src/scripts/drafts/',
-  'src/pages/cube-commonwealth/drafts/',
+  'src/pages/cube-commonwealth/lineup/',
   'src/styles/drafts/',
   'src/components/drafts/',
-  'public/cube-commonwealth/drafts/',
+  'public/cube-commonwealth/lineup/',
 ];
 
 /** Drafts files that live in folders shared with the rest of the site: the layout and the two build scripts. */

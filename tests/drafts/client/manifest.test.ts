@@ -10,19 +10,19 @@ const copy = (): Record<string, any> => JSON.parse(JSON.stringify(draftsManifest
 
 test('the manifest equals the table in the spec', () => {
   assert.deepEqual(draftsManifest(), {
-    id: '/cube-commonwealth/drafts/',
+    id: '/cube-commonwealth/lineup/',
     name: DRAFTS_APP.name,
     short_name: DRAFTS_APP.shortName,
     description: 'Join a Cube Commonwealth draft, rank the Cubes, find your seat and send results.',
-    start_url: '/cube-commonwealth/drafts/',
+    start_url: '/cube-commonwealth/lineup/',
     scope: DRAFTS_APP.scope,
     display: 'standalone',
     background_color: '#F6EFE3',
     theme_color: '#2B1E16',
     icons: [
-      { src: '/cube-commonwealth/drafts/icon-192.png', sizes: '192x192', type: 'image/png', purpose: 'any' },
-      { src: '/cube-commonwealth/drafts/icon-512.png', sizes: '512x512', type: 'image/png', purpose: 'any' },
-      { src: '/cube-commonwealth/drafts/icon-maskable-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' },
+      { src: '/cube-commonwealth/lineup/icon-192.png', sizes: '192x192', type: 'image/png', purpose: 'any' },
+      { src: '/cube-commonwealth/lineup/icon-512.png', sizes: '512x512', type: 'image/png', purpose: 'any' },
+      { src: '/cube-commonwealth/lineup/icon-maskable-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' },
     ],
     launch_handler: { client_mode: 'navigate-existing' },
   });

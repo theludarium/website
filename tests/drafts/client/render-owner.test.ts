@@ -326,7 +326,7 @@ test('no private field can appear: the page draws only what an OwnerList holds',
   const markup = all(renderOwner({ state: 'ready', list, message: null, confirmId: 'd_one', busy: false }, NOW, ZONE));
   assert.ok(!markup.includes(SECRET));
   // The public link is the slug alone.
-  for (const m of markup.matchAll(/href="([^"]*)"/g)) assert.match(m[1], /^\/cube-commonwealth\/drafts\/#d=[A-Z0-9]+$/);
+  for (const m of markup.matchAll(/href="([^"]*)"/g)) assert.match(m[1], /^\/cube-commonwealth\/lineup\/#d=[A-Z0-9]+$/);
 });
 
 test('house style: no em or en dash, Cube with a capital C, plain labels', () => {

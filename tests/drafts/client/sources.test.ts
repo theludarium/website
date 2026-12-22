@@ -23,10 +23,10 @@ function filesUnder(folder: string): string[] {
 const read = (path: string): string => readFileSync(new URL(path, ROOT), 'utf8');
 
 /** Script sources: the pure code, the browser glue and the first-paint file. */
-const SCRIPT_FILES = [...filesUnder('src/lib/drafts/client/'), ...filesUnder('src/scripts/drafts/'), ...filesUnder('public/cube-commonwealth/drafts/')].filter((path) => /\.(ts|js|mjs)$/.test(path));
+const SCRIPT_FILES = [...filesUnder('src/lib/drafts/client/'), ...filesUnder('src/scripts/drafts/'), ...filesUnder('public/cube-commonwealth/lineup/')].filter((path) => /\.(ts|js|mjs)$/.test(path));
 
 /** Page sources: the shells, the components and the layout. */
-const ASTRO_FILES = [...filesUnder('src/pages/cube-commonwealth/drafts/'), ...filesUnder('src/components/drafts/'), 'src/layouts/DraftsLayout.astro'].filter((path) => path.endsWith('.astro'));
+const ASTRO_FILES = [...filesUnder('src/pages/cube-commonwealth/lineup/'), ...filesUnder('src/components/drafts/'), 'src/layouts/DraftsLayout.astro'].filter((path) => path.endsWith('.astro'));
 
 /**
  * Script source with its comments blanked. With `strings` the text inside every string and template is blanked
@@ -186,7 +186,7 @@ test('the scanners know their marks', () => {
 test('the scan covers real files, the painter among them', () => {
   assert.ok(SCRIPT_FILES.includes(PAINTER));
   assert.ok(SCRIPT_FILES.includes('src/lib/drafts/client/html.ts'));
-  assert.ok(SCRIPT_FILES.includes('public/cube-commonwealth/drafts/boot.js'));
+  assert.ok(SCRIPT_FILES.includes('public/cube-commonwealth/lineup/boot.js'));
   assert.ok(SCRIPT_FILES.length >= 30 && ASTRO_FILES.length >= 7);
 });
 
@@ -214,7 +214,7 @@ test('no page shell writes markup with a script or an event attribute', () => {
 
 test('markup set at build time comes only from the table picture on the home shell', () => {
   const users = ASTRO_FILES.filter((path) => /set:html/.test(read(path)));
-  assert.deepEqual(users, ['src/pages/cube-commonwealth/drafts/index.astro']);
+  assert.deepEqual(users, ['src/pages/cube-commonwealth/lineup/index.astro']);
 });
 
 test('no console call names a token, a key or a door code', () => {
@@ -226,7 +226,7 @@ test('raw() is called only with one string literal', () => {
 });
 
 test('the first-paint file stays small, imports nothing and stores nothing', () => {
-  const path = 'public/cube-commonwealth/drafts/boot.js';
+  const path = 'public/cube-commonwealth/lineup/boot.js';
   const code = read(path);
   assert.ok(Buffer.byteLength(blank(code, false).replace(/[ \t]+/g, ' ').replace(/\n\s*\n/g, '\n')) < 1024, 'under 1 KB without its comments');
   const text = blank(code, true);
@@ -238,7 +238,7 @@ test('the first-paint file stays small, imports nothing and stores nothing', () 
 const LAYOUT = 'src/layouts/DraftsLayout.astro';
 const BAR = 'src/components/drafts/DraftsBar.astro';
 const NOTICE = 'src/components/drafts/FanContentNotice.astro';
-const SHELLS = ['index.astro', 'host/index.astro', 'new/index.astro', 'gallery/index.astro', 'screen/index.astro'].map((name) => `src/pages/cube-commonwealth/drafts/${name}`);
+const SHELLS = ['index.astro', 'host/index.astro', 'new/index.astro', 'gallery/index.astro', 'screen/index.astro'].map((name) => `src/pages/cube-commonwealth/lineup/${name}`);
 
 /** An `.astro` file's markup: the part after its code fence, with HTML comments off. */
 const markupOf = (path: string): string => read(path).replace(/^---[\s\S]*?\n---\n/, '').replace(/<!--[\s\S]*?-->/g, '');
@@ -262,9 +262,9 @@ test('every shell stands on the drafts layout, with one h1, a noscript line and 
 test('the frame holds every outer slot a render may fill', () => {
   const frame = [...partsIn(LAYOUT), ...partsIn(BAR)];
   assert.deepEqual(frame.sort(), ['banner', 'nav', 'sheet', 'status', 'strip', 'tabs', 'top']);
-  assert.ok(partsIn('src/pages/cube-commonwealth/drafts/host/index.astro').includes('side'));
+  assert.ok(partsIn('src/pages/cube-commonwealth/lineup/host/index.astro').includes('side'));
   // The gallery frame brings every part itself, since the layout gives that page none.
-  assert.deepEqual(partsIn('src/pages/cube-commonwealth/drafts/gallery/index.astro').sort(), ['banner', 'controls', 'extras', 'main', 'nav', 'sheet', 'side', 'status', 'strip', 'tabs']);
+  assert.deepEqual(partsIn('src/pages/cube-commonwealth/lineup/gallery/index.astro').sort(), ['banner', 'controls', 'extras', 'main', 'nav', 'sheet', 'side', 'status', 'strip', 'tabs']);
   const layout = markupOf(LAYOUT);
   assert.match(layout, /data-drafts-root/);
   assert.match(layout, /<dialog\b[^>]*\bdata-sheet\b/);
@@ -277,11 +277,11 @@ test('the frame holds every outer slot a render may fill', () => {
 test('the create shell hands the human check to its entry on the root, from the shared site key', () => {
   const layout = markupOf(LAYOUT);
   assert.match(layout, /data-drafts-root data-site-key=\{humanCheck\?\.siteKey\} data-preview=\{humanCheck \? String\(humanCheck\.preview\) : undefined\}/);
-  const create = read('src/pages/cube-commonwealth/drafts/new/index.astro');
+  const create = read('src/pages/cube-commonwealth/lineup/new/index.astro');
   assert.match(create, /import \{ TURNSTILE_SITE_KEY \} from '@\/lib\/config';/);
   assert.match(create, /import \{ IS_PREVIEW \} from '@\/lib\/env';/);
   assert.match(create, /siteKey: IS_PREVIEW \? TEST_SITE_KEY : TURNSTILE_SITE_KEY, preview: IS_PREVIEW/);
-  assert.match(markupOf('src/pages/cube-commonwealth/drafts/new/index.astro'), /humanCheck=\{humanCheck\}/);
+  assert.match(markupOf('src/pages/cube-commonwealth/lineup/new/index.astro'), /humanCheck=\{humanCheck\}/);
   // The live key has one home, and no other shell asks for a human check.
   assert.ok(!/0x4[A-Za-z0-9]{10,}/.test(create), 'the live site key is imported, never pasted');
   for (const path of SHELLS.filter((name) => !name.endsWith('new/index.astro'))) assert.ok(!/humanCheck|SITE_KEY/.test(read(path)), path);
@@ -300,7 +300,7 @@ test('the shared styles: bar chips tap at 44 px, the laptop round view has no ta
   assert.match(css, /@media \(min-width: 60rem\) \{\s*\.dr-app:has\(\.dr-main \.dr-p-aside--wide\) > \.dr-dock > \[data-part='tabs'\] \{\s*display: none;/);
   assert.match(read('src/lib/drafts/client/render-player.ts'), /class="dr-p-aside dr-p-aside--wide"/, 'the class the tab bar rule reads');
   // The gallery: the pickers come first in the markup but only two stay in view, and the frame is next.
-  const gallery = markupOf('src/pages/cube-commonwealth/drafts/gallery/index.astro');
+  const gallery = markupOf('src/pages/cube-commonwealth/lineup/gallery/index.astro');
   const order = ['data-part="controls"', 'data-gallery-frame', 'data-part="extras"'].map((mark) => gallery.indexOf(mark));
   assert.ok(order.every((at) => at >= 0) && order[0] < order[1] && order[1] < order[2]);
   const entry = read('src/scripts/drafts/gallery.ts');
@@ -318,7 +318,7 @@ test('the layout carries no site chrome, and the head tags the build needs', () 
   }
   const layout = markupOf(LAYOUT);
   assert.equal((layout.match(/<script\b/g) ?? []).length, 1);
-  assert.match(layout, /<script is:inline src="\/cube-commonwealth\/drafts\/boot\.js"><\/script>/);
+  assert.match(layout, /<script is:inline src="\/cube-commonwealth\/lineup\/boot\.js"><\/script>/);
   assert.match(layout, /<title>\{title\}<\/title>/);
   assert.match(layout, /<meta name="description" content=\{description\} \/>/);
   assert.match(layout, /<link rel="canonical" href=\{canonical\} \/>/);

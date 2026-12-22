@@ -2,6 +2,8 @@
 
 Setup for The Ludarium Lineup, the Cube Commonwealth drafts app. Pieces outside the code. Each step says who does it.
 
+Since 2026-12-22 the pages live at `/cube-commonwealth/lineup/`, at the owner's word. Server routes (`/api/drafts`), the owner page (`/cube-commonwealth/where-we-play/admin/drafts/`), the database and every code name keep "drafts".
+
 Steps that touch Cloudflare are the owner's, and so is every command marked remote: it reads or changes the live account. Claude runs one only where its step says so, and only after the owner says yes. Secrets and settings are set in the Cloudflare dashboard or through wrangler, never in this repo; the repo keeps only database ids (steps 1 and 12), which are not secrets. Until steps 1 to 6 are done, drafts answer `not-set-up` and change nothing, which is safe while no page uses them. Steps 1 to 7 were done on 2026-12-11; each says so below. Steps 8 to 11 stay with the owner, and step 12 is optional.
 
 Run commands from the repo root, with wrangler signed in to the production account (`npx wrangler whoami` says which; it reads the live account, so it is remote too: the owner runs it, or Claude as part of a step the owner said yes to). Dashboard paths list the menus in order; if a label has moved, search the dashboard for the last one. Spec: `docs/drafts/DATA-AND-API.md` section 13 (these steps) and section 9 (what each missing piece does).
