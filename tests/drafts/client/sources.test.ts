@@ -294,6 +294,42 @@ test('the create shell hands the human check to its entry on the root, from the 
   assert.match(entry, /dataset\.preview === 'true'/);
 });
 
+test('the start page learns who may start a draft from the server alone, and falls back to asking for the key', () => {
+  const entry = read('src/scripts/drafts/new.ts');
+  // One read, applied once, and only a sure answer changes the page.
+  assert.equal((entry.match(/loadCreateRule\(/g) ?? []).length, 1);
+  assert.match(entry, /void loadCreateRule\(deps\)\.then\(\(rule\) => \{\s*if \(rule === null \|\| page\.signal\.aborted \|\| model\.create !== undefined\) return;\s*model\.create = rule\.mode;/);
+  // The model starts with no mode, so a read that fails leaves the page as it was before the read existed.
+  const model = /const model: NewModel = \{([\s\S]*?)\n  \};/.exec(entry)?.[1] ?? '';
+  assert.ok(model.includes('trouble: null') && !/\bcreate\b/.test(model), 'no mode is assumed');
+  // The server's answer to a create corrects the page: no key refused means key mode; closed means closed.
+  assert.match(entry, /case 'host-key':[\s\S]{0,200}if \(body\.hostKey === undefined\) model\.create = 'key';/);
+  assert.match(entry, /case 'creation-closed':[\s\S]{0,200}model\.create = 'closed';/);
+  // A closed site is announced in the card's own words, so the page says one sentence for one state.
+  assert.match(entry, /case 'creation-closed':[\s\S]{0,300}alarm\(L\.closedHead\);/);
+  assert.ok(!(/case 'creation-closed':([\s\S]*?)break;/.exec(entry)?.[1] ?? 'alarm(settled.message)').includes('settled.message'), 'not in the server sentence, which words it another way');
+  // Key mode keeps its reload line word for word; the softer line is swapped in only once the server says open.
+  assert.ok(entry.includes("reloaded: 'The page reloaded before the draft was confirmed. Type the host key and try again.',"));
+  assert.ok(entry.includes("reloadedOpen: 'The page reloaded before the draft was confirmed. If you typed a host key, type it again. Then try again.',"));
+  assert.match(entry, /else model\.errors = \{ \[NEW_ERROR\.retry\]: SAID\.reloaded \};/);
+  assert.equal((entry.match(/SAID\.reloadedOpen/g) ?? []).length, 1);
+  assert.match(entry, /if \(rule\.mode === 'open' && model\.errors\[NEW_ERROR\.retry\] === SAID\.reloaded\) model\.errors = \{ \.\.\.model\.errors, \[NEW_ERROR\.retry\]: SAID\.reloadedOpen \};/);
+  // A keyed create that must wait, where the key is optional, marks the key field with the way on. Never in key mode.
+  assert.match(entry, /if \(code === 'slow' && body\.hostKey !== undefined && model\.create === 'open'\) model\.errors = \{ \.\.\.model\.errors, \[NEW_ERROR\.keyWay\]: L\.keyOpenWrong \};/);
+  // The one repaint of the key part puts the caret or selection back for a person typing in it.
+  assert.match(entry, /selectionStart[\s\S]{0,400}paint\(\);[\s\S]{0,300}setSelectionRange\(caret\.start, caret\.end/);
+  // The page never decides the mode for itself, and never stops a create for want of a key.
+  assert.ok(!/model\.create = 'open'/.test(entry), 'only the server calls a site open');
+  assert.ok(!/\.required\b|setAttribute\('required'|reportValidity|checkValidity/.test(entry));
+  // The mode is not baked into the page at build time, where it would go stale: the shell names no mode.
+  const shell = read('src/pages/cube-commonwealth/lineup/new/index.astro');
+  assert.ok(!/DRAFTS_CREATE|data-create|creationMode/.test(shell));
+  assert.equal((shell.match(/<script\b/g) ?? []).length, 1, 'one bundled script, nothing inline');
+  // The key is read at send from its field alone, and an empty one is sent as no key.
+  assert.match(entry, /const hostKey = keyField\(\)\?\.value \?\? '';/);
+  assert.match(read('src/lib/drafts/client/actions.ts'), /hostKey === '' \? \{\} : \{ hostKey \}|hostKey !== ''/);
+});
+
 test('the shared styles: bar chips tap at 44 px, the laptop round view has no tab bar, the gallery leads with a screen', () => {
   const css = read('src/styles/drafts/base.css');
   const chip = css.match(/\.dr-bar button\.dr-chip,\s*\.dr-bar a\.dr-chip \{([^}]*)\}/);
@@ -403,7 +439,8 @@ test('the site links the Lineup from the hub, the events calendar and the Play p
   const play = read('src/pages/play/index.astro');
   assert.match(play, /const EXTRA = listed \? \[\{ group: 'Play in person', href: PAGES\.home, label: DRAFTS_APP\.name, description: DRAFTS_APP\.description \}\] : \[\];/);
   assert.match(play, /\[PAGES\.home\]: \{\s*blurb: '[^']+',\s*cta: 'Open the Lineup',/);
-  // The menu holds no Cube Commonwealth tool, so it does not hold this one. No short address exists yet.
+  // The menu holds no Cube Commonwealth tool, so it does not hold this one. The short address is '/lineup' since 2026-12-22.
   assert.ok(!read('src/lib/site.ts').includes('/cube-commonwealth/lineup/'));
-  assert.ok(!/^\/(lineup|drafts)\/?\s/m.test(read('public/_redirects')), 'no short redirect until the owner answers question 4');
+  assert.ok(/^\/lineup \/cube-commonwealth\/lineup\/ 302$/m.test(read('public/_redirects')), 'the short address forwards to the Lineup home');
+  assert.ok(!/^\/drafts\/?\s/m.test(read('public/_redirects')), 'no second short address');
 });

@@ -395,3 +395,134 @@ test('Use my last setup shows only when this device has one', () => {
   // Only that one part reads the flag.
   for (const name of [...FORM.filter((part) => part !== 'new.setup'), 'main']) assert.equal(hidden[name]?.html, shown[name]?.html, name);
 });
+
+// ---------- who may start a draft ----------
+
+test('with no word on the creation mode, or the word key, the page is the one that asks for the host key', () => {
+  const states: Partial<NewModel>[] = [{}, FULL, { step: 'sending' }, { errors: { 'host-key': DRAFT_MESSAGES['host-key'] } }, { trouble: 'unavailable' }];
+  for (const state of states) {
+    const unset = renderNew(modelOf(state));
+    assert.ok(!('create' in modelOf(state)), 'the model has no mode until the server says one');
+    // A word the page does not know is read as no word at all.
+    for (const create of ['key', undefined, 'invite', '', 'OPEN'] as unknown as NewModel['create'][]) assert.deepEqual(renderNew(modelOf({ ...state, create })), unset);
+  }
+  const key = renderNew(modelOf())['new.key'];
+  assert.ok(key !== null);
+  assert.ok(plain(key).includes(L.keyHint));
+  assert.ok(!plain(key).includes('Optional'), 'nothing calls the key optional');
+  assert.ok(!plain(key).includes(L.keyOpenHint) && !plain(key).includes(L.keyOpenWrong));
+});
+
+test('where anyone may start a draft, the host key is optional and the hint says what it is for', () => {
+  const parts = renderNew(modelOf({ ...FULL, create: 'open' }));
+  check(parts, 'open mode');
+  const key = parts['new.key']?.html ?? '';
+  const said = words(parts, 'new.key');
+  assert.ok(said.includes(L.key), 'the same label');
+  assert.ok(said.includes(L.keyOpenHint));
+  assert.ok(!said.includes(L.keyHint), 'one hint, not two');
+  assert.match(L.keyOpenHint, /^Optional\. /, 'it says optional first, as the title hint does');
+  // The numbers in the hint are the server's own caps.
+  assert.ok(L.keyOpenHint.includes(`up to ${DRAFT_LIMITS.players.open} players`));
+  assert.ok(L.keyOpenHint.includes(`up to ${DRAFT_LIMITS.players.key} players`));
+  assert.ok(L.keyOpenWrong.includes(`up to ${DRAFT_LIMITS.players.open} players`));
+  // Still the sign-in a password manager knows, and never a field the browser or a screen reader calls required.
+  assert.match(key, /<input id="dr-n-key"[^>]*type="password"[^>]*name="password"[^>]*autocomplete="current-password"/);
+  assert.match(key, /<input id="dr-n-user"[^>]*name="username"[^>]*autocomplete="username"[^>]*readonly/);
+  assert.match(key, /data-host-key/);
+  assert.ok(!/data-field/.test(key));
+  assert.ok(!/\srequired\b|aria-required/.test(all(parts)), 'nothing on the form is marked required');
+  assert.ok(!/ value="[^"]*"[^>]*type="password"|type="password"[^>]* value=/.test(key), 'no value is ever drawn into it');
+  // Everything but the key part is the page key mode draws.
+  const asKey = renderNew(modelOf({ ...FULL, create: 'key' }));
+  for (const name of NAMES.filter((part) => part !== 'new.key')) assert.equal(parts[name]?.html, asKey[name]?.html, `${name} does not change with the mode`);
+  // Only the hint differs inside the key part.
+  assert.equal(key.replace(plainHint(L.keyOpenHint), plainHint(L.keyHint)), asKey['new.key']?.html);
+});
+
+/** A hint as html`` writes it: these labels hold nothing that needs escaping. */
+const plainHint = (text: string): string => {
+  assert.ok(!/[&<>"']/.test(text));
+  return text;
+};
+
+test('a key field that needs no key is still marked required nowhere, in any mode', () => {
+  for (const create of [undefined, 'key', 'open'] as const) {
+    const parts = renderNew(modelOf({ ...FULL, create }));
+    assert.ok(!/\srequired\b|aria-required/.test(all(parts)), String(create));
+    assert.match(parts.main?.html ?? '', /^<form [^>]*\bnovalidate\b/, 'the browser never blocks an empty key');
+  }
+});
+
+test('where anyone may start a draft, the key part is still one string through a night', () => {
+  const states: Partial<NewModel>[] = [{}, FULL, { step: 'sending' }, { errors: { cubes: 'x', minutes: 'y', [NEW_ERROR.retry]: 'z' } }, { picks: [{ name: 'Lantern' }], saved: true }, { library: null }];
+  for (const create of ['key', 'open'] as const) {
+    const keys = new Set(states.map((state) => renderNew(modelOf({ ...state, create }))['new.key']?.html));
+    const checks = new Set(states.map((state) => renderNew(modelOf({ ...state, create }))['new.check']?.html));
+    assert.equal(keys.size, 1, `${create}: the host key stays in its field`);
+    assert.equal(checks.size, 1, `${create}: the human check keeps its widget`);
+  }
+  // The human check is the same holder in both, so a mode that arrives late never redraws the widget.
+  assert.equal(renderNew(modelOf({ create: 'open' }))['new.check']?.html, renderNew(modelOf())['new.check']?.html);
+  assert.equal(renderNew(modelOf({ create: 'open' })).main?.html, renderNew(modelOf()).main?.html, 'the frame is the same form');
+});
+
+test('where the key is optional, a wrong key is said by its field, with the way on', () => {
+  const wrong = renderNew(modelOf({ ...FULL, create: 'open', errors: { 'host-key': DRAFT_MESSAGES['host-key'] } }));
+  check(wrong, 'open mode, wrong key');
+  const said = words(wrong, 'new.key');
+  assert.ok(said.includes(DRAFT_MESSAGES['host-key']));
+  assert.ok(said.includes(L.keyOpenWrong));
+  assert.ok(said.indexOf(DRAFT_MESSAGES['host-key']) < said.indexOf(L.keyOpenWrong), 'the error first, then the way on');
+  assert.match(wrong['new.key']?.html ?? '', /aria-invalid="true"/);
+  assert.match(wrong['new.key']?.html ?? '', /aria-describedby="dr-n-key-hint dr-n-key-error dr-n-key-way"/);
+  assert.ok(!words(wrong, 'new.send').includes(DRAFT_MESSAGES['host-key']), 'said once, by the field');
+  // Key mode has no such way on: there, no key means no draft.
+  assert.ok(!everyWord(renderNew(modelOf({ ...FULL, errors: { 'host-key': DRAFT_MESSAGES['host-key'] } }))).includes(L.keyOpenWrong));
+});
+
+test('where the key is optional, a create with a key that must wait shows the way on without one, by the key field', () => {
+  // The controller sets NEW_ERROR.keyWay beside `slow` when the create carried a key: 20 wrong keys lock the key, not the address.
+  const wait = 'Too many tries. Wait a little.';
+  const waiting = renderNew(modelOf({ ...FULL, create: 'open', errors: { slow: wait, [NEW_ERROR.keyWay]: L.keyOpenWrong } }));
+  check(waiting, 'open mode, a keyed create that must wait');
+  const key = waiting['new.key']?.html ?? '';
+  assert.ok(words(waiting, 'new.key').includes(L.keyOpenWrong));
+  assert.match(key, /<p class="dr-hint" id="dr-n-key-way">/);
+  assert.match(key, /aria-describedby="dr-n-key-hint dr-n-key-way"/, 'the field points at the way on, and at no error line that is not there');
+  assert.ok(!/aria-invalid|dr-n-key-error/.test(key), 'the key was not called wrong');
+  // The wait line is by the Start button, once, and the way on is not said twice.
+  const send = words(waiting, 'new.send');
+  assert.ok(send.includes(wait));
+  assert.ok(!send.includes(L.keyOpenWrong), 'the marker is no error line of its own');
+  assert.equal(everyWord(waiting).split(L.keyOpenWrong).length - 1, 1);
+  // A create with no key that must wait gets no such line: clearing the field would change nothing.
+  const keyless = renderNew(modelOf({ ...FULL, create: 'open', errors: { slow: wait } }));
+  assert.ok(!everyWord(keyless).includes(L.keyOpenWrong));
+  assert.match(keyless['new.key']?.html ?? '', /aria-describedby="dr-n-key-hint"/);
+  // Key mode, or no word on the mode: the marker draws nothing, there no key means no draft.
+  for (const create of [undefined, 'key'] as const) {
+    const parts = renderNew(modelOf({ ...FULL, ...(create ? { create } : {}), errors: { slow: wait, [NEW_ERROR.keyWay]: L.keyOpenWrong } }));
+    assert.ok(!everyWord(parts).includes(L.keyOpenWrong), String(create));
+    assert.equal(parts['new.key']?.html, renderNew(modelOf({ ...FULL, ...(create ? { create } : {}) }))['new.key']?.html, String(create));
+  }
+});
+
+test('where no one may start a draft, the page says so plainly and shows no form', () => {
+  for (const state of [{}, FULL, { errors: { 'creation-closed': DRAFT_MESSAGES['creation-closed'] } }] as Partial<NewModel>[]) {
+    const parts = renderNew(modelOf({ ...state, create: 'closed' }));
+    check(parts, 'closed');
+    for (const name of [...FORM, ...SAVE]) assert.equal(parts[name], null, name);
+    const main = parts.main?.html ?? '';
+    assert.match(main, /^<section class="card[^"]*"><h2 [^>]*>New drafts are closed right now<\/h2>/);
+    assert.ok(words(parts, 'main').includes(L.closedHead) && words(parts, 'main').includes(L.closedWords));
+    assert.ok(!/<form\b|<input\b|<button\b|data-turnstile/.test(all(parts)), 'no form, no field, no button, no human check');
+    assert.deepEqual(acts(parts), []);
+  }
+  // A draft made a moment before the switch still gets its link, and a site fault still says its own words.
+  const saved = renderNew(modelOf({ step: 'save-link', link: LINK, slug: 'K7M2QX9BTW', create: 'closed' }));
+  check(saved, 'closed, save the link');
+  assert.ok(words(saved, 'main').includes(L.saveHead) && !words(saved, 'main').includes(L.closedHead));
+  const fault = renderNew(modelOf({ trouble: 'not-set-up', create: 'closed' }));
+  assert.ok(words(fault, 'main').includes(DRAFT_MESSAGES['not-set-up']));
+});

@@ -4,8 +4,8 @@
 // else in the app looks at a `Response`. Spec: docs/drafts/PAGES.md sections 6 and 15.
 import type { PublicCube } from '../../cube-library.ts';
 import { isToken } from '../codes.ts';
-import { DRAFTS_HEADER, HOST_HEADER } from '../shared.ts';
-import type { CreateBody, DraftStatus, ErrorAnswer, RescueBody, Snapshot, WriteAnswer } from '../shared.ts';
+import { DRAFT_LIMITS, DRAFTS_HEADER, HOST_HEADER } from '../shared.ts';
+import type { CreateBody, CreateRule, DraftStatus, ErrorAnswer, RescueBody, Snapshot, WriteAnswer } from '../shared.ts';
 import { fixFor, POLICY, sealHost, sealPlayer } from './actions.ts';
 import type { HostBody, Ids, PlayerBody } from './actions.ts';
 import { API, TIMING } from './app.ts';
@@ -94,6 +94,23 @@ function wordsFor(refusal: ErrorAnswer, nowMs: number): string {
   } catch {
     return 'That did not work.';
   }
+}
+
+/** The start page waits this long for the creation mode, then asks for the host key as it always did. */
+const CREATE_RULE_MS = 6_000;
+
+/**
+ * GET /api/drafts: who may start a draft, for the start page. Null unless the drafts routes answered 200 with a
+ * mode this page knows and, in open mode, the player cap its own words name. Null means "ask for the host key":
+ * a timeout, a site that answers without the drafts header, an older deployment's 404 and a surprise all read the
+ * same. A hint only: the POST decides. Not kept between calls.
+ */
+export async function loadCreateRule(deps: Deps): Promise<CreateRule | null> {
+  const reply = await request(deps, API.drafts, { method: 'GET' }, CREATE_RULE_MS).done;
+  if (reply.status !== 200 || !reply.drafts || reply.body === null || typeof reply.body !== 'object') return null;
+  const { mode, players } = reply.body as { mode?: unknown; players?: unknown };
+  if (mode === 'key' || mode === 'closed') return { mode, players: 0 };
+  return mode === 'open' && players === DRAFT_LIMITS.players.open ? { mode, players } : null;
 }
 
 /** A one-off write (create, rescue) as the pages read it. No answer at all reads "Not sent. Try again." */

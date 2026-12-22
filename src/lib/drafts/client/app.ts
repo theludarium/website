@@ -24,10 +24,10 @@ export const DRAFTS_APP = {
   id: '/cube-commonwealth/lineup/',
   startUrl: '/cube-commonwealth/lineup/',
   /**
-   * Owner question 4: a short path that forwards to the home page, such as '/drafts', for the printed door sign.
-   * Null until the redirect exists; the sign then prints the full path.
+   * The short path that forwards to the home page, for the printed door sign and for saying out loud. The owner
+   * chose '/lineup' on 2026-12-22; public/_redirects holds the forward. Null would print the full path.
    */
-  shortPath: null as string | null,
+  shortPath: '/lineup' as string | null,
   /** The manifest link and the install hint. On since 2026-12-21, once the owner chose the name and icon. */
   installable: true,
   /**

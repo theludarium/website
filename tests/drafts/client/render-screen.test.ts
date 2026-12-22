@@ -262,7 +262,7 @@ test('the lobby with a key door: the QR joins in one scan, with the code, the ad
   assert.ok(door.includes(qrSvg(joinLink(ORIGIN, snapshot.draft.slug, KEY), { label: L.qrLabel }).html), 'the QR is the join link with the key');
   assert.ok(door.includes(`<p class="dr-code dr-pod-qr__typed">${CODE}</p>`), 'the code is drawn large');
   const said = words(parts, 'screen.door');
-  assert.ok(said.includes(shortAddress(ORIGIN)) && said.includes('theludarium.com/cube-commonwealth/lineup/'));
+  assert.ok(said.includes(shortAddress(ORIGIN)) && said.includes('theludarium.com/lineup'));
   assert.equal((door.match(/<li>/g) ?? []).length, 3, 'three steps');
   assert.ok(said.includes(L.stepScan) && said.includes(L.stepName) && said.includes(L.stepRank));
   assert.ok(!said.includes(KEY), 'the key is in the QR only, never in words');

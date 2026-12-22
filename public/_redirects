@@ -54,3 +54,7 @@
 # The Ludarium Lineup moved from /cube-commonwealth/drafts/ to /cube-commonwealth/lineup/ before launch (Levi, 2026-12-22).
 /cube-commonwealth/drafts /cube-commonwealth/lineup/ 301
 /cube-commonwealth/drafts/* /cube-commonwealth/lineup/:splat 301
+
+# The short address of The Ludarium Lineup, printed on the door sign (Levi, 2026-12-22). It matches DRAFTS_APP.shortPath.
+/lineup /cube-commonwealth/lineup/ 302
+/lineup/ /cube-commonwealth/lineup/ 302

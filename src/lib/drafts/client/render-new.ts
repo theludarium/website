@@ -3,7 +3,9 @@
 // `main` is one fixed frame of holders and each nested part is drawn by itself, so typing in one field never
 // replaces another: `new.setup`, `new.cubes`, `new.options`, `new.more`, `new.key`, `new.check` and `new.send`.
 // The host key field and the human check sit in parts whose markup does not change while the rest is typed, so
-// the key stays in its field for a retry and the check keeps its widget. The frame is a real form that posts nowhere,
+// the key stays in its field for a retry and the check keeps its widget. The key part has one more shape, for a
+// site where anyone may start a draft (`model.create` is `open`): the same fields, with a hint that the key is
+// optional and what it is for. A site that lets no one start a draft (`closed`) shows a card and no form. The frame is a real form that posts nowhere,
 // so a password manager offers to save and fill the key. The host key carries no `data-field`: the
 // controller reads it from the element at send and it never enters the model. After the draft is made, `main`
 // shows the link once, with `new.qr` (the link as a QR code for a second device) and `new.done` (the tick box and
@@ -60,6 +62,8 @@ export const NEW_LABEL = {
   userValue: 'Cube Commonwealth host',
   key: 'Host key',
   keyHint: 'The key the Cube Commonwealth hosts share. This page never stores it. A password manager can.',
+  keyOpenHint: 'Optional. Leave it empty to start a draft of up to 40 players. The key the Cube Commonwealth hosts share is for bigger nights, up to 120 players. This page never stores it. A password manager can.',
+  keyOpenWrong: 'To start a draft of up to 40 players without it, clear this field.',
   start: 'Start the draft',
   starting: 'Starting the draft',
   needCube: 'Pick at least one Cube first.',
@@ -67,6 +71,8 @@ export const NEW_LABEL = {
   startOver: 'Start over',
   checkHint: 'A quick check that you are a person may show here.',
   troubleHead: 'A draft cannot start here right now',
+  closedHead: 'New drafts are closed right now',
+  closedWords: 'No one can start a draft at the moment. Drafts that are already running keep working. Try again later.',
   saveEyebrow: 'Your draft is ready',
   saveHead: 'Save your host link',
   saveWords: 'This link is the only way to run this draft. Anyone who has it can run it. Save it somewhere safe. Safari may forget it after a week without a visit.',
@@ -81,8 +87,12 @@ export const NEW_LABEL = {
 
 const L = NEW_LABEL;
 
-/** Errors the page itself sets in `errors`, beside the server's codes: the first shows Try again, the second Start over. */
-export const NEW_ERROR = { retry: 'retry', startOver: 'start-over' } as const;
+/**
+ * Errors the page itself sets in `errors`, beside the server's codes: the first shows Try again, the second Start over.
+ * `keyWay` is no error line of its own: where the key is optional, it makes the key field show the way on without a
+ * key (NEW_LABEL.keyOpenWrong) when a create that carried a key must wait.
+ */
+export const NEW_ERROR = { retry: 'retry', startOver: 'start-over', keyWay: 'key-way' } as const;
 
 /** Which part of the form shows each server code. A code that is not listed shows beside the Start button. */
 const AT_CUBES = ['cubes', 'cube', 'cube-name', 'cube-twice'] as const;
@@ -187,9 +197,20 @@ function morePart(model: NewModel): Safe {
   return html`<details class="dr-n-more"${open ? raw(' open') : null}><summary>${L.more}</summary><div class="dr-field"><label class="dr-label" for="dr-n-closes">${L.closes}</label><input id="dr-n-closes" class="dr-input" type="datetime-local" data-field="closesAt" value="${value}" aria-describedby="${error === null ? 'dr-n-closes-hint' : 'dr-n-closes-hint dr-n-closes-error'}"${error === null ? null : raw(' aria-invalid="true"')} /><p class="dr-hint" id="dr-n-closes-hint">${L.closesHint}</p>${errorLine('dr-n-closes-error', error)}</div></details>`;
 }
 
-/** The host key, beside a read-only account name so a password manager can keep it. No `data-field`: never in state. */
+/**
+ * The host key, beside a read-only account name so a password manager can keep it. No `data-field`: never in state.
+ * Where anyone may start a draft the fields are the same ones, so a typed or filled key is still saved and filled;
+ * only the hint changes, and a wrong key gets one more line with the way on. The field is never `required`: the
+ * form is `novalidate`, an empty key is sent as no key, and the server says whether that is enough.
+ */
 function keyPart(model: NewModel): Safe {
   const error = errorOf(model, 'host-key');
+  if (model.create === 'open') {
+    // The way on shows under a wrong key, and when a create with a key must wait (NEW_ERROR.keyWay).
+    const way = error !== null || errorOf(model, NEW_ERROR.keyWay) !== null;
+    const described = ['dr-n-key-hint', error === null ? null : 'dr-n-key-error', way ? 'dr-n-key-way' : null].filter((id) => id !== null).join(' ');
+    return html`<div class="dr-field dr-n-key"><label class="visually-hidden" for="dr-n-user">${L.user}</label><input id="dr-n-user" class="dr-n-user" type="text" name="username" autocomplete="username" value="${L.userValue}" readonly tabindex="-1" /><label class="dr-label" for="dr-n-key">${L.key}</label><input id="dr-n-key" class="dr-input" type="password" name="password" autocomplete="current-password" data-host-key autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="go" aria-describedby="${described}"${error === null ? null : raw(' aria-invalid="true"')} /><p class="dr-hint" id="dr-n-key-hint">${L.keyOpenHint}</p>${errorLine('dr-n-key-error', error)}${way ? html`<p class="dr-hint" id="dr-n-key-way">${L.keyOpenWrong}</p>` : null}</div>`;
+  }
   return html`<div class="dr-field dr-n-key"><label class="visually-hidden" for="dr-n-user">${L.user}</label><input id="dr-n-user" class="dr-n-user" type="text" name="username" autocomplete="username" value="${L.userValue}" readonly tabindex="-1" /><label class="dr-label" for="dr-n-key">${L.key}</label><input id="dr-n-key" class="dr-input" type="password" name="password" autocomplete="current-password" data-host-key autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="go" aria-describedby="${error === null ? 'dr-n-key-hint' : 'dr-n-key-hint dr-n-key-error'}"${error === null ? null : raw(' aria-invalid="true"')} /><p class="dr-hint" id="dr-n-key-hint">${L.keyHint}</p>${errorLine('dr-n-key-error', error)}</div>`;
 }
 
@@ -199,7 +220,7 @@ function checkPart(model: NewModel): Safe | null {
   return html`<div class="dr-n-check" data-turnstile data-site-key="${model.siteKey}" data-preview="${model.preview ? 'true' : 'false'}"></div>`;
 }
 
-const FIELD_CODES: readonly string[] = ['title', 'closes', 'host-key', ...AT_CUBES, ...AT_OPTIONS, NEW_ERROR.retry, NEW_ERROR.startOver];
+const FIELD_CODES: readonly string[] = ['title', 'closes', 'host-key', ...AT_CUBES, ...AT_OPTIONS, NEW_ERROR.retry, NEW_ERROR.startOver, NEW_ERROR.keyWay];
 
 function sendPart(model: NewModel): Safe {
   const sending = model.step === 'sending';
@@ -258,6 +279,11 @@ function troubleMain(why: string): Safe {
   return html`<section class="card dr-stack dr-n-trouble"><h2 class="dr-n-save__head">${L.troubleHead}</h2><p>${words}</p></section>`;
 }
 
+/** No one may start a draft right now (the owner's off switch). Drafts that are running are not touched by it. */
+function closedMain(): Safe {
+  return html`<section class="card dr-stack dr-n-trouble"><h2 class="dr-n-save__head">${L.closedHead}</h2><p>${L.closedWords}</p></section>`;
+}
+
 // ---------- the whole page ----------
 
 /**
@@ -286,6 +312,10 @@ export function renderNew(model: NewModel, opts: { lastSetup?: boolean } = {}): 
   }
   if (model.trouble === 'not-set-up' || model.trouble === 'preview') {
     parts.main = troubleMain(model.trouble);
+    return parts;
+  }
+  if (model.create === 'closed') {
+    parts.main = closedMain();
     return parts;
   }
   parts.main = formMain();

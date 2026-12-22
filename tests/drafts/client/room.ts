@@ -4,7 +4,7 @@
 // Used by client-flow.test.ts (M1) and client-flow-m2.test.ts (M2). Spec: docs/drafts/PAGES.md sections 12.1 and 15.
 import assert from 'node:assert/strict';
 import type { TestContext } from 'node:test';
-import { onRequestPost as createRoute } from '../../../functions/api/drafts/index.ts';
+import { onRequestGet as createRuleRoute, onRequestPost as createRoute } from '../../../functions/api/drafts/index.ts';
 import { onRequestPost as doorRoute } from '../../../functions/api/drafts/door.ts';
 import { onRequestGet as snapshotRoute, onRequestPost as playerRoute } from '../../../functions/api/drafts/[slug].ts';
 import { onRequestPost as hostRoute } from '../../../functions/api/drafts/[slug]/host.ts';
@@ -143,6 +143,7 @@ export function fetchFor(room: Room, device: Device, page: PageKind): typeof fet
       const parts = url.split('/').slice(3);
       let response: Response;
       if (parts.length === 0 && method === 'POST') response = await createRoute({ request, env, params: {} });
+      else if (parts.length === 0 && method === 'GET') response = createRuleRoute({ request, env, params: {} });
       else if (parts.length === 1 && parts[0] === 'door' && method === 'POST') response = await doorRoute({ request, env, params: {} });
       else if (parts.length === 1 && method === 'GET') response = await snapshotRoute({ request, env, params: { slug: parts[0] } });
       else if (parts.length === 1 && method === 'POST') response = await playerRoute({ request, env, params: { slug: parts[0] } });

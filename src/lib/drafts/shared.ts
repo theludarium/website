@@ -204,6 +204,22 @@ export type StagingSummary = {
   notes: StageNote[];
 };
 
+// ---------- who may start a draft (section 3) ----------
+
+/** How the site lets drafts start. */
+export type CreationMode = 'key' | 'open' | 'closed';
+
+/**
+ * GET /api/drafts: what the start page may know before it asks for anything. Only these two fields, read from the
+ * site's settings alone. It never says whether a host key is set, and holds no secret.
+ */
+export type CreateRule = {
+  /** `key`: only a host with the host key. `open`: anyone, and the key is optional. `closed`: no one. */
+  mode: CreationMode;
+  /** The most players a draft started with no key holds: DRAFT_LIMITS.players.open in open mode, else 0, since none can start. */
+  players: number;
+};
+
 // ---------- request bodies (section 7) ----------
 
 /** POST /api/drafts. Ids are decimal text, the engine's ids. Answered with a WriteAnswer whose host is the new link. */
@@ -212,7 +228,10 @@ export type CreateBody = {
   actionId: string;
   /** Made by the host's browser: 32 random bytes, base64url. */
   hostToken: string;
-  /** The shared host key, in key mode. Never in a URL, a log or a body hash. */
+  /**
+   * The shared host key. Key mode needs it. Open mode takes it or goes without: left out or empty, the draft is an
+   * open one; the right key gives the draft the key rules; a wrong one is refused. Never in a URL, a log or a body hash.
+   */
   hostKey?: string;
   /** The human check (Turnstile). Needed on every create, except key mode on a preview host without the secret. */
   turnstileToken?: string;

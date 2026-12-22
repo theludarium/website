@@ -67,7 +67,7 @@ const CONTENTS: readonly { id: string; label: string }[] = [
 const STEPS: readonly { title: string; words: string; screen: GuideScreenName; caption: string }[] = [
   {
     title: 'Get through the door',
-    words: 'Scan the QR code a host shows, or type the 5 symbol door code on the Lineup home page. Then pick a name. That is the whole sign up.',
+    words: 'Scan the QR code a host shows, or type the 5 symbol door code at theludarium.com/lineup. Then pick a name. That is the whole sign up.',
     screen: 'join',
     caption: 'The name form. A name of 2 to 24 characters is all the app asks for.',
   },
@@ -413,11 +413,14 @@ const STEPS: readonly { title: string; words: string; screen: GuideScreenName; c
           <aside class="dr-gd-check" aria-labelledby={A.checklist}>
             <h3 id={A.checklist}>Host checklist</h3>
             <ol>
-              <li>Have the host key ready. The owner of the Cube Commonwealth gives it to hosts.</li>
+              <li>
+                Expecting more than 40 players? Have the host key ready. You also need it when the form does not say the
+                key is optional. The owner of the Cube Commonwealth gives it to hosts.
+              </li>
               <li>Start the draft and save your host link somewhere safe.</li>
               <li>Open the host link on a second device, in case a battery dies.</li>
               <li>Put the door on the big screen, or print the door sign.</li>
-              <li>Write the door code down on paper too. You need it if you ever lose your host link.</li>
+              <li>Write the door code down on paper too. A take-over needs it, with the host key, if you ever lose your host link.</li>
               <li>Share the door early, and watch who has ranked.</li>
               <li>Seat everyone. Then pair each round as the results come in.</li>
               <li>Finish each pod, then close the draft.</li>
@@ -430,8 +433,10 @@ const STEPS: readonly { title: string; words: string; screen: GuideScreenName; c
                 <h3 id={A.before}>Before the night</h3>
                 <ul>
                   <li>
-                    <strong>The host key.</strong> Starting a draft takes the key the Cube Commonwealth hosts share.
-                    The owner hands it to hosts in private. The page never stores it, though a password manager can.
+                    <strong>The host key.</strong> Anyone can start a draft of up to 40 players. Cube Commonwealth hosts
+                    with the host key can run bigger nights, up to 120 players. That holds while the form says the key is
+                    optional. When it does not say so, only hosts with the key can start a draft. The owner of the Cube
+                    Commonwealth gives it to hosts. The page never stores it, though a password manager can.
                   </li>
                   <li>
                     <strong>The Cubes.</strong> Know which Cubes are coming. A draft takes 1 to 12, and each pod needs a
@@ -466,8 +471,15 @@ const STEPS: readonly { title: string; words: string; screen: GuideScreenName; c
                     <b class="dr-gd-ui">I am playing on this device</b>: tick it if you are in the draft too, and give
                     your name.
                   </li>
-                  <li><b class="dr-gd-ui">Host key</b>: type it, or let your password manager fill it.</li>
+                  <li>
+                    <b class="dr-gd-ui">Host key</b>: when the form says it is optional, leave it empty for a draft of up
+                    to 40 players. With the key, a draft holds up to 120. Type it, or let your password manager fill it.
+                  </li>
                 </ul>
+                <p>
+                  If the page says <q class="dr-gd-say">New drafts are closed right now</q>, no one can start a draft for
+                  the moment. Drafts that are already running keep working.
+                </p>
                 <p>
                   Tap <b class="dr-gd-ui">Start the draft</b>. The next screen is the one that matters most:{' '}
                   <b class="dr-gd-ui">Save your host link</b>. It says why:{' '}
@@ -637,7 +649,8 @@ const STEPS: readonly { title: string; words: string; screen: GuideScreenName; c
                     <strong>You lost your host link.</strong> Open the host page on any device and use{' '}
                     <b class="dr-gd-ui">Take over a draft</b>. It asks for the door code and the host key, which is why the
                     app says <q class="dr-gd-say">Write the door code on the table sign. A take-over needs it.</q> Any paper
-                    on the host table will do.
+                    on the host table will do. Started the draft with no host key? Then a host link is the only way back
+                    in, so keep yours in two places.
                   </li>
                 </ul>
               </div>
@@ -852,7 +865,14 @@ const STEPS: readonly { title: string; words: string; screen: GuideScreenName; c
               <tbody role="rowgroup">
                 <tr role="row">
                   <th scope="row" role="rowheader"><q class="dr-gd-say">That host key is not right.</q></th>
-                  <td role="cell">Type it again with care. If it still fails, ask the owner for the current key.</td>
+                  <td role="cell">
+                    Type it again with care. If the form says the key is optional, you can clear the field and start a
+                    draft of up to 40 players. For the current key, ask the owner of the Cube Commonwealth.
+                  </td>
+                </tr>
+                <tr role="row">
+                  <th scope="row" role="rowheader"><q class="dr-gd-say">New drafts are closed right now</q></th>
+                  <td role="cell">No one can start a draft for the moment. Drafts that are already running keep working. Try again later.</td>
                 </tr>
                 <tr role="row">
                   <th scope="row" role="rowheader"><q class="dr-gd-say">This host link no longer works.</q></th>

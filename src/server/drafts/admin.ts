@@ -231,7 +231,11 @@ function creationCheck(env: DraftsEnv, environment: HostEnvironment): Check {
   if (!turnstile && (mode === 'open' || environment === 'production')) needs.push('TURNSTILE_SECRET_KEY');
   if (mode === 'open' && !filled(env.WWP_HASH_SALT)) needs.push('WWP_HASH_SALT');
   if (needs.length > 0) return check(false, `Creation mode is ${mode}, but it needs ${needs.join(' and ')}, so no one can start a draft.`);
-  if (mode === 'open') return check(true, `Creation mode is open: anyone can start a draft of up to ${DRAFT_LIMITS.players.open} players, checked by Turnstile.`);
+  if (mode === 'open') {
+    // The key is not needed to start a draft in open mode; with it a host gets the key rules for that draft.
+    const big = hostKeyReady(env) ? `a host with DRAFTS_HOST_KEY can start one of up to ${DRAFT_LIMITS.players.key}` : `drafts of up to ${DRAFT_LIMITS.players.key} are off until DRAFTS_HOST_KEY is set`;
+    return check(true, `Creation mode is open: anyone can start a draft of up to ${DRAFT_LIMITS.players.open} players, checked by Turnstile; ${big}.`);
+  }
   return check(true, `Creation mode is key: hosts with DRAFTS_HOST_KEY can start drafts, ${turnstile ? 'checked by Turnstile' : 'and this preview skips Turnstile'}.`);
 }
 

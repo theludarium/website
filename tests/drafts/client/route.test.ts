@@ -4,7 +4,7 @@
 // Run: node --test tests/drafts/client/route.test.ts
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { PAGES } from '../../../src/lib/drafts/client/app.ts';
+import { DRAFTS_APP, PAGES } from '../../../src/lib/drafts/client/app.ts';
 import { draftLink, hostLink, joinLink, PAGE_KEYS, readPasted, readRoute, routeHash, screenLink, shortAddress } from '../../../src/lib/drafts/client/route.ts';
 import { isDoorKey, isSlug, isToken } from '../../../src/lib/drafts/codes.ts';
 import { FRAGMENT_KEYS } from '../../../src/lib/drafts/shared.ts';
@@ -236,9 +236,12 @@ test('the plain draft link names the draft and holds no secret', () => {
 });
 
 test('the short address for a printed sign is the host and a path, with no scheme and no fragment', () => {
-  assert.equal(shortAddress(SITE), `theludarium.com${PAGES.home}`);
-  assert.equal(shortAddress(`${SITE}/`), `theludarium.com${PAGES.home}`);
-  assert.equal(shortAddress('http://localhost:8789'), `localhost:8789${PAGES.home}`);
-  assert.equal(shortAddress('theludarium.com'), `theludarium.com${PAGES.home}`, 'an origin with no scheme is used as written');
+  // The owner chose '/lineup' on 2026-12-22; with no short path the sign would print the home path.
+  const SHORT = DRAFTS_APP.shortPath ?? PAGES.home;
+  assert.equal(SHORT, '/lineup');
+  assert.equal(shortAddress(SITE), `theludarium.com${SHORT}`);
+  assert.equal(shortAddress(`${SITE}/`), `theludarium.com${SHORT}`);
+  assert.equal(shortAddress('http://localhost:8789'), `localhost:8789${SHORT}`);
+  assert.equal(shortAddress('theludarium.com'), `theludarium.com${SHORT}`, 'an origin with no scheme is used as written');
   for (const text of [shortAddress(SITE), shortAddress('http://localhost:8789')]) assert.ok(!/[#?]|:\/\//.test(text), text);
 });

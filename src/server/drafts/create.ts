@@ -1,10 +1,11 @@
-// Starting a Cube draft: the creation mode, the host key and its count, Cubes from the Cube Library or by name, the
+// Starting a Cube draft: the creation mode (and the public read of it), the host key and its count, which decide
+// whether the draft is a key draft or an open one, Cubes from the Cube Library or by name, the
 // retry check, the human check, then one guarded batch that makes the draft, its door, flight 1, the host link and,
 // for a host who plays, their player, hold and flight 1 entry. Clean-up runs after, in its own try.
 // Spec: docs/drafts/DATA-AND-API.md sections 2 (A pickup night), 3 (Who may create a draft, The device cookie, Host
 // links, Rate limits), 5, 7 (POST /api/drafts), 9 (Missing setup, Clean-up) and 10.
 import { newDoorCode, newDoorKey, newSeed, newSlug } from '../../lib/drafts/codes.ts';
-import { DRAFT_LIMITS, type CreateBody, type WriteAnswer } from '../../lib/drafts/shared.ts';
+import { DRAFT_LIMITS, type CreateBody, type CreateRule, type CreationMode, type WriteAnswer } from '../../lib/drafts/shared.ts';
 import { bodyHash, cleanHandle, cleanText, handleKey, readCreate } from '../../lib/drafts/validate.ts';
 import type { D1, D1Statement } from '../where-we-play/env.ts';
 import { sameSecret, sha256Hex } from '../where-we-play/http.ts';
@@ -49,7 +50,10 @@ export type Created = { answer: WriteAnswer; cookie: string | null };
 
 // ---------- inside ----------
 
-/** How this site lets drafts start: the mode, and whether the human check runs. */
+/**
+ * How this site lets drafts start: the mode, and whether the human check runs. In key mode every create needs the
+ * host key. In open mode a create may bring it: see howOf.
+ */
 type Rule = { mode: CreateMode; human: boolean };
 
 /** A Cube to bring once its name is clean: a Library id to look up, or a name of its own. */
@@ -81,6 +85,8 @@ type Link = {
   bodyHash: string | null;
   /** The hold that action made, if any. */
   deviceHash: string | null;
+  /** How that draft was made: `open`, else `key`, as db.ts reads created_how. */
+  createdHow: CreateMode;
 };
 
 /** What a read found: the marker, the link the token names, this hour's create count, and after a failed batch, a code clash. */
@@ -91,8 +97,8 @@ type Judgment = { kind: 'go' } | { kind: 'retry' } | { kind: 'repeated'; link: L
 /** One draw of fresh values for a try of the batch. */
 type Codes = { slug: string; doorCode: string; doorKey: string; seed: number };
 
-/** What one create carries through its steps. */
-type Job = {
+/** What one create carries before its key is looked at. */
+type Asked = {
   db: DraftsD1;
   env: DraftsEnv;
   request: CreateRequest;
@@ -102,14 +108,25 @@ type Job = {
   rule: Rule;
   hash: string;
   tokenHash: string;
-  limit: Limit;
   /** Every secret this request carries, masked if an error is logged; each try adds its door code and key. */
   secrets: unknown[];
 };
 
+/** What one create carries through its steps once the key said which kind of draft this is. */
+type Job = Asked & {
+  /**
+   * The kind of draft this create makes, stored as created_how: `key` when the host key passed, `open` when open
+   * mode got no key. It picks the player cap (DRAFT_LIMITS.players) and the hour's create limit, never the site's mode alone.
+   */
+  how: CreateMode;
+  /** The hour's create count for this address, with the limit of `how`. */
+  limit: Limit;
+};
+
 /**
  * POST /api/drafts after the route's own checks. Order (section 3): the mode, then free checks (shape, body hash,
- * Cube count, names, title, minutes, close, handle), then the host key (reserve, compare, give back), then one read
+ * Cube count, names, title, minutes, close, handle), then the host key (reserve, compare, give back; open mode skips
+ * it only when no key was sent), then one read
  * (marker, the token's link for the retry check, this hour's create count), then the Library, then Turnstile, then
  * the batch, retried on a code clash. Never throws: a database error is logged and answered `unavailable`.
  */
@@ -132,8 +149,7 @@ export async function createDraft(
   const secrets: unknown[] = [request.cookie, create.hostToken, create.host?.deviceToken, create.hostKey, env.DRAFTS_HOST_KEY];
   try {
     const tokenHash = await sha256Hex(`drafts-host:${create.hostToken}`);
-    const limit = await limitOf(env, 'create', request.subject, tools.now, rule.mode);
-    return await run({ db: draftsDb, env, request, tools, create, plan, rule, hash, tokenHash, limit, secrets }, siteDb);
+    return await run({ db: draftsDb, env, request, tools, create, plan, rule, hash, tokenHash, secrets }, siteDb);
   } catch (err) {
     if (isMissingTable(err)) {
       console.error(`Drafts: ${ROUTE} found a table missing; apply the migrations (docs/drafts/SETUP.md).`);
@@ -144,12 +160,12 @@ export async function createDraft(
   }
 }
 
-async function run(job: Job, siteDb: D1 | undefined): Promise<Created | WriteRefusal> {
-  const { db, create, plan, rule, request, tools } = job;
-  if (rule.mode === 'key') {
-    const refusal = await checkKey(job);
-    if (refusal) return refusal;
-  }
+async function run(asked: Asked, siteDb: D1 | undefined): Promise<Created | WriteRefusal> {
+  const { db, env, create, plan, rule, request, tools } = asked;
+  const how = await howOf(asked);
+  if (typeof how !== 'string') return how;
+  // The create count is one row per address in every mode; only its limit follows the kind of draft.
+  const job: Job = { ...asked, how, limit: await limitOf(env, 'create', request.subject, tools.now, how) };
   const early = judge(job, await readFound(job, null));
   if (early.kind === 'repeated') return repeated(job, early.link);
   if (early.kind === 'refuse') return early.refusal;
@@ -188,6 +204,18 @@ function ruleOf(env: DraftsEnv, environment: HostEnvironment): Rule | WriteRefus
   // Only a preview host goes without the human check, for local work and tests.
   if (environment === 'production') return notSetUp('key mode on theludarium.com needs TURNSTILE_SECRET_KEY');
   return { mode: 'key', human: false };
+}
+
+/**
+ * GET /api/drafts: the mode as the settings name it, for the start page. No database, no secret, no count, no log.
+ * Unset or empty is key, as ruleOf reads it. Any other word is answered `closed` (a fixed word, never the setting
+ * itself): no create would pass. It does not look at the rest of the setup, so it can never say whether a host key
+ * or the human check is set; a mode that is missing a part still answers 503 `not-set-up` to the POST.
+ */
+export function createRule(env: DraftsEnv): CreateRule {
+  const word = env.DRAFTS_CREATE || 'key';
+  const mode: CreationMode = word === 'key' || word === 'open' ? word : 'closed';
+  return { mode, players: mode === 'open' ? DRAFT_LIMITS.players.open : 0 };
 }
 
 function notSetUp(missing: string): WriteRefusal {
@@ -238,17 +266,30 @@ function planOf(create: CreateBody, cookie: string | null, now: Date): Plan | Wr
 
 // ---------- the host key, the read, the Library and the human check ----------
 
-/** Key mode: count the try, then compare (section 3, Rate limits). A wrong or missing key stays counted. */
-async function checkKey({ db, env, create, request, tools }: Job): Promise<WriteRefusal | null> {
+/**
+ * The kind of draft this create makes, by the host key (section 3, Who may create a draft; Rate limits).
+ * Open mode with no key, or an empty one: an open draft, and the key count is never touched, so an address that
+ * spent its key tries can still start one. Every other create counts the try, then compares: a wrong key stays
+ * counted and is refused `host-key`, and so is a missing one in key mode; the right key is given back and makes a
+ * key draft. A key sent in open mode is never ignored: a wrong one that fell back to an open draft would be a free
+ * guess at the key. Only `undefined` and '' are no key; nothing is trimmed.
+ */
+async function howOf({ db, env, create, request, tools, rule }: Asked): Promise<CreateMode | WriteRefusal> {
+  const sent = create.hostKey;
+  if (rule.mode === 'open' && (sent === undefined || sent === '')) return 'open';
   const reservation = await reserve(db, env, 'key', request.subject, tools.now, request.environment);
   if ('error' in reservation) return reservation;
-  if (typeof create.hostKey !== 'string' || !sameSecret(create.hostKey, env.DRAFTS_HOST_KEY ?? '')) return { error: 'host-key' };
+  const secret = env.DRAFTS_HOST_KEY ?? '';
+  // Key mode never gets here with a short key (ruleOf). Open mode can: then no key is right, and the try stays counted.
+  const ready = secret.length >= DRAFT_LIMITS.hostKey.min;
+  if (!ready) console.error(`Drafts: ${ROUTE} got a host key in open mode, but DRAFTS_HOST_KEY is not set or is too short (docs/drafts/SETUP.md).`);
+  if (typeof sent !== 'string' || !ready || !sameSecret(sent, secret)) return { error: 'host-key' };
   await giveBack(db, reservation);
-  return null;
+  return 'key';
 }
 
 /** The link this token names in any draft, that draft's action row with this action id, and the hold it made. */
-const LINK = `SELECT d.slug, d.created_at, h.role, h.how, h.revoked_at, a.kind, a.body_hash,
+const LINK = `SELECT d.slug, d.created_at, d.created_how, h.role, h.how, h.revoked_at, a.kind, a.body_hash,
     (SELECT device_hash FROM draft_holds WHERE id = a.hold_id AND draft_id = h.draft_id) AS device_hash
   FROM draft_hosts h
   JOIN drafts d ON d.id = h.draft_id
@@ -279,6 +320,7 @@ function linkOf(row: Record<string, unknown> | undefined): Link | null {
     actionKind: text(row.kind),
     bodyHash: text(row.body_hash),
     deviceHash: text(row.device_hash),
+    createdHow: row.created_how === 'open' ? 'open' : 'key',
   };
 }
 
@@ -286,11 +328,15 @@ function linkOf(row: Record<string, unknown> | undefined): Link | null {
  * The read, in the order of section 5's classify steps: a create sent again (decision 27: its own live link, its
  * action row with this body, under 15 minutes old), the marker, the hour's count, any other use of the token
  * (400 `bad`, so a clash tells nothing more), then a code clash. `go` when nothing stands in the way.
+ * The body hash leaves the host key out, so in open mode a create sent again must also be the same kind of draft:
+ * one that landed without the key and comes again with it (or the other way round) is not answered as that draft,
+ * or a host would take a 40 player draft for a 120 player one. It falls through to 400 `bad`. Key mode is as it was.
  */
-function judge({ hash, limit, tools, request }: Job, found: Found): Judgment {
+function judge({ hash, limit, tools, request, rule, how }: Job, found: Found): Judgment {
   const { link } = found;
   const age = link ? tools.now.getTime() - Date.parse(link.createdAt) : NaN;
-  if (link && link.live && link.fromCreate && link.actionKind === 'create' && link.bodyHash === hash && age < RETRY_MS) return { kind: 'repeated', link };
+  const sameKind = rule.mode === 'key' || link?.createdHow === how;
+  if (link && link.live && link.fromCreate && link.actionKind === 'create' && link.bodyHash === hash && age < RETRY_MS && sameKind) return { kind: 'repeated', link };
   const problem = markerRefusal(found.marker, request.environment);
   if (problem) return { kind: 'refuse', refusal: { error: problem } };
   if (limitReached(limit, found.count)) return { kind: 'refuse', refusal: { error: 'slow', retryAfterMs: retryAfterMs(tools.now) } };
@@ -428,14 +474,14 @@ function guard(job: Job, slug: string, cubes: number): D1Statement {
 
 /** [create count, draft, host link, Cubes, flight 1, the host's player, hold and entry when they play, guard]. */
 function statements(job: Job, codes: Codes, cubes: readonly CubeRow[], deviceHash: string | null): D1Statement[] {
-  const { db, plan, rule, tokenHash, request, limit } = job;
+  const { db, plan, how, tokenHash, request, limit } = job;
   const at = job.tools.now.toISOString();
   const { slug } = codes;
   const list: D1Statement[] = [
     limitUpsert(db, limit),
     db
       .prepare(INSERT_DRAFT)
-      .bind(slug, plan.title, codes.doorCode, codes.doorKey, plan.host ? 1 : 0, plan.roundMinutes, plan.practice ? 1 : 0, rule.mode, plan.closesAt, at),
+      .bind(slug, plan.title, codes.doorCode, codes.doorKey, plan.host ? 1 : 0, plan.roundMinutes, plan.practice ? 1 : 0, how, plan.closesAt, at),
     db.prepare(INSERT_LINK).bind(slug, tokenHash, at),
     db.prepare(INSERT_CUBES).bind(slug, JSON.stringify(cubes), at),
     db.prepare(INSERT_FLIGHT).bind(slug, codes.seed, at),
