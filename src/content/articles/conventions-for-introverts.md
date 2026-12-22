@@ -5,6 +5,8 @@ pubDate: 2026-10-20
 category: Game Culture
 tags: ["convention tips introverts", "Gen Con introvert", "board game convention anxiety", "convention pacing", "quiet places at Gen Con", "how to enjoy a convention alone", "Conventions"]
 draft: false
+heroImage: ../../assets/articles/photos/conventions-for-introverts.jpg
+heroAlt: "Two empty leather chairs and a small table in a quiet corner."
 ---
 The best convention tips for introverts are not about being braver. They are about pacing. A gaming convention is a four-day marathon of noise, strangers, and decisions, and the people who enjoy it most are not the loudest ones. They are the ones who know when to step out, where the quiet rooms are, and how to let the game do the talking.
 

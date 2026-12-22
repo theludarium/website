@@ -5,6 +5,9 @@ pubDate: 2026-10-21
 category: Game Culture
 tags: ["date night Indianapolis board games", "board game date Indianapolis", "board game bar Indianapolis", "Fountain Square date night", "two player games for a date", "first date ideas Indianapolis", "Indianapolis"]
 draft: false
+heroImage: ../../assets/articles/photos/board-game-date-night-indianapolis.jpg
+heroAlt: "A downtown Indianapolis street at dusk, with the monument at the end of it."
+heroOnPage: false
 ---
 A date night in Indianapolis built around board games solves the problem that dinner-and-a-movie cannot: it gives two people something to do with their hands and a reason to talk. Across a table with a game between you, there is no silence to fill and no screen to stare at. The city has a handful of places that are built for it, and a few more that work if you pick the hour. This guide names them, says which night suits which stage of a relationship, and gives a plan for the evening.
 

@@ -6,6 +6,8 @@ pubDate: 2026-10-19
 category: Game Culture
 tags: ["togethering meaning", "what is togethering", "togethering definition", "in-person connection", "third place", "The Ludarium mission", "Building The Ludarium"]
 draft: false
+heroImage: ../../assets/articles/photos/togethering-meaning.jpg
+heroAlt: "An open dictionary, seen up close."
 ---
 The togethering meaning we use is this: people coming together, usually in person, to share life. The tabletop game is the medium that gets everyone to the table and gives the time a shape. The time together is the point. We put the word on everything The Ludarium makes, and people ask about it often enough that it deserves its own explanation, including why none of the existing words would do.
 

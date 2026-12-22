@@ -6,6 +6,8 @@ pubDate: 2026-11-20
 category: Game Culture
 tags: ["Dungeon Crawler Carl", "Books for RPG players", "dungeon crawler carl audiobook", "jeff hays", "audiobooks", "litrpg"]
 draft: false
+heroImage: ../../assets/articles/photos/dungeon-crawler-carl-audiobook.jpg
+heroAlt: "A pair of headphones lies on a table."
 ---
 Ask a Dungeon Crawler Carl fan how to start the series and you will usually get the same answer: listen to it. The audiobooks are narrated by Jeff Hays, and for many fans his performance is the reason they fell for the books at all.
 

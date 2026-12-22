@@ -5,6 +5,8 @@ pubDate: 2026-10-20
 category: Game Culture
 tags: ["board game conventions Midwest", "Midwest gaming conventions", "board game conventions near Indianapolis", "Origins Game Fair", "Gamehole Con", "Geekway to the West", "Conventions"]
 draft: false
+heroImage: ../../assets/articles/photos/board-game-conventions-midwest.jpg
+heroAlt: "A country road runs between golden fields at sunset."
 ---
 The best board game conventions in the Midwest are mostly not Gen Con. Gen Con is the biggest, and it is ours, but it is also the loudest, the most expensive, and the hardest to get a hotel for. Within a day's drive of Indianapolis there are a dozen shows that cost less, book easier, and give you more hours at a table per dollar.
 

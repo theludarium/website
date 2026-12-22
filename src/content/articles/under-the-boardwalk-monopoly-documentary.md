@@ -7,6 +7,8 @@ category: Game Culture
 games: [monopoly]
 tags: ["under the boardwalk", "monopoly documentary", "monopoly world championship", "history of monopoly", "lizzie magie", "board game documentary"]
 draft: false
+heroImage: ../../assets/articles/photos/under-the-boardwalk-monopoly-documentary.jpg
+heroAlt: "Wooden pilings under a pier, with waves washing between them."
 ---
 Under the Boardwalk: The Monopoly Story is a 2010 documentary that treats the most argued-over family game as what it can be at the highest level: a serious contest of trading, timing, and nerve. It also tells where the game came from, which is a better story than the one printed in the box for decades.
 

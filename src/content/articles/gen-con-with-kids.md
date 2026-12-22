@@ -5,6 +5,8 @@ pubDate: 2026-10-20
 category: Game Culture
 tags: ["Gen Con with kids", "Gen Con family", "Gen Con child wristband", "Gen Con kids events", "taking children to Gen Con", "Gen Con family tips", "Conventions"]
 draft: false
+heroImage: ../../assets/articles/photos/gen-con-with-kids.jpg
+heroAlt: "A child in a cape and mask plays superhero on a city street."
 ---
 Gen Con with kids is a different convention from Gen Con without them. The badge rules change, the schedule shrinks, and the Exhibit Hall becomes a place you pass through rather than live in. Done well, it is one of the best family weekends in Indianapolis. Done badly, it is a long, loud, expensive meltdown with dice.
 

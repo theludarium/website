@@ -5,6 +5,8 @@ pubDate: 2026-10-22
 category: Game Culture
 tags: ["D&D Carmel Indiana", "D&D Fishers Indiana", "Dungeons and Dragons Westfield", "Hamilton County D&D group", "find a D&D group near Carmel", "RPG night Carmel Fishers", "Indianapolis"]
 draft: false
+heroImage: ../../assets/articles/photos/dnd-groups-carmel-fishers.jpg
+heroAlt: "Polyhedral dice rest on an orange table."
 ---
 Finding D&D in Carmel, Indiana, or anywhere else in Hamilton County, is easier than it was five years ago and harder than it should be. The players are here. The suburbs north of Indianapolis are full of people who played in college, parents whose kids want to try it, and adults who watched a streaming show and wondered. What is thin is the public infrastructure that connects them. This guide lists the confirmed places to sit down at a table, then explains how to find a group when no public table fits.
 

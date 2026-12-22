@@ -6,6 +6,8 @@ pubDate: 2026-11-20
 category: Game Culture
 tags: ["Dungeon Crawler Carl", "Books for RPG players", "dungeon crawler carl books in order", "dungeon crawler carl reading order", "litrpg", "audiobooks"]
 draft: false
+heroImage: ../../assets/articles/photos/dungeon-crawler-carl-books-in-order.jpg
+heroAlt: "A stack of colorful books, seen from the side."
 ---
 Dungeon Crawler Carl is one continuous story told across eight books, so order matters. Each book picks up where the last one stopped, and each covers part of Carl and Donut's descent through the World Dungeon.
 

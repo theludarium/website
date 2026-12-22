@@ -6,6 +6,8 @@ category: Game Culture
 games: [catan]
 tags: [catan, content creators, youtube, discord, competitive catan, community]
 draft: false
+heroImage: ../../assets/articles/photos/catan-creators-to-watch.jpg
+heroAlt: "A creator checks the screen of a video camera in a studio."
 ---
 
 The best [Catan](https://www.amazon.com/dp/B0DYK1ZH2D?tag=cubecommonw0a-20) creators aren't just teaching you to win. They're building the tables where people meet to play. Catan has sold more than 45 million copies in over 40 languages, and Netflix now holds the rights to Catan films and series ([Variety](https://au.variety.com/2025/film/news/catan-movies-tv-series-netflix-29170)). Yet the people shaping how the game is played day to day are a handful of YouTubers and streamers with audiences in the thousands, not millions.
