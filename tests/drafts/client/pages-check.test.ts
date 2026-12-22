@@ -13,6 +13,9 @@ import {
   BUDGETS,
   checkDist,
   dynamicImports,
+  GUIDE_BUDGET,
+  GUIDE_PAGE,
+  INDEXED_PAGES,
   OWNER_PAGE,
   gzipBytes,
   pngSize,
@@ -150,16 +153,19 @@ test('the pages are listed since 2026-12-22, so the build check holds the home v
   assert.equal(DRAFTS_APP.listed, true);
 });
 
-test('only the home view is ever indexed: host, new, screen, gallery and the owner page always say noindex', () => {
+test('only the home view and the user guide are ever indexed: host, new, screen, gallery and the owner page always say noindex', () => {
   const plain = page();
   const hidden = page('', '<meta name="robots" content="noindex">');
   const searched = page('<main data-pagefind-body data-pagefind-filter="section:Play"></main>');
   const both = page('<main data-pagefind-body></main>', '<meta name="robots" content="noindex">');
   const others = [PAGES.host, PAGES.create, PAGES.gallery, PAGES.screen, OWNER_PAGE];
-  // Unlisted: every page is shut, the home view too.
+  assert.deepEqual(INDEXED_PAGES, [PAGES.home, PAGES.guide]);
+  assert.equal(GUIDE_PAGE, PAGES.guide);
+  // Unlisted: every page is shut, the home view and the guide too.
   assert.equal(scanIndexing(plain, PAGES.home, false).length, 1);
+  assert.equal(scanIndexing(plain, PAGES.guide, false).length, 1);
   assert.match(scanIndexing(plain, PAGES.host, false)[0], /noindex/);
-  for (const where of [PAGES.home, ...others]) assert.deepEqual(scanIndexing(hidden, where, false), [], where);
+  for (const where of [PAGES.home, PAGES.guide, ...others]) assert.deepEqual(scanIndexing(hidden, where, false), [], where);
   assert.deepEqual(scanIndexing(page('', '<meta content="NOINDEX, nofollow" name="ROBOTS">'), PAGES.host, false), []);
   // Listed: the home view must be open to search engines and to the site search.
   assert.deepEqual(scanIndexing(searched, PAGES.home, true), [], 'the home view is indexed once listed');
@@ -169,9 +175,17 @@ test('only the home view is ever indexed: host, new, screen, gallery and the own
   ]);
   assert.match(scanIndexing(plain, PAGES.home, true)[0], /data-pagefind-body/);
   assert.match(scanIndexing(both, PAGES.home, true)[0], /noindex tag; the home view is listed/);
-  // Listed or not, every other page stays shut, and the site search never reads it.
+  // Listed: the same holds for the user guide, by name.
+  assert.deepEqual(scanIndexing(searched, PAGES.guide, true), [], 'the guide is indexed once listed');
+  assert.deepEqual(scanIndexing(hidden, PAGES.guide, true), [
+    'a robots noindex tag; the user guide is listed and must be open to search',
+    'no data-pagefind-body mark; the user guide is listed and the site search must read it',
+  ]);
+  assert.match(scanIndexing(plain, PAGES.guide, true)[0], /data-pagefind-body/);
+  assert.match(scanIndexing(both, PAGES.guide, true)[0], /noindex tag; the user guide is listed/);
+  // Listed or not, every other page stays shut, and the site search never reads it. A page beside the guide is no guide.
   for (const listed of [false, true]) {
-    for (const where of others) {
+    for (const where of [...others, '/cube-commonwealth/lineup/guide/more/', '/cube-commonwealth/lineup/later/']) {
       assert.deepEqual(scanIndexing(hidden, where, listed), [], where);
       assert.match(scanIndexing(plain, where, listed)[0], /no robots noindex tag/, where);
       assert.match(scanIndexing(searched, where, listed).join(' | '), /no robots noindex tag.*site search must not read this page/, where);
@@ -183,23 +197,27 @@ test('only the home view is ever indexed: host, new, screen, gallery and the own
   assert.equal(scanIndexing(page('', '<meta name="description" content="noindex">'), PAGES.host, false).length, 1);
 });
 
-test('the sitemap names no drafts page until the owner lists it, and then the home view and only the home view', () => {
+test('the sitemap names no drafts page until the owner lists it, and then the home view and the user guide and no other', () => {
   const loc = (path: string): string => `<url><loc>https://theludarium.com${path}</loc></url>`;
-  const xml = `<urlset>${loc('/')}${loc('/cube-commonwealth/')}${loc(PAGES.home)}${loc(PAGES.host)}${loc('/cube-commonwealth/lineup-night/')}</urlset>`;
+  const xml = `<urlset>${loc('/')}${loc('/cube-commonwealth/')}${loc(PAGES.home)}${loc(PAGES.guide)}${loc(PAGES.host)}${loc('/cube-commonwealth/lineup-night/')}</urlset>`;
   const clean = `<urlset>${loc('/')}${loc('/cube-commonwealth/cubes/')}</urlset>`;
   assert.deepEqual(scanSitemap(clean, false), []);
-  assert.deepEqual(scanSitemap(xml, false), [`the sitemap names ${PAGES.home}`, `the sitemap names ${PAGES.host}`]);
+  assert.deepEqual(scanSitemap(xml, false), [`the sitemap names ${PAGES.home}`, `the sitemap names ${PAGES.guide}`, `the sitemap names ${PAGES.host}`]);
   assert.deepEqual(scanSitemap(xml, true), [`the sitemap names ${PAGES.host}`]);
-  for (const where of [PAGES.host, PAGES.create, PAGES.gallery, PAGES.screen, OWNER_PAGE]) {
+  for (const where of [PAGES.host, PAGES.create, PAGES.gallery, PAGES.screen, OWNER_PAGE, '/cube-commonwealth/lineup/guide/more/']) {
     for (const listed of [false, true]) assert.deepEqual(scanSitemap(`<urlset>${loc(PAGES.home)}${loc(where)}</urlset>`, listed).at(-1), `the sitemap names ${where}`, where);
   }
-  assert.deepEqual(scanSitemap(`<urlset>${loc(PAGES.home)}</urlset>`, true), []);
-  // Once listed, the home view must be in one of the sitemap files.
+  assert.deepEqual(scanSitemap(`<urlset>${loc(PAGES.home)}${loc(PAGES.guide)}</urlset>`, true), []);
+  // Once listed, the home view and the guide must each be in one of the sitemap files.
+  const noHome = `no sitemap names ${PAGES.home}; the home view is listed`;
+  const noGuide = `no sitemap names ${PAGES.guide}; the user guide is listed`;
   assert.deepEqual(scanSitemapHome([clean], false), []);
   assert.deepEqual(scanSitemapHome([clean, xml], true), []);
-  assert.deepEqual(scanSitemapHome([clean], true), [`no sitemap names ${PAGES.home}; the home view is listed`]);
-  assert.deepEqual(scanSitemapHome([], true), [`no sitemap names ${PAGES.home}; the home view is listed`]);
-  assert.deepEqual(scanSitemapHome([`<urlset>${loc(PAGES.host)}</urlset>`], true).length, 1);
+  assert.deepEqual(scanSitemapHome([clean], true), [noHome, noGuide]);
+  assert.deepEqual(scanSitemapHome([], true), [noHome, noGuide]);
+  assert.deepEqual(scanSitemapHome([`<urlset>${loc(PAGES.home)}</urlset>`], true), [noGuide]);
+  assert.deepEqual(scanSitemapHome([`<urlset>${loc(PAGES.guide)}</urlset>`, clean], true), [noHome]);
+  assert.deepEqual(scanSitemapHome([`<urlset>${loc(PAGES.host)}</urlset>`], true).length, 2);
 });
 
 test('attributes are read in each form', () => {
@@ -289,6 +307,12 @@ test('every page has a budget, and an unknown page gets the smallest one', () =>
   assert.equal(budgetFor(PAGES.create), 41 * 1024);
   assert.equal(budgetFor(PAGES.gallery), 158 * 1024);
   assert.equal(budgetFor('/cube-commonwealth/lineup/later/'), 41 * 1024);
+  // The user guide ships no script of its own: its budget holds the first-paint file and nothing else.
+  assert.equal(budgetFor(PAGES.guide), GUIDE_BUDGET);
+  assert.ok(GUIDE_BUDGET <= 2 * 1024 && GUIDE_BUDGET < Math.min(...Object.values(BUDGETS)));
+  const tiny = (path: string): string | null => (path === '/cube-commonwealth/lineup/boot.js' ? 'x'.repeat(40) : path === '/_astro/guide.js' ? Array.from({ length: 4000 }, (_, i) => `v${i}=${(i * 7919) % 9973};`).join('') : null);
+  assert.deepEqual(scanScripts(PAGES.guide, [{ src: '/cube-commonwealth/lineup/boot.js', module: false }], tiny).problems, []);
+  assert.match(scanScripts(PAGES.guide, [{ src: '/cube-commonwealth/lineup/boot.js', module: false }, { src: '/_astro/guide.js', module: true }], tiny).problems.join(), /over the budget of 2048/);
 });
 
 test('a folder with no build fails the check', () => {

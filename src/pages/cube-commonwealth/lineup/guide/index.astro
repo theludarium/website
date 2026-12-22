@@ -1,0 +1,928 @@
+---
+// The Lineup user guide (lane C): one reading page for people standing in a game store with a phone in hand.
+// Listed since 2026-12-22 with the home view: search engines and the site search read it.
+// It runs no script of its own. The contents are plain links, and every picture is a real screen: the pure renders
+// draw it at build time from the recorded practice night (src/lib/drafts/client/guide.ts), and it is set here into
+// an inert box that screen readers and the site search skip. The caption beside each picture says what it shows.
+// Every button, tab and message named in the words is written as the app writes it, in a `dr-gd-ui` or `dr-gd-say`
+// mark. tests/drafts/client/guide.test.ts looks each one up in the code and in the pictures, so a label that changes
+// fails the test until the guide says the new words.
+// Section ids are set from `A` below, so a link in the contents can never point at a section that is not there.
+// Spec: docs/drafts/PAGES.md section 2.5.
+import DraftsLayout from '@/layouts/DraftsLayout.astro';
+import { TILE_PATH, TILE_VIEWBOX } from '@/lib/brand';
+import { DRAFTS_APP, PAGES } from '@/lib/drafts/client/app';
+import { guideIcon, guideScreens } from '@/lib/drafts/client/guide';
+import type { GuideScreenName } from '@/lib/drafts/client/guide';
+import '@/styles/drafts/pod.css';
+import '@/styles/drafts/player.css';
+import '@/styles/drafts/player-me.css';
+import '@/styles/drafts/host.css';
+import '@/styles/drafts/host-plan.css';
+import '@/styles/drafts/screen.css';
+import '@/styles/drafts/print.css';
+import '@/styles/drafts/install.css';
+import '@/styles/drafts/guide.css';
+
+const screens = guideScreens();
+const icon = guideIcon();
+
+/** The section anchors. Lowercase letters and hyphens only. */
+const A = {
+  steps: 'five-steps',
+  players: 'for-players',
+  join: 'join',
+  rank: 'rank-the-cubes',
+  seat: 'find-your-seat',
+  pairings: 'pairings-and-the-clock',
+  results: 'send-your-result',
+  standings: 'standings',
+  phones: 'a-second-phone',
+  after: 'after-the-night',
+  hosts: 'for-hosts',
+  checklist: 'host-checklist',
+  before: 'before-the-night',
+  start: 'start-a-draft',
+  door: 'open-the-door',
+  seats: 'plan-and-send-seats',
+  rounds: 'run-the-rounds',
+  fixes: 'fix-things',
+  close: 'close-the-night',
+  room: 'the-room',
+  install: 'home-screen',
+  trouble: 'if-something-goes-wrong',
+  privacy: 'your-privacy',
+} as const;
+
+const CONTENTS: readonly { id: string; label: string }[] = [
+  { id: A.steps, label: 'Draft night in five steps' },
+  { id: A.players, label: 'If you are playing' },
+  { id: A.hosts, label: 'If you are hosting' },
+  { id: A.room, label: 'The room: big screen and paper' },
+  { id: A.install, label: 'Add it to your Home Screen' },
+  { id: A.trouble, label: 'If something goes wrong' },
+  { id: A.privacy, label: 'Your privacy in brief' },
+];
+
+const STEPS: readonly { title: string; words: string; screen: GuideScreenName; caption: string }[] = [
+  {
+    title: 'Get through the door',
+    words: 'Scan the QR code a host shows, or type the 5 symbol door code on the Lineup home page. Then pick a name. That is the whole sign up.',
+    screen: 'join',
+    caption: 'The name form. A name of 2 to 24 characters is all the app asks for.',
+  },
+  {
+    title: 'Rank the Cubes',
+    words: 'Tap the Cube you want most, then the next one. You can mark up to 2 Cubes to avoid. It saves by itself.',
+    screen: 'rank',
+    caption: 'Juniper has Lantern first and Thicket second. Hollow Crown is still to place.',
+  },
+  {
+    title: 'Find your seat',
+    words: 'When a host seats everyone, your phone shows your pod, your Cube, your seat number and who sits beside you.',
+    screen: 'seat',
+    caption: 'Pod 1, the Thicket Cube, seat 5. The lit chair at the table is yours.',
+  },
+  {
+    title: 'Play, then send the result',
+    words: 'Each round your phone says who you play. When the match ends, one of you taps the score. One report is enough.',
+    screen: 'round',
+    caption: 'Round 1: Juniper plays Sorrel in match 1. The score buttons sit under the clock.',
+  },
+  {
+    title: 'Follow the standings',
+    words: 'Points and records update as results come in. When your pod is finished, your final place is there to keep.',
+    screen: 'standings',
+    caption: 'The Standings tab after round 3. Tap a name to see the tiebreak numbers.',
+  },
+];
+---
+<DraftsLayout
+  title={`${DRAFTS_APP.name} user guide`}
+  description="The user guide to The Ludarium Lineup, the free Cube draft night app. How to join with a door code, rank the Cubes, find your seat, and host a whole night."
+  page="guide"
+>
+  <article class="dr-gd">
+    <header class="dr-gd-hero">
+      <div class="dr-gd-hero__icon"><Fragment set:html={icon} /></div>
+      <div class="dr-gd-hero__words">
+        <p class="eyebrow">User guide</p>
+        <h1 class="dr-gd-h1">Draft night with {DRAFTS_APP.name}</h1>
+        <p class="dr-gd-hero__line">
+          The Lineup is the free Cube Commonwealth app that seats the pods, pairs the rounds and keeps the standings, so
+          the night stays about the people at the table.
+        </p>
+        <p class="dr-gd-hero__ways">
+          <a class="button" href={PAGES.home}>Open the Lineup</a>{' '}
+          <a class="button button--ghost" href={`#${A.players}`}>I am playing</a>{' '}
+          <a class="button button--ghost" href={`#${A.hosts}`}>I am hosting</a>
+        </p>
+        <p class="dr-gd-hero__note">No account and no download. A door code and a name are all you need.</p>
+      </div>
+    </header>
+
+    <div class="dr-gd-body">
+      <nav class="dr-gd-toc" aria-label="In this guide">
+        <h2 class="dr-gd-toc__title">In this guide</h2>
+        <ul class="dr-gd-toc__list">
+          {CONTENTS.map((item) => <li><a href={`#${item.id}`}>{item.label}</a></li>)}
+        </ul>
+      </nav>
+
+      <div class="dr-gd-main">
+        <section class="dr-gd-sec" aria-labelledby={A.steps}>
+          <div class="dr-gd-sec__head">
+            <h2 id={A.steps}>Draft night in five steps</h2>
+            <p>New here? This is the whole night from a player's phone. Every picture is a real screen from a practice night with invented players.</p>
+          </div>
+          <ol class="dr-gd-steps">
+            {
+              STEPS.map((step, at) => (
+                <li class="dr-gd-step">
+                  <div class="dr-gd-step__words">
+                    <svg class="dr-gd-hex" viewBox={TILE_VIEWBOX} aria-hidden="true" focusable="false">
+                      <path d={TILE_PATH} />
+                      <text x="32" y="32">{at + 1}</text>
+                    </svg>
+                    <h3>{step.title}</h3>
+                    <p>{step.words}</p>
+                  </div>
+                  <figure class="dr-gd-fig">
+                    <div class="dr-gd-art" inert aria-hidden="true" data-pagefind-ignore><Fragment set:html={screens[step.screen]} /></div>
+                    <figcaption>{step.caption}</figcaption>
+                  </figure>
+                </li>
+              ))
+            }
+          </ol>
+        </section>
+
+        <section class="dr-gd-sec" aria-labelledby={A.players}>
+          <div class="dr-gd-sec__head">
+            <h2 id={A.players}>If you are playing</h2>
+            <p>
+              Once you are in a draft, four tabs sit at the bottom of the screen: <b class="dr-gd-ui">Now</b>,{' '}
+              <b class="dr-gd-ui">Pod</b>, <b class="dr-gd-ui">Standings</b> and <b class="dr-gd-ui">Cubes</b>. Now is always the
+              one thing to do next.
+            </p>
+          </div>
+          <div class="dr-gd-parts">
+            <div class="dr-gd-part">
+              <div class="dr-gd-part__words">
+                <h3 id={A.join}>Join</h3>
+                <p>There are two ways in, and both end at the same name form.</p>
+                <ul>
+                  <li>
+                    <strong>Scan.</strong> Point your phone camera at the QR code on a host's screen, the big screen or
+                    the printed door sign. There is no code to type.
+                  </li>
+                  <li>
+                    <strong>Type.</strong> Open the Lineup, find <b class="dr-gd-ui">Join a draft</b>, type the code into
+                    the <b class="dr-gd-ui">Door code</b> box and tap <b class="dr-gd-ui">Go</b>. A code is 5 symbols.
+                    Lower case is fine.
+                  </li>
+                </ul>
+                <p>
+                  Then type a name under <b class="dr-gd-ui">Your name</b> and tap <b class="dr-gd-ui">Join</b>. A name is 2
+                  to 24 characters, and everyone in the draft sees it. No email, no password.
+                </p>
+                <p>
+                  Door codes never use 0, 1, the letter L or any vowel, so there is no guessing between a zero and an
+                  O. The code goes in the box, not after the web address.
+                </p>
+                <p>
+                  Arriving late? You can still join. The app says <q class="dr-gd-say">A host will fit you in.</q> Only
+                  curious? Tap <b class="dr-gd-ui">Just watch</b> to see the pods, pairings and standings without joining.
+                </p>
+              </div>
+            </div>
+
+            <div class="dr-gd-part">
+              <div class="dr-gd-part__words">
+                <h3 id={A.rank}>Rank the Cubes</h3>
+                <p>
+                  The ranking screen has two lists: <b class="dr-gd-ui">My order</b> and <b class="dr-gd-ui">Not ranked</b>.{' '}
+                  Tap <b class="dr-gd-ui">Rank it</b> on the Cube you want most and it becomes number 1. Each tap after
+                  that adds the next Cube to the bottom of your order. The arrows move a Cube up or down, and the X takes
+                  it back out.
+                </p>
+                <ul>
+                  <li>
+                    <strong>Avoid.</strong> Tap <b class="dr-gd-ui">Avoid</b> on up to 2 Cubes you would rather not draft.
+                    It is a strong wish, not a promise. On a tight night you can still land at one, and your seat note
+                    will say so.
+                  </li>
+                  <li><strong>No Save button.</strong> Your ranking saves by itself a moment after your last tap.</li>
+                  <li>
+                    <strong>Private.</strong> The screen says it plainly:{' '}
+                    <q class="dr-gd-say">Only you and the hosts see your ranking.</q>
+                  </li>
+                  <li>
+                    <strong>Change your mind.</strong> You can reorder until a host sends the seats out. After that the
+                    ranking is locked.
+                  </li>
+                  <li><strong>Optional.</strong> If you rank nothing, you still get a seat.</li>
+                </ul>
+                <p>If the night has one Cube, there is nothing to rank. You wait for your seat.</p>
+              </div>
+            </div>
+
+            <div class="dr-gd-part">
+              <div class="dr-gd-part__words">
+                <h3 id={A.seat}>Find your seat</h3>
+                <p>
+                  When a host seats everyone, the <b class="dr-gd-ui">Now</b> tab turns into your seat card: your pod, the
+                  Cube you are drafting, your seat number and the players on either side of you. Beside it is a picture
+                  of the table with every chair in seat order. Your chair is the lit one, marked{' '}
+                  <b class="dr-gd-ui">You</b>.
+                </p>
+                <p>
+                  Under <b class="dr-gd-ui">Why this seat</b> the app explains how you got there, such as getting your
+                  first or second choice. That note is private too: <q class="dr-gd-say">Only you and the hosts see this.</q>
+                </p>
+                <p>
+                  Tap <b class="dr-gd-ui">See the pod</b> for the full seat list. If a host starts a clock for drafting
+                  and deck building, it shows here as <b class="dr-gd-ui">Draft and build</b>.
+                </p>
+                <p>
+                  The Lineup does not run the picks or hold card lists. It gets you to the right chair, then steps back
+                  while you draft.
+                </p>
+              </div>
+            </div>
+
+            <div class="dr-gd-part">
+              <div class="dr-gd-part__words">
+                <h3 id={A.pairings}>Pairings and the clock</h3>
+                <p>
+                  When a host pairs a round, the <b class="dr-gd-ui">Now</b> tab changes by itself. It names your opponent
+                  and your match number, for example <b class="dr-gd-ui">You play Sorrel</b> and{' '}
+                  <b class="dr-gd-ui">Match 1</b>. A line on the table picture joins your chair to theirs.
+                </p>
+                <ul>
+                  <li>
+                    <strong>The bye.</strong> With an odd number of players, one sits out each round. A bye{' '}
+                    <q class="dr-gd-say">Counts as a 2-0 win</q>.
+                  </li>
+                  <li>
+                    <strong>The clock.</strong> Hosts run it. You will see <b class="dr-gd-ui">Running</b>,{' '}
+                    <b class="dr-gd-ui">Last minute</b>, <b class="dr-gd-ui">Paused</b> or <b class="dr-gd-ui">Time</b>. At time
+                    the app says <q class="dr-gd-say">Finish as a host calls it.</q>
+                  </li>
+                  <li>
+                    <strong>Keep the page open.</strong> The Lineup sends no notifications. Tap the chip with your name
+                    in the top bar and switch on <b class="dr-gd-ui">Keep screen on</b> so your phone stays awake.
+                  </li>
+                  <li>
+                    <strong>The whole pod.</strong> The <b class="dr-gd-ui">Pod</b> tab shows every seat and every pairing,
+                    for your pod and the others.
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="dr-gd-part dr-gd-part--pic">
+              <div class="dr-gd-part__words">
+                <h3 id={A.results}>Send your result</h3>
+                <p>
+                  Matches are best of three. When yours ends, either player taps the score on the{' '}
+                  <b class="dr-gd-ui">Now</b> tab: <b class="dr-gd-ui">I won 2-0</b>, <b class="dr-gd-ui">I won 2-1</b>,{' '}
+                  <b class="dr-gd-ui">I lost 1-2</b>, <b class="dr-gd-ui">I lost 0-2</b> or <b class="dr-gd-ui">Draw 1-1</b>.{' '}
+                  <b class="dr-gd-ui">More</b> holds the rare ones, such as <b class="dr-gd-ui">Another score</b> and{' '}
+                  <b class="dr-gd-ui">We agreed to a draw</b>.
+                </p>
+                <p>
+                  Every score opens a check first, so a slip of the thumb never sends. Read both names and both
+                  numbers, then tap <b class="dr-gd-ui">Send result</b>.
+                </p>
+                <ul>
+                  <li>
+                    <strong>One report is enough.</strong> Your opponent sees the score and the line{' '}
+                    <q class="dr-gd-say">No tap is needed to accept.</q>
+                  </li>
+                  <li>
+                    <strong>A mistake.</strong> The sender taps <b class="dr-gd-ui">Change</b>. The opponent taps{' '}
+                    <b class="dr-gd-ui">Not right?</b> and sends the score as they saw it.
+                  </li>
+                  <li>
+                    <strong>Two different scores.</strong> The match is marked <b class="dr-gd-ui">Scores differ</b> and the
+                    app says <q class="dr-gd-say">Talk it over. One of you can change your score, or ask a host.</q> The
+                    next round waits until it is settled.
+                  </li>
+                  <li>
+                    <strong>Weak signal.</strong> If you see <q class="dr-gd-say">Not sent yet. Keep this page open.</q> the
+                    phone is still trying. Your opponent or a host can send the result too.
+                  </li>
+                </ul>
+                <h4>Leaving early</h4>
+                <p>
+                  Tap the chip with your name, then <b class="dr-gd-ui">Drop out</b>. The app is clear about what happens:{' '}
+                  <q class="dr-gd-say">Your record stays. If you have an open match, it goes to your opponent.</q> Only a
+                  host can bring you back in.
+                </p>
+              </div>
+              <figure class="dr-gd-fig">
+                <div class="dr-gd-art dr-gd-art--sheet" inert aria-hidden="true" data-pagefind-ignore><Fragment set:html={screens.confirm} /></div>
+                <figcaption>The check before a result goes out. It names both players and both scores.</figcaption>
+              </figure>
+            </div>
+
+            <div class="dr-gd-part">
+              <div class="dr-gd-part__words">
+                <h3 id={A.standings}>Standings</h3>
+                <p>
+                  The <b class="dr-gd-ui">Standings</b> tab lists each player's <b class="dr-gd-ui">Points</b> and{' '}
+                  <b class="dr-gd-ui">Record</b>. A record reads wins, losses, draws. On a phone, tap a name to open the
+                  tiebreak numbers: <b class="dr-gd-ui">Opponents, match wins</b>, <b class="dr-gd-ui">Game wins</b> and{' '}
+                  <b class="dr-gd-ui">Opponents, game wins</b>.
+                </p>
+                <p>
+                  Small marks beside a name tell the rest of the story, such as <b class="dr-gd-ui">dropped</b> or{' '}
+                  <b class="dr-gd-ui">joined late</b>. On a night with more than one pod, switch between{' '}
+                  <b class="dr-gd-ui">This pod</b> and <b class="dr-gd-ui">Whole event</b>.
+                </p>
+                <p>The <b class="dr-gd-ui">Cubes</b> tab lists every Cube brought to the night, each with its owner.</p>
+              </div>
+            </div>
+
+            <div class="dr-gd-part">
+              <div class="dr-gd-part__words">
+                <h3 id={A.phones}>A second phone, or a shared one</h3>
+                <p>
+                  <strong>Your phone died.</strong> Open the Lineup on another phone and get through the door again.
+                  On the name form, tap <b class="dr-gd-ui">Already in on another phone? Pick your name</b>, find
+                  yourself, and tap <b class="dr-gd-ui">That's me</b>. The new phone then waits for a host:
+                </p>
+                <p>
+                  <q class="dr-gd-say">A host needs to confirm this phone. Until then you can see pairings and send results. Your ranking and seat notes stay hidden.</q>
+                </p>
+                <p>
+                  Show a host the card on your screen and they confirm it with one tap. The door has to be open for
+                  this, so ask a host if it is shut. Tapped the wrong name? Use{' '}
+                  <b class="dr-gd-ui">Not you? Let go of this name</b>.
+                </p>
+                <p>
+                  <strong>Two players, one phone.</strong> One browser holds one player in a draft. The app offers
+                  three ways around that, best first:
+                </p>
+                <ol>
+                  <li><q class="dr-gd-say">Open a private window and scan the code there. It joins as a new phone, and this tab stays as it is.</q></li>
+                  <li><q class="dr-gd-say">Your opponent can send the result. One report is enough for a match.</q></li>
+                  <li><q class="dr-gd-say">A host can send it for you.</q></li>
+                </ol>
+                <p>
+                  <strong>No phone at all.</strong> A host can add you by name, rank for you and enter your results.
+                </p>
+              </div>
+            </div>
+
+            <div class="dr-gd-part">
+              <div class="dr-gd-part__words">
+                <h3 id={A.after}>After the night</h3>
+                <p>
+                  When a host finishes your pod, the <b class="dr-gd-ui">Now</b> tab shows where you finished, with the
+                  final standings under it.
+                </p>
+                <p>
+                  Once the draft is closed, its page becomes a record of every round and result. The banner reads{' '}
+                  <q class="dr-gd-say">This draft is closed. Results stay here.</q> Hosts can still fix a wrong result for
+                  7 days. After that it is the final record. Tap <b class="dr-gd-ui">Copy the link to this record</b> to
+                  share it.
+                </p>
+                <p>
+                  Back on the Lineup home page, the <b class="dr-gd-ui">Continue</b> card has an{' '}
+                  <b class="dr-gd-ui">Open</b> button for a draft that is still live, and{' '}
+                  <b class="dr-gd-ui">My drafts</b> lists the ones this phone has opened. That list lives in
+                  this browser only. Another phone starts empty.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="dr-gd-sec" aria-labelledby={A.hosts}>
+          <div class="dr-gd-sec__head">
+            <h2 id={A.hosts}>If you are hosting</h2>
+            <p>
+              The host console has five tabs: <b class="dr-gd-ui">Now</b>, <b class="dr-gd-ui">Door</b>,{' '}
+              <b class="dr-gd-ui">Players</b>, <b class="dr-gd-ui">Seats</b> and <b class="dr-gd-ui">More</b>. Now always holds
+              one sentence about where the night is and the one button to tap next.
+            </p>
+          </div>
+
+          <aside class="dr-gd-check" aria-labelledby={A.checklist}>
+            <h3 id={A.checklist}>Host checklist</h3>
+            <ol>
+              <li>Have the host key ready. The owner of the Cube Commonwealth gives it to hosts.</li>
+              <li>Start the draft and save your host link somewhere safe.</li>
+              <li>Open the host link on a second device, in case a battery dies.</li>
+              <li>Put the door on the big screen, or print the door sign.</li>
+              <li>Write the door code down on paper too. You need it if you ever lose your host link.</li>
+              <li>Share the door early, and watch who has ranked.</li>
+              <li>Seat everyone. Then pair each round as the results come in.</li>
+              <li>Finish each pod, then close the draft.</li>
+            </ol>
+          </aside>
+
+          <div class="dr-gd-parts">
+            <div class="dr-gd-part">
+              <div class="dr-gd-part__words">
+                <h3 id={A.before}>Before the night</h3>
+                <ul>
+                  <li>
+                    <strong>The host key.</strong> Starting a draft takes the key the Cube Commonwealth hosts share.
+                    The owner hands it to hosts in private. The page never stores it, though a password manager can.
+                  </li>
+                  <li>
+                    <strong>The Cubes.</strong> Know which Cubes are coming. A draft takes 1 to 12, and each pod needs a
+                    Cube of its own.
+                  </li>
+                  <li>
+                    <strong>A rehearsal.</strong> Tick <b class="dr-gd-ui">Practice draft</b> when you start one and you can
+                    run a whole night alone. Under <b class="dr-gd-ui">More</b>, the practice tools include{' '}
+                    <b class="dr-gd-ui">Fill with 7 test players</b>. Practice drafts are never counted, and they are deleted
+                    a week after they close.
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="dr-gd-part">
+              <div class="dr-gd-part__words">
+                <h3 id={A.start}>Start a draft</h3>
+                <p>
+                  On the Lineup home page, find <b class="dr-gd-ui">Hosting?</b> and tap{' '}
+                  <b class="dr-gd-ui">Start a draft</b>. The form is short.
+                </p>
+                <ul>
+                  <li><b class="dr-gd-ui">Title</b> is optional. Players see it when they join.</li>
+                  <li>
+                    <b class="dr-gd-ui">Cubes</b>: use <b class="dr-gd-ui">Search the Cube Library</b>, or{' '}
+                    <b class="dr-gd-ui">Add by name</b> for a Cube that is not in the Library. The order you set is the
+                    order players see.
+                  </li>
+                  <li><b class="dr-gd-ui">Round length, in minutes</b>: from 10 to 120. Most nights use 50.</li>
+                  <li>
+                    <b class="dr-gd-ui">I am playing on this device</b>: tick it if you are in the draft too, and give
+                    your name.
+                  </li>
+                  <li><b class="dr-gd-ui">Host key</b>: type it, or let your password manager fill it.</li>
+                </ul>
+                <p>
+                  Tap <b class="dr-gd-ui">Start the draft</b>. The next screen is the one that matters most:{' '}
+                  <b class="dr-gd-ui">Save your host link</b>. It says why:{' '}
+                  <q class="dr-gd-say">This link is the only way to run this draft. Anyone who has it can run it.</q>{' '}
+                  Copy it or share it to yourself, tick <b class="dr-gd-ui">I saved it</b>, then tap{' '}
+                  <b class="dr-gd-ui">Open the host console</b>.
+                </p>
+                <p>
+                  Hosting next week too? <b class="dr-gd-ui">Use my last setup</b> fills the form from last time.
+                </p>
+              </div>
+            </div>
+
+            <div class="dr-gd-part dr-gd-part--pic">
+              <div class="dr-gd-part__words">
+                <h3 id={A.door}>Open the door</h3>
+                <p>
+                  The door is open as soon as the draft starts. <b class="dr-gd-ui">Shut the door</b> and{' '}
+                  <b class="dr-gd-ui">Open the door</b> on the Door tab change that.
+                </p>
+                <p>
+                  The <b class="dr-gd-ui">Door</b> tab holds the door code and its QR code. Tap{' '}
+                  <b class="dr-gd-ui">Show to scan</b> to fill your screen with the QR for the person in front of you,
+                  or <b class="dr-gd-ui">Copy the join link</b> to send it to the group.
+                </p>
+                <ul>
+                  <li>
+                    <strong>No phone?</strong> Use <b class="dr-gd-ui">Add a player by name</b>. The hint under it says{' '}
+                    <q class="dr-gd-say">For someone with no phone. You can rank for them and enter their results.</q>
+                  </li>
+                  <li>
+                    <strong>Who is here.</strong> The <b class="dr-gd-ui">Players</b> tab lists everyone and shows who has
+                    not ranked yet. Tap a name to rank for them, rename them or lock the name.
+                  </li>
+                  <li>
+                    <strong>A second phone.</strong> When a player picks their name on a new phone, it shows on{' '}
+                    <b class="dr-gd-ui">Now</b> for you to confirm.
+                  </li>
+                  <li>
+                    <strong>A fresh code.</strong> <b class="dr-gd-ui">New code</b> swaps the door code. The app warns you
+                    first: <q class="dr-gd-say">The old QR and code stop working at once. Printed sheets too. People already in stay in.</q>
+                  </li>
+                  <li>
+                    <strong>A big crowd.</strong> Share the door early. Joining slows down for a moment if more than 60
+                    people join one draft inside 10 minutes.
+                  </li>
+                </ul>
+              </div>
+              <figure class="dr-gd-fig">
+                <div class="dr-gd-art" inert aria-hidden="true" data-pagefind-ignore><Fragment set:html={screens.hostDoor} /></div>
+                <figcaption>The Door tab: the code, the QR code and the ways to share them. This sample code opens nothing.</figcaption>
+              </figure>
+            </div>
+
+            <div class="dr-gd-part dr-gd-part--pic">
+              <div class="dr-gd-part__words">
+                <h3 id={A.seats}>Plan and send seats</h3>
+                <p>
+                  The <b class="dr-gd-ui">Seats</b> tab keeps a live preview as players join and rank, under{' '}
+                  <b class="dr-gd-ui">If you seat everyone now</b>. Set how many pods you want with the{' '}
+                  <b class="dr-gd-ui">Pods</b> control, or leave it on <b class="dr-gd-ui">Auto</b>:{' '}
+                  <q class="dr-gd-say">Auto makes one pod up to 11 players, then pods of about 8, one Cube a pod.</q>
+                </p>
+                <p>
+                  <b class="dr-gd-ui">The vote</b> shows which Cubes run and which sit out. From there you have two ways
+                  to go.
+                </p>
+                <ul>
+                  <li>
+                    <strong>Straight to seats.</strong> Tap <b class="dr-gd-ui">Seat everyone</b> and confirm.
+                  </li>
+                  <li>
+                    <strong>Plan first.</strong> Tap <b class="dr-gd-ui">Plan seats</b>. The app keeps the plan to the
+                    hosts, so you can move or trade players, change a pod's Cube, or tap{' '}
+                    <b class="dr-gd-ui">Plan again</b> after late arrivals. <b class="dr-gd-ui">Back to open</b> throws the
+                    plan away.
+                  </li>
+                </ul>
+                <p>
+                  Either way the last tap is the same, and it is final:{' '}
+                  <q class="dr-gd-say">Players see their seats at once. This cannot be undone.</q> If people are still
+                  ranking, tell the room first. Once seats are out, the Seats tab is renamed{' '}
+                  <b class="dr-gd-ui">Pods</b>.
+                </p>
+                <p>
+                  <strong>Latecomers.</strong> Someone who joins after seats are out shows on the Pods tab under{' '}
+                  <b class="dr-gd-ui">Waiting for a seat</b>. Tap <b class="dr-gd-ui">Seat at a pod</b> beside their name.
+                  The app reminds you that{' '}
+                  <q class="dr-gd-say">Rounds already paired count as losses for a late player.</q>
+                </p>
+              </div>
+              <figure class="dr-gd-fig">
+                <div class="dr-gd-art" inert aria-hidden="true" data-pagefind-ignore><Fragment set:html={screens.hostPlan} /></div>
+                <figcaption>A stored seat plan for 12 players in two pods. Each seat shows which choice that player got.</figcaption>
+              </figure>
+            </div>
+
+            <div class="dr-gd-part dr-gd-part--pic">
+              <div class="dr-gd-part__words">
+                <h3 id={A.rounds}>Run the rounds</h3>
+                <p>
+                  After seats go out, each pod is <b class="dr-gd-ui">Drafting</b>. If you want a timer for drafting and
+                  deck building, tap <b class="dr-gd-ui">Start the draft clock</b> and pick 45, 60, 75 or 90 minutes.
+                </p>
+                <ol>
+                  <li>
+                    Check <b class="dr-gd-ui">Rounds to play</b>. A pod plays 3 rounds, or 1 if it has only 2 players,
+                    unless you change it before round 1.
+                  </li>
+                  <li>
+                    Tap <b class="dr-gd-ui">Pair round 1</b>. Switch <b class="dr-gd-ui">Start the clock too</b> on first
+                    if you want the round clock to start with it. It is off the first time, and this device remembers
+                    your choice. If you skip it, tap <b class="dr-gd-ui">Start clock</b> after pairing.
+                  </li>
+                  <li>
+                    Players send their own results. <b class="dr-gd-ui">Now</b> counts them in, and{' '}
+                    <b class="dr-gd-ui">Needs a look</b> lists anything that wants you.
+                  </li>
+                  <li>When every result is in, the main button offers the next round. After the last round it offers to finish the pod.</li>
+                </ol>
+                <p>
+                  The clock is yours to steer: <b class="dr-gd-ui">Pause</b>, <b class="dr-gd-ui">Resume</b>,{' '}
+                  <b class="dr-gd-ui">+1 min</b>, <b class="dr-gd-ui">+5 min</b> and <b class="dr-gd-ui">-1 min</b>. With several
+                  pods, the Now tab can pair or pause them all in one tap.
+                </p>
+              </div>
+              <figure class="dr-gd-fig">
+                <div class="dr-gd-art" inert aria-hidden="true" data-pagefind-ignore><Fragment set:html={screens.hostRound} /></div>
+                <figcaption>The Now tab in round 1: one result of four is in and the clock is running.</figcaption>
+              </figure>
+            </div>
+
+            <div class="dr-gd-part">
+              <div class="dr-gd-part__words">
+                <h3 id={A.fixes}>Fix things</h3>
+                <p>Nights go sideways. Each of these lives on the <b class="dr-gd-ui">Pods</b> tab unless it says otherwise.</p>
+                <ul>
+                  <li>
+                    <strong>A result.</strong> Tap <b class="dr-gd-ui">Enter result</b> or <b class="dr-gd-ui">Change</b> on any
+                    match. It is marked <b class="dr-gd-ui">Entered by a host</b>.
+                  </li>
+                  <li>
+                    <strong>Two scores.</strong> Tap <b class="dr-gd-ui">Settle</b> and answer{' '}
+                    <b class="dr-gd-ui">Which score stands?</b> A round cannot be paired while scores differ.
+                  </li>
+                  <li>
+                    <strong>A player leaves.</strong> Open the pod's seats and tap <b class="dr-gd-ui">Drop</b>.{' '}
+                    <b class="dr-gd-ui">Bring back</b> returns them for later rounds.
+                  </li>
+                  <li>
+                    <strong>A round went wrong.</strong> The <b class="dr-gd-ui">Fix</b> menu holds{' '}
+                    <b class="dr-gd-ui">Re-pair open matches</b> and <b class="dr-gd-ui">Reopen pod</b>. It can also take
+                    back the latest round or finish a pod early.
+                  </li>
+                  <li>
+                    <strong>Seats, before round 1.</strong> <b class="dr-gd-ui">Move</b> a player to another pod,{' '}
+                    <b class="dr-gd-ui">Take out</b> a player, or use <b class="dr-gd-ui">Change seat order</b>.{' '}
+                    <b class="dr-gd-ui">Change this pod's Cube</b> works at any time.
+                  </li>
+                  <li>
+                    <strong>A second pair of hands.</strong> Under <b class="dr-gd-ui">More</b>, tap{' '}
+                    <b class="dr-gd-ui">Make a co-host link</b>. In the app's words:{' '}
+                    <q class="dr-gd-say">A co-host can run the night with you. A co-host link cannot close the draft or turn links off.</q>{' '}
+                    The link is shown once, so send it right away.
+                  </li>
+                  <li>
+                    <strong>You lost your host link.</strong> Open the host page on any device and use{' '}
+                    <b class="dr-gd-ui">Take over a draft</b>. It asks for the door code and the host key, which is why the
+                    app says <q class="dr-gd-say">Write the door code on the table sign. A take-over needs it.</q> Any paper
+                    on the host table will do.
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="dr-gd-part">
+              <div class="dr-gd-part__words">
+                <h3 id={A.close}>Close the night</h3>
+                <p>
+                  Finishing a pod makes its standings final. When every pod is finished, the main button becomes{' '}
+                  <b class="dr-gd-ui">Close the draft</b>. Only the main host link can close. The check spells out what
+                  closing does:
+                </p>
+                <p>
+                  <q class="dr-gd-say">The door shuts for good. Rankings and seat reasons are cleared. Pods and results stay, and hosts can fix results for 7 days.</q>
+                </p>
+                <ul>
+                  <li>
+                    <strong>Forgot to close?</strong> A draft closes on its own about a day after it starts. To hold it
+                    open longer, look for <b class="dr-gd-ui">Keep the draft open later</b> under{' '}
+                    <b class="dr-gd-ui">More</b>.
+                  </li>
+                  <li>
+                    <strong>The week after.</strong> For 7 days hosts can still reopen a pod, fix a result or rename a
+                    player. Then the draft is a record and host links stop.
+                  </li>
+                  <li>
+                    <strong>A false start.</strong> <b class="dr-gd-ui">Delete the draft</b> works until seats go out.
+                    After that, close it instead.
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="dr-gd-sec" aria-labelledby={A.room}>
+          <div class="dr-gd-sec__head">
+            <h2 id={A.room}>The room: big screen and paper</h2>
+            <p>A draft night runs fine on phones alone. A screen on the wall and a sign by the door make it feel like an event.</p>
+          </div>
+          <div class="dr-gd-parts">
+            <div class="dr-gd-part">
+              <div class="dr-gd-part__words">
+                <h3>The big screen</h3>
+                <p>
+                  On the <b class="dr-gd-ui">Door</b> tab, tap <b class="dr-gd-ui">Big screen link</b>. Send that link to the
+                  TV or laptop with <b class="dr-gd-ui">Copy the screen link</b>, or tap{' '}
+                  <b class="dr-gd-ui">Open the big screen in a new window</b> and drag the window to the projector. The
+                  link is safe on a shared screen:{' '}
+                  <q class="dr-gd-say">The link carries the door and nothing else. It holds no host powers, so it is safe on a shared TV or a borrowed laptop.</q>
+                </p>
+                <p>
+                  No way to send a link? Open the screen page on the TV, type the door code and tap{' '}
+                  <b class="dr-gd-ui">Open</b>.
+                </p>
+                <p>
+                  Tap <b class="dr-gd-ui">Start</b> once and the screen stays awake, goes full screen and can play a soft
+                  chime when a round clock runs out. From then on it follows the night by itself: the door and the Cubes
+                  first, then <b class="dr-gd-ui">Find your seat</b>, then each round's pairings with the clock, then the
+                  standings. With more than four pods it turns pages, and <b class="dr-gd-ui">Hold this page</b> stops on
+                  one.
+                </p>
+              </div>
+              <figure class="dr-gd-fig dr-gd-fig--wide">
+                <div class="dr-gd-art dr-gd-art--tv" inert aria-hidden="true" data-pagefind-ignore><Fragment set:html={screens.bigScreen} /></div>
+                <figcaption>The big screen before seats go out: the door to scan, the code to type and the Cubes on offer. The screen is always dark.</figcaption>
+              </figure>
+            </div>
+
+            <div class="dr-gd-part dr-gd-part--pic">
+              <div class="dr-gd-part__words">
+                <h3>Printed sheets</h3>
+                <p>
+                  Tap <b class="dr-gd-ui">Print the door sign</b> on the Door tab, or <b class="dr-gd-ui">Print</b> under{' '}
+                  <b class="dr-gd-ui">More</b>. Pick a sheet, check the preview, then tap{' '}
+                  <b class="dr-gd-ui">Print this sheet</b>. Sheets are sized for US Letter paper.
+                </p>
+                <ul>
+                  <li><b class="dr-gd-ui">Door sign</b>: the QR code, the door code and three steps to join.</li>
+                  <li><b class="dr-gd-ui">Pod tents</b>: a folded sign for each table with its pod and Cube.</li>
+                  <li><b class="dr-gd-ui">Seats</b>: who sits where, with an A to Z list when there is more than one pod.</li>
+                  <li><b class="dr-gd-ui">Pairings</b>: each round's matches, with result slips to cut out.</li>
+                  <li><b class="dr-gd-ui">Standings</b>: one page per pod.</li>
+                  <li><b class="dr-gd-ui">Blanks</b>: an empty roster, pairings and slips, for a night on paper.</li>
+                </ul>
+                <p>
+                  Printing needs no signal. In the app's words:{' '}
+                  <q class="dr-gd-say">Sheets are made from what is on this screen, so printing works with no signal. US Letter paper.</q>
+                </p>
+              </div>
+              <figure class="dr-gd-fig">
+                <div class="dr-gd-art dr-gd-art--paper" inert aria-hidden="true" data-pagefind-ignore><Fragment set:html={screens.doorSign} /></div>
+                <figcaption>The door sign, ready to tape up.</figcaption>
+              </figure>
+            </div>
+          </div>
+        </section>
+
+        <section class="dr-gd-sec" aria-labelledby={A.install}>
+          <div class="dr-gd-sec__head">
+            <h2 id={A.install}>Add it to your Home Screen</h2>
+            <p>Here most weeks? Put the Lineup one tap away. It opens like an app, with your drafts on top. There is no app store and nothing to sign up for.</p>
+          </div>
+          <div class="dr-gd-parts">
+            <div class="dr-gd-part dr-gd-part--pic">
+              <div class="dr-gd-part__words">
+                <p>
+                  Inside a draft, tap the chip with your name in the top bar, then{' '}
+                  <b class="dr-gd-ui">Add to Home Screen</b>. The app shows the right steps for your phone. The icon is
+                  labeled Lineup.
+                </p>
+                <h3>iPhone and iPad</h3>
+                <p>Use Safari. In another browser the app will say <q class="dr-gd-say">Open this page in Safari to add it.</q></p>
+                <ol>
+                  <li>Tap Share in the Safari bar.</li>
+                  <li><q class="dr-gd-say">Scroll down and tap Add to Home Screen.</q></li>
+                  <li><q class="dr-gd-say">Tap Add in the top corner.</q></li>
+                </ol>
+                <p>Two tips from the app itself:</p>
+                <ul>
+                  <li><q class="dr-gd-say">Join first, then add it. Your place comes along.</q></li>
+                  <li><q class="dr-gd-say">Links and QR codes open in Safari. In the app, type the door code.</q></li>
+                </ul>
+                <h3>Android</h3>
+                <p>
+                  Tap <b class="dr-gd-ui">Add to Home Screen</b>, then <b class="dr-gd-ui">Install</b>, and accept the box
+                  your browser shows. If no box appears, use the browser menu to add the app. The same works in Chrome or
+                  Edge on a computer.
+                </p>
+                <p>
+                  Not today? <b class="dr-gd-ui">Not now</b> hides the hint for 30 days. You can always find it again under
+                  your name.
+                </p>
+              </div>
+              <figure class="dr-gd-fig">
+                <div class="dr-gd-art dr-gd-art--sheet" inert aria-hidden="true" data-pagefind-ignore><Fragment set:html={screens.install} /></div>
+                <figcaption>The help sheet on an iPhone in Safari: three steps and two tips.</figcaption>
+              </figure>
+            </div>
+          </div>
+        </section>
+
+        <section class="dr-gd-sec" aria-labelledby={A.trouble}>
+          <div class="dr-gd-sec__head">
+            <h2 id={A.trouble}>If something goes wrong</h2>
+            <p>The app tries to say what happened and what to do. These are the messages you are most likely to meet. When in doubt, ask a host.</p>
+          </div>
+          <div class="dr-gd-tables">
+            <table class="dr-gd-table" role="table">
+              <caption>For players</caption>
+              <thead role="rowgroup">
+                <tr role="row"><th scope="col" role="columnheader">The app says</th><th scope="col" role="columnheader">What to do</th></tr>
+              </thead>
+              <tbody role="rowgroup">
+                <tr role="row">
+                  <th scope="row" role="rowheader"><q class="dr-gd-say">No open draft has that code. Check it with a host. If the draft is over, open it from My drafts.</q></th>
+                  <td role="cell">Read the code again from a host's screen or the door sign. Codes have no 0, no 1, no L and no vowels.</td>
+                </tr>
+                <tr role="row">
+                  <th scope="row" role="rowheader"><q class="dr-gd-say">That code is out of date. Ask for the new code on a host's screen and type it here.</q></th>
+                  <td role="cell">A host made a new code. An old door sign will not work either.</td>
+                </tr>
+                <tr role="row">
+                  <th scope="row" role="rowheader"><q class="dr-gd-say">The door is shut. Ask a host to open it or add you by name.</q></th>
+                  <td role="cell">Find a host. They can open the door from the Door tab, or add you themselves.</td>
+                </tr>
+                <tr role="row">
+                  <th scope="row" role="rowheader"><q class="dr-gd-say">Too many tries from this network.</q></th>
+                  <td role="cell">Wait until the time shown, then try once more. A store's Wi-Fi counts as one network, so scanning the QR code is the surer way in.</td>
+                </tr>
+                <tr role="row">
+                  <th scope="row" role="rowheader"><q class="dr-gd-say">Typed codes are paused for a while. Scan the QR code or ask a host.</q></th>
+                  <td role="cell">Scan the QR code on a host's screen, the big screen or the door sign.</td>
+                </tr>
+                <tr role="row">
+                  <th scope="row" role="rowheader"><q class="dr-gd-say">Lots of people are joining.</q></th>
+                  <td role="cell">Nothing. The page counts down and tries again by itself.</td>
+                </tr>
+                <tr role="row">
+                  <th scope="row" role="rowheader"><q class="dr-gd-say">This draft is full. Ask a host.</q></th>
+                  <td role="cell">Talk to a host. They may start a second draft.</td>
+                </tr>
+                <tr role="row">
+                  <th scope="row" role="rowheader"><q class="dr-gd-say">You are offline.</q></th>
+                  <td role="cell">Keep the page open. It picks up again when the signal is back, and anything unsent goes then.</td>
+                </tr>
+                <tr role="row">
+                  <th scope="row" role="rowheader"><q class="dr-gd-say">This was not sent</q></th>
+                  <td role="cell">The phone stopped trying. Tap <b class="dr-gd-ui">Send it now</b> to try again, or <b class="dr-gd-ui">Discard</b> if your opponent or a host already sent it.</td>
+                </tr>
+                <tr role="row">
+                  <th scope="row" role="rowheader"><q class="dr-gd-say">That round is over. Ask a host to change it.</q></th>
+                  <td role="cell">Players can change a result only in the latest round. A host can fix an older one.</td>
+                </tr>
+                <tr role="row">
+                  <th scope="row" role="rowheader"><q class="dr-gd-say">You have a seat. Drop out instead, or ask a host.</q></th>
+                  <td role="cell">Leaving the draft is for players with no seat yet. Use <b class="dr-gd-ui">Drop out</b>.</td>
+                </tr>
+                <tr role="row">
+                  <th scope="row" role="rowheader"><q class="dr-gd-say">This draft is not here any more. Practice drafts and drafts that never started are cleared away.</q></th>
+                  <td role="cell">Tap <b class="dr-gd-ui">Back to drafts home</b> and join tonight's draft with its door code.</td>
+                </tr>
+              </tbody>
+            </table>
+
+            <table class="dr-gd-table" role="table">
+              <caption>For hosts</caption>
+              <thead role="rowgroup">
+                <tr role="row"><th scope="col" role="columnheader">The app says</th><th scope="col" role="columnheader">What to do</th></tr>
+              </thead>
+              <tbody role="rowgroup">
+                <tr role="row">
+                  <th scope="row" role="rowheader"><q class="dr-gd-say">That host key is not right.</q></th>
+                  <td role="cell">Type it again with care. If it still fails, ask the owner for the current key.</td>
+                </tr>
+                <tr role="row">
+                  <th scope="row" role="rowheader"><q class="dr-gd-say">This host link no longer works.</q></th>
+                  <td role="cell">Paste another host link for the draft, or take over with the door code and the host key.</td>
+                </tr>
+                <tr role="row">
+                  <th scope="row" role="rowheader"><q class="dr-gd-say">This browser cannot save your host link. Keep the link somewhere safe.</q></th>
+                  <td role="cell">Copy the link into a note or a message to yourself before you go on.</td>
+                </tr>
+                <tr role="row">
+                  <th scope="row" role="rowheader"><q class="dr-gd-say">Seating needs at least 2 players.</q></th>
+                  <td role="cell">Wait for more players, or add them by name on the Door tab.</td>
+                </tr>
+                <tr role="row">
+                  <th scope="row" role="rowheader"><q class="dr-gd-say">Each pod needs its own Cube. Add a Cube or choose fewer pods.</q></th>
+                  <td role="cell">Add a Cube on the Seats tab, or lower the pod count.</td>
+                </tr>
+                <tr role="row">
+                  <th scope="row" role="rowheader"><q class="dr-gd-say">This round still has an open match. Enter every result first.</q></th>
+                  <td role="cell">Find the match on the Pods tab and enter its result, or ask the players to send it.</td>
+                </tr>
+                <tr role="row">
+                  <th scope="row" role="rowheader"><q class="dr-gd-say">Two scores for one match still differ. Settle that first.</q></th>
+                  <td role="cell">Tap <b class="dr-gd-ui">Settle</b> on that match and pick the score that stands.</td>
+                </tr>
+                <tr role="row">
+                  <th scope="row" role="rowheader"><q class="dr-gd-say">This pod is finished. Reopen it first.</q></th>
+                  <td role="cell">Use <b class="dr-gd-ui">Reopen pod</b>, make the change, then finish the pod again.</td>
+                </tr>
+                <tr role="row">
+                  <th scope="row" role="rowheader"><q class="dr-gd-say">Someone changed the draft first. Here is the latest.</q></th>
+                  <td role="cell">Another host got there first. Look at the screen again, then tap again if it is still needed.</td>
+                </tr>
+                <tr role="row">
+                  <th scope="row" role="rowheader"><q class="dr-gd-say">Seats are out, so this draft cannot be deleted. Close it instead.</q></th>
+                  <td role="cell">Close the draft from the More tab.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="dr-gd-sec" aria-labelledby={A.privacy}>
+          <div class="dr-gd-sec__head">
+            <h2 id={A.privacy}>Your privacy in brief</h2>
+          </div>
+          <div class="dr-gd-plain">
+            <ul>
+              <li>Your name, seat, match results and place in the standings show to everyone who opens that draft, and they stay on its page once the draft has been played.</li>
+              <li>Your ranking, and any Cubes you marked to avoid, go only to the draft's hosts and to a browser signed in as you. Once the draft closes nobody can see them, and they are deleted soon after.</li>
+              <li>To know it is you, the site sets one cookie on your device. It holds a random key and lasts up to 400 days.</li>
+              <li>Your browser keeps a short list of your drafts, the name you used last, a few settings, and anything that has not been sent yet.</li>
+              <li>We ask for no email, and the Lineup pages run no analytics and no ads.</li>
+              <li>Hosts can fix results for 7 days after a draft closes. To have a name changed or a draft removed, ask a host in those 7 days, or write to us any time.</li>
+            </ul>
+            <p><a class="text-link" href="/privacy/">Read the full privacy page</a></p>
+          </div>
+        </section>
+
+        <footer class="dr-gd-close">
+          <p class="dr-gd-close__line">The game is the reason. The people are the point.</p>
+          <p>The Lineup looks after the seats and the scores, so you can look up from your phone and across the table.</p>
+          <p class="dr-gd-close__links">
+            <a class="button button--ghost" href={PAGES.home}>Open the Lineup</a>{' '}
+            <a href="/cube-commonwealth/">Cube Commonwealth</a>{' '}
+            <a href="/cube-commonwealth/cubes/">Cube Library</a>{' '}
+            <a href="/cube-commonwealth/events/">Events calendar</a>
+          </p>
+        </footer>
+      </div>
+    </div>
+  </article>
+</DraftsLayout>

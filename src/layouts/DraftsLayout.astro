@@ -13,6 +13,7 @@
 //   sheet   one native dialog, `dialog[data-sheet]`, that holds the `sheet` part
 //   live    two regions for screen readers: `[data-live="polite"]` and `[data-live="alert"]`
 // The gallery page gets the bar, the main area and the foot only, and brings its own frame.
+// The user guide gets the same three and is a reading page: it is indexed with the home view and runs no page script.
 // The big screen is always dark (section 5.8): its `data-theme` is set here and `boot.js` leaves it alone.
 // The manifest and the Home Screen icon are linked from the drafts home path, never from the scope, so a wider
 // scope later does not move them. Both stay off until the owner turns `DRAFTS_APP.installable` on.
@@ -32,7 +33,7 @@ interface Props {
   /** Short and plain: an iPhone uses it as the app name when someone adds the page to the Home Screen. */
   title: string;
   description: string;
-  page: PageKind | 'gallery';
+  page: PageKind | 'gallery' | 'guide';
   /**
    * The create page only: the public Turnstile site key and whether this build is a preview. They ride on the root
    * as `data-site-key` and `data-preview`, where the create entry reads them. A site key is public, never a secret.
@@ -43,14 +44,14 @@ interface Props {
 const { title, description, page, humanCheck } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site ?? Astro.url).href;
 const image = new URL('/og/default.png', Astro.site ?? Astro.url).href;
-// Only the home view is ever indexed, and only once the owner turns `listed` on.
+// Only the home view and the user guide are ever indexed, and only once the owner turns `listed` on.
 const listed: boolean = DRAFTS_APP.listed;
 const installable: boolean = DRAFTS_APP.installable;
-const noindex = !(listed && page === 'player');
+const noindex = !(listed && (page === 'player' || page === 'guide'));
 // Site search (Pagefind) reads the main area of an indexed page, tagged with its section, as BaseLayout does. A page
 // with no body mark is left out of search, so the noindex pages never reach it.
 const section = noindex ? undefined : `section:${searchSection(Astro.url.pathname)}`;
-const app = page !== 'gallery';
+const app = page !== 'gallery' && page !== 'guide';
 /** The community hub, linked from the foot once the pages are listed. */
 const HUB = '/cube-commonwealth/';
 ---
@@ -94,6 +95,7 @@ const HUB = '/cube-commonwealth/';
         <FanContentNotice />
         <p class="dr-foot__links">
           <a href={PAGES.home}>{DRAFTS_APP.shortName} home</a>
+          <a href={PAGES.guide}>User guide</a>
           {listed && <a href={HUB}>Cube Commonwealth</a>}
           <a href="/privacy/">Privacy</a>
           <a href="/terms/">Terms</a>

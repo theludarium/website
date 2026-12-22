@@ -252,6 +252,18 @@ html {
   color: var(--color-text-muted);
 }
 
+/* The quiet way to the user guide, under the hero line. It steps aside with the line when a draft is named. */
+.dr-hero__guide {
+  margin-top: 0;
+  font-size: var(--text-base);
+}
+
+.dr-hero__guide a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
 .dr-hero__art {
   width: min(100%, 15rem);
   justify-self: center;
