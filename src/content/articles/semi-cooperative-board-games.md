@@ -5,6 +5,9 @@ pubDate: 2026-10-20
 category: What to Play
 tags: ["semi-cooperative board games", "hidden traitor board games", "Dead of Winter", "Battlestar Galactica board game", "co-op games with a traitor", "semi co-op games", "Cooperative and campaign games"]
 draft: false
+heroImage: ../../assets/articles/photos/semi-cooperative-board-games.jpg
+heroAlt: "A chess knight stands among fallen pieces."
+heroOnPage: false
 ---
 Semi-cooperative board games put everyone on the same team, mostly. Either one player is secretly working against the group, or every player has a private goal that may conflict with the shared one. You cooperate because you must and suspect because you should.
 

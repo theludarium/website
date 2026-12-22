@@ -5,6 +5,9 @@ pubDate: 2026-10-19
 category: What to Play
 tags: ["gateway games", "gateway board games", "best gateway games", "board games for beginners", "entry level board games", "first board games for adults", "games for new players", "What to play"]
 draft: false
+heroImage: ../../assets/articles/photos/gateway-board-games.jpg
+heroAlt: "The walled medieval city of Carcassonne above green fields."
+heroOnPage: false
 ---
 Gateway games are the board games you hand to someone who has never played anything newer than Clue. They teach fast, finish in under an hour, and leave a new player wanting the next thing. Pick the right one and a friend who "doesn't do games" becomes the person texting you on Tuesday to ask when the next night is.
 

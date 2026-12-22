@@ -6,6 +6,8 @@ category: What to Play
 games: [dominion, clank]
 tags: ["Dominion vs Clank", "best deck building game", "Clank or Dominion", "deck builder for beginners", "Dominion second edition", "deck building games with a board", "Comparisons"]
 draft: false
+heroImage: ../../assets/articles/photos/dominion-vs-clank.jpg
+heroAlt: "A dim stone corridor in an old dungeon."
 ---
 Dominion vs Clank! is a comparison between the game that invented deck building and one of the most popular games to put that idea on a map. Both start every player with the same weak ten cards. Both let you buy better cards that shuffle into your deck and make later turns stronger. Both end with someone counting points and someone else saying "one more turn and I'd have had it."
 

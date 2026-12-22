@@ -6,6 +6,8 @@ category: What to Play
 games: [gloomhaven, frosthaven, gloomhaven-jaws-of-the-lion]
 tags: ["Gloomhaven vs Frosthaven", "Jaws of the Lion vs Gloomhaven", "which Gloomhaven to buy first", "Frosthaven for beginners", "Gloomhaven second edition", "best campaign board game", "Comparisons"]
 draft: false
+heroImage: ../../assets/articles/photos/gloomhaven-vs-frosthaven.jpg
+heroAlt: "A player rolls dice over character sheets and card decks, seen from above."
 ---
 [Gloomhaven](https://www.amazon.com/dp/B01LZXVN4P?tag=cubecommonw0a-20) vs Frosthaven is a comparison between two of the biggest boxes in the hobby, and anyone asking it should add a third name: [Jaws of the Lion](https://www.amazon.com/dp/B088QSDB7S?tag=cubecommonw0a-20). All three are Isaac Childres' tactical campaign games, published by Cephalofair, with the same core system of card-driven combat and a story that unfolds over dozens of sessions. They differ in size, price, difficulty, and how kindly they treat a new player.
 

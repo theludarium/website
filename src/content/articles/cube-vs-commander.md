@@ -5,6 +5,8 @@ pubDate: 2026-10-21
 category: What to Play
 tags: ["Cube vs Commander", "Magic the Gathering formats for groups", "Cube draft explained", "Commander vs draft", "best MTG format for casual play", "how to play Cube", "Comparisons"]
 draft: false
+heroImage: ../../assets/articles/photos/cube-vs-commander.jpg
+heroAlt: "A close-up of a dark twenty-sided die."
 ---
 Cube vs Commander is the choice that decides what a [Magic: The Gathering](https://www.amazon.com/dp/B0D9KXBNBB?tag=cubecommonw0a-20) group becomes. They are the two most popular ways to play Magic with the same people every week without spending money on new cards each time. One asks a group to build decks on the spot from a shared pool. The other asks each player to bring a deck they built at home. The cards are the same. The evenings are not.
 

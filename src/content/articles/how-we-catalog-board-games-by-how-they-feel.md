@@ -5,6 +5,9 @@ pubDate: 2026-10-17
 category: What to Play
 tags: [card catalogue, choosing games, game night, table talk]
 draft: false
+heroImage: ../../assets/articles/photos/how-we-catalog-board-games-by-how-they-feel.jpg
+heroAlt: "Warm lamplight on tall wooden shelves in a quiet library."
+heroOnPage: false
 ---
 
 The box tells you what's inside a game. It rarely tells you what an evening with it will feel like. That gap is why we built [The Ludarium Card Catalogue](/card-catalogue/): a library-style system that files every game by its form and describes it by six dimensions of feel.

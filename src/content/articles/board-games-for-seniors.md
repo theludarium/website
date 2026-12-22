@@ -5,6 +5,9 @@ pubDate: 2026-10-31
 category: What to Play
 tags: ["board games for seniors", "board games for older adults", "board games for elderly", "card games for seniors", "best board games for seniors", "large print games"]
 draft: false
+heroImage: ../../assets/articles/photos/board-games-for-seniors.jpg
+heroAlt: "Four women play mahjong at a table."
+heroOnPage: false
 ---
 The best board games for seniors share four traits: big, clear pieces; components that are easy to pick up; a length you can stretch or cut short; and plenty of talk around the table. Some are classics older adults already know, like [Rummikub](https://www.amazon.com/dp/B00000IZJB?tag=cubecommonw0a-20) and dominoes. Others are newer games that teach in five minutes and feel fresh. Below are fifteen picks, plus simple ways to adapt any game for vision, dexterity, and memory.
 

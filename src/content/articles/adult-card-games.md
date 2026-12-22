@@ -7,6 +7,9 @@ updatedDate: 2026-11-17
 category: What to Play
 tags: ["adult card games", "card games for adults", "games like Cards Against Humanity", "party card games", "card games for a group", "fun card games for adults", "What to play"]
 draft: false
+heroImage: ../../assets/articles/photos/adult-card-games.jpg
+heroAlt: "A hand holds a fan of playing cards with flames licking the edges."
+heroOnPage: false
 ---
 Cards Against Humanity gets to a lot of tables because it is easy to buy, easy to explain, and reliably gets a laugh in round one. The problem is round four. The jokes are printed on the cards, so the game runs out of surprises fast. The best adult card games put the humor and the tension in the players instead, which means they stay good for years.
 

@@ -5,6 +5,8 @@ pubDate: 2026-10-22
 category: What to Play
 tags: ["board game cafe vs home", "board game cafe worth it", "hosting game night at home", "game cafe pros and cons", "where to play board games", "game night ideas", "Comparisons"]
 draft: false
+heroImage: ../../assets/articles/photos/board-game-cafe-vs-home-game-night.jpg
+heroAlt: "A brick building with signs in the windows that read Boardgame Cafe."
 ---
 Board game cafe vs home is a question most groups answer by habit rather than by thinking. Some groups always meet at someone's house. Some always go out. Both are missing something, because the two settings are good at different things, and the best game groups we know use each for what it does well.
 

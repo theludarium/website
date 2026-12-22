@@ -5,6 +5,9 @@ pubDate: 2026-10-20
 category: What to Play
 tags: ["cooperative games hidden information", "quarterback problem board games", "alpha player co-op", "best co-op games no alpha player", "cooperative games limited communication", "co-op games everyone participates", "Cooperative and campaign games"]
 draft: false
+heroImage: ../../assets/articles/photos/co-op-games-without-quarterback-problem.jpg
+heroAlt: "A bright, empty laboratory with microscopes on the bench."
+heroOnPage: false
 ---
 Cooperative games with hidden information are the cure for the quarterback problem. When nobody can see everything, nobody can run everything. Each player holds a piece the others cannot, and the team only wins if every piece gets played well.
 

@@ -7,6 +7,9 @@ category: What to Play
 tags: ["winter break board games", "board games for kids", "winter break activities for kids", "games for kids home from school", "family game night ideas", "cooperative games for kids"]
 games: [sushi-go, flip-7, the-crew-mission-deep-sea, forbidden-island, kingdomino]
 draft: false
+heroImage: ../../assets/articles/photos/winter-break-board-games-for-kids.jpg
+heroAlt: "A family of four plays a board game around a coffee table."
+heroOnPage: false
 ---
 Winter break means the kids are home for a week or two, the days are short, and screens are always one tap away. The best board games for winter break match the kind of day you are having: quick fillers for busy days, one long cooperative game to finish together over the break, puzzles kids can play alone, and one family tournament night to end on.
 

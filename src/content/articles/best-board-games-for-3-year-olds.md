@@ -17,6 +17,9 @@ topPicks:
   - name: "Feed the Woozle"
     who: "For wiggly kids. Walk snacks over to the Woozle together without dropping them."
     href: "https://www.amazon.com/dp/B00L3DQ1B0?tag=cubecommonw0a-20"
+heroImage: ../../assets/articles/photos/best-board-games-for-3-year-olds.jpg
+heroAlt: "A small child plays with bright wooden blocks scattered on the floor."
+heroOnPage: false
 ---
 The best board games for 3 year olds are tiny, quick, and built so nobody really loses. Start with a cooperative game, where the whole table plays on one team: [First Orchard](https://www.amazon.com/dp/B004BW8TYC?tag=cubecommonw0a-20), [Count Your Chickens!](https://www.amazon.com/dp/B004HVKAAS?tag=cubecommonw0a-20), [Feed the Woozle](https://www.amazon.com/dp/B00L3DQ1B0?tag=cubecommonw0a-20), or the get-up-and-search [Seek-a-Boo](https://www.amazon.com/dp/B00GP28T7S?tag=cubecommonw0a-20). Add [Snail's Pace Race](https://www.amazon.com/dp/B004KZ8P2Q?tag=cubecommonw0a-20), where the whole table cheers the snails on together. For a first taste of "I won," try [Here, Fishy, Fishy!](https://www.amazon.com/dp/B009T74LV4?tag=cubecommonw0a-20), [The Sneaky, Snacky Squirrel Game](https://www.amazon.com/dp/B00486ZVC4?tag=cubecommonw0a-20), [Hi Ho! Cherry-O](https://www.amazon.com/dp/B00000IWGQ?tag=cubecommonw0a-20), or [Candy Land](https://www.amazon.com/dp/B00TLEMSVK?tag=cubecommonw0a-20). When your child is close to four, step up to [Hoot Owl Hoot!](https://www.amazon.com/dp/B004HVKAAI?tag=cubecommonw0a-20), [Zingo!](https://www.amazon.com/dp/B01DY818JG?tag=cubecommonw0a-20), and [Animal Upon Animal](https://www.amazon.com/dp/B0DD2JZSML?tag=cubecommonw0a-20).
 
