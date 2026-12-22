@@ -6,6 +6,8 @@ category: What to Play
 games: [wingspan, everdell, cascadia]
 tags: ["Wingspan vs Everdell", "Cascadia vs Wingspan", "nature board games", "Everdell vs Cascadia", "best nature themed board games", "Wingspan review", "What to play"]
 draft: false
+heroImage: ../../assets/articles/photos/wingspan-vs-everdell-vs-cascadia.jpg
+heroAlt: "Mist hangs over an evergreen forest in the Pacific Northwest."
 ---
 Three of the most popular board games of the last decade are about birds, forest animals, and Pacific Northwest wildlife. The [Wingspan](https://www.amazon.com/dp/B07YQ641NQ?tag=cubecommonw0a-20) vs [Everdell](https://www.amazon.com/dp/B09ZWQTTNR?tag=cubecommonw0a-20) question comes up constantly, and [Cascadia](https://www.amazon.com/dp/B093H8RGXX?tag=cubecommonw0a-20) belongs in the same conversation. All three are beautiful, all three are calm, and they are not the same game. One is an engine builder, one is a worker placement game with a story, and one is a tile puzzle you can teach in three minutes.
 

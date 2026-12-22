@@ -17,6 +17,9 @@ topPicks:
   - name: "Sky Team"
     who: "For pairs who would rather work together. Land a plane as a team, without talking."
     href: "https://www.amazon.com/dp/B0CHD8RCSJ?tag=cubecommonw0a-20"
+heroImage: ../../assets/articles/photos/best-two-player-board-games.jpg
+heroAlt: "A wooden chess set seen from above, ready for two players."
+heroOnPage: false
 ---
 The best two-player board games are built for two from the first sketch, so nothing feels missing when only two chairs are full. For a quick, friendly game, start with [Patchwork](https://www.amazon.com/dp/B0FPXTLZ21?tag=cubecommonw0a-20), [Jaipur](https://www.amazon.com/dp/B07SRMXRZB?tag=cubecommonw0a-20), [Lost Cities](https://www.amazon.com/dp/B00T0GY9CK?tag=cubecommonw0a-20), or [The Fox in the Forest](https://www.amazon.com/dp/B06XP7ZDH1?tag=cubecommonw0a-20). For a real head-to-head contest, play [7 Wonders Duel](https://www.amazon.com/dp/B014DMSTXK?tag=cubecommonw0a-20), [Splendor Duel](https://www.amazon.com/dp/B0BF57RNPC?tag=cubecommonw0a-20), or [Star Realms](https://www.amazon.com/dp/B00HRGMPIU?tag=cubecommonw0a-20). If you both like a clean puzzle, try [Hive](https://www.amazon.com/dp/B000EN5ZLW?tag=cubecommonw0a-20), [Onitama](https://www.amazon.com/dp/B01C05HZB4?tag=cubecommonw0a-20), or [Santorini](https://www.amazon.com/dp/B0DWTZ1313?tag=cubecommonw0a-20). And if you would rather be on the same side, [Sky Team](https://www.amazon.com/dp/B0CHD8RCSJ?tag=cubecommonw0a-20) and [Codenames: Duet](https://www.amazon.com/dp/B0FJMNPGXM?tag=cubecommonw0a-20) are the two best co-ops for a pair.
 

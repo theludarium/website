@@ -5,6 +5,8 @@ pubDate: 2026-10-22
 category: What to Play
 tags: ["D&D vs Pathfinder", "Pathfinder 2e vs D&D 5e", "best RPG for beginners", "D&D starter set vs Pathfinder Beginner Box", "Pathfinder for new players", "tabletop RPG for beginners", "Comparisons"]
 draft: false
+heroImage: ../../assets/articles/photos/dnd-vs-pathfinder-beginners.jpg
+heroAlt: "Swirled polyhedral dice spill from a dice bag onto a table."
 ---
 D&D vs Pathfinder is the question almost every new tabletop roleplayer asks within a month of getting interested. The two games look alike. Both are fantasy, both use a twenty-sided die, both have classes, levels, spells, and a Game Master who runs the world. They grew from the same root. But they have drifted into two different philosophies, and a beginner will feel the difference in the first session.
 

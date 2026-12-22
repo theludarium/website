@@ -5,6 +5,9 @@ pubDate: 2026-10-31
 category: What to Play
 tags: ["best deck building games", "deck building board games", "cooperative deck building games", "deck building games for 2 players", "deck builders", "dominion"]
 draft: false
+heroImage: ../../assets/articles/photos/best-deck-building-games.jpg
+heroAlt: "Tree roots wrap around the stone ruins of a jungle temple."
+heroOnPage: false
 ---
 The best deck building games start everyone with the same weak little deck and let you turn it into an engine, one purchase at a time. Dominion is still the cleanest place to start. [Star Realms](https://www.amazon.com/dp/B00HRGMPIU?tag=cubecommonw0a-20) is the best quick duel, [Aeon's End](https://www.amazon.com/dp/B072BG9Z9V?tag=cubecommonw0a-20) is the best cooperative pick, and [Dune: Imperium](https://www.amazon.com/dp/B08JHB9V72?tag=cubecommonw0a-20) is the best big-box hybrid. The other seven picks below each do one thing better than anything else on the shelf.
 

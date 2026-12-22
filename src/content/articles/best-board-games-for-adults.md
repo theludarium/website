@@ -18,6 +18,9 @@ topPicks:
   - name: "Sushi Go!"
     who: "For anyone who doubts they have the patience. Twenty minutes, no downtime."
     href: "https://www.amazon.com/dp/B00J57VU44?tag=cubecommonw0a-20"
+heroImage: ../../assets/articles/photos/best-board-games-for-adults.jpg
+heroAlt: "Cards and wooden pieces laid out on a detailed game board."
+heroOnPage: false
 ---
 **The short answer:** the three best board games for adults are [Codenames](https://www.amazon.com/dp/B014Q1XX9S?tag=cubecommonw0a-20) for a group of four or more, [Azul](https://www.amazon.com/dp/B077MZ2MPW?tag=cubecommonw0a-20) for two to four people who want something quieter, and [Sushi Go!](https://www.amazon.com/dp/B00J57VU44?tag=cubecommonw0a-20) for anyone who doubts they have the patience. All three teach in a few minutes and none runs past 45.
 

@@ -5,6 +5,9 @@ pubDate: 2026-10-19
 category: What to Play
 tags: ["two player board games", "board games for couples", "date night games", "best 2 player games", "two player card games", "games for two adults", "What to play"]
 draft: false
+heroImage: ../../assets/articles/photos/two-player-board-games-date-night.jpg
+heroAlt: "The pyramids of Giza under a clear sky."
+heroOnPage: false
 ---
 The best two player board games for a date night do one thing well: they give two people a reason to sit across from each other for an hour and pay attention. No phones, no show to half-watch, just a shared problem and some light competition. This list has twelve, sorted by mood, because the right game for a Tuesday after work is not the right game for a rainy Saturday.
 

@@ -17,6 +17,9 @@ topPicks:
   - name: "Outfoxed!"
     who: "For little detectives. Work together to catch the fox before it escapes."
     href: "https://www.amazon.com/dp/B00UB7P0XY?tag=cubecommonw0a-20"
+heroImage: ../../assets/articles/photos/best-board-games-for-6-year-olds.jpg
+heroAlt: "Kids lean over a table covered in cards, hands reaching in."
+heroOnPage: false
 ---
 The best board games for 6 year olds give kids a real choice on every turn and a fair shot at winning. Start with a team game, where everyone wins or loses together: [Race to the Treasure!](https://www.amazon.com/dp/B006S9MUPU?tag=cubecommonw0a-20), [Outfoxed!](https://www.amazon.com/dp/B00UB7P0XY?tag=cubecommonw0a-20), [Gnomes at Night](https://www.amazon.com/dp/B07CXZ9FLQ?tag=cubecommonw0a-20), or [Mysterium Kids: Captain Echo's Treasure](https://www.amazon.com/dp/B0BHM3X52Z?tag=cubecommonw0a-20). For a first taste of strategy, try [Ticket to Ride: First Journey](https://www.amazon.com/dp/B0HF9MRQTG?tag=cubecommonw0a-20), [Catan Junior](https://www.amazon.com/dp/B007N0KZ64?tag=cubecommonw0a-20), and [Valley of the Vikings](https://www.amazon.com/dp/B07XDMS6NB?tag=cubecommonw0a-20). For quick games that fit in a pocket, there is [Rat-a-Tat Cat](https://www.amazon.com/dp/B00000GBQJ?tag=cubecommonw0a-20) and [Spot It!](https://www.amazon.com/dp/B0GCWTL8BP?tag=cubecommonw0a-20). And for hands-on fun, [Rhino Hero](https://www.amazon.com/dp/B006ZBLFHA?tag=cubecommonw0a-20) and [Dragon's Breath](https://www.amazon.com/dp/B078Y3GBN4?tag=cubecommonw0a-20).
 

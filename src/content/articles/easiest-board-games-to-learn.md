@@ -5,6 +5,9 @@ pubDate: 2026-10-19
 category: What to Play
 tags: ["easiest board games to learn", "simple board games for adults", "easy board games", "board games with simple rules", "one minute to learn board games", "easy games to teach", "What to play"]
 draft: false
+heroImage: ../../assets/articles/photos/easiest-board-games-to-learn.jpg
+heroAlt: "A bingo card with one blue marker on a red plaid tablecloth."
+heroOnPage: false
 ---
 The easiest board games to learn share a trick: the whole game fits in one sentence, and everything else is detail you can explain as it comes up. That matters more than most hosts realize. A game night rises or falls on the first five minutes, and nothing kills momentum like a host flipping through a rulebook while six people check their phones.
 

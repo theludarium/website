@@ -7,6 +7,9 @@ category: What to Play
 games: [catan]
 tags: ["seafarers vs cities and knights", "seafarers or cities and knights", "seafarers and cities and knights", "which catan expansion first", "catan seafarers", "catan cities and knights", "combine seafarers and cities and knights"]
 draft: false
+heroImage: ../../assets/articles/photos/seafarers-vs-cities-and-knights.jpg
+heroAlt: "A close-up of a knight's steel armor."
+heroOnPage: false
 ---
 Buy [Seafarers](https://www.amazon.com/dp/B0DYK3S5MJ?tag=cubecommonw0a-20) first if your group plays Catan a few times a year and wants more of the same game with new maps. Buy [Cities & Knights](https://www.amazon.com/dp/B0DY87W8SS?tag=cubecommonw0a-20) first if your group already plays [Catan](https://www.amazon.com/dp/B0DYK1ZH2D?tag=cubecommonw0a-20) often, finds the base game easy, and wants more control over the dice. Seafarers changes the board. Cities & Knights changes the game. Both need the base game, both play 3 to 4 out of the box, and the official rules let you combine them once you own both.
 

@@ -5,6 +5,8 @@ pubDate: 2026-10-20
 category: What to Play
 tags: ["cooperative games teamwork", "board games for teamwork", "co-op games team building", "what board games teach about collaboration", "teamwork lessons from games", "team communication games", "Cooperative and campaign games"]
 draft: false
+heroImage: ../../assets/articles/photos/cooperative-games-teamwork.jpg
+heroAlt: "Turquoise and copper dice stacked together."
 ---
 Cooperative games teach teamwork by making the team fail, quickly and cheaply, and then letting it try again. A meeting cannot do that. A meeting produces a plan and then everyone leaves; the feedback arrives weeks later, diluted and deniable. A co-op gives you the feedback in forty-five minutes, on a table, with nobody's job at stake.
 

@@ -7,6 +7,9 @@ pubDate: 2026-10-20
 category: What to Play
 tags: ["easy tabletop RPGs for beginners", "RPGs that aren't D&D", "rules-light RPGs", "simple roleplaying games", "best beginner TTRPG", "one-page RPGs", "Tabletop RPGs for beginners"]
 draft: false
+heroImage: ../../assets/articles/photos/easy-tabletop-rpgs-for-beginners.jpg
+heroAlt: "Six-sided dice rest on a printed game sheet with ink drawings."
+heroOnPage: false
 ---
 If you are looking for easy tabletop RPGs for beginners, start with this fact: D&D is one of the harder ones to learn. It is the most popular, the best supported, and the one your friends have heard of. It is also a few hundred pages of rules with a character creation process that takes a new player most of an evening.
 

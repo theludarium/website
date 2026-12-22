@@ -5,6 +5,8 @@ pubDate: 2026-10-29
 category: What to Play
 tags: ["board game advent calendar", "EXIT advent calendar", "dice advent calendar", "game advent calendar for adults", "escape room advent calendar", "Gift guides"]
 draft: false
+heroImage: ../../assets/articles/photos/board-game-advent-calendars.jpg
+heroAlt: "A single candle burns in the dark."
 ---
 Board game advent calendars are worth it when the person will enjoy the daily ritual as much as what is behind the doors. They cost more per item than buying the same things in a box, and most of the contents are small. What you pay for is 24 mornings of a little surprise, and for the right household, that is a fine gift.
 

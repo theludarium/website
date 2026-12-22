@@ -6,6 +6,8 @@ category: What to Play
 games: [catan]
 tags: ["catan seafarers scenarios", "catan scenarios", "catan seafarers maps", "best seafarers scenario", "seafarers scenarios ranked", "catan seafarers 6th edition", "seafarers new world"]
 draft: false
+heroImage: ../../assets/articles/photos/catan-seafarers-scenarios-ranked.jpg
+heroAlt: "A tall ship with three masts on a calm blue sea."
 ---
 The best Catan: Seafarers scenario for most groups is **Heading for New Shores**, the first map in the box: a familiar island in the middle, small islands across the water, and bonus points for anyone who sails out and settles them. After that, play **Through the Desert** for the best mix of land and sea, **The Four Islands** for the sharpest opening decision, and **Cloth for Catan** when your group wants a scenario that scores in a completely new way. Every one of them needs [Catan](https://www.amazon.com/dp/B0DYK1ZH2D?tag=cubecommonw0a-20) plus the [Seafarers expansion](https://www.amazon.com/dp/B0DYK3S5MJ?tag=cubecommonw0a-20), and every one has a matching playbook lesson in our free [Seafarers course](/academy/catan-seafarers/).
 

@@ -6,6 +6,8 @@ category: What to Play
 games: [catan, ticket-to-ride]
 tags: ["Catan vs Ticket to Ride", "best gateway board game", "Catan or Ticket to Ride", "Ticket to Ride vs Catan for families", "first board game to buy", "easy board games for adults", "Comparisons"]
 draft: false
+heroImage: ../../assets/articles/photos/catan-vs-ticket-to-ride.jpg
+heroAlt: "A dirt path runs between green vineyards under a wide sky."
 ---
 [Catan](https://www.amazon.com/dp/B0DYK1ZH2D?tag=cubecommonw0a-20) vs [Ticket to Ride](https://www.amazon.com/dp/0975277324?tag=cubecommonw0a-20) is the first real decision most people make when they move past Monopoly. Both are gateway games. Both have sold in the tens of millions. Both will work. But they produce very different evenings, and the right pick depends less on which game is "better" and more on who is sitting at your table.
 

@@ -6,6 +6,8 @@ category: What to Play
 games: [gloomhaven]
 tags: ["is Gloomhaven worth it", "Gloomhaven review", "Gloomhaven vs Jaws of the Lion", "Gloomhaven time commitment", "Gloomhaven for beginners", "Frosthaven", "Cooperative and campaign games"]
 draft: false
+heroImage: ../../assets/articles/photos/is-gloomhaven-worth-it.jpg
+heroAlt: "A miniature mounted knight rides between glowing lanterns toward a gothic hall."
 ---
 Is Gloomhaven worth it? For most busy adults, the answer is: the smaller version is, and the big one usually is not. Gloomhaven is a brilliant game that asks for a hundred-plus hours and a group that shows up every time. [Jaws of the Lion](https://www.amazon.com/dp/B088QSDB7S?tag=cubecommonw0a-20) gives you most of the experience in a quarter of the box and a fraction of the commitment.
 
