@@ -1131,13 +1131,25 @@ US Letter, black on white, a page break per pod, no fills, the draft title, prin
 - **Delete** on a draft opens a confirm that names it, then calls `DELETE /api/where-we-play/admin/drafts/:id`.
 - Owner routes answer errors as whole sentences; the page shows them as they are.
 
-### 10.4 The privacy page line (live before the first real night)
+### 10.4 The privacy page line (live, 2026-12-22)
 
-A new block in `src/pages/privacy/index.astro`, beside the events calendar block, for the owner to approve. Draft wording:
+The block is live in `src/pages/privacy/index.astro`, right after the events calendar block, under the heading "When you use The Ludarium Lineup". The owner approved these words on 2026-12-22. Nobody rewords them without the owner:
 
-> **When you use Cube Commonwealth drafts.** To join a draft you pick a name. That name, your seat, your match results and your place in the standings show to everyone who opens that draft, and they stay on its page. Your ranking of the Cubes, and any Cubes you marked to avoid, go only to you and the draft's hosts, and are deleted when the draft closes, along with the note that says why you got your seat. To know it is you, the site sets one cookie on your device. It holds a random key, lasts up to 400 days, and only the drafts pages use it; we store only a scrambled copy. Hosts see the kind of device you joined from, such as iPhone, to tell two phones apart. Your browser also keeps a short list of your drafts, the name you used last, and any ranking or result that has not been sent yet; a host's browser keeps the host link. To stop floods we count joins and wrong door codes for an hour under a scrambled form of your network address. We ask for no email, and the drafts pages run no analytics and no ads. Cube pictures load from Cube Cobra, as in the Cube Library. Hosts can fix results for 7 days after a draft closes. To have a name changed or a draft removed, ask a host or write to us.
+> To join a draft you pick a name. That name, your seat, your match results and your place in the standings show to everyone who opens that draft, and they stay on its page.
+>
+> Your ranking of the Cubes, and any Cubes you marked to avoid, go only to you and the draft's hosts. They are deleted when the draft closes, along with the note that says why you got your seat.
+>
+> To know it is you, the site sets one cookie on your device. It holds a random key, lasts up to 400 days, and only the Lineup pages use it. We store only a scrambled copy. Hosts see the kind of device you joined from, such as iPhone, to tell two phones apart.
+>
+> Your browser also keeps a short list of your drafts, the name you used last, and any ranking or result that has not been sent yet. A host's browser keeps the host link.
+>
+> To stop floods we count joins and wrong door codes for an hour under a scrambled form of your network address.
+>
+> We ask for no email, and the Lineup pages run no analytics and no ads. Cube pictures load from Cube Cobra, as in the Cube Library.
+>
+> Hosts can fix results for 7 days after a draft closes. To have a name changed or a draft removed, ask a host or write to us.
 
-The builder checks each sentence against `DATA-AND-API.md` sections 3, 4 and 9 before it ships. The cookie list on that page also names the drafts cookie.
+The page's cookie paragraph also names the Lineup cookie (`__Host-drafts-device`), the Cloudflare entry under "Who helps us" lists Lineup drafts and the human check on the start page, the Cube Cobra paragraph and entry name the Lineup, and the page's date is December 22, 2026. `tests/drafts/privacy-words.test.ts` holds the block to this copy, word for word. If the code changes what is stored or shown (`DATA-AND-API.md` sections 3, 4 and 9), tell the owner; do not edit the sentences.
 
 ### 10.5 The Fan Content note
 
@@ -1341,7 +1353,7 @@ The big screen with screen links and its typed-code start view; printed sheets; 
 - **The accessibility pass is held by a checker,** `a11yFaults` in `tests/drafts/client/a11y.ts`, run over every render on every recorded moment. It found one thing: six printed tables had no caption. They have one now, for screen readers only. The pass with VoiceOver and TalkBack on real phones stays with the owner (`SETUP.md` step 15.8).
 - **No service worker** (section 8.2). **No Trusted Types.** Both wait on device checks.
 - **Linked and listed on 2026-12-22, at the owner's word** ("You can link and index everything for this project"), which also lifted the wait to 2027-01-08 for this project. `DRAFTS_APP.listed` is true. The home view lost `noindex`, joined the sitemap and the site search (Play section), and has a search description of 154 characters. The hub has a Lineup card beside the Library and Events cards, in their pattern (no picture, as they have none). The events calendar has one line under "How it works" that points at the Lineup. `/play/` has one card for it under "Play in person"; the header menu does not, since it holds no other Cube Commonwealth tool. Every Lineup page's foot links back to the hub. Each of these reads `DRAFTS_APP.listed`, so one word turns them all off again. The host console, the start page, the gallery, the big screen and the owner's page keep `noindex` and stay out of the sitemap and the site search; the build check now fails a home view that is hidden or missing from the sitemap, and any other of these pages that is open.
-- **Still not done, by order:** the `/drafts` redirect (question 4 is not answered, so `DRAFTS_APP.shortPath` stays null) and the privacy line (section 10.4 needs the owner's words). The Web Analytics rule is a dashboard check (question 6).
+- **Still not done, by order:** the `/drafts` redirect (question 4 is not answered, so `DRAFTS_APP.shortPath` stays null). The privacy line is done: the owner approved the words on 2026-12-22 and the block is live (section 10.4). The Web Analytics rule is a dashboard check (question 6).
 
 ### 13.5 How the owner reviews before anything is linked
 
