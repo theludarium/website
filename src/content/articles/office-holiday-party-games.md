@@ -16,6 +16,9 @@ topPicks:
   - name: "Herd Mentality"
     who: "For big rooms of up to 20. Try to give the same answer as everyone else."
     href: "https://www.amazon.com/dp/B093HBBMPT?tag=cubecommonw0a-20"
+heroImage: ../../assets/articles/photos/office-holiday-party-games.jpg
+heroAlt: "Friends around a table, one holding a fan of cards."
+heroOnPage: false
 ---
 The best work Christmas party games, like the best games for any office holiday party, are team games that teach in two minutes, work for every coworker, and never put one person on the spot. Word games like Codenames and Just One fit that bill in the room, and many of them have a version that remote coworkers can join too. Skip drinking games, roasts, and anything that asks someone to perform alone.
 

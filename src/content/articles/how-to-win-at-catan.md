@@ -6,6 +6,8 @@ category: How to Play
 games: [catan]
 tags: ["how to win at Catan", "Catan strategy", "Catan starting placement", "Catan trading tips", "Settlers of Catan tips", "best Catan opening", "Strategy guides"]
 draft: false
+heroImage: ../../assets/articles/photos/how-to-win-at-catan.jpg
+heroAlt: "A lamb stands in a green pasture at sunset."
 ---
 If you want to know how to win at [Catan](https://www.amazon.com/dp/B0DYK1ZH2D?tag=cubecommonw0a-20), start with the uncomfortable truth: most games are decided in the first five minutes, before anyone rolls. Your two starting settlements set your income for the whole game. Everything after that, trading, building, and development cards, is about making the most of what those first placements gave you. If you need the rules for that first part, our lesson on [how to set up Catan](/academy/catan/catan-setup/) covers the board, the number order, and the snake draft.
 

@@ -8,6 +8,8 @@ category: What to Play
 tags: ["one page rpg", "one page rpgs", "rules light rpg", "simple rpg", "minimalist rpg", "free rpgs", "solo rpg", "rpgs for kids"]
 draft: false
 offer: under-the-couch
+heroImage: ../../assets/articles/photos/one-page-rpgs.jpg
+heroAlt: "A hand-drawn fantasy map on paper, ready for an adventure."
 ---
 A one page RPG is a complete tabletop roleplaying game whose rules fit on a single sheet of paper. You get a premise, a way to make a character in a minute or two, one dice mechanic, and usually a table or two that spins up an adventure. Most are free or pay what you want. Print the page, grab a few six-sided dice, and a group of friends can be playing inside fifteen minutes.
 

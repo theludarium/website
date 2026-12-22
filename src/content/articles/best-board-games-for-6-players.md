@@ -7,6 +7,9 @@ updatedDate: 2026-11-17
 category: Game Night
 tags: ["best board games for 6 players", "board games for large groups", "games for 5 players", "games for 7 players", "player count board games", "how many players board game", "Hosting and game-night craft"]
 draft: false
+heroImage: ../../assets/articles/photos/best-board-games-for-6-players.jpg
+heroAlt: "A group crowds around a backgammon board, with drinks and cake on the table."
+heroOnPage: false
 ---
 The best board games for 6 players are the ones built for six, not the ones that merely allow it. That distinction is the whole article. A box that says "2 to 6 players" is making a promise about the rules, not about the experience. [Catan](https://www.amazon.com/dp/B0DYK1ZH2D?tag=cubecommonw0a-20) at six with the expansion is a legal game. It is also a two-and-a-half-hour wait for your turn.
 

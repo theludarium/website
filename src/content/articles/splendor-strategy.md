@@ -6,6 +6,8 @@ category: How to Play
 games: [splendor]
 tags: ["Splendor strategy", "Splendor tips", "how to win Splendor", "Splendor nobles strategy", "Splendor reserving cards", "Splendor engine building", "Strategy guides"]
 draft: false
+heroImage: ../../assets/articles/photos/splendor-strategy.jpg
+heroAlt: "Polished gemstones and minerals laid out in neat rows."
 ---
 Splendor strategy is almost entirely about tempo. The game has no dice, no hidden information except reserved cards, and only three kinds of action. Two players making reasonable decisions will finish within a turn of each other, and the one who wasted a single turn early loses. This guide is about not wasting that turn.
 

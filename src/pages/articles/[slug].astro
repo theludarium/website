@@ -183,7 +183,7 @@ if (faq.length >= 2) {
     </header>
 
     {
-      heroImage && (
+      heroImage && article.data.heroOnPage && (
         <div class="container article__hero">
           <Image src={heroImage} alt={heroAlt ?? ''} widths={[640, 960, 1280, 1600]} sizes="(min-width: 72rem) 72rem, 100vw" loading="eager" fetchpriority="high" />
         </div>

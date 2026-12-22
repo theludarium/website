@@ -16,6 +16,9 @@ topPicks:
   - name: "Forbidden Island"
     who: "For ages 8 and up with a little help. The classic first co-op: grab four treasures and escape."
     href: "https://www.amazon.com/dp/B003D7F4YY?tag=cubecommonw0a-20"
+heroImage: ../../assets/articles/photos/cooperative-games-for-kids.jpg
+heroAlt: "A white die on a bright, colorful race game board."
+heroOnPage: false
 ---
 Cooperative games for kids work on fighting siblings because they change the question from "who won?" to "did we win?" In Outfoxed!, Forbidden Island, [My First Castle Panic](https://www.amazon.com/dp/B07KMLHPMK?tag=cubecommonw0a-20), and [The Crew](https://www.amazon.com/dp/B084GP7X3P?tag=cubecommonw0a-20), every player is on the same side against the game. A brother who would normally gloat over a sister's loss is instead cheering her draw, because her card is his card too.
 

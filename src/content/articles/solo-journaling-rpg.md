@@ -5,6 +5,8 @@ pubDate: 2026-10-31
 category: How to Play
 tags: ["solo journaling rpg", "journaling rpg", "solo rpg journal", "best solo journaling rpg", "solo rpg", "thousand year old vampire"]
 draft: false
+heroImage: ../../assets/articles/photos/solo-journaling-rpg.jpg
+heroAlt: "A fountain pen resting on a hand-filled game sheet with ink sketches."
 ---
 A solo journaling RPG is a roleplaying game you play by yourself, mostly by writing. Dice or a deck of cards point you to a prompt, the prompt asks a question about your character's life, and you answer it in a journal. Over a session or a dozen, those answers become a story nobody else could have written, including you, because the random draws keep steering it somewhere new.
 
