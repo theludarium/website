@@ -5,6 +5,8 @@ pubDate: 2026-10-20
 category: Game Culture
 tags: ["demo board game convention", "running board game demos", "convention demo tips", "board game booth", "teaching a game fast", "Gen Con demo table", "Conventions"]
 draft: false
+heroImage: ../../assets/articles/photos/how-to-demo-a-board-game-at-a-convention.jpg
+heroAlt: "Visitors browse long rows of tables in a large exhibition hall."
 ---
 To demo a board game at a convention well, you need to do three things in order: get a stranger to stop, get them to sit, and get them to the first interesting decision inside ten minutes. Everything else, from the booth graphics to the sell sheet, exists to support those three moments.
 

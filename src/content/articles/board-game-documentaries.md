@@ -7,6 +7,9 @@ category: Game Culture
 games: [monopoly, magic-the-gathering, catan, wingspan]
 tags: ["board game documentaries", "board game documentary", "documentaries about board games", "the hobby tales from the tabletop", "under the boardwalk", "going cardboard", "igniting the spark", "board game movies"]
 draft: false
+heroImage: ../../assets/articles/photos/board-game-documentaries.jpg
+heroAlt: "A film camera records an interview in a room lined with books."
+heroOnPage: false
 ---
 There are only a handful of board game documentaries, and most of them are small films made by people who love the hobby. That is part of their charm. They are less about the games than about the people around the table: designers chasing a first publishing deal, players chasing a championship, and friends who keep showing up for game night.
 

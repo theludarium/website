@@ -5,6 +5,8 @@ pubDate: 2026-10-29
 category: Game Culture
 tags: ["Small Business Saturday", "local game store", "shop small board games", "friendly local game store", "find a game store near me", "Gift guides"]
 draft: false
+heroImage: ../../assets/articles/photos/small-business-saturday-game-store.jpg
+heroAlt: "A chalkboard sign thanks customers for shopping local."
 ---
 Small Business Saturday falls on November 28, 2026, the Saturday after Thanksgiving. If games are on your gift list, it is a good day to buy them at a local game store. A good store teaches, recommends, special orders, and hosts the game nights that turn a box into a habit. The price may be a few dollars higher than the lowest online listing. What you get for those dollars is a person, a room, and a community.
 

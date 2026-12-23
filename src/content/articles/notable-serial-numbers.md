@@ -7,6 +7,8 @@ category: Game Culture
 games: [magic-the-gathering]
 tags: ["serialized Magic cards", "serialized MTG cards", "serial number 1", "notable serial numbers", "jersey number match", "The One Ring 1 of 1", "The Keepers", "Magic: The Gathering collecting"]
 draft: false
+heroImage: ../../assets/articles/photos/notable-serial-numbers.jpg
+heroAlt: "A white number one painted on a red surface."
 ---
 Picture two copies of the same serialized Magic card. Same art. Same foil. Same condition. One is stamped 238/500. The other is stamped 001/500.
 

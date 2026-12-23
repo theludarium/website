@@ -6,6 +6,8 @@ pubDate: 2026-11-20
 category: Game Culture
 tags: ["Dungeon Crawler Carl", "Books for RPG players", "litrpg", "dungeon crawler carl audiobook", "books for dnd players", "matt dinniman"]
 draft: false
+heroImage: ../../assets/articles/photos/dungeon-crawler-carl-for-rpg-players.jpg
+heroAlt: "Gray fantasy miniatures stand on a table beside green dice."
 ---
 Dungeon Crawler Carl is a series of novels by Matt Dinniman about a man, his ex-girlfriend's prize-winning cat, and a dungeon that swallowed the world. It is funny, brutal, and surprisingly kind. It is also the closest thing in fiction to sitting at a tabletop RPG night with a game master who loves you and wants you dead.
 

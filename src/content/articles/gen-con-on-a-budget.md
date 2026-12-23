@@ -5,6 +5,8 @@ pubDate: 2026-10-21
 category: Game Culture
 tags: ["Gen Con budget", "Gen Con cost", "how much does Gen Con cost", "Gen Con cheap", "Gen Con badge prices", "Gen Con on the cheap", "Conventions"]
 draft: false
+heroImage: ../../assets/articles/photos/gen-con-on-a-budget.jpg
+heroAlt: "Coins spill from a leather wallet."
 ---
 A Gen Con budget has four lines: the badge, the bed, the food, and the hall. Three of them can be cut hard without making the weekend worse. The fourth, the Exhibit Hall, is where most people lose the money they saved on the other three.
 

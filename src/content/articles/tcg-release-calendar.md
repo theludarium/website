@@ -6,6 +6,8 @@ pubDate: 2026-11-01
 category: Game Culture
 tags: ["tcg release calendar", "pokemon tcg release dates", "mtg release schedule", "lorcana release dates", "one piece card game release dates", "riftbound release dates"]
 draft: false
+heroImage: ../../assets/articles/photos/tcg-release-calendar.jpg
+heroAlt: "A desk calendar stands beside a potted plant."
 ---
 This TCG release calendar lists every confirmed trading card game set from November 2026 through spring 2027, with release dates and prerelease windows for Magic: The Gathering, Pokémon, Disney Lorcana, the One Piece Card Game, Riftbound, Yu-Gi-Oh! and Star Wars: Unlimited. We checked every date against the publisher's own site wherever the publisher posts it, and we note the few places we could not. Anything the publisher has named but not dated is marked "announced, date TBA."
 

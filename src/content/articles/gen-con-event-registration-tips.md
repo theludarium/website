@@ -5,6 +5,8 @@ pubDate: 2026-10-21
 category: Game Culture
 tags: ["Gen Con event registration", "Gen Con wish list", "Gen Con event tickets", "Gen Con generic tickets", "how to get Gen Con tickets", "Gen Con events sold out", "Conventions"]
 draft: false
+heroImage: ../../assets/articles/photos/gen-con-event-registration-tips.jpg
+heroAlt: "A laptop screen shows a large flip clock."
 ---
 Gen Con event registration is a single moment in May that decides much of your August. Thousands of ticketed events go on sale at the same time, the popular ones sell out in minutes, and the people who did their homework get the seats. This guide explains how the system works, what to do before the day, and what to do when your first choice is already gone.
 

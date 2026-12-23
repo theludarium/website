@@ -5,6 +5,8 @@ pubDate: 2026-10-22
 category: Game Culture
 tags: ["Gen Con first time", "Gen Con guide", "Gen Con badges explained", "Gen Con event tickets", "Gen Con Indianapolis", "what is Gen Con", "Indianapolis"]
 draft: false
+heroImage: ../../assets/articles/photos/gen-con-first-timer-guide.jpg
+heroAlt: "Visitors walk through a bright convention center concourse."
 ---
 If this is your first time at Gen Con, the most useful thing to know is that it is two conventions at once. One is a four-day schedule of ticketed games you plan months in advance. The other is a city-sized hallway where you wander, demo, and bump into people. First-timers who understand that split have a good weekend. First-timers who treat it as one or the other burn out or feel they missed it. This guide covers the dates, the badge system, the event tickets, and the few decisions that matter most.
 

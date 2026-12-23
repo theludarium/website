@@ -6,6 +6,9 @@ pubDate: 2026-11-01
 category: Game Culture
 tags: ["spiel des jahres winners", "spiel des jahres", "award winning board games", "kennerspiel des jahres winners", "best board games of all time", "board game awards"]
 draft: false
+heroImage: ../../assets/articles/photos/spiel-des-jahres-winners.jpg
+heroAlt: "A trophy cup stands by a window beside a stack of game boxes."
+heroOnPage: false
 ---
 The Spiel des Jahres winners are 48 games chosen by a German critics' jury, one a year since 1979, starting with Hare and Tortoise and running through Catan, Ticket to Ride, Codenames, and Azul to JinxO in 2026. Since 2011 a second prize, the Kennerspiel des Jahres, has honored deeper games such as 7 Wonders and Wingspan. Below you will find both complete lists, what the awards mean, and the winners we think still belong on a modern game night table.
 

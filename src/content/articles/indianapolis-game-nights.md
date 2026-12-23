@@ -5,6 +5,8 @@ pubDate: 2026-10-22
 category: Game Culture
 tags: ["game night Indianapolis", "board game night Indianapolis", "Indianapolis board game meetup", "public game night near me Indianapolis", "brewery board game night Indy", "free game night Indianapolis", "Indianapolis"]
 draft: false
+heroImage: ../../assets/articles/photos/indianapolis-game-nights.jpg
+heroAlt: "The Indianapolis skyline at night, seen from above."
 ---
 If you want a game night in Indianapolis this week and do not have a group, there is a public table for you on almost every night of the week. Some are free meetups in brewery back rooms. Some are store events with a small fee. One is a library afternoon for adults only. This guide sorts the confirmed ones by day so you can match a night to your calendar, then explains how to walk into a room of strangers and leave with a game.
 

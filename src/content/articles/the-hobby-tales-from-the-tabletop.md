@@ -7,6 +7,8 @@ category: Game Culture
 games: [wingspan]
 tags: ["the hobby tales from the tabletop", "the hobby documentary", "board game documentary", "simon ennis", "elizabeth hargrave", "board game movies"]
 draft: false
+heroImage: ../../assets/articles/photos/the-hobby-tales-from-the-tabletop.jpg
+heroAlt: "An audience watches a bright screen in an old cinema."
 ---
 The Hobby: Tales from the Tabletop is a feature documentary about modern board games and the people who can't stop playing them. Director Simon Ennis, a board gamer himself, spends most of its ninety-odd minutes on a few people: a friend chasing a tournament title, a designer, a reviewer, a scholar, and a newcomer trying to get a game published. It is the best film yet about why this hobby matters to the people in it.
 

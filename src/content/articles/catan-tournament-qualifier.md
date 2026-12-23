@@ -6,6 +6,8 @@ category: Game Culture
 games: [catan]
 tags: ["Catan tournament", "Catan qualifier", "Catan World Championship", "CATAN Championship rules", "Catan Nationals", "Noblesville", "Competitive play"]
 draft: false
+heroImage: ../../assets/articles/photos/catan-tournament-qualifier.jpg
+heroAlt: "Game pieces stand on a board of hex tiles."
 ---
 I opened [Moonshot Games](https://moonshotgamestore.com/)' event calendar this week to book a table for a Cube Commonwealth session in Noblesville on Saturday. The table was taken. Moonshot is hosting an official [Catan](https://www.amazon.com/dp/B0DYK1ZH2D?tag=cubecommonw0a-20) tournament that day, a CATAN Championship qualifier, and my first reaction was mild annoyance: no Cube on Saturday.
 
