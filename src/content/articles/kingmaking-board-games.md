@@ -58,7 +58,7 @@ Several tools, none perfect.
 
 | Design tool | How it helps | Example |
 |---|---|---|
-| Hidden scores | Nobody is sure who is winning, so nobody knows whom to crown | [Tigris & Euphrates](https://www.amazon.com/dp/B001JQX7O0?tag=cubecommonw0a-20), many trick-takers |
+| Hidden scores | Nobody is sure who is winning, so nobody knows whom to crown | Tigris & Euphrates, many trick-takers |
 | Catch-up mechanics | Fewer players fall hopelessly behind | [Power Grid](https://www.amazon.com/dp/B07HM7WZT9?tag=cubecommonw0a-20)'s turn order, Mario Kart's items |
 | Scoring that rewards position, not spite | Attacking the leader costs you points you could score elsewhere | [Scythe](https://www.amazon.com/dp/B01IPUGYK6?tag=cubecommonw0a-20)'s popularity track |
 | Short games | Less time for a hopeless position to develop | Most 30-minute games |

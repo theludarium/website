@@ -11,7 +11,7 @@ heroOnPage: false
 ---
 Reiner Knizia is a German game designer with a doctorate in mathematics and more than 900 published games, which makes him one of the most prolific designers in the history of the hobby. Reiner Knizia games are known for short rules, sharp scoring, and decisions that feel simple until you try to make them. If you want one to start with, pick [Lost Cities](https://www.amazon.com/dp/B00T0GY9CK?tag=cubecommonw0a-20) for two players, [Ra](https://www.amazon.com/dp/B0C3BKP97C?tag=cubecommonw0a-20) for a group, or the cooperative Lord of the Rings for a table that wants to play together.
 
-**The quick answer:** Knizia designs games where the rules fit on a card and the tension never lets up. Start with Lost Cities, Ra, or [L.A.M.A.](https://www.amazon.com/dp/B07W8ZL5M7?tag=cubecommonw0a-20), then move to [Tigris & Euphrates](https://www.amazon.com/dp/B001JQX7O0?tag=cubecommonw0a-20) when you want his deepest work.
+**The quick answer:** Knizia designs games where the rules fit on a card and the tension never lets up. Start with Lost Cities, Ra, or [L.A.M.A.](https://www.amazon.com/dp/B07W8ZL5M7?tag=cubecommonw0a-20), then move to Tigris & Euphrates when you want his deepest work.
 
 ## Who is Reiner Knizia?
 

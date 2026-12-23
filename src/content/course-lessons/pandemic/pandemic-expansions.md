@@ -53,7 +53,7 @@ All three need the base game.
 
 **[In the Lab](https://www.amazon.com/dp/B00CE3IA44?tag=cubecommonw0a-20)** adds a lab board where you collect disease samples and sequence them before you can test a cure. It needs both the base game and On the Brink.
 
-**[State of Emergency](https://www.amazon.com/dp/B00SDUQ3LE?tag=cubecommonw0a-20)** adds three challenges: the Hinterlands, where diseases jump from animals to cities; a Superbug that cannot be treated normally; and Emergency Events that restrict movement or shrink hand size. It also adds quarantine tokens: spend an action to shield a city from its next two cube placements.
+**State of Emergency** adds three challenges: the Hinterlands, where diseases jump from animals to cities; a Superbug that cannot be treated normally; and Emergency Events that restrict movement or shrink hand size. It also adds quarantine tokens: spend an action to shield a city from its next two cube placements.
 
 ## Pandemic Legacy
 

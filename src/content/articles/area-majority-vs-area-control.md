@@ -39,7 +39,7 @@ Other well-known area majority games:
 - **Blood Rage's provinces** at Ragnarok, which combine combat with majority scoring.
 - **[Ethnos](https://www.amazon.com/dp/B0DNNCYGHK?tag=cubecommonw0a-20)**, where tribes placed in regions score by rank at the end of each age.
 - **[Inis](https://www.amazon.com/dp/B089Q26FL2?tag=cubecommonw0a-20)**, which uses presence and majority in territories for its win conditions.
-- **[Tigris & Euphrates](https://www.amazon.com/dp/B001JQX7O0?tag=cubecommonw0a-20)**, where leader strength in kingdoms is a form of majority.
+- **Tigris & Euphrates**, where leader strength in kingdoms is a form of majority.
 - **[Chinatown](https://www.amazon.com/dp/B00IVF4ZH0?tag=cubecommonw0a-20)** and **[Acquire](https://www.amazon.com/dp/B0D7MSX6PR?tag=cubecommonw0a-20)**, which apply the idea to shares in a company rather than pieces on a map.
 
 The hobby sometimes calls this "area influence" to make the distinction clearer. That is a good name, because influence is exactly what you are placing. You are not taking the region. You are making it yours more than anyone else's.
