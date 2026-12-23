@@ -6,6 +6,8 @@ category: Game Design
 tags: [i made you a mixtape, card games, indianapolis game designers, music games, game night, i split you choose]
 draft: false
 offer: mixtape-j-card
+heroImage: ../../assets/articles/photos/i-made-you-a-mixtape-board-game.jpg
+heroAlt: "A white cassette tape on a bright orange background, its tape pulled out in loops."
 ---
 
 Somewhere in a shoebox, there is a cassette with your handwriting on it.

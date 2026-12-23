@@ -5,6 +5,8 @@ pubDate: 2026-10-20
 category: Game Design
 tags: ["board game balance math", "game balance for designers", "probability in board games", "card distribution design", "dice variance board games", "balancing a card game", "Tabletop game design"]
 draft: false
+heroImage: ../../assets/articles/photos/board-game-balance-math.jpg
+heroAlt: "Dozens of red, blue, green, and yellow dice packed together."
 ---
 Board game balance math sounds like something you need a statistics degree for. You do not. Most of the math that matters in a card or dice game is counting, a little probability, and a clear sense of what you want the player to feel. Designers who skip it build games that seem fine for ten plays and then collapse when someone finds the one card that always wins.
 

@@ -5,6 +5,9 @@ pubDate: 2026-10-20
 category: Game Design
 tags: ["theme vs mechanics board game design", "board game theme", "board game mechanics", "pasted-on theme", "thematic board games", "abstract vs thematic games", "Tabletop game design"]
 draft: false
+heroImage: ../../assets/articles/photos/theme-vs-mechanics.jpg
+heroAlt: "A brass compass, sextant, and spyglass beside a leather journal."
+heroOnPage: false
 ---
 The theme vs mechanics debate in board game design has been running for as long as hobbyists have argued on forums, and it is mostly a false fight. Designers have started great games from a theme, from a mechanism, from a single component, and from a feeling they wanted a table to have. The useful question is not which should come first but what each is for, and how to tell when the two have stopped talking to each other.
 

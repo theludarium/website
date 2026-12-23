@@ -7,6 +7,8 @@ category: Game Design
 tags: ["diy bandu game", "make your own bandu", "bandu game", "bausack", "wooden stacking game", "diy stacking game", "homemade board game", "woodworking project"]
 offer: stacking-set
 draft: false
+heroImage: ../../assets/articles/photos/make-your-own-bandu-game.jpg
+heroAlt: "A loose pile of plain wooden blocks on a black surface."
 ---
 Bandu is a stacking game with a twist. Every player builds their own tower from odd wooden shapes, and everyone bids dried beans to push the worst pieces onto someone else's tower. A tree, an egg, a wobbly crescent. The last tower standing wins. It is tense, silly, and good at every age, and it has been hard to find new for years.
 

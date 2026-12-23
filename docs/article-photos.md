@@ -44,7 +44,7 @@ Photos added from Unsplash on 2026-12-22 for the Game Night category (same licen
 | educational-benefits-of-board-games | unsplash.com/photos/WGEgIC76RjA |
 | eight-nights-eight-games-hanukkah | unsplash.com/photos/BsGQHOuOo0k |
 | family-game-night-ideas | unsplash.com/photos/xDSD3Vmzh70 |
-| family-game-night-rules | unsplash.com/photos/3WceTBlUoMs |
+| family-game-night-rules | unsplash.com/photos/T6pS-Dr8ams |
 | friendsgiving-game-night | unsplash.com/photos/rWWLpxSefp8 |
 | game-night-calendar-year | unsplash.com/photos/rjEyCqESNTk |
 | game-night-for-introverts | unsplash.com/photos/UaWBQiB-vfI |
@@ -175,3 +175,30 @@ Photos added from Unsplash on 2026-12-22 for the Game Culture category (same lic
 | under-the-boardwalk-monopoly-documentary | unsplash.com/photos/CoIxp7NqXGY |
 | what-to-do-after-gen-con | unsplash.com/photos/7LVZt5YG69g |
 | where-to-play-magic-indianapolis | unsplash.com/photos/-iRcQ2CrR2Q |
+
+Photos added from Unsplash on 2026-12-23 for the rest of Game Design (free under the Unsplash License; photographer names not recorded):
+
+| Article | Unsplash page |
+| --- | --- |
+| area-control-board-games | unsplash.com/photos/BDIFIT1ILDs |
+| board-game-balance-math | unsplash.com/photos/o9Sw50EVhzU |
+| board-game-components-table-presence | unsplash.com/photos/JK37hry-JAM |
+| board-game-mechanics-explained | unsplash.com/photos/0n7_eiAQZwA |
+| board-game-play-time-accuracy | unsplash.com/photos/KYxXMTpTzek |
+| build-a-bandu-style-stacking-set | unsplash.com/photos/v8vz-Roj8zo |
+| deck-building-games-explained | unsplash.com/photos/RS9QH6qUkCw |
+| design-stacking-game-pieces | unsplash.com/photos/uiTAFzwncL0 |
+| how-to-make-your-own-board-game | unsplash.com/photos/O072hsBNxz8 |
+| how-to-make-your-own-card-game | unsplash.com/photos/8uMlIEJe6cU |
+| how-to-pitch-a-board-game | unsplash.com/photos/qFSQFSmfZkA |
+| how-to-prototype-a-board-game | unsplash.com/photos/cXkrqY2wFyc |
+| how-to-write-a-board-game-rulebook | unsplash.com/photos/3Hcz2zvPqBI |
+| i-made-you-a-mixtape-board-game | unsplash.com/photos/mbGxz7pt0jM |
+| luck-vs-skill-board-games | unsplash.com/photos/Ri6tkdMRnDE |
+| make-your-own-bandu-game | unsplash.com/photos/ANIqg7a7u1g |
+| player-count-design | unsplash.com/photos/dpv12vxg_aw |
+| print-and-play-board-games | unsplash.com/photos/QbOnQQebbjU |
+| quarterback-problem-cooperative-games | unsplash.com/photos/JB4aR34u248 |
+| roll-and-write-games | unsplash.com/photos/QJCJYfC1uzw |
+| theme-vs-mechanics | unsplash.com/photos/Go5qDQJQSU4 |
+| worker-placement-explained | unsplash.com/photos/AFEw9HLI01g |

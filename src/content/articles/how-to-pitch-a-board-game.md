@@ -5,6 +5,8 @@ pubDate: 2026-10-20
 category: Game Design
 tags: ["how to pitch a board game", "board game sell sheet", "board game publishers accepting submissions", "pitching to game publishers", "board game designer royalties", "board game pitch video", "Tabletop game design"]
 draft: false
+heroImage: ../../assets/articles/photos/how-to-pitch-a-board-game.jpg
+heroAlt: "Two people shake hands across a desk with a clipboard and pen on it."
 ---
 Learning how to pitch a board game is a different skill from designing one, and plenty of good designs never reach a shelf because their designers never learned it. The good news is that the process is well understood, publishers are more open to submissions than most newcomers expect, and the materials you need fit on one page and in one short video.
 

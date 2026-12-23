@@ -5,6 +5,8 @@ pubDate: 2026-10-31
 category: Game Design
 tags: ["make your own board game", "board game design", "how to create a board game", "how to design a board game", "board game prototype", "game design for beginners"]
 draft: false
+heroImage: ../../assets/articles/photos/how-to-make-your-own-board-game.jpg
+heroAlt: "Seen from above, a person works on small cardboard pieces over a green cutting mat."
 ---
 You can make your own board game with index cards, a pen, and a few borrowed dice. Start with the experience you want players to have, pick one or two mechanics that create it, and build an ugly paper prototype you can play this week. Then playtest it, fix what breaks, and play it again. Art, rulebooks, and publishing all come later, and most of them come much later than new designers expect.
 
