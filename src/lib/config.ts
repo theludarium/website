@@ -223,6 +223,13 @@ export const PASSPORT_BOOK_URL = 'https://www.amazon.com/dp/B0HVBY8J1B';
 export const MATCH_LOG_BOOK_URL = 'https://www.amazon.com/dp/B0HVFXM527?tag=cubecommonw0a-20';
 
 /**
+ * Teach the Table on Amazon (Kindle and paperback, paperback ASIN B0HXF8VSCB). Levi's own
+ * affiliate short link (2026-12-23), so every button for it is marked sponsored and sits
+ * next to the affiliate note. One link serves both editions.
+ */
+export const TEACH_THE_TABLE_BOOK_URL = 'https://link.amazon/B02v6CjPS';
+
+/**
  * Kit form for each Academy course, keyed by course slug (see src/lib/academy.ts).
  * Copy `action` from the Kit form's HTML embed. Setup steps, tags, and custom
  * fields (catan_experience, state) are in docs/academy/catan/KIT-SETUP.md.

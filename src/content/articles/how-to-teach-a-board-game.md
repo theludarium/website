@@ -45,3 +45,5 @@ Learning a new game yourself first? Our guide on [how to learn any board game fr
 ## Go further
 
 Every step above is a lesson in [The Ludarium Guild of Game Guides](/academy/guild/), our free training program, with a printable [teach script](/academy/guild/write-your-teach-script/), a [Gotcha Index](/academy/guild/toolkit/gotcha-index/) of the rule new players miss in popular games, and finished [one-page teach sheets](/academy/guild/toolkit/teach-library/). Start with [lesson one](/academy/guild/the-second-game/).
+
+Prefer a book? [Teach the Table](/books/teach-the-table/) grew out of this article. It covers the whole method, with finished scripts for ten games.

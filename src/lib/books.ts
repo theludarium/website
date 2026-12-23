@@ -5,7 +5,13 @@
 // sells and ships. Prices are left off the site because KDP prices can change.
 // A book can also be a free PDF (freePdf): the same email flow as every other
 // free download, see src/lib/downloads.ts. Covers: src/lib/book-covers.ts.
-import { MALAPHOR_BOOK_URL, MALAPHOR_KINDLE_URL, MATCH_LOG_BOOK_URL, PASSPORT_BOOK_URL } from '@/lib/config';
+import {
+  MALAPHOR_BOOK_URL,
+  MALAPHOR_KINDLE_URL,
+  MATCH_LOG_BOOK_URL,
+  PASSPORT_BOOK_URL,
+  TEACH_THE_TABLE_BOOK_URL,
+} from '@/lib/config';
 
 export interface Book {
   slug: string;
@@ -19,7 +25,7 @@ export interface Book {
   paperbackUrl: string;
   /** Leave out when there is no Kindle edition. */
   kindleUrl?: string;
-  /** True when the Amazon links carry the site's affiliate tag (see MATCH_LOG_BOOK_URL). */
+  /** True when the Amazon links carry the site's affiliate tag (see MATCH_LOG_BOOK_URL and TEACH_THE_TABLE_BOOK_URL). */
   affiliate?: boolean;
   /** Slug in src/lib/downloads.ts when the whole book is also a free PDF. */
   freePdf?: string;
@@ -85,8 +91,26 @@ export const MATCH_LOG_BOOK: Book = {
   publishedLabel: 'December 2026',
 };
 
+/** The textbook of the Guild of Game Guides (/academy/guild/). One Amazon link serves both editions. */
+export const TEACH_THE_TABLE_BOOK: Book = {
+  slug: 'teach-the-table',
+  title: 'Teach the Table',
+  subtitle: 'How to Introduce Board Games So People Want to Play Again',
+  author: 'Levi Wilson',
+  kind: 'The textbook of the Guild of Game Guides',
+  blurb:
+    'A full shelf of games, and a short list of people to play them with? Learn to pick the right game, teach it in under five minutes, and end the night with a yes to the next one.',
+  paperbackUrl: TEACH_THE_TABLE_BOOK_URL,
+  kindleUrl: TEACH_THE_TABLE_BOOK_URL,
+  affiliate: true,
+  pages: 290,
+  format: 'Paperback, 6 x 9 in. Kindle eBook.',
+  published: '2026-12-22',
+  publishedLabel: 'December 2026',
+};
+
 /** Newest first. */
-export const BOOKS: Book[] = [MATCH_LOG_BOOK, PASSPORT_BOOK, MALAPHOR_BOOK];
+export const BOOKS: Book[] = [TEACH_THE_TABLE_BOOK, MATCH_LOG_BOOK, PASSPORT_BOOK, MALAPHOR_BOOK];
 
 /** Link attributes for a book's Amazon buttons: sponsored when the link carries the affiliate tag. */
 export const bookLinkRel = (b: Book): string => (b.affiliate ? 'sponsored noopener' : 'noopener');
