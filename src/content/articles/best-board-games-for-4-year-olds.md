@@ -6,6 +6,17 @@ category: What to Play
 games: []
 tags: ["best board games for 4 year olds", "board games for 4 year olds", "preschool board games", "first board games for toddlers", "cooperative games for preschoolers", "games for 3 and 4 year olds"]
 draft: false
+topPicksHeading: "Top picks for 4-year-olds"
+topPicks:
+  - name: "Count Your Chickens!"
+    who: "The best first game for most four-year-olds. Everyone counts on the same team."
+    href: "https://www.amazon.com/dp/B004HVKAAS?tag=cubecommonw0a-20"
+  - name: "Pengoloo"
+    who: "A gentle first game with a winner. Quick memory rounds, 10 to 15 minutes."
+    href: "https://www.amazon.com/dp/B0014BDYDE?tag=cubecommonw0a-20"
+  - name: "Animal Upon Animal"
+    who: "For kids who love building. Stack the wooden animals and try not to topple them."
+    href: "https://www.amazon.com/dp/B0DD2JZSML?tag=cubecommonw0a-20"
 heroImage: ../../assets/articles/photos/best-board-games-for-4-year-olds.jpg
 heroAlt: "A fairytale castle on a green hill."
 heroOnPage: false

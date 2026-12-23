@@ -6,6 +6,17 @@ category: What to Play
 games: [catan, splendor, cascadia, takenoko, wingspan, 7-wonders, heat-pedal-to-the-metal, pandemic, forbidden-island, love-letter, hive]
 tags: ["best board games for 10 year olds", "board games for 10 year olds", "board games for 10 to 12 year olds", "strategy board games for kids", "board games for tweens", "family strategy games"]
 draft: false
+topPicksHeading: "Top picks for 10-year-olds"
+topPicks:
+  - name: "Splendor"
+    who: "A first strategy game. Easy rules and real depth in about 30 minutes."
+    href: "https://www.amazon.com/dp/B00IZEUFIA?tag=cubecommonw0a-20"
+  - name: "Catan"
+    who: "For families who like to talk and trade. Plays 3 to 4."
+    href: "https://www.amazon.com/dp/B0DYK1ZH2D?tag=cubecommonw0a-20"
+  - name: "Wingspan"
+    who: "For a kid who already loves games and wants a challenge."
+    href: "https://www.amazon.com/dp/B07YQ641NQ?tag=cubecommonw0a-20"
 heroImage: ../../assets/articles/photos/best-board-games-for-10-year-olds.jpg
 heroAlt: "Meeples and pieces spread across a bright blue game board."
 heroOnPage: false
