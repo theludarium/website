@@ -7,6 +7,10 @@ import BaseLayout from '@/layouts/BaseLayout.astro';
 import PageIntro from '@/components/PageIntro.astro';
 import { BOOKS, bookFormats, bookLinkRel } from '@/lib/books';
 import { BOOK_COVERS, BOOK_COVER_ALTS } from '@/lib/book-covers';
+
+const affiliateTitles = BOOKS.filter((b) => b.affiliate)
+  .map((b) => b.title)
+  .join(' and ');
 ---
 
 <BaseLayout
@@ -71,7 +75,7 @@ import { BOOK_COVERS, BOOK_COVER_ALTS } from '@/lib/book-covers';
         {
           BOOKS.some((b) => b.affiliate) && (
             <>
-              {' '}The Match Log's Amazon links are affiliate links: The Ludarium may earn a small commission at no extra cost to you.{' '}
+              {' '}The Amazon links for {affiliateTitles} are affiliate links: The Ludarium may earn a small commission at no extra cost to you.{' '}
               <a href="/affiliate-disclosure/">How it works</a>.
             </>
           )
