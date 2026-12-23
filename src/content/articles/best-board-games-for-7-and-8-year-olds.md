@@ -6,11 +6,22 @@ category: What to Play
 games: [kingdomino, sushi-go, azul, carcassonne, camel-up-2e]
 tags: ["best board games for 7 year olds", "best board games for 8 year olds", "board games for 7 and 8 year olds", "board games for second graders", "strategy games for kids", "family board games for kids"]
 draft: false
+topPicksHeading: "Top picks for ages 7 and 8"
+topPicks:
+  - name: "Ticket to Ride: First Journey"
+    who: "For a seven-year-old. Real choices on every turn, and no scoring math."
+    href: "https://www.amazon.com/dp/B0HF9MRQTG?tag=cubecommonw0a-20"
+  - name: "Kingdomino"
+    who: "For an eight-year-old. A first strategy game in 15 to 20 minutes."
+    href: "https://www.amazon.com/dp/B01N3A4070?tag=cubecommonw0a-20"
+  - name: "Qwirkle"
+    who: "For families with mixed ages. No reading, just colors, shapes, and simple addition."
+    href: "https://www.amazon.com/dp/1933054395?tag=cubecommonw0a-20"
 heroImage: ../../assets/articles/photos/best-board-games-for-7-and-8-year-olds.jpg
 heroAlt: "A row of colorful wooden meeples standing on a table."
 heroOnPage: false
 ---
-The best board games for 7 and 8 year olds give kids real choices and let them win on merit. At seven, start with kid-sized versions of famous games, like [Ticket to Ride: First Journey](https://www.amazon.com/dp/B01MQ4IKQJ?tag=cubecommonw0a-20) and [Catan Junior](https://www.amazon.com/dp/B007N0KZ64?tag=cubecommonw0a-20), plus quick family hits like [Qwirkle](https://www.amazon.com/dp/1933054395?tag=cubecommonw0a-20), [Ice Cool](https://www.amazon.com/dp/B01GDHGYHG?tag=cubecommonw0a-20), [Rat-a-Tat Cat](https://www.amazon.com/dp/B00000GBQJ?tag=cubecommonw0a-20), and [Zombie Kidz Evolution](https://www.amazon.com/dp/B07M5BFVP2?tag=cubecommonw0a-20). By eight, most kids can play the real grown-up games: [Carcassonne](https://www.amazon.com/dp/B00NX627HW?tag=cubecommonw0a-20), [Kingdomino](https://www.amazon.com/dp/B01N3A4070?tag=cubecommonw0a-20), [Azul](https://www.amazon.com/dp/B077MZ2MPW?tag=cubecommonw0a-20), [Sushi Go!](https://www.amazon.com/dp/B00J57VU44?tag=cubecommonw0a-20), [Camel Up](https://www.amazon.com/dp/B09KWZMXLX?tag=cubecommonw0a-20), and [Ghost Blitz](https://www.amazon.com/dp/B0047N0Y52?tag=cubecommonw0a-20).
+The best board games for 7 and 8 year olds give kids real choices and let them win on merit. At seven, start with kid-sized versions of famous games, like [Ticket to Ride: First Journey](https://www.amazon.com/dp/B0HF9MRQTG?tag=cubecommonw0a-20) and [Catan Junior](https://www.amazon.com/dp/B007N0KZ64?tag=cubecommonw0a-20), plus quick family hits like [Qwirkle](https://www.amazon.com/dp/1933054395?tag=cubecommonw0a-20), [Ice Cool](https://www.amazon.com/dp/B01GDHGYHG?tag=cubecommonw0a-20), [Rat-a-Tat Cat](https://www.amazon.com/dp/B00000GBQJ?tag=cubecommonw0a-20), and [Zombie Kidz Evolution](https://www.amazon.com/dp/B07M5BFVP2?tag=cubecommonw0a-20). By eight, most kids can play the real grown-up games: [Carcassonne](https://www.amazon.com/dp/B00NX627HW?tag=cubecommonw0a-20), [Kingdomino](https://www.amazon.com/dp/B01N3A4070?tag=cubecommonw0a-20), [Azul](https://www.amazon.com/dp/B077MZ2MPW?tag=cubecommonw0a-20), [Sushi Go!](https://www.amazon.com/dp/B00J57VU44?tag=cubecommonw0a-20), [Camel Up](https://www.amazon.com/dp/B09KWZMXLX?tag=cubecommonw0a-20), and [Ghost Blitz](https://www.amazon.com/dp/B0047N0Y52?tag=cubecommonw0a-20).
 
 **The quick answer:** for a seven-year-old, get **Ticket to Ride: First Journey**. For an eight-year-old, get **Kingdomino**. Both are short, both are games adults enjoy, and both lead straight to bigger games later.
 
@@ -54,7 +65,7 @@ These six are rated 6 or 7 and up. They give a seven-year-old real choices witho
 
 ### Ticket to Ride: First Journey
 
-[Ticket to Ride: First Journey](https://www.amazon.com/dp/B01MQ4IKQJ?tag=cubecommonw0a-20) is the kids' version of Alan R. Moon's [Ticket to Ride](https://www.amazon.com/dp/0975277324?tag=cubecommonw0a-20) from Days of Wonder. It plays 2 to 4, rated 6 and up, in 15 to 30 minutes. Collect colored train cards, spend them to claim short routes between cities, and complete your tickets. The first player to finish six tickets wins.
+[Ticket to Ride: First Journey](https://www.amazon.com/dp/B0HF9MRQTG?tag=cubecommonw0a-20) is the kids' version of Alan R. Moon's [Ticket to Ride](https://www.amazon.com/dp/0975277324?tag=cubecommonw0a-20) from Days of Wonder. It plays 2 to 4, rated 6 and up, in 15 to 30 minutes. Collect colored train cards, spend them to claim short routes between cities, and complete your tickets. The first player to finish six tickets wins.
 
 **Why it fits:** it keeps the heart of Ticket to Ride, collecting cards and claiming routes, and drops the scoring math. A seven-year-old makes real decisions every turn, like whether to grab a route now or wait for one more card. It is also the cleanest path to the full game. When your child starts winning easily, move up to Ticket to Ride with our [Coast to Coast course](/academy/ticket-to-ride/).
 

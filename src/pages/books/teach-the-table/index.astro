@@ -1,0 +1,425 @@
+---
+// Product page for Teach the Table, the textbook of the Guild of Game Guides. Amazon sells
+// and ships it. Every buy button is Levi's affiliate link (TEACH_THE_TABLE_BOOK_URL), so each
+// is marked sponsored, tracked as an affiliate click, and sits beside the affiliate note. One
+// link serves the paperback and the Kindle edition. Layout: the shared book page styles
+// (src/styles/book-page.css). The five Sushi Go lines and the facts come from the book itself.
+import '@/styles/book-page.css';
+import { Image, getImage } from 'astro:assets';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { TEACH_THE_TABLE_BOOK as book, bookLinkRel } from '@/lib/books';
+import { BOOK_COVERS, BOOK_COVER_ALTS } from '@/lib/book-covers';
+import pageFiveMoves from '@/assets/books/teach-the-table/page-five-moves.jpg';
+import pageScript from '@/assets/books/teach-the-table/page-script.jpg';
+import pageSetTable from '@/assets/books/teach-the-table/page-set-table.jpg';
+import pageFeedback from '@/assets/books/teach-the-table/page-feedback-card.jpg';
+
+const cover = BOOK_COVERS[book.slug];
+const coverImage = await getImage({ src: cover, width: 800, format: 'jpg' });
+const pageUrl = new URL(Astro.url.pathname, Astro.site).href;
+const rel = bookLinkRel(book);
+
+const structuredData = {
+  '@context': 'https://schema.org',
+  '@type': 'Book',
+  name: book.title,
+  alternativeHeadline: book.subtitle,
+  author: { '@type': 'Person', name: book.author },
+  description: book.blurb,
+  image: new URL(coverImage.src, Astro.site).href,
+  url: pageUrl,
+  inLanguage: 'en',
+  genre: ['Games', 'Education'],
+  datePublished: book.published,
+  workExample: [
+    { '@type': 'Book', bookFormat: 'https://schema.org/Paperback', numberOfPages: book.pages, url: book.paperbackUrl },
+    { '@type': 'Book', bookFormat: 'https://schema.org/EBook', url: book.kindleUrl },
+  ],
+};
+
+const moves = [
+  { name: 'Pick', text: 'The right game for this person and this evening, and an ask that is easy to say yes to.' },
+  { name: 'Prep', text: 'One run alone, a timed script, and a table set before anyone arrives.' },
+  { name: 'Teach', text: 'Five lines, then play. Everything else waits until it comes up.' },
+  { name: 'Play', text: 'An open first round, an early good move for the newcomer, and no blowouts.' },
+  { name: 'Close', text: 'Ask what they liked. Set the next game and the date before anyone stands up.' },
+];
+
+// The book's Quick Start, for Sushi Go.
+const lines = [
+  { name: 'Theme', say: 'Sushi’s going past on a conveyor belt. Grab what you want, pass the rest, and end up with the best meal.' },
+  { name: 'Win', say: 'Three rounds, and the most points at the end wins. Points come from sets: two tempura, three sashimi, and the more dumplings the better.' },
+  { name: 'Turn', say: 'Everyone picks one card at the same time. It goes down in front of you. The rest go to the person on your left. That’s a turn.' },
+  { name: 'Gotcha', say: 'Puddings don’t score until the very end of the game, and the most puddings is worth six points. Don’t ignore them.' },
+  { name: 'Go', say: 'Everything else I’ll tell you when it comes up. This first game is for learning. Let’s play.' },
+];
+
+const pages = [
+  {
+    name: 'A finished script',
+    text: 'Carcassonne on one page, filled in by hand, the way it sits in the box.',
+    image: pageScript,
+    alt: 'A page showing the Five-Minute Teach Script worksheet filled in by hand for Carcassonne, from the theme sentence down to the timer.',
+  },
+  {
+    name: 'The set table',
+    text: 'Who sits where, and what is ready before the doorbell.',
+    image: pageSetTable,
+    alt: 'A page with a diagram of a table seen from above: the newcomer sits beside the teacher, the player who plays to win sits across, and the script card is within reach.',
+  },
+  {
+    name: 'The feedback card',
+    text: 'Five questions your newcomer answers in a minute.',
+    image: pageFeedback,
+    alt: 'A page headed The Feedback Card, with five questions for the newcomer, ending with: Would you play this again, with these people, on a day we pick now?',
+  },
+];
+
+const inTheBack = [
+  { name: 'Ten teach scripts', text: 'Sushi Go, Kingdomino, Azul, Ticket to Ride, Carcassonne, Codenames, The Crew, Splendor, Catan and Wingspan.' },
+  { name: 'The Gotcha Index', text: 'The one rule that surprises people in fifty popular games, in words you can say at the table.' },
+  { name: 'The Jargon Translator', text: 'Fifty hobby words, and the plain thing to say instead.' },
+  { name: 'Worksheets to copy', text: 'The script, the Scorecard, the Game Ladder, the checklist, the feedback card and the self-assessment.' },
+];
+
+const buyLink = (pos: string) => ({
+  href: book.paperbackUrl,
+  rel,
+  target: '_blank',
+  'data-ott-event': 'affiliate_click',
+  'data-ott-pos': `book-page:${pos}`,
+});
+---
+
+<BaseLayout
+  title="Teach the Table: How to Introduce Board Games"
+  description="Teach the Table by Levi Wilson shows you how to pick, teach and close a board game night so newcomers want to play again. Paperback and Kindle."
+  image={coverImage.src}
+  imageAlt={BOOK_COVER_ALTS[book.slug]}
+>
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(structuredData)} />
+
+  <section class="bk-hero">
+    <div class="container bk-hero__grid">
+      <div class="bk-hero__cover">
+        <Image
+          src={cover}
+          alt={BOOK_COVER_ALTS[book.slug]}
+          widths={[300, 600]}
+          sizes="(max-width: 48rem) 70vw, 300px"
+          loading="eager"
+        />
+      </div>
+
+      <div class="bk-hero__copy">
+        <p class="eyebrow">{book.kind}</p>
+        <h1>{book.title}</h1>
+        <p class="bk-hero__sub">{book.subtitle}</p>
+        <p class="bk-hero__by">by {book.author}, founder of The Ludarium</p>
+        <p class="bk-hero__hook">
+          You have a full shelf of games and a short list of people to play them with. The games are not the problem.
+          This book teaches one skill: how to teach a game so the person you taught wants to play again.
+        </p>
+        <div class="bk-actions">
+          <a class="button" {...buyLink('hero')}>Buy the book on Amazon<span class="visually-hidden"> (opens in a new tab)</span></a>
+          <a class="button button--ghost" href="#pages">Look inside</a>
+        </div>
+        <p class="bk-hero__meta">Paperback, {book.pages} pages, or Kindle. Sold by Amazon.</p>
+        <p class="bk-aff">
+          An affiliate link: The Ludarium may earn a small commission at no extra cost to you.{' '}
+          <a href="/affiliate-disclosure/">How it works</a>.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section bk-inside" aria-labelledby="inside-title">
+    <div class="container bk-inside__grid">
+      <div>
+        <h2 id="inside-title">Five moves, one score.</h2>
+        <p class="lede">The only score that counts: did they say yes to playing again?</p>
+        <ol class="bk-parts">
+          {
+            moves.map((m) => (
+              <li>
+                <strong>{m.name}.</strong> {m.text}
+              </li>
+            ))
+          }
+        </ol>
+      </div>
+
+      <figure class="bk-sample bk-sample--page">
+        <div class="bk-sample__stand">
+          <Image
+            src={pageFiveMoves}
+            alt="A page headed The five moves on one page: Pick, Prep, Teach, Play and Close, each in a few sentences, above a diagram that joins them in a loop around the question, Did they say yes to playing again?"
+            widths={[340, 680]}
+            sizes="340px"
+          />
+        </div>
+        <figcaption>
+          <p class="bk-sample__title">The five moves on one page</p>
+          <p>The close of one night sets up the pick for the next.</p>
+          <p>
+            <em>Game night tomorrow?</em> Read this page, the Quick Start, and the finished script for your game. Come
+            back for the rest.
+          </p>
+          <p class="bk-sample__tier">Page 8</p>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section bk-band" aria-labelledby="lines-title">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2 id="lines-title">Try it tonight: Sushi Go in five lines.</h2>
+          <p>Say these out loud, with the cards in your hands. It should take about two minutes.</p>
+        </div>
+      </div>
+      <ol class="bk-lines">
+        {
+          lines.map((l, i) => (
+            <li>
+              <span class="bk-lines__num" aria-hidden="true">{i + 1}</span>
+              <h3>{l.name}</h3>
+              <p>“{l.say}”</p>
+            </li>
+          ))
+        }
+      </ol>
+      <p class="bk-lines__note">From the book's Quick Start. Chopsticks and maki rolls can wait until one turns up in somebody's hand.</p>
+    </div>
+  </section>
+
+  <section class="section" id="pages" aria-labelledby="pages-title">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2 id="pages-title">Look inside.</h2>
+          <p>Three more of the {book.pages} pages.</p>
+        </div>
+      </div>
+      <ul class="bk-pages">
+        {
+          pages.map((p) => (
+            <li>
+              <figure>
+                <Image src={p.image} alt={p.alt} widths={[320, 640]} sizes="(max-width: 40rem) 90vw, (max-width: 56rem) 30vw, 360px" />
+                <figcaption>
+                  <strong>{p.name}.</strong> {p.text}
+                </figcaption>
+              </figure>
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+  </section>
+
+  <section class="section bk-science" aria-labelledby="science-title">
+    <div class="container bk-science__grid">
+      <div>
+        <h2 id="science-title">Why it works, not only what to do.</h2>
+        <p>
+          Short sidebars draw on learning science, psychology and sociology: why a turn you show beats a turn you
+          describe, why being corrected in front of people feels worse than losing, and why the last ten minutes decide
+          how the night is remembered. Skip them and the method still works.
+        </p>
+        <p>
+          The book grew out of <a href="/articles/how-to-teach-a-board-game/">our five-minute teaching guide</a> and is
+          the textbook for <a href="/academy/guild/">the Guild of Game Guides</a>, our free training. You can take the
+          training without the book, or use them together.
+        </p>
+      </div>
+      <div>
+        <h3 class="bk-chapters__title">In the back, ready for game night</h3>
+        <ul class="bk-chapters">
+          {
+            inTheBack.map((c) => (
+              <li>
+                <strong>{c.name}.</strong> {c.text}
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section bk-buy" id="buy" aria-labelledby="buy-title">
+    <div class="container">
+      <div class="bk-buy__panel">
+        <div class="bk-buy__copy">
+          <h2 id="buy-title">Get a yes to the next game night.</h2>
+          <p>For the one who owns the games, plans the night, and explains the rules.</p>
+          <div class="bk-actions">
+            <a class="button" {...buyLink('buy')}>Buy the book on Amazon<span class="visually-hidden"> (opens in a new tab)</span></a>
+          </div>
+          <p class="bk-aff">
+            An affiliate link: The Ludarium may earn a small commission at no extra cost to you.{' '}
+            <a href="/affiliate-disclosure/">How it works</a>.
+          </p>
+        </div>
+        <dl class="bk-details">
+          <div><dt>Author</dt><dd>{book.author}</dd></div>
+          <div><dt>Format</dt><dd>{book.format}</dd></div>
+          <div><dt>Pages</dt><dd>{book.pages}</dd></div>
+          {book.isbn && <div><dt>ISBN</dt><dd>{book.isbn} (paperback)</dd></div>}
+          <div><dt>Published</dt><dd>{book.publishedLabel}</dd></div>
+        </dl>
+      </div>
+      <p class="bk-send">
+        Want to start for free? <a href="/academy/guild/">Join the Guild of Game Guides</a>: 35 short lessons by email.
+      </p>
+      <p class="bk-notice">
+        Game names belong to their publishers and are used only to describe the games. No publisher sponsored or endorsed
+        this book.
+      </p>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  /* The shared book layout is src/styles/book-page.css. Below: this book's own blocks. */
+
+  .bk-sample__stand {
+    display: grid;
+    place-items: center;
+    padding: var(--space-6) var(--space-5);
+    background: var(--color-surface-alt);
+  }
+
+  .bk-sample--page img {
+    width: min(100%, 21rem);
+    border-radius: var(--radius-sm);
+    box-shadow: var(--shadow-md);
+  }
+
+  /* The five lines, as cards laid out in teaching order */
+  .bk-lines {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: var(--space-4);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .bk-lines li {
+    padding: var(--space-5);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-card);
+    background: var(--color-surface);
+  }
+
+  .bk-lines li:last-child {
+    border: 2px solid var(--color-cta);
+  }
+
+  .bk-lines__num {
+    display: inline-grid;
+    place-items: center;
+    width: 2.2rem;
+    height: 2.2rem;
+    border-radius: 50%;
+    background: var(--color-primary);
+    color: var(--color-on-primary);
+    font-weight: 700;
+  }
+
+  .bk-lines h3 {
+    margin: var(--space-3) 0 var(--space-2);
+    font-size: var(--text-xl);
+  }
+
+  .bk-lines p {
+    margin: 0;
+    font-size: var(--text-sm);
+    color: var(--color-text-muted);
+  }
+
+  .bk-lines__note {
+    margin: var(--space-5) 0 0;
+    font-size: var(--text-sm);
+    color: var(--color-text-muted);
+  }
+
+  .bk-pages {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--space-6);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .bk-pages figure {
+    margin: 0;
+  }
+
+  .bk-pages img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-sm);
+    box-shadow: var(--shadow-md);
+  }
+
+  .bk-pages figcaption {
+    margin-top: var(--space-3);
+    font-size: var(--text-sm);
+    color: var(--color-text-muted);
+  }
+
+  .bk-pages figcaption strong {
+    color: var(--color-text);
+  }
+
+  #pages,
+  .bk-buy {
+    scroll-margin-top: var(--space-6);
+  }
+
+  /* The affiliate note, right under each buy button */
+  .bk-aff {
+    margin: var(--space-3) 0 0;
+    font-size: var(--text-xs);
+    color: var(--color-text-muted);
+  }
+
+  /* On the walnut buy panel the note needs light ink */
+  .bk-buy .bk-aff {
+    margin: var(--space-4) 0 0;
+    color: rgb(246 239 227 / 0.75);
+  }
+
+  .bk-buy .bk-aff a {
+    color: var(--brand-parchment);
+  }
+
+  .bk-notice {
+    max-width: 44rem;
+    margin: var(--space-4) auto 0;
+    font-size: var(--text-xs);
+    text-align: center;
+    color: var(--color-text-muted);
+  }
+
+  @media (max-width: 68rem) {
+    .bk-lines {
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+    }
+  }
+
+  @media (max-width: 40rem) {
+    .bk-pages {
+      grid-template-columns: 1fr;
+      max-width: 22rem;
+      margin-inline: auto;
+    }
+  }
+</style>
