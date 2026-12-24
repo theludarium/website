@@ -5,6 +5,9 @@ pubDate: 2026-10-20
 category: Game Design
 tags: ["deck building games", "Dominion deck building", "how deck building works", "best deck building games", "deck builder mechanics", "designing a deck builder", "Tabletop game design"]
 draft: false
+heroImage: ../../assets/articles/photos/deck-building-games-explained.jpg
+heroAlt: "Playing cards with ornate blue and gold backs spread in a loose pile, a few face up."
+heroOnPage: false
 ---
 Deck building games start every player with the same small, weak deck of cards. On each turn you draw a hand, use it to buy better cards, and shuffle the new purchases into your deck so they show up later. The deck is both your resources and your engine, and it gets stronger as the game goes on. Dominion introduced the idea in 2008, and it has spread into card games, board games, video games, and hybrids of all three.
 

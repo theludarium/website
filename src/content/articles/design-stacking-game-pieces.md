@@ -7,6 +7,8 @@ category: Game Design
 tags: ["design stacking game pieces", "diy stacking game", "homemade bandu", "wooden stacking game pieces", "bandu style game", "bausack pieces", "balance game design", "make your own stacking game"]
 offer: stacking-set
 draft: false
+heroImage: ../../assets/articles/photos/design-stacking-game-pieces.jpg
+heroAlt: "Wooden cubes, balls, cylinders, a pyramid, and a spinning top in warm light."
 ---
 A stacking game lives or dies by its pieces. In a Bandu-style game, players bid beans to push an awkward wooden piece onto someone else's tower, or to dodge it themselves. If your tower falls, you are out, and the last tower standing wins. That only works when the pieces have personality: some that build a tower up, some that make you think, and a few that make the whole table groan. This guide shows you how to design pieces like that, from the physics of why things fall to drawing, testing, and making a set that is safe to leave on the coffee table.
 

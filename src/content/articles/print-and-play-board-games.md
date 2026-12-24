@@ -5,6 +5,8 @@ pubDate: 2026-10-22
 category: Game Design
 tags: ["print and play board games", "print and play games", "PnP board games", "free print and play", "board game prototype printing", "how to make a print and play", "Tabletop game design"]
 draft: false
+heroImage: ../../assets/articles/photos/print-and-play-board-games.jpg
+heroAlt: "A home printer on a sunny wooden floor with a freshly printed page in its tray."
 ---
 Print and play board games are games distributed as files. You download a PDF, print it, cut it out, and supply your own dice, cubes, or pencils. For players it is a cheap way to try something new. For designers it is the most powerful testing tool that exists, because a game that is a PDF can be in fifty strangers' hands by tomorrow.
 

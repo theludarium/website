@@ -5,6 +5,8 @@ pubDate: 2026-10-20
 category: Game Design
 tags: ["roll and write games", "roll and write design", "best roll and write games", "flip and write games", "Ganz Schön Clever", "designing a score sheet", "Tabletop game design"]
 draft: false
+heroImage: ../../assets/articles/photos/roll-and-write-games.jpg
+heroAlt: "A dice game score sheet on green felt with dice and two pens around it."
 ---
 Roll and write games are exactly what the name says. Someone rolls dice, everyone writes something on a sheet, and at the end the sheets are scored. [Yahtzee](https://www.amazon.com/dp/B00TLEMRKM?tag=cubecommonw0a-20) is the ancestor. Ganz Schön Clever, [Welcome To...](https://www.amazon.com/dp/B08MB11DDW?tag=cubecommonw0a-20), and [Cartographers](https://www.amazon.com/dp/B07PDNNLGR?tag=cubecommonw0a-20) are the modern form, and over the last decade the format has become one of the most crowded corners of the hobby.
 

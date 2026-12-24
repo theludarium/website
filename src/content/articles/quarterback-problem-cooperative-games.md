@@ -5,6 +5,9 @@ pubDate: 2026-10-20
 category: Game Design
 tags: ["quarterback problem cooperative games", "alpha player problem", "cooperative board game design", "Pandemic alpha player", "hidden information co-op", "best cooperative board games", "Tabletop game design"]
 draft: false
+heroImage: ../../assets/articles/photos/quarterback-problem-cooperative-games.jpg
+heroAlt: "Several people point at the same paper map at once."
+heroOnPage: false
 ---
 The quarterback problem in cooperative games is simple to describe and hard to fix. One player, usually the most experienced or the most confident, starts telling everyone else what to do. The rest of the table nods, moves the pieces they are told to move, and spends the evening as spectators to someone else's game. The team might win. Nobody but the quarterback had much fun.
 

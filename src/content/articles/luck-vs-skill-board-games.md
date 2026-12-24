@@ -5,6 +5,8 @@ pubDate: 2026-10-20
 category: Game Design
 tags: ["luck vs skill in board games", "input randomness vs output randomness", "board game luck", "skill-based board games", "randomness in game design", "replayability", "Tabletop game design"]
 draft: false
+heroImage: ../../assets/articles/photos/luck-vs-skill-board-games.jpg
+heroAlt: "A hand reaches over two chess kings with dice on the board beside them, in black and white."
 ---
 The luck vs skill in board games argument usually gets framed as a dial. Turn it toward luck and you get Candy Land. Turn it toward skill and you get chess. Most games sit somewhere in between, and people argue about where their favorite belongs.
 

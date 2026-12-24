@@ -5,6 +5,9 @@ pubDate: 2026-10-31
 category: Game Design
 tags: ["game mechanics", "board game mechanics", "worker placement board games", "deck building games", "tile placement board games", "board game design"]
 draft: false
+heroImage: ../../assets/articles/photos/board-game-mechanics-explained.jpg
+heroAlt: "Playing cards, pawns, dice, and checkers piled on top of colorful game boards."
+heroOnPage: false
 ---
 Game mechanics are the rules that turn a pile of cardboard into choices. A mechanic is a repeatable pattern, like placing workers on shared spaces or drafting cards from a passed hand, that shows up across many different games. Learn a dozen of them and every new box gets easier, because you will recognize the parts before you finish the rulebook.
 

@@ -6,6 +6,8 @@ pubDate: 2026-11-01
 category: Game Design
 tags: ["make your own card game", "create your own card game", "how to make a card game", "card game design", "playing card template", "game design"]
 draft: false
+heroImage: ../../assets/articles/photos/how-to-make-your-own-card-game.jpg
+heroAlt: "A fanned stack of blank white cards with rounded corners."
 ---
 To make your own card game, start with one sentence about what players do on a turn, borrow a proven card mechanic, and build the smallest deck that can play a full game. Prototype it with index cards or slips of paper sleeved over regular playing cards. Playtest until strangers enjoy it without your help. Only then set up a proper card template, with bleed and a safe zone, and print it at home or through a print-on-demand service.
 
