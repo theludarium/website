@@ -7,6 +7,17 @@ updatedDate: 2026-11-17
 category: Game Night
 tags: ["best board games for 6 players", "board games for large groups", "games for 5 players", "games for 7 players", "player count board games", "how many players board game", "Hosting and game-night craft"]
 draft: false
+topPicksHeading: "Top picks for 6 players"
+topPicks:
+  - name: "Codenames"
+    who: "For mixed groups. Two teams of three, and a round takes about 15 minutes."
+    href: "https://www.amazon.com/dp/B014Q1XX9S?tag=cubecommonw0a-20"
+  - name: "7 Wonders"
+    who: "For players who want real strategy. Everyone picks cards at the same time."
+    href: "https://www.amazon.com/dp/B08F65MX4L?tag=cubecommonw0a-20"
+  - name: "Wavelength"
+    who: "For groups who love to talk. Two teams, and nobody sits out."
+    href: "https://www.amazon.com/dp/B07T446163?tag=cubecommonw0a-20"
 heroImage: ../../assets/articles/photos/best-board-games-for-6-players.jpg
 heroAlt: "A group crowds around a backgammon board, with drinks and cake on the table."
 heroOnPage: false

@@ -7,6 +7,17 @@ category: Game Shelf
 games: [splendor, azul, cascadia, wingspan, everdell, lost-ruins-of-arnak, terraforming-mars, pandemic, the-crew-planet-nine, dune-imperium, root, arcs]
 tags: ["best board games for 3 players", "3 player board games", "three player board games", "board games for three", "games for 3 adults", "3 player strategy games", "best player count"]
 draft: false
+topPicksHeading: "Top picks for 3 players"
+topPicks:
+  - name: "Wingspan"
+    who: "The best all-round pick for three. Easy to teach, and no attacks."
+    href: "https://www.amazon.com/dp/B07YQ641NQ?tag=cubecommonw0a-20"
+  - name: "Splendor"
+    who: "For a shorter, lighter night. A quick race in about 30 minutes."
+    href: "https://www.amazon.com/dp/B00IZEUFIA?tag=cubecommonw0a-20"
+  - name: "Pandemic"
+    who: "For three who would rather win or lose as a team."
+    href: "https://www.amazon.com/dp/B00A2HD40E?tag=cubecommonw0a-20"
 ---
 The best board games for three players are the ones where nobody can gang up and nobody ends up as the third wheel. For an easy evening, play [Splendor](https://www.amazon.com/dp/B00IZEUFIA?tag=cubecommonw0a-20), [Azul](https://www.amazon.com/dp/B077MZ2MPW?tag=cubecommonw0a-20), or [Cascadia](https://www.amazon.com/dp/B093H8RGXX?tag=cubecommonw0a-20). For engine builders that are at their best with three, play [Wingspan](https://www.amazon.com/dp/B07YQ641NQ?tag=cubecommonw0a-20), [Everdell](https://www.amazon.com/dp/B09ZWQTTNR?tag=cubecommonw0a-20), [Lost Ruins of Arnak](https://www.amazon.com/dp/B08CD3JVQB?tag=cubecommonw0a-20), or [Terraforming Mars](https://www.amazon.com/dp/B01GSYA4K2?tag=cubecommonw0a-20). To put all three of you on the same side, play [Pandemic](https://www.amazon.com/dp/B00A2HD40E?tag=cubecommonw0a-20) or [The Crew](https://www.amazon.com/dp/B084GP7X3P?tag=cubecommonw0a-20). And if your trio wants a real fight, [Dune: Imperium](https://www.amazon.com/dp/B08JHB9V72?tag=cubecommonw0a-20), [Root](https://www.amazon.com/dp/B07F454YF3?tag=cubecommonw0a-20), and [Arcs](https://www.amazon.com/dp/B0D856FJ1J?tag=cubecommonw0a-20) are built to handle it.
 

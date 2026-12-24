@@ -6,6 +6,17 @@ category: Game Shelf
 games: [hive, love-letter, jaipur, skull, hanabi, coup, cartographers, star-realms, lost-cities, sushi-go, the-crew-planet-nine]
 tags: ["best travel board games", "travel board games", "travel games for adults", "small box board games", "games to play on a plane", "portable board games", "card games for travel"]
 draft: false
+topPicksHeading: "Top picks for travel"
+topPicks:
+  - name: "Sushi Go!"
+    who: "For families and groups. A sturdy tin, 2 to 5 players, about 15 minutes."
+    href: "https://www.amazon.com/dp/B00J57VU44?tag=cubecommonw0a-20"
+  - name: "Hive Pocket"
+    who: "For two on a plane. No board, no cards, and pieces that last."
+    href: "https://www.amazon.com/dp/B0079L0EKY?tag=cubecommonw0a-20"
+  - name: "The Crew: The Quest for Planet Nine"
+    who: "For friends on a long trip. 50 team missions in one small box."
+    href: "https://www.amazon.com/dp/B084GP7X3P?tag=cubecommonw0a-20"
 ---
 The best travel board games are small enough to fit in a jacket pocket and simple enough to play on a tray table. For two travelers, pack [Hive Pocket](https://www.amazon.com/dp/B0079L0EKY?tag=cubecommonw0a-20), [Jaipur](https://www.amazon.com/dp/B07SRMXRZB?tag=cubecommonw0a-20), [Lost Cities](https://www.amazon.com/dp/B00T0GY9CK?tag=cubecommonw0a-20), or [Star Realms](https://www.amazon.com/dp/B00HRGMPIU?tag=cubecommonw0a-20). For a family or a group in a hotel room, pack [Sushi Go!](https://www.amazon.com/dp/B00J57VU44?tag=cubecommonw0a-20), [Love Letter](https://www.amazon.com/dp/B07PHHBWM9?tag=cubecommonw0a-20), [Skull](https://www.amazon.com/dp/B08R2BPLSN?tag=cubecommonw0a-20), or [Coup](https://www.amazon.com/dp/B00GDI4HX4?tag=cubecommonw0a-20). For a team that likes working together, pack [Hanabi](https://www.amazon.com/dp/B01MXTGT21?tag=cubecommonw0a-20), [The Crew: The Quest for Planet Nine](https://www.amazon.com/dp/B084GP7X3P?tag=cubecommonw0a-20), or [Sprawlopolis](https://www.amazon.com/dp/B0DP3H8S4N?tag=cubecommonw0a-20). And if you want something to write on, [Qwixx](https://www.amazon.com/dp/B00J57138C?tag=cubecommonw0a-20) and [Cartographers](https://www.amazon.com/dp/B07PDNNLGR?tag=cubecommonw0a-20) are roll-and-writes that pack flat.
 
