@@ -62,6 +62,6 @@ Shared: tag `academy-paused` 25038863, pause rule 5668327, automation Academy: P
 2. In Kit: create the tag (`course-<slug>`, or `tcg-<slug>`), duplicate an existing "Academy: <Game>" form, then change its two redirect URLs, the confirmation email's subject, course title, game name and button text, and rename it.
 3. Create the sequence "Course: <Game>" with the same settings as the others (8 a.m. Indiana (East), exclude `academy-paused`), delete the blank email Kit adds, and load the lessons: lesson 1 "as soon as possible" every day, every other lesson "after 1 day" on Tuesday and Friday only. Publish every email.
 4. Add a rule: subscribes to the form, then subscribe to the sequence and add the tag.
-5. Add the form's action URL to `KIT_COURSE_FORMS`, build, check the preview, and do a test signup.
+5. Add the form's action URL to `KIT_COURSE_FORMS`, delete `emailLessons: false` from the course's YAML if it is there, build, check the preview, and do a test signup.
 
 The 2026-10-26 build loaded the emails through the same requests Kit's own editor makes, from a signed-in browser session; the notes for that are in the session log, not here, because Kit can change its internals at any time. Building by hand in the editor works the same way, just slower.

@@ -7,7 +7,7 @@ import { render } from 'astro:content';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import CourseForm from '@/components/CourseForm.astro';
 import NewsletterForm from '@/components/NewsletterForm.astro';
-import { KIT_OFFER_FORMS } from '@/lib/config';
+import { KIT_LETTERS_FORMS, KIT_OFFER_FORMS } from '@/lib/config';
 import CourseNotice from '@/components/CourseNotice.astro';
 import AffiliateNotice from '@/components/mdx/AffiliateNotice.astro';
 import TableOfContents from '@/components/TableOfContents.astro';
@@ -195,6 +195,12 @@ const structuredData = [
               <h2 id="lesson-signup-title">{KIT_OFFER_FORMS[d.offer].heading}</h2>
               <p>{KIT_OFFER_FORMS[d.offer].lede}</p>
               <NewsletterForm id="lesson-signup" buttonLabel={KIT_OFFER_FORMS[d.offer].buttonLabel} formAction={KIT_OFFER_FORMS[d.offer].action} />
+            </section>
+          ) : !d.emailLessons ? (
+            <section class="article__signup lesson__signup" aria-labelledby="lesson-signup-title" data-pagefind-ignore>
+              <h2 id="lesson-signup-title">Want more guides like this?</h2>
+              <p>{KIT_LETTERS_FORMS.tabletop.lede}</p>
+              <NewsletterForm id="lesson-signup" letters="tabletop" />
             </section>
           ) : (
             <section class="article__signup lesson__signup" aria-labelledby="lesson-signup-title" data-pagefind-ignore>
