@@ -202,6 +202,12 @@ const courses = defineCollection({
       .optional(),
     /** YouTube video id, once the teach video exists. */
     videoId: z.string().optional(),
+    /**
+     * Set to false while the course has no Kit form and email series of its own (docs/academy/COURSE-EMAILS.md).
+     * Its pages then offer the Tabletop letter and promise no lessons by email. Remove the line when the form
+     * goes into KIT_COURSE_FORMS (tests/course-emails.test.ts checks that the two agree).
+     */
+    emailLessons: z.boolean().default(true),
     tcg: z
       .object({
         starter: z.string(),

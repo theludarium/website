@@ -7,6 +7,7 @@
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import LinkSnippet from '@/components/LinkSnippet.astro';
 import CourseForm from '@/components/CourseForm.astro';
+import NewsletterForm from '@/components/NewsletterForm.astro';
 import { courseUrl, getGameCourses, isSkillsCourse, setupDiagramUrl, teachSheetPdfUrl, teachSheetUrl, type GameCourse } from '@/lib/courses';
 
 export async function getStaticPaths() {
@@ -106,7 +107,18 @@ const pageTitle = isSkills ? `${d.game} Cheat Sheet: Every Core Idea on One Page
   <section class="container sheet-signup" data-pagefind-ignore>
     <h2>Want the rest of the course?</h2>
     <p>{d.promise}</p>
-    <CourseForm course={course.id} id="sheet-signup" buttonLabel={d.format === 'tcg' ? 'Send me the course' : 'Send me lesson one, free'} />
+    {
+      d.emailLessons ? (
+        <CourseForm course={course.id} id="sheet-signup" buttonLabel={d.format === 'tcg' ? 'Send me the course' : 'Send me lesson one, free'} />
+      ) : (
+        <>
+          <p>
+            Every lesson is free to read. <a href={home}>See the whole course</a>
+          </p>
+          <NewsletterForm id="sheet-signup" letters="tabletop" />
+        </>
+      )
+    }
   </section>
 </BaseLayout>
 

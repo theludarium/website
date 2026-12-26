@@ -56,6 +56,7 @@ group: "Roleplaying games"                 # optional catalog group; leave out f
 order: 110                                 # catalog order: biggest audience first (see Catalog order below)
 wave: "1"
 draft: false
+emailLessons: false                        # while the course has no Kit form: its pages offer the Tabletop letter and promise no emailed lessons
 publisher: "Z-Man Games"
 notice: "Unofficial. Not affiliated with Hans im Glück or Z-Man Games. Carcassonne is a trademark of Hans im Glück."
 rulesEdition: "Carcassonne rulebook, third edition (2021)"

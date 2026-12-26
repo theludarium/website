@@ -1,0 +1,91 @@
+title: "Still Standing"
+game: "Junk Art Revolution"
+format: full
+order: 357
+wave: "8"
+draft: false
+emailLessons: false                        # no Kit form or email series yet; see docs/academy/COURSE-EMAILS.md
+publisher: "Ludonova"
+notice: "Unofficial. Not affiliated with or endorsed by Ludonova or Asmodee. Junk Art Revolution is published by Ludonova."
+rulesEdition: "Junk Art Revolution English rulebook (Ludonova, 2025)"
+rulesSource: "https://ludonova.com/wp-content/uploads/2025/09/JunkArtRevolutionRULES_EN.pdf"
+players: "2 to 6"
+playTime: "About 30 minutes"
+ages: "Ages 8 and up"
+promise: "Learn Junk Art Revolution tonight and teach it one city at a time. Then play it on purpose: which piece to take, where it goes, and what to hand your neighbor."
+description: "A free Junk Art Revolution course: the rules in plain words, all 14 cities, 15 shapes and 6 Scoring Cards, stacking tips, strategy, and what changed since 2016."
+audience:
+  - "Families and friends who just opened the box and want to be stacking in ten minutes."
+  - "Hosts who want to explain each new city in about a minute."
+  - "Players who think it is all steady hands and want to see where the points come from."
+  - "Owners of the original Junk Art who wonder what changed."
+levels:
+  - level: 0
+    name: "Scavenger"
+    label: "Learn to play"
+    outcome: "Set up a tour, play any city from its rulebook page, and teach a new table one city at a time."
+  - level: 1
+    name: "Stacker"
+    label: "Beginner"
+    outcome: "Settle the common rules questions, know what all 15 shapes are good for, and place a piece so it stays put."
+  - level: 2
+    name: "Sculptor"
+    label: "Intermediate"
+    outcome: "Size up any of the 14 cities before the first card, build for the Scoring Card in play, and know when height matters and when it does not."
+  - level: 3
+    name: "Showstopper"
+    label: "Expert"
+    outcome: "Choose pieces that trouble your neighbors, plan a tour for any number of players, and know which edition belongs on your shelf."
+afterLesson3: "Play a full tour without stopping halfway for a rules debate, because your table settled the gaps before the first piece went down."
+afterLesson8: "Know every shape and every city, build so that the next piece scores, and compete for height without losing your structure to it."
+faq:
+  - q: "How do you win Junk Art Revolution?"
+    a: "Have the most Fame Points after three cities. Depending on the city, you earn them by placing pieces that meet a scoring condition, by building one of the tallest structures, by still being in when the city ends, or by placing pieces fast. A tie goes to the player who earned more in the last city."
+  - q: "What happens when a piece falls in Junk Art Revolution?"
+    a: "If only the piece you are placing falls, you may pick it up and place it again. If other pieces fall, they go in front of you, and so does the one you were placing if it fell with them. If it was still in your hand, it goes back to the middle. In most cities, three fallen pieces knock you out, and that ends the city. In Indianapolis, New York, and Tokyo falls have no effect, and in Monaco you must put every fallen piece back on your structure before your next card."
+  - q: "Can you touch the pieces with your hands in Junk Art Revolution?"
+    a: "Only the piece you are placing. You may use one hand or both, you may hold your base with one hand, and you may nudge other pieces with the piece you are placing. You may not touch pieces already on the structure with your hands."
+  - q: "How many players can play Junk Art Revolution?"
+    a: "Two to six. Two players can visit 13 of the 14 cities, three or four can visit all 14, and five or six can visit 12. Each City Card shows the player counts it allows. If a card does not fit your group, discard it and reveal another."
+  - q: "What is the difference between Junk Art and Junk Art Revolution?"
+    a: "Revolution is Ludonova's 2025 edition of the 2016 game. It keeps ten of the original cities with revised rules, brings four that were not in the first box, and adds six Scoring Cards that pay a point the moment a piece meets their condition. Most cities that reward height used to pay 5, 3, and 1. Now they pay 3, 2, and 1."
+  - q: "Is Junk Art Revolution good for kids?"
+    a: "The publisher says ages 8 and up, and each city takes only a minute or two to explain. Start with an easy city, use a table that does not wobble, and let everyone use two hands. The box is full of small pieces, so keep it away from children under 3."
+teachSheet:
+  goal: "Have the most Fame Points after three cities."
+  setup:
+    - "Give each player one base, lying flat. In Paris everyone shares one base, and in Pisa everyone shares two."
+    - "Spread the 60 pieces in the middle, with the Fame Points and measuring tape beside them."
+    - "Shuffle the Junk Art Cards and the Scoring Cards into two face-down decks."
+    - "Reveal a random city that allows your player count. Follow its setup on the rulebook page shown on the card."
+    - "Pick the first starting player at random."
+  turn:
+    - "Get a Junk Art Card the way the city says. It shows your active piece. Take that piece from the middle."
+    - "Place it anywhere on your structure, with one hand or two. It may not touch the table."
+    - "You may hold the base with one hand. Keep your hands off placed pieces. Only the active piece may move them."
+    - "Discard the card. If you have several pieces to place, go one at a time."
+    - "Only the active piece fell? You may pick it up and place it again."
+    - "Anything else fell? Everything that fell goes in front of you. In most cities, three knock you out and end the city."
+    - "Something fell while you still held the active piece? Keep what fell. The active piece goes back in the middle."
+    - "When a city disagrees with these rules, the city wins."
+  scoring:
+    - "Scoring Cards: 1 point as soon as your active piece meets the condition."
+    - "Card 1: touches the same color. Card 2: touches the same shape."
+    - "Card 3: touches only one piece. Card 4: touches at least three."
+    - "Card 5: lower than every other piece. Card 6: fits into or through a piece."
+    - "Tallest cities (the eight not named below) pay 3, 2, and 1 by height. With two players, 3 and 1."
+    - "Survivor cities (Montréal, Paris, Philadelphia, Pisa) pay 3 to everyone not knocked out."
+    - "Race cities pay 1 per piece standing, plus 1 for finishing first (Indianapolis) or being tallest (Monaco)."
+  endGame: "Most cities end when someone is knocked out or the cards run out. Pay the city's points first. Then return all pieces, shuffle all the Junk Art Cards, and put used Scoring Cards back in the box. The player with the fewest points starts the next city. The game ends after three cities. If the lead is tied, the most points in the last city wins."
+  tips:
+    - "Go wide before you go tall."
+    - "With three or more players, one scored piece is worth at least as much as moving up one place in height."
+    - "Agree on a rule for bumped tables before you start."
+diagramAlt: "A table seen from above, set up for four players. In the middle is a loose spread of wooden pieces in different shapes, with the Fame Points and a measuring tape beside it. Two face-down decks, the Junk Art Cards and the Scoring Cards, sit next to one face-up City Card. Each player has one square base lying flat in front of them."
+related:
+  - "design-stacking-game-pieces"
+  - "how-to-play-bandu"
+  - "how-to-play-jenga"
+  - "best-family-board-games"
+  - "themed-game-night-ideas"
+  - "how-to-teach-a-board-game"
