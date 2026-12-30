@@ -1,14 +1,15 @@
 ---
 title: "The Zeta Set: Wizards Sold It in Packs. We Built a Cube Anyway."
 seoTitle: "The Zeta Set: Pack Value, Odds, and a Cube You Can Draft"
-description: "The Zeta Set returns December 9. Here is what the MSCHF Secret Lair is, what went wrong at launch, what a pack is worth, and a 360-card Cube anyone can draft."
+description: "The Zeta Set came back for one day on December 9. Here is what the MSCHF Secret Lair is, what went wrong at launch, what a pack is worth, and a Cube to draft."
 pubDate: 2026-12-08
+updatedDate: 2026-12-10
 category: Magic & Cube
 games: [magic-the-gathering]
 tags: ["The Zeta Set", "Zeta Set Secret Lair", "Secret Lair x MSCHF", "Zeta Set pack value", "Zeta Set Pauper", "Zeta Cube", "set Cube", "Cube Commonwealth"]
 draft: false
 ---
-The Zeta Set goes back on sale on December 9, and most people who want to play with it still won't own a single pack. So we built a 360-card Cube from it that anyone can draft.
+The Zeta Set went back on sale for one day on December 9, and most people who want to play with it still don't have a single pack in hand. So we built a 360-card Cube from it that anyone can draft.
 
 In 1992, before Magic: The Gathering had a name on the box, its first players tested it with cards made on office copiers. Rough layouts, borrowed pictures, doodles in the art box. The Zeta Set is a love letter to those cards, and it became one of the most talked-about Secret Lair releases ever, mostly for reasons that had nothing to do with the cards.
 
@@ -80,11 +81,11 @@ Three things drive those numbers. These come from the simulator's December 1 pri
 - **The special looks are the lottery.** Negatives and color-banding cards are only 15% of what you pull but about $19 of a pack's average value.
 - **A few cards are huge hits.** Chrome Mox averages about $171 when you open it. Sensei's Divining Top is the top rare at about $35, and Sol Ring the top uncommon at about $14.
 
-### Before you buy on December 9
+### After the December 9 sale
 
-The second sale fills every order placed in its 24-hour window, and those orders are expected to ship in the second half of 2027. More packs in the world usually means lower prices for the cards inside them. Today's numbers are probably the best these packs will look.
+Wizards said it would fill every order placed in the 24-hour window on December 9, and those orders are expected to ship in the second half of 2027. More packs in the world usually means lower prices for the cards inside them. The numbers above, taken just before that sale, are probably the best these packs will look.
 
-Our take: buy a few packs if you love the art or want to crack them with friends. As an investment, it's a gamble.
+Our take is the same as before the sale: a few packs are worth it if you love the art or want to crack them with friends. As an investment, it's a gamble.
 
 ## Can you draft the Zeta Set?
 
