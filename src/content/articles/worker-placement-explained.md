@@ -5,6 +5,8 @@ pubDate: 2026-10-20
 category: Game Design
 tags: ["worker placement board games", "worker placement mechanic", "Lords of Waterdeep", "Agricola worker placement", "board game mechanics explained", "euro board games", "Tabletop game design"]
 draft: false
+heroImage: ../../assets/articles/photos/worker-placement-explained.jpg
+heroAlt: "A miniature worker pushes a wheelbarrow across a model building site."
 ---
 Worker placement board games give each player a handful of pieces, a shared board full of action spaces, and one hard rule: once a space is taken, nobody else can use it this round. That is the entire mechanic. Everything interesting about it comes from what that rule does to a table of people who all want the same thing at the same time.
 

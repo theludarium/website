@@ -7,6 +7,8 @@ category: Game Design
 tags: ["bandu pieces", "diy bandu set", "wooden stacking game plans", "stacking game templates", "scroll saw projects", "woodworking for game night", "homemade game pieces"]
 offer: stacking-set
 draft: false
+heroImage: ../../assets/articles/photos/build-a-bandu-style-stacking-set.jpg
+heroAlt: "Carving tools lie on a wooden workbench marked with pencil lines."
 ---
 A Bandu-style stacking set is one of the friendliest woodworking projects there is. The cuts are short, the pieces are small, and a slightly wobbly cut only makes a piece more fun to stack. This guide walks through building The Ludarium stacking set: 24 profile pieces cut from one board, five round pieces, and a base block for each player.
 

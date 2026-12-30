@@ -5,6 +5,8 @@ pubDate: 2026-10-20
 category: Game Design
 tags: ["how to write a board game rulebook", "board game rulebook template", "rulebook structure", "writing game rules", "rules reference sheet", "blind playtesting rules", "Tabletop game design"]
 draft: false
+heroImage: ../../assets/articles/photos/how-to-write-a-board-game-rulebook.jpg
+heroAlt: "Handwritten notes, sticky notes, and a highlighter on a desk under a warm lamp."
 ---
 If you want to know how to write a board game rulebook, start with one fact: almost nobody reads it the way you wrote it. One person at the table reads it under pressure while four others wait, then tries to teach from memory. A rulebook is a teaching script for a nervous volunteer. Write it for that person and it will work for everyone else.
 

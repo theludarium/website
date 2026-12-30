@@ -5,6 +5,9 @@ pubDate: 2026-10-20
 category: Game Design
 tags: ["area control board games", "area majority games", "designing conflict in board games", "El Grande area control", "Risk alternatives", "kingmaking in board games", "Tabletop game design"]
 draft: false
+heroImage: ../../assets/articles/photos/area-control-board-games.jpg
+heroAlt: "Orange, green, and yellow plastic soldiers hold territories on a world map game board, with red dice in front."
+heroOnPage: false
 ---
 Area control board games are about presence on a map. You place pieces in regions, and whoever has the most in a region when it scores gets the reward. The genre includes [Risk](https://www.amazon.com/dp/B01HEQHKNM?tag=cubecommonw0a-20), where presence means armies and the loser is removed from the board, and [El Grande](https://www.amazon.com/dp/B00005UN1N?tag=cubecommonw0a-20), where presence means wooden cubes and nobody is ever eliminated. Both are area control. Only one of them ends friendships.
 

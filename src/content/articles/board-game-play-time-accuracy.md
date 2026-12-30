@@ -5,6 +5,9 @@ pubDate: 2026-10-19
 category: Game Design
 tags: ["board game play time", "how long does a board game take", "board game setup time", "game night planning", "board game length", "play time on the box", "Tabletop game design"]
 draft: false
+heroImage: ../../assets/articles/photos/board-game-play-time-accuracy.jpg
+heroAlt: "A wooden hourglass with sand running through it, in front of a white brick wall."
+heroOnPage: false
 ---
 The board game play time printed on the box is almost never the time the game will take at your table. "60 to 90 minutes" usually means ninety minutes for a group that already knows the rules, with no setup, no teach, no bathroom break, and no one asking whether they can trade sheep for ore. For a new group on a first play, double it and add the time it takes to punch cardboard.
 
