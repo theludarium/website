@@ -9,6 +9,7 @@
 import { getCollection } from 'astro:content';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import CourseForm from '@/components/CourseForm.astro';
+import NewsletterForm from '@/components/NewsletterForm.astro';
 import CourseNotice from '@/components/CourseNotice.astro';
 import TeachCardsOffer from '@/components/TeachCardsOffer.astro';
 import CourseOffer from '@/components/CourseOffer.astro';
@@ -104,12 +105,23 @@ const pack = teachCardPack(course.id);
         <h1>{d.title}</h1>
         <p class="course-hero__game">{isSkills ? `A ${d.game.toLowerCase()} course for tabletop players` : `An unofficial ${d.game} course${isTcg ? ' for beginners' : ''}`}</p>
         <p class="course-hero__sub">{d.promise}</p>
-        <CourseForm
-          course={course.id}
-          id="course-signup"
-          buttonLabel={isTcg ? 'Send me the course' : d.format === 'teach-tonight' ? 'Send me the teach sheet' : 'Send me lesson one, free'}
-          note={isTcg ? 'Optional: every lesson is free to read right here. Unsubscribe anytime.' : 'Free, one short lesson at a time. Unsubscribe anytime.'}
-        />
+        {
+          d.emailLessons ? (
+            <CourseForm
+              course={course.id}
+              id="course-signup"
+              buttonLabel={isTcg ? 'Send me the course' : d.format === 'teach-tonight' ? 'Send me the teach sheet' : 'Send me lesson one, free'}
+              note={isTcg ? 'Optional: every lesson is free to read right here. Unsubscribe anytime.' : 'Free, one short lesson at a time. Unsubscribe anytime.'}
+            />
+          ) : (
+            <>
+              <p class="course-hero__read">
+                Every lesson is free to read right here. {first && <a href={courseLessonUrl(first)}>Start with lesson one</a>}
+              </p>
+              <NewsletterForm id="course-signup" letters="tabletop" />
+            </>
+          )
+        }
       </div>
       <a class="course-sheet" href={teachSheetUrl(course)}>
         <img src={setupDiagramUrl(course)} alt={d.diagramAlt} width="480" height="320" loading="eager" />
@@ -196,8 +208,11 @@ const pack = teachCardPack(course.id);
         }
       </ol>
       <p class="course-lessons__note">
-        Every lesson is free to read here, any time. Sign up and they also arrive by email, one at a time, so the
-        course keeps you learning between game nights.
+        {
+          d.emailLessons
+            ? 'Every lesson is free to read here, any time. Sign up and they also arrive by email, one at a time, so the course keeps you learning between game nights.'
+            : 'Every lesson is free to read here, any time.'
+        }
       </p>
     </div>
   </section>
@@ -340,6 +355,11 @@ const pack = teachCardPack(course.id);
     margin-bottom: var(--space-6);
     font-size: var(--text-lg);
     color: var(--color-text-muted);
+  }
+
+  .course-hero__read {
+    max-width: 36rem;
+    margin-bottom: var(--space-5);
   }
 
   .course-sheet {

@@ -962,3 +962,11 @@ Built on the branch `cube/drafts-pages`, still unlinked and `noindex`. The full 
 - **Every Amazon button uses Levi's affiliate short link** (`TEACH_THE_TABLE_BOOK_URL`), marked sponsored, tracked as `affiliate_click`, with the affiliate note beside it. One link serves both editions, so the page has one buy button that names both.
 - **A band shows the method working:** the book's five lines for teaching Sushi Go, in its own words (stage directions left out).
 - **The Guild page points to it as the textbook,** below the toolkit, and says the training stays free and does not need the book. The five-minute teach article, About and Press link to it too. These all link to the book page, never straight to Amazon.
+
+## 2026-12-25: Junk Art Revolution course
+
+- **Levi asked for it.** "Still Standing" at `/academy/junk-art-revolution/`: 13 lessons on four levels (Scavenger, Stacker, Sculptor, Showstopper), a one-page teach sheet, and eight original drawings. Catalog order 357, next to Crokinole, the other game of touch. The game has no organized play, so the top level is labeled Expert and covers choosing pieces for rivals, player counts, and the two editions.
+- **Rules come from the publisher's English rulebook** (Ludonova, 2025), read in full, plus the 2016 Pretzel Games rulebook for what changed. No publisher art or card pictures. Where the rulebook is silent, the lesson says so and labels its suggestion as ours. What we could only read from pictures, such as which pieces fit which grooves and the numbers on the cards, carries VERIFY markers in lessons 4, 7, and 8 until someone checks a real copy.
+- **Some names are ours, and the lessons say so:** three families of cities (tallest, survivor, race) and 14 of the 15 shapes, because the rulebook names only the pot.
+- **No lessons by email yet.** A course file can now say `emailLessons: false` while the course has no Kit form. Its pages then offer the Tabletop letter and promise no emailed lessons. Only this course uses it; every other page is unchanged. Delete the line when the form goes into `KIT_COURSE_FORMS`.
+- **Not on On the Table,** so the course has no `games` tag.
